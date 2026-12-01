@@ -1,7 +1,42 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T00:00:00+01:00",
+  "updatedAt": "2026-12-01T07:10:00+01:00",
   "news": [
+    {
+      "id": "nkhotakota-heritage-2026-11-30",
+      "category": "Heritage",
+      "title": "Nkhotakota's history beyond the wildlife reserve",
+      "publishedAt": "2026-11-30",
+      "summary": "A new guest feature published by Malawi Tourism explores the lakeshore town's links to the historic slave trade and David Livingstone. UNESCO lists the Malawi Slave Heritage Route and Dr. David Livingstone Trail on its Tentative List, not as an inscribed World Heritage Site. Visitors can ask local guides about the town's historical sites alongside a visit to the reserve.",
+      "photo": "nkhotakota",
+      "sources": [
+        {
+          "name": "Malawi Tourism — Natasha Stott, Bua River Lodge",
+          "url": "https://www.malawitourism.com/news-blogs/in-the-footsteps-of-david-livingstone-discovering-nkhotakotas-historic-past/"
+        },
+        {
+          "name": "UNESCO World Heritage Centre — Tentative List",
+          "url": "https://whc.unesco.org/en/tentativelists/6904/"
+        }
+      ]
+    },
+    {
+      "id": "karonga-chitipa-cultural-festival-2026-11",
+      "category": "Culture",
+      "title": "Karonga and Chitipa celebrate northern Malawi's heritage",
+      "publishedAt": "2026-11-29",
+      "summary": "Local reports describe the annual Karonga-Chitipa cultural gathering around Mbande Hill, with traditional leaders and government representatives discussing cultural preservation and community ties. The 2026 event has already taken place; visitors interested in future editions should check dates with local organisers.",
+      "sources": [
+        {
+          "name": "Nyasa Times",
+          "url": "https://www.nyasatimes.com/gangata-represents-president-at-karonga-festival-on-mbande-hill/"
+        },
+        {
+          "name": "The Truth",
+          "url": "https://thetruthmw.com/2026/11/28/gangata-rallies-support-for-karonga-chitipa-cultural-festival/"
+        }
+      ]
+    },
     {
       "id": "nyika-vwaza-investment-2026-11",
       "category": "Conservation",
