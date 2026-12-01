@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-01T00:00:00+01:00",
+  "news": [
+    {
+      "id": "nyika-vwaza-investment-2026-11",
+      "category": "Conservation",
+      "title": "New conservation funding for Nyika and Vwaza",
+      "publishedAt": "2026-11-27",
+      "eventAt": "2026-11-19",
+      "summary": "The Nyika–Vwaza landscape is among six southern African protected areas covered by a new US$29.2 million regional conservation grant. Malawian reporting identifies funding of approximately US$4 million for Nyika–Vwaza. The announcement is not confirmation of new visitor facilities or improved road access.",
+      "photo": "nyika",
+      "sources": [
+        {
+          "name": "Peace Parks Foundation",
+          "url": "https://www.peaceparks.org/our-partners/rob-walton-foundation/"
+        },
+        {
+          "name": "The Atlas Malawi",
+          "url": "https://atlasmalawi.com/nyika-vwaza-trust-bags-k7bn-for-parks/"
+        }
+      ]
+    },
+    {
+      "id": "nyika-vwaza-soil-2026-11-27",
+      "category": "Community",
+      "title": "Protecting soils around the Nyika–Vwaza landscape",
+      "publishedAt": "2026-11-27",
+      "summary": "Peace Parks Foundation reports that farmers near the protected areas are learning reduced-tillage cultivation techniques, with support from local extension workers and other farmers. The initiative connects agricultural livelihoods with landscape stewardship.",
+      "photo": "nyika",
+      "sources": [
+        {
+          "name": "Peace Parks Foundation",
+          "url": "https://www.peaceparks.org/news/better-harvests-healthier-soils-in-malawis-nyika-vwaza-landscape/"
+        }
+      ]
+    },
+    {
+      "id": "kuwala-mvuu-2026-11-13",
+      "category": "Travel",
+      "title": "A new accommodation option at Mvuu Lodge",
+      "publishedAt": "2026-11-13",
+      "summary": "Malawi Tourism reports the introduction of Kuwala, a new retreat at Mvuu Lodge in Liwonde National Park. Travellers comparing safari accommodation should confirm opening arrangements, inclusions and availability directly with the operator.",
+      "photo": "shire",
+      "sources": [
+        {
+          "name": "Malawi Tourism",
+          "url": "https://www.malawitourism.com/news-blogs/kuwala-a-new-luxury-retreat-at-mvuu-lodge-in-liwonde-national-park/"
+        }
+      ]
+    },
+    {
+      "id": "lower-shire-conservation-2026-11-10",
+      "category": "Conservation",
+      "title": "Conservation and responsible travel in the Lower Shire Valley",
+      "publishedAt": "2026-11-10",
+      "summary": "A November feature from Malawi Tourism highlights Shire Valley Conservation and its approach to combining habitat protection, community development and agriculture. It provides another perspective on southern Malawi beyond the familiar lake-and-safari route.",
+      "photo": "shire",
+      "sources": [
+        {
+          "name": "Malawi Tourism",
+          "url": "https://www.malawitourism.com/news-blogs/a-closer-look-at-shire-valley-conservation-in-southern-malawi/"
+        }
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "nyika-beyond-the-view-2026-12-01",
+      "author": "Thandi Banda",
+      "category": "Conservation & travel",
+      "title": "Nyika beyond the view: why the northern highlands matter",
+      "publishedAt": "2026-12-01",
+      "summary": "A guide to understanding the connection between northern Malawi’s landscapes, communities and long-term conservation investment.",
+      "photo": "nyika",
+      "sections": [
+        {
+          "heading": "Beyond the familiar itinerary",
+          "body": "For a first trip to Malawi, the lake and the southern wildlife reserves often provide the obvious starting point. Nyika offers an alternative for travellers who have time to explore the north. The highland setting, with its open grasslands and changing weather, creates a different kind of journey. Rather than adding the park as a quick detour, allow enough time to experience the landscape and the journey to it."
+        },
+        {
+          "heading": "Why conservation extends beyond the park",
+          "body": "Nyika and Vwaza are managed as a connected conservation landscape. The park boundary is not the limit of the story: surrounding agricultural communities, water resources and wildlife habitats influence one another. In November 2026, Peace Parks Foundation announced regional funding covering this landscape alongside other protected areas. Its reporting also describes agricultural extension work that helps farmers retain and protect soil. These developments highlight the importance of investment in people as well as wildlife."
+        },
+        {
+          "heading": "What the announcement means for travellers",
+          "body": "A conservation grant is not a promise of an immediate improvement in access, roads, accommodation or sightings. It is better understood as support for long-term management. Before including Nyika and Vwaza in a trip, ask a local operator or park representative about current access, road conditions, seasonal weather and accommodation. Check whether your planned transport is appropriate for the route, and leave enough flexibility to adapt."
+        },
+        {
+          "heading": "Make the north a journey of its own",
+          "body": "Consider building a slower itinerary around the northern highlands and lakeshore rather than trying to visit every region in a single week. Nyika and Vwaza offer contrasting landscapes; the northern lake provides another change of pace. The most useful itinerary is one that allows time for each place, avoids unrealistic transfer days and leaves room for local advice. Travelling responsibly includes choosing reputable operators, respecting park regulations and recognising that communities are not just part of the scenery."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Peace Parks Foundation: Nyika–Vwaza Management Complex",
+          "url": "https://www.peaceparks.org/protected-areas/nyika-vwaza-management-complex/"
+        },
+        {
+          "name": "Peace Parks Foundation: Rob Walton Foundation partnership",
+          "url": "https://www.peaceparks.org/our-partners/rob-walton-foundation/"
+        },
+        {
+          "name": "Peace Parks Foundation: farming and soil conservation",
+          "url": "https://www.peaceparks.org/news/better-harvests-healthier-soils-in-malawis-nyika-vwaza-landscape/"
+        }
+      ]
+    }
+  ],
+  "social": []
+}
