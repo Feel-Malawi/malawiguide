@@ -73,13 +73,19 @@ body[data-header-state="white"] .mg74-interest-track a{color:#173e32;text-shadow
 body[data-header-state="white"] .top nav a,body[data-header-state="white"] .top .tools a,body[data-header-state="white"] .top .menu-btn{text-shadow:none}
 @media(prefers-reduced-motion:reduce){body[data-header-state] .top::before,body[data-header-state] .mg74-interest-nav::before{transition:none!important}}
 </style><style id="mg79-unified-scroll-menu">
-/* Unified upper navigation: slide and fade both rows together, without changing page geometry. */
-body[data-header-state] .top,body[data-header-state] #mg74-interest-menu{transform:translate3d(0,0,0)!important;opacity:1!important;transition:transform 420ms cubic-bezier(.22,1,.36,1),opacity 320ms ease!important;will-change:transform,opacity}
-body[data-header-state="transparent"] .top,body[data-header-state="transparent"] #mg74-interest-menu{transform:translate3d(0,calc(-1 * (var(--mg77-header-h) + var(--mg77-menu-h))),0)!important;opacity:0!important;pointer-events:none}
+/* Slow cinematic fade: both upper rows share one easing curve and a short vertical drift. */
+:root{--mg79-fade:1100ms cubic-bezier(.42,0,.58,1)}
+body[data-header-state] .top,body[data-header-state] #mg74-interest-menu{transform:translate3d(0,0,0)!important;opacity:1!important;transition:transform var(--mg79-fade),opacity var(--mg79-fade)!important;will-change:transform,opacity}
+body[data-header-state="transparent"] .top,body[data-header-state="transparent"] #mg74-interest-menu{transform:translate3d(0,-24px,0)!important;opacity:0!important;pointer-events:none}
 body[data-header-state] .mg74-interest-nav{transform:none!important;opacity:1!important}
 body[data-header-state="transparent"] .mg7-article-nav{top:0}
-body[data-header-state] .top::before,body[data-header-state] .mg74-interest-nav::before{transition:opacity 320ms ease}
-@media(prefers-reduced-motion:reduce){body[data-header-state] .top,body[data-header-state] #mg74-interest-menu,body[data-header-state] .top::before,body[data-header-state] .mg74-interest-nav::before{transition:none!important}}
+body[data-header-state] .mg7-article-nav{transition:top var(--mg79-fade)}
+/* Keep the white surface and its text together; parent opacity alone fades the whole menu. */
+body[data-header-state] .top::before,body[data-header-state] .mg74-interest-nav::before{opacity:1;transition:none}
+body[data-header-state] .top{--mg77-ink:#173e32;color:#173e32}
+body[data-header-state] .top nav a,body[data-header-state] .top .tools a,body[data-header-state] .top .menu-btn,body[data-header-state] .mg74-interest-track a{color:#173e32;text-shadow:none}
+body[data-header-state] .top .menu-btn i{filter:none}
+@media(prefers-reduced-motion:reduce){body[data-header-state] .top,body[data-header-state] #mg74-interest-menu,body[data-header-state] .mg7-article-nav{transition:none!important}}
 </style></head><body data-header-state="white"><a class="skip" href="#app">Skip to content</a><header class="top"><div id="brand"></div><nav aria-label="Main navigation"></nav><div class="tools"><a class="iconbtn" href="#/discover" aria-label="Search destinations">⌕</a><a class="iconbtn" href="#/saved" aria-label="Saved places">♡<sup id="savedcount" style="font-size:9px"></sup></a><button class="menu-btn" id="menuBtn" aria-controls="overlay" aria-expanded="false">Menu <i aria-hidden="true"></i></button></div></header><div id="mg74-interest-menu"></div><div id="overlay" class="nav-overlay" aria-hidden="true" inert role="dialog" aria-label="Navigation"></div><main id="app" tabindex="-1"></main><footer class="footer" id="footer"></footer><div id="mg7-mobile-nav"></div><dialog id="photo-dialog" aria-label="Photograph detail"></dialog><div class="toast" id="toast" role="status"></div><script>
 const base='https://www.malawitourism.com/',tour=base+'touring-malawi/',stay=base+'accommodation/';
 const raw=`Cape Maclear|Lake|South|Fishing villages, island scenery and UNESCO-listed Lake Malawi National Park (inscribed 1984).|https://whc.unesco.org/en/list/289/
