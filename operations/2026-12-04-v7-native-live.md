@@ -1,0 +1,3 @@
+# Design V7 native Malawi LIVE integration
+
+Owner requested implementation on V7. Adds a native homepage forecast section immediately before destinations, six lead locations with model temperatures, wind and valid time, DCCMS warning link and access to all 16 forecasts via existing LIVE dialog. Same snapshot, scheduler, model data and existing navigation/hero. No second feed, no additional service or paid resource. Shared assets change only when V7 native section exists; index HTML preserved. Existing QA failure 47407558859 is superseded by successful 47408486019; fresh post-change UI verification required. No claim of full-site or scheduled autonomous QA until actual evidence.
