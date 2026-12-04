@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "generated_at": null,
+  "timezone": "Africa/Blantyre",
+  "schedule_cat": [
+    "06:00",
+    "12:00",
+    "18:00"
+  ],
+  "scheduler_active": false,
+  "locations": [],
+  "alerts": {
+    "status": "unavailable",
+    "items": []
+  },
+  "news": [],
+  "experiences": [],
+  "weather_source": null
+}

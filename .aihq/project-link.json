@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.1",
+  "role": "CANONICAL_PROJECT",
+  "project_ids": [
+    "africa-guide"
+  ],
+  "hq_repository": "mconforzi/HQ",
+  "hq_registry": "registry/portfolio-instances-v1.json",
+  "protocol": "docs/PROJECT_INTERCONNECTION_PROTOCOL.md",
+  "sync_required": true,
+  "sync_contract": "mconforzi/HQ:docs/PROJECT_TASK_SYNC_CONTRACT.md",
+  "event_schema": "mconforzi/HQ:schemas/project-event-v1.schema.json",
+  "storage_mode": "FEDERATED",
+  "storage_owner_ref": "mconforzi/malawiguide",
+  "event_sink": "mconforzi/malawiguide:operations/",
+  "task_cycle": "IDENTITY_PREFLIGHT -> SYNC_IN -> EXECUTE -> VERIFY -> SYNC_OUT",
+  "canonical_sources": [
+    "mconforzi/malawiguide:operations/2026-12-04.md",
+    "mconforzi/malawiguide:operations/MALAWI-LIVE-RELEASE.md"
+  ],
+  "database_event_sink": "NONE_CONFIGURED",
+  "rule": "Pointer only. Project-owned operational checkpoints stay here; HQ receives source-linked compact receipts. Continuous sync is not verified."
+}

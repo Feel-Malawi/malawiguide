@@ -1,0 +1,114 @@
+[
+  [
+    "mangochi",
+    "Mangochi",
+    "Lake",
+    -14.48,
+    35.26
+  ],
+  [
+    "cape-maclear",
+    "Cape Maclear",
+    "Lake",
+    -14.02,
+    34.85
+  ],
+  [
+    "senga-bay",
+    "Senga Bay",
+    "Lake",
+    -13.72,
+    34.62
+  ],
+  [
+    "likoma",
+    "Likoma Island",
+    "Lake",
+    -12.06,
+    34.73
+  ],
+  [
+    "nkhata-bay",
+    "Nkhata Bay",
+    "Lake",
+    -11.6,
+    34.3
+  ],
+  [
+    "chintheche",
+    "Chintheche",
+    "Lake",
+    -11.83,
+    34.17
+  ],
+  [
+    "karonga",
+    "Karonga",
+    "Lake",
+    -9.93,
+    33.94
+  ],
+  [
+    "mulanje",
+    "Mount Mulanje (highland)",
+    "Mountains",
+    -15.95,
+    35.57
+  ],
+  [
+    "zomba",
+    "Zomba Plateau",
+    "Mountains",
+    -15.36,
+    35.3
+  ],
+  [
+    "nyika",
+    "Nyika Plateau",
+    "Mountains",
+    -10.6,
+    33.82
+  ],
+  [
+    "viphya",
+    "Viphya Plateau",
+    "Mountains",
+    -11.91,
+    33.77
+  ],
+  [
+    "liwonde",
+    "Liwonde National Park",
+    "Safari",
+    -14.84,
+    35.32
+  ],
+  [
+    "majete",
+    "Majete Wildlife Reserve",
+    "Safari",
+    -15.9,
+    34.75
+  ],
+  [
+    "nkhotakota",
+    "Nkhotakota Wildlife Reserve",
+    "Safari",
+    -12.94,
+    34.04
+  ],
+  [
+    "lilongwe",
+    "Lilongwe",
+    "Cities",
+    -13.96,
+    33.79
+  ],
+  [
+    "blantyre",
+    "Blantyre",
+    "Cities",
+    -15.79,
+    35.01
+  ]
+]
