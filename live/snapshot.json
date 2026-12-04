@@ -1,19 +1,215 @@
 {
   "schema": 1,
-  "generated_at": null,
+  "generated_at": "2026-12-04T10:03:39.617Z",
   "timezone": "Africa/Blantyre",
   "schedule_cat": [
     "06:00",
     "12:00",
     "18:00"
   ],
-  "scheduler_active": false,
-  "locations": [],
+  "scheduler_active": true,
+  "locations": [
+    {
+      "id": "mangochi",
+      "name": "Mangochi",
+      "region": "Lake",
+      "lat": -14.48,
+      "lon": 35.26,
+      "status": "unavailable",
+      "observed_at": null,
+      "current": null,
+      "forecast": null
+    },
+    {
+      "id": "cape-maclear",
+      "name": "Cape Maclear",
+      "region": "Lake",
+      "lat": -14.02,
+      "lon": 34.85,
+      "status": "unavailable",
+      "observed_at": null,
+      "current": null,
+      "forecast": null
+    },
+    {
+      "id": "senga-bay",
+      "name": "Senga Bay",
+      "region": "Lake",
+      "lat": -13.72,
+      "lon": 34.62,
+      "status": "unavailable",
+      "observed_at": null,
+      "current": null,
+      "forecast": null
+    },
+    {
+      "id": "likoma",
+      "name": "Likoma Island",
+      "region": "Lake",
+      "lat": -12.06,
+      "lon": 34.73,
+      "status": "unavailable",
+      "observed_at": null,
+      "current": null,
+      "forecast": null
+    },
+    {
+      "id": "nkhata-bay",
+      "name": "Nkhata Bay",
+      "region": "Lake",
+      "lat": -11.6,
+      "lon": 34.3,
+      "status": "unavailable",
+      "observed_at": null,
+      "current": null,
+      "forecast": null
+    },
+    {
+      "id": "chintheche",
+      "name": "Chintheche",
+      "region": "Lake",
+      "lat": -11.83,
+      "lon": 34.17,
+      "status": "unavailable",
+      "observed_at": null,
+      "current": null,
+      "forecast": null
+    },
+    {
+      "id": "karonga",
+      "name": "Karonga",
+      "region": "Lake",
+      "lat": -9.93,
+      "lon": 33.94,
+      "status": "unavailable",
+      "observed_at": null,
+      "current": null,
+      "forecast": null
+    },
+    {
+      "id": "mulanje",
+      "name": "Mount Mulanje (highland)",
+      "region": "Mountains",
+      "lat": -15.95,
+      "lon": 35.57,
+      "status": "unavailable",
+      "observed_at": null,
+      "current": null,
+      "forecast": null
+    },
+    {
+      "id": "zomba",
+      "name": "Zomba Plateau",
+      "region": "Mountains",
+      "lat": -15.36,
+      "lon": 35.3,
+      "status": "unavailable",
+      "observed_at": null,
+      "current": null,
+      "forecast": null
+    },
+    {
+      "id": "nyika",
+      "name": "Nyika Plateau",
+      "region": "Mountains",
+      "lat": -10.6,
+      "lon": 33.82,
+      "status": "unavailable",
+      "observed_at": null,
+      "current": null,
+      "forecast": null
+    },
+    {
+      "id": "viphya",
+      "name": "Viphya Plateau",
+      "region": "Mountains",
+      "lat": -11.91,
+      "lon": 33.77,
+      "status": "unavailable",
+      "observed_at": null,
+      "current": null,
+      "forecast": null
+    },
+    {
+      "id": "liwonde",
+      "name": "Liwonde National Park",
+      "region": "Safari",
+      "lat": -14.84,
+      "lon": 35.32,
+      "status": "unavailable",
+      "observed_at": null,
+      "current": null,
+      "forecast": null
+    },
+    {
+      "id": "majete",
+      "name": "Majete Wildlife Reserve",
+      "region": "Safari",
+      "lat": -15.9,
+      "lon": 34.75,
+      "status": "unavailable",
+      "observed_at": null,
+      "current": null,
+      "forecast": null
+    },
+    {
+      "id": "nkhotakota",
+      "name": "Nkhotakota Wildlife Reserve",
+      "region": "Safari",
+      "lat": -12.94,
+      "lon": 34.04,
+      "status": "unavailable",
+      "observed_at": null,
+      "current": null,
+      "forecast": null
+    },
+    {
+      "id": "lilongwe",
+      "name": "Lilongwe",
+      "region": "Cities",
+      "lat": -13.96,
+      "lon": 33.79,
+      "status": "unavailable",
+      "observed_at": null,
+      "current": null,
+      "forecast": null
+    },
+    {
+      "id": "blantyre",
+      "name": "Blantyre",
+      "region": "Cities",
+      "lat": -15.79,
+      "lon": 35.01,
+      "status": "unavailable",
+      "observed_at": null,
+      "current": null,
+      "forecast": null
+    }
+  ],
   "alerts": {
-    "status": "unavailable",
-    "items": []
+    "status": "active",
+    "checked_at": "2026-12-04T10:03:39.617Z",
+    "source": "DCCMS",
+    "items": [
+      {
+        "title": "Severe thunderstorms, strong winds and possible flooding, 5–7 December 2026 CAT (issued 3 December, 15:10 CAT)",
+        "url": "https://www.metmalawi.gov.mw/weather-warnings/severe-weather-warning/"
+      }
+    ]
   },
-  "news": [],
+  "news": [
+    {
+      "status": "verified",
+      "checked_at": "2026-12-04T10:03:39.617Z",
+      "source": "World Leisure Organization",
+      "items": [
+        {
+          "title": "Lilongwe tourism summit discusses ecotourism and investment (26–28 November; report 3 December 2026)",
+          "url": "https://www.worldleisure.org/malawi-national-tourism-summit-2026/"
+        }
+      ]
+    }
+  ],
   "experiences": [],
   "weather_source": null
 }
