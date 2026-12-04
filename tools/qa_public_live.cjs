@@ -45,6 +45,18 @@ async function verifyFile(p){
   console.log("LIVE_BROWSER_PASS "+p+" "+name+" "+viewport.width+"px 16 locations; model source, details, close, fit");
   await page.close();
  }
+
+ for(const [age,expected] of [[12,16],[14.1,0]]){
+  const page=await browser.newPage({viewport:{width:1440,height:900}});
+  const target=Date.parse(snapshot.weather_acquisition.fetched_at)+age*3600000;
+  await page.addInitScript(t=>{Date.now=()=>t;},target);
+  await page.goto(new URL("design-v7.html",origin).href,{waitUntil:"domcontentloaded",timeout:35000});
+  const bar=page.locator("#mg-live-bar");await bar.getByRole("button",{name:"MALAWI LIVE",exact:true}).click({timeout:15000});
+  await page.waitForFunction(()=>document.querySelector("#mg-live-panel .ml-grid")?.children.length===16,{},{timeout:20000});
+  assert.equal(await page.locator("#mg-live-panel .ml-grid").first().getByText("Model ·",{exact:false}).count(),expected);
+  console.log("LIVE_CLOCK_REGRESSION_PASS "+age+"h "+expected+" model tiles (simulated time only)");
+  await page.close();
+ }
  } finally {await browser.close();}
  console.log("LIVE_QA_PASS 4/4");
 })().catch(e=>{console.error(e);process.exitCode=1;});
