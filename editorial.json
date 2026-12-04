@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T07:10:00+01:00",
+  "updatedAt": "2026-12-04T05:47:15Z",
   "news": [
     {
       "id": "nkhotakota-heritage-2026-11-30",
@@ -138,6 +138,96 @@
         {
           "name": "Peace Parks Foundation: farming and soil conservation",
           "url": "https://www.peaceparks.org/news/better-harvests-healthier-soils-in-malawis-nyika-vwaza-landscape/"
+        }
+      ]
+    },
+    {
+      "id": "mulanje-beyond-the-summit-2026-12-04",
+      "author": "Thandi Banda",
+      "category": "Culture & landscape",
+      "title": "Mulanje beyond the summit: a mountain with a living heritage",
+      "publishedAt": "2026-12-04",
+      "summary": "Why the mountain's 2025 World Heritage inscription is an invitation to discover the cultural landscape, not just reach the summit.",
+      "photo": null,
+      "sections": [
+        {
+          "heading": "A different way to look at the mountain",
+          "body": "Mount Mulanje is a striking landmark in southern Malawi, but the views are only part of its story. Its cultural landscape was inscribed on the UNESCO World Heritage List in 2025. The recognition relates to living cultural associations as well as the mountain itself. It is a useful starting point for travellers who want to understand the place beyond its familiar photographs."
+        },
+        {
+          "heading": "Listen before you explore",
+          "body": "UNESCO describes Mulanje as a landscape with deep meaning for its traditional custodians, including Yao, Mang'anja and Lhomwe communities. Visitors should respect local customs, ask before photographing ceremonies or sacred places and follow advice from local guides. A cultural landscape is not a theme park; its significance continues in everyday life."
+        },
+        {
+          "heading": "Plan the highlands at your own pace",
+          "body": "The southern region also includes the tea estates around Thyolo. A journey combining the mountain foothills and tea country allows time for different landscapes and conversations. If you intend to hike, speak with a registered local guide about appropriate routes, weather, equipment and current access before setting out. Do not assume that World Heritage status guarantees easy access to every part of the mountain."
+        },
+        {
+          "heading": "Keep the experience grounded",
+          "body": "Choose local services where possible, agree arrangements before departure and allow flexibility in your itinerary. A summit is a rewarding goal for some visitors; others may prefer a lower-level walk and a slower introduction to the region. Both can form part of a respectful visit."
+        }
+      ],
+      "sources": [
+        {
+          "name": "UNESCO World Heritage Centre — Mount Mulanje Cultural Landscape",
+          "url": "https://whc.unesco.org/en/list/1201/"
+        },
+        {
+          "name": "UNESCO — Decision 47 COM 8B.11",
+          "url": "https://whc.unesco.org/en/decisions/8945/"
+        },
+        {
+          "name": "Malawi Tourism — Mount Mulanje",
+          "url": "https://www.malawitourism.com/regions/south-malawi/mount-mulanje/"
+        },
+        {
+          "name": "Malawi Tourism — Thyolo Tea Estates",
+          "url": "https://www.malawitourism.com/regions/south-malawi/thyolo-tea-estates/"
+        }
+      ]
+    },
+    {
+      "id": "lake-malawi-living-world-2026-12-04",
+      "author": "101 Malawi Editors",
+      "category": "Nature & conservation",
+      "title": "The living world beneath Lake Malawi",
+      "publishedAt": "2026-12-04",
+      "summary": "An introduction to the lake’s remarkable cichlid diversity, the World Heritage park and responsible ways to appreciate its freshwater ecosystem.",
+      "photo": null,
+      "sections": [
+        {
+          "heading": "More than a beautiful shoreline",
+          "body": "Lake Malawi National Park protects a landscape at the southern end of the lake. Its World Heritage recognition dates to 1984, and its freshwater biodiversity is a central reason for that distinction. The lake is particularly known for its diverse cichlid fish, many of which are found nowhere else. Their variety is an extraordinary part of Malawi's natural heritage."
+        },
+        {
+          "heading": "A lake shared with communities",
+          "body": "The shoreline is not simply a holiday backdrop. The lake supports fishing and communities whose livelihoods are connected to the water. When visiting, ask local guides about the relationship between protected habitats, fishing and tourism. Observe wildlife without disturbing it, avoid leaving litter and follow park rules. These are practical ways of respecting a place that people depend on."
+        },
+        {
+          "heading": "Enjoy the landscape with informed choices",
+          "body": "There are ways to appreciate the lake without entering the water: lakeshore walks, viewpoints and appropriately operated boat excursions. The US Centers for Disease Control and Prevention advises travellers to avoid freshwater contact in Malawi because of schistosomiasis risk. Clear-looking water does not establish safety. Consult a travel-health professional before departure and use current official advice when deciding which activities are suitable for you."
+        },
+        {
+          "heading": "Make conservation part of your visit",
+          "body": "Allow time to understand the protected area's purpose, rather than treating it only as a stop on the itinerary. Ask operators about current access and responsible wildlife observation. If you are interested in the fish themselves, seek accurate interpretation and legitimate photographs rather than removing fish or disturbing their habitats."
+        }
+      ],
+      "sources": [
+        {
+          "name": "UNESCO World Heritage Centre — Lake Malawi National Park",
+          "url": "https://whc.unesco.org/en/list/289/"
+        },
+        {
+          "name": "UNESCO — Improving World Heritage management in Malawi",
+          "url": "https://whc.unesco.org/en/news/2896"
+        },
+        {
+          "name": "CDC — Malawi traveller health advice",
+          "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/malawi"
+        },
+        {
+          "name": "CDC — Schistosomiasis prevention",
+          "url": "https://www.cdc.gov/schistosomiasis/prevention/"
         }
       ]
     }
