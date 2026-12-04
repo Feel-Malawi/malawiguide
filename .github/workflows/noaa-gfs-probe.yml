@@ -1,0 +1,19 @@
+name: Malawi NOAA GFS one-off probe
+on:
+  push:
+    branches:
+      - qa/noaa-gfs-probe-20261204
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate source and public API
+        run: |
+          python3 -m py_compile tools/noaa_gfs_probe.py
+          python3 tools/noaa_gfs_probe.py
