@@ -48,8 +48,12 @@ def check(result,row,run=None):
         valid.append([t,round(temp,1),round(rh,1),round(wind,1),None if direction is None else round(direction),round(rain*3600,2)])
     if len(valid)<48:raise ValueError("Insufficient valid hourly coverage "+ident)
     print("GFS_POINT "+json.dumps({"id":ident,"init":init,"snapshotId":result.get("snapshotId"),"selected":[p["latitude"],p["longitude"]],"hours":len(valid),"first":valid[0],"last":valid[-1]},separators=(",",":")),flush=True)
+    print("GFS_SERIES "+json.dumps({"id":ident,"init":init,"snapshotId":result.get("snapshotId"),"selected":[p["latitude"],p["longitude"]],"hours":valid},separators=(",",":"),allow_nan=False),flush=True)
     return init
 def main():
+    request=json.loads(Path("live/gfs-request.json").read_text())
+    if not isinstance(request.get("request_id"),str) or not request["request_id"] or len(request["request_id"])>100:raise ValueError("Invalid request")
+    print("GFS_REQUEST "+json.dumps(request,separators=(",",":")),flush=True)
     rows=json.loads(Path("live/locations.json").read_text())
     if len(rows)!=16 or len({r[0] for r in rows})!=16:raise ValueError("Location registry mismatch")
     first=fetch(rows[:1]);run=check(first[0],rows[0])

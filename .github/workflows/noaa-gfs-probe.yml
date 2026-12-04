@@ -1,8 +1,12 @@
-name: Malawi NOAA GFS one-off probe
+name: Malawi NOAA GFS read-only acquisition
 on:
   push:
     branches:
       - qa/noaa-gfs-probe-20261204
+    paths:
+      - live/gfs-request.json
+      - tools/noaa_gfs_probe.py
+      - .github/workflows/noaa-gfs-probe.yml
 permissions:
   contents: read
 jobs:
