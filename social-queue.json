@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "project": "101 Malawi",
+  "source": "editorial.json",
+  "sourceRevision": "d2177416e0d0168dab3397cccfc17e322ce5407b",
+  "updatedAt": "2026-12-04T05:47:15Z",
+  "mode": "draft_only",
+  "budgetEur": 0,
+  "delivery": {
+    "connectedAccountsVerified": false,
+    "automaticPublishingVerified": false,
+    "centralAnalyticsVerified": false
+  },
+  "items": [
+    {
+      "id": "editorial:nyika-beyond-the-view-2026-12-01",
+      "articleId": "nyika-beyond-the-view-2026-12-01",
+      "title": "Nyika beyond the view: why the northern highlands matter",
+      "publishedAt": "2026-12-01",
+      "sourceRevision": "d2177416e0d0168dab3397cccfc17e322ce5407b",
+      "author": "Thandi Banda",
+      "caption": "Nyika beyond the view: why the northern highlands matter\n\nA guide to understanding the connection between northern Malawi’s landscapes, communities and long-term conservation investment.\n\nThrough Thandi’s eyes · Fictional AI-assisted editorial persona.\n\nRead the full story on 101 Malawi.",
+      "destinations": [
+        "instagram",
+        "facebook"
+      ],
+      "state": "draft_not_sent",
+      "publication": {
+        "state": "blocked_unconnected_accounts",
+        "providerPostId": null,
+        "verifiedAt": null
+      },
+      "media": {
+        "state": "blocked_no_approved_unique_media",
+        "assetId": null
+      },
+      "links": {
+        "instagram": "https://mconforzi.github.io/malawiguide/design-v7.html?utm_source=instagram&utm_medium=social&utm_campaign=editorial&utm_content=nyika-beyond-the-view-2026-12-01#/edition/nyika-beyond-the-view-2026-12-01",
+        "facebook": "https://mconforzi.github.io/malawiguide/design-v7.html?utm_source=facebook&utm_medium=social&utm_campaign=editorial&utm_content=nyika-beyond-the-view-2026-12-01#/edition/nyika-beyond-the-view-2026-12-01"
+      },
+      "sources": [
+        {
+          "name": "Peace Parks Foundation: Nyika–Vwaza Management Complex",
+          "url": "https://www.peaceparks.org/protected-areas/nyika-vwaza-management-complex/"
+        },
+        {
+          "name": "Peace Parks Foundation: Rob Walton Foundation partnership",
+          "url": "https://www.peaceparks.org/our-partners/rob-walton-foundation/"
+        },
+        {
+          "name": "Peace Parks Foundation: farming and soil conservation",
+          "url": "https://www.peaceparks.org/news/better-harvests-healthier-soils-in-malawis-nyika-vwaza-landscape/"
+        }
+      ]
+    },
+    {
+      "id": "editorial:mulanje-beyond-the-summit-2026-12-04",
+      "articleId": "mulanje-beyond-the-summit-2026-12-04",
+      "title": "Mulanje beyond the summit: a mountain with a living heritage",
+      "publishedAt": "2026-12-04",
+      "sourceRevision": "d2177416e0d0168dab3397cccfc17e322ce5407b",
+      "author": "Thandi Banda",
+      "caption": "Mulanje beyond the summit: a mountain with a living heritage\n\nWhy the mountain's 2025 World Heritage inscription is an invitation to discover the cultural landscape, not just reach the summit.\n\nThrough Thandi’s eyes · Fictional AI-assisted editorial persona.\n\nRead the full story on 101 Malawi.",
+      "destinations": [
+        "instagram",
+        "facebook"
+      ],
+      "state": "draft_not_sent",
+      "publication": {
+        "state": "blocked_unconnected_accounts",
+        "providerPostId": null,
+        "verifiedAt": null
+      },
+      "media": {
+        "state": "blocked_no_approved_unique_media",
+        "assetId": null
+      },
+      "links": {
+        "instagram": "https://mconforzi.github.io/malawiguide/design-v7.html?utm_source=instagram&utm_medium=social&utm_campaign=editorial&utm_content=mulanje-beyond-the-summit-2026-12-04#/edition/mulanje-beyond-the-summit-2026-12-04",
+        "facebook": "https://mconforzi.github.io/malawiguide/design-v7.html?utm_source=facebook&utm_medium=social&utm_campaign=editorial&utm_content=mulanje-beyond-the-summit-2026-12-04#/edition/mulanje-beyond-the-summit-2026-12-04"
+      },
+      "sources": [
+        {
+          "name": "UNESCO World Heritage Centre — Mount Mulanje Cultural Landscape",
+          "url": "https://whc.unesco.org/en/list/1201/"
+        },
+        {
+          "name": "UNESCO — Decision 47 COM 8B.11",
+          "url": "https://whc.unesco.org/en/decisions/8945/"
+        },
+        {
+          "name": "Malawi Tourism — Mount Mulanje",
+          "url": "https://www.malawitourism.com/regions/south-malawi/mount-mulanje/"
+        },
+        {
+          "name": "Malawi Tourism — Thyolo Tea Estates",
+          "url": "https://www.malawitourism.com/regions/south-malawi/thyolo-tea-estates/"
+        }
+      ]
+    },
+    {
+      "id": "editorial:lake-malawi-living-world-2026-12-04",
+      "articleId": "lake-malawi-living-world-2026-12-04",
+      "title": "The living world beneath Lake Malawi",
+      "publishedAt": "2026-12-04",
+      "sourceRevision": "d2177416e0d0168dab3397cccfc17e322ce5407b",
+      "author": "101 Malawi Editors",
+      "caption": "The living world beneath Lake Malawi\n\nAn introduction to the lake’s remarkable cichlid diversity, the World Heritage park and responsible ways to appreciate its freshwater ecosystem.\n\nRead the full story on 101 Malawi.",
+      "destinations": [
+        "instagram",
+        "facebook"
+      ],
+      "state": "draft_not_sent",
+      "publication": {
+        "state": "blocked_unconnected_accounts",
+        "providerPostId": null,
+        "verifiedAt": null
+      },
+      "media": {
+        "state": "blocked_no_approved_unique_media",
+        "assetId": null
+      },
+      "links": {
+        "instagram": "https://mconforzi.github.io/malawiguide/design-v7.html?utm_source=instagram&utm_medium=social&utm_campaign=editorial&utm_content=lake-malawi-living-world-2026-12-04#/edition/lake-malawi-living-world-2026-12-04",
+        "facebook": "https://mconforzi.github.io/malawiguide/design-v7.html?utm_source=facebook&utm_medium=social&utm_campaign=editorial&utm_content=lake-malawi-living-world-2026-12-04#/edition/lake-malawi-living-world-2026-12-04"
+      },
+      "sources": [
+        {
+          "name": "UNESCO World Heritage Centre — Lake Malawi National Park",
+          "url": "https://whc.unesco.org/en/list/289/"
+        },
+        {
+          "name": "UNESCO — Improving World Heritage management in Malawi",
+          "url": "https://whc.unesco.org/en/news/2896"
+        },
+        {
+          "name": "CDC — Malawi traveller health advice",
+          "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/malawi"
+        },
+        {
+          "name": "CDC — Schistosomiasis prevention",
+          "url": "https://www.cdc.gov/schistosomiasis/prevention/"
+        }
+      ]
+    }
+  ]
+}
