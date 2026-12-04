@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T10:03:39.617Z",
+  "generated_at": "2026-12-04T18:14:00Z",
   "timezone": "Africa/Blantyre",
   "schedule_cat": [
     "06:00",
@@ -188,12 +188,14 @@
   ],
   "alerts": {
     "status": "active",
-    "checked_at": "2026-12-04T10:03:39.617Z",
-    "source": "DCCMS",
+    "checked_at": "2026-12-04T18:14:00Z",
+    "source": "https://www.metmalawi.gov.mw/weather-warnings/severe-weather-warning/",
     "items": [
       {
-        "title": "Severe thunderstorms, strong winds and possible flooding, 5–7 December 2026 CAT (issued 3 December, 15:10 CAT)",
-        "url": "https://www.metmalawi.gov.mw/weather-warnings/severe-weather-warning/"
+        "title": "DCCMS severe weather warning: heavy thunderstorms, strong winds and possible flooding, 5–7 December CAT",
+        "url": "https://www.metmalawi.gov.mw/weather-warnings/severe-weather-warning/",
+        "issued_at": "2026-12-03T13:10:00Z",
+        "expires_at": "2026-12-07T21:00:00Z"
       }
     ]
   },
@@ -211,5 +213,16 @@
     }
   ],
   "experiences": [],
-  "weather_source": null
+  "weather_source": null,
+  "events": [
+    {
+      "title": "Mumbo & Domwe festive-season stays",
+      "category": "Seasonal offer",
+      "start_date": "2026-12-04",
+      "end_date": "2027-01-11",
+      "summary": "Two-night packages for groups of at least four; book and pay at least 14 days before travel. Check current availability and operator guidance.",
+      "url": "https://www.malawitourism.com/news-blogs/festive-season-island-escapes-with-kayak-africa/",
+      "verified_at": "2026-12-04T18:14:00Z"
+    }
+  ]
 }

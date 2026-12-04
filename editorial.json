@@ -1,7 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T05:47:15Z",
+  "updatedAt": "2026-12-04T18:14:00Z",
   "news": [
+    {
+      "id": "kayak-africa-festive-islands-2026-12-03",
+      "category": "Travel",
+      "title": "Festive-season stays on Mumbo and Domwe islands",
+      "publishedAt": "2026-12-03",
+      "summary": "Kayak Africa has announced seasonal packages at its two island camps off Cape Maclear for travel from 4 December 2026 to 11 January 2027. Groups of four or more can enquire about two-night stays with transfers and activities. Advance booking and payment are required; confirm availability, conditions and weather-related arrangements directly with the operator.",
+      "sources": [
+        {
+          "name": "Malawi Tourism",
+          "url": "https://www.malawitourism.com/news-blogs/festive-season-island-escapes-with-kayak-africa/"
+        }
+      ]
+    },
     {
       "id": "nkhotakota-heritage-2026-11-30",
       "category": "Heritage",
