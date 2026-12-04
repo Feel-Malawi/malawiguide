@@ -1,0 +1,1582 @@
+{
+  "schema_version": 1,
+  "project": "SIDE. Africa Guide / 101 Malawi",
+  "repository": "mconforzi/malawiguide",
+  "budget_eur": 0,
+  "generated_date": "2026-12-04",
+  "reference_files_received": 45,
+  "distinct_assets": 43,
+  "counts": {
+    "published": 1,
+    "matched_rights_pending": 27,
+    "unmatched": 15
+  },
+  "rules": {
+    "minimum_native_long_edge": 2400,
+    "no_upscaling": true,
+    "requires_verified_exact_match": true,
+    "requires_verified_rights": true,
+    "requires_authenticity_and_location": true,
+    "public_preview_only_approved_assets": true
+  },
+  "source_archive": {
+    "filename": "101_malawi_photo_execution.zip",
+    "sha256": "ac7c54bfc10d4541986ab994da48f9b7fd5989a189f0b67cb21fbfedf64e2f78",
+    "file_count": 97,
+    "archive_bytes_in_repository": false,
+    "scope": "Condensed public-safe registry transcribed from local manifest. Not a byte-identical copy of the archive."
+  },
+  "assets": [
+    {
+      "asset_id": "MG-8673",
+      "reference_filename": "IMG_8673.jpeg",
+      "reference_sha256": "5197e92d2ec9d96cfe549fad1c135f97c0b829583b32606102efa90c4f92ffa3",
+      "reference_dimensions": [
+        678,
+        452
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Islands",
+      "description": "Mumbo: pontile in legno, chalet e montagna",
+      "placement_proposed": "Islands / editorial or destination gallery",
+      "status": "unmatched",
+      "source_page": null,
+      "candidate_image_url": null,
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8674",
+      "reference_filename": "IMG_8674.jpeg",
+      "reference_sha256": "fcbb730b7b8db3ae0f9cc8834175a791f2b14efa85f825728a6705809d74e181",
+      "reference_dimensions": [
+        2000,
+        1335
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Islands",
+      "description": "Mumbo: baia, ponte e chalet",
+      "placement_proposed": "Islands / editorial or destination gallery",
+      "status": "matched_rights_pending",
+      "source_page": "https://www.matoketours.nl/malawi/hoogtepunten/lake-malawi/",
+      "candidate_image_url": "https://media.matoketours.nl/wordpress/full/Mumbo-Island-32.jpg",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8675",
+      "reference_filename": "IMG_8675.jpeg",
+      "reference_sha256": "4a8780e709c94e647e8057673f5ebffbc4fd88e78c47fb6812569c3f7c4f874c",
+      "reference_dimensions": [
+        447,
+        447
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Islands",
+      "description": "Mumbo: spiaggia e pontile dall'alto",
+      "placement_proposed": "Islands / editorial or destination gallery",
+      "status": "unmatched",
+      "source_page": null,
+      "candidate_image_url": null,
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8676",
+      "reference_filename": "IMG_8676.jpeg",
+      "reference_sha256": "34b2665294497403134629447079a63cc585ee78ba8fb4146ce41b5325b6734a",
+      "reference_dimensions": [
+        1872,
+        1053
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Islands",
+      "description": "Mumbo: panorama aereo della penisola rocciosa",
+      "placement_proposed": "Islands / editorial or destination gallery",
+      "status": "matched_rights_pending",
+      "source_page": "https://wallpapercat.com/lake-malawi-wallpapers",
+      "candidate_image_url": "https://wallpapercat.com/w/full/e/a/d/1502723-1920x1080-desktop-full-hd-lake-malawi-background.jpg",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8677",
+      "reference_filename": "IMG_8677.webp",
+      "reference_sha256": "2991dbacb0c913a79600539a7ed1e998d010bdd07f0e46decd15264ef47a8af4",
+      "reference_dimensions": [
+        320,
+        500
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Islands",
+      "description": "Mumbo: chalet tra rocce e acqua turchese",
+      "placement_proposed": "Islands / editorial or destination gallery",
+      "status": "unmatched",
+      "source_page": null,
+      "candidate_image_url": null,
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8680",
+      "reference_filename": "IMG_8680.jpeg",
+      "reference_sha256": "75236431db051bb92e468759b1c652790c75d963a82625fccacb5e3b362a388e",
+      "reference_dimensions": [
+        330,
+        450
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Islands",
+      "description": "Likoma: gazebo e pontili",
+      "placement_proposed": "Islands / editorial or destination gallery",
+      "status": "unmatched",
+      "source_page": null,
+      "candidate_image_url": null,
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8683",
+      "reference_filename": "IMG_8683.jpeg",
+      "reference_sha256": "be7fe732a237b6609ed17e50190998b8984ce02e4469f0120a3d32ea9f8b8daf",
+      "reference_dimensions": [
+        800,
+        534
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Islands",
+      "description": "Kaya Mawa: barca e snorkeling",
+      "placement_proposed": "Islands / editorial or destination gallery",
+      "status": "matched_rights_pending",
+      "source_page": "https://greensafaris.com/galleries/kayamawa-lodge/kaya-mawa-favourites",
+      "candidate_image_url": "https://greensafaris.com/img/cms/galleries/photos/5-kaya-green-safaris_max1500x1000.jpg",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8684",
+      "reference_filename": "IMG_8684.webp",
+      "reference_sha256": "1cd4cd80924443aba8e82be03a86d19325a28ab80560828cefc0cdb9a9418e31",
+      "reference_dimensions": [
+        2488,
+        3197
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Culture",
+      "description": "Tre danzatori mascherati, ritratto verticale",
+      "placement_proposed": "Culture / editorial or destination gallery",
+      "status": "published",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gule_Wamkulu_2.jpg",
+      "candidate_image_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Gule_Wamkulu_2.jpg",
+      "native_dimensions": [
+        3456,
+        5184
+      ],
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": true,
+      "location_verified": true,
+      "authenticity_verified": true,
+      "placement_confirmed": "home/v7/culture",
+      "rights": {
+        "status": "verified_in_prior_checkpoint",
+        "license": "CC BY-SA 4.0",
+        "author": "Twiggalite / Eamon Kaponda",
+        "evidence_url": "https://commons.wikimedia.org/wiki/File:Gule_Wamkulu_2.jpg",
+        "commercial_and_web_reuse_verified": true
+      },
+      "publication": {
+        "state": "deployed_remote_not_visually_verified",
+        "commit": "5c125d05f5171d37c48826fdc4af79fd998ba96f",
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8685",
+      "reference_filename": "IMG_8685.jpeg",
+      "reference_sha256": "5813d926c731903cdae15535dcce3d8a48dcc55c2368e673db4a9e69a498b67a",
+      "reference_dimensions": [
+        715,
+        429
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Culture",
+      "description": "Gule Wamkulu: danza davanti alla folla",
+      "placement_proposed": "Culture / editorial or destination gallery",
+      "status": "matched_rights_pending",
+      "source_page": "https://onedio.com/haber/afrika-kulturunun-icten-gelen-insani-duygulari-dans-ile-yansitis-sekli-gule-wamkulu-904050",
+      "candidate_image_url": "https://img-s3.onedio.com/id-5ea8485c5b81c776102fb768/rev-0/w-600/h-399/f-jpg/s-9c034e37131bb905e5409b6d604a78cd73ae3fa1.jpg",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8686",
+      "reference_filename": "IMG_8686.jpeg",
+      "reference_sha256": "03953cdc35ca0945ae597e87185ea7384d5b26840439218d03d73cd7032bd37e",
+      "reference_dimensions": [
+        399,
+        501
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Culture",
+      "description": "Danzatore con maschera rossa",
+      "placement_proposed": "Culture / editorial or destination gallery",
+      "status": "unmatched",
+      "source_page": null,
+      "candidate_image_url": null,
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8687",
+      "reference_filename": "IMG_8687.jpeg",
+      "reference_sha256": "0fff16ed531fad53b19a57bdebd6248935e76ed0fea990f9759e8401509f0f6f",
+      "reference_dimensions": [
+        1024,
+        768
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Islands",
+      "description": "Kaya Mawa: gazebo, ponti e isola",
+      "placement_proposed": "Islands / editorial or destination gallery",
+      "status": "matched_rights_pending",
+      "source_page": "https://www.likizotravelblog.com/blogs/malawi-travel-guide",
+      "candidate_image_url": "https://www.likizotravelblog.com/malawi/walking-bridge-lake-malawi.jpg",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8688",
+      "reference_filename": "IMG_8688.jpeg",
+      "reference_sha256": "5c7648b0ffcbbc4e112db44e3293554b8756ea9b701c64b20d463783fe311b58",
+      "reference_dimensions": [
+        277,
+        182
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Safari",
+      "description": "Ippopotamo davanti a jeep",
+      "placement_proposed": "Safari / editorial or destination gallery",
+      "status": "unmatched",
+      "source_page": null,
+      "candidate_image_url": null,
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8689",
+      "reference_filename": "IMG_8689.jpeg",
+      "reference_sha256": "65b08304cc0fea6417ffd96adaae7af744dc115562ea3af8a7f6b8d96bc5e947",
+      "reference_dimensions": [
+        550,
+        365
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Safari",
+      "description": "Mvuu: ippopotamo davanti a lodge",
+      "placement_proposed": "Safari / editorial or destination gallery",
+      "status": "matched_rights_pending",
+      "source_page": "https://www.wildlifeworldwide.com/accommodation/mvuu-wilderness-lodge-camp",
+      "candidate_image_url": "https://www.wildlifeworldwide.com/images/galleries/africa_malawi_liwonde_mvuu_gallery4.jpg",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8691",
+      "reference_filename": "IMG_8691.webp",
+      "reference_sha256": "7466843d0b3ad5f7bd03df539f75bbf5b687e3a43d0b9d9b50be089d49c8126e",
+      "reference_dimensions": [
+        390,
+        700
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "The Lake",
+      "description": "Canoa verde in acqua cristallina; Nkwichi, Mozambique",
+      "placement_proposed": "The Lake / editorial or destination gallery",
+      "status": "matched_rights_pending",
+      "source_page": "https://www.nkwichi.com/the-lodge/the-lodge-main",
+      "candidate_image_url": "https://www.nkwichi.com/images/2018/06/11/lodge-carousel-nkwichi-6.jpg",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8693",
+      "reference_filename": "IMG_8693.webp",
+      "reference_sha256": "e72b1d96cd4069a2c8c3a0f3d16bea83e235be30994e149574828cce3bf208dd",
+      "reference_dimensions": [
+        802,
+        871
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Islands",
+      "description": "Lodge sulla penisola tra due spiagge",
+      "placement_proposed": "Islands / editorial or destination gallery",
+      "status": "unmatched",
+      "source_page": null,
+      "candidate_image_url": null,
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8694",
+      "reference_filename": "IMG_8694.jpeg",
+      "reference_sha256": "e70b089ac7bc0dc2c9e364a0fc74c9ca8ea4da8d890e454b16921ede78e40adf",
+      "reference_dimensions": [
+        2187,
+        1458
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "The Lake",
+      "description": "Spiaggia, ombrelloni di paglia e barca",
+      "placement_proposed": "The Lake / editorial or destination gallery",
+      "status": "unmatched",
+      "source_page": null,
+      "candidate_image_url": null,
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8695",
+      "reference_filename": "IMG_8695.jpeg",
+      "reference_sha256": "87d18dcdc365f79ebe2db0b429827d4593abfd0d365a082c83ef44805b589e96",
+      "reference_dimensions": [
+        2362,
+        1572
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "The Lake",
+      "description": "Tramonto arancione, isola e barche",
+      "placement_proposed": "The Lake / editorial or destination gallery",
+      "status": "unmatched",
+      "source_page": null,
+      "candidate_image_url": null,
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8696",
+      "reference_filename": "IMG_8696.jpeg",
+      "reference_sha256": "dfc0a0aebf3cfe26521dbc586becc00a1d145a653f90c90a6a5b4fca13ceda9f",
+      "reference_dimensions": [
+        900,
+        600
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Underwater",
+      "description": "Banco di ciclidi colorati",
+      "placement_proposed": "Underwater / editorial or destination gallery",
+      "status": "matched_rights_pending",
+      "source_page": "https://www.afar.com/magazine/beyond-the-safari-in-africas-other-national-parks",
+      "candidate_image_url": "https://afar.brightspotcdn.com/dims4/default/db6234e/2147483647/strip/true/crop/1900x1267%2B0%2B0/resize/2880x1920%21/quality/90/?url=https%3A%2F%2Fk3-prod-afar-media.s3.us-west-2.amazonaws.com%2Fbrightspot%2F5e%2Fd2%2F37ba6ef118ac8cde7d46a90f6fda%2Foriginal-lake-malawi-shutterstock-625062764.jpg",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8697",
+      "reference_filename": "IMG_8697.jpeg",
+      "reference_sha256": "c37f62df6cb0672f0a4390b9faa23493836352c7c39112d3e71d590713a30505",
+      "reference_dimensions": [
+        1200,
+        1200
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Underwater",
+      "description": "Ciclidi gialli e blu sulla parete rocciosa",
+      "placement_proposed": "Underwater / editorial or destination gallery",
+      "status": "matched_rights_pending",
+      "source_page": "https://www.padi.com/es/centro-buceo/malaui/aqua-africa/",
+      "candidate_image_url": "https://d2p1cf6997m1ir.cloudfront.net/media/shop/7/0/3/703ba72987de7bf9af00d4617106c475.jpg",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8698",
+      "reference_filename": "IMG_8698.jpeg",
+      "reference_sha256": "e1cb9fc93faa57989ddc745097417e537c5c5568b685268697bb6bf5c98abcb1",
+      "reference_dimensions": [
+        640,
+        480
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Mountains",
+      "description": "Mulanje: luce dorata sulle montagne e piantagione",
+      "placement_proposed": "Mountains / editorial or destination gallery",
+      "status": "matched_rights_pending",
+      "source_page": "https://akwaba-afrika.de/reiseziele/malawi/mulanje-massiv/",
+      "candidate_image_url": "https://akwaba-afrika.de/site/assets/files/24766/bunter_berg_crafted_afrika.1180x0.jpeg",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8699",
+      "reference_filename": "IMG_8699.jpeg",
+      "reference_sha256": "d0d79d700c514f0dc4a67db5bdadf85fe6184b23dec3d597a8ba4287f7855fe4",
+      "reference_dimensions": [
+        1024,
+        1024
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Mountains",
+      "description": "Mulanje: tramonto e piantagioni, autenticità da verificare",
+      "placement_proposed": "Mountains / editorial or destination gallery",
+      "status": "matched_rights_pending",
+      "source_page": "https://africabrief.substack.com/p/how-mount-mulanjes-unesco-status",
+      "candidate_image_url": "https://substack-post-media.s3.amazonaws.com/public/images/e8c61a35-86b4-4230-8214-d8f746e923ed_1024x1024.png",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8700",
+      "reference_filename": "IMG_8700.jpeg",
+      "reference_sha256": "92eca674534142f48b51fb9f709605fa9260d616e25645a1540db713a7e0259f",
+      "reference_dimensions": [
+        452,
+        678
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Mountains",
+      "description": "Mulanje: campo di tè con lavoratore, verticale",
+      "placement_proposed": "Mountains / editorial or destination gallery",
+      "status": "unmatched",
+      "source_page": null,
+      "candidate_image_url": null,
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8701",
+      "reference_filename": "IMG_8701.jpeg",
+      "reference_sha256": "eacaadc13647680946991a146fff03435e7a5fe63d4e4dc0663d4b1d7d1a2b88",
+      "reference_dimensions": [
+        596,
+        335
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Mountains",
+      "description": "Mulanje: strada tra piantagioni e montagna",
+      "placement_proposed": "Mountains / editorial or destination gallery",
+      "status": "matched_rights_pending",
+      "source_page": "https://www.tourismepourtous.ch/voyager/afrique/malawi/c-88937",
+      "candidate_image_url": "https://assets.hotelplan.com/myassets/webimages/753/753909.jpg",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8702",
+      "reference_filename": "IMG_8702.jpeg",
+      "reference_sha256": "bbfbc4df31bd74263f991cc9f3694cc31250d55d27a53bbc8e066f622cbf9fd2",
+      "reference_dimensions": [
+        1000,
+        667
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Mountains",
+      "description": "Mulanje: sentiero, sole e piantagioni",
+      "placement_proposed": "Mountains / editorial or destination gallery",
+      "status": "matched_rights_pending",
+      "source_page": "https://www.timeout.pt/lisboa/pt/noticias/a-unesco-acaba-de-anunciar-26-novos-sitios-que-sao-patrimonio-mundial-071825",
+      "candidate_image_url": "https://media.timeout.com/images/106296449/1920/1080/image.jpg",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8703",
+      "reference_filename": "IMG_8703.jpeg",
+      "reference_sha256": "637e8e1411351562df0fe2b9dd89c1f9de0b756072ae02a7cf13fcf0f408d8bc",
+      "reference_dimensions": [
+        715,
+        429
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Mountains",
+      "description": "Altopiano roccioso sopra le nuvole",
+      "placement_proposed": "Mountains / editorial or destination gallery",
+      "status": "unmatched",
+      "source_page": null,
+      "candidate_image_url": null,
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8704",
+      "reference_filename": "IMG_8704.jpeg",
+      "reference_sha256": "0fa26096277ca9406796abc12996ce25018ef9fbe3ca3806a9f5773a06fe6abe",
+      "reference_dimensions": [
+        678,
+        452
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Mountains",
+      "description": "Vetta sopra le nuvole, firma visibile",
+      "placement_proposed": "Mountains / editorial or destination gallery",
+      "status": "unmatched",
+      "source_page": null,
+      "candidate_image_url": null,
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8705",
+      "reference_filename": "IMG_8705.jpeg",
+      "reference_sha256": "2e60488101176f5fa05fc992a9be01cf1c2620aa3b20b5613eeb78952e85c90e",
+      "reference_dimensions": [
+        550,
+        413
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Mountains",
+      "description": "Escursionista sulla vetta con lastra di ghiaccio",
+      "placement_proposed": "Mountains / editorial or destination gallery",
+      "status": "matched_rights_pending",
+      "source_page": "https://malawitravel.org/our-news/general/entry/mount-mulanje-grand-traverse.html",
+      "candidate_image_url": "https://static.wixstatic.com/media/93ea36_ad325b1098ec4e0abc64002102f7df23~mv2.jpg/v1/fill/w_740%2Ch_555%2Cal_c%2Cq_90/93ea36_ad325b1098ec4e0abc64002102f7df23~mv2.webp",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8706",
+      "reference_filename": "IMG_8706.jpeg",
+      "reference_sha256": "37a54d16b6f0f3ccbd40d5eb2ffff43076e41baaee3e71d2ff67eab86ff5a006",
+      "reference_dimensions": [
+        960,
+        960
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Safari",
+      "description": "Elefante e barca verde sulla riva",
+      "placement_proposed": "Safari / editorial or destination gallery",
+      "status": "matched_rights_pending",
+      "source_page": "https://ukuri.travel/places/liwonde-national-park",
+      "candidate_image_url": "https://ukuri.travel/assets/untitled-15-1676371121.jpg",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8707",
+      "reference_filename": "IMG_8707.jpeg",
+      "reference_sha256": "7d1895aa1e37c61d75b83cc87f400b873cc192b3cc5210edced7db7e2f6cc103",
+      "reference_dimensions": [
+        1024,
+        683
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Safari",
+      "description": "Elefanti in acqua, barca e palme",
+      "placement_proposed": "Safari / editorial or destination gallery",
+      "status": "matched_rights_pending",
+      "source_page": "https://davsafaris.com/safari-updates/languages/best-guide-to-liwonde-national-park-for-safari-malawi-afarica",
+      "candidate_image_url": "https://storage.googleapis.com/dev-safaris.appspot.com/1760166651738_Best-guide-to-Liwonde-national-park-for-safari-Malawi-Afarica.jpg",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8708",
+      "reference_filename": "IMG_8708.jpeg",
+      "reference_sha256": "34c3c56e6054be411fa1c831d9fcb3eb5c7ad59da8fe0bf735440fca974e2692",
+      "reference_dimensions": [
+        656,
+        467
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Safari",
+      "description": "Leone ed elefante vicino al fiume",
+      "placement_proposed": "Safari / editorial or destination gallery",
+      "status": "matched_rights_pending",
+      "source_page": "https://tomato-mayflower-bewj.squarespace.com/",
+      "candidate_image_url": "https://images.squarespace-cdn.com/content/v1/6978c656eb577c5b20df54a6/e93538be-faaa-4556-9ffe-2fbb5f5a4dfc/A%2Bmale%2Blion%2Bresting%2Bbehind%2Ban%2Belephant%2Bon%2Bthe%2Bbanks%2Bof%2Bthe%2BShire%2BRiver%2Bin%2BLiwonde%2BNational%2BPark%2C%2BMalawi",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8709",
+      "reference_filename": "IMG_8709.jpeg",
+      "reference_sha256": "2464e656758f1ff08783195a766efbd6a130bd697c2d27eb132231073327179e",
+      "reference_dimensions": [
+        1400,
+        600
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Safari",
+      "description": "Panorama con molte specie e montagne, autenticità da verificare",
+      "placement_proposed": "Safari / editorial or destination gallery",
+      "status": "matched_rights_pending",
+      "source_page": "https://thyolohouse.com/blog/liwonde-national-park-safari-tea-country-guide/",
+      "candidate_image_url": "https://thyolohouse.com/images/blog/liwonde-national-park-safari-tea-country-guide.jpg",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8710",
+      "reference_filename": "IMG_8710.webp",
+      "reference_sha256": "8186edeb1e17ddb8541c3425221a271403436de57cbce0ea020da740eb175bec",
+      "reference_dimensions": [
+        420,
+        380
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Safari",
+      "description": "Elefante in acqua accanto a barca",
+      "placement_proposed": "Safari / editorial or destination gallery",
+      "status": "matched_rights_pending",
+      "source_page": "https://www.go2africa.com/accommodation/kuthengo-camp",
+      "candidate_image_url": "https://www.go2africa.com/wp-content/uploads/2018/05/Kuthengo-2-1.jpg",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8711",
+      "reference_filename": "IMG_8711.jpeg",
+      "reference_sha256": "4b2698769f723a9d78b0f0d058993b5d89b1a7dd1adfc7e1762ddadcccac747a",
+      "reference_dimensions": [
+        2000,
+        1333
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Safari",
+      "description": "Tre licaoni sdraiati",
+      "placement_proposed": "Safari / editorial or destination gallery",
+      "status": "matched_rights_pending",
+      "source_page": "https://www.africanparks.org/the-parks/majete/news",
+      "candidate_image_url": "https://www.africanparks.org/sites/default/files/teaser_image/2023-04/majete-wild_dogs_pack-Dru_Cheryl_Jayaratne.jpg",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8712",
+      "reference_filename": "IMG_8712.jpeg",
+      "reference_sha256": "099b2bb08432a0d5783f08f4b898e271a99cb17f0539044d43b9886b279a6061",
+      "reference_dimensions": [
+        1599,
+        901
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Safari",
+      "description": "Isola verde nel fiume, montagne sullo sfondo",
+      "placement_proposed": "Safari / editorial or destination gallery",
+      "status": "unmatched",
+      "source_page": null,
+      "candidate_image_url": null,
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8713",
+      "reference_filename": "IMG_8713.jpeg",
+      "reference_sha256": "bf56f51012ed866870ebb61d1760f9668218a93f15abb29e51f6c51b6e0fcfbd",
+      "reference_dimensions": [
+        1000,
+        664
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Safari",
+      "description": "Due giraffe davanti al fiume",
+      "placement_proposed": "Safari / editorial or destination gallery",
+      "status": "matched_rights_pending",
+      "source_page": "https://www.africanparks.org/press-release/giraffe-majete",
+      "candidate_image_url": "https://www.africanparks.org/sites/default/files/teaser_image/2018-11/DSC_0135_small.jpg",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8714",
+      "reference_filename": "IMG_8714.jpeg",
+      "reference_sha256": "5c2afed6fcf3cff8cc0df71f7703d40c526ae070e122ae75ebb22c7c15594a1b",
+      "reference_dimensions": [
+        1200,
+        675
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Safari",
+      "description": "Elefanti nel fiume e montagne",
+      "placement_proposed": "Safari / editorial or destination gallery",
+      "status": "matched_rights_pending",
+      "source_page": "https://davsafaris.com/safari-updates/languages/best-reasons-why-majete-and-liwonde-are-must-visit-on-malawi-safaris",
+      "candidate_image_url": "https://storage.googleapis.com/dev-safaris.appspot.com/1763960574797_Best-reasons-why-Majete-and-Liwonde-are-must-visit-on-Malawi-safaris.jpg",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8715",
+      "reference_filename": "IMG_8715.jpeg",
+      "reference_sha256": "a60590c5fe058bd88311c1f86887d2591fb397465b92abff558378a6e3587268",
+      "reference_dimensions": [
+        1400,
+        600
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Mountains",
+      "description": "Panorama montuoso con sentiero e tè, autenticità da verificare",
+      "placement_proposed": "Mountains / editorial or destination gallery",
+      "status": "matched_rights_pending",
+      "source_page": "https://thyolohouse.com/blog/tea-estates-malawi-visitor-guide/",
+      "candidate_image_url": "https://thyolohouse.com/images/blog/tea-estates-malawi-visitor-guide.jpg",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8716",
+      "reference_filename": "IMG_8716.jpeg",
+      "reference_sha256": "18a18fb9b1fdb96517b79cdeb1d8cbb6881e11a6ab8b3a7e921683adcc8c70c8",
+      "reference_dimensions": [
+        1400,
+        600
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Tea Country",
+      "description": "Casa tra piantagioni, autenticità da verificare",
+      "placement_proposed": "Tea Country / editorial or destination gallery",
+      "status": "matched_rights_pending",
+      "source_page": "https://thyolohouse.com/blog/birdwatching-thyolo-malawi-forests-tea-estates-guide/",
+      "candidate_image_url": "https://thyolohouse.com/images/blog/birdwatching-thyolo-malawi-forests-tea-estates-guide.jpg",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8717",
+      "reference_filename": "IMG_8717.jpeg",
+      "reference_sha256": "9b1ec39f01e71c2f9c50ecb23914e4003a7bc8754ae3818a9ca91aab0baa9cf0",
+      "reference_dimensions": [
+        1536,
+        683
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Tea Country",
+      "description": "Raccolta del tè con ceste",
+      "placement_proposed": "Tea Country / editorial or destination gallery",
+      "status": "unmatched",
+      "source_page": null,
+      "candidate_image_url": null,
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8718",
+      "reference_filename": "IMG_8718.jpeg",
+      "reference_sha256": "90922ad2e43508c02c733532d2d110d901dc1fe9213fa1aacd56a224a9e9be4c",
+      "reference_dimensions": [
+        640,
+        480
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Tea Country",
+      "description": "Satemwa: piantagioni al tramonto",
+      "placement_proposed": "Tea Country / editorial or destination gallery",
+      "status": "matched_rights_pending",
+      "source_page": "https://craftedafrica.com/malawi/key-destinations/satemwa-tea-estate/",
+      "candidate_image_url": "https://craftedafrica.com/wp-content/uploads/2024/05/IMG_1929.jpeg",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8719",
+      "reference_filename": "IMG_8719.jpeg",
+      "reference_sha256": "37f6edfa7fb2c89ca4464211cfbe155d31eefad8a0b2910f4263042fffa962df",
+      "reference_dimensions": [
+        783,
+        391
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Tea Country",
+      "description": "Piantagione con albero in primo piano",
+      "placement_proposed": "Tea Country / editorial or destination gallery",
+      "status": "unmatched",
+      "source_page": null,
+      "candidate_image_url": null,
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8720",
+      "reference_filename": "IMG_8720.jpeg",
+      "reference_sha256": "b1f61a514293be40f1768a6a22926a5c8a08cfc61228610cf7ba1060049e1653",
+      "reference_dimensions": [
+        1024,
+        540
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Tea Country",
+      "description": "Thyolo: colline verdi e due alberi",
+      "placement_proposed": "Tea Country / editorial or destination gallery",
+      "status": "matched_rights_pending",
+      "source_page": "https://www.robinpopesafaris.net/regions/thyolo-district/",
+      "candidate_image_url": "https://www.robinpopesafaris.net/wp-content/uploads/thyolo-district-robin-pope-safaris.jpg",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    },
+    {
+      "asset_id": "MG-8721",
+      "reference_filename": "IMG_8721.jpeg",
+      "reference_sha256": "16998e2bccd0fea78c04b8d37c336bf6222f074b1b4d525041ccb1c6dd1c3653",
+      "reference_dimensions": [
+        739,
+        415
+      ],
+      "reference_is_not_verified_original": true,
+      "category": "Tea Country",
+      "description": "Piantagioni all'alba e foschia",
+      "placement_proposed": "Tea Country / editorial or destination gallery",
+      "status": "matched_rights_pending",
+      "source_page": "https://www.satemwalodges.com/chawani-bungalow",
+      "candidate_image_url": "https://static.wixstatic.com/media/ff5213_c84b3a7355db4f3b8461cbcbd7c2e9f9~mv2_d_5318_3550_s_4_2.jpg/v1/fill/w_980%2Ch_654%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/ff5213_c84b3a7355db4f3b8461cbcbd7c2e9f9~mv2_d_5318_3550_s_4_2.jpg",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": null,
+      "rights": {
+        "status": "pending",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false
+      },
+      "publication": {
+        "state": "blocked",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": []
+    }
+  ]
+}
