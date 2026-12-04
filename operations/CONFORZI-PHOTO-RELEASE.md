@@ -1,0 +1,3 @@
+# Conforzi photo library — 4 December 2026
+
+Canonical project africa-guide (FEDERATED). Owner-approved publication in project chat; decision receipt mconforzi/HQ:registry/project-events/ai-hq/africa-guide-conforzi-photo-owner-decision-20261204.json. Private backup retained; 56 unique WebP assets and 62 collection references; archive CRC validated in preparation. Public galleries for Beach House, Lake House and Mangochi; source attribution to property archive, individual photographer identity unverified. Existing Malawi LIVE assets retained. Parent revision d260c11e28a07860ac0151ee279456c4c611dd98. No new services or paid workflows. Source syntax checked. Production deployment, public HTTP and visual QA require separate readback; AI.HQ mirror sync not claimed.

@@ -1,0 +1,1313 @@
+{
+  "collections": {
+    "beach": [
+      {
+        "key": "conforzi-c9d0241998899699",
+        "filename": "beach-house-lakefront",
+        "url": "assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp"
+      },
+      {
+        "key": "conforzi-effd3e1c16317d0a",
+        "filename": "beach-house-coast-aerial",
+        "url": "assets/images/conforzi/beach-house/conforzi-effd3e1c16317d0a.webp"
+      },
+      {
+        "key": "conforzi-f525197266bf2cde",
+        "filename": "beach-house-pool-overview",
+        "url": "assets/images/conforzi/beach-house/conforzi-f525197266bf2cde.webp"
+      },
+      {
+        "key": "conforzi-1483d721f3decd02",
+        "filename": "beach-house-pool-terrace",
+        "url": "assets/images/conforzi/beach-house/conforzi-1483d721f3decd02.webp"
+      },
+      {
+        "key": "conforzi-047b09ce680946a8",
+        "filename": "beach-house-exterior",
+        "url": "assets/images/conforzi/beach-house/conforzi-047b09ce680946a8.webp"
+      },
+      {
+        "key": "conforzi-fc29db7af080a4b2",
+        "filename": "beach-house-dining",
+        "url": "assets/images/conforzi/beach-house/conforzi-fc29db7af080a4b2.webp"
+      },
+      {
+        "key": "conforzi-4791e3280223b54f",
+        "filename": "beach-house-estate-aerial",
+        "url": "assets/images/conforzi/beach-house/conforzi-4791e3280223b54f.webp"
+      },
+      {
+        "key": "conforzi-c37f65a5db81a466",
+        "filename": "beach-house-kitchen-front",
+        "url": "assets/images/conforzi/beach-house/conforzi-c37f65a5db81a466.webp"
+      },
+      {
+        "key": "conforzi-93a9bf0d3d71ae56",
+        "filename": "beach-house-kitchen-lake-view",
+        "url": "assets/images/conforzi/beach-house/conforzi-93a9bf0d3d71ae56.webp"
+      },
+      {
+        "key": "conforzi-faaf53cc359f8cea",
+        "filename": "beach-house-lakefront-terrace",
+        "url": "assets/images/conforzi/beach-house/conforzi-faaf53cc359f8cea.webp"
+      },
+      {
+        "key": "conforzi-1041a9bc1e6d5d1b",
+        "filename": "beach-house-lake-panorama",
+        "url": "assets/images/conforzi/beach-house/conforzi-1041a9bc1e6d5d1b.webp"
+      },
+      {
+        "key": "conforzi-090409a4d96e4309",
+        "filename": "beach-house-beach-panorama",
+        "url": "assets/images/conforzi/beach-house/conforzi-090409a4d96e4309.webp"
+      },
+      {
+        "key": "conforzi-f51ac0ff3daaeee1",
+        "filename": "beach-house-lake-water-aerial",
+        "url": "assets/images/conforzi/beach-house/conforzi-f51ac0ff3daaeee1.webp"
+      },
+      {
+        "key": "conforzi-dc32242b49f4d6fa",
+        "filename": "beach-house-kitchen-detail",
+        "url": "assets/images/conforzi/beach-house/conforzi-dc32242b49f4d6fa.webp"
+      },
+      {
+        "key": "conforzi-cc342f58d575bc58",
+        "filename": "beach-house-dining-lake-view",
+        "url": "assets/images/conforzi/beach-house/conforzi-cc342f58d575bc58.webp"
+      },
+      {
+        "key": "conforzi-9218dcfeb6cfb946",
+        "filename": "beach-house-living-room",
+        "url": "assets/images/conforzi/beach-house/conforzi-9218dcfeb6cfb946.webp"
+      },
+      {
+        "key": "conforzi-5858d49970e91f10",
+        "filename": "beach-house-pool-closeup",
+        "url": "assets/images/conforzi/beach-house/conforzi-5858d49970e91f10.webp"
+      },
+      {
+        "key": "conforzi-d60d04591c75790f",
+        "filename": "beach-house-pool-beach-view",
+        "url": "assets/images/conforzi/beach-house/conforzi-d60d04591c75790f.webp"
+      },
+      {
+        "key": "conforzi-d72706a1b23ecff2",
+        "filename": "beach-house-living-room-lake-view",
+        "url": "assets/images/conforzi/beach-house/conforzi-d72706a1b23ecff2.webp"
+      },
+      {
+        "key": "conforzi-dc633e71ca4c0e5c",
+        "filename": "beach-house-bedroom",
+        "url": "assets/images/conforzi/beach-house/conforzi-dc633e71ca4c0e5c.webp"
+      },
+      {
+        "key": "conforzi-bea0be62118e6ed7",
+        "filename": "beach-house-interior-arches",
+        "url": "assets/images/conforzi/beach-house/conforzi-bea0be62118e6ed7.webp"
+      },
+      {
+        "key": "conforzi-0e432644d7f28270",
+        "filename": "beach-house-lakefront-portrait",
+        "url": "assets/images/conforzi/beach-house/conforzi-0e432644d7f28270.webp"
+      },
+      {
+        "key": "conforzi-30babb5b7f2099cc",
+        "filename": "beach-house-garden-tree",
+        "url": "assets/images/conforzi/beach-house/conforzi-30babb5b7f2099cc.webp"
+      },
+      {
+        "key": "conforzi-2560c8b0efabd0ff",
+        "filename": "beach-house-pool-golden-hour",
+        "url": "assets/images/conforzi/beach-house/conforzi-2560c8b0efabd0ff.webp"
+      },
+      {
+        "key": "conforzi-45e6579c94a57c7d",
+        "filename": "beach-house-pool-garden-wide",
+        "url": "assets/images/conforzi/beach-house/conforzi-45e6579c94a57c7d.webp"
+      },
+      {
+        "key": "conforzi-fedece28cf784109",
+        "filename": "beach-house-pool-facade-wide",
+        "url": "assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp"
+      }
+    ],
+    "lake": [
+      {
+        "key": "conforzi-0e5320da4d4a724f",
+        "filename": "conforzi-lake-house-01-living-room",
+        "url": "assets/images/conforzi/lake-house/conforzi-0e5320da4d4a724f.webp"
+      },
+      {
+        "key": "conforzi-b879cf2adda637b9",
+        "filename": "conforzi-lake-house-02-dining-room",
+        "url": "assets/images/conforzi/lake-house/conforzi-b879cf2adda637b9.webp"
+      },
+      {
+        "key": "conforzi-84b044511cd4bd3d",
+        "filename": "conforzi-lake-house-03-pool-veranda",
+        "url": "assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp"
+      },
+      {
+        "key": "conforzi-af9fd29c7dfa33cc",
+        "filename": "conforzi-lake-house-04-pool-arches",
+        "url": "assets/images/conforzi/lake-house/conforzi-af9fd29c7dfa33cc.webp"
+      },
+      {
+        "key": "conforzi-ad5fc09ff3eee6d9",
+        "filename": "conforzi-lake-house-05-pool-lake-portrait",
+        "url": "assets/images/conforzi/lake-house/conforzi-ad5fc09ff3eee6d9.webp"
+      },
+      {
+        "key": "conforzi-d6db109766358261",
+        "filename": "conforzi-lake-house-06-pool-lake-panorama",
+        "url": "assets/images/conforzi/lake-house/conforzi-d6db109766358261.webp"
+      },
+      {
+        "key": "conforzi-21a6db9805105522",
+        "filename": "conforzi-lake-house-07-garden-veranda-portrait",
+        "url": "assets/images/conforzi/lake-house/conforzi-21a6db9805105522.webp"
+      },
+      {
+        "key": "conforzi-d117e84814e0a2d6",
+        "filename": "conforzi-lake-house-08-sunken-lounge-baobabs",
+        "url": "assets/images/conforzi/lake-house/conforzi-d117e84814e0a2d6.webp"
+      },
+      {
+        "key": "conforzi-de2bd5e7dd7ed267",
+        "filename": "conforzi-lake-house-09-garden-trees-portrait",
+        "url": "assets/images/conforzi/lake-house/conforzi-de2bd5e7dd7ed267.webp"
+      },
+      {
+        "key": "conforzi-7e8af970a98057df",
+        "filename": "conforzi-lake-house-10-pool-lake-detail",
+        "url": "assets/images/conforzi/lake-house/conforzi-7e8af970a98057df.webp"
+      },
+      {
+        "key": "conforzi-4c71ed98b44c8644",
+        "filename": "conforzi-lake-house-11-estate-aerial-portrait",
+        "url": "assets/images/conforzi/lake-house/conforzi-4c71ed98b44c8644.webp"
+      },
+      {
+        "key": "conforzi-61557ee5720c7ae1",
+        "filename": "conforzi-lake-house-12-timber-pergola",
+        "url": "assets/images/conforzi/lake-house/conforzi-61557ee5720c7ae1.webp"
+      },
+      {
+        "key": "conforzi-9fd6c93acb51869b",
+        "filename": "conforzi-lake-house-13-pool-bougainvillea-portrait",
+        "url": "assets/images/conforzi/lake-house/conforzi-9fd6c93acb51869b.webp"
+      },
+      {
+        "key": "conforzi-53d97c33794436c8",
+        "filename": "conforzi-lake-house-14-garden-tree-framing",
+        "url": "assets/images/conforzi/lake-house/conforzi-53d97c33794436c8.webp"
+      },
+      {
+        "key": "conforzi-a8ec9138a45a3c19",
+        "filename": "conforzi-lake-house-15-sunken-lounge-baobabs-variant",
+        "url": "assets/images/conforzi/lake-house/conforzi-a8ec9138a45a3c19.webp"
+      },
+      {
+        "key": "conforzi-e10424ebeea0c419",
+        "filename": "conforzi-lake-house-16-pool-beach-panorama",
+        "url": "assets/images/conforzi/lake-house/conforzi-e10424ebeea0c419.webp"
+      }
+    ],
+    "panoramic": [
+      {
+        "key": "conforzi-4c71ed98b44c8644",
+        "filename": "01-estate-aerial-portrait",
+        "url": "assets/images/conforzi/lake-house/conforzi-4c71ed98b44c8644.webp"
+      },
+      {
+        "key": "conforzi-5c3ee6c3d8212a20",
+        "filename": "02-sandy-beach",
+        "url": "assets/images/conforzi/panoramic/conforzi-5c3ee6c3d8212a20.webp"
+      },
+      {
+        "key": "conforzi-34589e609be457fd",
+        "filename": "03-beach-framed-by-trees",
+        "url": "assets/images/conforzi/panoramic/conforzi-34589e609be457fd.webp"
+      },
+      {
+        "key": "conforzi-17bdd2dd7ee1ee16",
+        "filename": "04-golden-hour-pool",
+        "url": "assets/images/conforzi/panoramic/conforzi-17bdd2dd7ee1ee16.webp"
+      },
+      {
+        "key": "conforzi-17bdd2dd7ee1ee16",
+        "filename": "05-golden-hour-pool-variant",
+        "url": "assets/images/conforzi/panoramic/conforzi-17bdd2dd7ee1ee16.webp"
+      },
+      {
+        "key": "conforzi-d2756746d05d2543",
+        "filename": "06-beach-house-lake-view",
+        "url": "assets/images/conforzi/panoramic/conforzi-d2756746d05d2543.webp"
+      },
+      {
+        "key": "conforzi-a02a1f013e144398",
+        "filename": "07-island-panorama",
+        "url": "assets/images/conforzi/panoramic/conforzi-a02a1f013e144398.webp"
+      },
+      {
+        "key": "conforzi-db00c94e6f4b9310",
+        "filename": "08-coastline-panorama",
+        "url": "assets/images/conforzi/panoramic/conforzi-db00c94e6f4b9310.webp"
+      },
+      {
+        "key": "conforzi-40254bc0c0327d23",
+        "filename": "09-clear-water-shoreline",
+        "url": "assets/images/conforzi/panoramic/conforzi-40254bc0c0327d23.webp"
+      },
+      {
+        "key": "conforzi-82182533ba708fc5",
+        "filename": "10-rocky-bay",
+        "url": "assets/images/conforzi/panoramic/conforzi-82182533ba708fc5.webp"
+      },
+      {
+        "key": "conforzi-effd3e1c16317d0a",
+        "filename": "11-coastline-blue-lake",
+        "url": "assets/images/conforzi/beach-house/conforzi-effd3e1c16317d0a.webp"
+      },
+      {
+        "key": "conforzi-1041a9bc1e6d5d1b",
+        "filename": "12-cloudy-island-horizon",
+        "url": "assets/images/conforzi/beach-house/conforzi-1041a9bc1e6d5d1b.webp"
+      },
+      {
+        "key": "conforzi-090409a4d96e4309",
+        "filename": "13-tree-framed-beach-view",
+        "url": "assets/images/conforzi/beach-house/conforzi-090409a4d96e4309.webp"
+      },
+      {
+        "key": "conforzi-f51ac0ff3daaeee1",
+        "filename": "14-lake-water-gradients",
+        "url": "assets/images/conforzi/beach-house/conforzi-f51ac0ff3daaeee1.webp"
+      },
+      {
+        "key": "conforzi-cfa52acb5a50ff6e",
+        "filename": "15-bougainvillea-beach",
+        "url": "assets/images/conforzi/panoramic/conforzi-cfa52acb5a50ff6e.webp"
+      },
+      {
+        "key": "conforzi-900628c2972313f9",
+        "filename": "16-palm-lined-coast",
+        "url": "assets/images/conforzi/panoramic/conforzi-900628c2972313f9.webp"
+      },
+      {
+        "key": "conforzi-035704fc33e647fd",
+        "filename": "17-deep-blue-island",
+        "url": "assets/images/conforzi/panoramic/conforzi-035704fc33e647fd.webp"
+      },
+      {
+        "key": "conforzi-8d66caf5112c44a7",
+        "filename": "18-lake-waves-horizon",
+        "url": "assets/images/conforzi/panoramic/conforzi-8d66caf5112c44a7.webp"
+      },
+      {
+        "key": "conforzi-6c9cc8bf03d4098a",
+        "filename": "19-garden-beach-aerial",
+        "url": "assets/images/conforzi/panoramic/conforzi-6c9cc8bf03d4098a.webp"
+      },
+      {
+        "key": "conforzi-7d3330ccd625a89f",
+        "filename": "20-turquoise-bay-aerial",
+        "url": "assets/images/conforzi/panoramic/conforzi-7d3330ccd625a89f.webp"
+      }
+    ]
+  },
+  "assets": {
+    "conforzi-c9d0241998899699": {
+      "url": "assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
+      "title": "Lakefront",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "c9d0241998899699d7894788ec15e33d9ce270595c485241b890738fbc11fa0d",
+      "sha256_webp": "cdd39bb2e4125115b90a4904ad542bc1d4371167c12b21072f3c4f60f87eed3c"
+    },
+    "conforzi-effd3e1c16317d0a": {
+      "url": "assets/images/conforzi/beach-house/conforzi-effd3e1c16317d0a.webp",
+      "title": "Coast aerial",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/beach-house/conforzi-effd3e1c16317d0a.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "effd3e1c16317d0a2062702593b963f438ca1e2acc0e35a322d0650c64947f91",
+      "sha256_webp": "d82bf7bfa39a8ebc14e369a29b70c76761581975795b55e259eda622523a40a4"
+    },
+    "conforzi-f525197266bf2cde": {
+      "url": "assets/images/conforzi/beach-house/conforzi-f525197266bf2cde.webp",
+      "title": "Pool overview",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/beach-house/conforzi-f525197266bf2cde.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "f525197266bf2cdeb101f0f8310d2a37162f26ef3999278aae3d2f528c95314a",
+      "sha256_webp": "5cd13d6eba8ba5a813ecf5d34209b20ed37b7554ab46aed2a00bc9d5d6e65efc"
+    },
+    "conforzi-1483d721f3decd02": {
+      "url": "assets/images/conforzi/beach-house/conforzi-1483d721f3decd02.webp",
+      "title": "Pool terrace",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/beach-house/conforzi-1483d721f3decd02.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "1483d721f3decd02ce0b4ae10b216ab316f8dc2afc344e33144488622bdd81fe",
+      "sha256_webp": "02fdb11a8f4df9f22b3f89bab6e5577cdb8f4aceb3c969fa009b9abf48f94044"
+    },
+    "conforzi-047b09ce680946a8": {
+      "url": "assets/images/conforzi/beach-house/conforzi-047b09ce680946a8.webp",
+      "title": "Exterior",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/beach-house/conforzi-047b09ce680946a8.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "047b09ce680946a856dd047d72a71276330e356a58848facbf08ee911af43c09",
+      "sha256_webp": "6c2841ae6b4d678db41b3d2130c4279619132d22bec652b6a28da1709838bbcc"
+    },
+    "conforzi-fc29db7af080a4b2": {
+      "url": "assets/images/conforzi/beach-house/conforzi-fc29db7af080a4b2.webp",
+      "title": "Dining",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/beach-house/conforzi-fc29db7af080a4b2.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1600,
+      "height": 685,
+      "sha256_original": "fc29db7af080a4b21f12b48df5e89f76f99c789443c88f3734a296a4f68ff083",
+      "sha256_webp": "f2b06aa3b67757751211a26486c5fa6bd9a060b1b491703822e103ccab2f286e"
+    },
+    "conforzi-4791e3280223b54f": {
+      "url": "assets/images/conforzi/beach-house/conforzi-4791e3280223b54f.webp",
+      "title": "Estate aerial",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/beach-house/conforzi-4791e3280223b54f.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "4791e3280223b54fdfd0e5e14b02f0a81bef8a43556f6fc4c9772f553bf82002",
+      "sha256_webp": "fe69041308de535fd41ac41ec1fdbf67d861f60dcedb2462b6ea4bcc2f9280c9"
+    },
+    "conforzi-c37f65a5db81a466": {
+      "url": "assets/images/conforzi/beach-house/conforzi-c37f65a5db81a466.webp",
+      "title": "Kitchen front",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/beach-house/conforzi-c37f65a5db81a466.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1063,
+      "height": 1536,
+      "sha256_original": "c37f65a5db81a466ba5ff2c11c811849f535c48618e7e68b55d2b99e28eea451",
+      "sha256_webp": "faecd135ad792aaf0cb6b7128c70b597d19ff4304ac39c81dbd5880e9545c232"
+    },
+    "conforzi-93a9bf0d3d71ae56": {
+      "url": "assets/images/conforzi/beach-house/conforzi-93a9bf0d3d71ae56.webp",
+      "title": "Kitchen lake view",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/beach-house/conforzi-93a9bf0d3d71ae56.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1094,
+      "height": 1536,
+      "sha256_original": "93a9bf0d3d71ae56a2b673e788f415c9c0bec1693592c7ca68a845087c2c6592",
+      "sha256_webp": "1f11561bd56cc09822bf98d588df971375c2136b8154f883e96afebf4093706e"
+    },
+    "conforzi-faaf53cc359f8cea": {
+      "url": "assets/images/conforzi/beach-house/conforzi-faaf53cc359f8cea.webp",
+      "title": "Lakefront terrace",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/beach-house/conforzi-faaf53cc359f8cea.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "faaf53cc359f8cea985a78277ed2803d5b1e56c9220d76bdc3bd957699ef9cdf",
+      "sha256_webp": "72651604c4f7d3836c902607c6e9bceacc25854e4e2e807ea5a243b687cc5934"
+    },
+    "conforzi-1041a9bc1e6d5d1b": {
+      "url": "assets/images/conforzi/beach-house/conforzi-1041a9bc1e6d5d1b.webp",
+      "title": "Lake panorama",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/beach-house/conforzi-1041a9bc1e6d5d1b.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "1041a9bc1e6d5d1bf49e329df69e5a49dff6907494a123c767789c57b8716e74",
+      "sha256_webp": "e489e29b0f038e7731ba548ba108c99ae6fd1c3717108d9220bd546e82fcb77d"
+    },
+    "conforzi-090409a4d96e4309": {
+      "url": "assets/images/conforzi/beach-house/conforzi-090409a4d96e4309.webp",
+      "title": "Beach panorama",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/beach-house/conforzi-090409a4d96e4309.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "090409a4d96e4309f2c6dd12100e08f7307deeb6055d6e017225e49f0c9cceeb",
+      "sha256_webp": "dccf6c8a1d7bb57fbef4dfdad1cda35009912f86f405668e1d349d88328b2703"
+    },
+    "conforzi-f51ac0ff3daaeee1": {
+      "url": "assets/images/conforzi/beach-house/conforzi-f51ac0ff3daaeee1.webp",
+      "title": "Lake water aerial",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/beach-house/conforzi-f51ac0ff3daaeee1.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "f51ac0ff3daaeee1e8329d0ab4fbcb823668cc7e3083841a60eccc02f84fcdf4",
+      "sha256_webp": "d6b7075c194fea56fbc1928a0fa4b1fe41f98792f54c1e3706ba30ec427edfd7"
+    },
+    "conforzi-dc32242b49f4d6fa": {
+      "url": "assets/images/conforzi/beach-house/conforzi-dc32242b49f4d6fa.webp",
+      "title": "Kitchen detail",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/beach-house/conforzi-dc32242b49f4d6fa.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1238,
+      "height": 1536,
+      "sha256_original": "dc32242b49f4d6faa3b124069771a1733c64166e419a2ed987a2b73c470ade77",
+      "sha256_webp": "fe827e066fe24a92c8953db95dab4aba0558a992e8b96170d49cf0801363acea"
+    },
+    "conforzi-cc342f58d575bc58": {
+      "url": "assets/images/conforzi/beach-house/conforzi-cc342f58d575bc58.webp",
+      "title": "Dining lake view",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/beach-house/conforzi-cc342f58d575bc58.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "cc342f58d575bc58eab35ed72d6ec09b2bf330845995e594dded3893bd5f99fd",
+      "sha256_webp": "80c651c742bb23cfbdb890134c2a52d80ad9a77c0246671371b3c4db27e59a32"
+    },
+    "conforzi-9218dcfeb6cfb946": {
+      "url": "assets/images/conforzi/beach-house/conforzi-9218dcfeb6cfb946.webp",
+      "title": "Living room",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/beach-house/conforzi-9218dcfeb6cfb946.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "9218dcfeb6cfb946844331f7d07379eebe8327297769ee192cccd9b69f00929e",
+      "sha256_webp": "ccc59f389631bd949d5c1643cfb799f4e034b1621781a9e05a12dfdb086a773b"
+    },
+    "conforzi-5858d49970e91f10": {
+      "url": "assets/images/conforzi/beach-house/conforzi-5858d49970e91f10.webp",
+      "title": "Pool closeup",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/beach-house/conforzi-5858d49970e91f10.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "5858d49970e91f101161ecfd59654288fa1de4c42ea589fea926d73f2df133bc",
+      "sha256_webp": "3eb1ea9454ee86d7aff16588a066a5f5328e7f7e78801b9429410f04b037ff8a"
+    },
+    "conforzi-d60d04591c75790f": {
+      "url": "assets/images/conforzi/beach-house/conforzi-d60d04591c75790f.webp",
+      "title": "Pool beach view",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/beach-house/conforzi-d60d04591c75790f.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "d60d04591c75790f5b00552e536100cb634468d92c2e472be15654788452a420",
+      "sha256_webp": "d4ddf28fcc41fbe4c7faa9235638ab0113b7836d110aae297689c267c993ed81"
+    },
+    "conforzi-d72706a1b23ecff2": {
+      "url": "assets/images/conforzi/beach-house/conforzi-d72706a1b23ecff2.webp",
+      "title": "Living room lake view",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/beach-house/conforzi-d72706a1b23ecff2.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "d72706a1b23ecff2237126b0669f39f34856942a523c5a489cb5fa49cdd6b7b5",
+      "sha256_webp": "7cb08b8d58c98714471ba4231c9127ffa7d6fec229d6ad6356ead48dc1d4032d"
+    },
+    "conforzi-dc633e71ca4c0e5c": {
+      "url": "assets/images/conforzi/beach-house/conforzi-dc633e71ca4c0e5c.webp",
+      "title": "Bedroom",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/beach-house/conforzi-dc633e71ca4c0e5c.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "dc633e71ca4c0e5c19fe5cafebfef07bda7b98eade0f7e9932a2cd3dd1429655",
+      "sha256_webp": "152e8f3ee728104357f089e2979bef1f9a8dc3d873adc3fc59624799e858926a"
+    },
+    "conforzi-bea0be62118e6ed7": {
+      "url": "assets/images/conforzi/beach-house/conforzi-bea0be62118e6ed7.webp",
+      "title": "Interior arches",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/beach-house/conforzi-bea0be62118e6ed7.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "bea0be62118e6ed78c52c2dc26c5a5a208a0d3677430e7e8e165a89a566045c2",
+      "sha256_webp": "fed06c27ca671d201d9d88013446b79a6e9d7e045d52d8de1479e1b5dd56329b"
+    },
+    "conforzi-0e432644d7f28270": {
+      "url": "assets/images/conforzi/beach-house/conforzi-0e432644d7f28270.webp",
+      "title": "Lakefront portrait",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/beach-house/conforzi-0e432644d7f28270.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 864,
+      "height": 1536,
+      "sha256_original": "0e432644d7f28270b30d36586938a1312b86acc6e60b48ef786060b8a7d70450",
+      "sha256_webp": "73cd0f0a7ba3856ceb511467def4a8015e0a91b91bf340707fb47ed7bc917edd"
+    },
+    "conforzi-30babb5b7f2099cc": {
+      "url": "assets/images/conforzi/beach-house/conforzi-30babb5b7f2099cc.webp",
+      "title": "Garden tree",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/beach-house/conforzi-30babb5b7f2099cc.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "30babb5b7f2099cc26254d294dbe4a3dbd1981e674ef345b2efccd18c574ff21",
+      "sha256_webp": "38375a6ecfb42974019121c964921b04ad11178f365b160e400af98bf5333354"
+    },
+    "conforzi-2560c8b0efabd0ff": {
+      "url": "assets/images/conforzi/beach-house/conforzi-2560c8b0efabd0ff.webp",
+      "title": "Pool golden hour",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/beach-house/conforzi-2560c8b0efabd0ff.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "2560c8b0efabd0ff1330a542c971a0e42ee09095c1056ea158f007f86457db12",
+      "sha256_webp": "52d6d4984fc29c908a024aad7ffe8a2e918ccf8fbaf869301d913af86deb623c"
+    },
+    "conforzi-45e6579c94a57c7d": {
+      "url": "assets/images/conforzi/beach-house/conforzi-45e6579c94a57c7d.webp",
+      "title": "Pool garden wide",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/beach-house/conforzi-45e6579c94a57c7d.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "45e6579c94a57c7de3986e066cd2a46cb7ea1ceed815e56caacc6978662c7fed",
+      "sha256_webp": "a899e9537d3c42079936138a2a807aebe48db3b99f74a4581db403c161bbb0a6"
+    },
+    "conforzi-fedece28cf784109": {
+      "url": "assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
+      "title": "Pool facade wide",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 827,
+      "sha256_original": "fedece28cf784109d642adc0cd5b5feca20e75be5f50c681124dd9a13e95c2c1",
+      "sha256_webp": "0aae66bb441c7f1591dc292208df141c3a4d1108ee57762b0dc088974454c102"
+    },
+    "conforzi-0e5320da4d4a724f": {
+      "url": "assets/images/conforzi/lake-house/conforzi-0e5320da4d4a724f.webp",
+      "title": "Living room",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/lake-house/conforzi-0e5320da4d4a724f.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "0e5320da4d4a724f2572e391af942ecf162b08e26100df957d6ad4ba0a9fef04",
+      "sha256_webp": "0d0afbe54d974c24c3f8b7c5684a50f6a016dd897e2a46610cf393944c7cf3f1"
+    },
+    "conforzi-b879cf2adda637b9": {
+      "url": "assets/images/conforzi/lake-house/conforzi-b879cf2adda637b9.webp",
+      "title": "Dining room",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/lake-house/conforzi-b879cf2adda637b9.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "b879cf2adda637b9cc7f8b2887339833042a22875474132e81dc93e24d004cd6",
+      "sha256_webp": "517bba0ce3877bfd17f6b2a94d0bccb442d30add3468469ef04d3e1209e55d55"
+    },
+    "conforzi-84b044511cd4bd3d": {
+      "url": "assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
+      "title": "Pool veranda",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1132,
+      "height": 685,
+      "sha256_original": "84b044511cd4bd3d99e1268fde15e91ec7355a631e75a79a92af98d71ae91b23",
+      "sha256_webp": "0735823c8bf0790f02c14ac49ae0fec7524a0886e34c8bc9fa89e7c9eb2bd6d6"
+    },
+    "conforzi-af9fd29c7dfa33cc": {
+      "url": "assets/images/conforzi/lake-house/conforzi-af9fd29c7dfa33cc.webp",
+      "title": "Pool arches",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/lake-house/conforzi-af9fd29c7dfa33cc.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1207,
+      "height": 685,
+      "sha256_original": "af9fd29c7dfa33cc22ce26eb6b784133e07f46a3bdd71c85b5b4a06c03ee3d0a",
+      "sha256_webp": "868520cddb463dc9fdcd4e44243c63c44aa5a52bdf4f4fd7b82ddbacc877ac48"
+    },
+    "conforzi-ad5fc09ff3eee6d9": {
+      "url": "assets/images/conforzi/lake-house/conforzi-ad5fc09ff3eee6d9.webp",
+      "title": "Pool lake portrait",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/lake-house/conforzi-ad5fc09ff3eee6d9.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 864,
+      "height": 1536,
+      "sha256_original": "ad5fc09ff3eee6d973da80dcc300708c1e9eb9e952352326946c7ca79ad6ff84",
+      "sha256_webp": "7f8dd984e9ab85b3f8aff39c91815820760ae0243be0605c6f74ccd9130d1ff2"
+    },
+    "conforzi-d6db109766358261": {
+      "url": "assets/images/conforzi/lake-house/conforzi-d6db109766358261.webp",
+      "title": "Pool lake panorama",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/lake-house/conforzi-d6db109766358261.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "d6db109766358261f3108a0695854739c864af945b184b63f49060842c3a0934",
+      "sha256_webp": "51d4b8427152190b6d950dac44056e8ea3e682c79445b0dc5e52a48522edfa9b"
+    },
+    "conforzi-21a6db9805105522": {
+      "url": "assets/images/conforzi/lake-house/conforzi-21a6db9805105522.webp",
+      "title": "Garden veranda portrait",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/lake-house/conforzi-21a6db9805105522.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 864,
+      "height": 1536,
+      "sha256_original": "21a6db98051055221aa462445fa216944df5cb7aeb6a8c2348fd294e4adb5a07",
+      "sha256_webp": "3ead2d0cc8ad64b6c7b730ab194f074e3709d11769db6639fd2c077ca76a23f2"
+    },
+    "conforzi-d117e84814e0a2d6": {
+      "url": "assets/images/conforzi/lake-house/conforzi-d117e84814e0a2d6.webp",
+      "title": "Sunken lounge baobabs",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/lake-house/conforzi-d117e84814e0a2d6.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 864,
+      "height": 1536,
+      "sha256_original": "d117e84814e0a2d690da8babebd1b28062c521749385da955cff886048c61a67",
+      "sha256_webp": "c0091a1d45746c1ea50f154018e82385c26526c599d947865d5ed6d198f61744"
+    },
+    "conforzi-de2bd5e7dd7ed267": {
+      "url": "assets/images/conforzi/lake-house/conforzi-de2bd5e7dd7ed267.webp",
+      "title": "Garden trees portrait",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/lake-house/conforzi-de2bd5e7dd7ed267.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 864,
+      "height": 1536,
+      "sha256_original": "de2bd5e7dd7ed26768ac608d3680b428d3b19706cc58fde739e5d6c9875c2e7b",
+      "sha256_webp": "17f4f3e9883c22a5d8d809561157ae33c8db6436ece631fbdb9dbd43e404128b"
+    },
+    "conforzi-7e8af970a98057df": {
+      "url": "assets/images/conforzi/lake-house/conforzi-7e8af970a98057df.webp",
+      "title": "Pool lake detail",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/lake-house/conforzi-7e8af970a98057df.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 864,
+      "height": 1536,
+      "sha256_original": "7e8af970a98057df660e3b723b2c6df8f1fcfd8adaa692e026581088a6ed0083",
+      "sha256_webp": "5f94856d94337cddc9286fee8fcca94e2d03c63c44b1e6ec19ecf458818948df"
+    },
+    "conforzi-4c71ed98b44c8644": {
+      "url": "assets/images/conforzi/lake-house/conforzi-4c71ed98b44c8644.webp",
+      "title": "Estate aerial portrait",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/lake-house/conforzi-4c71ed98b44c8644.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 864,
+      "height": 1536,
+      "sha256_original": "4c71ed98b44c8644c04222690236fd9bfae0ccfcfe6d7ae4985ad80688a2ed64",
+      "sha256_webp": "76f31366065d02caadae4a0abb71aa2a32a44d5088a1e3ce7805600fe133c3e5"
+    },
+    "conforzi-61557ee5720c7ae1": {
+      "url": "assets/images/conforzi/lake-house/conforzi-61557ee5720c7ae1.webp",
+      "title": "Timber pergola",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/lake-house/conforzi-61557ee5720c7ae1.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 864,
+      "height": 1536,
+      "sha256_original": "61557ee5720c7ae1471a5e4821f955b6da3e74fa5535d3dc0189a93a4a2ee1bd",
+      "sha256_webp": "5def66726c46a88a70e6fb579beaacf653ba058489ce7f54516c1d13cf36f32d"
+    },
+    "conforzi-9fd6c93acb51869b": {
+      "url": "assets/images/conforzi/lake-house/conforzi-9fd6c93acb51869b.webp",
+      "title": "Pool bougainvillea portrait",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/lake-house/conforzi-9fd6c93acb51869b.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 864,
+      "height": 1536,
+      "sha256_original": "9fd6c93acb51869ba28e4547ba07ffc42c1f7dc06bc44b16e64a5f4654388e5b",
+      "sha256_webp": "2703aea1a3603bc301cfd9ce7d1388cb207831fc4af06b51f497bcdd56f5418b"
+    },
+    "conforzi-53d97c33794436c8": {
+      "url": "assets/images/conforzi/lake-house/conforzi-53d97c33794436c8.webp",
+      "title": "Garden tree framing",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/lake-house/conforzi-53d97c33794436c8.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 864,
+      "height": 1536,
+      "sha256_original": "53d97c33794436c86793b4f85dccdf199ffd52c74419514421f9bc12b7f5a1ac",
+      "sha256_webp": "52ea2553f81b8ec600805b2c680539097cb3a9c1e84b8b0acf2c80003fe5be6d"
+    },
+    "conforzi-a8ec9138a45a3c19": {
+      "url": "assets/images/conforzi/lake-house/conforzi-a8ec9138a45a3c19.webp",
+      "title": "Sunken lounge baobabs variant",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/lake-house/conforzi-a8ec9138a45a3c19.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 864,
+      "height": 1536,
+      "sha256_original": "a8ec9138a45a3c19868a02a0055ebcecc6aed6327f69974300e57c2956980b8f",
+      "sha256_webp": "3ee5f0f9d1a2c67aecd0bf5c6d10bf3ae6aae62bef6b0645bbaba60831315720"
+    },
+    "conforzi-e10424ebeea0c419": {
+      "url": "assets/images/conforzi/lake-house/conforzi-e10424ebeea0c419.webp",
+      "title": "Pool beach panorama",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/lake-house/conforzi-e10424ebeea0c419.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1600,
+      "height": 685,
+      "sha256_original": "e10424ebeea0c419a8590a2a02c8faf2d5ad264aa535b7ec7d8de2d2f39158e0",
+      "sha256_webp": "b7fffe3efd79fe1d4703d20717bd1701c0cf19a232e838f4df92354389aaa5bd"
+    },
+    "conforzi-5c3ee6c3d8212a20": {
+      "url": "assets/images/conforzi/panoramic/conforzi-5c3ee6c3d8212a20.webp",
+      "title": "Sandy beach",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/panoramic/conforzi-5c3ee6c3d8212a20.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "5c3ee6c3d8212a20b6415bf4c5d9affa85e669e205b0cc93e47d3553cddfe6da",
+      "sha256_webp": "50dd26be637f8a63e37bc8285b0bd0ae7686d1e7fadff9b0cd6bd4928f583674"
+    },
+    "conforzi-34589e609be457fd": {
+      "url": "assets/images/conforzi/panoramic/conforzi-34589e609be457fd.webp",
+      "title": "Beach framed by trees",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/panoramic/conforzi-34589e609be457fd.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "34589e609be457fda66963eb4b41bf54552c155138e529143f3817d101463336",
+      "sha256_webp": "30b11d02edc90389e29869750bb38692ac600e647f7803eca9ec820d488af98e"
+    },
+    "conforzi-17bdd2dd7ee1ee16": {
+      "url": "assets/images/conforzi/panoramic/conforzi-17bdd2dd7ee1ee16.webp",
+      "title": "Golden hour pool",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/panoramic/conforzi-17bdd2dd7ee1ee16.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 486,
+      "height": 1080,
+      "sha256_original": "17bdd2dd7ee1ee16789b4252670f30b7ceea880ceae7880928e0f98b699dfab1",
+      "sha256_webp": "a20c556c8f523e020335a79eaec5b4d461084f84b308e950e0a99e1523566757"
+    },
+    "conforzi-d2756746d05d2543": {
+      "url": "assets/images/conforzi/panoramic/conforzi-d2756746d05d2543.webp",
+      "title": "Lake view",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/panoramic/conforzi-d2756746d05d2543.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "d2756746d05d25436af898cde0979870a32b710ea858d4b4b1e4cb37f817fa93",
+      "sha256_webp": "7ef0bdfa18c4c97e8cec1308bbfbf77455104d34319b479cefda5bebb12e9ee3"
+    },
+    "conforzi-a02a1f013e144398": {
+      "url": "assets/images/conforzi/panoramic/conforzi-a02a1f013e144398.webp",
+      "title": "Island panorama",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/panoramic/conforzi-a02a1f013e144398.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "a02a1f013e14439888c0ba9d5c50dd0f57e14f5f65d84125cfc709d9d414d8ba",
+      "sha256_webp": "15741ae9dae0da43a44c0f50adcf3c1316ac9fb8210058aba5aaefa0f31794ef"
+    },
+    "conforzi-db00c94e6f4b9310": {
+      "url": "assets/images/conforzi/panoramic/conforzi-db00c94e6f4b9310.webp",
+      "title": "Coastline panorama",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/panoramic/conforzi-db00c94e6f4b9310.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "db00c94e6f4b9310c0f4deb6162c9fa76fda796cdbbb9b986f2400bfb34efa17",
+      "sha256_webp": "3c928fd000d2b2fb080ab24a47e7fd5c7a4118045de8fe09419499d1b5634ce6"
+    },
+    "conforzi-40254bc0c0327d23": {
+      "url": "assets/images/conforzi/panoramic/conforzi-40254bc0c0327d23.webp",
+      "title": "Clear water shoreline",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/panoramic/conforzi-40254bc0c0327d23.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "40254bc0c0327d23c1a1e79a456cd1b09c4997cd33ae339589aa4f2a937fd4bd",
+      "sha256_webp": "7232dff69af5eb70fb23ccfe3b2ac8a11a93092f7fa3e101663dc23873d44665"
+    },
+    "conforzi-82182533ba708fc5": {
+      "url": "assets/images/conforzi/panoramic/conforzi-82182533ba708fc5.webp",
+      "title": "Rocky bay",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/panoramic/conforzi-82182533ba708fc5.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "82182533ba708fc552c6b42b86e91bee78f3a2fc80a9fae13ff4bcf23e847e54",
+      "sha256_webp": "c4a10eb8f4186208488040e20d864ac868cc26805db557050c069331a80c1108"
+    },
+    "conforzi-cfa52acb5a50ff6e": {
+      "url": "assets/images/conforzi/panoramic/conforzi-cfa52acb5a50ff6e.webp",
+      "title": "Bougainvillea beach",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/panoramic/conforzi-cfa52acb5a50ff6e.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "cfa52acb5a50ff6efa38b0e5a03d9452e40f6648ab1d700883a8e3010c91c0ce",
+      "sha256_webp": "8cb4ab9fc269f6983ab6fda93993efa8c735c43d668d55b50d90dc1a9c93eb76"
+    },
+    "conforzi-900628c2972313f9": {
+      "url": "assets/images/conforzi/panoramic/conforzi-900628c2972313f9.webp",
+      "title": "Palm lined coast",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/panoramic/conforzi-900628c2972313f9.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "900628c2972313f95ffb826cac5f1675b56f50861fd428a3821a524e7c946099",
+      "sha256_webp": "bd70c81f0556445e6ec128d33fb14cc40c5486d0a55095876f32bd90737869e5"
+    },
+    "conforzi-035704fc33e647fd": {
+      "url": "assets/images/conforzi/panoramic/conforzi-035704fc33e647fd.webp",
+      "title": "Deep blue island",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/panoramic/conforzi-035704fc33e647fd.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "035704fc33e647fdc8a4cb144857d99a7d7cf4b400b888c71b8e6c56a3b059d1",
+      "sha256_webp": "cac487383d6ec56f19aea4a71c6f309093ed5ac56a7dff988fefabc98d0f1095"
+    },
+    "conforzi-8d66caf5112c44a7": {
+      "url": "assets/images/conforzi/panoramic/conforzi-8d66caf5112c44a7.webp",
+      "title": "Lake waves horizon",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/panoramic/conforzi-8d66caf5112c44a7.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "8d66caf5112c44a79762a5553cee2ade8e42154099a04eda3b26ca915dda003c",
+      "sha256_webp": "5a2cfb62abfa30a213dc288eddb44ae263066d7481ef499df178bb774d6dd7ab"
+    },
+    "conforzi-6c9cc8bf03d4098a": {
+      "url": "assets/images/conforzi/panoramic/conforzi-6c9cc8bf03d4098a.webp",
+      "title": "Garden beach aerial",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/panoramic/conforzi-6c9cc8bf03d4098a.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "6c9cc8bf03d4098a20dc69ac12e9cadc3ba6da3c3e777517f1bb9b6c98cfbe9e",
+      "sha256_webp": "1d00cda3f4690cd6e2604dc87f9c9656da6aed3b1b8f4f0cf14bdcaa33fb3636"
+    },
+    "conforzi-7d3330ccd625a89f": {
+      "url": "assets/images/conforzi/panoramic/conforzi-7d3330ccd625a89f.webp",
+      "title": "Turquoise bay aerial",
+      "author": "Conforzi property archive",
+      "license": "Publisher-supplied photograph",
+      "source": "assets/images/conforzi/panoramic/conforzi-7d3330ccd625a89f.webp",
+      "licenseUrl": "assets/images/conforzi/credits.txt",
+      "width": 1536,
+      "height": 864,
+      "sha256_original": "7d3330ccd625a89f737a47863046c99ebe3a18f6b1b6bd19c7466958447e3038",
+      "sha256_webp": "8fae137c0e30956536c8aab1e7ea1476781048b97f60a571bb8c774aa84db5df"
+    }
+  },
+  "originals": {
+    "beach": [
+      {
+        "file": "originals/beach-house-lakefront.jpeg",
+        "sha256": "c9d0241998899699d7894788ec15e33d9ce270595c485241b890738fbc11fa0d",
+        "key": "conforzi-c9d0241998899699"
+      },
+      {
+        "file": "originals/beach-house-coast-aerial.jpeg",
+        "sha256": "effd3e1c16317d0a2062702593b963f438ca1e2acc0e35a322d0650c64947f91",
+        "key": "conforzi-effd3e1c16317d0a"
+      },
+      {
+        "file": "originals/beach-house-pool-overview.jpeg",
+        "sha256": "f525197266bf2cdeb101f0f8310d2a37162f26ef3999278aae3d2f528c95314a",
+        "key": "conforzi-f525197266bf2cde"
+      },
+      {
+        "file": "originals/beach-house-pool-terrace.jpeg",
+        "sha256": "1483d721f3decd02ce0b4ae10b216ab316f8dc2afc344e33144488622bdd81fe",
+        "key": "conforzi-1483d721f3decd02"
+      },
+      {
+        "file": "originals/beach-house-exterior.jpeg",
+        "sha256": "047b09ce680946a856dd047d72a71276330e356a58848facbf08ee911af43c09",
+        "key": "conforzi-047b09ce680946a8"
+      },
+      {
+        "file": "originals/beach-house-dining.jpeg",
+        "sha256": "fc29db7af080a4b21f12b48df5e89f76f99c789443c88f3734a296a4f68ff083",
+        "key": "conforzi-fc29db7af080a4b2"
+      },
+      {
+        "file": "originals/beach-house-estate-aerial.jpeg",
+        "sha256": "4791e3280223b54fdfd0e5e14b02f0a81bef8a43556f6fc4c9772f553bf82002",
+        "key": "conforzi-4791e3280223b54f"
+      },
+      {
+        "file": "originals/beach-house-kitchen-front.jpeg",
+        "sha256": "c37f65a5db81a466ba5ff2c11c811849f535c48618e7e68b55d2b99e28eea451",
+        "key": "conforzi-c37f65a5db81a466"
+      },
+      {
+        "file": "originals/beach-house-kitchen-lake-view.jpeg",
+        "sha256": "93a9bf0d3d71ae56a2b673e788f415c9c0bec1693592c7ca68a845087c2c6592",
+        "key": "conforzi-93a9bf0d3d71ae56"
+      },
+      {
+        "file": "originals/beach-house-lakefront-terrace.jpeg",
+        "sha256": "faaf53cc359f8cea985a78277ed2803d5b1e56c9220d76bdc3bd957699ef9cdf",
+        "key": "conforzi-faaf53cc359f8cea"
+      },
+      {
+        "file": "originals/beach-house-lake-panorama.jpeg",
+        "sha256": "1041a9bc1e6d5d1bf49e329df69e5a49dff6907494a123c767789c57b8716e74",
+        "key": "conforzi-1041a9bc1e6d5d1b"
+      },
+      {
+        "file": "originals/beach-house-beach-panorama.jpeg",
+        "sha256": "090409a4d96e4309f2c6dd12100e08f7307deeb6055d6e017225e49f0c9cceeb",
+        "key": "conforzi-090409a4d96e4309"
+      },
+      {
+        "file": "originals/beach-house-lake-water-aerial.jpeg",
+        "sha256": "f51ac0ff3daaeee1e8329d0ab4fbcb823668cc7e3083841a60eccc02f84fcdf4",
+        "key": "conforzi-f51ac0ff3daaeee1"
+      },
+      {
+        "file": "originals/beach-house-kitchen-detail.jpeg",
+        "sha256": "dc32242b49f4d6faa3b124069771a1733c64166e419a2ed987a2b73c470ade77",
+        "key": "conforzi-dc32242b49f4d6fa"
+      },
+      {
+        "file": "originals/beach-house-dining-lake-view.jpeg",
+        "sha256": "cc342f58d575bc58eab35ed72d6ec09b2bf330845995e594dded3893bd5f99fd",
+        "key": "conforzi-cc342f58d575bc58"
+      },
+      {
+        "file": "originals/beach-house-living-room.jpeg",
+        "sha256": "9218dcfeb6cfb946844331f7d07379eebe8327297769ee192cccd9b69f00929e",
+        "key": "conforzi-9218dcfeb6cfb946"
+      },
+      {
+        "file": "originals/beach-house-pool-closeup.jpeg",
+        "sha256": "5858d49970e91f101161ecfd59654288fa1de4c42ea589fea926d73f2df133bc",
+        "key": "conforzi-5858d49970e91f10"
+      },
+      {
+        "file": "originals/beach-house-pool-beach-view.jpeg",
+        "sha256": "d60d04591c75790f5b00552e536100cb634468d92c2e472be15654788452a420",
+        "key": "conforzi-d60d04591c75790f"
+      },
+      {
+        "file": "originals/beach-house-living-room-lake-view.jpeg",
+        "sha256": "d72706a1b23ecff2237126b0669f39f34856942a523c5a489cb5fa49cdd6b7b5",
+        "key": "conforzi-d72706a1b23ecff2"
+      },
+      {
+        "file": "originals/beach-house-bedroom.jpeg",
+        "sha256": "dc633e71ca4c0e5c19fe5cafebfef07bda7b98eade0f7e9932a2cd3dd1429655",
+        "key": "conforzi-dc633e71ca4c0e5c"
+      },
+      {
+        "file": "originals/beach-house-interior-arches.jpeg",
+        "sha256": "bea0be62118e6ed78c52c2dc26c5a5a208a0d3677430e7e8e165a89a566045c2",
+        "key": "conforzi-bea0be62118e6ed7"
+      },
+      {
+        "file": "originals/beach-house-lakefront-portrait.jpeg",
+        "sha256": "0e432644d7f28270b30d36586938a1312b86acc6e60b48ef786060b8a7d70450",
+        "key": "conforzi-0e432644d7f28270"
+      },
+      {
+        "file": "originals/beach-house-garden-tree.jpeg",
+        "sha256": "30babb5b7f2099cc26254d294dbe4a3dbd1981e674ef345b2efccd18c574ff21",
+        "key": "conforzi-30babb5b7f2099cc"
+      },
+      {
+        "file": "originals/beach-house-pool-golden-hour.jpeg",
+        "sha256": "2560c8b0efabd0ff1330a542c971a0e42ee09095c1056ea158f007f86457db12",
+        "key": "conforzi-2560c8b0efabd0ff"
+      },
+      {
+        "file": "originals/beach-house-pool-garden-wide.jpeg",
+        "sha256": "45e6579c94a57c7de3986e066cd2a46cb7ea1ceed815e56caacc6978662c7fed",
+        "key": "conforzi-45e6579c94a57c7d"
+      },
+      {
+        "file": "originals/beach-house-pool-facade-wide.jpeg",
+        "sha256": "fedece28cf784109d642adc0cd5b5feca20e75be5f50c681124dd9a13e95c2c1",
+        "key": "conforzi-fedece28cf784109"
+      }
+    ],
+    "lake": [
+      {
+        "file": "originals/conforzi-lake-house-01-living-room.jpeg",
+        "sha256": "0e5320da4d4a724f2572e391af942ecf162b08e26100df957d6ad4ba0a9fef04",
+        "key": "conforzi-0e5320da4d4a724f"
+      },
+      {
+        "file": "originals/conforzi-lake-house-02-dining-room.jpeg",
+        "sha256": "b879cf2adda637b9cc7f8b2887339833042a22875474132e81dc93e24d004cd6",
+        "key": "conforzi-b879cf2adda637b9"
+      },
+      {
+        "file": "originals/conforzi-lake-house-03-pool-veranda.jpeg",
+        "sha256": "84b044511cd4bd3d99e1268fde15e91ec7355a631e75a79a92af98d71ae91b23",
+        "key": "conforzi-84b044511cd4bd3d"
+      },
+      {
+        "file": "originals/conforzi-lake-house-04-pool-arches.jpeg",
+        "sha256": "af9fd29c7dfa33cc22ce26eb6b784133e07f46a3bdd71c85b5b4a06c03ee3d0a",
+        "key": "conforzi-af9fd29c7dfa33cc"
+      },
+      {
+        "file": "originals/conforzi-lake-house-05-pool-lake-portrait.jpeg",
+        "sha256": "ad5fc09ff3eee6d973da80dcc300708c1e9eb9e952352326946c7ca79ad6ff84",
+        "key": "conforzi-ad5fc09ff3eee6d9"
+      },
+      {
+        "file": "originals/conforzi-lake-house-06-pool-lake-panorama.jpeg",
+        "sha256": "d6db109766358261f3108a0695854739c864af945b184b63f49060842c3a0934",
+        "key": "conforzi-d6db109766358261"
+      },
+      {
+        "file": "originals/conforzi-lake-house-07-garden-veranda-portrait.jpeg",
+        "sha256": "21a6db98051055221aa462445fa216944df5cb7aeb6a8c2348fd294e4adb5a07",
+        "key": "conforzi-21a6db9805105522"
+      },
+      {
+        "file": "originals/conforzi-lake-house-08-sunken-lounge-baobabs.jpeg",
+        "sha256": "d117e84814e0a2d690da8babebd1b28062c521749385da955cff886048c61a67",
+        "key": "conforzi-d117e84814e0a2d6"
+      },
+      {
+        "file": "originals/conforzi-lake-house-09-garden-trees-portrait.jpeg",
+        "sha256": "de2bd5e7dd7ed26768ac608d3680b428d3b19706cc58fde739e5d6c9875c2e7b",
+        "key": "conforzi-de2bd5e7dd7ed267"
+      },
+      {
+        "file": "originals/conforzi-lake-house-10-pool-lake-detail.jpeg",
+        "sha256": "7e8af970a98057df660e3b723b2c6df8f1fcfd8adaa692e026581088a6ed0083",
+        "key": "conforzi-7e8af970a98057df"
+      },
+      {
+        "file": "originals/conforzi-lake-house-11-estate-aerial-portrait.jpeg",
+        "sha256": "4c71ed98b44c8644c04222690236fd9bfae0ccfcfe6d7ae4985ad80688a2ed64",
+        "key": "conforzi-4c71ed98b44c8644"
+      },
+      {
+        "file": "originals/conforzi-lake-house-12-timber-pergola.jpeg",
+        "sha256": "61557ee5720c7ae1471a5e4821f955b6da3e74fa5535d3dc0189a93a4a2ee1bd",
+        "key": "conforzi-61557ee5720c7ae1"
+      },
+      {
+        "file": "originals/conforzi-lake-house-13-pool-bougainvillea-portrait.jpeg",
+        "sha256": "9fd6c93acb51869ba28e4547ba07ffc42c1f7dc06bc44b16e64a5f4654388e5b",
+        "key": "conforzi-9fd6c93acb51869b"
+      },
+      {
+        "file": "originals/conforzi-lake-house-14-garden-tree-framing.jpeg",
+        "sha256": "53d97c33794436c86793b4f85dccdf199ffd52c74419514421f9bc12b7f5a1ac",
+        "key": "conforzi-53d97c33794436c8"
+      },
+      {
+        "file": "originals/conforzi-lake-house-15-sunken-lounge-baobabs-variant.jpeg",
+        "sha256": "a8ec9138a45a3c19868a02a0055ebcecc6aed6327f69974300e57c2956980b8f",
+        "key": "conforzi-a8ec9138a45a3c19"
+      },
+      {
+        "file": "originals/conforzi-lake-house-16-pool-beach-panorama.jpeg",
+        "sha256": "e10424ebeea0c419a8590a2a02c8faf2d5ad264aa535b7ec7d8de2d2f39158e0",
+        "key": "conforzi-e10424ebeea0c419"
+      }
+    ],
+    "panoramic": [
+      {
+        "file": "originals/01-estate-aerial-portrait.jpeg",
+        "sha256": "4c71ed98b44c8644c04222690236fd9bfae0ccfcfe6d7ae4985ad80688a2ed64",
+        "key": "conforzi-4c71ed98b44c8644"
+      },
+      {
+        "file": "originals/02-sandy-beach.jpeg",
+        "sha256": "5c3ee6c3d8212a20b6415bf4c5d9affa85e669e205b0cc93e47d3553cddfe6da",
+        "key": "conforzi-5c3ee6c3d8212a20"
+      },
+      {
+        "file": "originals/03-beach-framed-by-trees.jpeg",
+        "sha256": "34589e609be457fda66963eb4b41bf54552c155138e529143f3817d101463336",
+        "key": "conforzi-34589e609be457fd"
+      },
+      {
+        "file": "originals/04-golden-hour-pool.jpeg",
+        "sha256": "17bdd2dd7ee1ee16789b4252670f30b7ceea880ceae7880928e0f98b699dfab1",
+        "key": "conforzi-17bdd2dd7ee1ee16"
+      },
+      {
+        "file": "originals/05-golden-hour-pool-variant.jpeg",
+        "sha256": "17bdd2dd7ee1ee16789b4252670f30b7ceea880ceae7880928e0f98b699dfab1",
+        "key": "conforzi-17bdd2dd7ee1ee16"
+      },
+      {
+        "file": "originals/06-beach-house-lake-view.jpeg",
+        "sha256": "d2756746d05d25436af898cde0979870a32b710ea858d4b4b1e4cb37f817fa93",
+        "key": "conforzi-d2756746d05d2543"
+      },
+      {
+        "file": "originals/07-island-panorama.jpeg",
+        "sha256": "a02a1f013e14439888c0ba9d5c50dd0f57e14f5f65d84125cfc709d9d414d8ba",
+        "key": "conforzi-a02a1f013e144398"
+      },
+      {
+        "file": "originals/08-coastline-panorama.jpeg",
+        "sha256": "db00c94e6f4b9310c0f4deb6162c9fa76fda796cdbbb9b986f2400bfb34efa17",
+        "key": "conforzi-db00c94e6f4b9310"
+      },
+      {
+        "file": "originals/09-clear-water-shoreline.jpeg",
+        "sha256": "40254bc0c0327d23c1a1e79a456cd1b09c4997cd33ae339589aa4f2a937fd4bd",
+        "key": "conforzi-40254bc0c0327d23"
+      },
+      {
+        "file": "originals/10-rocky-bay.jpeg",
+        "sha256": "82182533ba708fc552c6b42b86e91bee78f3a2fc80a9fae13ff4bcf23e847e54",
+        "key": "conforzi-82182533ba708fc5"
+      },
+      {
+        "file": "originals/11-coastline-blue-lake.jpeg",
+        "sha256": "effd3e1c16317d0a2062702593b963f438ca1e2acc0e35a322d0650c64947f91",
+        "key": "conforzi-effd3e1c16317d0a"
+      },
+      {
+        "file": "originals/12-cloudy-island-horizon.jpeg",
+        "sha256": "1041a9bc1e6d5d1bf49e329df69e5a49dff6907494a123c767789c57b8716e74",
+        "key": "conforzi-1041a9bc1e6d5d1b"
+      },
+      {
+        "file": "originals/13-tree-framed-beach-view.jpeg",
+        "sha256": "090409a4d96e4309f2c6dd12100e08f7307deeb6055d6e017225e49f0c9cceeb",
+        "key": "conforzi-090409a4d96e4309"
+      },
+      {
+        "file": "originals/14-lake-water-gradients.jpeg",
+        "sha256": "f51ac0ff3daaeee1e8329d0ab4fbcb823668cc7e3083841a60eccc02f84fcdf4",
+        "key": "conforzi-f51ac0ff3daaeee1"
+      },
+      {
+        "file": "originals/15-bougainvillea-beach.jpeg",
+        "sha256": "cfa52acb5a50ff6efa38b0e5a03d9452e40f6648ab1d700883a8e3010c91c0ce",
+        "key": "conforzi-cfa52acb5a50ff6e"
+      },
+      {
+        "file": "originals/16-palm-lined-coast.jpeg",
+        "sha256": "900628c2972313f95ffb826cac5f1675b56f50861fd428a3821a524e7c946099",
+        "key": "conforzi-900628c2972313f9"
+      },
+      {
+        "file": "originals/17-deep-blue-island.jpeg",
+        "sha256": "035704fc33e647fdc8a4cb144857d99a7d7cf4b400b888c71b8e6c56a3b059d1",
+        "key": "conforzi-035704fc33e647fd"
+      },
+      {
+        "file": "originals/18-lake-waves-horizon.jpeg",
+        "sha256": "8d66caf5112c44a79762a5553cee2ade8e42154099a04eda3b26ca915dda003c",
+        "key": "conforzi-8d66caf5112c44a7"
+      },
+      {
+        "file": "originals/19-garden-beach-aerial.jpeg",
+        "sha256": "6c9cc8bf03d4098a20dc69ac12e9cadc3ba6da3c3e777517f1bb9b6c98cfbe9e",
+        "key": "conforzi-6c9cc8bf03d4098a"
+      },
+      {
+        "file": "originals/20-turquoise-bay-aerial.jpeg",
+        "sha256": "7d3330ccd625a89f737a47863046c99ebe3a18f6b1b6bd19c7466958447e3038",
+        "key": "conforzi-7d3330ccd625a89f"
+      }
+    ]
+  },
+  "status": "local integration; publication and credits not independently verified"
+}
