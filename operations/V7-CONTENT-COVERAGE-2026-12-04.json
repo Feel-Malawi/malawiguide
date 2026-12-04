@@ -1,0 +1,894 @@
+{
+  "project_id": "africa-guide",
+  "source_base": "ef39cfd32c9014c328266dba09e919afea06cb66",
+  "scope": {
+    "destinations": 40,
+    "stays": 40,
+    "restaurants": 10
+  },
+  "before": {
+    "stays_without_main_image": 36,
+    "destinations_without_main_image": 27,
+    "restaurants_without_venue_specific_image": 10
+  },
+  "added_licensed_sources": {
+    "senga-bay": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Senga_Bay_Strand.JPG?width=1280",
+      "source": "https://commons.wikimedia.org/wiki/File:Senga_Bay_Strand.JPG",
+      "title": "Senga Bay beach (2008)",
+      "author": "Brian Dell",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "livingstonia": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Livingstonia_Mission_Church.jpg?width=1280",
+      "source": "https://commons.wikimedia.org/wiki/File:Livingstonia_Mission_Church.jpg",
+      "title": "Livingstonia Mission Church (2011)",
+      "author": "Benjamin Dahlhoff",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "lilongwe": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lilongwe%2C_Capital_city_of_Malawi.jpg?width=1280",
+      "source": "https://commons.wikimedia.org/wiki/File:Lilongwe%2C_Capital_city_of_Malawi.jpg",
+      "title": "Lilongwe (2022)",
+      "author": "Wetcha116",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "mzuzu": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mzuzu%2C_Malawi.jpg?width=1280",
+      "source": "https://commons.wikimedia.org/wiki/File:Mzuzu%2C_Malawi.jpg",
+      "title": "Mzuzu (2009)",
+      "author": "Le Grand Portage",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    "kasungu-national-park": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kasungu_lifupa2.jpg?width=1280",
+      "source": "https://commons.wikimedia.org/wiki/File:Kasungu_lifupa2.jpg",
+      "title": "Lifupa Dam, Kasungu National Park (2008)",
+      "author": "Dr. Thomas Wagner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "lake-chilwa": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lakechilwa.jpg?width=1280",
+      "source": "https://commons.wikimedia.org/wiki/File:Lakechilwa.jpg",
+      "title": "Western shore of Lake Chilwa (2014)",
+      "author": "Felefuchs",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "dedza-mountain": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dedza_Mountain.jpg?width=1280",
+      "source": "https://commons.wikimedia.org/wiki/File:Dedza_Mountain.jpg",
+      "title": "Dedza Mountain (2020)",
+      "author": "Darlington Murupa",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "mushroom-farm-eco-lodge": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mushroom_Farm_I_(15058260431).jpg?width=1280",
+      "source": "https://commons.wikimedia.org/wiki/File:Mushroom_Farm_I_(15058260431).jpg",
+      "title": "Mushroom Farm, Livingstonia (2014)",
+      "author": "Ludger Heide",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    "malawi-food": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr_-_ggallice_-_Nsima_%5E_chambo.jpg?width=1280",
+      "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_ggallice_-_Nsima_%5E_chambo.jpg",
+      "title": "Nsima and chambo, Lilongwe (2011)",
+      "author": "Geoff Gallice",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  },
+  "contextual_assignments": {
+    "chintheche": "nkhata",
+    "vwaza-marsh-wildlife-reserve": "nyika-grassland",
+    "mua-mission-kungoni": "culture",
+    "lengwe-national-park": "majete-portrait",
+    "ntchisi-forest-reserve": "zomba",
+    "dzalanyama-forest-reserve": "zomba",
+    "lilongwe-wildlife-centre": "lilongwe",
+    "dedza-pottery": "dedza-mountain",
+    "karonga-cultural-and-museum-centre": "mzuzu",
+    "viphya-highlands": "nyika-grassland",
+    "chizumulu-island": "likoma",
+    "bandawe-mission": "livingstonia",
+    "chitimba": "livingstonia",
+    "misuku-hills": "tea-landscape",
+    "monkey-bay": "cape",
+    "elephant-marsh": "lake-chilwa",
+    "mwabvi-wildlife-reserve": "majete-portrait",
+    "mangochi-forest-reserve": "liwonde-elephants-hd",
+    "nkhotakota-town": "nkhotakota",
+    "mvuu-lodge": "shire",
+    "kuthengo-camp": "shire",
+    "mkulumadzi-lodge": "majete-portrait",
+    "huntingdon-house": "tea-landscape",
+    "zomba-forest-lodge": "zomba",
+    "kaya-mawa": "likoma",
+    "blue-zebra-island-lodge": "senga-bay",
+    "pumulani-lodge": "cape",
+    "thawale-lodge": "majete-portrait",
+    "pure-likoma": "likoma",
+    "safari-beach-lodge": "senga-bay",
+    "ntchisi-forest-lodge": "zomba",
+    "makuzi-beach-lodge": "nkhata",
+    "wheelhouse-marina": "senga-bay",
+    "tongole-wilderness-lodge": "nkhotakota",
+    "chembe-eagles-nest": "cape",
+    "the-makokola-retreat": "mangochi",
+    "sunbird-nkopola": "mangochi",
+    "butterfly-space": "nkhata",
+    "mayoka-village": "nkhata",
+    "mango-drift": "likoma",
+    "domwe-island-adventure-camp": "cape",
+    "kumbali-country-lodge": "lilongwe",
+    "luwawa-forest-lodge": "nyika-grassland",
+    "chawani-bungalow": "tea-landscape",
+    "sunbird-ku-chawe": "zomba",
+    "jb-shoreline-villa": "nkhata",
+    "the-bay-cottage": "cape",
+    "escapes": "cape",
+    "chelinda-lodge": "nyika",
+    "the-thyolo-house": "tea-landscape",
+    "latitude-13": "lilongwe",
+    "protea-hotel-blantyre-ryalls": "mandala",
+    "lakeshore-romantic-bungalow": "nkhata",
+    "the-cabana": "cape"
+  },
+  "restaurant_details": {
+    "21-grill-on-hannover": {
+      "name": "21 Grill on Hannover",
+      "location": "Blantyre",
+      "address": "2 Hannover Avenue, Blantyre",
+      "style": "Continental dining · hotel restaurant",
+      "gallery": "https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/photos/",
+      "source": "https://malawiplus.com/21-grill/",
+      "description": "Continental dining at Protea Hotel Blantyre Ryalls. A sit-down dinner option in the city centre.",
+      "url": "https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/dining/"
+    },
+    "kabula-grill": {
+      "name": "Kabula Grill",
+      "location": "Blantyre",
+      "address": "Kabula Hill Road, Blantyre",
+      "style": "International grills · lodge restaurant",
+      "gallery": "https://www.casamiamw.com/restaurant/",
+      "source": "https://www.casamiamw.com/contact",
+      "description": "Casa Mia's restaurant welcomes lodge guests and outside diners for breakfast, lunch and dinner, with grills and international dishes.",
+      "url": "https://www.casamiamw.com/restaurant/"
+    },
+    "kumbali-country-lodge-restaurant": {
+      "name": "Kumbali Country Lodge Restaurant",
+      "location": "Lilongwe",
+      "address": "Capital Hill Dairy Farm, Kumbali Road, Area 44, Lilongwe",
+      "style": "Country-lodge dining",
+      "gallery": "https://www.kumbali.com/restaurant",
+      "source": "https://www.kumbali.com/",
+      "description": "Country-lodge dining on a farm estate outside central Lilongwe; the operator describes catering for different dietary requirements.",
+      "url": "https://www.kumbali.com/restaurant"
+    },
+    "the-thyolo-house-restaurant": {
+      "name": "The Thyolo House Restaurant",
+      "location": "Mulanje & Thyolo",
+      "address": "Thyolo, southern Malawi",
+      "style": "Italian fusion · estate dining",
+      "gallery": "https://thyolohouse.com/gallery/",
+      "source": "https://visitmalawi.mw/directories/the-thyolo-house/",
+      "description": "À la carte Italian-Malawian fusion in a heritage farmhouse using produce from the property's garden.",
+      "url": "https://thyolohouse.com/restaurant/"
+    },
+    "mayoka-village-restaurant": {
+      "name": "Mayoka Village Restaurant",
+      "location": "Nkhata Bay",
+      "address": "Nkhata Bay",
+      "style": "Lakeside dining",
+      "gallery": "https://www.mayokavillagebeachlodge.com/",
+      "source": "https://www.mayokavillagebeachlodge.com/",
+      "description": "Lakeshore lodge restaurant and bar with a sociable, relaxed setting.",
+      "url": "https://www.mayokavillagebeachlodge.com/restaurant-bar"
+    },
+    "ryalls-restaurant": {
+      "name": "Ryalls Restaurant",
+      "location": "Blantyre",
+      "address": "2 Hannover Avenue, Blantyre",
+      "style": "Hotel dining",
+      "gallery": "https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/photos/",
+      "source": "https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/overview/",
+      "description": "Hotel dining at Protea Hotel Blantyre Ryalls, separate from the 21 Grill option.",
+      "url": "https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/dining/"
+    },
+    "ama-khofi": {
+      "name": "Ama Khofi",
+      "location": "Lilongwe",
+      "address": "Four Seasons, Presidential Way, Lilongwe",
+      "style": "Garden café",
+      "gallery": "https://www.fourseasonsmalawi.com/shops-dinning",
+      "source": "https://malawiplus.com/amakhofi/",
+      "description": "Garden café listed by the Four Seasons garden centre. Confirm current trading hours.",
+      "url": "https://www.fourseasonsmalawi.com/shops-dinning"
+    },
+    "kaya-mawa-dining": {
+      "name": "Kaya Mawa dining",
+      "location": "Likoma",
+      "address": "Likoma Island",
+      "style": "Island lodge dining",
+      "gallery": "https://greensafaris.com/kaya-mawa/",
+      "source": "https://www.malawitourism.com/regions/north-malawi/likoma-island/kaya-mawa/",
+      "description": "Dining at Green Safaris' boutique lodge. Confirm whether meals can be booked by non-resident guests.",
+      "url": "https://greensafaris.com/kaya-mawa/"
+    },
+    "kips-mangochi": {
+      "name": "Kips Mangochi",
+      "location": "Mangochi",
+      "address": "Mangochi",
+      "style": "Casual dining and takeaway",
+      "gallery": "https://www.kipsrestaurants.com/",
+      "source": "https://malawitravel.org/participants-malawi-travel/kips-restaurants-and-ice-cream-parlor.html",
+      "description": "Casual restaurant in the Kips chain; the official branch directory lists Mangochi.",
+      "url": "https://www.kipsrestaurants.com/branches.php"
+    },
+    "orchid-caf-restaurant": {
+      "name": "Orchid Café & Restaurant",
+      "location": "Lilongwe",
+      "address": "Lilongwe; exact address to confirm",
+      "style": "Directory listing · verification pending",
+      "gallery": "https://malawiplus.com/best-restaurants-lilongwe/",
+      "source": "https://malawiplus.com/best-restaurants-lilongwe/",
+      "description": "Listed in local travel directories; current operation, address and menu require direct confirmation.",
+      "url": "https://malawiplus.com/best-restaurants-lilongwe/"
+    }
+  },
+  "coverage_rows": [
+    {
+      "name": "Cape Maclear",
+      "cat": "Lake",
+      "region": "South",
+      "url": "https://whc.unesco.org/en/list/289/",
+      "id": "cape-maclear",
+      "photo_status": "EXISTING_SOURCE_OR_MANUAL_REVIEW"
+    },
+    {
+      "name": "Mangochi & Boadzulu Island",
+      "cat": "Lake",
+      "region": "South",
+      "url": "https://www.malawitourism.com/regions/south-malawi/mangochi-lakeshore/",
+      "id": "mangochi-boadzulu-island",
+      "photo_status": "EXISTING_SOURCE_OR_MANUAL_REVIEW"
+    },
+    {
+      "name": "Likoma Island",
+      "cat": "Lake",
+      "region": "North",
+      "url": "https://www.malawitourism.com/regions/north-malawi/likoma-island/",
+      "id": "likoma-island",
+      "photo_status": "EXISTING_SOURCE_OR_MANUAL_REVIEW"
+    },
+    {
+      "name": "Nkhata Bay",
+      "cat": "Lake",
+      "region": "North",
+      "url": "https://www.malawitourism.com/regions/north-malawi/nkhata-bay/",
+      "id": "nkhata-bay",
+      "photo_status": "EXISTING_SOURCE_OR_MANUAL_REVIEW"
+    },
+    {
+      "name": "Senga Bay",
+      "cat": "Lake",
+      "region": "Central",
+      "url": "https://www.malawitourism.com/regions/central-malawi/salima-senga-bay/",
+      "id": "senga-bay",
+      "photo_status": "EXACT_SOURCE_ASSIGNED"
+    },
+    {
+      "name": "Chintheche",
+      "cat": "Lake",
+      "region": "North",
+      "url": "https://visitmalawi.mw/northern-region/",
+      "id": "chintheche",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Liwonde National Park",
+      "cat": "Safari",
+      "region": "South",
+      "url": "https://www.africanparks.org/the-parks/liwonde",
+      "id": "liwonde-national-park",
+      "photo_status": "EXISTING_SOURCE_OR_MANUAL_REVIEW"
+    },
+    {
+      "name": "Majete Wildlife Reserve",
+      "cat": "Safari",
+      "region": "South",
+      "url": "https://www.africanparks.org/the-parks/majete",
+      "id": "majete-wildlife-reserve",
+      "photo_status": "EXISTING_SOURCE_OR_MANUAL_REVIEW"
+    },
+    {
+      "name": "Nkhotakota Wildlife Reserve",
+      "cat": "Safari",
+      "region": "Central",
+      "url": "https://www.africanparks.org/the-parks/nkhotakota",
+      "id": "nkhotakota-wildlife-reserve",
+      "photo_status": "EXISTING_SOURCE_OR_MANUAL_REVIEW"
+    },
+    {
+      "name": "Nyika National Park",
+      "cat": "Safari",
+      "region": "North",
+      "url": "https://www.peaceparks.org/protected-areas/nyika-vwaza-management-complex/",
+      "id": "nyika-national-park",
+      "photo_status": "EXISTING_SOURCE_OR_MANUAL_REVIEW"
+    },
+    {
+      "name": "Vwaza Marsh Wildlife Reserve",
+      "cat": "Safari",
+      "region": "North",
+      "url": "https://www.peaceparks.org/protected-areas/nyika-vwaza-management-complex/",
+      "id": "vwaza-marsh-wildlife-reserve",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Mount Mulanje",
+      "cat": "Mountains",
+      "region": "South",
+      "url": "https://whc.unesco.org/en/list/1201/",
+      "id": "mount-mulanje",
+      "photo_status": "EXISTING_SOURCE_OR_MANUAL_REVIEW"
+    },
+    {
+      "name": "Zomba Plateau",
+      "cat": "Mountains",
+      "region": "South",
+      "url": "https://visitmalawi.mw/southern-region/",
+      "id": "zomba-plateau",
+      "photo_status": "EXISTING_SOURCE_OR_MANUAL_REVIEW"
+    },
+    {
+      "name": "Satemwa & Thyolo tea estates",
+      "cat": "Tea & Coffee",
+      "region": "South",
+      "url": "https://www.malawitourism.com/regions/south-malawi/thyolo-tea-estates/",
+      "id": "satemwa-thyolo-tea-estates",
+      "photo_status": "EXISTING_SOURCE_OR_MANUAL_REVIEW"
+    },
+    {
+      "name": "Livingstonia",
+      "cat": "Culture",
+      "region": "North",
+      "url": "https://www.malawitourism.com/regions/north-malawi/",
+      "id": "livingstonia",
+      "photo_status": "EXACT_SOURCE_ASSIGNED"
+    },
+    {
+      "name": "Chongoni Rock-Art Area",
+      "cat": "Culture",
+      "region": "Central",
+      "url": "https://whc.unesco.org/en/list/476/",
+      "id": "chongoni-rock-art-area",
+      "photo_status": "EXISTING_SOURCE_OR_MANUAL_REVIEW"
+    },
+    {
+      "name": "Mua Mission & Kungoni",
+      "cat": "Culture",
+      "region": "Central",
+      "url": "https://www.malawitourism.com/regions/central-malawi/mua-mission/",
+      "id": "mua-mission-kungoni",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Lilongwe",
+      "cat": "Culture",
+      "region": "Central",
+      "url": "https://www.malawitourism.com/regions/central-malawi/lilongwe/",
+      "id": "lilongwe",
+      "photo_status": "EXACT_SOURCE_ASSIGNED"
+    },
+    {
+      "name": "Blantyre",
+      "cat": "Culture",
+      "region": "South",
+      "url": "https://visitmalawi.mw/blantyre-city/",
+      "id": "blantyre",
+      "photo_status": "EXISTING_SOURCE_OR_MANUAL_REVIEW"
+    },
+    {
+      "name": "Conforzi Lake House",
+      "cat": "Stays",
+      "region": "South",
+      "url": "https://conforzilakehouse.com/lake-house",
+      "id": "conforzi-lake-house",
+      "photo_status": "EXISTING_SOURCE_OR_MANUAL_REVIEW"
+    },
+    {
+      "name": "Conforzi Beach House",
+      "cat": "Stays",
+      "region": "South",
+      "url": "https://conforzilakehouse.com/beach-house/",
+      "id": "conforzi-beach-house",
+      "photo_status": "EXISTING_SOURCE_OR_MANUAL_REVIEW"
+    },
+    {
+      "name": "Mvuu Lodge",
+      "cat": "Stays",
+      "region": "South",
+      "url": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/",
+      "id": "mvuu-lodge",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Kuthengo Camp",
+      "cat": "Stays",
+      "region": "South",
+      "url": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/",
+      "id": "kuthengo-camp",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Mkulumadzi Lodge",
+      "cat": "Stays",
+      "region": "South",
+      "url": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/",
+      "id": "mkulumadzi-lodge",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Huntingdon House",
+      "cat": "Stays",
+      "region": "South",
+      "url": "https://www.satemwalodges.com/",
+      "id": "huntingdon-house",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Zomba Forest Lodge",
+      "cat": "Stays",
+      "region": "South",
+      "url": "https://www.zombaforestlodge.com/",
+      "id": "zomba-forest-lodge",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Mumbo Island Camp",
+      "cat": "Stays",
+      "region": "South",
+      "url": "https://kayakafrica.co.za/mumbo-island/",
+      "id": "mumbo-island-camp",
+      "photo_status": "EXISTING_SOURCE_OR_MANUAL_REVIEW"
+    },
+    {
+      "name": "Kaya Mawa",
+      "cat": "Stays",
+      "region": "North",
+      "url": "https://greensafaris.com/kaya-mawa/",
+      "id": "kaya-mawa",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Blue Zebra Island Lodge",
+      "cat": "Stays",
+      "region": "Central",
+      "url": "https://bluezebra.mw/",
+      "id": "blue-zebra-island-lodge",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Pumulani Lodge",
+      "cat": "Stays",
+      "region": "South",
+      "url": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/",
+      "id": "pumulani-lodge",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Thawale Lodge",
+      "cat": "Stays",
+      "region": "South",
+      "url": "https://visitmajete.org/thawale-lodge/",
+      "id": "thawale-lodge",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Pure Likoma",
+      "cat": "Stays",
+      "region": "North",
+      "url": "https://purelikoma.com/",
+      "id": "pure-likoma",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Safari Beach Lodge",
+      "cat": "Stays",
+      "region": "Central",
+      "url": "https://sblmalawi.com/",
+      "id": "safari-beach-lodge",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Ntchisi Forest Lodge",
+      "cat": "Stays",
+      "region": "Central",
+      "url": "https://www.thecommonage.mw/lodge",
+      "id": "ntchisi-forest-lodge",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Makuzi Beach Lodge",
+      "cat": "Stays",
+      "region": "North",
+      "url": "https://www.makuzibeachlodge.com/",
+      "id": "makuzi-beach-lodge",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Wheelhouse Marina",
+      "cat": "Stays",
+      "region": "Central",
+      "url": "https://www.africaguide.com/accomm/index.php?ItemID=761",
+      "id": "wheelhouse-marina",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Tongole Wilderness Lodge",
+      "cat": "Stays",
+      "region": "Central",
+      "url": "https://tongole.com/",
+      "id": "tongole-wilderness-lodge",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Chembe Eagles Nest",
+      "cat": "Stays",
+      "region": "South",
+      "url": "https://www.chembenest.com/about.html",
+      "id": "chembe-eagles-nest",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Kasungu National Park",
+      "cat": "Safari",
+      "region": "Central",
+      "url": "https://visitmalawi.mw/kasungu-national-park/",
+      "id": "kasungu-national-park",
+      "photo_status": "EXACT_SOURCE_ASSIGNED"
+    },
+    {
+      "name": "Lengwe National Park",
+      "cat": "Safari",
+      "region": "South",
+      "url": "https://www.malawitourism.com/regions/south-malawi/lengwe-national-park/",
+      "id": "lengwe-national-park",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Ntchisi Forest Reserve",
+      "cat": "Mountains",
+      "region": "Central",
+      "url": "https://www.malawitourism.com/regions/central-malawi/",
+      "id": "ntchisi-forest-reserve",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Dzalanyama Forest Reserve",
+      "cat": "Mountains",
+      "region": "Central",
+      "url": "https://www.malawitourism.com/regions/central-malawi/dzalanyama-forest-reserve/",
+      "id": "dzalanyama-forest-reserve",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Lake Chilwa",
+      "cat": "Lake",
+      "region": "South",
+      "url": "https://www.ramsar.org/country-profile/malawi",
+      "id": "lake-chilwa",
+      "photo_status": "EXACT_SOURCE_ASSIGNED"
+    },
+    {
+      "name": "Lilongwe Wildlife Centre",
+      "cat": "Culture",
+      "region": "Central",
+      "url": "https://lilongwewildlife.org/visit/",
+      "id": "lilongwe-wildlife-centre",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Dedza Pottery",
+      "cat": "Culture",
+      "region": "Central",
+      "url": "https://visitmalawi.mw/central-region/",
+      "id": "dedza-pottery",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Karonga Cultural and Museum Centre",
+      "cat": "Culture",
+      "region": "North",
+      "url": "https://www.malawitourism.com/regions/north-malawi/karonga/",
+      "id": "karonga-cultural-and-museum-centre",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Mzuzu",
+      "cat": "Culture",
+      "region": "North",
+      "url": "https://www.malawitourism.com/regions/north-malawi/mzuzu/",
+      "id": "mzuzu",
+      "photo_status": "EXACT_SOURCE_ASSIGNED"
+    },
+    {
+      "name": "Viphya Highlands",
+      "cat": "Mountains",
+      "region": "North",
+      "url": "https://www.malawitourism.com/regions/north-malawi/viphya-plateau/",
+      "id": "viphya-highlands",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Chizumulu Island",
+      "cat": "Lake",
+      "region": "North",
+      "url": "https://www.malawitourism.com/regions/north-malawi/likoma-island/",
+      "id": "chizumulu-island",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Bandawe Mission",
+      "cat": "Culture",
+      "region": "North",
+      "url": "https://visitmalawi.mw/northern-region/",
+      "id": "bandawe-mission",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Chitimba",
+      "cat": "Lake",
+      "region": "North",
+      "url": "https://www.malawitourism.com/regions/north-malawi/",
+      "id": "chitimba",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Misuku Hills",
+      "cat": "Mountains",
+      "region": "North",
+      "url": "https://visitmalawi.mw/northern-region/",
+      "id": "misuku-hills",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Monkey Bay",
+      "cat": "Lake",
+      "region": "South",
+      "url": "https://www.malawitourism.com/regions/south-malawi/monkey-bay/",
+      "id": "monkey-bay",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Elephant Marsh",
+      "cat": "Lake",
+      "region": "South",
+      "url": "https://www.malawitourism.com/regions/south-malawi/elephant-marsh/",
+      "id": "elephant-marsh",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Mwabvi Wildlife Reserve",
+      "cat": "Safari",
+      "region": "South",
+      "url": "https://www.malawitourism.com/regions/south-malawi/mwabvi-wildlife-reserve/",
+      "id": "mwabvi-wildlife-reserve",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Mangochi Forest Reserve",
+      "cat": "Safari",
+      "region": "South",
+      "url": "https://www.africanparks.org/the-parks/mangochi",
+      "id": "mangochi-forest-reserve",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Nkhotakota Town",
+      "cat": "Culture",
+      "region": "Central",
+      "url": "https://www.malawitourism.com/regions/central-malawi/nkhotakota/",
+      "id": "nkhotakota-town",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Mandala House",
+      "cat": "Culture",
+      "region": "South",
+      "url": "https://www.malawitourism.com/regions/south-malawi/blantyre-limbe/",
+      "id": "mandala-house",
+      "photo_status": "EXACT_SOURCE_ASSIGNED"
+    },
+    {
+      "name": "Dedza Mountain",
+      "cat": "Mountains",
+      "region": "Central",
+      "url": "https://www.malawitourism.com/regions/central-malawi/dedza/",
+      "id": "dedza-mountain",
+      "photo_status": "EXACT_SOURCE_ASSIGNED"
+    },
+    {
+      "name": "The Makokola Retreat",
+      "cat": "Stays",
+      "region": "South",
+      "url": "https://makokola.com/",
+      "id": "the-makokola-retreat",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Sunbird Nkopola",
+      "cat": "Stays",
+      "region": "South",
+      "url": "https://sunbirdmalawi.com/hotels/sunbird-nkopola.html",
+      "id": "sunbird-nkopola",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Butterfly Space",
+      "cat": "Stays",
+      "region": "North",
+      "url": "https://butterflyspacemalawi.com/",
+      "id": "butterfly-space",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Mayoka Village",
+      "cat": "Stays",
+      "region": "North",
+      "url": "https://www.mayokavillagebeachlodge.com/",
+      "id": "mayoka-village",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Mango Drift",
+      "cat": "Stays",
+      "region": "North",
+      "url": "https://www.mangodrift.com/",
+      "id": "mango-drift",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Domwe Island Adventure Camp",
+      "cat": "Stays",
+      "region": "South",
+      "url": "https://kayakafrica.co.za/domwe-island/",
+      "id": "domwe-island-adventure-camp",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Kumbali Country Lodge",
+      "cat": "Stays",
+      "region": "Central",
+      "url": "https://www.kumbali.com/kcl-accommodation",
+      "id": "kumbali-country-lodge",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Luwawa Forest Lodge",
+      "cat": "Stays",
+      "region": "North",
+      "url": "https://luwawalodge.com/",
+      "id": "luwawa-forest-lodge",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Mushroom Farm Eco-Lodge",
+      "cat": "Stays",
+      "region": "North",
+      "url": "https://www.themushroomfarmmalawi.com/lodging.html",
+      "id": "mushroom-farm-eco-lodge",
+      "photo_status": "EXACT_SOURCE_ASSIGNED"
+    },
+    {
+      "name": "Chawani Bungalow",
+      "cat": "Stays",
+      "region": "South",
+      "url": "https://www.satemwalodges.com/",
+      "id": "chawani-bungalow",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Sunbird Ku Chawe",
+      "cat": "Stays",
+      "region": "South",
+      "url": "https://www.sunbirdmalawi.com/hotels/sunbird-ku-chawe.html",
+      "id": "sunbird-ku-chawe",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "JB Shoreline Villa",
+      "cat": "Stays",
+      "region": "North",
+      "url": "https://www.airbnb.com/rooms/1483847953819677543",
+      "id": "jb-shoreline-villa",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "The Bay Cottage",
+      "cat": "Stays",
+      "region": "South",
+      "url": "https://www.airbnb.com/rooms/1559287173406684329",
+      "id": "the-bay-cottage",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Escapes",
+      "cat": "Stays",
+      "region": "South",
+      "url": "https://www.airbnb.com/rooms/617365996808377403",
+      "id": "escapes",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Chelinda Lodge",
+      "cat": "Stays",
+      "region": "North",
+      "url": "https://cawsmw.com/places/nyika-national-park/chelinda-lodge/",
+      "id": "chelinda-lodge",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "The Thyolo House",
+      "cat": "Stays",
+      "region": "South",
+      "url": "https://thyolohouse.com/",
+      "id": "the-thyolo-house",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Latitude 13",
+      "cat": "Stays",
+      "region": "Central",
+      "url": "https://13.thelatitudehotels.com/",
+      "id": "latitude-13",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Protea Hotel Blantyre Ryalls",
+      "cat": "Stays",
+      "region": "South",
+      "url": "https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/overview/",
+      "id": "protea-hotel-blantyre-ryalls",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "Mvuu Camp",
+      "cat": "Stays",
+      "region": "South",
+      "url": "https://cawsmw.com/places/liwonde-national-park/mvuu-camp/",
+      "id": "mvuu-camp",
+      "photo_status": "EXISTING_SOURCE_OR_MANUAL_REVIEW"
+    },
+    {
+      "name": "Lakeshore Romantic Bungalow",
+      "cat": "Stays",
+      "region": "North",
+      "url": "https://www.airbnb.com/rooms/9303197",
+      "id": "lakeshore-romantic-bungalow",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    },
+    {
+      "name": "The Cabana",
+      "cat": "Stays",
+      "region": "South",
+      "url": "https://www.airbnb.com/rooms/661408212506670424",
+      "id": "the-cabana",
+      "photo_status": "CONTEXTUAL_ONLY_EXACT_IMAGE_REQUIRED"
+    }
+  ],
+  "blockers": [
+    "Previous Library original raw bytes inaccessible (files.materialize authorization failure; Drive file reference unsupported).",
+    "Exact accommodation and restaurant photos require verified reuse rights; regional/cuisine photographs explicitly labelled.",
+    "Remote images and responsive visual QA not verified."
+  ],
+  "budget_new_paid_resources": 0
+}
