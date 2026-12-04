@@ -13,14 +13,14 @@ async function verifyFile(p){
  console.log("PUBLIC_HTTP_MATCH "+p+" "+bytes.length);
 }
 (async()=>{
- for(const p of ["live/live.js","live/snapshot.json"])await verifyFile(p);
+ for(const p of ["live/live.js","live/live.css","live/snapshot.json"])await verifyFile(p);
  const snapshot=JSON.parse(fs.readFileSync("live/snapshot.json","utf8"));
  assert.equal(snapshot.weather_acquisition.locations,16);
  assert.equal(snapshot.weather_acquisition.hourly_records,1168);
  assert.equal(snapshot.locations.filter(x=>x.status==="available").length,16);
  const browser=await chromium.launch({channel:"chrome",headless:true});
  try {
- for(const [name,viewport,p] of [["desktop",{width:1440,height:900},"design-v7.html"],["mobile",{width:390,height:844},"index.html"]]){
+ for(const [name,viewport,p] of [["desktop",{width:1440,height:900},"design-v7.html"],["mobile",{width:390,height:844},"design-v7.html"],["desktop",{width:1440,height:900},"index.html"],["mobile",{width:390,height:844},"index.html"]]){
   const page=await browser.newPage({viewport,isMobile:name==="mobile",hasTouch:name==="mobile"});
   const errors=[];page.on("pageerror",e=>errors.push(String(e.stack||e)));
   await page.goto(new URL(p,origin).href,{waitUntil:"domcontentloaded",timeout:35000});
@@ -42,9 +42,9 @@ async function verifyFile(p){
   assert.equal(errors.filter(x=>x.includes("/live/live.js")).length,0,"LIVE JavaScript errors");
   await panel.getByRole("button",{name:"Close",exact:true}).click();
   assert.equal(await panel.isVisible(),false);
-  console.log("LIVE_BROWSER_PASS "+name+" "+viewport.width+"px 16 locations; model source, details, close, fit");
+  console.log("LIVE_BROWSER_PASS "+p+" "+name+" "+viewport.width+"px 16 locations; model source, details, close, fit");
   await page.close();
  }
  } finally {await browser.close();}
- console.log("LIVE_QA_PASS 2/2");
+ console.log("LIVE_QA_PASS 4/4");
 })().catch(e=>{console.error(e);process.exitCode=1;});
