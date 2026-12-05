@@ -1,0 +1,64 @@
+{
+  "model_url": "https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.5.0/realesr-general-x4v3.pth",
+  "model_sha256": "8dc7edb9ac80ccdc30c3a5dca6616509367f05fbc184ad95b731f05bece96292",
+  "model": "Real-ESRGAN general x4v3",
+  "state": "CANDIDATES_ONLY_VISUAL_REVIEW_REQUIRED",
+  "source_commit": "26f2a1d70df8ec28f629677c1681b47b3e8dbb69",
+  "native_high_res_culture_preserved": true,
+  "records": [
+    {
+      "name": "world-of-blue",
+      "source": "assets/images/destinations/world-of-blue-8679.jpeg",
+      "source_sha256": "e4810a20e02d3fd451e51dde8935644db1f698c0c55ff8aa3aa84d46d36b52c2",
+      "original_size": [
+        490,
+        490
+      ],
+      "candidate": {
+        "path": "assets/images/restore-v7/world-of-blue-4k.webp",
+        "width": 3840,
+        "height": 3840,
+        "bytes": 943360,
+        "sha256": "79b445a5c2a2142055536257d62eff3346314f276b3366c0669bae3c24f61c60"
+      },
+      "comparison": "assets/images/restore-v7/world-of-blue-comparison.jpg",
+      "seconds": 5.7
+    },
+    {
+      "name": "liwonde",
+      "source": "assets/images/destinations/liwonde-hero-8709.jpeg",
+      "source_sha256": "2464e656758f1ff08783195a766efbd6a130bd697c2d27eb132231073327179e",
+      "original_size": [
+        1400,
+        600
+      ],
+      "candidate": {
+        "path": "assets/images/restore-v7/liwonde-4k.webp",
+        "width": 3840,
+        "height": 1646,
+        "bytes": 897754,
+        "sha256": "57d8650e1703d9bcc61863a30d43ba0ce559261c4547d63770316a0ff3f927f0"
+      },
+      "comparison": "assets/images/restore-v7/liwonde-comparison.jpg",
+      "seconds": 15.6
+    },
+    {
+      "name": "mulanje",
+      "source": "assets/images/destinations/mount-mulanje-hero-8699.jpeg",
+      "source_sha256": "d0d79d700c514f0dc4a67db5bdadf85fe6184b23dec3d597a8ba4287f7855fe4",
+      "original_size": [
+        1024,
+        1024
+      ],
+      "candidate": {
+        "path": "assets/images/restore-v7/mulanje-4k.webp",
+        "width": 3840,
+        "height": 3840,
+        "bytes": 2079180,
+        "sha256": "7176745ca2b2235d50b1cdb7d56d357e62db2c5166b5b50d11dbf4e7ee6228fa"
+      },
+      "comparison": "assets/images/restore-v7/mulanje-comparison.jpg",
+      "seconds": 19.2
+    }
+  ]
+}
