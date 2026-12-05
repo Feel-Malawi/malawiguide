@@ -1,0 +1,39 @@
+{
+  "project_id": "africa-guide",
+  "source_base": "fc0893126daeaa19ccdfd5507288fd026e04ecc0",
+  "decision_event": "africa-guide-v7-navigation-bar-removal-owner-decision-20261206",
+  "state": "STAGED_BROWSER_QA_PASS",
+  "results": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "secondary_navigation_removed": true,
+      "main_menu_access": true,
+      "header_scroll": true,
+      "weather_above_footer": true,
+      "no_blank_spacing": true,
+      "map_preserved": true,
+      "cameras_preserved": true,
+      "js_errors": 0,
+      "routes": 5
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "secondary_navigation_removed": true,
+      "main_menu_access": true,
+      "header_scroll": true,
+      "weather_above_footer": true,
+      "no_blank_spacing": true,
+      "map_preserved": true,
+      "cameras_preserved": true,
+      "js_errors": 0,
+      "routes": 5
+    }
+  ],
+  "production_modified": false
+}
