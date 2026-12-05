@@ -1,0 +1,142 @@
+name: Malawi V7 one-off Commons original staging
+on:
+  push:
+    branches:
+      - media/commons-originals-20261205
+    paths:
+      - .github/workflows/commons-originals-stage.yml
+permissions:
+  contents: write
+jobs:
+  stage:
+    if: github.repository == 'mconforzi/malawiguide' && github.ref == 'refs/heads/media/commons-originals-20261205'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Confirm isolated branch and base
+        run: |
+          test "$(git branch --show-current)" = "media/commons-originals-20261205"
+          git diff --exit-code HEAD^ HEAD -- index.html design-v7.html assets
+      - name: Install free image validator
+        run: python -m pip install --disable-pip-version-check Pillow==11.3.0
+      - name: Acquire and verify existing licensed photographs
+        run: |
+          python - <<'PY'
+          import hashlib, html, io, json, re, time, unicodedata
+          from pathlib import Path
+          from urllib.parse import unquote, urlencode, urlsplit
+          from urllib.request import Request, urlopen
+          from PIL import Image
+          
+          pages=[Path("index.html"),Path("design-v7.html")]
+          names=["photos","mgCoverageExactV7"]
+          base="b08349a6c3c5f181edffb3ab3d3cc0f9a3ee15d2"
+          dest=Path("assets/images/commons-originals")
+          report=Path("operations/2026-12-05-commons-localization.json")
+          limit=20*1024*1024
+          total_limit=100*1024*1024
+          def catalog(s,name):
+              p=re.search(r"\bconst\s+"+name+r"\s*=\s*(?=\{)",s)
+              if not p: raise ValueError("Missing catalog "+name)
+              i=p.end()
+              a,n=json.JSONDecoder().raw_decode(s[i:])
+              return i,i+n,a
+          def norm(s):
+              s=html.unescape(re.sub(r"<[^>]*>"," ",s))
+              return "".join(c for c in unicodedata.normalize("NFKD",s.casefold()) if c.isalnum())
+          def get(url,cap):
+              if urlsplit(url).scheme!="https" or urlsplit(url).hostname not in ("commons.wikimedia.org","upload.wikimedia.org"): raise ValueError("host")
+              req=Request(url,headers={"User-Agent":"MalawiGuidePhotoArchive/1.0 (https://github.com/mconforzi/malawiguide)","Accept":"*/*"})
+              with urlopen(req,timeout=12) as res:
+                  if urlsplit(res.geturl()).hostname not in ("commons.wikimedia.org","upload.wikimedia.org"): raise ValueError("redirect host")
+                  data=res.read(cap+1)
+                  if len(data)>cap: raise ValueError("size cap")
+                  return data
+          def obtain(r):
+              title=unquote(urlsplit(r["source"]).path[len("/wiki/"):]).replace("_"," ")
+              q=urlencode(dict(action="query",format="json",formatversion=2,titles=title,redirects=1,prop="imageinfo",iiprop="url|mime|size|extmetadata|sha1"))
+              p=json.loads(get("https://commons.wikimedia.org/w/api.php?"+q,2*1024*1024))["query"]["pages"]
+              if len(p)!=1: raise ValueError("file resolution")
+              info=p[0]["imageinfo"][0]; meta=info["extmetadata"]
+              lic=meta.get("LicenseShortName",{}).get("value","")
+              artist=meta.get("Artist",{}).get("value","")
+              if norm(lic)!=norm(r["license"]) or not norm(lic).startswith(("ccby","cc0","publicdomain")): raise ValueError("license mismatch: "+lic)
+              if not norm(r["author"]): raise ValueError("author missing")
+              if not norm(lic).startswith("publicdomain") and norm(r["author"]) not in norm(artist): raise ValueError("artist mismatch")
+              url=info["url"]
+              if urlsplit(url).hostname!="upload.wikimedia.org" or "/thumb/" in urlsplit(url).path or info["size"]>limit: raise ValueError("original URL or size")
+              data=get(url,limit)
+              h=hashlib.sha1(data).hexdigest()
+              api_hash=info.get("sha1","").lower()
+              if len(data)!=info["size"] or not api_hash: raise ValueError("size/hash missing")
+              expected=int(api_hash,16) if re.fullmatch(r"[a-f0-9]{40}",api_hash) else int(api_hash,36)
+              if int(h,16)!=expected: raise ValueError("SHA1 mismatch")
+              with Image.open(io.BytesIO(data)) as im:
+                  ext={"JPEG":"jpg","PNG":"png","WEBP":"webp"}.get(im.format)
+                  if not ext or im.size!=(info["width"],info["height"]): raise ValueError("image format/dimensions")
+                  im.verify()
+              return data,ext,dict(author=r["author"],provider_artist=artist,license=lic,license_url=meta.get("LicenseUrl",{}).get("value",""),source=r["source"],original_url=url,width=info["width"],height=info["height"],bytes=len(data),sha1=h)
+          original=pages[1].read_text()
+          if re.sub(r"<title>.*?</title>","",pages[0].read_text(),count=1)!=re.sub(r"<title>.*?</title>","",original,count=1): raise ValueError("entrypoint drift")
+          ok=[]; failed=[]; mapping={}; cache={}; size=0
+          for name in names:
+              _,_,records=catalog(original,name)
+              for k,r in records.items():
+                  if not isinstance(r,dict): continue
+                  u=urlsplit(r.get("url","")); s=urlsplit(r.get("source",""))
+                  if u.hostname not in ("commons.wikimedia.org","upload.wikimedia.org"): continue
+                  try:
+                      if u.scheme!="https" or s.scheme!="https" or s.hostname!="commons.wikimedia.org" or not s.path.startswith("/wiki/File:"): raise ValueError("invalid source")
+                      if not r.get("license") or not r.get("author"): raise ValueError("missing credit")
+                      key=(r["source"],r["author"],r["license"])
+                      if key not in cache:
+                          data,ext,receipt=obtain(r)
+                          digest=hashlib.sha256(data).hexdigest()
+                          path=dest/(digest+"."+ext)
+                          if not path.exists():
+                              if size+len(data)>total_limit: raise ValueError("batch cap")
+                              dest.mkdir(parents=True,exist_ok=True)
+                              path.write_bytes(data); size+=len(data)
+                          cache[key]=(str(path),dict(receipt,sha256=digest))
+                          time.sleep(0.35)
+                      path,receipt=cache[key]
+                      mapping[(name,k)]=path
+                      ok.append(dict(catalog=name,key=k,previous_url=r["url"],path=path,**receipt))
+                      print("VERIFIED",name,k,flush=True)
+                  except Exception as e:
+                      failed.append(dict(catalog=name,key=k,source=r.get("source"),error=str(e)[:250]))
+                      print("UNRESOLVED",name,k,str(e)[:180],flush=True)
+          def rewrite(s):
+              edits=[]
+              for name in names:
+                  start,end,obj=catalog(s,name); old=s[start:end]; new=old
+                  expected=json.loads(old)
+                  for k,r in obj.items():
+                      path=mapping.get((name,k))
+                      if not path: continue
+                      pat=r"("+re.escape(json.dumps(k,ensure_ascii=False))+r'\s*:\s*\{[^{}]*?"url"\s*:\s*)'+re.escape(json.dumps(r["url"],ensure_ascii=False))
+                      new,n=re.subn(pat,lambda m:m.group(1)+json.dumps(path),new,count=1)
+                      if n!=1: raise ValueError("unsafe replacement "+name+" "+k)
+                      expected[k]["url"]=path
+                  if json.loads(new)!=expected: raise ValueError("unexpected catalog edits")
+                  edits.append((start,end,new))
+              for a,b,v in reversed(edits): s=s[:a]+v+s[b:]
+              return s
+          if ok:
+              revised=[rewrite(p.read_text()) for p in pages]
+              if re.sub(r"<title>.*?</title>","",revised[0],count=1)!=re.sub(r"<title>.*?</title>","",revised[1],count=1): raise ValueError("rewritten parity")
+              for p,s in zip(pages,revised): p.write_text(s)
+          report.write_text(json.dumps(dict(project_id="africa-guide",source_base=base,decision_event="africa-guide-v7-wikimedia-localization-owner-decision-20261205",status="STAGED_NOT_RELEASED",verified=len(ok),unresolved=len(failed),total_bytes=size,records=ok,failures=failed,production_modified=False,upscale=False),indent=2,ensure_ascii=False)+"\n")
+          print("RESULT",len(ok),len(failed),size,flush=True)
+          PY
+      - name: Save staged evidence and verified bytes only
+        run: |
+          git config user.name "Malawi Guide staging"
+          git config user.email "actions@users.noreply.github.com"
+          git add index.html design-v7.html operations/2026-12-05-commons-localization.json
+          if test -d assets/images/commons-originals; then git add assets/images/commons-originals; fi
+          git diff --cached --name-only
+          git diff --cached --quiet && exit 0
+          git commit -m "media: stage verified Commons originals and acquisition receipt"
+          git push origin HEAD:refs/heads/media/commons-originals-20261205
