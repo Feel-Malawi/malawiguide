@@ -1,4 +1,4 @@
 {
-  "request_id": "gfs-initial-export-20261204",
-  "purpose": "Initial verified full-series export; no production mutation by runner"
+  "request_id": "gfs-20261205-18CAT",
+  "purpose": "Scheduled read-only NOAA GFS export"
 }
