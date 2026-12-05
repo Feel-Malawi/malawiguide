@@ -14,8 +14,8 @@ jobs:
       - name: Install CPU restoration tools
         run: |
           python -m venv /tmp/restore-v7
-          /tmp/restore-v7/bin/pip install --disable-pip-version-check torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
-          /tmp/restore-v7/bin/pip install --disable-pip-version-check Pillow==11.3.0 numpy==2.2.6
+          /tmp/restore-v7/bin/pip install --disable-pip-version-check torch==2.9.0+cpu --index-url https://download.pytorch.org/whl/cpu
+          /tmp/restore-v7/bin/pip install --disable-pip-version-check Pillow==12.1.0 numpy==2.4.0
       - name: Generate restoration candidates and equal-scale comparison
         run: /tmp/restore-v7/bin/python operations/restore-v7-once.py
       - name: Save review candidates only
