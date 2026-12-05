@@ -1,0 +1,3282 @@
+{
+  "project_id": "africa-guide",
+  "source_base": "341d500f5c72c45d4fbdebe309cd53408f7c2925",
+  "decision_event": "africa-guide-v7-photo-location-integrity-owner-decision-20261205",
+  "state": "STAGED_BROWSER_QA_PASS",
+  "acquired": {
+    "lengwe-national-park": {
+      "url": "assets/images/commons-originals/ddd93749aa4334c7ab1997d6403e2495d0f425e97ee8d77663d5a58752832bb1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lengwe.jpg",
+      "title": "Lengwe National Park landscape (2006)",
+      "author": "Dr. Thomas Wagner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "width": 640,
+      "height": 426,
+      "sha256": "ddd93749aa4334c7ab1997d6403e2495d0f425e97ee8d77663d5a58752832bb1",
+      "bytes": 184039,
+      "sourceDescription": "Lengwe National Park, Malawi: Landscape"
+    },
+    "viphya-highlands": {
+      "url": "assets/images/commons-originals/a49ec5ed24cd561444692fa8a2dc54fedc7b845b19de1bf0163ad8dd6f38a700.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Viphya1.jpg",
+      "title": "Indigenous forest on the Viphya Plateau (2008)",
+      "author": "Dr. Thomas Wagner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "width": 1024,
+      "height": 682,
+      "sha256": "a49ec5ed24cd561444692fa8a2dc54fedc7b845b19de1bf0163ad8dd6f38a700",
+      "bytes": 386398,
+      "sourceDescription": "Indigenous Forest on Viphya Plateau"
+    },
+    "nkhotakota-town": {
+      "url": "assets/images/commons-originals/3d06b62949120c9cf681a426c307da3bd1eac5aa83f95e9ed9b5d35b331f184a.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nkhotakota%2C_Malawi1.jpg",
+      "title": "Houses on the Nkhotakota lakeshore (2006 upload)",
+      "author": "JackyR",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "width": 994,
+      "height": 683,
+      "sha256": "3d06b62949120c9cf681a426c307da3bd1eac5aa83f95e9ed9b5d35b331f184a",
+      "bytes": 582368,
+      "sourceDescription": "Traditional mud and  thatch houses on the beach in  Nkhotakota , on  Lake Malawi ,   Malawi . Reed screens are used to give each house a private outdoor area.To the left, a colonnade of arches show the site of a former building (brick house? covered market?). Taken mid-summer 1997 on film."
+    },
+    "mangochi-forest-reserve": {
+      "url": "assets/images/commons-originals/07f1c098f408b2010adc8f07442e51af39d27fdf7f58bc5b66bdbf118de0c896.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Fort_Johnston_in_present_day_Mangochi%2C_Malawi.jpg",
+      "title": "Fort Johnston in Mangochi Forest Reserve (archival photograph)",
+      "author": "National Archives of Malawi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "width": 1429,
+      "height": 790,
+      "sha256": "07f1c098f408b2010adc8f07442e51af39d27fdf7f58bc5b66bdbf118de0c896",
+      "bytes": 639327,
+      "sourceDescription": "Fort Johnston in present day Mangochi, Malawi"
+    },
+    "dzalanyama-forest-reserve": {
+      "url": "assets/images/commons-originals/c81c5341a1a27beacd5f972341ace0c4f7c8cdc2ba1434eea06f156c8c14a245.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Wiki_1000x750_DZ_3.jpg",
+      "title": "Deforestation in Dzalanyama Forest Reserve (2021)",
+      "author": "Marcel.blankenstein",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "width": 1000,
+      "height": 450,
+      "sha256": "c81c5341a1a27beacd5f972341ace0c4f7c8cdc2ba1434eea06f156c8c14a245",
+      "bytes": 109167,
+      "sourceDescription": "Dzalanyama protected forest reserve illegal deforestation"
+    }
+  },
+  "unresolved_candidates": [
+    {
+      "id": "chongoni-rock-art-area",
+      "source": "Chongoni Rock-Art Area-110126.jpg",
+      "error": "license not approved CC BY-SA 3.0 igo"
+    },
+    {
+      "id": "chizumulu-island",
+      "source": "ISS023-E-35151 - View of Earth - Lake Malawi - Likoma - Ilha Chizumulu (cropped).jpg",
+      "error": "artist mismatch Earth Science and Remote Sensing Unit ,   Lyndon B. Johnson Space Center"
+    }
+  ],
+  "policy": "No misleading regional or property substitute. Source-matched photo or explicit official source link.",
+  "production_modified": false,
+  "upscale": false,
+  "audit": [
+    {
+      "id": "cape-maclear",
+      "name": "Cape Maclear",
+      "cat": "Lake",
+      "hero": {
+        "id": "cape-maclear",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/0dad6fef40a2b529bbb348c5856b60d30aac7fb8ecb9546a5c2a87b938b39a71.jpg",
+        "alt": "Fishing boats at Cape Maclear, October 2017",
+        "source": "https://commons.wikimedia.org/wiki/File:Morning_fish_guys_%40_cape_maclear.jpg",
+        "context": false
+      },
+      "card": {
+        "id": "cape-maclear",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/0dad6fef40a2b529bbb348c5856b60d30aac7fb8ecb9546a5c2a87b938b39a71.jpg",
+        "alt": "Fishing boats at Cape Maclear, October 2017",
+        "source": "https://commons.wikimedia.org/wiki/File:Morning_fish_guys_%40_cape_maclear.jpg",
+        "context": false
+      },
+      "top": {
+        "id": "cape-maclear",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/0dad6fef40a2b529bbb348c5856b60d30aac7fb8ecb9546a5c2a87b938b39a71.jpg",
+        "alt": "Fishing boats at Cape Maclear, October 2017",
+        "source": "https://commons.wikimedia.org/wiki/File:Morning_fish_guys_%40_cape_maclear.jpg",
+        "context": false
+      }
+    },
+    {
+      "id": "mangochi-boadzulu-island",
+      "name": "Mangochi & Boadzulu Island",
+      "cat": "Lake",
+      "hero": {
+        "id": "mangochi-boadzulu-island",
+        "status": "source-matched",
+        "src": "assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
+        "alt": "Mangochi lakeshore · Conforzi Beach House — Lakefront",
+        "source": "http://127.0.0.1:46149/assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
+        "context": false
+      },
+      "card": {
+        "id": "mangochi-boadzulu-island",
+        "status": "source-matched",
+        "src": "assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
+        "alt": "Mangochi lakeshore · Conforzi Beach House — Lakefront",
+        "source": "http://127.0.0.1:46149/assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
+        "context": false
+      },
+      "top": {
+        "id": "mangochi-boadzulu-island",
+        "status": "source-matched",
+        "src": "assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
+        "alt": "Mangochi lakeshore · Conforzi Beach House — Lakefront",
+        "source": "http://127.0.0.1:46149/assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
+        "context": false
+      }
+    },
+    {
+      "id": "likoma-island",
+      "name": "Likoma Island",
+      "cat": "Lake",
+      "hero": {
+        "id": "likoma-island",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/ce9bcc69184d83b4e0bc60ee793293ab13419cae4b66f4892a542372074130bf.jpg",
+        "alt": "Likoma Island (2026)",
+        "source": "https://commons.wikimedia.org/wiki/File:Likoma_Island_Malawi.jpg",
+        "context": false
+      },
+      "card": {
+        "id": "likoma-island",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/ce9bcc69184d83b4e0bc60ee793293ab13419cae4b66f4892a542372074130bf.jpg",
+        "alt": "Likoma Island (2026)",
+        "source": "https://commons.wikimedia.org/wiki/File:Likoma_Island_Malawi.jpg",
+        "context": false
+      },
+      "top": {
+        "id": "likoma-island",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/ce9bcc69184d83b4e0bc60ee793293ab13419cae4b66f4892a542372074130bf.jpg",
+        "alt": "Likoma Island (2026)",
+        "source": "https://commons.wikimedia.org/wiki/File:Likoma_Island_Malawi.jpg",
+        "context": false
+      }
+    },
+    {
+      "id": "nkhata-bay",
+      "name": "Nkhata Bay",
+      "cat": "Lake",
+      "hero": {
+        "id": "nkhata-bay",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/1085d04660533cd8e2763c4538c9173798b2aba07fe0c7c6810730fedf418791.jpg",
+        "alt": "Nkhata Bay (2014)",
+        "source": "https://commons.wikimedia.org/wiki/File:Nkhata_Bay_Lake_Malawi.jpg",
+        "context": false
+      },
+      "card": {
+        "id": "nkhata-bay",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/1085d04660533cd8e2763c4538c9173798b2aba07fe0c7c6810730fedf418791.jpg",
+        "alt": "Nkhata Bay (2014)",
+        "source": "https://commons.wikimedia.org/wiki/File:Nkhata_Bay_Lake_Malawi.jpg",
+        "context": false
+      },
+      "top": {
+        "id": "nkhata-bay",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/1085d04660533cd8e2763c4538c9173798b2aba07fe0c7c6810730fedf418791.jpg",
+        "alt": "Nkhata Bay (2014)",
+        "source": "https://commons.wikimedia.org/wiki/File:Nkhata_Bay_Lake_Malawi.jpg",
+        "context": false
+      }
+    },
+    {
+      "id": "senga-bay",
+      "name": "Senga Bay",
+      "cat": "Lake",
+      "hero": {
+        "id": "senga-bay",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/6879b6e564ba3080b885c8f03c99c096c4f6c27462983de3b831c02bbe0f326e.jpg",
+        "alt": "Senga Bay beach (2008)",
+        "source": "https://commons.wikimedia.org/wiki/File:Senga_Bay_Strand.JPG",
+        "context": false
+      },
+      "card": {
+        "id": "senga-bay",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/6879b6e564ba3080b885c8f03c99c096c4f6c27462983de3b831c02bbe0f326e.jpg",
+        "alt": "Senga Bay beach (2008)",
+        "source": "https://commons.wikimedia.org/wiki/File:Senga_Bay_Strand.JPG",
+        "context": false
+      },
+      "top": {
+        "id": "senga-bay",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/6879b6e564ba3080b885c8f03c99c096c4f6c27462983de3b831c02bbe0f326e.jpg",
+        "alt": "Senga Bay beach (2008)",
+        "source": "https://commons.wikimedia.org/wiki/File:Senga_Bay_Strand.JPG",
+        "context": false
+      }
+    },
+    {
+      "id": "chintheche",
+      "name": "Chintheche",
+      "cat": "Lake",
+      "hero": {
+        "id": "chintheche",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://visitmalawi.mw/northern-region/",
+        "context": false
+      },
+      "card": {
+        "id": "chintheche",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://visitmalawi.mw/northern-region/",
+        "context": false
+      },
+      "top": {
+        "id": "chintheche",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://visitmalawi.mw/northern-region/",
+        "context": false
+      }
+    },
+    {
+      "id": "liwonde-national-park",
+      "name": "Liwonde National Park",
+      "cat": "Safari",
+      "hero": {
+        "id": "liwonde-national-park",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/acd08d41f43825c0707cf154cbadd2c7a4890bc615211cd1b13742febe53c19e.jpg",
+        "alt": "Elephant herd in Liwonde National Park, Malawi (2014)",
+        "source": "https://commons.wikimedia.org/wiki/File:Elephants_I_(15060901612).jpg",
+        "context": false
+      },
+      "card": {
+        "id": "liwonde-national-park",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/acd08d41f43825c0707cf154cbadd2c7a4890bc615211cd1b13742febe53c19e.jpg",
+        "alt": "Elephant herd in Liwonde National Park, Malawi (2014)",
+        "source": "https://commons.wikimedia.org/wiki/File:Elephants_I_(15060901612).jpg",
+        "context": false
+      },
+      "top": {
+        "id": "liwonde-national-park",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/acd08d41f43825c0707cf154cbadd2c7a4890bc615211cd1b13742febe53c19e.jpg",
+        "alt": "Elephant herd in Liwonde National Park, Malawi (2014)",
+        "source": "https://commons.wikimedia.org/wiki/File:Elephants_I_(15060901612).jpg",
+        "context": false
+      }
+    },
+    {
+      "id": "majete-wildlife-reserve",
+      "name": "Majete Wildlife Reserve",
+      "cat": "Safari",
+      "hero": {
+        "id": "majete-wildlife-reserve",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/f5d67302a0f938b378084387dcf1a0a9b6d5d00119ca470ff3a5c915ef4b3c09.jpg",
+        "alt": "An elephant in Majete Wildlife Reserve",
+        "source": "https://commons.wikimedia.org/wiki/File:Elephant_at_Majete_wildlife_reserve.jpg",
+        "context": false
+      },
+      "card": {
+        "id": "majete-wildlife-reserve",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/f5d67302a0f938b378084387dcf1a0a9b6d5d00119ca470ff3a5c915ef4b3c09.jpg",
+        "alt": "An elephant in Majete Wildlife Reserve",
+        "source": "https://commons.wikimedia.org/wiki/File:Elephant_at_Majete_wildlife_reserve.jpg",
+        "context": false
+      },
+      "top": {
+        "id": "majete-wildlife-reserve",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/f5d67302a0f938b378084387dcf1a0a9b6d5d00119ca470ff3a5c915ef4b3c09.jpg",
+        "alt": "An elephant in Majete Wildlife Reserve",
+        "source": "https://commons.wikimedia.org/wiki/File:Elephant_at_Majete_wildlife_reserve.jpg",
+        "context": false
+      }
+    },
+    {
+      "id": "nkhotakota-wildlife-reserve",
+      "name": "Nkhotakota Wildlife Reserve",
+      "cat": "Safari",
+      "hero": {
+        "id": "nkhotakota-wildlife-reserve",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/83af8e2ba2aacb2c0aa2a209d2471e3a7cce85deb8ad218a9574d308b2c88024.jpg",
+        "alt": "Nkhotakota Wildlife Reserve (2007)",
+        "source": "https://commons.wikimedia.org/wiki/File:Nkhotakota_Wildlife_Reserve%2C_Malawi_%282498415131%29.jpg",
+        "context": false
+      },
+      "card": {
+        "id": "nkhotakota-wildlife-reserve",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/83af8e2ba2aacb2c0aa2a209d2471e3a7cce85deb8ad218a9574d308b2c88024.jpg",
+        "alt": "Nkhotakota Wildlife Reserve (2007)",
+        "source": "https://commons.wikimedia.org/wiki/File:Nkhotakota_Wildlife_Reserve%2C_Malawi_%282498415131%29.jpg",
+        "context": false
+      },
+      "top": {
+        "id": "nkhotakota-wildlife-reserve",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/83af8e2ba2aacb2c0aa2a209d2471e3a7cce85deb8ad218a9574d308b2c88024.jpg",
+        "alt": "Nkhotakota Wildlife Reserve (2007)",
+        "source": "https://commons.wikimedia.org/wiki/File:Nkhotakota_Wildlife_Reserve%2C_Malawi_%282498415131%29.jpg",
+        "context": false
+      }
+    },
+    {
+      "id": "nyika-national-park",
+      "name": "Nyika National Park",
+      "cat": "Safari",
+      "hero": {
+        "id": "nyika-national-park",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/de8205cd8c644aed3839b7134a2f9eedfa36df4fd2614ba07e4c6ce52348b371.jpg",
+        "alt": "Nyika Plateau grasslands, June 2005",
+        "source": "https://commons.wikimedia.org/wiki/File:Nyika_grassland.jpg",
+        "context": false
+      },
+      "card": {
+        "id": "nyika-national-park",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/de8205cd8c644aed3839b7134a2f9eedfa36df4fd2614ba07e4c6ce52348b371.jpg",
+        "alt": "Nyika Plateau grasslands, June 2005",
+        "source": "https://commons.wikimedia.org/wiki/File:Nyika_grassland.jpg",
+        "context": false
+      },
+      "top": {
+        "id": "nyika-national-park",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/de8205cd8c644aed3839b7134a2f9eedfa36df4fd2614ba07e4c6ce52348b371.jpg",
+        "alt": "Nyika Plateau grasslands, June 2005",
+        "source": "https://commons.wikimedia.org/wiki/File:Nyika_grassland.jpg",
+        "context": false
+      }
+    },
+    {
+      "id": "vwaza-marsh-wildlife-reserve",
+      "name": "Vwaza Marsh Wildlife Reserve",
+      "cat": "Safari",
+      "hero": {
+        "id": "vwaza-marsh-wildlife-reserve",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/9e119a358085ed5d98045ee95c14979fefe26327d1ca0270ebf62bb8ba4bf198.jpg",
+        "alt": "Lake Kazuni in Vwaza Marsh (2005)",
+        "source": "https://commons.wikimedia.org/wiki/File:Lake_Kazuni_2.jpg",
+        "context": false
+      },
+      "card": {
+        "id": "vwaza-marsh-wildlife-reserve",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/9e119a358085ed5d98045ee95c14979fefe26327d1ca0270ebf62bb8ba4bf198.jpg",
+        "alt": "Lake Kazuni in Vwaza Marsh (2005)",
+        "source": "https://commons.wikimedia.org/wiki/File:Lake_Kazuni_2.jpg",
+        "context": false
+      },
+      "top": {
+        "id": "vwaza-marsh-wildlife-reserve",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/9e119a358085ed5d98045ee95c14979fefe26327d1ca0270ebf62bb8ba4bf198.jpg",
+        "alt": "Lake Kazuni in Vwaza Marsh (2005)",
+        "source": "https://commons.wikimedia.org/wiki/File:Lake_Kazuni_2.jpg",
+        "context": false
+      }
+    },
+    {
+      "id": "mount-mulanje",
+      "name": "Mount Mulanje",
+      "cat": "Mountains",
+      "hero": {
+        "id": "mount-mulanje",
+        "status": "source-matched",
+        "src": "assets/images/destinations/mount-mulanje-hero-8699.jpeg",
+        "alt": "Mount Mulanje — tea fields and mountain at sunset",
+        "source": "http://127.0.0.1:46149/assets/images/destinations/mount-mulanje-hero-8699.jpeg",
+        "context": false
+      },
+      "card": {
+        "id": "mount-mulanje",
+        "status": "source-matched",
+        "src": "assets/images/destinations/mount-mulanje-hero-8699.jpeg",
+        "alt": "Mount Mulanje — tea fields and mountain at sunset",
+        "source": "http://127.0.0.1:46149/assets/images/destinations/mount-mulanje-hero-8699.jpeg",
+        "context": false
+      },
+      "top": {
+        "id": "mount-mulanje",
+        "status": "source-matched",
+        "src": "assets/images/destinations/mount-mulanje-hero-8699.jpeg",
+        "alt": "Mount Mulanje — tea fields and mountain at sunset",
+        "source": "http://127.0.0.1:46149/assets/images/destinations/mount-mulanje-hero-8699.jpeg",
+        "context": false
+      }
+    },
+    {
+      "id": "zomba-plateau",
+      "name": "Zomba Plateau",
+      "cat": "Mountains",
+      "hero": {
+        "id": "zomba-plateau",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/3fc9ef8c803fc30f87a48cd510fa8b0027dc17f564693da56c4beb13aff7e16a.jpg",
+        "alt": "Ku Chawe, Zomba Plateau (2023)",
+        "source": "https://commons.wikimedia.org/wiki/File:Zomba_Plateau_1.jpg",
+        "context": false
+      },
+      "card": {
+        "id": "zomba-plateau",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/3fc9ef8c803fc30f87a48cd510fa8b0027dc17f564693da56c4beb13aff7e16a.jpg",
+        "alt": "Ku Chawe, Zomba Plateau (2023)",
+        "source": "https://commons.wikimedia.org/wiki/File:Zomba_Plateau_1.jpg",
+        "context": false
+      },
+      "top": {
+        "id": "zomba-plateau",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/3fc9ef8c803fc30f87a48cd510fa8b0027dc17f564693da56c4beb13aff7e16a.jpg",
+        "alt": "Ku Chawe, Zomba Plateau (2023)",
+        "source": "https://commons.wikimedia.org/wiki/File:Zomba_Plateau_1.jpg",
+        "context": false
+      }
+    },
+    {
+      "id": "satemwa-thyolo-tea-estates",
+      "name": "Satemwa & Thyolo tea estates",
+      "cat": "Tea & Coffee",
+      "hero": {
+        "id": "satemwa-thyolo-tea-estates",
+        "status": "source-matched",
+        "src": "assets/images/destinations/thyolo-tea-hero-8716.jpeg",
+        "alt": "Tea estates and flowering gardens",
+        "source": "http://127.0.0.1:46149/assets/images/destinations/thyolo-tea-hero-8716.jpeg",
+        "context": false
+      },
+      "card": {
+        "id": "satemwa-thyolo-tea-estates",
+        "status": "source-matched",
+        "src": "assets/images/destinations/thyolo-tea-hero-8716.jpeg",
+        "alt": "Tea estates and flowering gardens",
+        "source": "http://127.0.0.1:46149/assets/images/destinations/thyolo-tea-hero-8716.jpeg",
+        "context": false
+      },
+      "top": {
+        "id": "satemwa-thyolo-tea-estates",
+        "status": "source-matched",
+        "src": "assets/images/destinations/thyolo-tea-hero-8716.jpeg",
+        "alt": "Tea estates and flowering gardens",
+        "source": "http://127.0.0.1:46149/assets/images/destinations/thyolo-tea-hero-8716.jpeg",
+        "context": false
+      }
+    },
+    {
+      "id": "livingstonia",
+      "name": "Livingstonia",
+      "cat": "Culture",
+      "hero": {
+        "id": "livingstonia",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/7e5477fd0a85ece6d38fe9100cc8797f16d1370a2fd73db361a414397823638e.jpg",
+        "alt": "Livingstonia Mission Church (2011)",
+        "source": "https://commons.wikimedia.org/wiki/File:Livingstonia_Mission_Church.jpg",
+        "context": false
+      },
+      "card": {
+        "id": "livingstonia",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/7e5477fd0a85ece6d38fe9100cc8797f16d1370a2fd73db361a414397823638e.jpg",
+        "alt": "Livingstonia Mission Church (2011)",
+        "source": "https://commons.wikimedia.org/wiki/File:Livingstonia_Mission_Church.jpg",
+        "context": false
+      },
+      "top": {
+        "id": "livingstonia",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/7e5477fd0a85ece6d38fe9100cc8797f16d1370a2fd73db361a414397823638e.jpg",
+        "alt": "Livingstonia Mission Church (2011)",
+        "source": "https://commons.wikimedia.org/wiki/File:Livingstonia_Mission_Church.jpg",
+        "context": false
+      }
+    },
+    {
+      "id": "chongoni-rock-art-area",
+      "name": "Chongoni Rock-Art Area",
+      "cat": "Culture",
+      "hero": {
+        "id": "chongoni-rock-art-area",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://whc.unesco.org/en/list/476/",
+        "context": false
+      },
+      "card": {
+        "id": "chongoni-rock-art-area",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://whc.unesco.org/en/list/476/",
+        "context": false
+      },
+      "top": {
+        "id": "chongoni-rock-art-area",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://whc.unesco.org/en/list/476/",
+        "context": false
+      }
+    },
+    {
+      "id": "mua-mission-kungoni",
+      "name": "Mua Mission & Kungoni",
+      "cat": "Culture",
+      "hero": {
+        "id": "mua-mission-kungoni",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/1c030bfd749c7e590b52bb22365f9dc2c562daa764e2c773891ed5ae098313f7.jpg",
+        "alt": "Mua Mission, Malawi (2007 upload)",
+        "source": "https://commons.wikimedia.org/wiki/File:Mua_mission_malawi.jpg",
+        "context": false
+      },
+      "card": {
+        "id": "mua-mission-kungoni",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/1c030bfd749c7e590b52bb22365f9dc2c562daa764e2c773891ed5ae098313f7.jpg",
+        "alt": "Mua Mission, Malawi (2007 upload)",
+        "source": "https://commons.wikimedia.org/wiki/File:Mua_mission_malawi.jpg",
+        "context": false
+      },
+      "top": {
+        "id": "mua-mission-kungoni",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/1c030bfd749c7e590b52bb22365f9dc2c562daa764e2c773891ed5ae098313f7.jpg",
+        "alt": "Mua Mission, Malawi (2007 upload)",
+        "source": "https://commons.wikimedia.org/wiki/File:Mua_mission_malawi.jpg",
+        "context": false
+      }
+    },
+    {
+      "id": "lilongwe",
+      "name": "Lilongwe",
+      "cat": "Culture",
+      "hero": {
+        "id": "lilongwe",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/b227e9e529fd304cc1b698fc49a5033ddf87940519530b30a0141b8b19cd7b23.jpg",
+        "alt": "Lilongwe (2022)",
+        "source": "https://commons.wikimedia.org/wiki/File:Lilongwe%2C_Capital_city_of_Malawi.jpg",
+        "context": false
+      },
+      "card": {
+        "id": "lilongwe",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/b227e9e529fd304cc1b698fc49a5033ddf87940519530b30a0141b8b19cd7b23.jpg",
+        "alt": "Lilongwe (2022)",
+        "source": "https://commons.wikimedia.org/wiki/File:Lilongwe%2C_Capital_city_of_Malawi.jpg",
+        "context": false
+      },
+      "top": {
+        "id": "lilongwe",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/b227e9e529fd304cc1b698fc49a5033ddf87940519530b30a0141b8b19cd7b23.jpg",
+        "alt": "Lilongwe (2022)",
+        "source": "https://commons.wikimedia.org/wiki/File:Lilongwe%2C_Capital_city_of_Malawi.jpg",
+        "context": false
+      }
+    },
+    {
+      "id": "blantyre",
+      "name": "Blantyre",
+      "cat": "Culture",
+      "hero": {
+        "id": "blantyre",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/96175a1b6f08aeaf9829392c135f309880622a151d62966ae96f5e234207d04d.jpg",
+        "alt": "Historic photograph of Mandala House, Blantyre",
+        "source": "https://commons.wikimedia.org/wiki/File:Old_Mandala_house%2C_Malawi_oldest_standing_building%2C_Blantyre.jpg",
+        "context": false
+      },
+      "card": {
+        "id": "blantyre",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/96175a1b6f08aeaf9829392c135f309880622a151d62966ae96f5e234207d04d.jpg",
+        "alt": "Historic photograph of Mandala House, Blantyre",
+        "source": "https://commons.wikimedia.org/wiki/File:Old_Mandala_house%2C_Malawi_oldest_standing_building%2C_Blantyre.jpg",
+        "context": false
+      },
+      "top": {
+        "id": "blantyre",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/96175a1b6f08aeaf9829392c135f309880622a151d62966ae96f5e234207d04d.jpg",
+        "alt": "Historic photograph of Mandala House, Blantyre",
+        "source": "https://commons.wikimedia.org/wiki/File:Old_Mandala_house%2C_Malawi_oldest_standing_building%2C_Blantyre.jpg",
+        "context": false
+      }
+    },
+    {
+      "id": "conforzi-lake-house",
+      "name": "Conforzi Lake House",
+      "cat": "Stays",
+      "hero": {
+        "id": "conforzi-lake-house",
+        "status": "source-matched",
+        "src": "assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
+        "alt": "Conforzi Lake House — Pool veranda",
+        "source": "http://127.0.0.1:46149/assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
+        "context": false
+      },
+      "card": {
+        "id": "conforzi-lake-house",
+        "status": "source-matched",
+        "src": "assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
+        "alt": "Conforzi Lake House — Pool veranda",
+        "source": "http://127.0.0.1:46149/assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
+        "context": false
+      },
+      "top": {
+        "id": "conforzi-lake-house",
+        "status": "source-matched",
+        "src": "assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
+        "alt": "Conforzi Lake House — Pool veranda",
+        "source": "http://127.0.0.1:46149/assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
+        "context": false
+      }
+    },
+    {
+      "id": "conforzi-beach-house",
+      "name": "Conforzi Beach House",
+      "cat": "Stays",
+      "hero": {
+        "id": "conforzi-beach-house",
+        "status": "source-matched",
+        "src": "assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
+        "alt": "Conforzi Beach House — Pool facade wide",
+        "source": "http://127.0.0.1:46149/assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
+        "context": false
+      },
+      "card": {
+        "id": "conforzi-beach-house",
+        "status": "source-matched",
+        "src": "assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
+        "alt": "Conforzi Beach House — Pool facade wide",
+        "source": "http://127.0.0.1:46149/assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
+        "context": false
+      },
+      "top": {
+        "id": "conforzi-beach-house",
+        "status": "source-matched",
+        "src": "assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
+        "alt": "Conforzi Beach House — Pool facade wide",
+        "source": "http://127.0.0.1:46149/assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
+        "context": false
+      }
+    },
+    {
+      "id": "mvuu-lodge",
+      "name": "Mvuu Lodge",
+      "cat": "Stays",
+      "hero": {
+        "id": "mvuu-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/",
+        "context": false
+      },
+      "card": {
+        "id": "mvuu-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/",
+        "context": false
+      },
+      "top": {
+        "id": "mvuu-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/",
+        "context": false
+      }
+    },
+    {
+      "id": "kuthengo-camp",
+      "name": "Kuthengo Camp",
+      "cat": "Stays",
+      "hero": {
+        "id": "kuthengo-camp",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/",
+        "context": false
+      },
+      "card": {
+        "id": "kuthengo-camp",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/",
+        "context": false
+      },
+      "top": {
+        "id": "kuthengo-camp",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/",
+        "context": false
+      }
+    },
+    {
+      "id": "mkulumadzi-lodge",
+      "name": "Mkulumadzi Lodge",
+      "cat": "Stays",
+      "hero": {
+        "id": "mkulumadzi-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/",
+        "context": false
+      },
+      "card": {
+        "id": "mkulumadzi-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/",
+        "context": false
+      },
+      "top": {
+        "id": "mkulumadzi-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/",
+        "context": false
+      }
+    },
+    {
+      "id": "huntingdon-house",
+      "name": "Huntingdon House",
+      "cat": "Stays",
+      "hero": {
+        "id": "huntingdon-house",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.satemwalodges.com/",
+        "context": false
+      },
+      "card": {
+        "id": "huntingdon-house",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.satemwalodges.com/",
+        "context": false
+      },
+      "top": {
+        "id": "huntingdon-house",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.satemwalodges.com/",
+        "context": false
+      }
+    },
+    {
+      "id": "zomba-forest-lodge",
+      "name": "Zomba Forest Lodge",
+      "cat": "Stays",
+      "hero": {
+        "id": "zomba-forest-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.zombaforestlodge.com/",
+        "context": false
+      },
+      "card": {
+        "id": "zomba-forest-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.zombaforestlodge.com/",
+        "context": false
+      },
+      "top": {
+        "id": "zomba-forest-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.zombaforestlodge.com/",
+        "context": false
+      }
+    },
+    {
+      "id": "mumbo-island-camp",
+      "name": "Mumbo Island Camp",
+      "cat": "Stays",
+      "hero": {
+        "id": "mumbo-island-camp",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/490d1a78270c19b9e8c6cf99de5286dca77dad883c6d1daead2b61a17482a9a4.jpg",
+        "alt": "Mumbo Island jetty, December 2013",
+        "source": "https://commons.wikimedia.org/wiki/File:Mumbo_Island_jetty.jpg",
+        "context": false
+      },
+      "card": {
+        "id": "mumbo-island-camp",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/490d1a78270c19b9e8c6cf99de5286dca77dad883c6d1daead2b61a17482a9a4.jpg",
+        "alt": "Mumbo Island jetty, December 2013",
+        "source": "https://commons.wikimedia.org/wiki/File:Mumbo_Island_jetty.jpg",
+        "context": false
+      },
+      "top": {
+        "id": "mumbo-island-camp",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/490d1a78270c19b9e8c6cf99de5286dca77dad883c6d1daead2b61a17482a9a4.jpg",
+        "alt": "Mumbo Island jetty, December 2013",
+        "source": "https://commons.wikimedia.org/wiki/File:Mumbo_Island_jetty.jpg",
+        "context": false
+      }
+    },
+    {
+      "id": "kaya-mawa",
+      "name": "Kaya Mawa",
+      "cat": "Stays",
+      "hero": {
+        "id": "kaya-mawa",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://greensafaris.com/kaya-mawa/",
+        "context": false
+      },
+      "card": {
+        "id": "kaya-mawa",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://greensafaris.com/kaya-mawa/",
+        "context": false
+      },
+      "top": {
+        "id": "kaya-mawa",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://greensafaris.com/kaya-mawa/",
+        "context": false
+      }
+    },
+    {
+      "id": "blue-zebra-island-lodge",
+      "name": "Blue Zebra Island Lodge",
+      "cat": "Stays",
+      "hero": {
+        "id": "blue-zebra-island-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://bluezebra.mw/",
+        "context": false
+      },
+      "card": {
+        "id": "blue-zebra-island-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://bluezebra.mw/",
+        "context": false
+      },
+      "top": {
+        "id": "blue-zebra-island-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://bluezebra.mw/",
+        "context": false
+      }
+    },
+    {
+      "id": "pumulani-lodge",
+      "name": "Pumulani Lodge",
+      "cat": "Stays",
+      "hero": {
+        "id": "pumulani-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/",
+        "context": false
+      },
+      "card": {
+        "id": "pumulani-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/",
+        "context": false
+      },
+      "top": {
+        "id": "pumulani-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/",
+        "context": false
+      }
+    },
+    {
+      "id": "thawale-lodge",
+      "name": "Thawale Lodge",
+      "cat": "Stays",
+      "hero": {
+        "id": "thawale-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://visitmajete.org/thawale-lodge/",
+        "context": false
+      },
+      "card": {
+        "id": "thawale-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://visitmajete.org/thawale-lodge/",
+        "context": false
+      },
+      "top": {
+        "id": "thawale-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://visitmajete.org/thawale-lodge/",
+        "context": false
+      }
+    },
+    {
+      "id": "pure-likoma",
+      "name": "Pure Likoma",
+      "cat": "Stays",
+      "hero": {
+        "id": "pure-likoma",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://purelikoma.com/",
+        "context": false
+      },
+      "card": {
+        "id": "pure-likoma",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://purelikoma.com/",
+        "context": false
+      },
+      "top": {
+        "id": "pure-likoma",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://purelikoma.com/",
+        "context": false
+      }
+    },
+    {
+      "id": "safari-beach-lodge",
+      "name": "Safari Beach Lodge",
+      "cat": "Stays",
+      "hero": {
+        "id": "safari-beach-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://sblmalawi.com/",
+        "context": false
+      },
+      "card": {
+        "id": "safari-beach-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://sblmalawi.com/",
+        "context": false
+      },
+      "top": {
+        "id": "safari-beach-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://sblmalawi.com/",
+        "context": false
+      }
+    },
+    {
+      "id": "ntchisi-forest-lodge",
+      "name": "Ntchisi Forest Lodge",
+      "cat": "Stays",
+      "hero": {
+        "id": "ntchisi-forest-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.thecommonage.mw/lodge",
+        "context": false
+      },
+      "card": {
+        "id": "ntchisi-forest-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.thecommonage.mw/lodge",
+        "context": false
+      },
+      "top": {
+        "id": "ntchisi-forest-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.thecommonage.mw/lodge",
+        "context": false
+      }
+    },
+    {
+      "id": "makuzi-beach-lodge",
+      "name": "Makuzi Beach Lodge",
+      "cat": "Stays",
+      "hero": {
+        "id": "makuzi-beach-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.makuzibeachlodge.com/",
+        "context": false
+      },
+      "card": {
+        "id": "makuzi-beach-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.makuzibeachlodge.com/",
+        "context": false
+      },
+      "top": {
+        "id": "makuzi-beach-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.makuzibeachlodge.com/",
+        "context": false
+      }
+    },
+    {
+      "id": "wheelhouse-marina",
+      "name": "Wheelhouse Marina",
+      "cat": "Stays",
+      "hero": {
+        "id": "wheelhouse-marina",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.africaguide.com/accomm/index.php?ItemID=761",
+        "context": false
+      },
+      "card": {
+        "id": "wheelhouse-marina",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.africaguide.com/accomm/index.php?ItemID=761",
+        "context": false
+      },
+      "top": {
+        "id": "wheelhouse-marina",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.africaguide.com/accomm/index.php?ItemID=761",
+        "context": false
+      }
+    },
+    {
+      "id": "tongole-wilderness-lodge",
+      "name": "Tongole Wilderness Lodge",
+      "cat": "Stays",
+      "hero": {
+        "id": "tongole-wilderness-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://tongole.com/",
+        "context": false
+      },
+      "card": {
+        "id": "tongole-wilderness-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://tongole.com/",
+        "context": false
+      },
+      "top": {
+        "id": "tongole-wilderness-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://tongole.com/",
+        "context": false
+      }
+    },
+    {
+      "id": "chembe-eagles-nest",
+      "name": "Chembe Eagles Nest",
+      "cat": "Stays",
+      "hero": {
+        "id": "chembe-eagles-nest",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.chembenest.com/about.html",
+        "context": false
+      },
+      "card": {
+        "id": "chembe-eagles-nest",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.chembenest.com/about.html",
+        "context": false
+      },
+      "top": {
+        "id": "chembe-eagles-nest",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.chembenest.com/about.html",
+        "context": false
+      }
+    },
+    {
+      "id": "kasungu-national-park",
+      "name": "Kasungu National Park",
+      "cat": "Safari",
+      "hero": {
+        "id": "kasungu-national-park",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/42c9ab98e6c56f1dd0756b5acad778aafe3980aa2b13323f4606ce929dcb5dca.jpg",
+        "alt": "Lifupa Dam, Kasungu National Park (2008)",
+        "source": "https://commons.wikimedia.org/wiki/File:Kasungu_lifupa2.jpg",
+        "context": false
+      },
+      "card": {
+        "id": "kasungu-national-park",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/42c9ab98e6c56f1dd0756b5acad778aafe3980aa2b13323f4606ce929dcb5dca.jpg",
+        "alt": "Lifupa Dam, Kasungu National Park (2008)",
+        "source": "https://commons.wikimedia.org/wiki/File:Kasungu_lifupa2.jpg",
+        "context": false
+      },
+      "top": {
+        "id": "kasungu-national-park",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/42c9ab98e6c56f1dd0756b5acad778aafe3980aa2b13323f4606ce929dcb5dca.jpg",
+        "alt": "Lifupa Dam, Kasungu National Park (2008)",
+        "source": "https://commons.wikimedia.org/wiki/File:Kasungu_lifupa2.jpg",
+        "context": false
+      }
+    },
+    {
+      "id": "lengwe-national-park",
+      "name": "Lengwe National Park",
+      "cat": "Safari",
+      "hero": {
+        "id": "lengwe-national-park",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/ddd93749aa4334c7ab1997d6403e2495d0f425e97ee8d77663d5a58752832bb1.jpg",
+        "alt": "Lengwe National Park landscape (2006)",
+        "source": "https://commons.wikimedia.org/wiki/File:Lengwe.jpg",
+        "context": false
+      },
+      "card": {
+        "id": "lengwe-national-park",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/ddd93749aa4334c7ab1997d6403e2495d0f425e97ee8d77663d5a58752832bb1.jpg",
+        "alt": "Lengwe National Park landscape (2006)",
+        "source": "https://commons.wikimedia.org/wiki/File:Lengwe.jpg",
+        "context": false
+      },
+      "top": {
+        "id": "lengwe-national-park",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/ddd93749aa4334c7ab1997d6403e2495d0f425e97ee8d77663d5a58752832bb1.jpg",
+        "alt": "Lengwe National Park landscape (2006)",
+        "source": "https://commons.wikimedia.org/wiki/File:Lengwe.jpg",
+        "context": false
+      }
+    },
+    {
+      "id": "ntchisi-forest-reserve",
+      "name": "Ntchisi Forest Reserve",
+      "cat": "Mountains",
+      "hero": {
+        "id": "ntchisi-forest-reserve",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/regions/central-malawi/",
+        "context": false
+      },
+      "card": {
+        "id": "ntchisi-forest-reserve",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/regions/central-malawi/",
+        "context": false
+      },
+      "top": {
+        "id": "ntchisi-forest-reserve",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/regions/central-malawi/",
+        "context": false
+      }
+    },
+    {
+      "id": "dzalanyama-forest-reserve",
+      "name": "Dzalanyama Forest Reserve",
+      "cat": "Mountains",
+      "hero": {
+        "id": "dzalanyama-forest-reserve",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/c81c5341a1a27beacd5f972341ace0c4f7c8cdc2ba1434eea06f156c8c14a245.jpg",
+        "alt": "Deforestation in Dzalanyama Forest Reserve (2021)",
+        "source": "https://commons.wikimedia.org/wiki/File:Wiki_1000x750_DZ_3.jpg",
+        "context": false
+      },
+      "card": {
+        "id": "dzalanyama-forest-reserve",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/c81c5341a1a27beacd5f972341ace0c4f7c8cdc2ba1434eea06f156c8c14a245.jpg",
+        "alt": "Deforestation in Dzalanyama Forest Reserve (2021)",
+        "source": "https://commons.wikimedia.org/wiki/File:Wiki_1000x750_DZ_3.jpg",
+        "context": false
+      },
+      "top": {
+        "id": "dzalanyama-forest-reserve",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/c81c5341a1a27beacd5f972341ace0c4f7c8cdc2ba1434eea06f156c8c14a245.jpg",
+        "alt": "Deforestation in Dzalanyama Forest Reserve (2021)",
+        "source": "https://commons.wikimedia.org/wiki/File:Wiki_1000x750_DZ_3.jpg",
+        "context": false
+      }
+    },
+    {
+      "id": "lake-chilwa",
+      "name": "Lake Chilwa",
+      "cat": "Lake",
+      "hero": {
+        "id": "lake-chilwa",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/7368166ca0ec94231549ad8f3f440cef664af95f0e653ade480525b7cf30bfaa.jpg",
+        "alt": "Western shore of Lake Chilwa (2014)",
+        "source": "https://commons.wikimedia.org/wiki/File:Lakechilwa.jpg",
+        "context": false
+      },
+      "card": {
+        "id": "lake-chilwa",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/7368166ca0ec94231549ad8f3f440cef664af95f0e653ade480525b7cf30bfaa.jpg",
+        "alt": "Western shore of Lake Chilwa (2014)",
+        "source": "https://commons.wikimedia.org/wiki/File:Lakechilwa.jpg",
+        "context": false
+      },
+      "top": {
+        "id": "lake-chilwa",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/7368166ca0ec94231549ad8f3f440cef664af95f0e653ade480525b7cf30bfaa.jpg",
+        "alt": "Western shore of Lake Chilwa (2014)",
+        "source": "https://commons.wikimedia.org/wiki/File:Lakechilwa.jpg",
+        "context": false
+      }
+    },
+    {
+      "id": "lilongwe-wildlife-centre",
+      "name": "Lilongwe Wildlife Centre",
+      "cat": "Culture",
+      "hero": {
+        "id": "lilongwe-wildlife-centre",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/0250424562e7e208e7a6abbe45c9c625ef6b7dd820092f224fa96b2cfeb9d7c1.jpg",
+        "alt": "Lilongwe Wildlife Centre entrance (2018)",
+        "source": "https://commons.wikimedia.org/wiki/File:Lilongwe_Wildlife_Centre_-_entrance_-_Jan_2018.jpg",
+        "context": false
+      },
+      "card": {
+        "id": "lilongwe-wildlife-centre",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/0250424562e7e208e7a6abbe45c9c625ef6b7dd820092f224fa96b2cfeb9d7c1.jpg",
+        "alt": "Lilongwe Wildlife Centre entrance (2018)",
+        "source": "https://commons.wikimedia.org/wiki/File:Lilongwe_Wildlife_Centre_-_entrance_-_Jan_2018.jpg",
+        "context": false
+      },
+      "top": {
+        "id": "lilongwe-wildlife-centre",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/0250424562e7e208e7a6abbe45c9c625ef6b7dd820092f224fa96b2cfeb9d7c1.jpg",
+        "alt": "Lilongwe Wildlife Centre entrance (2018)",
+        "source": "https://commons.wikimedia.org/wiki/File:Lilongwe_Wildlife_Centre_-_entrance_-_Jan_2018.jpg",
+        "context": false
+      }
+    },
+    {
+      "id": "dedza-pottery",
+      "name": "Dedza Pottery",
+      "cat": "Culture",
+      "hero": {
+        "id": "dedza-pottery",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://visitmalawi.mw/central-region/",
+        "context": false
+      },
+      "card": {
+        "id": "dedza-pottery",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://visitmalawi.mw/central-region/",
+        "context": false
+      },
+      "top": {
+        "id": "dedza-pottery",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://visitmalawi.mw/central-region/",
+        "context": false
+      }
+    },
+    {
+      "id": "karonga-cultural-and-museum-centre",
+      "name": "Karonga Cultural and Museum Centre",
+      "cat": "Culture",
+      "hero": {
+        "id": "karonga-cultural-and-museum-centre",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/d7331e499696b4af826c12e96d19f915a9d9565b5616e70a24990832b63413c8.jpg",
+        "alt": "Karonga Museum (2014)",
+        "source": "https://commons.wikimedia.org/wiki/File:Karonga_Museum%2C_Karonga%2C_northern_Malawi.jpg",
+        "context": false
+      },
+      "card": {
+        "id": "karonga-cultural-and-museum-centre",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/d7331e499696b4af826c12e96d19f915a9d9565b5616e70a24990832b63413c8.jpg",
+        "alt": "Karonga Museum (2014)",
+        "source": "https://commons.wikimedia.org/wiki/File:Karonga_Museum%2C_Karonga%2C_northern_Malawi.jpg",
+        "context": false
+      },
+      "top": {
+        "id": "karonga-cultural-and-museum-centre",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/d7331e499696b4af826c12e96d19f915a9d9565b5616e70a24990832b63413c8.jpg",
+        "alt": "Karonga Museum (2014)",
+        "source": "https://commons.wikimedia.org/wiki/File:Karonga_Museum%2C_Karonga%2C_northern_Malawi.jpg",
+        "context": false
+      }
+    },
+    {
+      "id": "mzuzu",
+      "name": "Mzuzu",
+      "cat": "Culture",
+      "hero": {
+        "id": "mzuzu",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/1d4c504eaed363731e496f99fa962ef49f47edcbd6e0769ce31f52e633df5bfe.jpg",
+        "alt": "Mzuzu (2009)",
+        "source": "https://commons.wikimedia.org/wiki/File:Mzuzu%2C_Malawi.jpg",
+        "context": false
+      },
+      "card": {
+        "id": "mzuzu",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/1d4c504eaed363731e496f99fa962ef49f47edcbd6e0769ce31f52e633df5bfe.jpg",
+        "alt": "Mzuzu (2009)",
+        "source": "https://commons.wikimedia.org/wiki/File:Mzuzu%2C_Malawi.jpg",
+        "context": false
+      },
+      "top": {
+        "id": "mzuzu",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/1d4c504eaed363731e496f99fa962ef49f47edcbd6e0769ce31f52e633df5bfe.jpg",
+        "alt": "Mzuzu (2009)",
+        "source": "https://commons.wikimedia.org/wiki/File:Mzuzu%2C_Malawi.jpg",
+        "context": false
+      }
+    },
+    {
+      "id": "viphya-highlands",
+      "name": "Viphya Highlands",
+      "cat": "Mountains",
+      "hero": {
+        "id": "viphya-highlands",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/a49ec5ed24cd561444692fa8a2dc54fedc7b845b19de1bf0163ad8dd6f38a700.jpg",
+        "alt": "Indigenous forest on the Viphya Plateau (2008)",
+        "source": "https://commons.wikimedia.org/wiki/File:Viphya1.jpg",
+        "context": false
+      },
+      "card": {
+        "id": "viphya-highlands",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/a49ec5ed24cd561444692fa8a2dc54fedc7b845b19de1bf0163ad8dd6f38a700.jpg",
+        "alt": "Indigenous forest on the Viphya Plateau (2008)",
+        "source": "https://commons.wikimedia.org/wiki/File:Viphya1.jpg",
+        "context": false
+      },
+      "top": {
+        "id": "viphya-highlands",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/a49ec5ed24cd561444692fa8a2dc54fedc7b845b19de1bf0163ad8dd6f38a700.jpg",
+        "alt": "Indigenous forest on the Viphya Plateau (2008)",
+        "source": "https://commons.wikimedia.org/wiki/File:Viphya1.jpg",
+        "context": false
+      }
+    },
+    {
+      "id": "chizumulu-island",
+      "name": "Chizumulu Island",
+      "cat": "Lake",
+      "hero": {
+        "id": "chizumulu-island",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/regions/north-malawi/likoma-island/",
+        "context": false
+      },
+      "card": {
+        "id": "chizumulu-island",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/regions/north-malawi/likoma-island/",
+        "context": false
+      },
+      "top": {
+        "id": "chizumulu-island",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/regions/north-malawi/likoma-island/",
+        "context": false
+      }
+    },
+    {
+      "id": "bandawe-mission",
+      "name": "Bandawe Mission",
+      "cat": "Culture",
+      "hero": {
+        "id": "bandawe-mission",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/4df47850cf61113677d311be48304461608376f6e923f85b1d55c7bfcddd60e9.jpg",
+        "alt": "Old Bandawe mission station (circa 1910; archival photograph)",
+        "source": "https://commons.wikimedia.org/wiki/File:%22Old_Mission_Station%2C_Bandawe%2C_Livingstonia%22%2C_Malawi%2C_ca.1910_%28imp-cswc-GB-237-CSWC47-LS4-1-003%29.jpg",
+        "context": false
+      },
+      "card": {
+        "id": "bandawe-mission",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/4df47850cf61113677d311be48304461608376f6e923f85b1d55c7bfcddd60e9.jpg",
+        "alt": "Old Bandawe mission station (circa 1910; archival photograph)",
+        "source": "https://commons.wikimedia.org/wiki/File:%22Old_Mission_Station%2C_Bandawe%2C_Livingstonia%22%2C_Malawi%2C_ca.1910_%28imp-cswc-GB-237-CSWC47-LS4-1-003%29.jpg",
+        "context": false
+      },
+      "top": {
+        "id": "bandawe-mission",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/4df47850cf61113677d311be48304461608376f6e923f85b1d55c7bfcddd60e9.jpg",
+        "alt": "Old Bandawe mission station (circa 1910; archival photograph)",
+        "source": "https://commons.wikimedia.org/wiki/File:%22Old_Mission_Station%2C_Bandawe%2C_Livingstonia%22%2C_Malawi%2C_ca.1910_%28imp-cswc-GB-237-CSWC47-LS4-1-003%29.jpg",
+        "context": false
+      }
+    },
+    {
+      "id": "chitimba",
+      "name": "Chitimba",
+      "cat": "Lake",
+      "hero": {
+        "id": "chitimba",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/regions/north-malawi/",
+        "context": false
+      },
+      "card": {
+        "id": "chitimba",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/regions/north-malawi/",
+        "context": false
+      },
+      "top": {
+        "id": "chitimba",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/regions/north-malawi/",
+        "context": false
+      }
+    },
+    {
+      "id": "misuku-hills",
+      "name": "Misuku Hills",
+      "cat": "Mountains",
+      "hero": {
+        "id": "misuku-hills",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://visitmalawi.mw/northern-region/",
+        "context": false
+      },
+      "card": {
+        "id": "misuku-hills",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://visitmalawi.mw/northern-region/",
+        "context": false
+      },
+      "top": {
+        "id": "misuku-hills",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://visitmalawi.mw/northern-region/",
+        "context": false
+      }
+    },
+    {
+      "id": "monkey-bay",
+      "name": "Monkey Bay",
+      "cat": "Lake",
+      "hero": {
+        "id": "monkey-bay",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/4462f51059120fbcc03958ceea47550bb90058a46c8739076111d806d350146b.jpg",
+        "alt": "Mpasa docked at Monkey Bay (archival image published 2014)",
+        "source": "https://commons.wikimedia.org/wiki/File:Mpasa_docked_at_Monkey_Bay%2C_Mangochi%2C_Malawi.jpg",
+        "context": false
+      },
+      "card": {
+        "id": "monkey-bay",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/4462f51059120fbcc03958ceea47550bb90058a46c8739076111d806d350146b.jpg",
+        "alt": "Mpasa docked at Monkey Bay (archival image published 2014)",
+        "source": "https://commons.wikimedia.org/wiki/File:Mpasa_docked_at_Monkey_Bay%2C_Mangochi%2C_Malawi.jpg",
+        "context": false
+      },
+      "top": {
+        "id": "monkey-bay",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/4462f51059120fbcc03958ceea47550bb90058a46c8739076111d806d350146b.jpg",
+        "alt": "Mpasa docked at Monkey Bay (archival image published 2014)",
+        "source": "https://commons.wikimedia.org/wiki/File:Mpasa_docked_at_Monkey_Bay%2C_Mangochi%2C_Malawi.jpg",
+        "context": false
+      }
+    },
+    {
+      "id": "elephant-marsh",
+      "name": "Elephant Marsh",
+      "cat": "Lake",
+      "hero": {
+        "id": "elephant-marsh",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/regions/south-malawi/elephant-marsh/",
+        "context": false
+      },
+      "card": {
+        "id": "elephant-marsh",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/regions/south-malawi/elephant-marsh/",
+        "context": false
+      },
+      "top": {
+        "id": "elephant-marsh",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/regions/south-malawi/elephant-marsh/",
+        "context": false
+      }
+    },
+    {
+      "id": "mwabvi-wildlife-reserve",
+      "name": "Mwabvi Wildlife Reserve",
+      "cat": "Safari",
+      "hero": {
+        "id": "mwabvi-wildlife-reserve",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/regions/south-malawi/mwabvi-wildlife-reserve/",
+        "context": false
+      },
+      "card": {
+        "id": "mwabvi-wildlife-reserve",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/regions/south-malawi/mwabvi-wildlife-reserve/",
+        "context": false
+      },
+      "top": {
+        "id": "mwabvi-wildlife-reserve",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/regions/south-malawi/mwabvi-wildlife-reserve/",
+        "context": false
+      }
+    },
+    {
+      "id": "mangochi-forest-reserve",
+      "name": "Mangochi Forest Reserve",
+      "cat": "Safari",
+      "hero": {
+        "id": "mangochi-forest-reserve",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/07f1c098f408b2010adc8f07442e51af39d27fdf7f58bc5b66bdbf118de0c896.jpg",
+        "alt": "Fort Johnston in Mangochi Forest Reserve (archival photograph)",
+        "source": "https://commons.wikimedia.org/wiki/File:Fort_Johnston_in_present_day_Mangochi%2C_Malawi.jpg",
+        "context": false
+      },
+      "card": {
+        "id": "mangochi-forest-reserve",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/07f1c098f408b2010adc8f07442e51af39d27fdf7f58bc5b66bdbf118de0c896.jpg",
+        "alt": "Fort Johnston in Mangochi Forest Reserve (archival photograph)",
+        "source": "https://commons.wikimedia.org/wiki/File:Fort_Johnston_in_present_day_Mangochi%2C_Malawi.jpg",
+        "context": false
+      },
+      "top": {
+        "id": "mangochi-forest-reserve",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/07f1c098f408b2010adc8f07442e51af39d27fdf7f58bc5b66bdbf118de0c896.jpg",
+        "alt": "Fort Johnston in Mangochi Forest Reserve (archival photograph)",
+        "source": "https://commons.wikimedia.org/wiki/File:Fort_Johnston_in_present_day_Mangochi%2C_Malawi.jpg",
+        "context": false
+      }
+    },
+    {
+      "id": "nkhotakota-town",
+      "name": "Nkhotakota Town",
+      "cat": "Culture",
+      "hero": {
+        "id": "nkhotakota-town",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/3d06b62949120c9cf681a426c307da3bd1eac5aa83f95e9ed9b5d35b331f184a.jpg",
+        "alt": "Houses on the Nkhotakota lakeshore (2006 upload)",
+        "source": "https://commons.wikimedia.org/wiki/File:Nkhotakota%2C_Malawi1.jpg",
+        "context": false
+      },
+      "card": {
+        "id": "nkhotakota-town",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/3d06b62949120c9cf681a426c307da3bd1eac5aa83f95e9ed9b5d35b331f184a.jpg",
+        "alt": "Houses on the Nkhotakota lakeshore (2006 upload)",
+        "source": "https://commons.wikimedia.org/wiki/File:Nkhotakota%2C_Malawi1.jpg",
+        "context": false
+      },
+      "top": {
+        "id": "nkhotakota-town",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/3d06b62949120c9cf681a426c307da3bd1eac5aa83f95e9ed9b5d35b331f184a.jpg",
+        "alt": "Houses on the Nkhotakota lakeshore (2006 upload)",
+        "source": "https://commons.wikimedia.org/wiki/File:Nkhotakota%2C_Malawi1.jpg",
+        "context": false
+      }
+    },
+    {
+      "id": "mandala-house",
+      "name": "Mandala House",
+      "cat": "Culture",
+      "hero": {
+        "id": "mandala-house",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/96175a1b6f08aeaf9829392c135f309880622a151d62966ae96f5e234207d04d.jpg",
+        "alt": "Historic photograph of Mandala House, Blantyre",
+        "source": "https://commons.wikimedia.org/wiki/File:Old_Mandala_house%2C_Malawi_oldest_standing_building%2C_Blantyre.jpg",
+        "context": false
+      },
+      "card": {
+        "id": "mandala-house",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/96175a1b6f08aeaf9829392c135f309880622a151d62966ae96f5e234207d04d.jpg",
+        "alt": "Historic photograph of Mandala House, Blantyre",
+        "source": "https://commons.wikimedia.org/wiki/File:Old_Mandala_house%2C_Malawi_oldest_standing_building%2C_Blantyre.jpg",
+        "context": false
+      },
+      "top": {
+        "id": "mandala-house",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/96175a1b6f08aeaf9829392c135f309880622a151d62966ae96f5e234207d04d.jpg",
+        "alt": "Historic photograph of Mandala House, Blantyre",
+        "source": "https://commons.wikimedia.org/wiki/File:Old_Mandala_house%2C_Malawi_oldest_standing_building%2C_Blantyre.jpg",
+        "context": false
+      }
+    },
+    {
+      "id": "dedza-mountain",
+      "name": "Dedza Mountain",
+      "cat": "Mountains",
+      "hero": {
+        "id": "dedza-mountain",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/407ccfa6e83301ac9c4729d7abcee72291eab84303c806f32a979fae23fbb861.jpg",
+        "alt": "Dedza Mountain (2020)",
+        "source": "https://commons.wikimedia.org/wiki/File:Dedza_Mountain.jpg",
+        "context": false
+      },
+      "card": {
+        "id": "dedza-mountain",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/407ccfa6e83301ac9c4729d7abcee72291eab84303c806f32a979fae23fbb861.jpg",
+        "alt": "Dedza Mountain (2020)",
+        "source": "https://commons.wikimedia.org/wiki/File:Dedza_Mountain.jpg",
+        "context": false
+      },
+      "top": {
+        "id": "dedza-mountain",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/407ccfa6e83301ac9c4729d7abcee72291eab84303c806f32a979fae23fbb861.jpg",
+        "alt": "Dedza Mountain (2020)",
+        "source": "https://commons.wikimedia.org/wiki/File:Dedza_Mountain.jpg",
+        "context": false
+      }
+    },
+    {
+      "id": "the-makokola-retreat",
+      "name": "The Makokola Retreat",
+      "cat": "Stays",
+      "hero": {
+        "id": "the-makokola-retreat",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://makokola.com/",
+        "context": false
+      },
+      "card": {
+        "id": "the-makokola-retreat",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://makokola.com/",
+        "context": false
+      },
+      "top": {
+        "id": "the-makokola-retreat",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://makokola.com/",
+        "context": false
+      }
+    },
+    {
+      "id": "sunbird-nkopola",
+      "name": "Sunbird Nkopola",
+      "cat": "Stays",
+      "hero": {
+        "id": "sunbird-nkopola",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://sunbirdmalawi.com/hotels/sunbird-nkopola.html",
+        "context": false
+      },
+      "card": {
+        "id": "sunbird-nkopola",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://sunbirdmalawi.com/hotels/sunbird-nkopola.html",
+        "context": false
+      },
+      "top": {
+        "id": "sunbird-nkopola",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://sunbirdmalawi.com/hotels/sunbird-nkopola.html",
+        "context": false
+      }
+    },
+    {
+      "id": "butterfly-space",
+      "name": "Butterfly Space",
+      "cat": "Stays",
+      "hero": {
+        "id": "butterfly-space",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://butterflyspacemalawi.com/",
+        "context": false
+      },
+      "card": {
+        "id": "butterfly-space",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://butterflyspacemalawi.com/",
+        "context": false
+      },
+      "top": {
+        "id": "butterfly-space",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://butterflyspacemalawi.com/",
+        "context": false
+      }
+    },
+    {
+      "id": "mayoka-village",
+      "name": "Mayoka Village",
+      "cat": "Stays",
+      "hero": {
+        "id": "mayoka-village",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.mayokavillagebeachlodge.com/",
+        "context": false
+      },
+      "card": {
+        "id": "mayoka-village",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.mayokavillagebeachlodge.com/",
+        "context": false
+      },
+      "top": {
+        "id": "mayoka-village",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.mayokavillagebeachlodge.com/",
+        "context": false
+      }
+    },
+    {
+      "id": "mango-drift",
+      "name": "Mango Drift",
+      "cat": "Stays",
+      "hero": {
+        "id": "mango-drift",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.mangodrift.com/",
+        "context": false
+      },
+      "card": {
+        "id": "mango-drift",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.mangodrift.com/",
+        "context": false
+      },
+      "top": {
+        "id": "mango-drift",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.mangodrift.com/",
+        "context": false
+      }
+    },
+    {
+      "id": "domwe-island-adventure-camp",
+      "name": "Domwe Island Adventure Camp",
+      "cat": "Stays",
+      "hero": {
+        "id": "domwe-island-adventure-camp",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://kayakafrica.co.za/domwe-island/",
+        "context": false
+      },
+      "card": {
+        "id": "domwe-island-adventure-camp",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://kayakafrica.co.za/domwe-island/",
+        "context": false
+      },
+      "top": {
+        "id": "domwe-island-adventure-camp",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://kayakafrica.co.za/domwe-island/",
+        "context": false
+      }
+    },
+    {
+      "id": "kumbali-country-lodge",
+      "name": "Kumbali Country Lodge",
+      "cat": "Stays",
+      "hero": {
+        "id": "kumbali-country-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.kumbali.com/kcl-accommodation",
+        "context": false
+      },
+      "card": {
+        "id": "kumbali-country-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.kumbali.com/kcl-accommodation",
+        "context": false
+      },
+      "top": {
+        "id": "kumbali-country-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.kumbali.com/kcl-accommodation",
+        "context": false
+      }
+    },
+    {
+      "id": "luwawa-forest-lodge",
+      "name": "Luwawa Forest Lodge",
+      "cat": "Stays",
+      "hero": {
+        "id": "luwawa-forest-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://luwawalodge.com/",
+        "context": false
+      },
+      "card": {
+        "id": "luwawa-forest-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://luwawalodge.com/",
+        "context": false
+      },
+      "top": {
+        "id": "luwawa-forest-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://luwawalodge.com/",
+        "context": false
+      }
+    },
+    {
+      "id": "mushroom-farm-eco-lodge",
+      "name": "Mushroom Farm Eco-Lodge",
+      "cat": "Stays",
+      "hero": {
+        "id": "mushroom-farm-eco-lodge",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/6111344f3bd2bd6866bd1ba9271a166dfc3c7e81b3fc0dc0458484895a11016c.jpg",
+        "alt": "Mushroom Farm, Livingstonia (2014)",
+        "source": "https://commons.wikimedia.org/wiki/File:Mushroom_Farm_I_(15058260431).jpg",
+        "context": false
+      },
+      "card": {
+        "id": "mushroom-farm-eco-lodge",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/6111344f3bd2bd6866bd1ba9271a166dfc3c7e81b3fc0dc0458484895a11016c.jpg",
+        "alt": "Mushroom Farm, Livingstonia (2014)",
+        "source": "https://commons.wikimedia.org/wiki/File:Mushroom_Farm_I_(15058260431).jpg",
+        "context": false
+      },
+      "top": {
+        "id": "mushroom-farm-eco-lodge",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/6111344f3bd2bd6866bd1ba9271a166dfc3c7e81b3fc0dc0458484895a11016c.jpg",
+        "alt": "Mushroom Farm, Livingstonia (2014)",
+        "source": "https://commons.wikimedia.org/wiki/File:Mushroom_Farm_I_(15058260431).jpg",
+        "context": false
+      }
+    },
+    {
+      "id": "chawani-bungalow",
+      "name": "Chawani Bungalow",
+      "cat": "Stays",
+      "hero": {
+        "id": "chawani-bungalow",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.satemwalodges.com/",
+        "context": false
+      },
+      "card": {
+        "id": "chawani-bungalow",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.satemwalodges.com/",
+        "context": false
+      },
+      "top": {
+        "id": "chawani-bungalow",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.satemwalodges.com/",
+        "context": false
+      }
+    },
+    {
+      "id": "sunbird-ku-chawe",
+      "name": "Sunbird Ku Chawe",
+      "cat": "Stays",
+      "hero": {
+        "id": "sunbird-ku-chawe",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.sunbirdmalawi.com/hotels/sunbird-ku-chawe.html",
+        "context": false
+      },
+      "card": {
+        "id": "sunbird-ku-chawe",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.sunbirdmalawi.com/hotels/sunbird-ku-chawe.html",
+        "context": false
+      },
+      "top": {
+        "id": "sunbird-ku-chawe",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.sunbirdmalawi.com/hotels/sunbird-ku-chawe.html",
+        "context": false
+      }
+    },
+    {
+      "id": "jb-shoreline-villa",
+      "name": "JB Shoreline Villa",
+      "cat": "Stays",
+      "hero": {
+        "id": "jb-shoreline-villa",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.airbnb.com/rooms/1483847953819677543",
+        "context": false
+      },
+      "card": {
+        "id": "jb-shoreline-villa",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.airbnb.com/rooms/1483847953819677543",
+        "context": false
+      },
+      "top": {
+        "id": "jb-shoreline-villa",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.airbnb.com/rooms/1483847953819677543",
+        "context": false
+      }
+    },
+    {
+      "id": "the-bay-cottage",
+      "name": "The Bay Cottage",
+      "cat": "Stays",
+      "hero": {
+        "id": "the-bay-cottage",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.airbnb.com/rooms/1559287173406684329",
+        "context": false
+      },
+      "card": {
+        "id": "the-bay-cottage",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.airbnb.com/rooms/1559287173406684329",
+        "context": false
+      },
+      "top": {
+        "id": "the-bay-cottage",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.airbnb.com/rooms/1559287173406684329",
+        "context": false
+      }
+    },
+    {
+      "id": "escapes",
+      "name": "Escapes",
+      "cat": "Stays",
+      "hero": {
+        "id": "escapes",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.airbnb.com/rooms/617365996808377403",
+        "context": false
+      },
+      "card": {
+        "id": "escapes",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.airbnb.com/rooms/617365996808377403",
+        "context": false
+      },
+      "top": {
+        "id": "escapes",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.airbnb.com/rooms/617365996808377403",
+        "context": false
+      }
+    },
+    {
+      "id": "chelinda-lodge",
+      "name": "Chelinda Lodge",
+      "cat": "Stays",
+      "hero": {
+        "id": "chelinda-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://cawsmw.com/places/nyika-national-park/chelinda-lodge/",
+        "context": false
+      },
+      "card": {
+        "id": "chelinda-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://cawsmw.com/places/nyika-national-park/chelinda-lodge/",
+        "context": false
+      },
+      "top": {
+        "id": "chelinda-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://cawsmw.com/places/nyika-national-park/chelinda-lodge/",
+        "context": false
+      }
+    },
+    {
+      "id": "the-thyolo-house",
+      "name": "The Thyolo House",
+      "cat": "Stays",
+      "hero": {
+        "id": "the-thyolo-house",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://thyolohouse.com/",
+        "context": false
+      },
+      "card": {
+        "id": "the-thyolo-house",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://thyolohouse.com/",
+        "context": false
+      },
+      "top": {
+        "id": "the-thyolo-house",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://thyolohouse.com/",
+        "context": false
+      }
+    },
+    {
+      "id": "latitude-13",
+      "name": "Latitude 13",
+      "cat": "Stays",
+      "hero": {
+        "id": "latitude-13",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://13.thelatitudehotels.com/",
+        "context": false
+      },
+      "card": {
+        "id": "latitude-13",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://13.thelatitudehotels.com/",
+        "context": false
+      },
+      "top": {
+        "id": "latitude-13",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://13.thelatitudehotels.com/",
+        "context": false
+      }
+    },
+    {
+      "id": "protea-hotel-blantyre-ryalls",
+      "name": "Protea Hotel Blantyre Ryalls",
+      "cat": "Stays",
+      "hero": {
+        "id": "protea-hotel-blantyre-ryalls",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/overview/",
+        "context": false
+      },
+      "card": {
+        "id": "protea-hotel-blantyre-ryalls",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/overview/",
+        "context": false
+      },
+      "top": {
+        "id": "protea-hotel-blantyre-ryalls",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/overview/",
+        "context": false
+      }
+    },
+    {
+      "id": "mvuu-camp",
+      "name": "Mvuu Camp",
+      "cat": "Stays",
+      "hero": {
+        "id": "mvuu-camp",
+        "status": "source-matched",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Mvuu_Camp_Reception_%2815061250105%29.jpg",
+        "alt": "Mvuu Camp reception, photographed 2014 — archival image",
+        "source": "https://commons.wikimedia.org/wiki/File:Mvuu_Camp_Reception_%2815061250105%29.jpg",
+        "context": false
+      },
+      "card": {
+        "id": "mvuu-camp",
+        "status": "source-matched",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Mvuu_Camp_Reception_%2815061250105%29.jpg",
+        "alt": "Mvuu Camp reception, photographed 2014 — archival image",
+        "source": "https://commons.wikimedia.org/wiki/File:Mvuu_Camp_Reception_%2815061250105%29.jpg",
+        "context": false
+      },
+      "top": {
+        "id": "mvuu-camp",
+        "status": "source-matched",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Mvuu_Camp_Reception_%2815061250105%29.jpg",
+        "alt": "Mvuu Camp reception, photographed 2014 — archival image",
+        "source": "https://commons.wikimedia.org/wiki/File:Mvuu_Camp_Reception_%2815061250105%29.jpg",
+        "context": false
+      }
+    },
+    {
+      "id": "lakeshore-romantic-bungalow",
+      "name": "Lakeshore Romantic Bungalow",
+      "cat": "Stays",
+      "hero": {
+        "id": "lakeshore-romantic-bungalow",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.airbnb.com/rooms/9303197",
+        "context": false
+      },
+      "card": {
+        "id": "lakeshore-romantic-bungalow",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.airbnb.com/rooms/9303197",
+        "context": false
+      },
+      "top": {
+        "id": "lakeshore-romantic-bungalow",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.airbnb.com/rooms/9303197",
+        "context": false
+      }
+    },
+    {
+      "id": "the-cabana",
+      "name": "The Cabana",
+      "cat": "Stays",
+      "hero": {
+        "id": "the-cabana",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.airbnb.com/rooms/661408212506670424",
+        "context": false
+      },
+      "card": {
+        "id": "the-cabana",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.airbnb.com/rooms/661408212506670424",
+        "context": false
+      },
+      "top": {
+        "id": "the-cabana",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.airbnb.com/rooms/661408212506670424",
+        "context": false
+      }
+    },
+    {
+      "id": "norman-carr-cottage",
+      "name": "Norman Carr Cottage",
+      "cat": "Stays",
+      "hero": {
+        "id": "norman-carr-cottage",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/regions/south-malawi/monkey-bay/norman-carr-cottage/",
+        "context": false
+      },
+      "card": {
+        "id": "norman-carr-cottage",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/regions/south-malawi/monkey-bay/norman-carr-cottage/",
+        "context": false
+      },
+      "top": {
+        "id": "norman-carr-cottage",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/regions/south-malawi/monkey-bay/norman-carr-cottage/",
+        "context": false
+      }
+    },
+    {
+      "id": "mgoza-lodge",
+      "name": "Mgoza Lodge",
+      "cat": "Stays",
+      "hero": {
+        "id": "mgoza-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://mgozalodge.com/",
+        "context": false
+      },
+      "card": {
+        "id": "mgoza-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://mgozalodge.com/",
+        "context": false
+      },
+      "top": {
+        "id": "mgoza-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://mgozalodge.com/",
+        "context": false
+      }
+    },
+    {
+      "id": "thumbi-view-lodge",
+      "name": "Thumbi View Lodge",
+      "cat": "Stays",
+      "hero": {
+        "id": "thumbi-view-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://thumbiviewlodge.com/capemaclear/",
+        "context": false
+      },
+      "card": {
+        "id": "thumbi-view-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://thumbiviewlodge.com/capemaclear/",
+        "context": false
+      },
+      "top": {
+        "id": "thumbi-view-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://thumbiviewlodge.com/capemaclear/",
+        "context": false
+      }
+    },
+    {
+      "id": "ndomo-private-house",
+      "name": "Ndomo Private House",
+      "cat": "Stays",
+      "hero": {
+        "id": "ndomo-private-house",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://greensafaris.com/kaya-mawa/accommodation.php",
+        "context": false
+      },
+      "card": {
+        "id": "ndomo-private-house",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://greensafaris.com/kaya-mawa/accommodation.php",
+        "context": false
+      },
+      "top": {
+        "id": "ndomo-private-house",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://greensafaris.com/kaya-mawa/accommodation.php",
+        "context": false
+      }
+    },
+    {
+      "id": "ulisa-bay-lodge",
+      "name": "Ulisa Bay Lodge",
+      "cat": "Stays",
+      "hero": {
+        "id": "ulisa-bay-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.ulisabaylodge.com/",
+        "context": false
+      },
+      "card": {
+        "id": "ulisa-bay-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.ulisabaylodge.com/",
+        "context": false
+      },
+      "top": {
+        "id": "ulisa-bay-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.ulisabaylodge.com/",
+        "context": false
+      }
+    },
+    {
+      "id": "africawildtruck-camp-lodge",
+      "name": "AfricaWildTruck Camp & Lodge",
+      "cat": "Stays",
+      "hero": {
+        "id": "africawildtruck-camp-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/regions/south-malawi/mount-mulanje/africawildtruck-camp-lodge/",
+        "context": false
+      },
+      "card": {
+        "id": "africawildtruck-camp-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/regions/south-malawi/mount-mulanje/africawildtruck-camp-lodge/",
+        "context": false
+      },
+      "top": {
+        "id": "africawildtruck-camp-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/regions/south-malawi/mount-mulanje/africawildtruck-camp-lodge/",
+        "context": false
+      }
+    },
+    {
+      "id": "kara-o-mula-country-lodge",
+      "name": "Kara O’Mula Country Lodge",
+      "cat": "Stays",
+      "hero": {
+        "id": "kara-o-mula-country-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/touring-malawi/",
+        "context": false
+      },
+      "card": {
+        "id": "kara-o-mula-country-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/touring-malawi/",
+        "context": false
+      },
+      "top": {
+        "id": "kara-o-mula-country-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/touring-malawi/",
+        "context": false
+      }
+    },
+    {
+      "id": "bua-river-lodge",
+      "name": "Bua River Lodge",
+      "cat": "Stays",
+      "hero": {
+        "id": "bua-river-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.kumbali.com/the-bush",
+        "context": false
+      },
+      "card": {
+        "id": "bua-river-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.kumbali.com/the-bush",
+        "context": false
+      },
+      "top": {
+        "id": "bua-river-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.kumbali.com/the-bush",
+        "context": false
+      }
+    },
+    {
+      "id": "kachenga-bush-camp",
+      "name": "Kachenga Bush Camp",
+      "cat": "Stays",
+      "hero": {
+        "id": "kachenga-bush-camp",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/regions/central-malawi/nkhotakota-wildlife-reserve/",
+        "context": false
+      },
+      "card": {
+        "id": "kachenga-bush-camp",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/regions/central-malawi/nkhotakota-wildlife-reserve/",
+        "context": false
+      },
+      "top": {
+        "id": "kachenga-bush-camp",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/regions/central-malawi/nkhotakota-wildlife-reserve/",
+        "context": false
+      }
+    },
+    {
+      "id": "rafiki-safari-camp",
+      "name": "Rafiki Safari Camp",
+      "cat": "Stays",
+      "hero": {
+        "id": "rafiki-safari-camp",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.kumbali.com/the-bush",
+        "context": false
+      },
+      "card": {
+        "id": "rafiki-safari-camp",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.kumbali.com/the-bush",
+        "context": false
+      },
+      "top": {
+        "id": "rafiki-safari-camp",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.kumbali.com/the-bush",
+        "context": false
+      }
+    },
+    {
+      "id": "sunbird-livingstonia-beach",
+      "name": "Sunbird Livingstonia Beach",
+      "cat": "Stays",
+      "hero": {
+        "id": "sunbird-livingstonia-beach",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://visitmalawi.mw/where-to-stay/",
+        "context": false
+      },
+      "card": {
+        "id": "sunbird-livingstonia-beach",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://visitmalawi.mw/where-to-stay/",
+        "context": false
+      },
+      "top": {
+        "id": "sunbird-livingstonia-beach",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://visitmalawi.mw/where-to-stay/",
+        "context": false
+      }
+    },
+    {
+      "id": "kumbali-lake-retreat",
+      "name": "Kumbali Lake Retreat",
+      "cat": "Stays",
+      "hero": {
+        "id": "kumbali-lake-retreat",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/touring-malawi/",
+        "context": false
+      },
+      "card": {
+        "id": "kumbali-lake-retreat",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/touring-malawi/",
+        "context": false
+      },
+      "top": {
+        "id": "kumbali-lake-retreat",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/touring-malawi/",
+        "context": false
+      }
+    },
+    {
+      "id": "sunbird-chintheche",
+      "name": "Sunbird Chintheche",
+      "cat": "Stays",
+      "hero": {
+        "id": "sunbird-chintheche",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/regions/north-malawi/chintheche/sunbird-chintheche/",
+        "context": false
+      },
+      "card": {
+        "id": "sunbird-chintheche",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/regions/north-malawi/chintheche/sunbird-chintheche/",
+        "context": false
+      },
+      "top": {
+        "id": "sunbird-chintheche",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/regions/north-malawi/chintheche/sunbird-chintheche/",
+        "context": false
+      }
+    },
+    {
+      "id": "kande-beach",
+      "name": "Kande Beach",
+      "cat": "Stays",
+      "hero": {
+        "id": "kande-beach",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.kandebeach.com/",
+        "context": false
+      },
+      "card": {
+        "id": "kande-beach",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.kandebeach.com/",
+        "context": false
+      },
+      "top": {
+        "id": "kande-beach",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.kandebeach.com/",
+        "context": false
+      }
+    },
+    {
+      "id": "njaya-lodge",
+      "name": "Njaya Lodge",
+      "cat": "Stays",
+      "hero": {
+        "id": "njaya-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.njayalodge.com/",
+        "context": false
+      },
+      "card": {
+        "id": "njaya-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.njayalodge.com/",
+        "context": false
+      },
+      "top": {
+        "id": "njaya-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.njayalodge.com/",
+        "context": false
+      }
+    },
+    {
+      "id": "chelinda-camp",
+      "name": "Chelinda Camp",
+      "cat": "Stays",
+      "hero": {
+        "id": "chelinda-camp",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/accommodation/",
+        "context": false
+      },
+      "card": {
+        "id": "chelinda-camp",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/accommodation/",
+        "context": false
+      },
+      "top": {
+        "id": "chelinda-camp",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/accommodation/",
+        "context": false
+      }
+    },
+    {
+      "id": "president-hotel-at-umodzi-park",
+      "name": "President Hotel at Umodzi Park",
+      "cat": "Stays",
+      "hero": {
+        "id": "president-hotel-at-umodzi-park",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://visitmalawi.mw/where-to-stay/",
+        "context": false
+      },
+      "card": {
+        "id": "president-hotel-at-umodzi-park",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://visitmalawi.mw/where-to-stay/",
+        "context": false
+      },
+      "top": {
+        "id": "president-hotel-at-umodzi-park",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://visitmalawi.mw/where-to-stay/",
+        "context": false
+      }
+    },
+    {
+      "id": "amaryllis-hotel",
+      "name": "Amaryllis Hotel",
+      "cat": "Stays",
+      "hero": {
+        "id": "amaryllis-hotel",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.myatlaspass.com/malawi/places",
+        "context": false
+      },
+      "card": {
+        "id": "amaryllis-hotel",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.myatlaspass.com/malawi/places",
+        "context": false
+      },
+      "top": {
+        "id": "amaryllis-hotel",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.myatlaspass.com/malawi/places",
+        "context": false
+      }
+    },
+    {
+      "id": "sunbird-mount-soche",
+      "name": "Sunbird Mount Soche",
+      "cat": "Stays",
+      "hero": {
+        "id": "sunbird-mount-soche",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/regions/south-malawi/blantyre-limbe/sunbird-mount-soche/",
+        "context": false
+      },
+      "card": {
+        "id": "sunbird-mount-soche",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/regions/south-malawi/blantyre-limbe/sunbird-mount-soche/",
+        "context": false
+      },
+      "top": {
+        "id": "sunbird-mount-soche",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.malawitourism.com/regions/south-malawi/blantyre-limbe/sunbird-mount-soche/",
+        "context": false
+      }
+    },
+    {
+      "id": "nkwichi-lodge",
+      "name": "Nkwichi Lodge",
+      "cat": "Stays",
+      "hero": {
+        "id": "nkwichi-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.nkwichi.com/",
+        "context": false
+      },
+      "card": {
+        "id": "nkwichi-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.nkwichi.com/",
+        "context": false
+      },
+      "top": {
+        "id": "nkwichi-lodge",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.nkwichi.com/",
+        "context": false
+      }
+    },
+    {
+      "id": "21-grill-on-hannover",
+      "name": "21 Grill on Hannover",
+      "cat": "Restaurant",
+      "hero": {
+        "id": "21-grill-on-hannover",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/photos/",
+        "context": false
+      },
+      "card": {
+        "id": "21-grill-on-hannover",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/photos/",
+        "context": false
+      },
+      "top": {
+        "id": "21-grill-on-hannover",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/photos/",
+        "context": false
+      }
+    },
+    {
+      "id": "kabula-grill",
+      "name": "Kabula Grill",
+      "cat": "Restaurant",
+      "hero": {
+        "id": "kabula-grill",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.casamiamw.com/restaurant/",
+        "context": false
+      },
+      "card": {
+        "id": "kabula-grill",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.casamiamw.com/restaurant/",
+        "context": false
+      },
+      "top": {
+        "id": "kabula-grill",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.casamiamw.com/restaurant/",
+        "context": false
+      }
+    },
+    {
+      "id": "kumbali-country-lodge-restaurant",
+      "name": "Kumbali Country Lodge Restaurant",
+      "cat": "Restaurant",
+      "hero": {
+        "id": "kumbali-country-lodge-restaurant",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.kumbali.com/restaurant",
+        "context": false
+      },
+      "card": {
+        "id": "kumbali-country-lodge-restaurant",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.kumbali.com/restaurant",
+        "context": false
+      },
+      "top": {
+        "id": "kumbali-country-lodge-restaurant",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.kumbali.com/restaurant",
+        "context": false
+      }
+    },
+    {
+      "id": "the-thyolo-house-restaurant",
+      "name": "The Thyolo House Restaurant",
+      "cat": "Restaurant",
+      "hero": {
+        "id": "the-thyolo-house-restaurant",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://thyolohouse.com/gallery/",
+        "context": false
+      },
+      "card": {
+        "id": "the-thyolo-house-restaurant",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://thyolohouse.com/gallery/",
+        "context": false
+      },
+      "top": {
+        "id": "the-thyolo-house-restaurant",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://thyolohouse.com/gallery/",
+        "context": false
+      }
+    },
+    {
+      "id": "mayoka-village-restaurant",
+      "name": "Mayoka Village Restaurant",
+      "cat": "Restaurant",
+      "hero": {
+        "id": "mayoka-village-restaurant",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.mayokavillagebeachlodge.com/",
+        "context": false
+      },
+      "card": {
+        "id": "mayoka-village-restaurant",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.mayokavillagebeachlodge.com/",
+        "context": false
+      },
+      "top": {
+        "id": "mayoka-village-restaurant",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.mayokavillagebeachlodge.com/",
+        "context": false
+      }
+    },
+    {
+      "id": "ryalls-restaurant",
+      "name": "Ryalls Restaurant",
+      "cat": "Restaurant",
+      "hero": {
+        "id": "ryalls-restaurant",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/photos/",
+        "context": false
+      },
+      "card": {
+        "id": "ryalls-restaurant",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/photos/",
+        "context": false
+      },
+      "top": {
+        "id": "ryalls-restaurant",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/photos/",
+        "context": false
+      }
+    },
+    {
+      "id": "ama-khofi",
+      "name": "Ama Khofi",
+      "cat": "Restaurant",
+      "hero": {
+        "id": "ama-khofi",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.fourseasonsmalawi.com/shops-dinning",
+        "context": false
+      },
+      "card": {
+        "id": "ama-khofi",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.fourseasonsmalawi.com/shops-dinning",
+        "context": false
+      },
+      "top": {
+        "id": "ama-khofi",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.fourseasonsmalawi.com/shops-dinning",
+        "context": false
+      }
+    },
+    {
+      "id": "kaya-mawa-dining",
+      "name": "Kaya Mawa dining",
+      "cat": "Restaurant",
+      "hero": {
+        "id": "kaya-mawa-dining",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://greensafaris.com/kaya-mawa/",
+        "context": false
+      },
+      "card": {
+        "id": "kaya-mawa-dining",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://greensafaris.com/kaya-mawa/",
+        "context": false
+      },
+      "top": {
+        "id": "kaya-mawa-dining",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://greensafaris.com/kaya-mawa/",
+        "context": false
+      }
+    },
+    {
+      "id": "kips-mangochi",
+      "name": "Kips Mangochi",
+      "cat": "Restaurant",
+      "hero": {
+        "id": "kips-mangochi",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.kipsrestaurants.com/",
+        "context": false
+      },
+      "card": {
+        "id": "kips-mangochi",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.kipsrestaurants.com/",
+        "context": false
+      },
+      "top": {
+        "id": "kips-mangochi",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://www.kipsrestaurants.com/",
+        "context": false
+      }
+    },
+    {
+      "id": "orchid-caf-restaurant",
+      "name": "Orchid Café & Restaurant",
+      "cat": "Restaurant",
+      "hero": {
+        "id": "orchid-caf-restaurant",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://malawiplus.com/best-restaurants-lilongwe/",
+        "context": false
+      },
+      "card": {
+        "id": "orchid-caf-restaurant",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://malawiplus.com/best-restaurants-lilongwe/",
+        "context": false
+      },
+      "top": {
+        "id": "orchid-caf-restaurant",
+        "status": "missing",
+        "src": null,
+        "alt": null,
+        "source": "https://malawiplus.com/best-restaurants-lilongwe/",
+        "context": false
+      }
+    }
+  ],
+  "source_matched": 36,
+  "exact_photo_pending": 74
+}
