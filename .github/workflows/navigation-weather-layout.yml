@@ -1,0 +1,92 @@
+name: Malawi V7 quick menu and bottom weather
+on:
+  push:
+    branches:
+      - ui/navigation-weather-20261206
+    paths:
+      - .github/workflows/navigation-weather-layout.yml
+permissions:
+  contents: write
+jobs:
+  audit:
+    if: github.repository == 'mconforzi/malawiguide' && github.ref == 'refs/heads/ui/navigation-weather-20261206'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+      - name: Confirm production baseline and isolated branch
+        run: |
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = "4f83f3949ee22d452d9bd2d94e41ad224d571f54"
+          git diff --exit-code origin/main HEAD -- index.html design-v7.html live assets
+      - name: Relocate the existing quick menu and weather bar
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          def once(s,old,new):
+           assert s.count(old)==1,(old[:90],s.count(old))
+           return s.replace(old,new,1)
+          pages=[Path("index.html"),Path("design-v7.html")]
+          src=[p.read_text() for p in pages]
+          assert re.sub(r"<title>.*?</title>","",src[0],count=1)==re.sub(r"<title>.*?</title>","",src[1],count=1)
+          def patch(s):
+           s=once(s,'document.getElementById("mg7-mobile-nav").innerHTML=mg7MobileNav();document.getElementById("mg74-interest-menu").innerHTML=mg74Nav();','document.getElementById("mg7-mobile-nav").replaceChildren();document.getElementById("mg74-interest-menu").innerHTML=mg7MobileNav();')
+           s=once(s,'href="live/live.css"','href="live/live.css?v=20261206-navweather"')
+           s=once(s,'src="live/live.js?v=20261205-debug2"','src="live/live.js?v=20261206-navweather"')
+           s=once(s,'</head>','<style id="mg-v7-navigation-weather-layout">'+"\n/* Existing quick navigation, relocated from the mobile bottom bar. */\n:root{--mg77-menu-h:58px}\nbody[data-header-state] #mg74-interest-menu{background:#fff!important}\n#mg74-interest-menu .mg7-bottom{position:static;inset:auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:stretch;width:min(100%,760px);height:100%;margin:0 auto;padding:0 12px;box-sizing:border-box;background:#fff;color:#173e32;border:0;gap:0;z-index:auto}\n#mg74-interest-menu .mg7-bottom a,#mg74-interest-menu .mg7-bottom button{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3px;min-height:44px;color:inherit;font:600 11px/1.1 system-ui,sans-serif;white-space:nowrap;background:transparent;border:0;text-decoration:none;padding:4px 2px}\n#mg74-interest-menu .mg7-bottom svg{width:23px;height:23px;flex-shrink:0}\n#mg74-interest-menu .mg7-bottom [aria-current=page]{color:#a75329;font-weight:850}\n#mg74-interest-menu .mg7-bottom a:focus-visible,#mg74-interest-menu .mg7-bottom button:focus-visible{outline:2px solid currentColor;outline-offset:-3px}\n#mg7-mobile-nav{display:none!important}\nbody[data-header-state]{--ml-stack-top:calc(var(--mg77-header-h) + var(--mg77-menu-h));--ml-stack-full:var(--ml-stack-top)}\nbody[data-header-state]:not([data-mg7-route=home]) #app{padding-top:var(--ml-stack-full)}\nbody[data-header-state] #mg-live-bar{position:relative;inset:auto;opacity:1;transform:none;pointer-events:auto;z-index:auto;width:100%;margin:0}\nbody[data-header-state=transparent] #mg-live-bar{opacity:1;transform:none;pointer-events:auto}\n@media(max-width:680px){:root{--mg77-menu-h:56px}body{padding-bottom:0}.mg7-hero{height:100svh;min-height:440px;max-height:none}.mg7-hero-film iframe{width:max(100%,calc(100svh * 16/9))}#mg74-interest-menu .mg7-bottom{padding:0 4px}#mg74-interest-menu .mg7-bottom a,#mg74-interest-menu .mg7-bottom button{font-size:10px}}\n@media print{#mg74-interest-menu,#mg-live-bar{display:none!important}body[data-header-state] #app{padding-top:0!important}}\n"+'</style></head>')
+           return s
+          new=[patch(s) for s in src]
+          assert re.sub(r"<title>.*?</title>","",new[0],count=1)==re.sub(r"<title>.*?</title>","",new[1],count=1)
+          for p,s in zip(pages,new):p.write_text(s)
+          p=Path("live/live.js");s=p.read_text()
+          s=once(s,"append(bar,open,time,summary);root.after(bar);","append(bar,open,time,summary);const footer=document.getElementById('footer');if(footer)footer.before(bar);else document.body.append(bar);")
+          p.write_text(s)
+          print("PATCHED", "quick menu relocated; weather above footer; both HTML entrypoints aligned")
+          PY
+          node --check live/live.js
+      - name: Validate desktop and mobile
+        run: |
+          npm install --prefix "$RUNNER_TEMP/malawi-ui-qa" --no-audit --no-fund playwright@1.51.1
+          node - <<'JS'
+          const fs=require('fs'),path=require('path'),http=require('http'),assert=require('assert/strict');
+          const {chromium}=require(process.env.RUNNER_TEMP+'/malawi-ui-qa/node_modules/playwright');
+          const root=process.cwd();
+          const mime={'.html':'text/html; charset=utf-8','.jpg':'image/jpeg','.jpeg':'image/jpeg','.png':'image/png','.webp':'image/webp','.json':'application/json','.css':'text/css','.js':'application/javascript','.svg':'image/svg+xml','.woff2':'font/woff2'};
+          const server=http.createServer((req,res)=>{try{const p=path.resolve(root,'.'+decodeURIComponent(new URL(req.url,'http://localhost').pathname));if(!p.startsWith(root+path.sep))throw Error('path');res.setHeader('content-type',mime[path.extname(p)]||'application/octet-stream');res.end(fs.readFileSync(p));}catch(e){res.statusCode=404;res.end();}});
+          (async()=>{await new Promise(r=>server.listen(0,'127.0.0.1',r));const origin='http://127.0.0.1:'+server.address().port;const browser=await chromium.launch({channel:'chrome',headless:true});const results=[];
+          try{for(const viewport of [{width:1440,height:900},{width:390,height:844}]){
+          const page=await browser.newPage({viewport});page.setDefaultTimeout(12000);let errors=[];page.on('pageerror',e=>errors.push(e.message));await page.route('**/*',r=>r.request().url().startsWith(origin)?r.continue():r.abort());
+          const entry=viewport.width>680?'index.html':'design-v7.html';await page.goto(origin+'/'+entry+'#/home',{waitUntil:'domcontentloaded'});
+          await page.locator('#mg74-interest-menu .mg7-bottom').waitFor({state:'visible'});await page.locator('#mg-live-bar').waitFor({state:'attached'});
+          assert.deepEqual(await page.locator('#mg74-interest-menu .mg7-bottom span').allTextContents(),['Home','Explore','Top 10','Stay','Menu']);
+          assert.equal(await page.locator('.mg74-interest-track').count(),0);
+          assert.equal(await page.locator('#mg7-mobile-nav .mg7-bottom').count(),0);
+          const initial=await page.evaluate(()=>{const h=document.querySelector('header.top'),n=document.querySelector('#mg74-interest-menu'),w=document.querySelector('#mg-live-bar'),a=document.querySelector('#app'),f=document.querySelector('#footer');return {h:h.getBoundingClientRect().bottom,n:n.getBoundingClientRect().top,menu:n.getBoundingClientRect().height,weather:w.getBoundingClientRect().top,app:a.getBoundingClientRect().bottom,footer:f.getBoundingClientRect().top,pos:getComputedStyle(w).position,viewport:innerHeight,navs:document.querySelectorAll('nav[aria-label="Quick navigation"]').length,map:!!document.querySelector('.mg7-home-map'),camera:!!document.querySelector('.mg7-live-camera-section')}});
+          assert(Math.abs(initial.h-initial.n)<3,'menu attached below header');assert(initial.menu>=44);assert(initial.weather>=initial.app-2);assert(initial.footer>=initial.weather);assert(initial.weather>initial.viewport);assert.equal(initial.pos,'relative');assert.equal(initial.navs,1);assert(initial.map&&initial.camera);
+          await page.evaluate(()=>window.scrollTo({top:500,behavior:'instant'}));await page.waitForFunction(()=>document.body.dataset.headerState==='transparent');await page.waitForTimeout(1250);assert(Number(await page.locator('#mg74-interest-menu').evaluate(n=>getComputedStyle(n).opacity))<0.05);
+          await page.evaluate(()=>window.scrollTo({top:150,behavior:'instant'}));await page.waitForFunction(()=>document.body.dataset.headerState==='white');await page.waitForTimeout(1250);assert(Number(await page.locator('#mg74-interest-menu').evaluate(n=>getComputedStyle(n).opacity))>.95);
+          await page.locator('#mg74-interest-menu [data-mg7-menu]').click();await page.waitForFunction(()=>document.getElementById('overlay').classList.contains('open'));await page.evaluate(()=>closeMenu());
+          await page.locator('#mg74-interest-menu a[href="#/discover"]').click();await page.waitForFunction(()=>location.hash==='#/discover'&&document.body.dataset.mg7Route==='discover');assert.equal(await page.locator('#mg74-interest-menu [aria-current="page"]').innerText(),'Explore');
+          await page.locator('#mg74-interest-menu a[href="#/top10"]').click();await page.waitForFunction(()=>location.hash==='#/top10'&&document.body.dataset.mg7Route==='top10');
+          await page.locator('#mg74-interest-menu a[href="#/stay"]').click();await page.waitForFunction(()=>location.hash==='#/stay'&&document.body.dataset.mg7Route==='stay');
+          await page.locator('#mg74-interest-menu a[href="#/home"]').click();await page.waitForFunction(()=>location.hash==='#/home'&&document.body.dataset.mg7Route==='home');
+          await page.locator('#mg-live-bar').scrollIntoViewIfNeeded();assert.equal(await page.locator('#mg-live-bar').evaluate(n=>getComputedStyle(n).pointerEvents),'auto');
+          await page.locator('#mg-live-bar button').click();await page.waitForFunction(()=>document.getElementById('mg-live-panel').open);await page.locator('#mg-live-panel #ml-weather').waitFor({state:'attached'});
+          await page.locator('#mg-live-panel .ml-head button').click();await page.waitForFunction(()=>!document.getElementById('mg-live-panel').open);
+          assert.equal(await page.locator('#mg-live-bar').count(),1);assert.equal(await page.locator('#mg74-interest-menu .mg7-bottom').count(),1);assert.deepEqual(errors,[]);
+          results.push({viewport,entry,menu:['Home','Explore','Top 10','Stay','Menu'],no_duplicate:true,weather_above_footer:true,weather_dialog:true,scroll_hide_reveal:true,map_preserved:true,cameras_preserved:true,navigation_routes:4,js_errors:0,geometry:initial});
+          console.log('PASS',viewport.width,JSON.stringify(results.at(-1)));await page.close();}
+          }finally{await browser.close();server.close();}
+          fs.writeFileSync('operations/2026-12-06-navigation-weather-layout.json',JSON.stringify({project_id:'africa-guide',source_base:'4f83f3949ee22d452d9bd2d94e41ad224d571f54',decision_event:'africa-guide-v7-navigation-weather-layout-owner-decision-20261206',state:'STAGED_BROWSER_QA_PASS',scope:'navigation and weather bar layout only',results,production_modified:false,weather_data_changed:false,photo_changed:false},null,2)+'\n');
+          })().catch(e=>{console.error(e);server.close();process.exitCode=1;});
+          JS
+      - name: Save QA-approved staging only
+        run: |
+          git config user.name "Malawi Guide staging"
+          git config user.email "actions@users.noreply.github.com"
+          git add index.html design-v7.html live/live.js operations/2026-12-06-navigation-weather-layout.json
+          git commit -m "ui: relocate existing quick navigation above and weather below content"
+          git push origin HEAD:refs/heads/ui/navigation-weather-20261206
