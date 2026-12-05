@@ -1,6 +1,6 @@
 const assert=require("node:assert/strict"),path=require("node:path"),crypto=require("node:crypto");
 const {chromium}=require(path.join(process.env.RUNNER_TEMP,"malawi-qa/node_modules/playwright"));
-const origin="https://mconforzi.github.io/malawiguide/",revision="b9a1a938b08657f832812593bed515035bc83708";
+const origin="https://mconforzi.github.io/malawiguide/",revision="7a0c8fa6a04b9e8d041252b5a2d67203f04bf63f";
 const raw="https://raw.githubusercontent.com/mconforzi/malawiguide/"+revision+"/";
 const hash=buffer=>crypto.createHash("sha256").update(buffer).digest("hex");
 async function bytes(url){const res=await fetch(url,{signal:AbortSignal.timeout(25000),cache:"no-store"});assert.equal(res.status,200,url);return Buffer.from(await res.arrayBuffer())}
@@ -19,8 +19,8 @@ const getLinks=page=>page.evaluate(()=>[...new Set([...document.querySelectorAll
   const errors=[];let current="home";page.on("pageerror",e=>{errors.push({route:current,error:String(e.message||e)});console.log("PAGE_ERROR "+name+" "+current+" "+String(e.message||e))});
   await page.goto(origin+entry+"?qa="+revision,{waitUntil:"domcontentloaded",timeout:35000});
   await page.waitForSelector("#app .mg7-home-map",{state:"attached"});
-  const home=await page.evaluate(()=>{const e=document.querySelector(".mg7-editorial"),m=document.querySelector(".mg7-home-map"),p=document.querySelector(".mg7-plan");return {ordered:e?.nextElementSibling===m&&m?.nextElementSibling===p,sections:[...document.querySelectorAll(".mg7-home > section")].map(s=>({class:s.className,heading:s.querySelector("h1,h2")?.textContent?.trim()||""})),pins:m?.querySelectorAll("#mg-map-fallback svg circle").length,entries:m?.querySelectorAll(".mg-map-index article").length,duplicate:document.querySelectorAll("#mg-map-load").length,overflow:m.scrollWidth>m.clientWidth+1}});
-  assert.equal(home.ordered,true);assert.equal(home.pins,27);assert.equal(home.entries,27);assert.equal(home.duplicate,1);assert.equal(home.overflow,false);
+  const home=await page.evaluate(()=>{const e=document.querySelector(".mg7-editorial"),m=document.querySelector(".mg7-home-map"),p=document.querySelector(".mg7-plan");return {ordered:e?.nextElementSibling===m&&m?.nextElementSibling===p,sections:[...document.querySelectorAll(".mg7-home > section")].map(s=>({class:s.className,heading:s.querySelector("h1,h2")?.textContent?.trim()||""})),pins:m?.querySelectorAll("#mg-map-fallback svg circle").length,entries:m?.querySelectorAll(".mg-map-index article[data-map-kind]").length,duplicate:document.querySelectorAll("#mg-map-load").length,overflow:m.scrollWidth>m.clientWidth+1}});
+  assert.equal(home.ordered,true);assert.equal(home.pins,53);assert.equal(home.entries,53);assert.equal(home.duplicate,1);assert.equal(home.overflow,false);
   console.log("HOME_SECTIONS "+name+" "+JSON.stringify(home));
   const bar=page.locator("#mg-live-bar button"),panel=page.locator("#mg-live-panel");
   await bar.click();await panel.waitFor({state:"visible"});await page.waitForFunction(()=>document.querySelectorAll("#ml-weather .ml-grid .ml-tile").length===16);await panel.getByRole("button",{name:"Close",exact:true}).click();
@@ -34,14 +34,35 @@ const getLinks=page=>page.evaluate(()=>[...new Set([...document.querySelectorAll
   await page.waitForFunction(()=>document.querySelectorAll("#app .mg7-live-camera-section .ml-camera-feed iframe").length===3);console.log("WEBCAM_DOM_PASS "+name);
   const map=page.locator("#mg-live-map");await map.scrollIntoViewIfNeeded();await page.waitForFunction(()=>document.querySelector("#mg-map-status")?.hidden&&document.querySelector("#mg-live-map .leaflet-tile-loaded"),{},{timeout:25000});assert.equal(await page.locator("#mg-map-load").isVisible(),false);assert.equal(await page.locator("#mg-map-fallback").isVisible(),false);console.log("AUTO_MAP_NO_CLICK_PASS "+name);
   const mapObservation=await page.evaluate(async()=>{for(let i=0;i<60;i++){const m=document.querySelector("#mg-live-map"),f=document.querySelector("#mg-map-fallback"),b=document.querySelector("#mg-map-load");if(m?.classList.contains("leaflet-container")&&f?.hidden&&document.querySelector("#mg-map-status")?.hidden&&m.querySelector(".leaflet-tile-loaded"))return {state:"TILES_LOADED",markers:m.querySelectorAll(".leaflet-interactive").length,attribution:!!m.querySelector(".leaflet-control-attribution")};if(b&&!b.disabled)return {state:"FALLBACK_AVAILABLE",visible:!f.hidden,reason:b.textContent};await new Promise(r=>setTimeout(r,150))}const m=document.querySelector("#mg-live-map"),f=document.querySelector("#mg-map-fallback");return {state:"TILES_NOT_VERIFIED",fallback:!f?.hidden,markers:m?.querySelectorAll(".leaflet-interactive").length||0}});
-  console.log("MAP_OBSERVATION "+name+" "+JSON.stringify(mapObservation));assert.equal(mapObservation.state,"TILES_LOADED");assert.equal(mapObservation.markers,27);assert.ok(mapObservation.attribution);
+  console.log("MAP_OBSERVATION "+name+" "+JSON.stringify(mapObservation));assert.equal(mapObservation.state,"TILES_LOADED");assert.equal(mapObservation.markers,46);assert.ok(mapObservation.attribution);
+  const categories=page.locator("[data-map-filter]");assert.equal(await categories.count(),3);
+  assert.equal(await page.locator("#mg-map-index article[data-map-kind=zones]").count(),27);
+  assert.equal(await page.locator("#mg-map-index article[data-map-kind=stays]").count(),17);
+  assert.equal(await page.locator("#mg-map-index article[data-map-kind=restaurants]").count(),9);
+  const marker=page.locator(".mg-map-marker").filter({has:page.locator(".mg-map-pin")});
+  const clh=page.locator('.mg-map-marker[title*="Conforzi Lake House"][title*="Conforzi Beach House"]');assert.equal(await clh.count(),1);
+  await page.locator('[data-map-filter="zones"]').uncheck();
+  await page.locator('[data-map-filter="restaurants"]').uncheck();
+  assert.equal(await page.locator("#mg-map-index article[data-map-kind]").count(),17);
+  assert.equal(await marker.count(),16);
+  await page.locator('[data-map-locate="stay:Conforzi Lake House"]').click();
+  await page.waitForFunction(()=>document.querySelector(".leaflet-popup-content")?.textContent.includes("Conforzi Lake House")&&document.querySelector(".leaflet-popup-content")?.textContent.includes("Conforzi Beach House"));
+  assert.equal(await page.locator(".leaflet-popup-content a").filter({hasText:"Open guide"}).count(),2);
+  await page.locator('[data-map-filter="stays"]').uncheck();
+  assert.equal(await marker.count(),0);
+  await page.locator('[data-map-filter="restaurants"]').check();
+  assert.equal(await page.locator("#mg-map-index article[data-map-kind]").count(),9);
+  assert.equal(await marker.count(),8);
+  await page.locator('[data-map-filter="zones"]').check();await page.locator('[data-map-filter="stays"]').check();
+  assert.equal(await marker.count(),46);assert.equal(await page.locator("#mg-map-index article[data-map-kind]").count(),53);
+  console.log("MAP_CATEGORY_FILTERS_PASS "+name+" 27 zones, 17 stays, 9 restaurants, shared Conforzi popup, empty and combined selections");
   const homeLinks=await getLinks(page);await go(page,"sitemap");const sitemapLinks=await getLinks(page);
   const required=[...new Set(["home","sitemap","attractions","top10","discover/Islands","stay/all","itineraries","experiences","films",...homeLinks,...sitemapLinks])];
   // Route coverage is structural. Block heavy media during crawl, not app JS/data.
   await page.route("**/*",route=>["image","media","font"].includes(route.request().resourceType())?route.abort():route.continue());
   let checked=0;const failures=[];const queue=[...required];const seen=new Set();
   for(let k=0;k<queue.length&&k<280;k++){const route=queue[k];if(seen.has(route))continue;seen.add(route);current=route;
-   try{await go(page,route);const status=await page.evaluate(()=>{const a=document.querySelector("#app"),h=a?.querySelector("h1");return {len:a?.textContent?.trim().length||0,heading:h?.textContent||"",missing:a?.textContent?.includes("This page is not available.")||false}});if(status.len<20||status.missing)throw Error("empty or not found");checked++;if(route==="attractions"){assert.equal(await page.locator("#mg-map-fallback svg circle").count(),27);assert.equal(await page.locator("#mg-map-load").count(),1)}if(route==="home")assert.ok(await page.locator(".mg7-editorial + .mg7-home-map").count());if(/^(top10|discover|stay|journal|news|thandi|social|essentials|sitemap)(\/|$)/.test(route)){for(const p of await getLinks(page))if(!queue.includes(p))queue.push(p)}
+   try{await go(page,route);const status=await page.evaluate(()=>{const a=document.querySelector("#app"),h=a?.querySelector("h1");return {len:a?.textContent?.trim().length||0,heading:h?.textContent||"",missing:a?.textContent?.includes("This page is not available.")||false}});if(status.len<20||status.missing)throw Error("empty or not found");checked++;if(route==="attractions"){assert.equal(await page.locator("#mg-map-fallback svg circle").count(),53);assert.equal(await page.locator("#mg-map-load").count(),1)}if(route==="home")assert.ok(await page.locator(".mg7-editorial + .mg7-home-map").count());if(/^(top10|discover|stay|journal|news|thandi|social|essentials|sitemap)(\/|$)/.test(route)){for(const p of await getLinks(page))if(!queue.includes(p))queue.push(p)}
    }catch(e){failures.push({route,error:String(e)});console.log("ROUTE_FAIL "+name+" "+route+" "+String(e))}
   }
   console.log("ALL_SECTIONS_RESULT "+name+" "+JSON.stringify({checked,attempted:seen.size,queued:queue.length,failures,errors,coverage:"sitemap, home, menu and discovered section links; media delivery excluded from route smoke"}));
