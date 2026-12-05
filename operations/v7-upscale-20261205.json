@@ -1,0 +1,462 @@
+{
+  "source_commit": "c843d14b3e0866b95c03ec1635109ad9d491bc37",
+  "scope": "V7 homepage photographs, 23 placements, 18 distinct sources; one external-gallery fallback excluded",
+  "method": "Authentic source preservation; non-generative FSRCNN detail approximation for smaller sources; Lanczos; WebP responsive derivatives",
+  "model_url": "https://raw.githubusercontent.com/Saafke/FSRCNN_Tensorflow/master/models/FSRCNN_x4.pb",
+  "model_git_blob_sha": "64b4911c7ae590af775327722aa06347961225d4",
+  "originals_unchanged": true,
+  "records": [
+    {
+      "name": "world-of-blue",
+      "source": "assets/images/destinations/world-of-blue-8679.jpeg",
+      "macro": true,
+      "status": "ok",
+      "retrieved_source": "assets/images/destinations/world-of-blue-8679.jpeg",
+      "original_width": 490,
+      "original_height": 490,
+      "original_sha256": "e4810a20e02d3fd451e51dde8935644db1f698c0c55ff8aa3aa84d46d36b52c2",
+      "method": "FSRCNN x4 plus Lanczos to target",
+      "desktop": {
+        "path": "assets/images/upscale-v7/world-of-blue-4k.webp",
+        "width": 3840,
+        "height": 3840,
+        "bytes": 619774,
+        "sha256": "6eb102af19174393685257e9bb7dfe39d1461dee2a8a093cfa6822ff6d62a7c6"
+      },
+      "mobile": {
+        "path": "assets/images/upscale-v7/world-of-blue-1600.webp",
+        "width": 1600,
+        "height": 1600,
+        "bytes": 192612,
+        "sha256": "398dd0c1738570bac0468dcb40975f016b92d93e0fba7a5f3f8f758a77c27a9a"
+      }
+    },
+    {
+      "name": "liwonde",
+      "source": "assets/images/destinations/liwonde-hero-8709.jpeg",
+      "macro": true,
+      "status": "ok",
+      "retrieved_source": "assets/images/destinations/liwonde-hero-8709.jpeg",
+      "original_width": 1400,
+      "original_height": 600,
+      "original_sha256": "2464e656758f1ff08783195a766efbd6a130bd697c2d27eb132231073327179e",
+      "method": "Lanczos with gentle sharpening",
+      "desktop": {
+        "path": "assets/images/upscale-v7/liwonde-4k.webp",
+        "width": 3840,
+        "height": 1646,
+        "bytes": 712598,
+        "sha256": "40ebf076ca379239bb5c55e64450b040565238c302f05a14e29d0dad3b3f4fbc"
+      },
+      "mobile": {
+        "path": "assets/images/upscale-v7/liwonde-1600.webp",
+        "width": 1600,
+        "height": 686,
+        "bytes": 233334,
+        "sha256": "f9458fb796d42e58357ee9a6500b01286109b2b3dcefbe068bce58355fec0ee6"
+      }
+    },
+    {
+      "name": "mulanje",
+      "source": "assets/images/destinations/mount-mulanje-hero-8699.jpeg",
+      "macro": true,
+      "status": "ok",
+      "retrieved_source": "assets/images/destinations/mount-mulanje-hero-8699.jpeg",
+      "original_width": 1024,
+      "original_height": 1024,
+      "original_sha256": "d0d79d700c514f0dc4a67db5bdadf85fe6184b23dec3d597a8ba4287f7855fe4",
+      "method": "FSRCNN x4 plus Lanczos to target",
+      "desktop": {
+        "path": "assets/images/upscale-v7/mulanje-4k.webp",
+        "width": 3840,
+        "height": 3840,
+        "bytes": 1230348,
+        "sha256": "3a4944da61e90d8a4ad65652f65103990dcfde963cfa803fce2334638107b75d"
+      },
+      "mobile": {
+        "path": "assets/images/upscale-v7/mulanje-1600.webp",
+        "width": 1600,
+        "height": 1600,
+        "bytes": 361416,
+        "sha256": "748e01168686bbe9251bed299b813a62cabda61fa65ce46fe731ede3ee0e0224"
+      }
+    },
+    {
+      "name": "gule-wamkulu",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/64/Gule_Wamkulu_2.jpg",
+      "macro": true,
+      "status": "ok",
+      "retrieved_source": "https://upload.wikimedia.org/wikipedia/commons/6/64/Gule_Wamkulu_2.jpg",
+      "original_width": 3456,
+      "original_height": 5184,
+      "original_sha256": "c122cd675af74a39923a35e6f06f2f355958de6a703d14c5e196fe89ca9046bc",
+      "method": "Original high-resolution source downsampled",
+      "desktop": {
+        "path": "assets/images/upscale-v7/gule-wamkulu-4k.webp",
+        "width": 2560,
+        "height": 3840,
+        "bytes": 734116,
+        "sha256": "ebd8431063d1ea5fce0a7696a6c80cf17b71bd8e77d9a7a1d8a4f7e3e6ff529f"
+      },
+      "mobile": {
+        "path": "assets/images/upscale-v7/gule-wamkulu-1600.webp",
+        "width": 1067,
+        "height": 1600,
+        "bytes": 214026,
+        "sha256": "42c227c39b1376f0f07d913f1e53fa3028d34a6ec33a5e5d9875256517f25d28"
+      }
+    },
+    {
+      "name": "likoma",
+      "source": "assets/images/destinations/likoma-island-hero-8687.jpeg",
+      "macro": false,
+      "status": "ok",
+      "retrieved_source": "assets/images/destinations/likoma-island-hero-8687.jpeg",
+      "original_width": 1024,
+      "original_height": 768,
+      "original_sha256": "0fff16ed531fad53b19a57bdebd6248935e76ed0fea990f9759e8401509f0f6f",
+      "method": "FSRCNN x4 plus Lanczos to target",
+      "desktop": {
+        "path": "assets/images/upscale-v7/likoma-4k.webp",
+        "width": 3840,
+        "height": 2880,
+        "bytes": 1156210,
+        "sha256": "4480c0ea36db965e4b514d65ccc3c51da860b876433ab40b99a264da959ae236"
+      },
+      "mobile": {
+        "path": "assets/images/upscale-v7/likoma-1600.webp",
+        "width": 1600,
+        "height": 1200,
+        "bytes": 331534,
+        "sha256": "e257b43204e1bf13e49169025de901d47b7f958a68ce0f8e0be38c07c96aa1f6"
+      }
+    },
+    {
+      "name": "mangochi",
+      "source": "assets/images/destinations/mangochi-hero-8028.jpeg",
+      "macro": false,
+      "status": "ok",
+      "retrieved_source": "assets/images/destinations/mangochi-hero-8028.jpeg",
+      "original_width": 864,
+      "original_height": 1536,
+      "original_sha256": "d117e84814e0a2d690da8babebd1b28062c521749385da955cff886048c61a67",
+      "method": "Lanczos with gentle sharpening",
+      "desktop": {
+        "path": "assets/images/upscale-v7/mangochi-4k.webp",
+        "width": 2160,
+        "height": 3840,
+        "bytes": 1438418,
+        "sha256": "dff2fa013398c5e3dd3ec22d45edb1af5974240b9eb38e553f3065c8edf63dbc"
+      },
+      "mobile": {
+        "path": "assets/images/upscale-v7/mangochi-1600.webp",
+        "width": 900,
+        "height": 1600,
+        "bytes": 434444,
+        "sha256": "a498aafde9b4f01cc3a88e3c6cd7f03ccde71f1451adcb2de3c1ff90f3935678"
+      }
+    },
+    {
+      "name": "thyolo",
+      "source": "assets/images/destinations/thyolo-tea-hero-8716.jpeg",
+      "macro": false,
+      "status": "ok",
+      "retrieved_source": "assets/images/destinations/thyolo-tea-hero-8716.jpeg",
+      "original_width": 1400,
+      "original_height": 600,
+      "original_sha256": "18a18fb9b1fdb96517b79cdeb1d8cbb6881e11a6ab8b3a7e921683adcc8c70c8",
+      "method": "Lanczos with gentle sharpening",
+      "desktop": {
+        "path": "assets/images/upscale-v7/thyolo-4k.webp",
+        "width": 3840,
+        "height": 1646,
+        "bytes": 1066114,
+        "sha256": "004a0f252a624b92fe120702dae1532ca069e2196ea43e5ac49fc17ce0173b01"
+      },
+      "mobile": {
+        "path": "assets/images/upscale-v7/thyolo-1600.webp",
+        "width": 1600,
+        "height": 686,
+        "bytes": 365440,
+        "sha256": "9e82b7e09543cde8e8fa96ce5962c02017d300835869a11343f36c6c7631d5b0"
+      }
+    },
+    {
+      "name": "nyika",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/23/Altopiano_nyika-malawi.jpg",
+      "macro": false,
+      "status": "ok",
+      "retrieved_source": "https://upload.wikimedia.org/wikipedia/commons/2/23/Altopiano_nyika-malawi.jpg",
+      "original_width": 4288,
+      "original_height": 2848,
+      "original_sha256": "f7ef3b5c0ba0fb277d5ae7657bc9a7bdbe66ac06df45db188839291ebf5f5223",
+      "method": "Original high-resolution source downsampled",
+      "desktop": {
+        "path": "assets/images/upscale-v7/nyika-4k.webp",
+        "width": 3840,
+        "height": 2550,
+        "bytes": 872256,
+        "sha256": "53b11dc6be9e1f57fbe47c25faa2e8a52156394dda8a9bd892f918265ba7863e"
+      },
+      "mobile": {
+        "path": "assets/images/upscale-v7/nyika-1600.webp",
+        "width": 1600,
+        "height": 1062,
+        "bytes": 184916,
+        "sha256": "bee85d8353c1a7ee7ce334f60d5c65ad710a424db37bbb33cfda6214245ce15a"
+      }
+    },
+    {
+      "name": "shoreline",
+      "source": "assets/images/conforzi/panoramic/conforzi-40254bc0c0327d23.webp",
+      "macro": false,
+      "status": "ok",
+      "retrieved_source": "assets/images/conforzi/panoramic/conforzi-40254bc0c0327d23.webp",
+      "original_width": 1536,
+      "original_height": 864,
+      "original_sha256": "7232dff69af5eb70fb23ccfe3b2ac8a11a93092f7fa3e101663dc23873d44665",
+      "method": "Lanczos with gentle sharpening",
+      "desktop": {
+        "path": "assets/images/upscale-v7/shoreline-4k.webp",
+        "width": 3840,
+        "height": 2160,
+        "bytes": 582508,
+        "sha256": "bcb56b553223eeb338d7db89214e2827464a292d51e204bc3cc5e9d55dfaa1ed"
+      },
+      "mobile": {
+        "path": "assets/images/upscale-v7/shoreline-1600.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 181738,
+        "sha256": "93a98022bd9040847d7905ceef517b58c3d3ca4ff3f8639ab11d47fcc8367974"
+      }
+    },
+    {
+      "name": "cichlids",
+      "source": "assets/images/destinations/lake-malawi-cichlids-hero-8696.jpeg",
+      "macro": false,
+      "status": "ok",
+      "retrieved_source": "assets/images/destinations/lake-malawi-cichlids-hero-8696.jpeg",
+      "original_width": 900,
+      "original_height": 600,
+      "original_sha256": "dfc0a0aebf3cfe26521dbc586becc00a1d145a653f90c90a6a5b4fca13ceda9f",
+      "method": "FSRCNN x4 plus Lanczos to target",
+      "desktop": {
+        "path": "assets/images/upscale-v7/cichlids-4k.webp",
+        "width": 3840,
+        "height": 2560,
+        "bytes": 580200,
+        "sha256": "8c70e1ed9ae502adb18ad61080d3991189af3add81863b63e9a35652a6f9d49a"
+      },
+      "mobile": {
+        "path": "assets/images/upscale-v7/cichlids-1600.webp",
+        "width": 1600,
+        "height": 1067,
+        "bytes": 181354,
+        "sha256": "514ce7dc77959683387dc7a73739e0b9dd2b641f988d15fb5e5841aa375939ae"
+      }
+    },
+    {
+      "name": "safari",
+      "source": "assets/images/destinations/safari-hero-8708.jpeg",
+      "macro": false,
+      "status": "ok",
+      "retrieved_source": "assets/images/destinations/safari-hero-8708.jpeg",
+      "original_width": 656,
+      "original_height": 467,
+      "original_sha256": "34c3c56e6054be411fa1c831d9fcb3eb5c7ad59da8fe0bf735440fca974e2692",
+      "method": "FSRCNN x4 plus Lanczos to target",
+      "desktop": {
+        "path": "assets/images/upscale-v7/safari-4k.webp",
+        "width": 3840,
+        "height": 2734,
+        "bytes": 535460,
+        "sha256": "1cd7f49ac3f650f0ecf9347329fabf0aa1d7e2ad24ef17c1e95cc0a8c3c928f9"
+      },
+      "mobile": {
+        "path": "assets/images/upscale-v7/safari-1600.webp",
+        "width": 1600,
+        "height": 1139,
+        "bytes": 167946,
+        "sha256": "196f5c7627499e505fe298b95202f85a9decab24f3013be52f325c288f6343f2"
+      }
+    },
+    {
+      "name": "lake-view",
+      "source": "assets/images/conforzi/panoramic/conforzi-d2756746d05d2543.webp",
+      "macro": false,
+      "status": "ok",
+      "retrieved_source": "assets/images/conforzi/panoramic/conforzi-d2756746d05d2543.webp",
+      "original_width": 1536,
+      "original_height": 864,
+      "original_sha256": "7ef0bdfa18c4c97e8cec1308bbfbf77455104d34319b479cefda5bebb12e9ee3",
+      "method": "Lanczos with gentle sharpening",
+      "desktop": {
+        "path": "assets/images/upscale-v7/lake-view-4k.webp",
+        "width": 3840,
+        "height": 2160,
+        "bytes": 1405090,
+        "sha256": "908b7dd9b5a6fc2ab3fe95126c314867e7e6812af4d84df6e365082a5c20ca44"
+      },
+      "mobile": {
+        "path": "assets/images/upscale-v7/lake-view-1600.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 456730,
+        "sha256": "ca53fa4e7ac4b372ece3e7dc5ddd89c3483a1e5de199b3787467dd32709c7457"
+      }
+    },
+    {
+      "name": "lake-waves",
+      "source": "assets/images/conforzi/panoramic/conforzi-8d66caf5112c44a7.webp",
+      "macro": false,
+      "status": "ok",
+      "retrieved_source": "assets/images/conforzi/panoramic/conforzi-8d66caf5112c44a7.webp",
+      "original_width": 1536,
+      "original_height": 864,
+      "original_sha256": "5a2cfb62abfa30a213dc288eddb44ae263066d7481ef499df178bb774d6dd7ab",
+      "method": "Lanczos with gentle sharpening",
+      "desktop": {
+        "path": "assets/images/upscale-v7/lake-waves-4k.webp",
+        "width": 3840,
+        "height": 2160,
+        "bytes": 440668,
+        "sha256": "1a9be2a100b8a20cc918454f0c618d4ea905343ff4a1327414425866818916b0"
+      },
+      "mobile": {
+        "path": "assets/images/upscale-v7/lake-waves-1600.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 137298,
+        "sha256": "b0db2c840411e5b2f1abe5af324a33aee62d81b7ac6d0848f32d83bfbde507e4"
+      }
+    },
+    {
+      "name": "lake-house",
+      "source": "assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
+      "macro": false,
+      "status": "ok",
+      "retrieved_source": "assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
+      "original_width": 1132,
+      "original_height": 685,
+      "original_sha256": "0735823c8bf0790f02c14ac49ae0fec7524a0886e34c8bc9fa89e7c9eb2bd6d6",
+      "method": "FSRCNN x4 plus Lanczos to target",
+      "desktop": {
+        "path": "assets/images/upscale-v7/lake-house-4k.webp",
+        "width": 3840,
+        "height": 2324,
+        "bytes": 718802,
+        "sha256": "d86b58448bb59040a419d2d192e1c5f4c1df127121990d779fb335aa0090bb25"
+      },
+      "mobile": {
+        "path": "assets/images/upscale-v7/lake-house-1600.webp",
+        "width": 1600,
+        "height": 968,
+        "bytes": 214240,
+        "sha256": "b27f58c1b136254bf64559fd783f5231eaa57186192833587042e799bd25c62f"
+      }
+    },
+    {
+      "name": "likoma-island-context",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Likoma_Island_Malawi.jpg",
+      "macro": false,
+      "status": "ok",
+      "retrieved_source": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Likoma_Island_Malawi.jpg",
+      "original_width": 2604,
+      "original_height": 3472,
+      "original_sha256": "ce9bcc69184d83b4e0bc60ee793293ab13419cae4b66f4892a542372074130bf",
+      "method": "Lanczos with gentle sharpening",
+      "desktop": {
+        "path": "assets/images/upscale-v7/likoma-island-context-4k.webp",
+        "width": 2880,
+        "height": 3840,
+        "bytes": 1057908,
+        "sha256": "0c84e348b4b52471bed0168df2f3fd088efaf48e45bbeab24726219bec20587a"
+      },
+      "mobile": {
+        "path": "assets/images/upscale-v7/likoma-island-context-1600.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 207388,
+        "sha256": "d2d3fffa19d8720f2f45b6e564f254511dd62460e9f348cc6b661c1fa5eed005"
+      }
+    },
+    {
+      "name": "majete-context",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Elephant_at_Majete_wildlife_reserve.jpg/1280px-Elephant_at_Majete_wildlife_reserve.jpg",
+      "macro": false,
+      "status": "ok",
+      "retrieved_source": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Elephant_at_Majete_wildlife_reserve.jpg",
+      "original_width": 5152,
+      "original_height": 3435,
+      "original_sha256": "f5d67302a0f938b378084387dcf1a0a9b6d5d00119ca470ff3a5c915ef4b3c09",
+      "method": "Original high-resolution source downsampled",
+      "desktop": {
+        "path": "assets/images/upscale-v7/majete-context-4k.webp",
+        "width": 3840,
+        "height": 2560,
+        "bytes": 3051076,
+        "sha256": "186aada43941cbbe77a1c27e7556b8c742348607cd3465fb3e3f71e9d4ace87d"
+      },
+      "mobile": {
+        "path": "assets/images/upscale-v7/majete-context-1600.webp",
+        "width": 1600,
+        "height": 1067,
+        "bytes": 704390,
+        "sha256": "36043a45331f86c7ab416e7bded2c4cd317f8ad8ef7b8564f2d692865ebc3950"
+      }
+    },
+    {
+      "name": "tea-context",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Trees_on_a_Mulanje_tea_estate_%2815508762610%29.jpg/1280px-Trees_on_a_Mulanje_tea_estate_%2815508762610%29.jpg",
+      "macro": false,
+      "status": "ok",
+      "retrieved_source": "https://upload.wikimedia.org/wikipedia/commons/8/81/Trees_on_a_Mulanje_tea_estate_%2815508762610%29.jpg",
+      "original_width": 5509,
+      "original_height": 3671,
+      "original_sha256": "daa08af69829e3ca7ec390eb77282b2bb7ad2c13f0d52873bc8212e8ca520cc7",
+      "method": "Original high-resolution source downsampled",
+      "desktop": {
+        "path": "assets/images/upscale-v7/tea-context-4k.webp",
+        "width": 3840,
+        "height": 2559,
+        "bytes": 3462874,
+        "sha256": "010497d8c968d8e20a1f54cec8139d75c5cfff3517c40871d1dfdd28bdafa55c"
+      },
+      "mobile": {
+        "path": "assets/images/upscale-v7/tea-context-1600.webp",
+        "width": 1600,
+        "height": 1066,
+        "bytes": 596424,
+        "sha256": "d6ec6616c19dda49a99438a7ba1b1a8ea48dfd1190d2c5b9554f8291cc307838"
+      }
+    },
+    {
+      "name": "otter-point-context",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/80/Otter_Point%2C_Cape_Maclear_%28Malawi%29.jpg",
+      "macro": false,
+      "status": "ok",
+      "retrieved_source": "https://upload.wikimedia.org/wikipedia/commons/8/80/Otter_Point%2C_Cape_Maclear_%28Malawi%29.jpg",
+      "original_width": 1365,
+      "original_height": 1024,
+      "original_sha256": "3cfd2fc6706e1eda674b7f685e4e4b62ae04354a0dae84a48bdff189bf537f0a",
+      "method": "Lanczos with gentle sharpening",
+      "desktop": {
+        "path": "assets/images/upscale-v7/otter-point-context-4k.webp",
+        "width": 3840,
+        "height": 2881,
+        "bytes": 1291046,
+        "sha256": "d0a07ae61196b303603a71693bf55a98e8d3106ad9cad6918c647ef142f9e5f4"
+      },
+      "mobile": {
+        "path": "assets/images/upscale-v7/otter-point-context-1600.webp",
+        "width": 1600,
+        "height": 1200,
+        "bytes": 362454,
+        "sha256": "3b905d453a89cc0a027cf952c1341f1359ab78b581b4133159d1c57bb2a24ea9"
+      }
+    }
+  ],
+  "completed": 18,
+  "macro_completed": 4
+}
