@@ -1,6 +1,6 @@
 const assert=require("node:assert/strict"),path=require("node:path"),crypto=require("node:crypto");
 const {chromium}=require(path.join(process.env.RUNNER_TEMP,"malawi-qa/node_modules/playwright"));
-const origin="https://mconforzi.github.io/malawiguide/",revision="c4dd1143d806b779f5320c1d6b034bfcf6131533";
+const origin="https://mconforzi.github.io/malawiguide/",revision="9425dcdc05cdfe8d4e783f16ecd9e5389f712ec4";
 const raw="https://raw.githubusercontent.com/mconforzi/malawiguide/"+revision+"/";
 const hash=buffer=>crypto.createHash("sha256").update(buffer).digest("hex");
 async function bytes(url){const res=await fetch(url,{signal:AbortSignal.timeout(25000),cache:"no-store"});assert.equal(res.status,200,url);return Buffer.from(await res.arrayBuffer())}
@@ -82,6 +82,7 @@ const getLinks=page=>page.evaluate(()=>[...new Set([...document.querySelectorAll
   if(name==="desktop"){
    const detail=audit.filter(x=>/^(place|restaurant)\//.test(x.route));
    console.log("CONTENT_CATALOG_AUDIT "+JSON.stringify({routes:audit.length,detailPages:detail.length,uniquePhotos:images.size,uniqueExternalLinks:externalLinks.size,blankPlacements:audit.reduce((n,x)=>n+x.blank.length,0),noHero:detail.filter(x=>!x.hero).map(x=>x.route),contextHeroes:detail.filter(x=>x.heroContext==="context").map(x=>x.route),missingContact:detail.filter(x=>!x.hasContact).map(x=>x.route),emailGaps:detail.filter(x=>x.emailGap).map(x=>x.route),phoneGaps:detail.filter(x=>x.phoneGap).map(x=>x.route)}));
+   if(audit.some(x=>x.blank.length)||detail.some(x=>!x.hero))throw Error("Remaining empty photo placements");
    for(const a of audit.filter(x=>x.blank.length))console.log("PHOTO_SLOT_GAP "+JSON.stringify({route:a.route,blank:a.blank}));
    await page.unroute("**/*");const probe=await browser.newPage();await probe.goto("about:blank");const assets=[...images.values()].map(x=>({url:x.url,alt:x.alt,routes:[...x.routes]}));
    // Deduplicated actual image decode checks; no repeated image checks per route.
