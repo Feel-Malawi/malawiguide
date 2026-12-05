@@ -1,0 +1,109 @@
+{
+  "project_id": "africa-guide",
+  "source_base": "43d22f3ee36332cdb8eee9cdb77a5f3e31eece79",
+  "decision_event": "africa-guide-v7-compact-header-weather-owner-decision-20261206",
+  "state": "STAGED_BROWSER_QA_PASS",
+  "preview": [
+    "likoma",
+    "lilongwe",
+    "mangochi"
+  ],
+  "results": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "header_between_logo_and_menu": true,
+      "three_preview_locations": true,
+      "dropdown_forecasts": 16,
+      "keyboard_dismiss": true,
+      "full_forecast_access": true,
+      "hamburger_access": true,
+      "scroll_hide_reveal": true,
+      "zone_routes": 53,
+      "forecast_available": 42,
+      "forecast_unavailable": 11,
+      "clock_date": true,
+      "map_preserved": true,
+      "cameras_preserved": true,
+      "js_errors": 0,
+      "geometry": {
+        "logoRight": 162.59375,
+        "weatherLeft": 402.875,
+        "weatherRight": 962.875,
+        "menuLeft": 1203.15625,
+        "weatherTop": 15,
+        "weatherBottom": 59,
+        "headerTop": 0,
+        "headerBottom": 74,
+        "overflow": false
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "header_between_logo_and_menu": true,
+      "three_preview_locations": true,
+      "dropdown_forecasts": 16,
+      "keyboard_dismiss": true,
+      "full_forecast_access": true,
+      "hamburger_access": true,
+      "scroll_hide_reveal": true,
+      "zone_routes": 53,
+      "forecast_available": 42,
+      "forecast_unavailable": 11,
+      "clock_date": true,
+      "map_preserved": true,
+      "cameras_preserved": true,
+      "js_errors": 0,
+      "geometry": {
+        "logoRight": 90,
+        "weatherLeft": 96,
+        "weatherRight": 332,
+        "menuLeft": 338,
+        "weatherTop": 7.703125,
+        "weatherBottom": 56.296875,
+        "headerTop": 0,
+        "headerBottom": 64,
+        "overflow": false
+      }
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 700
+      },
+      "header_between_logo_and_menu": true,
+      "three_preview_locations": true,
+      "dropdown_forecasts": 16,
+      "keyboard_dismiss": true,
+      "full_forecast_access": true,
+      "hamburger_access": true,
+      "scroll_hide_reveal": true,
+      "zone_routes": 53,
+      "forecast_available": 42,
+      "forecast_unavailable": 11,
+      "clock_date": true,
+      "map_preserved": true,
+      "cameras_preserved": true,
+      "js_errors": 0,
+      "geometry": {
+        "logoRight": 76,
+        "weatherLeft": 82,
+        "weatherRight": 262,
+        "menuLeft": 268,
+        "weatherTop": 8.59375,
+        "weatherBottom": 55.390625,
+        "headerTop": 0,
+        "headerBottom": 64,
+        "overflow": false
+      }
+    }
+  ],
+  "production_modified": false,
+  "weather_data_changed": false,
+  "photo_changed": false
+}
