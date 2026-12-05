@@ -25,7 +25,7 @@ jobs:
           const fs=require('fs'),path=require('path'),crypto=require('crypto'),http=require('http'),assert=require('assert/strict');
           const {chromium}=require(process.env.RUNNER_TEMP+'/malawi-photo-qa/node_modules/playwright');
           const receipt=JSON.parse(fs.readFileSync('operations/2026-12-05-commons-localization.json'));
-          assert.equal(receipt.verified,14);assert.equal(receipt.unresolved,30);assert.equal(receipt.upscale,false);
+          assert.equal(receipt.verified,41);assert.equal(receipt.unresolved,3);assert.equal(receipt.upscale,false);
           const originals=new Map(receipt.records.map(r=>[r.path,r]));
           for(const [p,r] of originals){const b=fs.readFileSync(p);assert.equal(b.length,r.bytes);assert.equal(crypto.createHash('sha256').update(b).digest('hex'),r.sha256);}
           const a=fs.readFileSync('index.html','utf8'),b=fs.readFileSync('design-v7.html','utf8');
