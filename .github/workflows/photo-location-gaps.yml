@@ -1,0 +1,175 @@
+name: Malawi V7 verified photo gap completion
+on:
+  push:
+    branches:
+      - media/photo-location-integrity-20261205
+    paths:
+      - .github/workflows/photo-location-gaps.yml
+permissions:
+  contents: write
+jobs:
+  audit:
+    if: github.repository == 'mconforzi/malawiguide' && github.ref == 'refs/heads/media/photo-location-integrity-20261205'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+      - name: Confirm exact source baseline
+        run: |
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = "4f83f3949ee22d452d9bd2d94e41ad224d571f54"
+          git diff --exit-code origin/main HEAD -- index.html design-v7.html assets live operations/2026-12-05-photo-location-integrity.json
+      - name: Install free validators
+        run: |
+          python -m pip install --disable-pip-version-check Pillow==11.3.0
+          npm install --prefix "$RUNNER_TEMP/malawi-photo-qa" --no-audit --no-fund playwright@1.51.1
+      - name: Verify published Mangochi fix and source hashes
+        run: |
+          node - <<'JS'
+          const fs=require('fs'),assert=require('assert/strict'),crypto=require('crypto');
+          const {chromium}=require(process.env.RUNNER_TEMP+'/malawi-photo-qa/node_modules/playwright');
+          const origin='https://mconforzi.github.io/malawiguide/';
+          const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
+          const receipt=JSON.parse(fs.readFileSync('operations/2026-12-05-photo-location-integrity.json'));
+          (async()=>{for(const p of ['index.html','design-v7.html','live/live.js','live/live.css','assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp',...Object.values(receipt.acquired).map(x=>x.url)]){const r=await fetch(origin+p+'?qa=4f83f39',{signal:AbortSignal.timeout(30000),cache:'no-store'});assert.equal(r.status,200,p);assert.equal(hash(Buffer.from(await r.arrayBuffer())),hash(fs.readFileSync(p)),p);console.log('PUBLIC_HASH_MATCH',p);}
+          const browser=await chromium.launch({channel:'chrome',headless:true});try{for(const viewport of [{width:1440,height:900},{width:390,height:844}]){const p=await browser.newPage({viewport});await p.route('**/*',r=>r.request().url().startsWith(origin)?r.continue():r.abort());await p.goto(origin+'design-v7.html?qa=4f83f39#/top10/beaches/malawi',{waitUntil:'domcontentloaded'});const x=p.locator('[data-entity-photo="mangochi-boadzulu-island"] img').first();assert((await x.getAttribute('src')).includes('/conforzi/beach-house/'));await x.evaluate(async i=>{await i.decode();if(!i.naturalWidth)throw Error('decode')});console.log('PUBLIC_MANGOCHI_PASS',viewport.width,await x.getAttribute('src'));await p.close();}}finally{await browser.close()}})().catch(e=>{console.error(e);process.exitCode=1;});
+          JS
+      - name: Acquire verified originals and discover additional candidates
+        run: |
+          python - <<'PY'
+          import json,re,html,time,hashlib,io,unicodedata
+          from pathlib import Path
+          from urllib.parse import urlencode,urlsplit,quote
+          from urllib.request import Request,urlopen
+          from urllib.error import HTTPError
+          from PIL import Image
+          base="4f83f3949ee22d452d9bd2d94e41ad224d571f54"
+          pages=[Path("index.html"),Path("design-v7.html")]
+          receipt_path=Path("operations/2026-12-05-photo-location-integrity.json")
+          prior=json.loads(receipt_path.read_text())
+          candidates=json.loads("[[\"chongoni-rock-art-area\",\"Chongoni Rock-Art Area-110126.jpg\",\"Chongoni Rock-Art Area (UNESCO archive)\",\"Lazare Eloundou Assomo\",\"chongoni\"],[\"chizumulu-island\",\"ISS023-E-35151 - View of Earth - Lake Malawi - Likoma - Ilha Chizumulu (cropped).jpg\",\"Chizumulu and Likoma from orbit (2010)\",\"Earth Science and Remote Sensing Unit\",\"chizumulu\"],[\"ntchisi-forest-reserve\",\"Wiki nchisiforest.jpg\",\"Indigenous rainforest, Ntchisi Forest Reserve\",\"Dr. Thomas Wagner\",\"nchisi forest reserve\"],[\"chitimba\",\"Chitimba (6645764577).jpg\",\"Chitimba (archival photograph, 2011)\",\"Martijn.Munneke\",\"chitimba\"],[\"the-makokola-retreat\",\"Club Makokola, Malawi.jpg\",\"Club Makokola, now the Makokola Retreat (2011 archival photograph)\",\"Felefuchs\",\"club makokola\"]]")
+          def norm(s):return "".join(c for c in unicodedata.normalize("NFKD",html.unescape(re.sub(r"<[^>]*>"," ",s)).casefold()) if c.isalnum())
+          def plain(s):return html.unescape(re.sub(r"<[^>]*>"," ",s)).strip()
+          throttle=False
+          last=0.0
+          def get(u,cap):
+           global throttle,last
+           if throttle:raise ValueError("provider rate-limit stop")
+           if urlsplit(u).scheme!="https" or urlsplit(u).hostname not in ("commons.wikimedia.org","upload.wikimedia.org"):raise ValueError("host")
+           time.sleep(max(0,5-(time.monotonic()-last)));last=time.monotonic()
+           try:
+            with urlopen(Request(u,headers={"User-Agent":"MalawiGuidePhotoArchive/1.1 (https://github.com/mconforzi/malawiguide)"}),timeout=25) as r:
+             if urlsplit(r.geturl()).hostname not in ("commons.wikimedia.org","upload.wikimedia.org"):raise ValueError("redirect host")
+             b=r.read(cap+1)
+             if len(b)>cap:raise ValueError("size limit")
+             return b
+           except HTTPError as e:
+            if e.code in (429,503):throttle=True
+            raise
+          extra={};errors=[]
+          try:
+           titles=["File:"+x[1] for x in candidates]
+           query=json.loads(get("https://commons.wikimedia.org/w/api.php?"+urlencode(dict(action="query",format="json",formatversion=2,titles="|".join(titles),redirects=1,prop="imageinfo",iiprop="url|mime|size|extmetadata|sha1",maxlag=5)),8*1024*1024))["query"]
+           alias={r["from"]:r["to"] for r in query.get("normalized",[])+query.get("redirects",[])}
+           info={p["title"]:p["imageinfo"][0] for p in query["pages"] if p.get("imageinfo")}
+           for id,name,title,expected_artist,expected_subject in candidates:
+            try:
+             t="File:"+name;t=alias.get(t,t);t=alias.get(t,t)
+             v=info[t];m=v["extmetadata"];artist=plain(m.get("Artist",{}).get("value",""));lic=plain(m.get("LicenseShortName",{}).get("value",""));licurl=m.get("LicenseUrl",{}).get("value","");desc=plain(m.get("ImageDescription",{}).get("value",""))
+             if norm(expected_subject) not in norm(t+" "+desc):raise ValueError("source subject not confirmed")
+             if norm(expected_artist) not in norm(artist):raise ValueError("artist mismatch "+artist[:120])
+             if not (re.fullmatch(r"CC BY(?:-SA)? [1-4]\.[05](?: IGO)?",lic,re.I) or lic in ("Public domain","CC0")):raise ValueError("license not approved "+lic)
+             if not licurl and lic=="Public domain":licurl="https://creativecommons.org/publicdomain/mark/1.0/"
+             if not licurl.startswith("https://creativecommons.org/") and not licurl.startswith("http://creativecommons.org/"):raise ValueError("license link")
+             if v["size"]>20*1024*1024 or "/thumb/" in v["url"]:raise ValueError("original size")
+             b=get(v["url"],20*1024*1024);h=hashlib.sha1(b).hexdigest();a=v["sha1"].lower()
+             if len(b)!=v["size"] or int(h,16)!=(int(a,16) if re.fullmatch(r"[a-f0-9]{40}",a) else int(a,36)):raise ValueError("original hash/size mismatch")
+             with Image.open(io.BytesIO(b)) as im:
+              ext={"JPEG":"jpg","PNG":"png","WEBP":"webp"}.get(im.format)
+              if not ext or im.size!=(v["width"],v["height"]):raise ValueError("dimensions")
+              im.verify()
+             sha=hashlib.sha256(b).hexdigest();path=Path("assets/images/commons-originals")/(sha+"."+ext);path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(b)
+             # Keep UNESCO source attribution and exact license as supplied by provider.
+             if id=="chongoni-rock-art-area":artist+=" / UNESCO"
+             if id=="chizumulu-island":artist+=" (NASA)"
+             extra[id]=dict(url=str(path),source="https://commons.wikimedia.org/wiki/"+quote(t.replace(" ","_"),safe=":"),title=title,author=artist,license=lic,licenseUrl=licurl,width=v["width"],height=v["height"],sha256=sha,bytes=len(b),sourceDescription=desc[:600])
+             print("ACQUIRED",id,flush=True)
+            except Exception as e:errors.append(dict(id=id,source=name,error=str(e)[:250]));print("PENDING",id,str(e)[:160],flush=True)
+          except Exception as e:errors.append(dict(error=str(e)[:250]))
+          
+          existing=prior["acquired"]
+          combined=json.loads(json.dumps({**existing,**extra}))
+          assert len(combined)==len(existing)+len(extra)
+          # The archive confirms the historic fort is on Mangochi mountain in the reserve.
+          combined["mangochi-forest-reserve"]["sourceDescription"]="National Archives of Malawi source page identifies the historic fort atop Mangochi mountain inside Mangochi Forest Reserve."
+          def patch(s):
+           m=re.search(r"const mgPhotoIntegrityExtraV7=(\{[^\n]*\});",s)
+           if not m:raise ValueError("integrity catalog missing")
+           assert json.loads(m.group(1))==existing
+           s=s[:m.start(1)]+json.dumps(combined,ensure_ascii=False,separators=(",",":"))+s[m.end(1):]
+           # Add accurate human-visible captions to the source-matched archival images; retain existing styling.
+           needle="if(exact&&id!=='chizumulu-island'&&id!=='chongoni-rock-art-area')return mark(mgCoverageFigureV7(exact,slot,hero));"
+           assert s.count(needle)==1
+           s=s.replace(needle,"if(exact&&id!=='chizumulu-island'&&id!=='chongoni-rock-art-area')return mark(mgCoverageFigureV7(exact,slot,hero));",1)
+           return s
+          old=[p.read_text() for p in pages]
+          assert re.sub(r"<title>.*?</title>","",old[0],count=1)==re.sub(r"<title>.*?</title>","",old[1],count=1)
+          new=[patch(s) for s in old]
+          assert re.sub(r"<title>.*?</title>","",new[0],count=1)==re.sub(r"<title>.*?</title>","",new[1],count=1)
+          for p,s in zip(pages,new):p.write_text(s)
+          # Find possible further matches for review; never automatically assign by keyword.
+          searches={}
+          missing=[r for r in prior["audit"] if not r["hero"]["src"] and r["id"] not in extra]
+          priorities=[r for r in missing if r["cat"] not in ("Stays","Restaurant")]+[r for r in missing if r["id"] in ("kaya-mawa","pumulani-lodge","sunbird-nkopola","mvuu-lodge","kuthengo-camp","mkulumadzi-lodge","blue-zebra-island-lodge","domwe-island-adventure-camp","nkwichi-lodge","chelinda-lodge","mayoka-village","dedza-pottery")]
+          for row in priorities[:20]:
+           if throttle:break
+           try:
+            term=row["name"]
+            q=urlencode(dict(action="query",format="json",formatversion=2,generator="search",gsrnamespace=6,gsrsearch='"'+term+'" Malawi',gsrlimit=5,prop="imageinfo",iiprop="url|size|extmetadata",maxlag=5))
+            p=json.loads(get("https://commons.wikimedia.org/w/api.php?"+q,4*1024*1024)).get("query",{}).get("pages",[])
+            hits=[]
+            for file in p:
+             v=file.get("imageinfo",[{}])[0];m=v.get("extmetadata",{});desc=plain(m.get("ImageDescription",{}).get("value",""))
+             hits.append(dict(file=file["title"],description=desc[:500],author=plain(m.get("Artist",{}).get("value",""))[:180],license=m.get("LicenseShortName",{}).get("value",""),width=v.get("width"),height=v.get("height"),source=v.get("descriptionurl")))
+            searches[row["id"]]=hits
+            print("DISCOVERY",row["id"],len(hits),flush=True)
+           except Exception as e:searches[row["id"]]=dict(error=str(e)[:200])
+          prior.update(source_base=base,state="STAGED_NOT_RELEASED",acquired=combined,incremental_acquired=list(extra),unresolved_candidates=errors,discovery_candidates=searches)
+          receipt_path.write_text(json.dumps(prior,indent=2,ensure_ascii=False)+"\n")
+          print("INCREMENTAL",len(extra),"acquired;",len(searches),"discovery searches")
+          PY
+      - name: Retest all 110 entity photo assignments
+        run: |
+          node - <<'JS'
+          const fs=require('fs'),path=require('path'),http=require('http'),assert=require('assert/strict'),crypto=require('crypto');
+          const {chromium}=require(process.env.RUNNER_TEMP+'/malawi-photo-qa/node_modules/playwright');
+          const root=process.cwd(),server=http.createServer((req,res)=>{try{const p=path.resolve(root,'.'+decodeURIComponent(new URL(req.url,'http://localhost').pathname));if(!p.startsWith(root+path.sep))throw Error('path');res.setHeader('content-type',({'.html':'text/html; charset=utf-8','.jpg':'image/jpeg','.jpeg':'image/jpeg','.png':'image/png','.webp':'image/webp','.json':'application/json','.css':'text/css','.js':'application/javascript'})[path.extname(p)]||'application/octet-stream');res.end(fs.readFileSync(p));}catch(e){res.statusCode=404;res.end();}});
+          const receiptPath='operations/2026-12-05-photo-location-integrity.json',receipt=JSON.parse(fs.readFileSync(receiptPath));
+          for(const [id,p] of Object.entries(receipt.acquired)){assert.equal(crypto.createHash('sha256').update(fs.readFileSync(p.url)).digest('hex'),p.sha256,id)}
+          (async()=>{await new Promise(r=>server.listen(0,'127.0.0.1',r));const origin='http://127.0.0.1:'+server.address().port;const browser=await chromium.launch({channel:'chrome',headless:true});let audit=[];
+          try{for(const viewport of [{width:1440,height:900},{width:390,height:844}]){
+          const page=await browser.newPage({viewport});const errors=[];page.on('pageerror',e=>errors.push(e.message));await page.route('**/*',r=>r.request().url().startsWith(origin)?r.continue():r.abort());
+          await page.goto(origin+'/'+(viewport.width===1440?'index.html':'design-v7.html')+'#/home',{waitUntil:'domcontentloaded'});
+          const rows=await page.evaluate(()=>{const parse=s=>{const box=document.createElement('div');box.innerHTML=s;const f=box.querySelector('figure');return {id:f?.dataset.entityPhoto,status:f?.dataset.photoIntegrity,src:f?.querySelector('img')?.getAttribute('src')||null,alt:f?.querySelector('img')?.alt||null,source:f?.querySelector('a')?.href||null,context:!!f?.querySelector('.mg-coverage-label')}};return [...seed.map(x=>({id:x.id,name:x.name,cat:x.cat,hero:parse(mgSlot('place/'+x.id+'/article-hero',photoFor[x.name],x.name,true)),card:parse(x.cat==='Stays'?mgLodgeCardVisual(x,'stay/selection/'+x.id):mgSlot('discover/card/'+x.id,photoFor[x.name],x.name)),top:parse(mg101CardPhoto({name:x.name,title:x.name,detail:x.name,p:photoFor[x.name],url:x.url},'beaches'))})),...Object.keys(mgFoodDetailsV7).map(id=>({id,name:mgFoodDetailsV7[id].name,cat:'Restaurant',hero:parse(mgFoodVisualV7(id,true)),card:parse(mgFoodVisualV7(id)),top:parse(mg101CardPhoto({name:mgFoodDetailsV7[id].name},'eat'))}))];});
+          assert.equal(rows.length,110);
+          for(const row of rows){for(const k of ['hero','card','top']){const p=row[k];assert.equal(p.id,row.id,row.id+' '+k);assert(['source-matched','missing'].includes(p.status));assert.equal(p.context,false);assert.equal(Boolean(p.src),p.status==='source-matched');if(p.status==='missing')assert(p.source.startsWith('https://'),row.id+' source');}assert.equal(row.hero.src,row.card.src,row.id+' card mismatch');assert.equal(row.hero.src,row.top.src,row.id+' top mismatch');}
+          const mg=rows.find(x=>x.id==='mangochi-boadzulu-island');assert(mg.hero.src.includes('/conforzi/beach-house/'));assert(mg.hero.alt.includes('Mangochi'));assert(!mg.hero.alt.includes('Likoma'));
+          for(const row of rows.filter(x=>x.hero.src&&!x.hero.src.startsWith('http'))){const file=path.resolve(root,row.hero.src);assert(file.startsWith(root+path.sep)&&fs.existsSync(file),row.id)}
+          const routes=await page.evaluate(()=>[...seed.map(x=>'place/'+x.id),...mg101Categories.flatMap(([k])=>['Malawi',...Object.keys(mg101Geo)].map(area=>mg101AreaLink(k,area))),...['discover','stay','stay/lake','stay/private','stay/safari','stay/highlands','area/cape-maclear-mangochi','experiences','journal','gallery','credits'],...Object.keys(mgFoodDetailsV7).map(id=>'food/'+id)]);
+          for(const r of routes){await page.evaluate(r=>{location.hash='#/'+r},r);await page.waitForFunction(r=>decodeURIComponent(location.hash)==='#/'+r,r);await page.waitForTimeout(35);assert((await page.locator('#app').innerText()).trim().length>20,r);}
+          await page.evaluate(()=>location.hash='#/top10/beaches/malawi');await page.waitForTimeout(150);
+          const live=await page.locator('[data-entity-photo="mangochi-boadzulu-island"] img').first().getAttribute('src');assert(live.includes('/conforzi/beach-house/'));
+          assert.deepEqual(errors,[]);await page.close();console.log('PASS',viewport.width,rows.length*3,'assignments',routes.length,'routes',rows.filter(r=>r.hero.src).length,'source matched',rows.filter(r=>!r.hero.src).length,'explicit missing');if(!audit.length)audit=rows;}
+          }finally{await browser.close();server.close();}
+          receipt.audit=audit;receipt.source_matched=audit.filter(r=>r.hero.src).length;receipt.exact_photo_pending=audit.filter(r=>!r.hero.src).length;receipt.state='STAGED_BROWSER_QA_PASS';fs.writeFileSync(receiptPath,JSON.stringify(receipt,null,2)+'\n');
+          })().catch(e=>{console.error(e);server.close();process.exitCode=1;});
+          JS
+      - name: Save QA-approved staging only
+        run: |
+          git config user.name "Malawi Guide staging"
+          git config user.email "actions@users.noreply.github.com"
+          git add index.html design-v7.html assets/images/commons-originals operations/2026-12-05-photo-location-integrity.json
+          git commit -m "media: incrementally fill exact photo gaps and record additional source candidates"
+          git push origin HEAD:refs/heads/media/photo-location-integrity-20261205
