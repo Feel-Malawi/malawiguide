@@ -1,0 +1,27 @@
+name: V7 photographic restoration review
+on:
+  push:
+    branches: [media/restore-v7-20261205]
+    paths: ['.github/workflows/v7-restore-once.yml']
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install CPU restoration tools
+        run: |
+          python -m venv /tmp/restore-v7
+          /tmp/restore-v7/bin/pip install --disable-pip-version-check torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          /tmp/restore-v7/bin/pip install --disable-pip-version-check Pillow==11.3.0 numpy==2.2.6
+      - name: Generate restoration candidates and equal-scale comparison
+        run: /tmp/restore-v7/bin/python operations/restore-v7-once.py
+      - name: Save review candidates only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/images/restore-v7 operations/v7-restore-review.json
+          git commit -m "Real-ESRGAN photo restoration candidates with matched-crop visual review"
+          git push origin HEAD:media/restore-v7-20261205
