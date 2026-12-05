@@ -1,0 +1,37 @@
+name: Malawi V7 staged original-photo QA
+on:
+  push:
+    branches:
+      - media/commons-originals-20261205
+    paths:
+      - .github/workflows/commons-originals-qa.yml
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Install browser test library
+        run: |
+          npm install --prefix "$RUNNER_TEMP/malawi-photo-qa" --no-audit --no-fund playwright@1.51.1
+          "$RUNNER_TEMP/malawi-photo-qa/node_modules/.bin/playwright" install chromium
+      - name: Verify originals and both entrypoints on desktop and mobile
+        run: |
+          node - <<'JS'
+          const fs=require('fs'),path=require('path'),crypto=require('crypto'),http=require('http'),assert=require('assert/strict');
+          const {chromium}=require(process.env.RUNNER_TEMP+'/malawi-photo-qa/node_modules/playwright');
+          const receipt=JSON.parse(fs.readFileSync('operations/2026-12-05-commons-localization.json'));
+          assert.equal(receipt.verified,14);assert.equal(receipt.unresolved,30);assert.equal(receipt.upscale,false);
+          const originals=new Map(receipt.records.map(r=>[r.path,r]));
+          for(const [p,r] of originals){const b=fs.readFileSync(p);assert.equal(b.length,r.bytes);assert.equal(crypto.createHash('sha256').update(b).digest('hex'),r.sha256);}
+          const a=fs.readFileSync('index.html','utf8'),b=fs.readFileSync('design-v7.html','utf8');
+          assert.equal(a.replace(/<title>.*?<\/title>/,''),b.replace(/<title>.*?<\/title>/,''));
+          for(const r of receipt.records){assert(a.includes(r.path));assert(a.includes(r.source));}
+          const root=process.cwd();
+          const server=http.createServer((req,res)=>{try{const p=path.resolve(root,'.'+decodeURIComponent(new URL(req.url,'http://localhost').pathname));if(!p.startsWith(root+path.sep))throw Error('path');const ext=path.extname(p);res.setHeader('content-type',({'.html':'text/html; charset=utf-8','.jpg':'image/jpeg','.png':'image/png','.webp':'image/webp','.json':'application/json','.css':'text/css','.js':'application/javascript'})[ext]||'application/octet-stream');res.end(fs.readFileSync(p));}catch(e){res.statusCode=404;res.end();}});
+          (async()=>{await new Promise(r=>server.listen(0,'127.0.0.1',r));const origin='http://127.0.0.1:'+server.address().port;const browser=await chromium.launch({headless:true});try{for(const viewport of [{width:1440,height:900},{width:390,height:844}]){const page=await browser.newPage({viewport});const errors=[];page.on('pageerror',e=>errors.push(e.message));await page.route('**/*',r=>r.request().url().startsWith(origin)?r.continue():r.abort());for(const entry of ['index.html','design-v7.html']){await page.goto(origin+'/'+entry+'#/home',{waitUntil:'domcontentloaded'});await page.locator('#app').waitFor({state:'attached'});assert((await page.locator('#app').innerText()).trim().length>100);const decoded=await page.evaluate(async list=>{return Promise.all(list.map(async p=>{const img=new Image();img.src=p;await img.decode();return [p,img.naturalWidth,img.naturalHeight];}));},[...originals.keys()]);for(const [p,w,h] of decoded){assert.equal(w,originals.get(p).width);assert.equal(h,originals.get(p).height);}for(const route of ['discover','place/liwonde-national-park','place/likoma-island','place/mount-mulanje']){await page.evaluate(r=>location.hash='#/'+r,route);await page.waitForTimeout(120);assert((await page.locator('#app').innerText()).trim().length>50);}}assert.deepEqual(errors,[]);await page.close();console.log('PASS',viewport.width,originals.size,'decoded original photos; both entrypoints and sampled routes');}}finally{await browser.close();server.close();}})().catch(e=>{console.error(e);server.close();process.exitCode=1;});
+          JS
