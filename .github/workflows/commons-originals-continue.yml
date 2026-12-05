@@ -1,0 +1,198 @@
+name: Malawi V7 verify published originals and resume bounded acquisition
+on:
+  push:
+    branches:
+      - media/commons-originals-20261205
+    paths:
+      - .github/workflows/commons-originals-continue.yml
+permissions:
+  contents: write
+jobs:
+  verify-and-stage:
+    if: github.repository == 'mconforzi/malawiguide' && github.ref == 'refs/heads/media/commons-originals-20261205'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+      - name: Confirm staged input equals published source
+        run: |
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = "9ced90cea479ec0c06f6ee903c822548f2b5f27c"
+          git diff --exit-code origin/main HEAD -- index.html design-v7.html assets live operations/2026-12-05-commons-localization.json
+      - name: Verify published original bytes and desktop mobile
+        run: |
+          npm install --prefix "$RUNNER_TEMP/malawi-photo-qa" --no-audit --no-fund playwright@1.51.1
+          node - <<'JS'
+          const fs=require('fs'),crypto=require('crypto'),assert=require('assert/strict');
+          const {chromium}=require(process.env.RUNNER_TEMP+'/malawi-photo-qa/node_modules/playwright');
+          const origin='https://mconforzi.github.io/malawiguide/';
+          const receipt=JSON.parse(fs.readFileSync('operations/2026-12-05-commons-localization.json'));
+          assert.equal(receipt.verified,14);
+          const originals=new Map(receipt.records.map(r=>[r.path,r]));
+          const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
+          async function bytes(p){const res=await fetch(origin+p+'?qa=9ced90c',{signal:AbortSignal.timeout(30000),cache:'no-store'});assert.equal(res.status,200,p);return Buffer.from(await res.arrayBuffer())}
+          (async()=>{for(const p of ['index.html','design-v7.html','live/live.js','live/live.css','live/snapshot.json',...originals.keys()]){const served=await bytes(p),local=fs.readFileSync(p);assert.equal(hash(served),hash(local),p);if(originals.has(p))assert.equal(hash(served),originals.get(p).sha256);console.log('PUBLIC_HASH_MATCH',p);}
+          const browser=await chromium.launch({channel:'chrome',headless:true});try{for(const viewport of [{width:1440,height:900},{width:390,height:844}]){const page=await browser.newPage({viewport});const errors=[];page.on('pageerror',e=>errors.push(e.message));await page.route('**/*',r=>r.request().url().startsWith(origin)?r.continue():r.abort());await page.goto(origin+'design-v7.html?qa=9ced90c#/home',{waitUntil:'domcontentloaded'});assert((await page.locator('#app').innerText()).trim().length>100);const decoded=await page.evaluate(async list=>Promise.all(list.map(async p=>{const img=new Image();img.src=p;await img.decode();return [p,img.naturalWidth,img.naturalHeight]})),[...originals.keys()]);for(const [p,w,h] of decoded){assert.equal(w,originals.get(p).width);assert.equal(h,originals.get(p).height);}assert.deepEqual(errors,[]);await page.close();console.log('PUBLIC_BROWSER_PASS',viewport.width,decoded.length);}}finally{await browser.close()}})().catch(e=>{console.error(e);process.exitCode=1;});
+          JS
+      - name: Install image validator
+        run: python -m pip install --disable-pip-version-check Pillow==11.3.0
+      - name: Resume remaining references with one metadata request and throttled downloads
+        run: |
+          python - <<'PY'
+          import hashlib, html, io, json, re, time, unicodedata
+          from pathlib import Path
+          from urllib.parse import unquote, urlencode, urlsplit
+          from urllib.request import Request, urlopen
+          from urllib.error import HTTPError
+          from PIL import Image
+          
+          pages=[Path("index.html"),Path("design-v7.html")]
+          names=["photos","mgCoverageExactV7"]
+          base="9ced90cea479ec0c06f6ee903c822548f2b5f27c"
+          dest=Path("assets/images/commons-originals")
+          report=Path("operations/2026-12-05-commons-localization.json")
+          limit=20*1024*1024
+          total_limit=100*1024*1024
+          def catalog(s,name):
+              p=re.search(r"\bconst\s+"+name+r"\s*=\s*(?=\{)",s)
+              if not p: raise ValueError("Missing catalog "+name)
+              i=p.end()
+              a,n=json.JSONDecoder().raw_decode(s[i:])
+              return i,i+n,a
+          def norm(s):
+              s=html.unescape(re.sub(r"<[^>]*>"," ",s))
+              return "".join(c for c in unicodedata.normalize("NFKD",s.casefold()) if c.isalnum())
+          rate_limited=False
+          last_request=0.0
+          def get(url,cap):
+              global rate_limited,last_request
+              if rate_limited: raise ValueError("DEFERRED_AFTER_PROVIDER_RATE_LIMIT")
+              time.sleep(max(0,5-(time.monotonic()-last_request)))
+              last_request=time.monotonic()
+              if urlsplit(url).scheme!="https" or urlsplit(url).hostname not in ("commons.wikimedia.org","upload.wikimedia.org"): raise ValueError("host")
+              req=Request(url,headers={"User-Agent":"MalawiGuidePhotoArchive/1.0 (https://github.com/mconforzi/malawiguide)","Accept":"*/*"})
+              try:
+                  with urlopen(req,timeout=20) as res:
+                      if urlsplit(res.geturl()).hostname not in ("commons.wikimedia.org","upload.wikimedia.org"): raise ValueError("redirect host")
+                      data=res.read(cap+1)
+                      if len(data)>cap: raise ValueError("size cap")
+                      return data
+              except HTTPError as ex:
+                  if ex.code in (429,503):
+                      rate_limited=True
+                      print("PROVIDER_THROTTLE_STOP",ex.code,"Retry-After",ex.headers.get("Retry-After","not specified"),flush=True)
+                  raise
+          def obtain(r):
+              title=unquote(urlsplit(r["source"]).path[len("/wiki/"):]).replace("_"," ")
+              if rate_limited: raise ValueError("DEFERRED_AFTER_PROVIDER_RATE_LIMIT")
+              info=metadata.get(title)
+              if not info: raise ValueError("file metadata missing or ambiguous")
+              meta=info["extmetadata"]
+              lic=meta.get("LicenseShortName",{}).get("value","")
+              artist=meta.get("Artist",{}).get("value","")
+              if norm(lic)!=norm(r["license"]) or not norm(lic).startswith(("ccby","cc0","publicdomain")): raise ValueError("license mismatch: "+lic)
+              if not norm(r["author"]): raise ValueError("author missing")
+              if not norm(lic).startswith("publicdomain") and norm(r["author"]) not in norm(artist): raise ValueError("artist mismatch: catalog="+r["author"]+"; provider="+html.unescape(re.sub(r"<[^>]*>"," ",artist))[:150])
+              url=info["url"]
+              if urlsplit(url).hostname!="upload.wikimedia.org" or "/thumb/" in urlsplit(url).path or info["size"]>limit: raise ValueError("original URL or size")
+              data=get(url,limit)
+              h=hashlib.sha1(data).hexdigest()
+              api_hash=info.get("sha1","").lower()
+              if len(data)!=info["size"] or not api_hash: raise ValueError("size/hash missing")
+              expected=int(api_hash,16) if re.fullmatch(r"[a-f0-9]{40}",api_hash) else int(api_hash,36)
+              if int(h,16)!=expected: raise ValueError("SHA1 mismatch")
+              with Image.open(io.BytesIO(data)) as im:
+                  ext={"JPEG":"jpg","PNG":"png","WEBP":"webp"}.get(im.format)
+                  if not ext or im.size!=(info["width"],info["height"]): raise ValueError("image format/dimensions")
+                  im.verify()
+              return data,ext,dict(author=r["author"],provider_artist=artist,license=lic,license_url=meta.get("LicenseUrl",{}).get("value",""),source=r["source"],original_url=url,width=info["width"],height=info["height"],bytes=len(data),sha1=h)
+          original=pages[1].read_text()
+          if re.sub(r"<title>.*?</title>","",pages[0].read_text(),count=1)!=re.sub(r"<title>.*?</title>","",original,count=1): raise ValueError("entrypoint drift")
+          prior=json.loads(report.read_text())
+          assert prior["verified"]==14 and len(prior["records"])==14 and prior["unresolved"]==30
+          ok=list(prior["records"]); failed=[]; mapping={}; cache={}
+          size=sum(p.stat().st_size for p in dest.iterdir() if p.is_file())
+          titles=[]
+          for name in names:
+              _,_,records=catalog(original,name)
+              for k,r in records.items():
+                  if isinstance(r,dict) and urlsplit(r.get("url","")).hostname in ("commons.wikimedia.org","upload.wikimedia.org"):
+                      s=urlsplit(r.get("source",""))
+                      if s.hostname=="commons.wikimedia.org" and s.path.startswith("/wiki/File:"):
+                          titles.append(unquote(s.path[len("/wiki/"):]).replace("_"," "))
+          titles=list(dict.fromkeys(titles))
+          metadata={}
+          try:
+              q=urlencode(dict(action="query",format="json",formatversion=2,titles="|".join(titles),redirects=1,prop="imageinfo",iiprop="url|mime|size|extmetadata|sha1",maxlag=5))
+              query=json.loads(get("https://commons.wikimedia.org/w/api.php?"+q,8*1024*1024))["query"]
+              aliases={x["from"]:x["to"] for x in query.get("normalized",[])+query.get("redirects",[])}
+              bytitle={p["title"]:p["imageinfo"][0] for p in query["pages"] if p.get("imageinfo")}
+              for title in titles:
+                  canonical=title; seen=set()
+                  while canonical in aliases and canonical not in seen:
+                      seen.add(canonical); canonical=aliases[canonical]
+                  if canonical in bytitle: metadata[title]=bytitle[canonical]
+              print("BATCH_METADATA",len(metadata),len(titles),flush=True)
+          except Exception as ex:
+              print("BATCH_METADATA_UNAVAILABLE",str(ex)[:250],flush=True)
+          for name in names:
+              _,_,records=catalog(original,name)
+              for k,r in records.items():
+                  if not isinstance(r,dict): continue
+                  u=urlsplit(r.get("url","")); s=urlsplit(r.get("source",""))
+                  if u.hostname not in ("commons.wikimedia.org","upload.wikimedia.org"): continue
+                  try:
+                      if u.scheme!="https" or s.scheme!="https" or s.hostname!="commons.wikimedia.org" or not s.path.startswith("/wiki/File:"): raise ValueError("invalid source")
+                      if not r.get("license") or not r.get("author"): raise ValueError("missing credit")
+                      key=(r["source"],r["author"],r["license"])
+                      if key not in cache:
+                          data,ext,receipt=obtain(r)
+                          digest=hashlib.sha256(data).hexdigest()
+                          path=dest/(digest+"."+ext)
+                          if not path.exists():
+                              if size+len(data)>total_limit: raise ValueError("batch cap")
+                              dest.mkdir(parents=True,exist_ok=True)
+                              path.write_bytes(data); size+=len(data)
+                          cache[key]=(str(path),dict(receipt,sha256=digest))
+                          time.sleep(0.1)
+                      path,receipt=cache[key]
+                      mapping[(name,k)]=path
+                      ok.append(dict(catalog=name,key=k,previous_url=r["url"],path=path,**receipt))
+                      print("VERIFIED",name,k,flush=True)
+                  except Exception as e:
+                      failed.append(dict(catalog=name,key=k,source=r.get("source"),error=str(e)[:250]))
+                      print("UNRESOLVED",name,k,str(e)[:180],flush=True)
+          def rewrite(s):
+              edits=[]
+              for name in names:
+                  start,end,obj=catalog(s,name); old=s[start:end]; new=old
+                  expected=json.loads(old)
+                  for k,r in obj.items():
+                      path=mapping.get((name,k))
+                      if not path: continue
+                      pat=r"("+re.escape(json.dumps(k,ensure_ascii=False))+r'\s*:\s*\{[^{}]*?"url"\s*:\s*)'+re.escape(json.dumps(r["url"],ensure_ascii=False))
+                      new,n=re.subn(pat,lambda m:m.group(1)+json.dumps(path),new,count=1)
+                      if n!=1: raise ValueError("unsafe replacement "+name+" "+k)
+                      expected[k]["url"]=path
+                  if json.loads(new)!=expected: raise ValueError("unexpected catalog edits")
+                  edits.append((start,end,new))
+              for a,b,v in reversed(edits): s=s[:a]+v+s[b:]
+              return s
+          if mapping:
+              revised=[rewrite(p.read_text()) for p in pages]
+              if re.sub(r"<title>.*?</title>","",revised[0],count=1)!=re.sub(r"<title>.*?</title>","",revised[1],count=1): raise ValueError("rewritten parity")
+              for p,s in zip(pages,revised): p.write_text(s)
+          report.write_text(json.dumps(dict(project_id="africa-guide",source_base=base,decision_event="africa-guide-v7-wikimedia-localization-owner-decision-20261205",status="STAGED_NOT_RELEASED",verified=len(ok),unresolved=len(failed),total_bytes=size,records=ok,failures=failed,production_modified=False,upscale=False),indent=2,ensure_ascii=False)+"\n")
+          assert len(ok)+len(failed)==44
+          print("RESULT",len(ok),len(failed),size,flush=True)
+          PY
+      - name: Commit only staged media and receipt
+        run: |
+          git config user.name "Malawi Guide staging"
+          git config user.email "actions@users.noreply.github.com"
+          git add index.html design-v7.html operations/2026-12-05-commons-localization.json assets/images/commons-originals
+          git diff --cached --quiet && exit 0
+          git commit -m "media: incremental Commons original acquisition with provider throttle guard"
+          git push origin HEAD:refs/heads/media/commons-originals-20261205
