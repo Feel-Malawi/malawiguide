@@ -1,0 +1,433 @@
+{
+  "project_id": "africa-guide",
+  "source_base": "b08349a6c3c5f181edffb3ab3d3cc0f9a3ee15d2",
+  "decision_event": "africa-guide-v7-wikimedia-localization-owner-decision-20261205",
+  "status": "STAGED_NOT_RELEASED",
+  "verified": 14,
+  "unresolved": 30,
+  "total_bytes": 38122282,
+  "records": [
+    {
+      "catalog": "photos",
+      "key": "liwonde-elephants-hd",
+      "previous_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Elephants_I_%2815060901612%29.jpg",
+      "path": "assets/images/commons-originals/acd08d41f43825c0707cf154cbadd2c7a4890bc615211cd1b13742febe53c19e.jpg",
+      "author": "Ludger Heide",
+      "provider_artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/65320201@N03\">Ludger Heide</a>",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Elephants_I_(15060901612).jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Elephants_I_%2815060901612%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4288,
+      "height": 2848,
+      "bytes": 3909899,
+      "sha1": "4f698423605904d8fc3066f67e461d4d6add569f",
+      "sha256": "acd08d41f43825c0707cf154cbadd2c7a4890bc615211cd1b13742febe53c19e"
+    },
+    {
+      "catalog": "photos",
+      "key": "tea-landscape",
+      "previous_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Trees_on_a_Mulanje_tea_estate_%2815508762610%29.jpg/1280px-Trees_on_a_Mulanje_tea_estate_%2815508762610%29.jpg",
+      "path": "assets/images/commons-originals/daa08af69829e3ca7ec390eb77282b2bb7ad2c13f0d52873bc8212e8ca520cc7.jpg",
+      "author": "David Davies",
+      "provider_artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/44124390461@N01\">David Davies</a> from Birmingham, UK",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Trees_on_a_Mulanje_tea_estate_%2815508762610%29.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Trees_on_a_Mulanje_tea_estate_%2815508762610%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5509,
+      "height": 3671,
+      "bytes": 10938935,
+      "sha1": "78f5ee87e76515054dda40607a037449ea07dad1",
+      "sha256": "daa08af69829e3ca7ec390eb77282b2bb7ad2c13f0d52873bc8212e8ca520cc7"
+    },
+    {
+      "catalog": "photos",
+      "key": "majete-portrait",
+      "previous_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Elephant_at_Majete_wildlife_reserve.jpg/1280px-Elephant_at_Majete_wildlife_reserve.jpg",
+      "path": "assets/images/commons-originals/f5d67302a0f938b378084387dcf1a0a9b6d5d00119ca470ff3a5c915ef4b3c09.jpg",
+      "author": "David Davies",
+      "provider_artist": "David Davies",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Elephant_at_Majete_wildlife_reserve.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Elephant_at_Majete_wildlife_reserve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5152,
+      "height": 3435,
+      "bytes": 8217886,
+      "sha1": "b617b7cf535d14dae1f0f1c82b7fae9a83dfc058",
+      "sha256": "f5d67302a0f938b378084387dcf1a0a9b6d5d00119ca470ff3a5c915ef4b3c09"
+    },
+    {
+      "catalog": "photos",
+      "key": "cape",
+      "previous_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Otter_Point%2C_Cape_Maclear_%28Malawi%29.jpg",
+      "path": "assets/images/commons-originals/3cfd2fc6706e1eda674b7f685e4e4b62ae04354a0dae84a48bdff189bf537f0a.jpg",
+      "author": "Hans Hillewaert",
+      "provider_artist": "<div class=\"fn value\">\nHans Hillewaert</div>",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Otter_Point%2C_Cape_Maclear_%28Malawi%29.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Otter_Point%2C_Cape_Maclear_%28Malawi%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1365,
+      "height": 1024,
+      "bytes": 844181,
+      "sha1": "89daa6f8f8b4369f7897f464770107b71b104116",
+      "sha256": "3cfd2fc6706e1eda674b7f685e4e4b62ae04354a0dae84a48bdff189bf537f0a"
+    },
+    {
+      "catalog": "photos",
+      "key": "elephant",
+      "previous_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Elephants_in_Liwonde_National_Park.JPG",
+      "path": "assets/images/commons-originals/b1482ef8980bc8b9b3a0387e0fd3a8ff86e403e4cfbb87a07bf3f25cc53d9b39.jpg",
+      "author": "Brian Dell",
+      "provider_artist": "<a href=\"//commons.wikimedia.org/wiki/User:Bdell555\" title=\"User:Bdell555\">Brian Dell</a>",
+      "license": "Public domain",
+      "license_url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Elephants_in_Liwonde_National_Park.JPG",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Elephants_in_Liwonde_National_Park.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 816,
+      "height": 381,
+      "bytes": 103604,
+      "sha1": "fd338e69cd98dcdec54c9359679b34032be39360",
+      "sha256": "b1482ef8980bc8b9b3a0387e0fd3a8ff86e403e4cfbb87a07bf3f25cc53d9b39"
+    },
+    {
+      "catalog": "photos",
+      "key": "shire",
+      "previous_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Liwonde_Park_-_view_of_Shire_River.jpg",
+      "path": "assets/images/commons-originals/a6bff32cacf30dcd8072b4247b86f3600241ecc291702f855c4874853af6cba0.jpg",
+      "author": "Brian Dell",
+      "provider_artist": "<a href=\"//commons.wikimedia.org/wiki/User:Bdell555\" title=\"User:Bdell555\">Brian Dell</a>",
+      "license": "Public domain",
+      "license_url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Liwonde_Park_-_view_of_Shire_River.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Liwonde_Park_-_view_of_Shire_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 908,
+      "height": 681,
+      "bytes": 177207,
+      "sha1": "37e3107ae5834b76c9f1b6c441403935c59a95f6",
+      "sha256": "a6bff32cacf30dcd8072b4247b86f3600241ecc291702f855c4874853af6cba0"
+    },
+    {
+      "catalog": "photos",
+      "key": "mulanje",
+      "previous_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Mulanje_Mountain%2C_Malawi.jpg",
+      "path": "assets/images/commons-originals/294f5dc53cb2b98751c1c5c614860d7c3123730440233f0512f77b35e293c313.jpg",
+      "author": "Wetcha116",
+      "provider_artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Wetcha116&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Wetcha116 (page does not exist)\">Wetcha116</a>",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mulanje_Mountain%2C_Malawi.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Mulanje_Mountain%2C_Malawi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1125,
+      "height": 590,
+      "bytes": 762726,
+      "sha1": "f93e915865cd6ffba66c6f98bcecbcb6b8dedee1",
+      "sha256": "294f5dc53cb2b98751c1c5c614860d7c3123730440233f0512f77b35e293c313"
+    },
+    {
+      "catalog": "photos",
+      "key": "tea",
+      "previous_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Tea_plantation_near_Mulanje.JPG",
+      "path": "assets/images/commons-originals/65d80f5be1113b45e1beb186477fc134cf0f13ef0f43ec6d31286a705abe3b36.jpg",
+      "author": "Papphase",
+      "provider_artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Papphase&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Papphase (page does not exist)\">Papphase</a>",
+      "license": "Public domain",
+      "license_url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Tea_plantation_near_Mulanje.JPG",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Tea_plantation_near_Mulanje.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3648,
+      "height": 2736,
+      "bytes": 1146884,
+      "sha1": "cdc45dd1da8c8a77f47862078df73e6f9470017c",
+      "sha256": "65d80f5be1113b45e1beb186477fc134cf0f13ef0f43ec6d31286a705abe3b36"
+    },
+    {
+      "catalog": "photos",
+      "key": "likoma",
+      "previous_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Likoma_Island_Malawi.jpg",
+      "path": "assets/images/commons-originals/ce9bcc69184d83b4e0bc60ee793293ab13419cae4b66f4892a542372074130bf.jpg",
+      "author": "GJU Malawi",
+      "provider_artist": "GJU Malawi",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Likoma_Island_Malawi.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Likoma_Island_Malawi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2604,
+      "height": 3472,
+      "bytes": 4021637,
+      "sha1": "e2180a147e8332cd8b88b68cb69caf15114c0b7c",
+      "sha256": "ce9bcc69184d83b4e0bc60ee793293ab13419cae4b66f4892a542372074130bf"
+    },
+    {
+      "catalog": "photos",
+      "key": "cathedral",
+      "previous_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/St_Peters_Cathedral_Likoma_Island_2026.jpg",
+      "path": "assets/images/commons-originals/f7dca2b696059a330cfef5bf491cd720f14aff8eff1a62e9df450826d92de854.jpg",
+      "author": "GJU Malawi",
+      "provider_artist": "GJU Malawi",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:St_Peters_Cathedral_Likoma_Island_2026.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/St_Peters_Cathedral_Likoma_Island_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 960,
+      "height": 1280,
+      "bytes": 252056,
+      "sha1": "20bcb1f5c444a77bc6b77060c488cc7f3f277a81",
+      "sha256": "f7dca2b696059a330cfef5bf491cd720f14aff8eff1a62e9df450826d92de854"
+    },
+    {
+      "catalog": "photos",
+      "key": "zomba",
+      "previous_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Zomba_Plateau_1.jpg",
+      "path": "assets/images/commons-originals/3fc9ef8c803fc30f87a48cd510fa8b0027dc17f564693da56c4beb13aff7e16a.jpg",
+      "author": "Nkolokosa",
+      "provider_artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Nkolokosa&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Nkolokosa (page does not exist)\">Nkolokosa</a>",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Zomba_Plateau_1.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Zomba_Plateau_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4080,
+      "height": 3072,
+      "bytes": 2531030,
+      "sha1": "bb35217dc42f94f6d25a55c9a29e27f4befd80df",
+      "sha256": "3fc9ef8c803fc30f87a48cd510fa8b0027dc17f564693da56c4beb13aff7e16a"
+    },
+    {
+      "catalog": "photos",
+      "key": "nyika",
+      "previous_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Altopiano_nyika-malawi.jpg",
+      "path": "assets/images/commons-originals/f7ef3b5c0ba0fb277d5ae7657bc9a7bdbe66ac06df45db188839291ebf5f5223.jpg",
+      "author": "Ludger Heide",
+      "provider_artist": "Ludger Heide",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Altopiano_nyika-malawi.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Altopiano_nyika-malawi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4288,
+      "height": 2848,
+      "bytes": 2913522,
+      "sha1": "0948622f86725164f5913f0bae9316f2c2a417e8",
+      "sha256": "f7ef3b5c0ba0fb277d5ae7657bc9a7bdbe66ac06df45db188839291ebf5f5223"
+    },
+    {
+      "catalog": "photos",
+      "key": "majete",
+      "previous_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Elephant_at_Majete_wildlife_reserve.jpg",
+      "path": "assets/images/commons-originals/f5d67302a0f938b378084387dcf1a0a9b6d5d00119ca470ff3a5c915ef4b3c09.jpg",
+      "author": "David Davies",
+      "provider_artist": "David Davies",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Elephant_at_Majete_wildlife_reserve.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Elephant_at_Majete_wildlife_reserve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5152,
+      "height": 3435,
+      "bytes": 8217886,
+      "sha1": "b617b7cf535d14dae1f0f1c82b7fae9a83dfc058",
+      "sha256": "f5d67302a0f938b378084387dcf1a0a9b6d5d00119ca470ff3a5c915ef4b3c09"
+    },
+    {
+      "catalog": "photos",
+      "key": "lake-wide",
+      "previous_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Lake_Malawi_%2814874751957%29.jpg",
+      "path": "assets/images/commons-originals/7435a298e808f1979d17afa2baf1fa39bddc45c532b08e59b24632b83af84278.jpg",
+      "author": "Ludger Heide",
+      "provider_artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/65320201@N03\">Ludger Heide</a>",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_Malawi_(14874751957).jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Lake_Malawi_%2814874751957%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3445,
+      "height": 2295,
+      "bytes": 2302715,
+      "sha1": "92c7eb21d5320986d37af6f4b17251024d9e0371",
+      "sha256": "7435a298e808f1979d17afa2baf1fa39bddc45c532b08e59b24632b83af84278"
+    }
+  ],
+  "failures": [
+    {
+      "catalog": "photos",
+      "key": "ilala",
+      "source": "https://commons.wikimedia.org/wiki/File:Ilala_on_malawi_lake.jpg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "catalog": "photos",
+      "key": "nkhata",
+      "source": "https://commons.wikimedia.org/wiki/File:Nkhata_Bay_Lake_Malawi.jpg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "catalog": "photos",
+      "key": "rock",
+      "source": "https://commons.wikimedia.org/wiki/File:Chongoni_Rock-Art_Area-110126.jpg",
+      "error": "artist mismatch"
+    },
+    {
+      "catalog": "photos",
+      "key": "nkhotakota",
+      "source": "https://commons.wikimedia.org/wiki/File:Nkhotakota_Wildlife_Reserve%2C_Malawi_%282498415131%29.jpg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "catalog": "photos",
+      "key": "likoma-ferry",
+      "source": "https://commons.wikimedia.org/wiki/File:Ilala_in_Likoma_Island.jpg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "catalog": "photos",
+      "key": "ferry-harbour",
+      "source": "https://commons.wikimedia.org/wiki/File:MV_Ilala.jpg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "catalog": "photos",
+      "key": "mandala",
+      "source": "https://commons.wikimedia.org/wiki/File:Old_Mandala_house%2C_Malawi_oldest_standing_building%2C_Blantyre.jpg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "catalog": "photos",
+      "key": "cichlids",
+      "source": "https://commons.wikimedia.org/wiki/File:Cichlids-of-Lake-Malawi.jpg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "catalog": "photos",
+      "key": "cape-fishing",
+      "source": "https://commons.wikimedia.org/wiki/File:Morning_fish_guys_%40_cape_maclear.jpg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "catalog": "photos",
+      "key": "mumbo-island",
+      "source": "https://commons.wikimedia.org/wiki/File:Mumbo_Island_02.jpg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "catalog": "photos",
+      "key": "mumbo-jetty",
+      "source": "https://commons.wikimedia.org/wiki/File:Mumbo_Island_jetty.jpg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "catalog": "photos",
+      "key": "mulanje-wide",
+      "source": "https://commons.wikimedia.org/wiki/File:Mount_Mulanje_(15073633334).jpg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "catalog": "photos",
+      "key": "nyika-grassland",
+      "source": "https://commons.wikimedia.org/wiki/File:Nyika_grassland.jpg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "catalog": "photos",
+      "key": "lake-unesco",
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_Malawi_National_Park-109869.jpg",
+      "error": "artist mismatch"
+    },
+    {
+      "catalog": "mgCoverageExactV7",
+      "key": "senga-bay",
+      "source": "https://commons.wikimedia.org/wiki/File:Senga_Bay_Strand.JPG",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "catalog": "mgCoverageExactV7",
+      "key": "livingstonia",
+      "source": "https://commons.wikimedia.org/wiki/File:Livingstonia_Mission_Church.jpg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "catalog": "mgCoverageExactV7",
+      "key": "lilongwe",
+      "source": "https://commons.wikimedia.org/wiki/File:Lilongwe%2C_Capital_city_of_Malawi.jpg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "catalog": "mgCoverageExactV7",
+      "key": "mzuzu",
+      "source": "https://commons.wikimedia.org/wiki/File:Mzuzu%2C_Malawi.jpg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "catalog": "mgCoverageExactV7",
+      "key": "kasungu-national-park",
+      "source": "https://commons.wikimedia.org/wiki/File:Kasungu_lifupa2.jpg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "catalog": "mgCoverageExactV7",
+      "key": "lake-chilwa",
+      "source": "https://commons.wikimedia.org/wiki/File:Lakechilwa.jpg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "catalog": "mgCoverageExactV7",
+      "key": "dedza-mountain",
+      "source": "https://commons.wikimedia.org/wiki/File:Dedza_Mountain.jpg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "catalog": "mgCoverageExactV7",
+      "key": "mushroom-farm-eco-lodge",
+      "source": "https://commons.wikimedia.org/wiki/File:Mushroom_Farm_I_(15058260431).jpg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "catalog": "mgCoverageExactV7",
+      "key": "malawi-food",
+      "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_ggallice_-_Nsima_%5E_chambo.jpg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "catalog": "mgCoverageExactV7",
+      "key": "vwaza-marsh-wildlife-reserve",
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_Kazuni_2.jpg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "catalog": "mgCoverageExactV7",
+      "key": "mua-mission-kungoni",
+      "source": "https://commons.wikimedia.org/wiki/File:Mua_mission_malawi.jpg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "catalog": "mgCoverageExactV7",
+      "key": "karonga-cultural-and-museum-centre",
+      "source": "https://commons.wikimedia.org/wiki/File:Karonga_Museum%2C_Karonga%2C_northern_Malawi.jpg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "catalog": "mgCoverageExactV7",
+      "key": "monkey-bay",
+      "source": "https://commons.wikimedia.org/wiki/File:Mpasa_docked_at_Monkey_Bay%2C_Mangochi%2C_Malawi.jpg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "catalog": "mgCoverageExactV7",
+      "key": "chizumulu-island",
+      "source": "https://commons.wikimedia.org/wiki/File:ISS023-E-35151_-_View_of_Earth_-_Lake_Malawi_-_Likoma_-_Ilha_Chizumulu_%28cropped%29.jpg",
+      "error": "license mismatch: Public domain"
+    },
+    {
+      "catalog": "mgCoverageExactV7",
+      "key": "lilongwe-wildlife-centre",
+      "source": "https://commons.wikimedia.org/wiki/File:Lilongwe_Wildlife_Centre_-_entrance_-_Jan_2018.jpg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "catalog": "mgCoverageExactV7",
+      "key": "bandawe-mission",
+      "source": "https://commons.wikimedia.org/wiki/File:%22Old_Mission_Station%2C_Bandawe%2C_Livingstonia%22%2C_Malawi%2C_ca.1910_%28imp-cswc-GB-237-CSWC47-LS4-1-003%29.jpg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    }
+  ],
+  "production_modified": false,
+  "upscale": false
+}
