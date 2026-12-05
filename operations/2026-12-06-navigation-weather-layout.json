@@ -1,0 +1,82 @@
+{
+  "project_id": "africa-guide",
+  "source_base": "4f83f3949ee22d452d9bd2d94e41ad224d571f54",
+  "decision_event": "africa-guide-v7-navigation-weather-layout-owner-decision-20261206",
+  "state": "STAGED_BROWSER_QA_PASS",
+  "scope": "navigation and weather bar layout only",
+  "results": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "entry": "index.html",
+      "menu": [
+        "Home",
+        "Explore",
+        "Top 10",
+        "Stay",
+        "Menu"
+      ],
+      "no_duplicate": true,
+      "weather_above_footer": true,
+      "weather_dialog": true,
+      "scroll_hide_reveal": true,
+      "map_preserved": true,
+      "cameras_preserved": true,
+      "navigation_routes": 4,
+      "js_errors": 0,
+      "geometry": {
+        "h": 74,
+        "n": 74,
+        "menu": 58,
+        "weather": 19678.890625,
+        "app": 19678.890625,
+        "footer": 19727.484375,
+        "pos": "relative",
+        "viewport": 900,
+        "navs": 1,
+        "map": true,
+        "camera": true
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "entry": "design-v7.html",
+      "menu": [
+        "Home",
+        "Explore",
+        "Top 10",
+        "Stay",
+        "Menu"
+      ],
+      "no_duplicate": true,
+      "weather_above_footer": true,
+      "weather_dialog": true,
+      "scroll_hide_reveal": true,
+      "map_preserved": true,
+      "cameras_preserved": true,
+      "navigation_routes": 4,
+      "js_errors": 0,
+      "geometry": {
+        "h": 64,
+        "n": 64,
+        "menu": 56,
+        "weather": 17729.4375,
+        "app": 17729.4375,
+        "footer": 17774.03125,
+        "pos": "relative",
+        "viewport": 844,
+        "navs": 1,
+        "map": true,
+        "camera": true
+      }
+    }
+  ],
+  "production_modified": false,
+  "weather_data_changed": false,
+  "photo_changed": false
+}
