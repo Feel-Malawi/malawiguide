@@ -1,0 +1,28 @@
+name: V7 one-off photographic super-resolution
+on:
+  push:
+    branches:
+      - media/upscale-v7-20261205
+    paths:
+      - '.github/workflows/v7-media-upscale-once.yml'
+permissions:
+  contents: write
+jobs:
+  upscale:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install free open-source image libraries
+        run: |
+          python -m venv /tmp/v7-media-venv
+          /tmp/v7-media-venv/bin/pip install --disable-pip-version-check Pillow==11.3.0 opencv-contrib-python-headless==4.12.0.88
+      - name: Produce and verify derivatives
+        run: /tmp/v7-media-venv/bin/python operations/upscale-v7-once.py
+      - name: Save results to isolated branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/images/upscale-v7 operations/v7-upscale-20261205.json
+          git commit -m "V7 photographic derivatives: verified sources and resolution manifest"
+          git push origin HEAD:media/upscale-v7-20261205
