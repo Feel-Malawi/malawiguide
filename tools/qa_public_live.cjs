@@ -1,6 +1,6 @@
 const assert=require("node:assert/strict"),path=require("node:path"),crypto=require("node:crypto");
 const {chromium}=require(path.join(process.env.RUNNER_TEMP,"malawi-qa/node_modules/playwright"));
-const origin="https://mconforzi.github.io/malawiguide/",revision="7a0c8fa6a04b9e8d041252b5a2d67203f04bf63f";
+const origin="https://mconforzi.github.io/malawiguide/",revision="20c6e3c0959a8b10073f959865ad5af9b3ac099e";
 const raw="https://raw.githubusercontent.com/mconforzi/malawiguide/"+revision+"/";
 const hash=buffer=>crypto.createHash("sha256").update(buffer).digest("hex");
 async function bytes(url){const res=await fetch(url,{signal:AbortSignal.timeout(25000),cache:"no-store"});assert.equal(res.status,200,url);return Buffer.from(await res.arrayBuffer())}
@@ -22,6 +22,19 @@ const getLinks=page=>page.evaluate(()=>[...new Set([...document.querySelectorAll
   const home=await page.evaluate(()=>{const e=document.querySelector(".mg7-editorial"),m=document.querySelector(".mg7-home-map"),p=document.querySelector(".mg7-plan");return {ordered:e?.nextElementSibling===m&&m?.nextElementSibling===p,sections:[...document.querySelectorAll(".mg7-home > section")].map(s=>({class:s.className,heading:s.querySelector("h1,h2")?.textContent?.trim()||""})),pins:m?.querySelectorAll("#mg-map-fallback svg circle").length,entries:m?.querySelectorAll(".mg-map-index article[data-map-kind]").length,duplicate:document.querySelectorAll("#mg-map-load").length,overflow:m.scrollWidth>m.clientWidth+1}});
   assert.equal(home.ordered,true);assert.equal(home.pins,53);assert.equal(home.entries,53);assert.equal(home.duplicate,1);assert.equal(home.overflow,false);
   console.log("HOME_SECTIONS "+name+" "+JSON.stringify(home));
+  if(name==="mobile"){
+   const bottom=page.locator("#mg7-mobile-nav .mg7-bottom");
+   await bottom.waitFor({state:"visible"});assert.equal(await page.locator("#mg7-mobile-nav").getAttribute("inert"),null);
+   await page.evaluate(()=>window.scrollTo({top:500,behavior:"instant"}));
+   await page.waitForFunction(()=>document.body.classList.contains("mg76-menu-hidden")&&document.getElementById("mg7-mobile-nav").hasAttribute("inert"));
+   await bottom.waitFor({state:"hidden"});
+   await page.evaluate(()=>window.scrollTo({top:400,behavior:"instant"}));
+   await page.waitForFunction(()=>!document.body.classList.contains("mg76-menu-hidden")&&!document.getElementById("mg7-mobile-nav").hasAttribute("inert"));
+   await bottom.waitFor({state:"visible"});await page.waitForFunction(()=>Math.abs(document.querySelector(".mg7-bottom").getBoundingClientRect().bottom-innerHeight)<2);
+   await page.evaluate(()=>window.scrollTo({top:0,behavior:"instant"}));
+   await page.waitForFunction(()=>window.scrollY===0);
+   console.log("BOTTOM_SCROLL_NAV_PASS mobile hidden on downward scroll, visible on upward scroll, inert while hidden");
+  }else{assert.equal(await page.locator("#mg7-mobile-nav .mg7-bottom").isVisible(),false);console.log("BOTTOM_SCROLL_NAV_PASS desktop unchanged")}
   const bar=page.locator("#mg-live-bar button"),panel=page.locator("#mg-live-panel");
   await bar.click();await panel.waitFor({state:"visible"});await page.waitForFunction(()=>document.querySelectorAll("#ml-weather .ml-grid .ml-tile").length===16);await panel.getByRole("button",{name:"Close",exact:true}).click();
   console.log("LIVE_PANEL_PASS "+name);
