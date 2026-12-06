@@ -1,0 +1,2032 @@
+{
+  "schemaVersion": 1,
+  "project": "Feel Malawi",
+  "workstream": "Culture, traditions & beliefs",
+  "sprint": "1",
+  "language": "en",
+  "budgetEur": 0,
+  "mode": "evergreen_drafts_no_scheduling",
+  "source_base": {
+    "repository": "mconforzi/malawiguide",
+    "prior_culture_release_commit": "67b135bbe3c9d3af54ef78d9eccff4a0b4cc0983"
+  },
+  "coverage": {
+    "existing_stories_preserved": 33,
+    "expanded_stories": 13,
+    "new_stories": 5,
+    "total_website_stories": 38
+  },
+  "articles": [
+    {
+      "id": "chewa-heritage",
+      "author": "Thandiwe Kaira",
+      "category": "Culture & heritage",
+      "title": "The Chewa: a history beyond the mask",
+      "summary": "Discover the history, language and family traditions behind one of Malawi’s largest communities.",
+      "sections": [
+        {
+          "heading": "A history longer than the modern border",
+          "body": "The Chewa story cannot be reduced to one migration or a single date. Oral accounts, excavated settlements and material culture offer different kinds of evidence for the development of the Maravi world. Today Chichewa connects people far beyond one ethnic identity. The history is shared with neighbours in Zambia and Mozambique, and each community has its own memories."
+        },
+        {
+          "heading": "Family, land and change",
+          "body": "In many Chewa communities, maternal lines are important for identity and access to family land. Research shows that residence, inheritance and marriage have changed through trade, Christian missions and migration. These patterns are neither universal nor a guarantee of women’s control over land."
+        },
+        {
+          "heading": "More than performance",
+          "body": "Nyau and Gule Wamkulu are an important part of Chewa cultural heritage. To understand them, seek a community-approved interpretation of the masks and the occasions when they appear. What is public is not necessarily everything that can be recorded."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yusuf M. Juwayeyi — Archaeology and Oral Tradition in Malawi",
+          "url": "https://www.cambridge.org/core/books/abs/archaeology-and-oral-tradition-in-malawi/conclusion/138A931B3AEB3ED3D46687A2E1707697"
+        },
+        {
+          "name": "Some Changes in the Matrilineal Family System among the Chewa",
+          "url": "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/some-changes-in-the-matrilineal-family-system-among-the-chewa-of-malawi-since-the-nineteenth-century/9CF9DF1E8EEC443A1F7C01CF64E90160"
+        },
+        {
+          "name": "UNESCO — Gule Wamkulu",
+          "url": "https://ich.unesco.org/en/RL/gule-wamkulu-00142"
+        }
+      ],
+      "cultureAnchor": "story-21",
+      "socialCaption": "Behind the masks is a history of migration, language, family and community. Meet the Chewa through their living heritage.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nRead the full story on Feel Malawi.",
+      "video": {
+        "format": "9:16",
+        "durationSeconds": 45,
+        "language": "en",
+        "storyboard": [
+          {
+            "time": "0–6s",
+            "visual": "Map of central Malawi and neighbours",
+            "voiceover": "The Chewa story reaches far beyond today’s borders.",
+            "onScreen": "THE CHEWA"
+          },
+          {
+            "time": "6–18s",
+            "visual": "Museum display and historical map",
+            "voiceover": "Oral memory and archaeology help tell the story of the Maravi world.",
+            "onScreen": "History, not a single origin"
+          },
+          {
+            "time": "18–32s",
+            "visual": "Consenting family or landscape",
+            "voiceover": "In many communities, family ties follow the maternal line, but traditions change.",
+            "onScreen": "Kinship & community"
+          },
+          {
+            "time": "32–45s",
+            "visual": "Public Nyau performance or museum mask",
+            "voiceover": "Gule Wamkulu is one part of a much larger cultural heritage. Discover it with respect.",
+            "onScreen": "Feel Malawi"
+          }
+        ],
+        "audio": "Use own or explicitly licensed audio; natural sound only with consent.",
+        "state": "script_ready_not_produced"
+      },
+      "visualBrief": [
+        "Map of Maravi cultural context; schematic and sourced",
+        "Consented everyday family portrait",
+        "Public Gule Wamkulu performance, confirmed location"
+      ],
+      "publication_state": "COPY_READY_NOT_PUBLISHED",
+      "publishedAt": null,
+      "canonicalUrl": "../culture/the-unseen/#story-21",
+      "captions": {
+        "instagram": "Behind the masks is a history of migration, language, family and community. Meet the Chewa through their living heritage.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nRead the full story on Feel Malawi.",
+        "facebook": "The Chewa: a history beyond the mask\n\nDiscover the history, language and family traditions behind one of Malawi’s largest communities.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nExplore the cultural guide: https://mconforzi.github.io/malawiguide/culture/the-unseen/#story-21"
+      }
+    },
+    {
+      "id": "yao-crossroads",
+      "author": "Thandiwe Kaira",
+      "category": "Culture & heritage",
+      "title": "The Yao: trade routes, faith and belonging",
+      "summary": "How movements between Mozambique, the lake and the coast shaped Yao identity.",
+      "sections": [
+        {
+          "heading": "A cross-border history",
+          "body": "Yao communities have historic roots and continuing ties in northern Mozambique. Long-distance commercial networks connected the interior to the coast. Different migrations during the nineteenth century brought Yao groups into what is now Malawi; no single chief or route explains all of them."
+        },
+        {
+          "heading": "Faith and identity",
+          "body": "Islam became important through links with eastern trading networks. Yao identity also encompasses Chiyao, family organisation and varied local traditions. The history of regional commerce includes the trade in enslaved people, a painful subject that should be described with attention to the people affected, rather than assigning collective guilt."
+        },
+        {
+          "heading": "Growing up today",
+          "body": "Initiation, religious education and family relationships may carry deep significance. Some practices are private and change over time. Learn from public events and willing adult speakers, and never seek to film private ceremonies or children without appropriate permissions."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Malawi High Commission — tourism and cultural heritage",
+          "url": "https://www.malawihighcommission.co.za/tourism/"
+        },
+        {
+          "name": "The Creation of Tribalism in Southern Africa — historical studies",
+          "url": "https://publishing.cdlib.org/ucpressebooks/public/book/the-creation-of-tribalism-in-southern-africa.html"
+        },
+        {
+          "name": "FAO — socio-economic study of wetland use in Malawi",
+          "url": "https://www.fao.org/4/ae396e/ae396e00.htm"
+        }
+      ],
+      "cultureAnchor": "story-22",
+      "socialCaption": "From inland trade to the shores of Lake Malawi, Yao heritage connects language, faith and family across borders.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nRead the full story on Feel Malawi.",
+      "video": {
+        "format": "9:16",
+        "durationSeconds": 45,
+        "language": "en",
+        "storyboard": [
+          {
+            "time": "0–7s",
+            "visual": "Lake Malawi and Mozambique map",
+            "voiceover": "Yao heritage is a story of connections across southern Africa.",
+            "onScreen": "THE YAO"
+          },
+          {
+            "time": "7–19s",
+            "visual": "Schematic trade routes and archive",
+            "voiceover": "Trade and migration reshaped communities during the nineteenth century.",
+            "onScreen": "Routes & history"
+          },
+          {
+            "time": "19–33s",
+            "visual": "Consented exterior of mosque and local scene",
+            "voiceover": "Islam, language and family traditions form a living identity.",
+            "onScreen": "Faith & belonging"
+          },
+          {
+            "time": "33–45s",
+            "visual": "Public festival or adult interview",
+            "voiceover": "Listen to the people who carry these traditions today.",
+            "onScreen": "Feel Malawi"
+          }
+        ],
+        "audio": "Use own or explicitly licensed audio; natural sound only with consent.",
+        "state": "script_ready_not_produced"
+      },
+      "visualBrief": [
+        "Historical route map, clearly approximate",
+        "Mosque exterior with community permission",
+        "Public Yao festival and adult voice"
+      ],
+      "publication_state": "COPY_READY_NOT_PUBLISHED",
+      "publishedAt": null,
+      "canonicalUrl": "../culture/the-unseen/#story-22",
+      "captions": {
+        "instagram": "From inland trade to the shores of Lake Malawi, Yao heritage connects language, faith and family across borders.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nRead the full story on Feel Malawi.",
+        "facebook": "The Yao: trade routes, faith and belonging\n\nHow movements between Mozambique, the lake and the coast shaped Yao identity.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nExplore the cultural guide: https://mconforzi.github.io/malawiguide/culture/the-unseen/#story-22"
+      }
+    },
+    {
+      "id": "ngoni-journeys",
+      "author": "Thandiwe Kaira",
+      "category": "Culture & heritage",
+      "title": "The Ngoni: journeys that shaped a people",
+      "summary": "Explore nineteenth-century migration, cultural incorporation and contemporary Ngoni heritage.",
+      "sections": [
+        {
+          "heading": "The long movement north",
+          "body": "Ngoni migrations grew out of upheavals in southern Africa during the nineteenth century. In Malawi, Jere and Gomani traditions developed along different historical paths. The journeys involved alliances, conflict and the incorporation of people from other communities."
+        },
+        {
+          "heading": "Identity is more than ancestry",
+          "body": "Many present-day Ngoni communities speak languages shared with their neighbours. A cultural identity can be maintained through remembered histories, leadership, ceremonies and relationships even as language and settlement patterns change. Avoid reducing the Ngoni to a warrior stereotype."
+        },
+        {
+          "heading": "Public heritage",
+          "body": "Gatherings such as Umthetho express community identity through public ceremony, music and historical memory. Events are also contemporary meetings where people discuss present concerns. Check the organiser’s programme before travelling; a photograph of one event cannot stand for every Ngoni community."
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Creation of Tribalism in Southern Africa — historical studies",
+          "url": "https://publishing.cdlib.org/ucpressebooks/public/book/the-creation-of-tribalism-in-southern-africa.html"
+        },
+        {
+          "name": "Malawi High Commission — tourism and cultural heritage",
+          "url": "https://www.malawihighcommission.co.za/tourism/"
+        },
+        {
+          "name": "FAO — socio-economic study of wetland use in Malawi",
+          "url": "https://www.fao.org/4/ae396e/ae396e00.htm"
+        }
+      ],
+      "cultureAnchor": "story-23",
+      "socialCaption": "The Ngoni story is one of migration, change, incorporation and living heritage, not simply warriors and shields.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nRead the full story on Feel Malawi.",
+      "video": {
+        "format": "9:16",
+        "durationSeconds": 45,
+        "language": "en",
+        "storyboard": [
+          {
+            "time": "0–7s",
+            "visual": "Animated migration map",
+            "voiceover": "The Ngoni journey helped reshape nineteenth-century Malawi.",
+            "onScreen": "THE NGONI"
+          },
+          {
+            "time": "7–20s",
+            "visual": "Archive map and public landscape",
+            "voiceover": "Different groups formed political traditions in the north and centre.",
+            "onScreen": "Journeys & identity"
+          },
+          {
+            "time": "20–34s",
+            "visual": "Public ceremonial dance with permission",
+            "voiceover": "Song, ceremony and memory keep the heritage alive.",
+            "onScreen": "Living heritage"
+          },
+          {
+            "time": "34–45s",
+            "visual": "Contemporary community scene",
+            "voiceover": "A people cannot be defined by one image from the past.",
+            "onScreen": "Feel Malawi"
+          }
+        ],
+        "audio": "Use own or explicitly licensed audio; natural sound only with consent.",
+        "state": "script_ready_not_produced"
+      },
+      "visualBrief": [
+        "Public Umthetho or other named event footage",
+        "Northern and central Ngoni representative scenes",
+        "Historically sourced migration map"
+      ],
+      "publication_state": "COPY_READY_NOT_PUBLISHED",
+      "publishedAt": null,
+      "canonicalUrl": "../culture/the-unseen/#story-23",
+      "captions": {
+        "instagram": "The Ngoni story is one of migration, change, incorporation and living heritage, not simply warriors and shields.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nRead the full story on Feel Malawi.",
+        "facebook": "The Ngoni: journeys that shaped a people\n\nExplore nineteenth-century migration, cultural incorporation and contemporary Ngoni heritage.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nExplore the cultural guide: https://mconforzi.github.io/malawiguide/culture/the-unseen/#story-23"
+      }
+    },
+    {
+      "id": "nyau-masks",
+      "author": "Thandiwe Kaira",
+      "category": "Culture & heritage",
+      "title": "Gule Wamkulu: the language of the masks",
+      "summary": "An introduction to a recognised Chewa tradition of masked performance, social memory and ceremony.",
+      "sections": [
+        {
+          "heading": "A living association",
+          "body": "UNESCO recognises Gule Wamkulu among Chewa communities in Malawi, Mozambique and Zambia. The performances are associated with Nyau, and masks may evoke animals, social characters and other-than-human figures. Their meanings are not interchangeable. The context of an initiation, funeral or public celebration matters."
+        },
+        {
+          "heading": "A mask is not an accusation",
+          "body": "Nyau should not be equated with witchcraft. Scholarship explores relationships between transformation, power and social life; these are cultural concepts, not evidence that performers possess supernatural abilities. Some meanings are intentionally restricted and belong to initiates."
+        },
+        {
+          "heading": "How to watch respectfully",
+          "body": "A community-approved public performance or museum interpretation can provide a useful introduction. Follow the organiser’s rules about photography, do not pursue performers offstage and do not demand disclosure of restricted knowledge. A carefully attributed photograph should name the event rather than invent a symbolic interpretation."
+        }
+      ],
+      "sources": [
+        {
+          "name": "UNESCO — Gule Wamkulu",
+          "url": "https://ich.unesco.org/en/RL/gule-wamkulu-00142"
+        },
+        {
+          "name": "Society beyond morality: Nyau associations of Malawi",
+          "url": "https://doi.org/10.1111/1467-9655.70066"
+        }
+      ],
+      "cultureAnchor": "story-8",
+      "socialCaption": "A mask is never just a mask. Discover Gule Wamkulu through community-approved performance and the stories behind it.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nRead the full story on Feel Malawi.",
+      "video": {
+        "format": "9:16",
+        "durationSeconds": 45,
+        "language": "en",
+        "storyboard": [
+          {
+            "time": "0–6s",
+            "visual": "Licensed archive mask detail",
+            "voiceover": "A mask can carry a story, a memory or a social message.",
+            "onScreen": "GULE WAMKULU"
+          },
+          {
+            "time": "6–19s",
+            "visual": "Public performance",
+            "voiceover": "Gule Wamkulu is a living Chewa heritage tradition.",
+            "onScreen": "UNESCO · 2008"
+          },
+          {
+            "time": "19–33s",
+            "visual": "Museum display and text cards",
+            "voiceover": "Not every mask means the same thing, and Nyau is not synonymous with witchcraft.",
+            "onScreen": "Context matters"
+          },
+          {
+            "time": "33–45s",
+            "visual": "Wide performance or still",
+            "voiceover": "Respect the boundaries set by the people who maintain it.",
+            "onScreen": "Feel Malawi"
+          }
+        ],
+        "audio": "Use own or explicitly licensed audio; natural sound only with consent.",
+        "state": "script_ready_not_produced"
+      },
+      "visualBrief": [
+        "Licensed unique mask detail",
+        "Wide public performance, consent recorded",
+        "Museum curator or artist explanation"
+      ],
+      "publication_state": "COPY_READY_NOT_PUBLISHED",
+      "publishedAt": null,
+      "canonicalUrl": "../culture/the-unseen/#story-8",
+      "captions": {
+        "instagram": "A mask is never just a mask. Discover Gule Wamkulu through community-approved performance and the stories behind it.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nRead the full story on Feel Malawi.",
+        "facebook": "Gule Wamkulu: the language of the masks\n\nAn introduction to a recognised Chewa tradition of masked performance, social memory and ceremony.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nExplore the cultural guide: https://mconforzi.github.io/malawiguide/culture/the-unseen/#story-8"
+      }
+    },
+    {
+      "id": "vimbuza-healing",
+      "author": "Thandiwe Kaira",
+      "category": "Culture & heritage",
+      "title": "Vimbuza: when rhythm becomes a ritual of healing",
+      "summary": "Understand a Tumbuka healing tradition through history, music and its social context.",
+      "sections": [
+        {
+          "heading": "Historical context",
+          "body": "UNESCO describes Vimbuza as a healing tradition with roots in the nineteenth century. Its history is connected with experiences of oppression and colonial change. Practitioners use rhythm, song and movement within an understanding of illness and spiritual distress."
+        },
+        {
+          "heading": "A shared cultural language",
+          "body": "For participants the ritual may carry personal and communal meaning. Drumming and singing are not merely background entertainment. Some performances may be public cultural presentations, while a healing session involves private circumstances and should never be filmed without informed permission."
+        },
+        {
+          "heading": "Respect without medical claims",
+          "body": "A documented ritual is evidence of a cultural practice, not proof of supernatural causation or clinical effectiveness. People experiencing illness or distress should have access to appropriate healthcare. Visitors can learn through a public demonstration and locally authorised explanations without entering private treatment spaces."
+        }
+      ],
+      "sources": [
+        {
+          "name": "UNESCO — Vimbuza healing dance",
+          "url": "https://ich.unesco.org/en/RL/kunqu-singing-00158"
+        },
+        {
+          "name": "UNESCO — safeguarding the Vimbuza healing dance",
+          "url": "https://ich.unesco.org/en/projects/action-plan-for-the-safeguarding-of-the-vimbuza-healing-dance-00043"
+        }
+      ],
+      "cultureAnchor": "story-10",
+      "socialCaption": "Rhythm, movement and meaning: Vimbuza is a living Tumbuka healing tradition, not a spectacle or a medical promise.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nRead the full story on Feel Malawi.",
+      "video": {
+        "format": "9:16",
+        "durationSeconds": 45,
+        "language": "en",
+        "storyboard": [
+          {
+            "time": "0–6s",
+            "visual": "Drum close-up, authorised recording",
+            "voiceover": "In northern Malawi, rhythm can have a deeply personal meaning.",
+            "onScreen": "VIMBUZA"
+          },
+          {
+            "time": "6–20s",
+            "visual": "Public performance and landscape",
+            "voiceover": "Vimbuza developed through historical experiences of hardship and healing.",
+            "onScreen": "UNESCO · 2008"
+          },
+          {
+            "time": "20–33s",
+            "visual": "Graphic showing drum, song, movement",
+            "voiceover": "Music and dance help express a community’s understanding of distress.",
+            "onScreen": "Ritual & meaning"
+          },
+          {
+            "time": "33–45s",
+            "visual": "Respectful wide shot",
+            "voiceover": "We can learn from the tradition without intruding on someone’s care.",
+            "onScreen": "Feel Malawi"
+          }
+        ],
+        "audio": "Use own or explicitly licensed audio; natural sound only with consent.",
+        "state": "script_ready_not_produced"
+      },
+      "visualBrief": [
+        "Public Vimbuza presentation, not patient session",
+        "Drum and musician portraits",
+        "Cleared natural sound or original score"
+      ],
+      "publication_state": "COPY_READY_NOT_PUBLISHED",
+      "publishedAt": null,
+      "canonicalUrl": "../culture/the-unseen/#story-10",
+      "captions": {
+        "instagram": "Rhythm, movement and meaning: Vimbuza is a living Tumbuka healing tradition, not a spectacle or a medical promise.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nRead the full story on Feel Malawi.",
+        "facebook": "Vimbuza: when rhythm becomes a ritual of healing\n\nUnderstand a Tumbuka healing tradition through history, music and its social context.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nExplore the cultural guide: https://mconforzi.github.io/malawiguide/culture/the-unseen/#story-10"
+      }
+    },
+    {
+      "id": "lhomwe-tchopa",
+      "author": "Thandiwe Kaira",
+      "category": "Culture & heritage",
+      "title": "Tchopa: harvest, ancestors and Lhomwe heritage",
+      "summary": "Explore the ritual dance and the wider history of the Lhomwe communities of southern Malawi.",
+      "sections": [
+        {
+          "heading": "A regional history",
+          "body": "Lhomwe heritage connects southern Malawi with Mozambique. Migration, agricultural employment and changes in local authority helped shape the history of Lhomwe communities. Cultural organisations and celebrations today show a living, evolving identity."
+        },
+        {
+          "heading": "The dance and its context",
+          "body": "UNESCO’s 2014 inscription records Tchopa as a dance associated with important occasions including agricultural success and spiritual observances. Its public meaning is carried through movement, rhythm and memory. Not every performance has the same purpose, and no dance should be used to illustrate an unrelated community."
+        },
+        {
+          "heading": "Learning from performers",
+          "body": "Ask a performer or organiser about the occasion, the instrument and the meaning of the dance. Film only an authorised public event and credit the people responsible. A short interview in the language preferred by the speaker is more valuable than a generic voice-over claiming to decode every movement."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Inventing traditional authority: Lhomwe chiefs in Malawi",
+          "url": "https://www.cambridge.org/core/journals/journal-of-modern-african-studies/article/inventing-traditional-authority-lhomwe-chiefs-in-malawi/1722A76F9EBCB310B8A80F0CD763B1F3"
+        },
+        {
+          "name": "UNESCO — Tchopa",
+          "url": "https://ich.unesco.org/en/RL/tchopa-sacrificial-dance-of-the-lhomwe-people-of-southern-malawi-00999?lang=en"
+        }
+      ],
+      "cultureAnchor": "story-11",
+      "socialCaption": "Tchopa links rhythm, harvest and collective memory. Learn the living heritage of Lhomwe communities in southern Malawi.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nRead the full story on Feel Malawi.",
+      "video": {
+        "format": "9:16",
+        "durationSeconds": 45,
+        "language": "en",
+        "storyboard": [
+          {
+            "time": "0–7s",
+            "visual": "Southern Malawi rural landscape",
+            "voiceover": "Southern Malawi carries stories of migration and renewal.",
+            "onScreen": "LHOMWE HERITAGE"
+          },
+          {
+            "time": "7–20s",
+            "visual": "Public Tchopa footage",
+            "voiceover": "Tchopa expresses community memory and important occasions.",
+            "onScreen": "UNESCO · 2014"
+          },
+          {
+            "time": "20–33s",
+            "visual": "Drum and authorised group portraits",
+            "voiceover": "Its meaning depends on the context and the performers.",
+            "onScreen": "Ask, listen, learn"
+          },
+          {
+            "time": "33–45s",
+            "visual": "Landscape and public event",
+            "voiceover": "Meet the people who keep the dance alive.",
+            "onScreen": "Feel Malawi"
+          }
+        ],
+        "audio": "Use own or explicitly licensed audio; natural sound only with consent.",
+        "state": "script_ready_not_produced"
+      },
+      "visualBrief": [
+        "Named public Tchopa event",
+        "Lhomwe musicians and performers",
+        "Agricultural context shot, not staged ritual"
+      ],
+      "publication_state": "COPY_READY_NOT_PUBLISHED",
+      "publishedAt": null,
+      "canonicalUrl": "../culture/the-unseen/#story-11",
+      "captions": {
+        "instagram": "Tchopa links rhythm, harvest and collective memory. Learn the living heritage of Lhomwe communities in southern Malawi.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nRead the full story on Feel Malawi.",
+        "facebook": "Tchopa: harvest, ancestors and Lhomwe heritage\n\nExplore the ritual dance and the wider history of the Lhomwe communities of southern Malawi.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nExplore the cultural guide: https://mconforzi.github.io/malawiguide/culture/the-unseen/#story-11"
+      }
+    },
+    {
+      "id": "northern-mosaic",
+      "author": "Thandiwe Kaira",
+      "category": "Culture & heritage",
+      "title": "Northern Malawi: cultures beyond the familiar names",
+      "summary": "Meet the distinct communities and historic kingdoms of the Karonga–Chitipa borderlands.",
+      "sections": [
+        {
+          "heading": "A borderland of languages",
+          "body": "Northern Malawi meets cultural and linguistic communities across Tanzania and Zambia. Nkhonde, Sukwa, Ndali, Bandya and Lambya are among the identities of this region. Their histories cannot be represented by one dance, one costume or one map."
+        },
+        {
+          "heading": "The Lambya kingdom",
+          "body": "Historical scholarship examines the Lambya kingdom’s growth around 1600–1750. The evidence describes political development in a small but significant part of the north. It does not establish an exact boundary for the modern community. Historical maps should show uncertainty and cross-border ties."
+        },
+        {
+          "heading": "Mwinoghe and oral traditions",
+          "body": "Mwinoghe is recognised by UNESCO as a joyful dance associated with Sukwa, Ndali and Bandya communities. Separate safeguarding projects have supported Nkhonde, Tumbuka and Chewa proverbs and folktales. Different traditions deserve their own attribution, and local voices should guide future profiles."
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Creation of Tribalism in Southern Africa — historical studies",
+          "url": "https://publishing.cdlib.org/ucpressebooks/public/book/the-creation-of-tribalism-in-southern-africa.html"
+        },
+        {
+          "name": "The Establishment and Expansion of the Lambya Kingdom c1600–1750",
+          "url": "https://www.cambridge.org/core/journals/african-studies-review/article/abs/establishment-and-expansion-of-the-lambya-kingdom-c16001750/2A73651C94DF84588BD88A712D777AAF"
+        },
+        {
+          "name": "UNESCO — Mwinoghe",
+          "url": "https://ich.unesco.org/en/RL/mwinoghe-joyous-dance-01293"
+        },
+        {
+          "name": "UNESCO — safeguarding Nkhonde, Tumbuka and Chewa proverbs and folktales",
+          "url": "https://ich.unesco.org/en/assistances/safeguarding-of-nkhonde-tumbuka-and-chewa-proverbs-and-folktales-01060"
+        }
+      ],
+      "cultureAnchor": "story-36",
+      "socialCaption": "There is no single northern culture. Discover a mosaic of languages, kingdoms, stories and living music.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nRead the full story on Feel Malawi.",
+      "video": {
+        "format": "9:16",
+        "durationSeconds": 45,
+        "language": "en",
+        "storyboard": [
+          {
+            "time": "0–7s",
+            "visual": "Map of Karonga and Chitipa",
+            "voiceover": "The far north is one of Malawi’s most culturally diverse regions.",
+            "onScreen": "NORTHERN MALAWI"
+          },
+          {
+            "time": "7–20s",
+            "visual": "Historical schematic of Lambya",
+            "voiceover": "The Lambya kingdom has a history reaching back centuries.",
+            "onScreen": "Political heritage"
+          },
+          {
+            "time": "20–34s",
+            "visual": "Public Mwinoghe performance",
+            "voiceover": "Sukwa, Ndali and Bandya communities share a recognised dance tradition.",
+            "onScreen": "UNESCO · Mwinoghe"
+          },
+          {
+            "time": "34–45s",
+            "visual": "Adult storyteller with consent",
+            "voiceover": "Each community has a story of its own.",
+            "onScreen": "Feel Malawi"
+          }
+        ],
+        "audio": "Use own or explicitly licensed audio; natural sound only with consent.",
+        "state": "script_ready_not_produced"
+      },
+      "visualBrief": [
+        "Karonga–Chitipa geographic map",
+        "Lambya historical archive or curator",
+        "Mwinoghe performance with exact source",
+        "Northern storyteller interview"
+      ],
+      "publication_state": "COPY_READY_NOT_PUBLISHED",
+      "publishedAt": null,
+      "canonicalUrl": "../culture/the-unseen/#story-36",
+      "captions": {
+        "instagram": "There is no single northern culture. Discover a mosaic of languages, kingdoms, stories and living music.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nRead the full story on Feel Malawi.",
+        "facebook": "Northern Malawi: cultures beyond the familiar names\n\nMeet the distinct communities and historic kingdoms of the Karonga–Chitipa borderlands.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nExplore the cultural guide: https://mconforzi.github.io/malawiguide/culture/the-unseen/#story-36"
+      }
+    },
+    {
+      "id": "ufiti-and-afiti",
+      "author": "Thandiwe Kaira",
+      "category": "Culture & heritage",
+      "title": "Afiti: beliefs, stories and the limits of evidence",
+      "summary": "A careful cultural introduction to ufiti and accusations of witchcraft in Malawi.",
+      "sections": [
+        {
+          "heading": "What the words mean",
+          "body": "In Chichewa, mfiti refers to a person described or accused as a witch; afiti is the plural, and ufiti denotes witchcraft. Anthropologists record stories about concealed powers, harmful magic, nocturnal travel and animal transformation. These are reported beliefs and narratives, not established supernatural events."
+        },
+        {
+          "heading": "Why stories matter",
+          "body": "Accounts of witchcraft often become ways of interpreting illness, misfortune, wealth and tensions in social relationships. A survey conducted in February 2022 found that 74% of respondents strongly believed in witchcraft. The survey measured attitudes, not whether magic exists. Beliefs are not identical across all Malawians."
+        },
+        {
+          "heading": "Where respect meets responsibility",
+          "body": "Taking a belief seriously as cultural evidence does not justify accusing anyone, endorsing violence or withholding healthcare. The consequences of accusations can be serious. Illustrate stories with labelled original symbolism or landscapes, never photographs of real people presented as witches."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Harri Englund — Witchcraft and the limits of mass mediation in Malawi",
+          "url": "https://doi.org/10.1111/j.1467-9655.2007.00429.x"
+        },
+        {
+          "name": "Society beyond morality: Nyau associations of Malawi",
+          "url": "https://doi.org/10.1111/1467-9655.70066"
+        },
+        {
+          "name": "Afrobarometer — Malawi survey, 14 April 2022",
+          "url": "https://www.afrobarometer.org/articles/most-malawians-believe-in-the-existence-of-witchcraft-and-support-criminalising-it/"
+        },
+        {
+          "name": "Adam Ashforth — Witchcraft, Justice, and Human Rights in Africa: Cases from Malawi",
+          "url": "https://www.cambridge.org/core/journals/african-studies-review/article/abs/witchcraft-justice-and-human-rights-in-africa-cases-from-malawi/301E684AD8B6A6D30ABCD92ABB56E1FD"
+        }
+      ],
+      "cultureAnchor": "story-1",
+      "socialCaption": "What do stories of Afiti tell us about beliefs and social life? Cultural evidence is not proof of supernatural power.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nRead the full story on Feel Malawi.",
+      "video": {
+        "format": "9:16",
+        "durationSeconds": 45,
+        "language": "en",
+        "storyboard": [
+          {
+            "time": "0–7s",
+            "visual": "Original graphic: moon and village silhouette",
+            "voiceover": "In Malawi, stories of ufiti speak of an unseen world.",
+            "onScreen": "AFITI · BELIEFS"
+          },
+          {
+            "time": "7–20s",
+            "visual": "Typographic glossary",
+            "voiceover": "Mfiti, afiti and ufiti are words with different meanings.",
+            "onScreen": "Language & folklore"
+          },
+          {
+            "time": "20–34s",
+            "visual": "Simple 2022 survey graphic",
+            "voiceover": "In 2022, 74 percent strongly believed in witchcraft. That measures belief, not magic.",
+            "onScreen": "Afrobarometer · 2022"
+          },
+          {
+            "time": "34–45s",
+            "visual": "Neutral landscape",
+            "voiceover": "Understanding these accounts must never mean accusing a real person.",
+            "onScreen": "Feel Malawi"
+          }
+        ],
+        "audio": "Use own or explicitly licensed audio; natural sound only with consent.",
+        "state": "script_ready_not_produced"
+      },
+      "visualBrief": [
+        "Original symbolic illustration, labelled",
+        "Non-identifying landscape",
+        "Original survey chart, no people linked to accusations"
+      ],
+      "publication_state": "COPY_READY_NOT_PUBLISHED",
+      "publishedAt": null,
+      "canonicalUrl": "../culture/the-unseen/#story-1",
+      "captions": {
+        "instagram": "What do stories of Afiti tell us about beliefs and social life? Cultural evidence is not proof of supernatural power.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nRead the full story on Feel Malawi.",
+        "facebook": "Afiti: beliefs, stories and the limits of evidence\n\nA careful cultural introduction to ufiti and accusations of witchcraft in Malawi.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nExplore the cultural guide: https://mconforzi.github.io/malawiguide/culture/the-unseen/#story-1"
+      }
+    },
+    {
+      "id": "tokoloshe-mgoneko",
+      "author": "Thandiwe Kaira",
+      "category": "Culture & heritage",
+      "title": "Night visitors: Tokoloshe, Mgoneko and oral belief",
+      "summary": "Separate southern African night-creature folklore from specific Malawian accounts.",
+      "sections": [
+        {
+          "heading": "A regional legend",
+          "body": "The Tokoloshe is especially associated with South African folklore. Accounts of its appearance, behaviour and protective customs vary across narrators. Its popularity in wider southern Africa is not evidence that every Malawian community shares the same story. A Malawi-specific name or variant needs a local source."
+        },
+        {
+          "heading": "A documented Malawian narrative",
+          "body": "Anika Wilson has examined Mgoneko stories in Malawi: rumours involving magic and women’s vulnerability during sleep. The cultural importance of these accounts includes questions of safety, autonomy and how experiences are interpreted. No reported magical explanation establishes that magic caused an incident."
+        },
+        {
+          "heading": "Telling the story without sensationalism",
+          "body": "Avoid invented encounters, instructions for magic, sexualised imagery or a universal medical explanation. Where a person reports harm, take the concern seriously and distinguish cultural interpretation from evidence. A fictional illustration must be marked as such and never passed off as a photograph of a creature."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Anika Wilson — Mgoneko: Rape, Magic, and Women’s Rights Urban Legends in Malawi",
+          "url": "https://folkmyth.fas.harvard.edu/event/mgoneko-rape-magic-and-womens-rights-urban-legends-malawi"
+        },
+        {
+          "name": "Harri Englund — Witchcraft and the limits of mass mediation in Malawi",
+          "url": "https://doi.org/10.1111/j.1467-9655.2007.00429.x"
+        },
+        {
+          "name": "Adam Ashforth — Witchcraft, Justice, and Human Rights in Africa: Cases from Malawi",
+          "url": "https://www.cambridge.org/core/journals/african-studies-review/article/abs/witchcraft-justice-and-human-rights-in-africa-cases-from-malawi/301E684AD8B6A6D30ABCD92ABB56E1FD"
+        },
+        {
+          "name": "Nel — The Tokoloshe and cultural identity in post-apartheid South Africa",
+          "url": "https://www.academia.edu/116339937/The_Tokoloshe_and_cultural_identity_in_post_apartheid_South_Africa"
+        }
+      ],
+      "cultureAnchor": "story-3",
+      "socialCaption": "Night-visitor legends travel across borders, but local stories have their own names and meanings. Folklore, not proof.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nRead the full story on Feel Malawi.",
+      "video": {
+        "format": "9:16",
+        "durationSeconds": 45,
+        "language": "en",
+        "storyboard": [
+          {
+            "time": "0–7s",
+            "visual": "Original moonlit silhouette graphic",
+            "voiceover": "Not every night-visitor story is the same.",
+            "onScreen": "NIGHT VISITORS"
+          },
+          {
+            "time": "7–19s",
+            "visual": "Regional map and labelled folklore card",
+            "voiceover": "Tokoloshe stories are especially associated with South African folklore.",
+            "onScreen": "Regional tradition"
+          },
+          {
+            "time": "19–33s",
+            "visual": "Abstract sleep imagery, no victims",
+            "voiceover": "In Malawi, Mgoneko narratives raise questions of fear and personal safety.",
+            "onScreen": "Malawian accounts"
+          },
+          {
+            "time": "33–45s",
+            "visual": "Text over quiet dawn",
+            "voiceover": "Respect the stories, and distinguish them from evidence of harm.",
+            "onScreen": "Feel Malawi"
+          }
+        ],
+        "audio": "Use own or explicitly licensed audio; natural sound only with consent.",
+        "state": "script_ready_not_produced"
+      },
+      "visualBrief": [
+        "Original fictional graphic, no victim imagery",
+        "Cross-border map",
+        "Neutral night-to-dawn landscape"
+      ],
+      "publication_state": "COPY_READY_NOT_PUBLISHED",
+      "publishedAt": null,
+      "canonicalUrl": "../culture/the-unseen/#story-3",
+      "captions": {
+        "instagram": "Night-visitor legends travel across borders, but local stories have their own names and meanings. Folklore, not proof.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nRead the full story on Feel Malawi.",
+        "facebook": "Night visitors: Tokoloshe, Mgoneko and oral belief\n\nSeparate southern African night-creature folklore from specific Malawian accounts.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nExplore the cultural guide: https://mconforzi.github.io/malawiguide/culture/the-unseen/#story-3"
+      }
+    },
+    {
+      "id": "mbona-rain-shrines",
+      "author": "Thandiwe Kaira",
+      "category": "Culture & heritage",
+      "title": "Mbona: the rain shrines of the Lower Shire",
+      "summary": "Where oral history, environmental cycles and sacred landscapes meet in southern Malawi.",
+      "sections": [
+        {
+          "heading": "A landscape with memory",
+          "body": "The Khulubvi shrine in Nsanje District is associated with Mbona, an ancestral spiritual figure central to local oral traditions. The wider network of rain shrines links sacred places with community authority and the rhythms of drought, rainfall and agriculture."
+        },
+        {
+          "heading": "What UNESCO recognises",
+          "body": "The site is on Malawi’s World Heritage Tentative List, not the inscribed World Heritage List. The documented landscape and practice are historically and culturally significant. Narratives about miraculous powers are part of belief and oral memory, not verified accounts of physical causation."
+        },
+        {
+          "heading": "Visiting a sacred place",
+          "body": "A living shrine is not an attraction that can be entered on demand. A visit must be discussed with its custodians, and restrictions on access, photography and storytelling should be respected. If access is not granted, the public historical record and a photograph of the surrounding river landscape can still tell a meaningful story."
+        }
+      ],
+      "sources": [
+        {
+          "name": "UNESCO Tentative List — Khulubvi and Associated Mbona Rain Shrines",
+          "url": "https://whc.unesco.org/en/tentativelists/6908/"
+        }
+      ],
+      "cultureAnchor": "story-16",
+      "socialCaption": "In the Lower Shire, stories of rain and ancestors connect sacred landscapes to community life. Discover Mbona with respect.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nRead the full story on Feel Malawi.",
+      "video": {
+        "format": "9:16",
+        "durationSeconds": 45,
+        "language": "en",
+        "storyboard": [
+          {
+            "time": "0–7s",
+            "visual": "Lower Shire landscape",
+            "voiceover": "In southern Malawi, rain is part of a sacred geography.",
+            "onScreen": "MBONA"
+          },
+          {
+            "time": "7–21s",
+            "visual": "Schematic shrine network, no restricted coordinates",
+            "voiceover": "Khulubvi is associated with Mbona and living rain shrine traditions.",
+            "onScreen": "Living cultural landscape"
+          },
+          {
+            "time": "21–34s",
+            "visual": "Rain clouds and farmland",
+            "voiceover": "UNESCO’s Tentative List records the significance of this heritage.",
+            "onScreen": "Tentative List, not inscription"
+          },
+          {
+            "time": "34–45s",
+            "visual": "River landscape",
+            "voiceover": "The most important rule is to listen to the custodians.",
+            "onScreen": "Feel Malawi"
+          }
+        ],
+        "audio": "Use own or explicitly licensed audio; natural sound only with consent.",
+        "state": "script_ready_not_produced"
+      },
+      "visualBrief": [
+        "Lower Shire landscape",
+        "Custodian-approved public photo, if permitted",
+        "Original conceptual map without sensitive sites"
+      ],
+      "publication_state": "COPY_READY_NOT_PUBLISHED",
+      "publishedAt": null,
+      "canonicalUrl": "../culture/the-unseen/#story-16",
+      "captions": {
+        "instagram": "In the Lower Shire, stories of rain and ancestors connect sacred landscapes to community life. Discover Mbona with respect.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nRead the full story on Feel Malawi.",
+        "facebook": "Mbona: the rain shrines of the Lower Shire\n\nWhere oral history, environmental cycles and sacred landscapes meet in southern Malawi.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nExplore the cultural guide: https://mconforzi.github.io/malawiguide/culture/the-unseen/#story-16"
+      }
+    },
+    {
+      "id": "chongoni-rock-art",
+      "author": "Thandiwe Kaira",
+      "category": "Culture & heritage",
+      "title": "Chongoni: paintings across generations",
+      "summary": "Explore rock art as material evidence of cultural history, with meanings that need careful interpretation.",
+      "sections": [
+        {
+          "heading": "Stories on stone",
+          "body": "The Chongoni Rock-Art Area, inscribed by UNESCO in 2006, is a landscape of rock shelters and paintings. The archaeological record contains distinct traditions, including earlier hunter-gatherer art and later paintings linked to farming communities. Their coexistence illustrates a long cultural history rather than a single moment of creation."
+        },
+        {
+          "heading": "Evidence and interpretation",
+          "body": "Painted forms are real material evidence; their individual meanings may depend on oral knowledge, ritual context and scholarly interpretation. It is not safe to claim every symbol represents a named spirit. Sites also have connections with living cultural practices, so knowledge of the present cannot be separated from care for the past."
+        },
+        {
+          "heading": "Visit without damage",
+          "body": "Use an appropriate local guide and follow access rules. Never touch, wet, chalk or trace the paintings. Photographs should be taken only where allowed and credited with the actual site. Protecting the rock surface is more important than getting a dramatic close-up."
+        }
+      ],
+      "sources": [
+        {
+          "name": "UNESCO — Chongoni Rock-Art Area",
+          "url": "https://whc.unesco.org/en/list/476/"
+        },
+        {
+          "name": "Yusuf M. Juwayeyi — Archaeology and Oral Tradition in Malawi",
+          "url": "https://www.cambridge.org/core/books/abs/archaeology-and-oral-tradition-in-malawi/conclusion/138A931B3AEB3ED3D46687A2E1707697"
+        }
+      ],
+      "cultureAnchor": "story-18",
+      "socialCaption": "Chongoni’s rock shelters hold layers of human history. Look closely, but protect the paintings and respect the people connected to them.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nRead the full story on Feel Malawi.",
+      "video": {
+        "format": "9:16",
+        "durationSeconds": 45,
+        "language": "en",
+        "storyboard": [
+          {
+            "time": "0–7s",
+            "visual": "Wide rock shelter exterior",
+            "voiceover": "Malawi’s cultural memory is written on stone.",
+            "onScreen": "CHONGONI"
+          },
+          {
+            "time": "7–20s",
+            "visual": "Licensed rock-art detail",
+            "voiceover": "Different painting traditions preserve traces of different histories.",
+            "onScreen": "UNESCO · 2006"
+          },
+          {
+            "time": "20–33s",
+            "visual": "Graphic: evidence versus interpretation",
+            "voiceover": "A symbol’s meaning is not always certain.",
+            "onScreen": "History & interpretation"
+          },
+          {
+            "time": "33–45s",
+            "visual": "Guide and trail, with permission",
+            "voiceover": "Visit with a guide, and leave the rock untouched.",
+            "onScreen": "Feel Malawi"
+          }
+        ],
+        "audio": "Use own or explicitly licensed audio; natural sound only with consent.",
+        "state": "script_ready_not_produced"
+      },
+      "visualBrief": [
+        "Licensed in-situ rock-art close-up",
+        "Shelter wide shot and scale context",
+        "Guide portrait with consent"
+      ],
+      "publication_state": "COPY_READY_NOT_PUBLISHED",
+      "publishedAt": null,
+      "canonicalUrl": "../culture/the-unseen/#story-18",
+      "captions": {
+        "instagram": "Chongoni’s rock shelters hold layers of human history. Look closely, but protect the paintings and respect the people connected to them.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nRead the full story on Feel Malawi.",
+        "facebook": "Chongoni: paintings across generations\n\nExplore rock art as material evidence of cultural history, with meanings that need careful interpretation.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nExplore the cultural guide: https://mconforzi.github.io/malawiguide/culture/the-unseen/#story-18"
+      }
+    },
+    {
+      "id": "nsima-shared-table",
+      "author": "Thandiwe Kaira",
+      "category": "Culture & heritage",
+      "title": "Nsima: the food that brings people together",
+      "summary": "Discover Malawi’s recognised culinary heritage and the social meaning of the shared table.",
+      "sections": [
+        {
+          "heading": "More than a dish",
+          "body": "Nsima is a thick staple usually prepared from maize flour, and the name also refers to a wider culinary tradition. UNESCO recognised this living heritage in 2017. Knowledge of preparing, serving and sharing food is transmitted through everyday activity, not only special ceremonies."
+        },
+        {
+          "heading": "A living food culture",
+          "body": "The accompaniments vary according to place, household and what is available. Vegetables, beans, fish and other relishes can all be part of a meal. There is no single national plate that defines every family. The ability to prepare and share food is itself part of cultural memory."
+        },
+        {
+          "heading": "Taste and learn",
+          "body": "A market, restaurant or willing host can explain the ingredients and the significance of the meal. Ask before photographing someone’s kitchen or family. A close-up of the food and the preparation can convey the tradition without turning a private meal into a performance."
+        }
+      ],
+      "sources": [
+        {
+          "name": "UNESCO — Nsima, culinary tradition of Malawi",
+          "url": "https://ich.unesco.org/en/RL/nsima-culinary-tradition-of-malawi-01292?lang=en"
+        },
+        {
+          "name": "UNESCO — Malawi intangible cultural heritage",
+          "url": "https://ich.unesco.org/en/state/malawi-MW?info=elements-on-the-lists"
+        }
+      ],
+      "cultureAnchor": "story-34",
+      "socialCaption": "A shared meal is a cultural story. Nsima connects everyday life, knowledge and hospitality across Malawi.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nRead the full story on Feel Malawi.",
+      "video": {
+        "format": "9:16",
+        "durationSeconds": 45,
+        "language": "en",
+        "storyboard": [
+          {
+            "time": "0–6s",
+            "visual": "Close-up of finished meal",
+            "voiceover": "In Malawi, a shared table can tell a story.",
+            "onScreen": "NSIMA"
+          },
+          {
+            "time": "6–20s",
+            "visual": "Consented cooking close-up",
+            "voiceover": "Nsima is a staple and a whole culinary tradition.",
+            "onScreen": "UNESCO · 2017"
+          },
+          {
+            "time": "20–33s",
+            "visual": "Different relishes on plate",
+            "voiceover": "Every household brings its own ingredients and habits.",
+            "onScreen": "Food & belonging"
+          },
+          {
+            "time": "33–45s",
+            "visual": "Public restaurant or consenting host",
+            "voiceover": "Try it with someone who can share its story.",
+            "onScreen": "Feel Malawi"
+          }
+        ],
+        "audio": "Use own or explicitly licensed audio; natural sound only with consent.",
+        "state": "script_ready_not_produced"
+      },
+      "visualBrief": [
+        "Original finished plate and preparation sequence",
+        "Market ingredients",
+        "Public restaurant or consenting adult host"
+      ],
+      "publication_state": "COPY_READY_NOT_PUBLISHED",
+      "publishedAt": null,
+      "canonicalUrl": "../culture/the-unseen/#story-34",
+      "captions": {
+        "instagram": "A shared meal is a cultural story. Nsima connects everyday life, knowledge and hospitality across Malawi.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nRead the full story on Feel Malawi.",
+        "facebook": "Nsima: the food that brings people together\n\nDiscover Malawi’s recognised culinary heritage and the social meaning of the shared table.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nExplore the cultural guide: https://mconforzi.github.io/malawiguide/culture/the-unseen/#story-34"
+      }
+    },
+    {
+      "id": "mbira-sansi-music",
+      "author": "Thandiwe Kaira",
+      "category": "Culture & heritage",
+      "title": "Mbira/Sansi: music made by hand",
+      "summary": "Meet the shared Malawian and Zimbabwean tradition of crafting and playing finger-plucked instruments.",
+      "sections": [
+        {
+          "heading": "An instrument and its craft",
+          "body": "UNESCO inscribed the art of crafting and playing Mbira/Sansi in 2020 for Malawi and Zimbabwe. The craft combines a board or resonator with metal keys arranged to produce different tones. Tuning, shaping and playing are learned skills, and local names and construction vary."
+        },
+        {
+          "heading": "Music and relationships",
+          "body": "The instrument can carry melodies, accompaniment and community memory in different settings. A performance may be recreational, ceremonial or part of artistic experimentation. It would be inaccurate to describe every melody as a religious ritual or assign a particular spiritual meaning without asking the musician."
+        },
+        {
+          "heading": "Listen before recording",
+          "body": "A short conversation with a maker or performer can explain the sound, the technique and how the instrument is taught. Permission to photograph the instrument does not automatically include permission to record, edit or publish the music. Credit the maker and performer separately when possible."
+        }
+      ],
+      "sources": [
+        {
+          "name": "UNESCO — Mbira/Sansi, Malawi and Zimbabwe",
+          "url": "https://ich.unesco.org/en/RL/art-of-crafting-and-playing-mbirasanza-01541"
+        },
+        {
+          "name": "UNESCO — Malawi intangible cultural heritage",
+          "url": "https://ich.unesco.org/en/state/malawi-MW?info=elements-on-the-lists"
+        }
+      ],
+      "cultureAnchor": "story-35",
+      "socialCaption": "Metal keys, skilled hands and living music. Discover the Mbira/Sansi tradition shared by Malawi and Zimbabwe.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nRead the full story on Feel Malawi.",
+      "video": {
+        "format": "9:16",
+        "durationSeconds": 45,
+        "language": "en",
+        "storyboard": [
+          {
+            "time": "0–7s",
+            "visual": "Instrument macro",
+            "voiceover": "A few metal keys can hold generations of musical knowledge.",
+            "onScreen": "MBIRA / SANSI"
+          },
+          {
+            "time": "7–20s",
+            "visual": "Maker working, consented",
+            "voiceover": "The craft includes making, tuning and passing on skills.",
+            "onScreen": "UNESCO · 2020"
+          },
+          {
+            "time": "20–34s",
+            "visual": "Performer hands and licensed audio",
+            "voiceover": "Music moves between everyday life, celebration and ceremony.",
+            "onScreen": "Living sound"
+          },
+          {
+            "time": "34–45s",
+            "visual": "Maker or player portrait",
+            "voiceover": "Listen to the musician, and credit the people behind the sound.",
+            "onScreen": "Feel Malawi"
+          }
+        ],
+        "audio": "Use own or explicitly licensed audio; natural sound only with consent.",
+        "state": "script_ready_not_produced"
+      },
+      "visualBrief": [
+        "Instrument front and detail",
+        "Maker at work",
+        "Authorised musician performance and audio rights"
+      ],
+      "publication_state": "COPY_READY_NOT_PUBLISHED",
+      "publishedAt": null,
+      "canonicalUrl": "../culture/the-unseen/#story-35",
+      "captions": {
+        "instagram": "Metal keys, skilled hands and living music. Discover the Mbira/Sansi tradition shared by Malawi and Zimbabwe.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nRead the full story on Feel Malawi.",
+        "facebook": "Mbira/Sansi: music made by hand\n\nMeet the shared Malawian and Zimbabwean tradition of crafting and playing finger-plucked instruments.\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.\nExplore the cultural guide: https://mconforzi.github.io/malawiguide/culture/the-unseen/#story-35"
+      }
+    }
+  ],
+  "media_todo": [
+    {
+      "id": "chewa-heritage-visual-01",
+      "articleId": "chewa-heritage",
+      "priority": "P1",
+      "kind": "graphic",
+      "brief": "Map of Maravi cultural context; schematic and sourced",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Original source-backed graphic",
+        "16:9 / 4:5 / 9:16 adaptations as needed"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "chewa-heritage-visual-02",
+      "articleId": "chewa-heritage",
+      "priority": "P2",
+      "kind": "photo_or_video",
+      "brief": "Consented everyday family portrait",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Editorial still or approved existing asset",
+        "Short establishing/detail clip where context and consent permit"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "chewa-heritage-visual-03",
+      "articleId": "chewa-heritage",
+      "priority": "P2",
+      "kind": "photo_or_video",
+      "brief": "Public Gule Wamkulu performance, confirmed location",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Editorial still or approved existing asset",
+        "Short establishing/detail clip where context and consent permit"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "yao-crossroads-visual-01",
+      "articleId": "yao-crossroads",
+      "priority": "P1",
+      "kind": "graphic",
+      "brief": "Historical route map, clearly approximate",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Original source-backed graphic",
+        "16:9 / 4:5 / 9:16 adaptations as needed"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "yao-crossroads-visual-02",
+      "articleId": "yao-crossroads",
+      "priority": "P2",
+      "kind": "photo_or_video",
+      "brief": "Mosque exterior with community permission",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Editorial still or approved existing asset",
+        "Short establishing/detail clip where context and consent permit"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "yao-crossroads-visual-03",
+      "articleId": "yao-crossroads",
+      "priority": "P2",
+      "kind": "photo_or_video",
+      "brief": "Public Yao festival and adult voice",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Editorial still or approved existing asset",
+        "Short establishing/detail clip where context and consent permit"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "ngoni-journeys-visual-01",
+      "articleId": "ngoni-journeys",
+      "priority": "P1",
+      "kind": "photo_or_video",
+      "brief": "Public Umthetho or other named event footage",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Editorial still or approved existing asset",
+        "Short establishing/detail clip where context and consent permit"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "ngoni-journeys-visual-02",
+      "articleId": "ngoni-journeys",
+      "priority": "P2",
+      "kind": "photo_or_video",
+      "brief": "Northern and central Ngoni representative scenes",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Editorial still or approved existing asset",
+        "Short establishing/detail clip where context and consent permit"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "ngoni-journeys-visual-03",
+      "articleId": "ngoni-journeys",
+      "priority": "P2",
+      "kind": "graphic",
+      "brief": "Historically sourced migration map",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Original source-backed graphic",
+        "16:9 / 4:5 / 9:16 adaptations as needed"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "nyau-masks-visual-01",
+      "articleId": "nyau-masks",
+      "priority": "P1",
+      "kind": "photo_or_video",
+      "brief": "Licensed unique mask detail",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Editorial still or approved existing asset",
+        "Short establishing/detail clip where context and consent permit"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "nyau-masks-visual-02",
+      "articleId": "nyau-masks",
+      "priority": "P2",
+      "kind": "photo_or_video",
+      "brief": "Wide public performance, consent recorded",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Editorial still or approved existing asset",
+        "Short establishing/detail clip where context and consent permit"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "nyau-masks-visual-03",
+      "articleId": "nyau-masks",
+      "priority": "P2",
+      "kind": "photo_or_video",
+      "brief": "Museum curator or artist explanation",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Editorial still or approved existing asset",
+        "Short establishing/detail clip where context and consent permit"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "vimbuza-healing-visual-01",
+      "articleId": "vimbuza-healing",
+      "priority": "P1",
+      "kind": "photo_or_video",
+      "brief": "Public Vimbuza presentation, not patient session",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Editorial still or approved existing asset",
+        "Short establishing/detail clip where context and consent permit"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "vimbuza-healing-visual-02",
+      "articleId": "vimbuza-healing",
+      "priority": "P2",
+      "kind": "photo_or_video",
+      "brief": "Drum and musician portraits",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Editorial still or approved existing asset",
+        "Short establishing/detail clip where context and consent permit"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "vimbuza-healing-visual-03",
+      "articleId": "vimbuza-healing",
+      "priority": "P2",
+      "kind": "photo_or_video",
+      "brief": "Cleared natural sound or original score",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Editorial still or approved existing asset",
+        "Short establishing/detail clip where context and consent permit"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "lhomwe-tchopa-visual-01",
+      "articleId": "lhomwe-tchopa",
+      "priority": "P1",
+      "kind": "photo_or_video",
+      "brief": "Named public Tchopa event",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Editorial still or approved existing asset",
+        "Short establishing/detail clip where context and consent permit"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "lhomwe-tchopa-visual-02",
+      "articleId": "lhomwe-tchopa",
+      "priority": "P2",
+      "kind": "photo_or_video",
+      "brief": "Lhomwe musicians and performers",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Editorial still or approved existing asset",
+        "Short establishing/detail clip where context and consent permit"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "lhomwe-tchopa-visual-03",
+      "articleId": "lhomwe-tchopa",
+      "priority": "P2",
+      "kind": "photo_or_video",
+      "brief": "Agricultural context shot, not staged ritual",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Editorial still or approved existing asset",
+        "Short establishing/detail clip where context and consent permit"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "northern-mosaic-visual-01",
+      "articleId": "northern-mosaic",
+      "priority": "P1",
+      "kind": "graphic",
+      "brief": "Karonga–Chitipa geographic map",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Original source-backed graphic",
+        "16:9 / 4:5 / 9:16 adaptations as needed"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "northern-mosaic-visual-02",
+      "articleId": "northern-mosaic",
+      "priority": "P2",
+      "kind": "photo_or_video",
+      "brief": "Lambya historical archive or curator",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Editorial still or approved existing asset",
+        "Short establishing/detail clip where context and consent permit"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "northern-mosaic-visual-03",
+      "articleId": "northern-mosaic",
+      "priority": "P2",
+      "kind": "photo_or_video",
+      "brief": "Mwinoghe performance with exact source",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Editorial still or approved existing asset",
+        "Short establishing/detail clip where context and consent permit"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "northern-mosaic-visual-04",
+      "articleId": "northern-mosaic",
+      "priority": "P2",
+      "kind": "photo_or_video",
+      "brief": "Northern storyteller interview",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Editorial still or approved existing asset",
+        "Short establishing/detail clip where context and consent permit"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "ufiti-and-afiti-visual-01",
+      "articleId": "ufiti-and-afiti",
+      "priority": "P1",
+      "kind": "graphic",
+      "brief": "Original symbolic illustration, labelled",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Original source-backed graphic",
+        "16:9 / 4:5 / 9:16 adaptations as needed"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "ufiti-and-afiti-visual-02",
+      "articleId": "ufiti-and-afiti",
+      "priority": "P2",
+      "kind": "photo_or_video",
+      "brief": "Non-identifying landscape",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Editorial still or approved existing asset",
+        "Short establishing/detail clip where context and consent permit"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "ufiti-and-afiti-visual-03",
+      "articleId": "ufiti-and-afiti",
+      "priority": "P2",
+      "kind": "graphic",
+      "brief": "Original survey chart, no people linked to accusations",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Original source-backed graphic",
+        "16:9 / 4:5 / 9:16 adaptations as needed"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "tokoloshe-mgoneko-visual-01",
+      "articleId": "tokoloshe-mgoneko",
+      "priority": "P1",
+      "kind": "graphic",
+      "brief": "Original fictional graphic, no victim imagery",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Original source-backed graphic",
+        "16:9 / 4:5 / 9:16 adaptations as needed"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "tokoloshe-mgoneko-visual-02",
+      "articleId": "tokoloshe-mgoneko",
+      "priority": "P2",
+      "kind": "graphic",
+      "brief": "Cross-border map",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Original source-backed graphic",
+        "16:9 / 4:5 / 9:16 adaptations as needed"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "tokoloshe-mgoneko-visual-03",
+      "articleId": "tokoloshe-mgoneko",
+      "priority": "P2",
+      "kind": "photo_or_video",
+      "brief": "Neutral night-to-dawn landscape",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Editorial still or approved existing asset",
+        "Short establishing/detail clip where context and consent permit"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "mbona-rain-shrines-visual-01",
+      "articleId": "mbona-rain-shrines",
+      "priority": "P1",
+      "kind": "photo_or_video",
+      "brief": "Lower Shire landscape",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Editorial still or approved existing asset",
+        "Short establishing/detail clip where context and consent permit"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "mbona-rain-shrines-visual-02",
+      "articleId": "mbona-rain-shrines",
+      "priority": "P2",
+      "kind": "photo_or_video",
+      "brief": "Custodian-approved public photo, if permitted",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Editorial still or approved existing asset",
+        "Short establishing/detail clip where context and consent permit"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "mbona-rain-shrines-visual-03",
+      "articleId": "mbona-rain-shrines",
+      "priority": "P2",
+      "kind": "graphic",
+      "brief": "Original conceptual map without sensitive sites",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Original source-backed graphic",
+        "16:9 / 4:5 / 9:16 adaptations as needed"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "chongoni-rock-art-visual-01",
+      "articleId": "chongoni-rock-art",
+      "priority": "P1",
+      "kind": "photo_or_video",
+      "brief": "Licensed in-situ rock-art close-up",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Editorial still or approved existing asset",
+        "Short establishing/detail clip where context and consent permit"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "chongoni-rock-art-visual-02",
+      "articleId": "chongoni-rock-art",
+      "priority": "P2",
+      "kind": "photo_or_video",
+      "brief": "Shelter wide shot and scale context",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Editorial still or approved existing asset",
+        "Short establishing/detail clip where context and consent permit"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "chongoni-rock-art-visual-03",
+      "articleId": "chongoni-rock-art",
+      "priority": "P2",
+      "kind": "photo_or_video",
+      "brief": "Guide portrait with consent",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Editorial still or approved existing asset",
+        "Short establishing/detail clip where context and consent permit"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "nsima-shared-table-visual-01",
+      "articleId": "nsima-shared-table",
+      "priority": "P1",
+      "kind": "photo_or_video",
+      "brief": "Original finished plate and preparation sequence",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Editorial still or approved existing asset",
+        "Short establishing/detail clip where context and consent permit"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "nsima-shared-table-visual-02",
+      "articleId": "nsima-shared-table",
+      "priority": "P2",
+      "kind": "photo_or_video",
+      "brief": "Market ingredients",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Editorial still or approved existing asset",
+        "Short establishing/detail clip where context and consent permit"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "nsima-shared-table-visual-03",
+      "articleId": "nsima-shared-table",
+      "priority": "P2",
+      "kind": "photo_or_video",
+      "brief": "Public restaurant or consenting adult host",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Editorial still or approved existing asset",
+        "Short establishing/detail clip where context and consent permit"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "mbira-sansi-music-visual-01",
+      "articleId": "mbira-sansi-music",
+      "priority": "P1",
+      "kind": "photo_or_video",
+      "brief": "Instrument front and detail",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Editorial still or approved existing asset",
+        "Short establishing/detail clip where context and consent permit"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "mbira-sansi-music-visual-02",
+      "articleId": "mbira-sansi-music",
+      "priority": "P2",
+      "kind": "photo_or_video",
+      "brief": "Maker at work",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Editorial still or approved existing asset",
+        "Short establishing/detail clip where context and consent permit"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    },
+    {
+      "id": "mbira-sansi-music-visual-03",
+      "articleId": "mbira-sansi-music",
+      "priority": "P2",
+      "kind": "photo_or_video",
+      "brief": "Authorised musician performance and audio rights",
+      "requiredFormats": [
+        "16:9",
+        "4:5",
+        "9:16"
+      ],
+      "sourcePolicy": "Original, licensed, or individually credited reference pending rights review; no fabricated documentary evidence; check geography and consent.",
+      "status": "TO_VERIFY_OR_ACQUIRE",
+      "owner": "VISUAL / WEBSITE",
+      "blockTextPublication": false,
+      "requiredDeliverables": [
+        "Editorial still or approved existing asset",
+        "Short establishing/detail clip where context and consent permit"
+      ],
+      "verification": "Reference selection does not prove reuse permission or public delivery. Prioritize existing cleared assets; no new acquisition/outreach is authorized by this release."
+    }
+  ],
+  "source_register": [
+    {
+      "name": "Yusuf M. Juwayeyi — Archaeology and Oral Tradition in Malawi",
+      "url": "https://www.cambridge.org/core/books/abs/archaeology-and-oral-tradition-in-malawi/conclusion/138A931B3AEB3ED3D46687A2E1707697"
+    },
+    {
+      "name": "Some Changes in the Matrilineal Family System among the Chewa",
+      "url": "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/some-changes-in-the-matrilineal-family-system-among-the-chewa-of-malawi-since-the-nineteenth-century/9CF9DF1E8EEC443A1F7C01CF64E90160"
+    },
+    {
+      "name": "UNESCO — Gule Wamkulu",
+      "url": "https://ich.unesco.org/en/RL/gule-wamkulu-00142"
+    },
+    {
+      "name": "Malawi High Commission — tourism and cultural heritage",
+      "url": "https://www.malawihighcommission.co.za/tourism/"
+    },
+    {
+      "name": "The Creation of Tribalism in Southern Africa — historical studies",
+      "url": "https://publishing.cdlib.org/ucpressebooks/public/book/the-creation-of-tribalism-in-southern-africa.html"
+    },
+    {
+      "name": "FAO — socio-economic study of wetland use in Malawi",
+      "url": "https://www.fao.org/4/ae396e/ae396e00.htm"
+    },
+    {
+      "name": "UNESCO — Vimbuza healing dance",
+      "url": "https://ich.unesco.org/en/RL/kunqu-singing-00158"
+    },
+    {
+      "name": "UNESCO — safeguarding Nkhonde, Tumbuka and Chewa proverbs and folktales",
+      "url": "https://ich.unesco.org/en/assistances/safeguarding-of-nkhonde-tumbuka-and-chewa-proverbs-and-folktales-01060"
+    },
+    {
+      "name": "Inventing traditional authority: Lhomwe chiefs in Malawi",
+      "url": "https://www.cambridge.org/core/journals/journal-of-modern-african-studies/article/inventing-traditional-authority-lhomwe-chiefs-in-malawi/1722A76F9EBCB310B8A80F0CD763B1F3"
+    },
+    {
+      "name": "UNESCO — Tchopa",
+      "url": "https://ich.unesco.org/en/RL/tchopa-sacrificial-dance-of-the-lhomwe-people-of-southern-malawi-00999?lang=en"
+    },
+    {
+      "name": "UNESCO Tentative List — Khulubvi and Associated Mbona Rain Shrines",
+      "url": "https://whc.unesco.org/en/tentativelists/6908/"
+    },
+    {
+      "name": "The Establishment and Expansion of the Lambya Kingdom c1600–1750",
+      "url": "https://www.cambridge.org/core/journals/african-studies-review/article/abs/establishment-and-expansion-of-the-lambya-kingdom-c16001750/2A73651C94DF84588BD88A712D777AAF"
+    },
+    {
+      "name": "UNESCO — Mwinoghe",
+      "url": "https://ich.unesco.org/en/RL/mwinoghe-joyous-dance-01293"
+    },
+    {
+      "name": "Harri Englund — Witchcraft and the limits of mass mediation in Malawi",
+      "url": "https://doi.org/10.1111/j.1467-9655.2007.00429.x"
+    },
+    {
+      "name": "Society beyond morality: Nyau associations of Malawi",
+      "url": "https://doi.org/10.1111/1467-9655.70066"
+    },
+    {
+      "name": "Adam Ashforth — Witchcraft, Justice, and Human Rights in Africa: Cases from Malawi",
+      "url": "https://www.cambridge.org/core/journals/african-studies-review/article/abs/witchcraft-justice-and-human-rights-in-africa-cases-from-malawi/301E684AD8B6A6D30ABCD92ABB56E1FD"
+    },
+    {
+      "name": "Anika Wilson — Mgoneko: Rape, Magic, and Women’s Rights Urban Legends in Malawi",
+      "url": "https://folkmyth.fas.harvard.edu/event/mgoneko-rape-magic-and-womens-rights-urban-legends-malawi"
+    },
+    {
+      "name": "Nel — The Tokoloshe and cultural identity in post-apartheid South Africa",
+      "url": "https://www.academia.edu/116339937/The_Tokoloshe_and_cultural_identity_in_post_apartheid_South_Africa"
+    },
+    {
+      "name": "Afrobarometer — Malawi survey, 14 April 2022",
+      "url": "https://www.afrobarometer.org/articles/most-malawians-believe-in-the-existence-of-witchcraft-and-support-criminalising-it/"
+    },
+    {
+      "name": "UNESCO — Nsima, culinary tradition of Malawi",
+      "url": "https://ich.unesco.org/en/RL/nsima-culinary-tradition-of-malawi-01292?lang=en"
+    },
+    {
+      "name": "UNESCO — Malawi intangible cultural heritage",
+      "url": "https://ich.unesco.org/en/state/malawi-MW?info=elements-on-the-lists"
+    },
+    {
+      "name": "UNESCO — Mbira/Sansi, Malawi and Zimbabwe",
+      "url": "https://ich.unesco.org/en/RL/art-of-crafting-and-playing-mbirasanza-01541"
+    },
+    {
+      "name": "Malawi National Commission for UNESCO — Documentation of Intangible Cultural Heritage",
+      "url": "https://www.malawinatcom.mw/documentation-of-intangible-cultural-heritage/"
+    },
+    {
+      "name": "UNESCO — safeguarding the Vimbuza healing dance",
+      "url": "https://ich.unesco.org/en/projects/action-plan-for-the-safeguarding-of-the-vimbuza-healing-dance-00043"
+    },
+    {
+      "name": "UNESCO — Chongoni Rock-Art Area",
+      "url": "https://whc.unesco.org/en/list/476/"
+    }
+  ],
+  "publication_status": {
+    "website": "TEXT_RELEASE_PENDING_PROVIDER_READBACK",
+    "editorial": "COPY_READY_NOT_PUBLISHED",
+    "social": "DRAFT_NOT_SENT",
+    "video": "SCRIPT_READY_NOT_PRODUCED",
+    "schedule": "UNCHANGED"
+  },
+  "integration": {
+    "website": "culture/the-unseen/index.html",
+    "archive": "editorial/culture-sprint1.json",
+    "view": "editorial/culture-sprint1.html",
+    "active_feed": "editorial.json unchanged",
+    "active_queue": "social-queue.json unchanged",
+    "compiler": "tools/build_social_queue.py unchanged",
+    "promotion": "Promote approved draft using the existing editorial.json and social compiler at the agreed publication date; preserve IDs and provider evidence. No second feed, queue or schedule."
+  },
+  "notes": {
+    "persona": "Thandiwe Kaira is a fictional AI-assisted editorial persona; scripts do not assert personal visits, interviews or witnessing events.",
+    "rights": "Respect documented licences and local consent. An attribution is not permission. No images of real people presented as alleged witches. Visual backlog does not block release of website text."
+  }
+}
