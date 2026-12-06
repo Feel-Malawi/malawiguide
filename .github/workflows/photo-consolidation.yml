@@ -1,0 +1,135 @@
+name: Malawi V7 consolidate verified originals and preserve latest UI
+on:
+  push:
+    branches:
+      - media/v7-photo-consolidation-20261206
+    paths:
+      - .github/workflows/photo-consolidation.yml
+permissions:
+  contents: write
+jobs:
+  audit:
+    if: github.repository == 'mconforzi/malawiguide' && github.ref == 'refs/heads/media/v7-photo-consolidation-20261206'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+      - name: Confirm both source revisions
+        run: |
+          git fetch origin main media/photo-location-integrity-20261205
+          test "$(git rev-parse origin/main)" = "af13a0514a2093bc5a7820fe15968c52e384aef5"
+          test "$(git rev-parse origin/media/photo-location-integrity-20261205)" = "3aa2108b081129ec684a5d7ff7d3fc0671ab8ebd"
+          git diff --exit-code origin/main HEAD -- index.html design-v7.html live assets operations
+      - name: Verify published V7 baseline
+        run: |
+          node - <<'JS'
+          const fs=require('fs'),assert=require('assert/strict'),crypto=require('crypto');const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
+          (async()=>{for(const p of ['index.html','design-v7.html','live/live.js','live/live.css','live/snapshot.json']){const r=await fetch('https://mconforzi.github.io/malawiguide/'+p+'?qa=af13a05',{cache:'no-store',signal:AbortSignal.timeout(20000)});assert.equal(r.status,200,p);assert.equal(hash(Buffer.from(await r.arrayBuffer())),hash(fs.readFileSync(p)),p);console.log('PUBLIC_HASH_MATCH',p)}})().catch(e=>{console.error(e);process.exitCode=1});
+          JS
+      - name: Rebase verified photos without touching UI
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import json,re,subprocess,hashlib
+          base="af13a0514a2093bc5a7820fe15968c52e384aef5"
+          staged="3aa2108b081129ec684a5d7ff7d3fc0671ab8ebd"
+          receipt=Path("operations/2026-12-05-photo-location-integrity.json")
+          old=json.loads(receipt.read_text())
+          new=json.loads(subprocess.check_output(["git","show",staged+":"+str(receipt)]))
+          assert old["source_matched"]==36 and new["source_matched"]==41 and new["state"]=="STAGED_BROWSER_QA_PASS"
+          added=set(new["acquired"])-set(old["acquired"])
+          assert added==set(new["incremental_acquired"]) and len(added)==5
+          for id in added:
+           p=new["acquired"][id];path=Path(p["url"])
+           assert str(path).startswith("assets/images/commons-originals/")
+           data=subprocess.check_output(["git","show",staged+":"+str(path)])
+           assert hashlib.sha256(data).hexdigest()==p["sha256"] and len(data)==p["bytes"]
+           if path.exists():assert path.read_bytes()==data
+           else:path.write_bytes(data)
+           print("VERIFIED_ORIGINAL",id,p["sha256"])
+          for page in map(Path,["index.html","design-v7.html"]):
+           s=page.read_text();m=re.search(r"const mgPhotoIntegrityExtraV7=(\{[^\n]*\});",s)
+           assert m and json.loads(m.group(1))==old["acquired"]
+           updated=s[:m.start(1)]+json.dumps(new["acquired"],ensure_ascii=False,separators=(",",":"))+s[m.end(1):]
+           # Only the catalog changes; all current UI and weather code remains byte-identical.
+           assert re.sub(r"const mgPhotoIntegrityExtraV7=\{[^\n]*\};","CATALOG",updated,count=1)==re.sub(r"const mgPhotoIntegrityExtraV7=\{[^\n]*\};","CATALOG",s,count=1)
+           page.write_text(updated)
+          new.update(source_base=base,photo_stage=staged,state="STAGED_NOT_RELEASED",production_modified=False)
+          receipt.write_text(json.dumps(new,ensure_ascii=False,indent=2)+"\n")
+          # Contact-source manifest, not an outreach claim.
+          pending=[dict(id=r["id"],name=r["name"],category=r["cat"],original_source=r["hero"]["source"],status="SOURCE_OR_REUSE_PERMISSION_REQUIRED") for r in new["audit"] if not r["hero"]["src"]]
+          assert len(pending)==69
+          Path("operations/2026-12-06-photo-permission-queue.json").write_text(json.dumps(dict(project_id="africa-guide",source_base=base,source_stage=staged,pending=pending,contacted=False,notes="No image copied without confirmed permission or compatible license. Original-source links are not proof of permission."),ensure_ascii=False,indent=2)+"\n")
+          print("CATALOG_CONSOLIDATED",len(added),"remaining",len(pending))
+          PY
+      - name: Validate photo resolver all 110 listings
+        run: |
+          npm install --prefix "$RUNNER_TEMP/malawi-photo-qa" --no-audit --no-fund playwright@1.51.1
+          node - <<'JS'
+          const fs=require('fs'),path=require('path'),http=require('http'),assert=require('assert/strict'),crypto=require('crypto');
+          const {chromium}=require(process.env.RUNNER_TEMP+'/malawi-photo-qa/node_modules/playwright');
+          const root=process.cwd(),server=http.createServer((req,res)=>{try{const p=path.resolve(root,'.'+decodeURIComponent(new URL(req.url,'http://localhost').pathname));if(!p.startsWith(root+path.sep))throw Error('path');res.setHeader('content-type',({'.html':'text/html; charset=utf-8','.jpg':'image/jpeg','.jpeg':'image/jpeg','.png':'image/png','.webp':'image/webp','.json':'application/json','.css':'text/css','.js':'application/javascript'})[path.extname(p)]||'application/octet-stream');res.end(fs.readFileSync(p));}catch(e){res.statusCode=404;res.end();}});
+          const receiptPath='operations/2026-12-05-photo-location-integrity.json',receipt=JSON.parse(fs.readFileSync(receiptPath));
+          for(const [id,p] of Object.entries(receipt.acquired)){assert.equal(crypto.createHash('sha256').update(fs.readFileSync(p.url)).digest('hex'),p.sha256,id)}
+          (async()=>{await new Promise(r=>server.listen(0,'127.0.0.1',r));const origin='http://127.0.0.1:'+server.address().port;const browser=await chromium.launch({channel:'chrome',headless:true});let audit=[];
+          try{for(const viewport of [{width:1440,height:900},{width:390,height:844}]){
+          const page=await browser.newPage({viewport});const errors=[];page.on('pageerror',e=>errors.push(e.message));await page.route('**/*',r=>r.request().url().startsWith(origin)?r.continue():r.abort());
+          await page.goto(origin+'/'+(viewport.width===1440?'index.html':'design-v7.html')+'#/home',{waitUntil:'domcontentloaded'});
+          const rows=await page.evaluate(()=>{const parse=s=>{const box=document.createElement('div');box.innerHTML=s;const f=box.querySelector('figure');return {id:f?.dataset.entityPhoto,status:f?.dataset.photoIntegrity,src:f?.querySelector('img')?.getAttribute('src')||null,alt:f?.querySelector('img')?.alt||null,source:f?.querySelector('a')?.href||null,context:!!f?.querySelector('.mg-coverage-label')}};return [...seed.map(x=>({id:x.id,name:x.name,cat:x.cat,hero:parse(mgSlot('place/'+x.id+'/article-hero',photoFor[x.name],x.name,true)),card:parse(x.cat==='Stays'?mgLodgeCardVisual(x,'stay/selection/'+x.id):mgSlot('discover/card/'+x.id,photoFor[x.name],x.name)),top:parse(mg101CardPhoto({name:x.name,title:x.name,detail:x.name,p:photoFor[x.name],url:x.url},'beaches'))})),...Object.keys(mgFoodDetailsV7).map(id=>({id,name:mgFoodDetailsV7[id].name,cat:'Restaurant',hero:parse(mgFoodVisualV7(id,true)),card:parse(mgFoodVisualV7(id)),top:parse(mg101CardPhoto({name:mgFoodDetailsV7[id].name},'eat'))}))];});
+          assert.equal(rows.length,110);
+          for(const row of rows){for(const k of ['hero','card','top']){const p=row[k];assert.equal(p.id,row.id,row.id+' '+k);assert(['source-matched','missing'].includes(p.status));assert.equal(p.context,false);assert.equal(Boolean(p.src),p.status==='source-matched');if(p.status==='missing')assert(p.source.startsWith('https://'),row.id+' source');}assert.equal(row.hero.src,row.card.src,row.id+' card mismatch');assert.equal(row.hero.src,row.top.src,row.id+' top mismatch');}
+          const mg=rows.find(x=>x.id==='mangochi-boadzulu-island');assert(mg.hero.src.includes('/conforzi/beach-house/'));assert(mg.hero.alt.includes('Mangochi'));assert(!mg.hero.alt.includes('Likoma'));
+          for(const row of rows.filter(x=>x.hero.src&&!x.hero.src.startsWith('http'))){const file=path.resolve(root,row.hero.src);assert(file.startsWith(root+path.sep)&&fs.existsSync(file),row.id)}
+          const routes=await page.evaluate(()=>[...seed.map(x=>'place/'+x.id),...mg101Categories.flatMap(([k])=>['Malawi',...Object.keys(mg101Geo)].map(area=>mg101AreaLink(k,area))),...['discover','stay','stay/lake','stay/private','stay/safari','stay/highlands','area/cape-maclear-mangochi','experiences','journal','gallery','credits'],...Object.keys(mgFoodDetailsV7).map(id=>'food/'+id)]);
+          for(const r of routes){await page.evaluate(r=>{location.hash='#/'+r},r);await page.waitForFunction(r=>decodeURIComponent(location.hash)==='#/'+r,r);await page.waitForTimeout(35);assert((await page.locator('#app').innerText()).trim().length>20,r);}
+          await page.evaluate(()=>location.hash='#/top10/beaches/malawi');await page.waitForTimeout(150);
+          const live=await page.locator('[data-entity-photo="mangochi-boadzulu-island"] img').first().getAttribute('src');assert(live.includes('/conforzi/beach-house/'));
+          assert.deepEqual(errors,[]);await page.close();console.log('PASS',viewport.width,rows.length*3,'assignments',routes.length,'routes',rows.filter(r=>r.hero.src).length,'source matched',rows.filter(r=>!r.hero.src).length,'explicit missing');if(!audit.length)audit=rows;}
+          }finally{await browser.close();server.close();}
+          receipt.audit=audit;receipt.source_matched=audit.filter(r=>r.hero.src).length;receipt.exact_photo_pending=audit.filter(r=>!r.hero.src).length;receipt.state='STAGED_BROWSER_QA_PASS';fs.writeFileSync(receiptPath,JSON.stringify(receipt,null,2)+'\n');
+          })().catch(e=>{console.error(e);server.close();process.exitCode=1;});
+          JS
+      - name: Regression test latest header and geographic widgets
+        run: |
+          mkdir -p "$RUNNER_TEMP/malawi-ui-qa"
+          ln -s "$RUNNER_TEMP/malawi-photo-qa/node_modules" "$RUNNER_TEMP/malawi-ui-qa/node_modules"
+          node - <<'JS'
+          const fs=require('fs'),path=require('path'),http=require('http'),assert=require('assert/strict');
+          const {chromium}=require(process.env.RUNNER_TEMP+'/malawi-ui-qa/node_modules/playwright');
+          const root=process.cwd(),mime={'.html':'text/html; charset=utf-8','.jpg':'image/jpeg','.jpeg':'image/jpeg','.png':'image/png','.webp':'image/webp','.json':'application/json','.css':'text/css','.js':'application/javascript','.svg':'image/svg+xml'};
+          const server=http.createServer((req,res)=>{try{const p=path.resolve(root,'.'+decodeURIComponent(new URL(req.url,'http://localhost').pathname));if(!p.startsWith(root+path.sep))throw Error('path');res.setHeader('content-type',mime[path.extname(p)]||'application/octet-stream');res.end(fs.readFileSync(p));}catch(e){res.statusCode=404;res.end();}});
+          (async()=>{await new Promise(r=>server.listen(0,'127.0.0.1',r));const origin='http://127.0.0.1:'+server.address().port;const browser=await chromium.launch({channel:'chrome',headless:true});let results=[];
+          try{for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:700}]){
+          const page=await browser.newPage({viewport});page.setDefaultTimeout(12000);let errors=[];page.on('pageerror',e=>errors.push(e.message));await page.route('**/*',r=>r.request().url().startsWith(origin)?r.continue():r.abort());
+          await page.goto(origin+'/'+(viewport.width>680?'index.html':'design-v7.html')+'#/home',{waitUntil:'domcontentloaded'});
+          await page.locator('#mg-live-bar .ml-header-toggle').waitFor({state:'visible'});
+          await page.waitForFunction(()=>document.querySelectorAll('.ml-dropdown-tile').length===16);
+          const geometry=await page.evaluate(()=>{const b=document.querySelector('#brand').getBoundingClientRect(),w=document.querySelector('#mg-live-bar').getBoundingClientRect(),m=document.querySelector('.top .tools').getBoundingClientRect(),h=document.querySelector('.top').getBoundingClientRect();return {logoRight:b.right,weatherLeft:w.left,weatherRight:w.right,menuLeft:m.left,weatherTop:w.top,weatherBottom:w.bottom,headerTop:h.top,headerBottom:h.bottom,overflow:document.querySelector('#mg-live-bar').scrollWidth>document.querySelector('#mg-live-bar').clientWidth+2}});
+          assert(geometry.logoRight<=geometry.weatherLeft+1&&geometry.weatherRight<=geometry.menuLeft+1&&geometry.weatherTop>=geometry.headerTop-1&&geometry.weatherBottom<=geometry.headerBottom+1,JSON.stringify(geometry));assert(!geometry.overflow);
+          assert.equal(await page.locator('.ml-header-cell').count(),3);assert.equal(await page.locator('.ml-live-dot').count(),1);assert.equal(await page.locator('.mg7-bottom,.mg74-interest-track').count(),0);
+          await page.locator('.ml-header-toggle').click();await page.locator('#ml-weather-dropdown').waitFor({state:'visible'});assert.equal(await page.locator('.ml-dropdown-tile').count(),16);
+          const rect=await page.locator('#ml-weather-dropdown').boundingBox();assert(rect.x>=-1&&rect.x+rect.width<=viewport.width+1&&rect.y>=geometry.headerBottom-1);
+          await page.keyboard.press('Escape');assert(await page.locator('#ml-weather-dropdown').isHidden());
+          await page.locator('.ml-header-toggle').click();await page.locator('.ml-dropdown-tile[data-forecast-id="mangochi"]').click();await page.waitForFunction(()=>document.getElementById('mg-live-panel').open);await page.locator('#mg-live-panel .ml-head button').click();
+          await page.locator('#menuBtn').click();await page.waitForFunction(()=>document.getElementById('overlay').classList.contains('open'));await page.evaluate(()=>closeMenu());
+          await page.evaluate(()=>window.scrollTo({top:500,behavior:'instant'}));await page.waitForFunction(()=>document.body.dataset.headerState==='transparent');await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));await page.waitForFunction(()=>document.body.dataset.headerState==='white');
+          const routes=await page.evaluate(()=>[...seed.filter(x=>x.cat!=='Stays').map(x=>'place/'+x.id),'place/conforzi-lake-house','place/conforzi-beach-house','area/cape-maclear-mangochi',...Object.keys(mg101Geo).map(x=>'top10/beaches/'+slug(x))]);
+          let available=0,unavailable=0;for(const r of routes){await page.evaluate(r=>location.hash='#/'+r,r);await page.waitForFunction(r=>location.hash==='#/'+r&&document.querySelector('[data-ml-zone] [data-ml-zone-time]')?.textContent.endsWith('CAT'),r);assert.equal(await page.locator('[data-ml-zone]').count(),1,r);assert.equal(await page.locator('.ml-zone-title-row>h1').count(),1,r);const w=await page.locator('[data-ml-zone]').evaluate(n=>({status:n.dataset.weatherStatus,text:n.innerText,date:n.querySelector('[data-ml-zone-date]')?.textContent,ref:n.dataset.weatherReference}));assert(w.date&&/\d{4}/.test(w.date)&&w.text.includes('CAT'),r);assert(['forecast','daily','unavailable'].includes(w.status),r);if(w.status==='unavailable')unavailable++;else available++;}
+          await page.evaluate(()=>location.hash='#/place/mangochi-boadzulu-island');await page.waitForFunction(()=>document.querySelector('[data-ml-zone]')?.dataset.forecastId==='mangochi');assert.equal(await page.locator('[data-ml-zone]').getAttribute('data-weather-reference'),'mangochi');
+          await page.locator('[data-ml-zone] button').click();await page.waitForFunction(()=>document.getElementById('mg-live-panel').open);await page.locator('#mg-live-panel .ml-head button').click();
+          await page.evaluate(()=>location.hash='#/home');await page.waitForFunction(()=>!!document.querySelector('.mg7-home-map')&&!!document.querySelector('.mg7-live-camera-section'));
+          assert.equal(await page.locator('#mg-live-bar').count(),1);assert.equal(await page.locator('[data-ml-zone]').count(),0);assert.deepEqual(errors,[]);
+          results.push({viewport,header_between_logo_and_menu:true,three_preview_locations:true,dropdown_forecasts:16,keyboard_dismiss:true,full_forecast_access:true,hamburger_access:true,scroll_hide_reveal:true,zone_routes:routes.length,forecast_available:available,forecast_unavailable:unavailable,clock_date:true,map_preserved:true,cameras_preserved:true,js_errors:0,geometry});console.log('PASS',viewport.width,JSON.stringify(results.at(-1)));await page.close();}
+          }finally{await browser.close();server.close();}
+          console.log('HEADER_REGRESSION_PASS',JSON.stringify(results));
+          })().catch(e=>{console.error(e);server.close();process.exitCode=1;});
+          JS
+      - name: Save QA-approved staging only
+        run: |
+          git config user.name "Malawi Guide staging"
+          git config user.email "actions@users.noreply.github.com"
+          git add index.html design-v7.html assets/images/commons-originals operations/2026-12-05-photo-location-integrity.json operations/2026-12-06-photo-permission-queue.json
+          git commit -m "media: consolidate five verified exact originals onto latest V7 without overwriting UI"
+          git push origin HEAD:refs/heads/media/v7-photo-consolidation-20261206
