@@ -1,0 +1,45 @@
+name: Malawi V7 public hero verification
+on:
+  push:
+    branches:
+      - ui/v7-hero-resilience-20261206
+    paths:
+      - .github/workflows/public-hero-resilience.yml
+permissions:
+  contents: read
+jobs:
+  public:
+    if: github.repository == 'mconforzi/malawiguide' && github.ref == 'refs/heads/ui/v7-hero-resilience-20261206'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Confirm released revision
+        run: |
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = "0749cc1f1416bb04f8db834620816bea52fc56e0"
+          git checkout --detach "0749cc1f1416bb04f8db834620816bea52fc56e0"
+      - name: Check published bytes and real Vimeo playback
+        run: |
+          npm install --prefix "$RUNNER_TEMP/malawi-hero-qa" --no-audit --no-fund playwright@1.51.1
+          node - <<'JS'
+          const fs=require('fs'),assert=require('assert/strict'),crypto=require('crypto');
+          const {chromium}=require(process.env.RUNNER_TEMP+'/malawi-hero-qa/node_modules/playwright');
+          const origin='https://mconforzi.github.io/malawiguide/',hash=b=>crypto.createHash('sha256').update(b).digest('hex');
+          (async()=>{for(const p of ['index.html','design-v7.html','live/live.js','live/snapshot.json','editorial.json']){const r=await fetch(origin+p+'?qa=0749cc1',{cache:'no-store',signal:AbortSignal.timeout(20000)});assert.equal(r.status,200,p);assert.equal(hash(Buffer.from(await r.arrayBuffer())),hash(fs.readFileSync(p)),p);console.log('PUBLIC_HASH_MATCH',p)}
+          const browser=await chromium.launch({channel:'chrome',headless:true});try{
+          for(const viewport of [{width:1440,height:900},{width:390,height:844}]){
+          const p=await browser.newPage({viewport,reducedMotion:'no-preference'});p.setDefaultTimeout(12000);
+          const errs=[];p.on('pageerror',e=>errs.push(e.message));const failures=[];p.on('requestfailed',r=>{if(/vimeo/.test(r.url())&&failures.length<10)failures.push({url:new URL(r.url()).hostname,error:r.failure()?.errorText})});
+          await p.goto(origin+'design-v7.html?qa=0749cc1#/home',{waitUntil:'domcontentloaded',timeout:30000});
+          const frame=p.locator('.mg7-hero-film iframe');await frame.waitFor({state:'attached'});assert((await frame.getAttribute('src')).endsWith('#t=40s'));assert.equal(await p.locator('.mg7-hero-credit a').getAttribute('href'),'https://vimeo.com/218284065#t=40s');
+          await p.waitForFunction(()=>['playing','fallback'].includes(document.querySelector('.mg7-hero-film iframe').dataset.mgHeroState),{},{timeout:20000});
+          const observed=await p.evaluate(async()=>{const f=document.querySelector('.mg7-hero-film iframe'),state=f.dataset.mgHeroState,s=mg73HeroSessions.get(f);let result={state,opacity:Number(getComputedStyle(f).opacity),providerPlayback:'NOT_VERIFIED',seeked:s?.seeked===true};if(state==='playing'&&s?.player){const bounded=x=>Promise.race([x,new Promise((_,j)=>setTimeout(()=>j(Error('provider timeout')),4000))]);try{const first=await bounded(s.player.getCurrentTime());await new Promise(r=>setTimeout(r,1500));const second=await bounded(s.player.getCurrentTime());const paused=await bounded(s.player.getPaused());result={...result,first,second,paused,providerPlayback:first>=39&&second>first+.4&&!paused?'PASS':'NOT_VERIFIED'}}catch(e){result.error=String(e)}}return result;});
+          if(observed.state==='fallback')assert.equal(observed.opacity,0);else assert.equal(observed.state,'playing');
+          assert.equal(await p.locator('.ml-header-toggle').count(),1);assert.equal(await p.locator('.mg7-home-map').count(),1);assert.deepEqual(errs,[]);console.log('PUBLIC_HERO_OBSERVATION',JSON.stringify({viewport,...observed,failures}));await p.close();
+          }
+          }finally{await browser.close()}})().catch(e=>{console.error(e);process.exitCode=1});
+          JS
