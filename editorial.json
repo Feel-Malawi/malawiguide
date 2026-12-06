@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T20:06:59.171Z",
+  "updatedAt": "2026-12-06T23:39:51.841Z",
   "news": [
     {
       "id": "dccms-travel-advisory-2026-12-06",
@@ -276,7 +276,7 @@
     },
     {
       "id": "music-a-country-in-rhythm",
-      "author": "Feel Malawi Editors",
+      "author": "Thandiwe Kaira",
       "category": "Music & culture",
       "title": "A country in rhythm: a short history of Malawian music",
       "publishedAt": "2026-12-06",
@@ -324,7 +324,7 @@
     },
     {
       "id": "music-instruments",
-      "author": "Feel Malawi Editors",
+      "author": "Thandiwe Kaira",
       "category": "Music & culture",
       "title": "The instruments that give Malawi its voice",
       "publishedAt": "2026-12-06",
@@ -372,7 +372,7 @@
     },
     {
       "id": "music-dance-and-community",
-      "author": "Feel Malawi Editors",
+      "author": "Thandiwe Kaira",
       "category": "Music & culture",
       "title": "When music becomes movement: dance and community",
       "publishedAt": "2026-12-06",
@@ -420,7 +420,7 @@
     },
     {
       "id": "music-peter-mawanga",
-      "author": "Feel Malawi Editors",
+      "author": "Thandiwe Kaira",
       "category": "Music & culture",
       "title": "Peter Mawanga: a Malawian sound in motion",
       "publishedAt": "2026-12-06",
@@ -464,7 +464,7 @@
     },
     {
       "id": "music-new-voices",
-      "author": "Feel Malawi Editors",
+      "author": "Thandiwe Kaira",
       "category": "Music & culture",
       "title": "Beyond the familiar: Malawi's new musical voices",
       "publishedAt": "2026-12-06",
@@ -489,12 +489,12 @@
       ],
       "sources": [
         {
-          "name": "Keturah official artist channel",
-          "url": "https://www.youtube.com/watch?v=Nod3RCZ75LI"
+          "name": "Keturah official artist channel: Ku Nyumba",
+          "url": "https://www.youtube.com/watch?v=GyPjxMpYxn8"
         },
         {
           "name": "Music In Africa: NyaGo",
-          "url": "https://musicinafrica.net/directory/nyago/"
+          "url": "https://musicinafrica.net/node/116304"
         },
         {
           "name": "Music In Africa: Eli Njuchi",
@@ -520,7 +520,7 @@
     },
     {
       "id": "music-festival-travel",
-      "author": "Feel Malawi Editors",
+      "author": "Thandiwe Kaira",
       "category": "Music & culture",
       "title": "Follow the music: a guide to Malawi's festivals",
       "publishedAt": "2026-12-06",
@@ -528,7 +528,7 @@
       "sections": [
         {
           "heading": "The lakeshore",
-          "body": "Lake of Stars began in 2004 and has become a recognised platform for music and arts. Sand Music Festival also brings live music to the lakeshore. Both showcase performers from Malawi and elsewhere. Treat their official websites as the source for each edition's dates, site, line-up and ticket arrangements rather than assuming that a previous programme will recur."
+          "body": "Lake of Stars began in 2004 and has become a recognised platform for music and arts. Sand Music Festival also brings live music to the lakeshore. Both showcase performers from Malawi and elsewhere. The 2026 Lake of Stars edition was postponed to 2027; the organiser's homepage still lists the earlier dates, so no replacement date is treated as confirmed. Treat their official websites as the source for each edition's dates, site, line-up and ticket arrangements rather than assuming that a previous programme will recur."
         },
         {
           "heading": "The cities and the next generation",
@@ -571,6 +571,14 @@
         {
           "name": "Dzaleka: 2026 cancellation",
           "url": "https://services.dzaleka.com/news/tumaini-festival-cancelled-for-2026"
+        },
+        {
+          "name": "Music In Africa: Lake of Stars postponement to 2027",
+          "url": "https://musicinafrica.net/magazine/lake-of-stars-malawi-arts-festival-postpones-2026-edition-to-2027/"
+        },
+        {
+          "name": "Malawi Tourism: Lake of Stars event status",
+          "url": "https://www.malawitourism.com/experiences/events/lake-of-stars-festival/"
         }
       ]
     }
