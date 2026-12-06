@@ -1,16 +1,20 @@
 // Checkpoint 03: reuse the existing isolated, read-only browser QA workflow.
 const assert=require("node:assert/strict"),path=require("node:path"),crypto=require("node:crypto");
 const {chromium}=require(path.join(process.env.RUNNER_TEMP,"malawi-qa/node_modules/playwright"));
-const origin="https://mconforzi.github.io/malawiguide/",revision="399d6b25bfa291b3937da3e59215949e0cc37f9d";
+const origin="https://mconforzi.github.io/malawiguide/",revision="81bab1d7cac0019d4baf1888ae82660390df0737";
 const raw="https://raw.githubusercontent.com/mconforzi/malawiguide/"+revision+"/";
 const hash=buffer=>crypto.createHash("sha256").update(buffer).digest("hex");
 async function bytes(url){const res=await fetch(url,{signal:AbortSignal.timeout(20000),cache:"no-store"});assert.equal(res.status,200,url);return Buffer.from(await res.arrayBuffer())}
-const pages=["index.html","design-v7.html","wildlife.html","taste.html","flora.html","history.html","deep-time/index.html","culture/the-unseen/index.html","extraordinary-stories/index.html","live/live.js","live/live.css","live/snapshot.json"];
+const pages=["index.html","design-v7.html","wildlife.html","taste.html","flora.html","history.html","deep-time/index.html","culture/the-unseen/index.html","extraordinary-stories/index.html","live/live.js","live/live.css","live/snapshot.json","editorial.json","social-queue.json","design-v5.html","design-v6.html"];
 const guides=[["wildlife.html","Wild by"],["taste.html","A taste of"],["flora.html","Rooted"],["history.html","Every land"],["deep-time/index.html","Before time"],["culture/the-unseen/index.html","The unseen Malawi"],["extraordinary-stories/index.html","Stranger"]];
 const spaRoutes=["home","discover","stay","top10","attractions","experiences","itineraries","journal","news","thandi","thandi/features","music","essentials","food-culture","conservation","sitemap"];
 (async()=>{
  const failures=[],matches=[];
  for(const p of pages){try{const [served,source]=await Promise.all([bytes(origin+p+"?qa="+revision),bytes(raw+p)]);const ok=hash(served)===hash(source);matches.push({path:p,match:ok});console.log("PUBLIC_HTTP_MATCH "+p+" "+ok);if(!ok)failures.push("revision drift: "+p)}catch(e){failures.push("HTTP "+p+": "+String(e))}}
+
+ for(const p of ["editorial/history-sprint1.html","editorial/history-sprint1.json","editorial/culture-sprint1.html","editorial/culture-sprint1.json"]){try{const r=await fetch(origin+p+"?qa="+revision,{signal:AbortSignal.timeout(15000),cache:"no-store"});console.log("PRIVATE_DRAFT_HTTP "+p+" "+r.status);if(r.status!==404)failures.push("draft still reachable "+p+" "+r.status)}catch(e){failures.push("privacy probe "+p+" "+String(e))}}
+ try{const queue=JSON.parse((await bytes(origin+"social-queue.json?qa="+revision)).toString());assert.equal(queue.items.length,0);assert.equal(queue.privateDraftCustody,true);const feed=JSON.parse((await bytes(origin+"editorial.json?qa="+revision)).toString());assert.equal(feed.articles.length,9);assert.ok(feed.articles.every(a=>["Thandiwe Kaira","Feel Malawi Editors"].includes(a.author)));const wildlife=(await bytes(origin+"wildlife.html?qa="+revision)).toString();for(const key of ['"visual_brief":','"publication_date":null','"carousel":','"reel":'])assert.ok(!wildlife.includes(key),"Wildlife draft field exposed "+key);console.log("PRIVATE_QUEUE_AND_PUBLIC_BRAND_PASS "+JSON.stringify({publicQueueItems:0,feedArticles:feed.articles.length,authors:[...new Set(feed.articles.map(a=>a.author))],wildlifeDraftFields:false}))}catch(e){failures.push("privacy/brand "+String(e))}
+
  const browser=await chromium.launch({channel:"chrome",headless:true});
  const results=[];
  try {
@@ -26,10 +30,24 @@ const spaRoutes=["home","discover","stay","top10","attractions","experiences","i
    await one("hamburger",async()=>{await page.locator("#menuBtn").click();await page.locator("#closeMenu").waitFor({state:"visible"});const links=await page.evaluate(()=>[...document.querySelectorAll('a[href="wildlife.html"],a[href="taste.html"],a[href="extraordinary-stories/"],a[href="flora.html"]')].map(a=>a.getAttribute("href")));for(const p of ["wildlife.html","taste.html","extraordinary-stories/","flora.html"])assert.ok(links.includes(p),p+" menu link missing");await page.locator("#closeMenu").click();return {links:[...new Set(links)]}});
    for(const route of spaRoutes)await one("route:"+route,async()=>{scope=route;await page.evaluate(r=>{location.hash="#/"+r},route);await page.waitForFunction(r=>document.body.dataset.mg7Route===r.split("/")[0],route,{timeout:6000});const d=await measure();assert.ok(d.textLength>80);assert.ok(!(await page.locator("#app").innerText()).includes("This page is not available."));assert.ok(d.scrollWidth<=d.width+3,"horizontal overflow "+d.scrollWidth);if(route==="sitemap"){const urls=await page.evaluate(()=>[...document.querySelectorAll("#app a")].map(x=>x.getAttribute("href")));for(const p of ["wildlife.html","taste.html","extraordinary-stories/","flora.html","deep-time/","culture/the-unseen/"])assert.ok(urls.includes(p),p+" site directory missing");}if(route==="thandi")assert.ok((await page.locator("#app").innerText()).includes("Thandiwe Kaira"));return d});
    for(const [p,needle] of guides)await one("guide:"+p,async()=>{await navigate(p);await page.waitForSelector("h1",{state:"attached"});const d=await measure();assert.ok(d.heading.toLowerCase().replace(/\s+/g," ").includes(needle.toLowerCase().replace(/\s+/g," "))||d.heading.toLowerCase().replace(/\s+/g,"").includes(needle.toLowerCase().replace(/\s+/g,"")),d.heading);assert.ok(d.textLength>500);assert.ok(d.scrollWidth<=d.width+3,"horizontal overflow "+d.scrollWidth);const data=await page.evaluate(()=>({internalAnchors:[...document.querySelectorAll('a[href^="#"]')].map(a=>a.getAttribute("href")).filter(x=>x.length>1&&!x.startsWith("#/")),imageElements:document.querySelectorAll("img").length,back:!![...document.querySelectorAll("a[href]")].find(a=>/index\.html|^\.\.\/(?:\.\.\/)?#|^\.\.\/$|design-v7\.html/.test(a.getAttribute("href")))}));return {...d,images:data.imageElements,anchorCount:data.internalAnchors.length,backLink:data.back}});
+
+   await one("all-reachable-SPA",async()=>{
+    await navigate(entry);
+    const getRoutes=()=>page.evaluate(()=>[...new Set([...document.querySelectorAll('a[href^="#/"]')].map(a=>{try{return decodeURIComponent(a.hash.slice(2))}catch{return ""}}).filter(Boolean))]);
+    const queue=[...new Set([...spaRoutes,...await getRoutes()])],seen=new Set(),problems=[],overflow=[],external=new Set();
+    for(let i=0;i<queue.length&&i<400;i++){const route=queue[i];if(seen.has(route))continue;seen.add(route);scope=route;
+     try{await page.evaluate(async r=>{const target="#/"+r;if(decodeURIComponent(location.hash)===target)return;await new Promise(resolve=>{window.addEventListener("hashchange",()=>setTimeout(resolve,0),{once:true});location.hash=target})},route);await page.waitForFunction(r=>document.body.dataset.mg7Route===r.split("/")[0],route,{timeout:3500});
+      const v=await page.evaluate(()=>({len:document.querySelector("#app")?.innerText.trim().length||0,missing:document.querySelector("#app")?.innerText.includes("This page is not available."),width:document.documentElement.scrollWidth,viewport:innerWidth,external:[...document.querySelectorAll('#app a[href^="https://"]')].map(a=>a.href)}));if(v.len<20||v.missing)throw Error("empty or not found");if(v.width>v.viewport+3)overflow.push({route,width:v.width,viewport:v.viewport});for(const u of v.external)external.add(u);for(const r of await getRoutes())if(!queue.includes(r))queue.push(r);
+     }catch(e){problems.push({route,error:String(e)})}
+    }
+    const result={checked:seen.size,queued:queue.length,routeFailures:problems,overflow,externalLinksInventoried:external.size};console.log("FULL_ROUTE_AUDIT "+name+" "+JSON.stringify(result));assert.ok(queue.length<=400,"crawl bounded");assert.equal(problems.length,0,JSON.stringify(problems));assert.equal(overflow.length,0,JSON.stringify(overflow));return result;
+   });
+   for(const old of ["design-v5.html","design-v6.html"])await one("redirect:"+old,async()=>{scope=old;await page.goto(origin+old+"?qa="+revision+"#/journal",{waitUntil:"domcontentloaded",timeout:25000});await page.waitForFunction(()=>location.pathname.endsWith("/index.html")&&location.hash==="#/journal",{},{timeout:8000});await page.waitForSelector("#app",{state:"attached"});return {redirected:true,hash:await page.evaluate(()=>location.hash)}});
+
    console.log("CHECKPOINT_PAGE_ERRORS "+name+" "+JSON.stringify(errors));if(errors.length)failures.push(...errors.map(e=>name+" "+e.scope+" "+e.error));
    await page.close();
   }
  }finally{await browser.close()}
- console.log("CHECKPOINT03_SUMMARY "+JSON.stringify({revision,httpMatches:matches.filter(x=>x.match).length,httpTotal:pages.length,desktop:results.filter(x=>x.viewport==="desktop"&&x.pass).length,mobile:results.filter(x=>x.viewport==="mobile"&&x.pass).length,checks:results.length,failures,mediaDelivery:"NOT_TESTED",externalPlayback:"NOT_TESTED"}));
+ console.log("CHECKPOINT09_SUMMARY "+JSON.stringify({revision,httpMatches:matches.filter(x=>x.match).length,httpTotal:pages.length,desktop:results.filter(x=>x.viewport==="desktop"&&x.pass).length,mobile:results.filter(x=>x.viewport==="mobile"&&x.pass).length,checks:results.length,failures,mediaDelivery:"NOT_TESTED",externalPlayback:"NOT_TESTED"}));
  assert.equal(failures.length,0,JSON.stringify(failures));
 })().catch(e=>{console.error(e);process.exitCode=1;});
