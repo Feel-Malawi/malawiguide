@@ -1,6 +1,6 @@
 {
   "project_id": "africa-guide",
-  "source_base": "af13a0514a2093bc5a7820fe15968c52e384aef5",
+  "source_base": "33c4a6264d6e1c3f37275fb5bc03e5350b3321ff",
   "decision_event": "africa-guide-v7-photo-location-integrity-owner-decision-20261205",
   "state": "STAGED_BROWSER_QA_PASS",
   "acquired": {
@@ -133,6 +133,19 @@
       "sha256": "7735e340194502fa6a4d2483d44c5755aae9cb18f9d997c758783d93ec00ea47",
       "bytes": 58036,
       "sourceDescription": "Club Makokola in Mangochi, Malawi along Lake Malawi."
+    },
+    "chintheche": {
+      "url": "assets/images/commons-originals/ec3c22bc0747d9f699f8385a6f2a46ce987e561b1a620252171b5a049433ba7f.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:ISS023-E-35154_-_View_of_Earth.jpg",
+      "title": "Chintheche and Lake Malawi from orbit (ISS Expedition 23, 2010)",
+      "author": "Earth Science and Remote Sensing Unit ,   Lyndon B. Johnson Space Center",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "width": 4256,
+      "height": 2913,
+      "sha256": "ec3c22bc0747d9f699f8385a6f2a46ce987e561b1a620252171b5a049433ba7f",
+      "bytes": 1324799,
+      "sourceDescription": "View of  Malawi  taken during ISS Expedition 23.  Lake Malawi , Mangwina, Ruvuo forest, Chintheche"
     }
   },
   "unresolved_candidates": [],
@@ -178,7 +191,7 @@
         "status": "source-matched",
         "src": "assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
         "alt": "Mangochi lakeshore · Conforzi Beach House — Lakefront",
-        "source": "http://127.0.0.1:40157/assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
+        "source": "http://127.0.0.1:34893/assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
         "context": false
       },
       "card": {
@@ -186,7 +199,7 @@
         "status": "source-matched",
         "src": "assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
         "alt": "Mangochi lakeshore · Conforzi Beach House — Lakefront",
-        "source": "http://127.0.0.1:40157/assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
+        "source": "http://127.0.0.1:34893/assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
         "context": false
       },
       "top": {
@@ -194,7 +207,7 @@
         "status": "source-matched",
         "src": "assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
         "alt": "Mangochi lakeshore · Conforzi Beach House — Lakefront",
-        "source": "http://127.0.0.1:40157/assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
+        "source": "http://127.0.0.1:34893/assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
         "context": false
       }
     },
@@ -291,26 +304,26 @@
       "cat": "Lake",
       "hero": {
         "id": "chintheche",
-        "status": "missing",
-        "src": null,
-        "alt": null,
-        "source": "https://visitmalawi.mw/northern-region/",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/ec3c22bc0747d9f699f8385a6f2a46ce987e561b1a620252171b5a049433ba7f.jpg",
+        "alt": "Chintheche and Lake Malawi from orbit (ISS Expedition 23, 2010)",
+        "source": "https://commons.wikimedia.org/wiki/File:ISS023-E-35154_-_View_of_Earth.jpg",
         "context": false
       },
       "card": {
         "id": "chintheche",
-        "status": "missing",
-        "src": null,
-        "alt": null,
-        "source": "https://visitmalawi.mw/northern-region/",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/ec3c22bc0747d9f699f8385a6f2a46ce987e561b1a620252171b5a049433ba7f.jpg",
+        "alt": "Chintheche and Lake Malawi from orbit (ISS Expedition 23, 2010)",
+        "source": "https://commons.wikimedia.org/wiki/File:ISS023-E-35154_-_View_of_Earth.jpg",
         "context": false
       },
       "top": {
         "id": "chintheche",
-        "status": "missing",
-        "src": null,
-        "alt": null,
-        "source": "https://visitmalawi.mw/northern-region/",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/ec3c22bc0747d9f699f8385a6f2a46ce987e561b1a620252171b5a049433ba7f.jpg",
+        "alt": "Chintheche and Lake Malawi from orbit (ISS Expedition 23, 2010)",
+        "source": "https://commons.wikimedia.org/wiki/File:ISS023-E-35154_-_View_of_Earth.jpg",
         "context": false
       }
     },
@@ -468,7 +481,7 @@
         "status": "source-matched",
         "src": "assets/images/destinations/mount-mulanje-hero-8699.jpeg",
         "alt": "Mount Mulanje — tea fields and mountain at sunset",
-        "source": "http://127.0.0.1:40157/assets/images/destinations/mount-mulanje-hero-8699.jpeg",
+        "source": "http://127.0.0.1:34893/assets/images/destinations/mount-mulanje-hero-8699.jpeg",
         "context": false
       },
       "card": {
@@ -476,7 +489,7 @@
         "status": "source-matched",
         "src": "assets/images/destinations/mount-mulanje-hero-8699.jpeg",
         "alt": "Mount Mulanje — tea fields and mountain at sunset",
-        "source": "http://127.0.0.1:40157/assets/images/destinations/mount-mulanje-hero-8699.jpeg",
+        "source": "http://127.0.0.1:34893/assets/images/destinations/mount-mulanje-hero-8699.jpeg",
         "context": false
       },
       "top": {
@@ -484,7 +497,7 @@
         "status": "source-matched",
         "src": "assets/images/destinations/mount-mulanje-hero-8699.jpeg",
         "alt": "Mount Mulanje — tea fields and mountain at sunset",
-        "source": "http://127.0.0.1:40157/assets/images/destinations/mount-mulanje-hero-8699.jpeg",
+        "source": "http://127.0.0.1:34893/assets/images/destinations/mount-mulanje-hero-8699.jpeg",
         "context": false
       }
     },
@@ -526,7 +539,7 @@
         "status": "source-matched",
         "src": "assets/images/destinations/thyolo-tea-hero-8716.jpeg",
         "alt": "Tea estates and flowering gardens",
-        "source": "http://127.0.0.1:40157/assets/images/destinations/thyolo-tea-hero-8716.jpeg",
+        "source": "http://127.0.0.1:34893/assets/images/destinations/thyolo-tea-hero-8716.jpeg",
         "context": false
       },
       "card": {
@@ -534,7 +547,7 @@
         "status": "source-matched",
         "src": "assets/images/destinations/thyolo-tea-hero-8716.jpeg",
         "alt": "Tea estates and flowering gardens",
-        "source": "http://127.0.0.1:40157/assets/images/destinations/thyolo-tea-hero-8716.jpeg",
+        "source": "http://127.0.0.1:34893/assets/images/destinations/thyolo-tea-hero-8716.jpeg",
         "context": false
       },
       "top": {
@@ -542,7 +555,7 @@
         "status": "source-matched",
         "src": "assets/images/destinations/thyolo-tea-hero-8716.jpeg",
         "alt": "Tea estates and flowering gardens",
-        "source": "http://127.0.0.1:40157/assets/images/destinations/thyolo-tea-hero-8716.jpeg",
+        "source": "http://127.0.0.1:34893/assets/images/destinations/thyolo-tea-hero-8716.jpeg",
         "context": false
       }
     },
@@ -700,7 +713,7 @@
         "status": "source-matched",
         "src": "assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
         "alt": "Conforzi Lake House — Pool veranda",
-        "source": "http://127.0.0.1:40157/assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
+        "source": "http://127.0.0.1:34893/assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
         "context": false
       },
       "card": {
@@ -708,7 +721,7 @@
         "status": "source-matched",
         "src": "assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
         "alt": "Conforzi Lake House — Pool veranda",
-        "source": "http://127.0.0.1:40157/assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
+        "source": "http://127.0.0.1:34893/assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
         "context": false
       },
       "top": {
@@ -716,7 +729,7 @@
         "status": "source-matched",
         "src": "assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
         "alt": "Conforzi Lake House — Pool veranda",
-        "source": "http://127.0.0.1:40157/assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
+        "source": "http://127.0.0.1:34893/assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
         "context": false
       }
     },
@@ -729,7 +742,7 @@
         "status": "source-matched",
         "src": "assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
         "alt": "Conforzi Beach House — Pool facade wide",
-        "source": "http://127.0.0.1:40157/assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
+        "source": "http://127.0.0.1:34893/assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
         "context": false
       },
       "card": {
@@ -737,7 +750,7 @@
         "status": "source-matched",
         "src": "assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
         "alt": "Conforzi Beach House — Pool facade wide",
-        "source": "http://127.0.0.1:40157/assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
+        "source": "http://127.0.0.1:34893/assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
         "context": false
       },
       "top": {
@@ -745,7 +758,7 @@
         "status": "source-matched",
         "src": "assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
         "alt": "Conforzi Beach House — Pool facade wide",
-        "source": "http://127.0.0.1:40157/assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
+        "source": "http://127.0.0.1:34893/assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
         "context": false
       }
     },
@@ -3331,14 +3344,10 @@
       }
     }
   ],
-  "source_matched": 41,
-  "exact_photo_pending": 69,
+  "source_matched": 42,
+  "exact_photo_pending": 68,
   "incremental_acquired": [
-    "chongoni-rock-art-area",
-    "chizumulu-island",
-    "ntchisi-forest-reserve",
-    "chitimba",
-    "the-makokola-retreat"
+    "chintheche"
   ],
   "discovery_candidates": {
     "chintheche": [
@@ -3460,5 +3469,39 @@
     "chelinda-lodge": [],
     "nkwichi-lodge": []
   },
-  "photo_stage": "3aa2108b081129ec684a5d7ff7d3fc0671ab8ebd"
+  "photo_stage": "3aa2108b081129ec684a5d7ff7d3fc0671ab8ebd",
+  "additional_metadata_review": {
+    "File:Ryalls Hotel c. 1925.jpg": {
+      "description": "Ryalls Hotel c. 1925",
+      "author": "Society of Malawi, Historical and Scientific",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ryalls_Hotel_c._1925.jpg",
+      "width": 2303,
+      "height": 839
+    },
+    "File:Livingsonia hotel.JPG": {
+      "description": "This is an image of Cultural Fashion or Adornment from",
+      "author": "Marvin Khama Gama",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Livingsonia_hotel.JPG",
+      "width": 4288,
+      "height": 3216
+    },
+    "File:Livingstonia hotel.JPG": {
+      "description": "This is an image of Cultural Fashion or Adornment from",
+      "author": "Marvin Khama Gama",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Livingstonia_hotel.JPG",
+      "width": 4288,
+      "height": 3216
+    },
+    "File:Kande Beach (6645710637).jpg": {
+      "description": "Kande Beach \n \nMalawi",
+      "author": "Martijn.Munneke  from Netherlands",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kande_Beach_(6645710637).jpg",
+      "width": 1280,
+      "height": 960
+    }
+  }
 }
