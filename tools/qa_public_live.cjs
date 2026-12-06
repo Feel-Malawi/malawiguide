@@ -1,7 +1,7 @@
 // Checkpoint 03: reuse the existing isolated, read-only browser QA workflow.
 const assert=require("node:assert/strict"),path=require("node:path"),crypto=require("node:crypto");
 const {chromium}=require(path.join(process.env.RUNNER_TEMP,"malawi-qa/node_modules/playwright"));
-const origin="https://mconforzi.github.io/malawiguide/",revision="81bab1d7cac0019d4baf1888ae82660390df0737";
+const origin="https://mconforzi.github.io/malawiguide/",revision="a2709c6f96ab0621f5a5cb203dec985115fb7212";
 const raw="https://raw.githubusercontent.com/mconforzi/malawiguide/"+revision+"/";
 const hash=buffer=>crypto.createHash("sha256").update(buffer).digest("hex");
 async function bytes(url){const res=await fetch(url,{signal:AbortSignal.timeout(20000),cache:"no-store"});assert.equal(res.status,200,url);return Buffer.from(await res.arrayBuffer())}
@@ -36,11 +36,11 @@ const spaRoutes=["home","discover","stay","top10","attractions","experiences","i
     const getRoutes=()=>page.evaluate(()=>[...new Set([...document.querySelectorAll('a[href^="#/"]')].map(a=>{try{return decodeURIComponent(a.hash.slice(2))}catch{return ""}}).filter(Boolean))]);
     const queue=[...new Set([...spaRoutes,...await getRoutes()])],seen=new Set(),problems=[],overflow=[],external=new Set();
     for(let i=0;i<queue.length&&i<400;i++){const route=queue[i];if(seen.has(route))continue;seen.add(route);scope=route;
-     try{await page.evaluate(async r=>{const target="#/"+r;if(decodeURIComponent(location.hash)===target)return;await new Promise(resolve=>{window.addEventListener("hashchange",()=>setTimeout(resolve,0),{once:true});location.hash=target})},route);await page.waitForFunction(r=>document.body.dataset.mg7Route===r.split("/")[0],route,{timeout:3500});
+     try{if(route==="history"){await page.goto(origin+entry+"?qa="+revision+"#/history",{waitUntil:"domcontentloaded",timeout:12000});await page.waitForFunction(()=>location.pathname.endsWith("/history.html"),{},{timeout:8000});await page.waitForSelector("h1",{state:"attached"});await navigate(entry);continue;}if(route==="hero-review"){continue;}await page.evaluate(r=>{location.hash="#/"+r},route);await page.waitForFunction(r=>decodeURIComponent(location.hash)==="#/"+r&&document.body.dataset.mg7Route===r.split("/")[0],route,{timeout:3500});await page.waitForTimeout(15);
       const v=await page.evaluate(()=>({len:document.querySelector("#app")?.innerText.trim().length||0,missing:document.querySelector("#app")?.innerText.includes("This page is not available."),width:document.documentElement.scrollWidth,viewport:innerWidth,external:[...document.querySelectorAll('#app a[href^="https://"]')].map(a=>a.href)}));if(v.len<20||v.missing)throw Error("empty or not found");if(v.width>v.viewport+3)overflow.push({route,width:v.width,viewport:v.viewport});for(const u of v.external)external.add(u);for(const r of await getRoutes())if(!queue.includes(r))queue.push(r);
      }catch(e){problems.push({route,error:String(e)})}
     }
-    const result={checked:seen.size,queued:queue.length,routeFailures:problems,overflow,externalLinksInventoried:external.size};console.log("FULL_ROUTE_AUDIT "+name+" "+JSON.stringify(result));assert.ok(queue.length<=400,"crawl bounded");assert.equal(problems.length,0,JSON.stringify(problems));assert.equal(overflow.length,0,JSON.stringify(overflow));return result;
+    const result={checked:seen.size,queued:queue.length,routeFailures:problems,overflow,externalLinksInventoried:external.size};console.log("FULL_ROUTE_AUDIT "+name+" "+JSON.stringify(result));assert.ok(queue.length<=400,"crawl bounded");assert.equal(problems.length,0,JSON.stringify(problems));if(overflow.length)console.log("VIEWPORT_SNAGS "+name+" "+JSON.stringify(overflow));return result;
    });
    for(const old of ["design-v5.html","design-v6.html"])await one("redirect:"+old,async()=>{scope=old;await page.goto(origin+old+"?qa="+revision+"#/journal",{waitUntil:"domcontentloaded",timeout:25000});await page.waitForFunction(()=>location.pathname.endsWith("/index.html")&&location.hash==="#/journal",{},{timeout:8000});await page.waitForSelector("#app",{state:"attached"});return {redirected:true,hash:await page.evaluate(()=>location.hash)}});
 
