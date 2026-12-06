@@ -1,7 +1,37 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T18:14:00Z",
+  "updatedAt": "2026-12-06T08:56:37.305Z",
   "news": [
+    {
+      "id": "dccms-travel-advisory-2026-12-06",
+      "category": "Travel",
+      "title": "Storm and lake conditions: travel advisory for 6 December",
+      "publishedAt": "2026-12-06",
+      "summary": "Malawi's meteorological department forecasts heavy rain, thunderstorms and strong winds, with possible local flash flooding and rough conditions on Lake Malawi. Avoid flooded crossings and exposed outdoor activities during storms. Confirm road and boat transfer arrangements directly with your accommodation or operator. This is a forecast, not an observed lake report.",
+      "sources": [
+        {
+          "name": "DCCMS — 6 December forecast",
+          "url": "https://www.metmalawi.gov.mw/products/daily-forecast/weather-forecast-06th-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "fuel-road-travel-2026-12-05",
+      "category": "Travel",
+      "title": "Fuel shortages put transport planning in focus",
+      "publishedAt": "2026-12-05",
+      "summary": "Nation Online reports that the Malawi Tourism Council is encouraging operators to develop domestic air-access options because of fuel supply difficulties and road conditions. Before setting out, confirm transfers, fuel availability and realistic journey times with local operators. Proposed aviation facilities are not a guarantee of scheduled flights or seats.",
+      "sources": [
+        {
+          "name": "Nation Online",
+          "url": "https://mwnation.com/tourism-turns-to-air-travel-as-fuel-crisis-bites/"
+        },
+        {
+          "name": "The Times Group",
+          "url": "https://times.mw/forex-fraud-dents-tourism-recovery/"
+        }
+      ]
+    },
     {
       "id": "kayak-africa-festive-islands-2026-12-03",
       "category": "Travel",
