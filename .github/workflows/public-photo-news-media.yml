@@ -1,0 +1,47 @@
+name: Malawi public photo news and media check
+on:
+  push:
+    branches:
+      - media/exact-photo-next-20261206
+    paths:
+      - .github/workflows/public-photo-news-media.yml
+permissions:
+  contents: read
+jobs:
+  public:
+    if: github.repository == 'mconforzi/malawiguide' && github.ref == 'refs/heads/media/exact-photo-next-20261206'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Confirm exact released revision
+        run: |
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = "152ee08862b994ec9c08a8c1c50915d93936421a"
+          git checkout --detach "152ee08862b994ec9c08a8c1c50915d93936421a"
+      - name: Verify published assets and attempt actual provider playback
+        run: |
+          npm install --prefix "$RUNNER_TEMP/malawi-final-qa" --no-audit --no-fund playwright@1.51.1
+          node - <<'JS'
+          const fs=require('fs'),assert=require('assert/strict'),crypto=require('crypto');
+          const {chromium}=require(process.env.RUNNER_TEMP+'/malawi-final-qa/node_modules/playwright');
+          const origin='https://mconforzi.github.io/malawiguide/',hash=b=>crypto.createHash('sha256').update(b).digest('hex');
+          const receipt=JSON.parse(fs.readFileSync('operations/2026-12-05-photo-location-integrity.json')),news=JSON.parse(fs.readFileSync('editorial.json'));
+          (async()=>{for(const p of ['index.html','design-v7.html','live/live.js','live/snapshot.json','editorial.json',receipt.acquired.chintheche.url]){const r=await fetch(origin+p+'?qa=152ee08',{cache:'no-store',signal:AbortSignal.timeout(20000)});assert.equal(r.status,200,p);assert.equal(hash(Buffer.from(await r.arrayBuffer())),hash(fs.readFileSync(p)),p);console.log('PUBLIC_HASH_MATCH',p)}
+          assert.equal(receipt.source_matched,42);assert.equal(news.news.length,9);assert.equal(news.articles.length,3);
+          const browser=await chromium.launch({channel:'chrome',headless:true});try{for(const viewport of [{width:1440,height:900},{width:390,height:844}]){
+          const p=await browser.newPage({viewport});p.setDefaultTimeout(10000);const errors=[];p.on('pageerror',e=>errors.push(e.message));await p.route('**/*',r=>r.request().url().startsWith(origin)?r.continue():r.abort());await p.goto(origin+'design-v7.html?qa=152ee08#/home',{waitUntil:'domcontentloaded'});await p.waitForFunction(()=>document.querySelectorAll('.ml-dropdown-tile').length===16);await p.evaluate(()=>location.hash='#/news');await p.getByText(news.news[0].title,{exact:true}).first().waitFor({state:'visible'});await p.getByText(news.news[1].title,{exact:true}).first().waitFor({state:'visible'});await p.evaluate(()=>location.hash='#/place/chintheche');const image=p.locator('[data-entity-photo="chintheche"] img').first();await image.scrollIntoViewIfNeeded();await image.evaluate(i=>i.loading='eager');await image.evaluate(async i=>{await Promise.race([i.decode(),new Promise((_,reject)=>setTimeout(()=>reject(Error('decode timeout')),8000))]);if(!i.naturalWidth)throw Error('decode')});assert.equal(await image.getAttribute('src'),receipt.acquired.chintheche.url);assert.deepEqual(errors,[]);console.log('PUBLIC_BROWSER_PASS',viewport.width,'news',news.news.length,'exact photograph',await image.getAttribute('alt'));await p.close()}
+           // Bounded provider playback observation, separate from deterministic structural tests.
+           const p=await browser.newPage({viewport:{width:1440,height:900},reducedMotion:'no-preference'});p.setDefaultTimeout(10000);
+           let failures=[];p.on('requestfailed',r=>{if(/vimeo|youtube|googlevideo/.test(r.url())&&failures.length<20)failures.push({host:new URL(r.url()).hostname,error:r.failure()?.errorText})});
+           await p.goto(origin+'design-v7.html?media=152ee08#/home',{waitUntil:'domcontentloaded',timeout:30000});
+           const hero=await p.evaluate(async()=>{try{const frame=document.getElementById('mg-cinematic-player');if(!frame)return {status:'NOT_VERIFIED',reason:'hero frame absent'};const delay=ms=>new Promise(r=>setTimeout(r,ms));const deadline=Date.now()+14000;let player;while(Date.now()<deadline){player=mg73HeroSessions.get(frame)?.player;if(player)break;await delay(400)}if(!player)return {status:'NOT_VERIFIED',reason:'Vimeo SDK/player did not become available'};const bounded=promise=>Promise.race([promise,new Promise((_,reject)=>setTimeout(()=>reject(Error('provider timeout')),5000))]);await bounded(player.ready());const first=await bounded(player.getCurrentTime());await delay(2500);const second=await bounded(player.getCurrentTime());const paused=await bounded(player.getPaused());return {status:!paused&&second>first+.5&&first>=39?'PASS':'NOT_VERIFIED',first,second,paused,seeked:mg73HeroSessions.get(frame)?.seeked===true};}catch(e){return {status:'NOT_VERIFIED',reason:String(e).slice(0,200)}}});
+           console.log('HERO_PLAYBACK',JSON.stringify(hero));
+           const cameras=p.locator('.mg7-live-camera-section iframe');const section=p.locator('.mg7-live-camera-section');await section.scrollIntoViewIfNeeded().catch(()=>{});await p.waitForTimeout(5000);
+           const obs=[];for(let i=0;i<Math.min(await cameras.count(),3);i++){const src=await cameras.nth(i).getAttribute('src');let status={status:'NOT_VERIFIED',reason:'no playable video observed'};try{const frame=await (await cameras.nth(i).elementHandle()).contentFrame();const video=frame?.locator('video').first();if(video&&await video.count()){const first=await video.evaluate(v=>({time:v.currentTime,paused:v.paused,ready:v.readyState}));await p.waitForTimeout(1600);const second=await video.evaluate(v=>({time:v.currentTime,paused:v.paused,ready:v.readyState}));status={status:!second.paused&&second.time>first.time+.4?'PASS':'NOT_VERIFIED',first,second}}}catch(e){status={status:'NOT_VERIFIED',reason:String(e).slice(0,150)}}obs.push({src,...status})}
+           console.log('CAMERA_PLAYBACK',JSON.stringify(obs));console.log('PROVIDER_NETWORK_FAILURES',JSON.stringify(failures));await p.close()
+          }finally{await browser.close()}})().catch(e=>{console.error(e);process.exitCode=1});
+          JS
