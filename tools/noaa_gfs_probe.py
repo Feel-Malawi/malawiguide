@@ -3,7 +3,7 @@ import json, math, sys, urllib.request, datetime
 from pathlib import Path
 UTC=datetime.timezone.utc
 ENDPOINT="https://api.dynamical.org/v1/forecasts"
-VARIABLES=["temperature_2m","relative_humidity_2m","wind_u_10m","wind_v_10m","precipitation_surface"]
+VARIABLES=["temperature_2m","relative_humidity_2m","wind_u_10m","wind_v_10m","precipitation_surface","total_cloud_cover_atmosphere"]
 def fetch(rows, init=None):
     queries=[]
     for ident, name, group, lat, lon in rows:
@@ -32,7 +32,7 @@ def check(result,row,run=None):
     ts=f["validTimes"];d=f["data"]
     if any(len(d[v])!=len(ts) for v in VARIABLES):raise ValueError("Axis mismatch")
     if any(iso(b)<=iso(a) for a,b in zip(ts,ts[1:])):raise ValueError("Nonmonotonic dates")
-    units={"temperature_2m":"degree_Celsius","relative_humidity_2m":"percent","wind_u_10m":"m s-1","wind_v_10m":"m s-1","precipitation_surface":"kg m-2 s-1"}
+    units={"temperature_2m":"degree_Celsius","relative_humidity_2m":"percent","wind_u_10m":"m s-1","wind_v_10m":"m s-1","precipitation_surface":"kg m-2 s-1","total_cloud_cover_atmosphere":"percent"}
     for var,unit in units.items():
         if result["variables"][var]["unit"]!=unit:raise ValueError("Unexpected unit "+var)
     valid=[]
@@ -41,12 +41,13 @@ def check(result,row,run=None):
         if not -.5<=delta<=72:continue
         vals=[d[v][i] for v in VARIABLES]
         if not all(isinstance(x,(int,float)) and not isinstance(x,bool) and math.isfinite(x) for x in vals):continue
-        temp,rh,u,v,rain=vals
-        if not (-80<=temp<=70 and 0<=rh<=100 and abs(u)<=150 and abs(v)<=150 and rain>=0):raise ValueError("Physical bounds")
+        temp,rh,u,v,rain,cloud=vals
+        if not (-80<=temp<=70 and 0<=rh<=100 and abs(u)<=150 and abs(v)<=150 and rain>=0 and 0<=cloud<=100):raise ValueError("Physical bounds")
         wind=math.hypot(u,v)*3.6
         direction=(math.degrees(math.atan2(-u,-v))+360)%360 if wind>.05 else None
-        valid.append([t,round(temp,1),round(rh,1),round(wind,1),None if direction is None else round(direction),round(rain*3600,2)])
+        valid.append([t,round(temp,1),round(rh,1),round(wind,1),None if direction is None else round(direction),round(rain*3600,2),round(cloud,1)])
     if len(valid)<48:raise ValueError("Insufficient valid hourly coverage "+ident)
+    if any((iso(b[0])-iso(a[0])).total_seconds()!=3600 for a,b in zip(valid,valid[1:])):raise ValueError("Non-contiguous hourly coverage "+ident)
     print("GFS_POINT "+json.dumps({"id":ident,"init":init,"snapshotId":result.get("snapshotId"),"selected":[p["latitude"],p["longitude"]],"hours":len(valid),"first":valid[0],"last":valid[-1]},separators=(",",":")),flush=True)
     print("GFS_SERIES "+json.dumps({"id":ident,"init":init,"snapshotId":result.get("snapshotId"),"selected":[p["latitude"],p["longitude"]],"hours":valid},separators=(",",":"),allow_nan=False),flush=True)
     return init
@@ -60,5 +61,5 @@ def main():
     for start in range(1,len(rows),5):
         subset=rows[start:start+5]; results=fetch(subset,run)
         for res,row in zip(results,subset):check(res,row,run)
-    print("NOAA_GFS_PROBE_PASS 16/16 run="+run,flush=True)
+    print("NOAA_GFS_PROBE_PASS 16/16 run="+run+" fetched_at="+datetime.datetime.now(UTC).isoformat().replace("+00:00","Z")+" cloud_cover=percent",flush=True)
 if __name__=="__main__":main()
