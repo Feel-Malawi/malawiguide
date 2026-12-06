@@ -1,4 +1,4 @@
-# Feel Malawi — Dynamic identity v1.3
+# Feel Malawi — Dynamic identity v1.4
 
 Approved brand: Feel Malawi. Manifesto: **One country. Many colours. Endless feelings.** Payoff: **Don't just visit. Feel it.** Retire the 101 brand concept. Preserve all site routes, photographs, weather and editorial engines.
 
@@ -24,3 +24,14 @@ Both V7 HTML entrypoints load shared CSS and JS. Route/category matching applies
 
 ## Owner-directed homepage refinements
 Master logo unchanged; white-dominant patterned hero with restrained red accents; solid black destination heading; dark blue lake; full-width white manifesto with dark green text and accent; green Malawi live heading with comma inside its accent and text grouped in one flex item (LIVE indicator unchanged); darker multicolour welcome; deeper red-brown wild; dark green Top 10; strong green clouds; stay headline uses the same bold sans-serif on both lines. Lake chapter uses existing owner-approved Likoma Hero 1 JPEG, blob 624e1ee9c86d35904c44666180d9b454a0ec7a0c. Explicit accent spans preserve the rest of each title. No other background changes.
+
+## Hero palette — owner reference IMG_8763.jpeg
+Homepage hero only: white Feel; Malawi in ivory, cream, sand, red, golden yellow, turquoise and pale sage, with a warm yellow full stop. RGB colours sampled from the owner reference, adapted to the existing repeating geometric pattern. Existing type, hero photo/video, layout, master baobab logo and all other section palettes remain unchanged.
+- ivory: #FDF9F0
+- cream: #FBF1E0
+- sand: #EBD4B4
+- red: #D03530
+- gold: #ECB354
+- teal: #78BBB4
+- sage: #C4CFC7
+- yellow: #F2B445
