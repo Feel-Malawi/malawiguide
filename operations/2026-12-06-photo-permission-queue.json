@@ -1,6 +1,6 @@
 {
   "project_id": "africa-guide",
-  "source_base": "33c4a6264d6e1c3f37275fb5bc03e5350b3321ff",
+  "source_base": "152ee08862b994ec9c08a8c1c50915d93936421a",
   "pending": [
     {
       "id": "mvuu-lodge",
@@ -9,6 +9,7 @@
       "original_source": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/",
       "official_contact_source": "https://cawsmw.com/contact/",
       "public_operator_email": "reservations@cawsmw.com",
+      "official_contact_page": null,
       "status": "DRAFT_READY"
     },
     {
@@ -18,6 +19,7 @@
       "original_source": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/",
       "official_contact_source": "https://www.robinpopesafaris.net/contact/",
       "public_operator_email": "info@robinpopesafaris.net",
+      "official_contact_page": null,
       "status": "DRAFT_READY"
     },
     {
@@ -27,6 +29,7 @@
       "original_source": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/",
       "official_contact_source": "https://www.robinpopesafaris.net/contact/",
       "public_operator_email": "info@robinpopesafaris.net",
+      "official_contact_page": null,
       "status": "DRAFT_READY"
     },
     {
@@ -36,6 +39,7 @@
       "original_source": "https://www.satemwalodges.com/",
       "official_contact_source": "https://www.satemwalodges.com/contact",
       "public_operator_email": "accommodation@satemwa.com",
+      "official_contact_page": null,
       "status": "DRAFT_READY"
     },
     {
@@ -43,9 +47,10 @@
       "name": "Zomba Forest Lodge",
       "category": "Stays",
       "original_source": "https://www.zombaforestlodge.com/",
-      "official_contact_source": null,
+      "official_contact_source": "https://www.zombaforestlodge.com/booking-information",
       "public_operator_email": null,
-      "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
+      "official_contact_page": "https://www.zombaforestlodge.com/booking-information",
+      "status": "CONTACT_PAGE_READY"
     },
     {
       "id": "kaya-mawa",
@@ -54,6 +59,7 @@
       "original_source": "https://greensafaris.com/kaya-mawa/",
       "official_contact_source": "https://greensafaris.com/kaya-mawa/our-story",
       "public_operator_email": "reservations@greensafaris.com",
+      "official_contact_page": null,
       "status": "DRAFT_READY"
     },
     {
@@ -63,6 +69,7 @@
       "original_source": "https://bluezebra.mw/",
       "official_contact_source": "https://bluezebra.mw/contact-us/",
       "public_operator_email": "info@bluezebra.mw",
+      "official_contact_page": null,
       "status": "DRAFT_READY"
     },
     {
@@ -72,6 +79,7 @@
       "original_source": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/",
       "official_contact_source": "https://www.robinpopesafaris.net/contact/",
       "public_operator_email": "info@robinpopesafaris.net",
+      "official_contact_page": null,
       "status": "DRAFT_READY"
     },
     {
@@ -79,9 +87,10 @@
       "name": "Thawale Lodge",
       "category": "Stays",
       "original_source": "https://visitmajete.org/thawale-lodge/",
-      "official_contact_source": "https://visitmajete.org/book-now/",
-      "public_operator_email": null,
-      "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
+      "official_contact_source": "https://visitmajete.org/contact-us/",
+      "public_operator_email": "majete@africanparks.org",
+      "official_contact_page": null,
+      "status": "DRAFT_READY"
     },
     {
       "id": "pure-likoma",
@@ -90,6 +99,7 @@
       "original_source": "https://purelikoma.com/",
       "official_contact_source": "https://purelikoma.com/",
       "public_operator_email": "reservations@purelikoma.com",
+      "official_contact_page": null,
       "status": "DRAFT_READY"
     },
     {
@@ -97,9 +107,10 @@
       "name": "Safari Beach Lodge",
       "category": "Stays",
       "original_source": "https://sblmalawi.com/",
-      "official_contact_source": null,
-      "public_operator_email": null,
-      "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
+      "official_contact_source": "https://sblmalawi.com/contact/",
+      "public_operator_email": "hello@sblmalawi.com",
+      "official_contact_page": null,
+      "status": "DRAFT_READY"
     },
     {
       "id": "ntchisi-forest-lodge",
@@ -108,6 +119,7 @@
       "original_source": "https://www.thecommonage.mw/lodge",
       "official_contact_source": "https://www.thecommonage.mw/lodge",
       "public_operator_email": "reservations@thecommonage.mw",
+      "official_contact_page": null,
       "status": "DRAFT_READY"
     },
     {
@@ -117,6 +129,7 @@
       "original_source": "https://www.makuzibeachlodge.com/",
       "official_contact_source": "https://www.makuzibeachlodge.com/contact",
       "public_operator_email": "info@makuzibeachlodge.com",
+      "official_contact_page": null,
       "status": "DRAFT_READY"
     },
     {
@@ -126,6 +139,7 @@
       "original_source": "https://www.africaguide.com/accomm/index.php?ItemID=761",
       "official_contact_source": null,
       "public_operator_email": null,
+      "official_contact_page": null,
       "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
     },
     {
@@ -135,7 +149,8 @@
       "original_source": "https://tongole.com/",
       "official_contact_source": "https://tongole.com/contactus/",
       "public_operator_email": null,
-      "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
+      "official_contact_page": "https://tongole.com/contactus/",
+      "status": "CONTACT_PAGE_READY"
     },
     {
       "id": "chembe-eagles-nest",
@@ -144,6 +159,7 @@
       "original_source": "https://www.chembenest.com/about.html",
       "official_contact_source": "https://www.chembenest.com/contact.html",
       "public_operator_email": "enquiries@chembenest.com",
+      "official_contact_page": null,
       "status": "DRAFT_READY"
     },
     {
@@ -153,6 +169,7 @@
       "original_source": "https://visitmalawi.mw/central-region/",
       "official_contact_source": "https://www.dedza-pottery.com/contact-and-directions",
       "public_operator_email": "dedzapottery@gmail.com",
+      "official_contact_page": null,
       "status": "DRAFT_READY"
     },
     {
@@ -162,6 +179,7 @@
       "original_source": "https://visitmalawi.mw/northern-region/",
       "official_contact_source": null,
       "public_operator_email": null,
+      "official_contact_page": null,
       "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
     },
     {
@@ -171,6 +189,7 @@
       "original_source": "https://www.malawitourism.com/regions/south-malawi/elephant-marsh/",
       "official_contact_source": null,
       "public_operator_email": null,
+      "official_contact_page": null,
       "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
     },
     {
@@ -180,6 +199,7 @@
       "original_source": "https://www.malawitourism.com/regions/south-malawi/mwabvi-wildlife-reserve/",
       "official_contact_source": null,
       "public_operator_email": null,
+      "official_contact_page": null,
       "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
     },
     {
@@ -189,6 +209,7 @@
       "original_source": "https://sunbirdmalawi.com/hotels/sunbird-nkopola.html",
       "official_contact_source": "https://www.sunbirdmalawi.com/hotels/sunbird-ku-chawe/contact-us.html",
       "public_operator_email": "nkopola@sunbirdmalawi.com",
+      "official_contact_page": null,
       "status": "DRAFT_READY"
     },
     {
@@ -196,9 +217,10 @@
       "name": "Butterfly Space",
       "category": "Stays",
       "original_source": "https://butterflyspacemalawi.com/",
-      "official_contact_source": null,
+      "official_contact_source": "https://butterflyspacemalawi.com/contact-us/",
       "public_operator_email": null,
-      "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
+      "official_contact_page": "https://butterflyspacemalawi.com/contact-us/",
+      "status": "CONTACT_PAGE_READY"
     },
     {
       "id": "mayoka-village",
@@ -207,15 +229,17 @@
       "original_source": "https://www.mayokavillagebeachlodge.com/",
       "official_contact_source": "https://www.mayokavillagebeachlodge.com/contact",
       "public_operator_email": "mayokavillage@gmail.com",
+      "official_contact_page": null,
       "status": "DRAFT_READY"
     },
     {
       "id": "mango-drift",
       "name": "Mango Drift",
       "category": "Stays",
-      "original_source": "https://www.mangodrift.com/",
+      "original_source": "https://visitmalawi.mw/directories/mango-drift/",
       "official_contact_source": null,
       "public_operator_email": null,
+      "official_contact_page": null,
       "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
     },
     {
@@ -225,6 +249,7 @@
       "original_source": "https://kayakafrica.co.za/domwe-island/",
       "official_contact_source": "https://kayakafrica.co.za/contact/",
       "public_operator_email": "letsgo@kayakafrica.co.za",
+      "official_contact_page": null,
       "status": "DRAFT_READY"
     },
     {
@@ -234,6 +259,7 @@
       "original_source": "https://www.kumbali.com/kcl-accommodation",
       "official_contact_source": "https://www.kumbali.com/kcl",
       "public_operator_email": "kumbali@kumbali.com",
+      "official_contact_page": null,
       "status": "DRAFT_READY"
     },
     {
@@ -243,6 +269,7 @@
       "original_source": "https://luwawalodge.com/",
       "official_contact_source": "https://luwawalodge.com/contact/",
       "public_operator_email": "luwawalodge@yahoo.com",
+      "official_contact_page": null,
       "status": "DRAFT_READY"
     },
     {
@@ -252,6 +279,7 @@
       "original_source": "https://www.satemwalodges.com/",
       "official_contact_source": "https://www.satemwalodges.com/contact",
       "public_operator_email": "accommodation@satemwa.com",
+      "official_contact_page": null,
       "status": "DRAFT_READY"
     },
     {
@@ -261,6 +289,7 @@
       "original_source": "https://www.sunbirdmalawi.com/hotels/sunbird-ku-chawe.html",
       "official_contact_source": "https://www.sunbirdmalawi.com/hotels/sunbird-ku-chawe/contact-us.html",
       "public_operator_email": "kuchawe@sunbirdmalawi.com",
+      "official_contact_page": null,
       "status": "DRAFT_READY"
     },
     {
@@ -270,6 +299,7 @@
       "original_source": "https://www.airbnb.com/rooms/1483847953819677543",
       "official_contact_source": null,
       "public_operator_email": null,
+      "official_contact_page": null,
       "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
     },
     {
@@ -279,6 +309,7 @@
       "original_source": "https://www.airbnb.com/rooms/1559287173406684329",
       "official_contact_source": null,
       "public_operator_email": null,
+      "official_contact_page": null,
       "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
     },
     {
@@ -288,6 +319,7 @@
       "original_source": "https://www.airbnb.com/rooms/617365996808377403",
       "official_contact_source": null,
       "public_operator_email": null,
+      "official_contact_page": null,
       "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
     },
     {
@@ -297,6 +329,7 @@
       "original_source": "https://cawsmw.com/places/nyika-national-park/chelinda-lodge/",
       "official_contact_source": "https://cawsmw.com/contact/",
       "public_operator_email": "reservations@cawsmw.com",
+      "official_contact_page": null,
       "status": "DRAFT_READY"
     },
     {
@@ -306,6 +339,7 @@
       "original_source": "https://thyolohouse.com/",
       "official_contact_source": "https://thyolohouse.com/contact/",
       "public_operator_email": "thethyolohouse@gmail.com",
+      "official_contact_page": null,
       "status": "DRAFT_READY"
     },
     {
@@ -315,6 +349,7 @@
       "original_source": "https://13.thelatitudehotels.com/",
       "official_contact_source": "https://13.thelatitudehotels.com/contact-us",
       "public_operator_email": "13@thelatitudehotels.com",
+      "official_contact_page": null,
       "status": "DRAFT_READY"
     },
     {
@@ -324,6 +359,7 @@
       "original_source": "https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/overview/",
       "official_contact_source": "https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/overview/",
       "public_operator_email": "protea.ryalls@marriott.com",
+      "official_contact_page": null,
       "status": "DRAFT_READY"
     },
     {
@@ -333,6 +369,7 @@
       "original_source": "https://www.airbnb.com/rooms/9303197",
       "official_contact_source": null,
       "public_operator_email": null,
+      "official_contact_page": null,
       "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
     },
     {
@@ -342,6 +379,7 @@
       "original_source": "https://www.airbnb.com/rooms/661408212506670424",
       "official_contact_source": null,
       "public_operator_email": null,
+      "official_contact_page": null,
       "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
     },
     {
@@ -351,6 +389,7 @@
       "original_source": "https://www.malawitourism.com/regions/south-malawi/monkey-bay/norman-carr-cottage/",
       "official_contact_source": null,
       "public_operator_email": null,
+      "official_contact_page": null,
       "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
     },
     {
@@ -358,9 +397,10 @@
       "name": "Mgoza Lodge",
       "category": "Stays",
       "original_source": "https://mgozalodge.com/",
-      "official_contact_source": "https://mgozalodge.com/",
+      "official_contact_source": "https://www.mgozalodge.com/contact.html",
       "public_operator_email": null,
-      "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
+      "official_contact_page": "https://www.mgozalodge.com/contact.html",
+      "status": "CONTACT_PAGE_READY"
     },
     {
       "id": "thumbi-view-lodge",
@@ -369,34 +409,38 @@
       "original_source": "https://thumbiviewlodge.com/capemaclear/",
       "official_contact_source": "https://thumbiviewlodge.com/capemaclear/",
       "public_operator_email": "info@thumbiviewlodge.com",
+      "official_contact_page": null,
       "status": "DRAFT_READY"
     },
     {
       "id": "ndomo-private-house",
       "name": "Ndomo Private House",
       "category": "Stays",
-      "original_source": "https://greensafaris.com/kaya-mawa/accommodation.php",
-      "official_contact_source": "https://greensafaris.com/kaya-mawa/accommodation.php",
-      "public_operator_email": null,
-      "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
+      "original_source": "https://greensafaris.com/kaya-mawa/accommodation",
+      "official_contact_source": "https://greensafaris.com/kaya-mawa/accommodation",
+      "public_operator_email": "reservations@greensafaris.com",
+      "official_contact_page": null,
+      "status": "DRAFT_READY"
     },
     {
       "id": "ulisa-bay-lodge",
       "name": "Ulisa Bay Lodge",
       "category": "Stays",
       "original_source": "https://www.ulisabaylodge.com/",
-      "official_contact_source": "https://www.ulisabaylodge.com/",
+      "official_contact_source": null,
       "public_operator_email": null,
+      "official_contact_page": null,
       "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
     },
     {
       "id": "africawildtruck-camp-lodge",
       "name": "AfricaWildTruck Camp & Lodge",
       "category": "Stays",
-      "original_source": "https://www.malawitourism.com/regions/south-malawi/mount-mulanje/africawildtruck-camp-lodge/",
-      "official_contact_source": null,
-      "public_operator_email": null,
-      "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
+      "original_source": "https://www.africawildtruck.com/en/lodge-camp/",
+      "official_contact_source": "https://www.africawildtruck.com/en/restaurant/",
+      "public_operator_email": "info@africawildtruck.com",
+      "official_contact_page": null,
+      "status": "DRAFT_READY"
     },
     {
       "id": "kara-o-mula-country-lodge",
@@ -405,16 +449,18 @@
       "original_source": "https://www.malawitourism.com/touring-malawi/",
       "official_contact_source": null,
       "public_operator_email": null,
+      "official_contact_page": null,
       "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
     },
     {
       "id": "bua-river-lodge",
       "name": "Bua River Lodge",
       "category": "Stays",
-      "original_source": "https://www.kumbali.com/the-bush",
-      "official_contact_source": "https://www.kumbali.com/the-bush",
-      "public_operator_email": null,
-      "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
+      "original_source": "https://buariverlodge.com/",
+      "official_contact_source": "https://buariverlodge.com/",
+      "public_operator_email": "info@buariverlodge.com",
+      "official_contact_page": null,
+      "status": "DRAFT_READY"
     },
     {
       "id": "kachenga-bush-camp",
@@ -423,25 +469,28 @@
       "original_source": "https://www.malawitourism.com/regions/central-malawi/nkhotakota-wildlife-reserve/",
       "official_contact_source": null,
       "public_operator_email": null,
+      "official_contact_page": null,
       "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
     },
     {
       "id": "rafiki-safari-camp",
       "name": "Rafiki Safari Camp",
       "category": "Stays",
-      "original_source": "https://www.kumbali.com/the-bush",
-      "official_contact_source": "https://www.kumbali.com/the-bush",
+      "original_source": "https://rafikicamp.com/",
+      "official_contact_source": "https://rafikicamp.com/",
       "public_operator_email": null,
-      "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
+      "official_contact_page": "https://rafikicamp.com/",
+      "status": "CONTACT_PAGE_READY"
     },
     {
       "id": "sunbird-livingstonia-beach",
       "name": "Sunbird Livingstonia Beach",
       "category": "Stays",
-      "original_source": "https://visitmalawi.mw/where-to-stay/",
-      "official_contact_source": null,
-      "public_operator_email": null,
-      "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
+      "original_source": "https://www.sunbirdmalawi.com/hotels/sunbird-livingstonia.html",
+      "official_contact_source": "https://www.sunbirdmalawi.com/hotels/sunbird-livingstonia/contact-us.html",
+      "public_operator_email": "livingstonia@sunbirdmalawi.com",
+      "official_contact_page": null,
+      "status": "DRAFT_READY"
     },
     {
       "id": "kumbali-lake-retreat",
@@ -450,25 +499,28 @@
       "original_source": "https://www.malawitourism.com/touring-malawi/",
       "official_contact_source": null,
       "public_operator_email": null,
+      "official_contact_page": null,
       "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
     },
     {
       "id": "sunbird-chintheche",
       "name": "Sunbird Chintheche",
       "category": "Stays",
-      "original_source": "https://www.malawitourism.com/regions/north-malawi/chintheche/sunbird-chintheche/",
-      "official_contact_source": null,
-      "public_operator_email": null,
-      "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
+      "original_source": "https://www.sunbirdmalawi.com/hotels/sunbird-chintheche.html",
+      "official_contact_source": "https://www.sunbirdmalawi.com/hotels/sunbird-chintheche/contact-us.html",
+      "public_operator_email": "chinthecheinn@sunbirdmalawi.com",
+      "official_contact_page": null,
+      "status": "DRAFT_READY"
     },
     {
       "id": "kande-beach",
       "name": "Kande Beach",
       "category": "Stays",
       "original_source": "https://www.kandebeach.com/",
-      "official_contact_source": "https://www.kandebeach.com/",
+      "official_contact_source": "https://www.kandebeach.com/contact/",
       "public_operator_email": null,
-      "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
+      "official_contact_page": "https://www.kandebeach.com/contact/",
+      "status": "CONTACT_PAGE_READY"
     },
     {
       "id": "njaya-lodge",
@@ -477,16 +529,18 @@
       "original_source": "https://www.njayalodge.com/",
       "official_contact_source": "https://www.njayalodge.com/",
       "public_operator_email": null,
+      "official_contact_page": null,
       "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
     },
     {
       "id": "chelinda-camp",
       "name": "Chelinda Camp",
       "category": "Stays",
-      "original_source": "https://www.malawitourism.com/accommodation/",
-      "official_contact_source": null,
-      "public_operator_email": null,
-      "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
+      "original_source": "https://cawsmw.com/places/nyika-national-park/chelinda-camp/",
+      "official_contact_source": "https://cawsmw.com/places/nyika-national-park/chelinda-camp/",
+      "public_operator_email": "reservations@cawsmw.com",
+      "official_contact_page": null,
+      "status": "DRAFT_READY"
     },
     {
       "id": "president-hotel-at-umodzi-park",
@@ -495,6 +549,7 @@
       "original_source": "https://visitmalawi.mw/where-to-stay/",
       "official_contact_source": null,
       "public_operator_email": null,
+      "official_contact_page": null,
       "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
     },
     {
@@ -504,16 +559,18 @@
       "original_source": "https://www.myatlaspass.com/malawi/places",
       "official_contact_source": null,
       "public_operator_email": null,
+      "official_contact_page": null,
       "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
     },
     {
       "id": "sunbird-mount-soche",
       "name": "Sunbird Mount Soche",
       "category": "Stays",
-      "original_source": "https://www.malawitourism.com/regions/south-malawi/blantyre-limbe/sunbird-mount-soche/",
-      "official_contact_source": null,
-      "public_operator_email": null,
-      "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
+      "original_source": "https://www.sunbirdmalawi.com/hotels/sunbird-mount-soche.html",
+      "official_contact_source": "https://www.sunbirdmalawi.com/hotels/sunbird-mount-soche/contact-us.html",
+      "public_operator_email": "mountsocheres@sunbirdmalawi.com",
+      "official_contact_page": null,
+      "status": "DRAFT_READY"
     },
     {
       "id": "nkwichi-lodge",
@@ -522,6 +579,7 @@
       "original_source": "https://www.nkwichi.com/",
       "official_contact_source": "https://www.nkwichi.com/",
       "public_operator_email": "info@nkwichi.com",
+      "official_contact_page": null,
       "status": "DRAFT_READY"
     },
     {
@@ -531,6 +589,7 @@
       "original_source": "https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/photos/",
       "official_contact_source": "https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/overview/",
       "public_operator_email": "protea.ryalls@marriott.com",
+      "official_contact_page": null,
       "status": "DRAFT_READY"
     },
     {
@@ -540,6 +599,7 @@
       "original_source": "https://www.casamiamw.com/restaurant/",
       "official_contact_source": "https://www.casamiamw.com/contact",
       "public_operator_email": "info@casamiamw.com",
+      "official_contact_page": null,
       "status": "DRAFT_READY"
     },
     {
@@ -549,6 +609,7 @@
       "original_source": "https://www.kumbali.com/restaurant",
       "official_contact_source": "https://www.kumbali.com/kcl",
       "public_operator_email": "kumbali@kumbali.com",
+      "official_contact_page": null,
       "status": "DRAFT_READY"
     },
     {
@@ -558,6 +619,7 @@
       "original_source": "https://thyolohouse.com/gallery/",
       "official_contact_source": "https://thyolohouse.com/contact/",
       "public_operator_email": "thethyolohouse@gmail.com",
+      "official_contact_page": null,
       "status": "DRAFT_READY"
     },
     {
@@ -567,6 +629,7 @@
       "original_source": "https://www.mayokavillagebeachlodge.com/",
       "official_contact_source": "https://www.mayokavillagebeachlodge.com/contact",
       "public_operator_email": "mayokavillage@gmail.com",
+      "official_contact_page": null,
       "status": "DRAFT_READY"
     },
     {
@@ -576,6 +639,7 @@
       "original_source": "https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/photos/",
       "official_contact_source": "https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/overview/",
       "public_operator_email": "protea.ryalls@marriott.com",
+      "official_contact_page": null,
       "status": "DRAFT_READY"
     },
     {
@@ -585,6 +649,7 @@
       "original_source": "https://www.fourseasonsmalawi.com/shops-dinning",
       "official_contact_source": "https://www.fourseasonsmalawi.com/shops-dinning",
       "public_operator_email": null,
+      "official_contact_page": null,
       "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
     },
     {
@@ -594,6 +659,7 @@
       "original_source": "https://greensafaris.com/kaya-mawa/",
       "official_contact_source": "https://greensafaris.com/kaya-mawa/our-story",
       "public_operator_email": "reservations@greensafaris.com",
+      "official_contact_page": null,
       "status": "DRAFT_READY"
     },
     {
@@ -603,6 +669,7 @@
       "original_source": "https://www.kipsrestaurants.com/",
       "official_contact_source": "https://www.kipsrestaurants.com/branches.php",
       "public_operator_email": null,
+      "official_contact_page": null,
       "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
     },
     {
@@ -612,25 +679,28 @@
       "original_source": "https://malawiplus.com/best-restaurants-lilongwe/",
       "official_contact_source": null,
       "public_operator_email": null,
+      "official_contact_page": null,
       "status": "CONTACT_SOURCE_REVIEW_REQUIRED"
     }
   ],
   "contacted": false,
   "summary": {
     "pending": 68,
-    "draft_ready": 32,
-    "operator_drafts": 22,
-    "contact_review": 36
+    "draft_ready": 41,
+    "operator_drafts": 29,
+    "contact_page_ready": 6,
+    "contact_review": 21
   },
   "drafts": [
     {
       "recipient": "reservations@cawsmw.com",
       "venues": [
         "mvuu-lodge",
-        "chelinda-lodge"
+        "chelinda-lodge",
+        "chelinda-camp"
       ],
       "subject": "Photography request for 101 Malawi destination guide",
-      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Mvuu Lodge, Chelinda Lodge accurately. Would you be willing to share a selection of original, high-resolution images with written permission for use on our travel website and related editorial social channels? Please confirm the photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish your images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Mvuu Lodge, Chelinda Lodge, Chelinda Camp accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
       "status": "DRAFT_NOT_SENT"
     },
     {
@@ -641,7 +711,7 @@
         "pumulani-lodge"
       ],
       "subject": "Photography request for 101 Malawi destination guide",
-      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Kuthengo Camp, Mkulumadzi Lodge, Pumulani Lodge accurately. Would you be willing to share a selection of original, high-resolution images with written permission for use on our travel website and related editorial social channels? Please confirm the photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish your images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Kuthengo Camp, Mkulumadzi Lodge, Pumulani Lodge accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
       "status": "DRAFT_NOT_SENT"
     },
     {
@@ -651,17 +721,18 @@
         "chawani-bungalow"
       ],
       "subject": "Photography request for 101 Malawi destination guide",
-      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Huntingdon House, Chawani Bungalow accurately. Would you be willing to share a selection of original, high-resolution images with written permission for use on our travel website and related editorial social channels? Please confirm the photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish your images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Huntingdon House, Chawani Bungalow accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
       "status": "DRAFT_NOT_SENT"
     },
     {
       "recipient": "reservations@greensafaris.com",
       "venues": [
         "kaya-mawa",
+        "ndomo-private-house",
         "kaya-mawa-dining"
       ],
       "subject": "Photography request for 101 Malawi destination guide",
-      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Kaya Mawa, Kaya Mawa dining accurately. Would you be willing to share a selection of original, high-resolution images with written permission for use on our travel website and related editorial social channels? Please confirm the photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish your images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Kaya Mawa, Ndomo Private House, Kaya Mawa dining accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
       "status": "DRAFT_NOT_SENT"
     },
     {
@@ -670,7 +741,16 @@
         "blue-zebra-island-lodge"
       ],
       "subject": "Photography request for 101 Malawi destination guide",
-      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Blue Zebra Island Lodge accurately. Would you be willing to share a selection of original, high-resolution images with written permission for use on our travel website and related editorial social channels? Please confirm the photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish your images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Blue Zebra Island Lodge accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "status": "DRAFT_NOT_SENT"
+    },
+    {
+      "recipient": "majete@africanparks.org",
+      "venues": [
+        "thawale-lodge"
+      ],
+      "subject": "Photography request for 101 Malawi destination guide",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Thawale Lodge accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
       "status": "DRAFT_NOT_SENT"
     },
     {
@@ -679,7 +759,16 @@
         "pure-likoma"
       ],
       "subject": "Photography request for 101 Malawi destination guide",
-      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Pure Likoma accurately. Would you be willing to share a selection of original, high-resolution images with written permission for use on our travel website and related editorial social channels? Please confirm the photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish your images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Pure Likoma accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "status": "DRAFT_NOT_SENT"
+    },
+    {
+      "recipient": "hello@sblmalawi.com",
+      "venues": [
+        "safari-beach-lodge"
+      ],
+      "subject": "Photography request for 101 Malawi destination guide",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Safari Beach Lodge accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
       "status": "DRAFT_NOT_SENT"
     },
     {
@@ -688,7 +777,7 @@
         "ntchisi-forest-lodge"
       ],
       "subject": "Photography request for 101 Malawi destination guide",
-      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Ntchisi Forest Lodge accurately. Would you be willing to share a selection of original, high-resolution images with written permission for use on our travel website and related editorial social channels? Please confirm the photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish your images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Ntchisi Forest Lodge accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
       "status": "DRAFT_NOT_SENT"
     },
     {
@@ -697,7 +786,7 @@
         "makuzi-beach-lodge"
       ],
       "subject": "Photography request for 101 Malawi destination guide",
-      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Makuzi Beach Lodge accurately. Would you be willing to share a selection of original, high-resolution images with written permission for use on our travel website and related editorial social channels? Please confirm the photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish your images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Makuzi Beach Lodge accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
       "status": "DRAFT_NOT_SENT"
     },
     {
@@ -706,7 +795,7 @@
         "chembe-eagles-nest"
       ],
       "subject": "Photography request for 101 Malawi destination guide",
-      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Chembe Eagles Nest accurately. Would you be willing to share a selection of original, high-resolution images with written permission for use on our travel website and related editorial social channels? Please confirm the photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish your images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Chembe Eagles Nest accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
       "status": "DRAFT_NOT_SENT"
     },
     {
@@ -715,7 +804,7 @@
         "dedza-pottery"
       ],
       "subject": "Photography request for 101 Malawi destination guide",
-      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Dedza Pottery accurately. Would you be willing to share a selection of original, high-resolution images with written permission for use on our travel website and related editorial social channels? Please confirm the photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish your images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Dedza Pottery accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
       "status": "DRAFT_NOT_SENT"
     },
     {
@@ -724,7 +813,7 @@
         "sunbird-nkopola"
       ],
       "subject": "Photography request for 101 Malawi destination guide",
-      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Sunbird Nkopola accurately. Would you be willing to share a selection of original, high-resolution images with written permission for use on our travel website and related editorial social channels? Please confirm the photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish your images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Sunbird Nkopola accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
       "status": "DRAFT_NOT_SENT"
     },
     {
@@ -734,7 +823,7 @@
         "mayoka-village-restaurant"
       ],
       "subject": "Photography request for 101 Malawi destination guide",
-      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Mayoka Village, Mayoka Village Restaurant accurately. Would you be willing to share a selection of original, high-resolution images with written permission for use on our travel website and related editorial social channels? Please confirm the photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish your images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Mayoka Village, Mayoka Village Restaurant accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
       "status": "DRAFT_NOT_SENT"
     },
     {
@@ -743,7 +832,7 @@
         "domwe-island-adventure-camp"
       ],
       "subject": "Photography request for 101 Malawi destination guide",
-      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Domwe Island Adventure Camp accurately. Would you be willing to share a selection of original, high-resolution images with written permission for use on our travel website and related editorial social channels? Please confirm the photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish your images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Domwe Island Adventure Camp accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
       "status": "DRAFT_NOT_SENT"
     },
     {
@@ -753,7 +842,7 @@
         "kumbali-country-lodge-restaurant"
       ],
       "subject": "Photography request for 101 Malawi destination guide",
-      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Kumbali Country Lodge, Kumbali Country Lodge Restaurant accurately. Would you be willing to share a selection of original, high-resolution images with written permission for use on our travel website and related editorial social channels? Please confirm the photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish your images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Kumbali Country Lodge, Kumbali Country Lodge Restaurant accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
       "status": "DRAFT_NOT_SENT"
     },
     {
@@ -762,7 +851,7 @@
         "luwawa-forest-lodge"
       ],
       "subject": "Photography request for 101 Malawi destination guide",
-      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Luwawa Forest Lodge accurately. Would you be willing to share a selection of original, high-resolution images with written permission for use on our travel website and related editorial social channels? Please confirm the photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish your images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Luwawa Forest Lodge accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
       "status": "DRAFT_NOT_SENT"
     },
     {
@@ -771,7 +860,7 @@
         "sunbird-ku-chawe"
       ],
       "subject": "Photography request for 101 Malawi destination guide",
-      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Sunbird Ku Chawe accurately. Would you be willing to share a selection of original, high-resolution images with written permission for use on our travel website and related editorial social channels? Please confirm the photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish your images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Sunbird Ku Chawe accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
       "status": "DRAFT_NOT_SENT"
     },
     {
@@ -781,7 +870,7 @@
         "the-thyolo-house-restaurant"
       ],
       "subject": "Photography request for 101 Malawi destination guide",
-      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature The Thyolo House, The Thyolo House Restaurant accurately. Would you be willing to share a selection of original, high-resolution images with written permission for use on our travel website and related editorial social channels? Please confirm the photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish your images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature The Thyolo House, The Thyolo House Restaurant accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
       "status": "DRAFT_NOT_SENT"
     },
     {
@@ -790,7 +879,7 @@
         "latitude-13"
       ],
       "subject": "Photography request for 101 Malawi destination guide",
-      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Latitude 13 accurately. Would you be willing to share a selection of original, high-resolution images with written permission for use on our travel website and related editorial social channels? Please confirm the photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish your images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Latitude 13 accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
       "status": "DRAFT_NOT_SENT"
     },
     {
@@ -801,7 +890,7 @@
         "ryalls-restaurant"
       ],
       "subject": "Photography request for 101 Malawi destination guide",
-      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Protea Hotel Blantyre Ryalls, 21 Grill on Hannover, Ryalls Restaurant accurately. Would you be willing to share a selection of original, high-resolution images with written permission for use on our travel website and related editorial social channels? Please confirm the photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish your images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Protea Hotel Blantyre Ryalls, 21 Grill on Hannover, Ryalls Restaurant accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
       "status": "DRAFT_NOT_SENT"
     },
     {
@@ -810,7 +899,52 @@
         "thumbi-view-lodge"
       ],
       "subject": "Photography request for 101 Malawi destination guide",
-      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Thumbi View Lodge accurately. Would you be willing to share a selection of original, high-resolution images with written permission for use on our travel website and related editorial social channels? Please confirm the photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish your images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Thumbi View Lodge accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "status": "DRAFT_NOT_SENT"
+    },
+    {
+      "recipient": "info@africawildtruck.com",
+      "venues": [
+        "africawildtruck-camp-lodge"
+      ],
+      "subject": "Photography request for 101 Malawi destination guide",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature AfricaWildTruck Camp & Lodge accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "status": "DRAFT_NOT_SENT"
+    },
+    {
+      "recipient": "info@buariverlodge.com",
+      "venues": [
+        "bua-river-lodge"
+      ],
+      "subject": "Photography request for 101 Malawi destination guide",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Bua River Lodge accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "status": "DRAFT_NOT_SENT"
+    },
+    {
+      "recipient": "livingstonia@sunbirdmalawi.com",
+      "venues": [
+        "sunbird-livingstonia-beach"
+      ],
+      "subject": "Photography request for 101 Malawi destination guide",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Sunbird Livingstonia Beach accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "status": "DRAFT_NOT_SENT"
+    },
+    {
+      "recipient": "chinthecheinn@sunbirdmalawi.com",
+      "venues": [
+        "sunbird-chintheche"
+      ],
+      "subject": "Photography request for 101 Malawi destination guide",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Sunbird Chintheche accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "status": "DRAFT_NOT_SENT"
+    },
+    {
+      "recipient": "mountsocheres@sunbirdmalawi.com",
+      "venues": [
+        "sunbird-mount-soche"
+      ],
+      "subject": "Photography request for 101 Malawi destination guide",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Sunbird Mount Soche accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
       "status": "DRAFT_NOT_SENT"
     },
     {
@@ -819,7 +953,7 @@
         "nkwichi-lodge"
       ],
       "subject": "Photography request for 101 Malawi destination guide",
-      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Nkwichi Lodge accurately. Would you be willing to share a selection of original, high-resolution images with written permission for use on our travel website and related editorial social channels? Please confirm the photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish your images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Nkwichi Lodge accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
       "status": "DRAFT_NOT_SENT"
     },
     {
@@ -828,9 +962,47 @@
         "kabula-grill"
       ],
       "subject": "Photography request for 101 Malawi destination guide",
-      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Kabula Grill accurately. Would you be willing to share a selection of original, high-resolution images with written permission for use on our travel website and related editorial social channels? Please confirm the photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish your images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Kabula Grill accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
       "status": "DRAFT_NOT_SENT"
     }
   ],
-  "policy": "No messages sent, no permission assumed, no private rental owner contacts sought. Verify sender identity and recipient before external outreach."
+  "contact_page_drafts": [
+    {
+      "id": "zomba-forest-lodge",
+      "url": "https://www.zombaforestlodge.com/booking-information",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Zomba Forest Lodge accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "status": "DRAFT_NOT_SUBMITTED"
+    },
+    {
+      "id": "tongole-wilderness-lodge",
+      "url": "https://tongole.com/contactus/",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Tongole Wilderness Lodge accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "status": "DRAFT_NOT_SUBMITTED"
+    },
+    {
+      "id": "butterfly-space",
+      "url": "https://butterflyspacemalawi.com/contact-us/",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Butterfly Space accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "status": "DRAFT_NOT_SUBMITTED"
+    },
+    {
+      "id": "mgoza-lodge",
+      "url": "https://www.mgozalodge.com/contact.html",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Mgoza Lodge accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "status": "DRAFT_NOT_SUBMITTED"
+    },
+    {
+      "id": "rafiki-safari-camp",
+      "url": "https://rafikicamp.com/",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Rafiki Safari Camp accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "status": "DRAFT_NOT_SUBMITTED"
+    },
+    {
+      "id": "kande-beach",
+      "url": "https://www.kandebeach.com/contact/",
+      "body": "Hello,\n\nWe are preparing an independent Malawi travel guide and would like to feature Kande Beach accurately. Would you be willing to share original, high-resolution images with written permission for use on the travel website and related editorial social channels? Please confirm photographer credit, any usage restrictions, and whether you can grant those rights. We will not publish the images until permission is confirmed.\n\nThank you,\n101 Malawi",
+      "status": "DRAFT_NOT_SUBMITTED"
+    }
+  ],
+  "policy": "No messages sent, no permission assumed; no private owner contacts sought. Verify sender identity and recipient before outreach."
 }

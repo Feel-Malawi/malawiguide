@@ -1,0 +1,151 @@
+{
+  "project_id": "africa-guide",
+  "source_base": "152ee08862b994ec9c08a8c1c50915d93936421a",
+  "state": "STAGED_BROWSER_QA_PASS",
+  "results": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "contacts": 110,
+      "photo_assignments": 330,
+      "corrections": 17,
+      "js_errors": 0
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "contacts": 110,
+      "photo_assignments": 330,
+      "corrections": 17,
+      "js_errors": 0
+    }
+  ],
+  "changed_contact_records": [
+    "liwonde-national-park",
+    "majete-wildlife-reserve",
+    "conforzi-lake-house",
+    "conforzi-beach-house",
+    "mvuu-lodge",
+    "zomba-forest-lodge",
+    "mumbo-island-camp",
+    "kaya-mawa",
+    "blue-zebra-island-lodge",
+    "pumulani-lodge",
+    "thawale-lodge",
+    "safari-beach-lodge",
+    "makuzi-beach-lodge",
+    "tongole-wilderness-lodge",
+    "mzuzu",
+    "chizumulu-island",
+    "monkey-bay",
+    "the-makokola-retreat",
+    "sunbird-nkopola",
+    "butterfly-space",
+    "mayoka-village",
+    "mango-drift",
+    "domwe-island-adventure-camp",
+    "kumbali-country-lodge",
+    "mushroom-farm-eco-lodge",
+    "chawani-bungalow",
+    "sunbird-ku-chawe",
+    "the-thyolo-house",
+    "latitude-13",
+    "protea-hotel-blantyre-ryalls",
+    "21-grill-on-hannover",
+    "kabula-grill",
+    "kumbali-country-lodge-restaurant",
+    "the-thyolo-house-restaurant",
+    "mayoka-village-restaurant",
+    "ryalls-restaurant",
+    "ama-khofi",
+    "kaya-mawa-dining",
+    "kips-mangochi",
+    "norman-carr-cottage",
+    "mgoza-lodge",
+    "thumbi-view-lodge",
+    "ndomo-private-house",
+    "ulisa-bay-lodge",
+    "africawildtruck-camp-lodge",
+    "kara-o-mula-country-lodge",
+    "bua-river-lodge",
+    "kachenga-bush-camp",
+    "rafiki-safari-camp",
+    "sunbird-livingstonia-beach",
+    "kumbali-lake-retreat",
+    "sunbird-chintheche",
+    "kande-beach",
+    "njaya-lodge",
+    "chelinda-camp",
+    "president-hotel-at-umodzi-park",
+    "amaryllis-hotel",
+    "sunbird-mount-soche",
+    "nkwichi-lodge"
+  ],
+  "prior_stats": {
+    "total": 110,
+    "addresses": 110,
+    "maps": 110,
+    "websiteOrSource": 110,
+    "email": 46,
+    "phone": 43,
+    "both": 39,
+    "officialOrOperatorContacts": 43,
+    "byCategory": {
+      "Stays": {
+        "count": 60,
+        "email": 34,
+        "phone": 31
+      },
+      "Restaurant": {
+        "count": 10,
+        "email": 8,
+        "phone": 9
+      },
+      "Destination": {
+        "count": 40,
+        "email": 4,
+        "phone": 3
+      }
+    }
+  },
+  "stats": {
+    "total": 110,
+    "addresses": 110,
+    "maps": 110,
+    "websiteOrSource": 110,
+    "email": 53,
+    "phone": 53,
+    "both": 46,
+    "officialOrOperatorContacts": 57,
+    "byCategory": {
+      "Destination": {
+        "count": 40,
+        "email": 6,
+        "phone": 5
+      },
+      "Stays": {
+        "count": 60,
+        "email": 39,
+        "phone": 39
+      },
+      "Restaurant": {
+        "count": 10,
+        "email": 8,
+        "phone": 9
+      }
+    }
+  },
+  "permission_queue": {
+    "pending": 68,
+    "draft_ready": 41,
+    "operator_drafts": 29,
+    "contact_page_ready": 6,
+    "contact_review": 21
+  },
+  "photography_changed": false,
+  "production_modified": false
+}
