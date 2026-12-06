@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T23:39:51.841Z",
+  "updatedAt": "2026-12-06T23:43:26.047Z",
   "news": [
     {
       "id": "dccms-travel-advisory-2026-12-06",
@@ -182,7 +182,13 @@
           "name": "Peace Parks Foundation: farming and soil conservation",
           "url": "https://www.peaceparks.org/news/better-harvests-healthier-soils-in-malawis-nyika-vwaza-landscape/"
         }
-      ]
+      ],
+      "editorialScope": "neutral_tourism",
+      "owners": [
+        "Thandiwe Kaira",
+        "Feel Malawi"
+      ],
+      "publicationStatus": "published"
     },
     {
       "id": "mulanje-beyond-the-summit-2026-12-04",
@@ -227,11 +233,17 @@
           "name": "Malawi Tourism — Thyolo Tea Estates",
           "url": "https://www.malawitourism.com/regions/south-malawi/thyolo-tea-estates/"
         }
-      ]
+      ],
+      "editorialScope": "neutral_tourism",
+      "owners": [
+        "Thandiwe Kaira",
+        "Feel Malawi"
+      ],
+      "publicationStatus": "published"
     },
     {
       "id": "lake-malawi-living-world-2026-12-04",
-      "author": "Feel Malawi Editors",
+      "author": "Thandiwe Kaira",
       "category": "Nature & conservation",
       "title": "The living world beneath Lake Malawi",
       "publishedAt": "2026-12-04",
@@ -272,7 +284,13 @@
           "name": "CDC — Schistosomiasis prevention",
           "url": "https://www.cdc.gov/schistosomiasis/prevention/"
         }
-      ]
+      ],
+      "editorialScope": "neutral_tourism",
+      "owners": [
+        "Thandiwe Kaira",
+        "Feel Malawi"
+      ],
+      "publicationStatus": "published"
     },
     {
       "id": "music-a-country-in-rhythm",
@@ -320,7 +338,13 @@
           "name": "Black Missionaries Spotify profile",
           "url": "https://open.spotify.com/artist/0ufo4qj8ObBlZtaUXpc4q0"
         }
-      ]
+      ],
+      "editorialScope": "neutral_tourism",
+      "owners": [
+        "Thandiwe Kaira",
+        "Feel Malawi"
+      ],
+      "publicationStatus": "published"
     },
     {
       "id": "music-instruments",
@@ -368,7 +392,13 @@
           "name": "Spare Dog Records: Gasper Nali",
           "url": "https://www.sparedogrecords.com/gasper-nali/"
         }
-      ]
+      ],
+      "editorialScope": "neutral_tourism",
+      "owners": [
+        "Thandiwe Kaira",
+        "Feel Malawi"
+      ],
+      "publicationStatus": "published"
     },
     {
       "id": "music-dance-and-community",
@@ -416,7 +446,13 @@
           "name": "Smithsonian Folkways",
           "url": "https://folkways.si.edu/music-tradition-of-malawi/world/music/album/smithsonian"
         }
-      ]
+      ],
+      "editorialScope": "neutral_tourism",
+      "owners": [
+        "Thandiwe Kaira",
+        "Feel Malawi"
+      ],
+      "publicationStatus": "published"
     },
     {
       "id": "music-peter-mawanga",
@@ -460,7 +496,13 @@
           "name": "YouTube: Nambala Wani official music video",
           "url": "https://www.youtube.com/watch?v=brz_7TVFLA0"
         }
-      ]
+      ],
+      "editorialScope": "neutral_tourism",
+      "owners": [
+        "Thandiwe Kaira",
+        "Feel Malawi"
+      ],
+      "publicationStatus": "published"
     },
     {
       "id": "music-new-voices",
@@ -516,7 +558,13 @@
           "name": "Nation: Zikomo nominations",
           "url": "https://mwnation.com/malawi-stars-shine-in-zikomo-africa-awards-nominations/"
         }
-      ]
+      ],
+      "editorialScope": "neutral_tourism",
+      "owners": [
+        "Thandiwe Kaira",
+        "Feel Malawi"
+      ],
+      "publicationStatus": "published"
     },
     {
       "id": "music-festival-travel",
@@ -580,7 +628,13 @@
           "name": "Malawi Tourism: Lake of Stars event status",
           "url": "https://www.malawitourism.com/experiences/events/lake-of-stars-festival/"
         }
-      ]
+      ],
+      "editorialScope": "neutral_tourism",
+      "owners": [
+        "Thandiwe Kaira",
+        "Feel Malawi"
+      ],
+      "publicationStatus": "published"
     }
   ],
   "social": []
