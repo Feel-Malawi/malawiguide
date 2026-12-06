@@ -11,7 +11,7 @@ function fmApplyThemeV1(route,cat,seed){
  const titles='.mg7-hero h1,.mg7-scene-copy h2,.mg7-section-head h2,.mg7-intro h2,.mg7-luxury-intro h2,.mg7-plan h2,.subhead h1,.mg7-article-intro h1,.chapter-head h2,.mg-south-feature-heading h2';
  for(const heading of root.querySelectorAll(titles)){
    if(heading.closest('.photo,.mg7-destination,.mg7-reason,.mg7-article-photo'))continue;
-   if(heading.querySelector('.fm-accent-word'))continue;
+   if(heading.classList.contains('fm-solid-title')||heading.querySelector('.fm-accent-word'))continue;
    const walker=document.createTreeWalker(heading,NodeFilter.SHOW_TEXT,{
      acceptNode(node){return node.parentElement?.closest('a,button,svg,time,[role="button"],[data-ml-widget],[class*="weather"],[class*="Weather"],[aria-hidden="true"]')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT}
    });
