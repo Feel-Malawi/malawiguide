@@ -31,7 +31,7 @@ const modal=el('dialog');modal.id='mg-live-panel';modal.setAttribute('aria-label
 
 /* Malawi LIVE / V7 simultaneous cinematic streams and optional additional cameras. */
 const mlCameras=[["Majete · Camera 1","6qaePuLvLQU","https://www.youtube.com/watch?v=6qaePuLvLQU"],["Majete · Camera 2","s4HYejcrzm4","https://www.youtube.com/watch?v=s4HYejcrzm4"],["Thawale Lodge · Waterhole","l4BNvBiSWWM","https://www.youtube.com/watch?v=l4BNvBiSWWM"]];
-const mlCameraExtras=[["Majete · Camera 3","0haKdA9WqWk","https://www.youtube.com/watch?v=0haKdA9WqWk"],["Majete · Camera 4","k8wjEq3SPwI","https://www.youtube.com/watch?v=k8wjEq3SPwI"],["Majete · Camera 5","05YGfCCZQ6A","https://www.youtube.com/watch?v=05YGfCCZQ6A"],["Majete · Camera 6","BF_avKDJd-k","https://www.youtube.com/watch?v=BF_avKDJd-k"]];
+const mlCameraExtras=[["Majete · Camera 3","0haKdA9WqWk","https://www.youtube.com/watch?v=0haKdA9WqWk"],["Majete · Camera 4","k8wjEq3SPwI","https://www.youtube.com/watch?v=k8wjEq3SPwI"],["Majete · Camera 5","05YGfCCZQ6A","https://www.youtube.com/watch?v=05YGfCCZQ6A"],["Majete · Camera 6","BF_avKDJd-k","https://www.youtube.com/watch?v=BF_avKDJd-k"],["Majete Watch · AI Auto-Switch","mNxI6aPshXk","https://www.youtube.com/watch?v=mNxI6aPshXk"]];
 let mlCameraPaused=false,mlCameraQueued=false,mlCameraManual=false;
 const mlCameraViews=new Set();
 const mlCameraStyle=el('style');mlCameraStyle.textContent=`
