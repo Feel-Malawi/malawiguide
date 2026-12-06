@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T08:56:37.305Z",
+  "updatedAt": "2026-12-06T20:06:59.171Z",
   "news": [
     {
       "id": "dccms-travel-advisory-2026-12-06",
@@ -271,6 +271,306 @@
         {
           "name": "CDC — Schistosomiasis prevention",
           "url": "https://www.cdc.gov/schistosomiasis/prevention/"
+        }
+      ]
+    },
+    {
+      "id": "music-a-country-in-rhythm",
+      "author": "Feel Malawi Editors",
+      "category": "Music & culture",
+      "title": "A country in rhythm: a short history of Malawian music",
+      "publishedAt": "2026-12-06",
+      "summary": "From community song and ceremonial dance to guitar bands, jazz, reggae and the studio sound of a new generation, Malawi has never had just one musical voice.",
+      "sections": [
+        {
+          "heading": "Before the recording studio",
+          "body": "Music in Malawi is best understood as an activity shared by people rather than a single national genre. Songs accompany work, celebrations, storytelling and rites of passage; dances and instruments differ across communities. The Smithsonian Folkways recordings made in 1991 offer a valuable historical snapshot, including performances associated with the Sena, Ngoni, Yao, Chewa, Tumbuka and other communities. They are documentation of specific performers and places, not a complete catalogue of what people play today."
+        },
+        {
+          "heading": "Encounters and change",
+          "body": "Trade, migration, religious life and colonial rule introduced new ways of making music. Military band formations and marching rhythms were reworked in local styles including mganda and malipenga. Christian congregations developed their own musical lives; guitars and other portable instruments became vehicles for songwriting. None of these developments erased older practices. A rhythm or instrument can carry several histories at once, and communities interpret outside influences on their own terms."
+        },
+        {
+          "heading": "The age of recorded song",
+          "body": "Listen to acoustic pioneer Giddes Chalamanda alongside Wambali Mkandawire's jazz-inflected work and the popular songs of Lucius Banda. Each illustrates a different strand of musical expression. By the turn of the millennium, Evison Matafale and the Black Missionaries had become central names in local reggae. Reggae may have arrived from elsewhere, but its Malawian performers have developed their own repertoires and audiences."
+        },
+        {
+          "heading": "A living history",
+          "body": "The present is not a departure from the past. Peter Mawanga, Keturah and Gasper Nali make distinct music rooted in local experience, while younger artists draw on Afrobeats, dancehall, hip-hop and gospel. Explore recordings from several generations instead of treating a single style as the authentic sound of the country. Begin with the original artists' releases, listen for language and instrumentation, and discover how musicians continually reshape the place they call home."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Smithsonian Folkways: Music Tradition of Malawi",
+          "url": "https://folkways.si.edu/music-tradition-of-malawi/world/music/album/smithsonian"
+        },
+        {
+          "name": "SAGE: history, culture and geography of music",
+          "url": "https://sk.sagepub.com/ency/edvol/embed/the-sage-international-encyclopedia-of-music-and-culture/chpt/malawi-history-culture-geography-music"
+        },
+        {
+          "name": "Ethnomusicology research: instrument revitalisation",
+          "url": "https://www.tandfonline.com/doi/abs/10.1080/21681392.2025.2553539"
+        },
+        {
+          "name": "Wambali artist profile",
+          "url": "https://www.malawi-music.com/artist/wambali-mkandawire-39"
+        },
+        {
+          "name": "Black Missionaries Spotify profile",
+          "url": "https://open.spotify.com/artist/0ufo4qj8ObBlZtaUXpc4q0"
+        }
+      ]
+    },
+    {
+      "id": "music-instruments",
+      "author": "Feel Malawi Editors",
+      "category": "Music & culture",
+      "title": "The instruments that give Malawi its voice",
+      "publishedAt": "2026-12-06",
+      "summary": "A listening guide to the bangwe, ulimba, mbira/sansi, babatoni, gourds and drums, and the people who make sound from everyday materials.",
+      "sections": [
+        {
+          "heading": "Strings that tell stories",
+          "body": "The bangwe is a board zither: its strings are stretched over a flat body and played by plucking. Different regional designs and resonators change the way it sounds. The babatoni heard in the work of Gasper Nali is a very different string instrument, built around a long string and a resonating body. Its low notes can give an acoustic performance the weight of an entire bass section. These instruments reward close listening; try identifying the repeating pattern before concentrating on the melody."
+        },
+        {
+          "heading": "Wood, gourds and metal",
+          "body": "In the Lower Shire valley, ulimba performances feature wooden xylophone keys and gourd resonators. Some traditions use several players, each contributing to a larger rhythmic texture. Mbira or sansi instruments produce sound from flexible metal tongues attached to a board, and their crafting and performance are recognised by UNESCO as shared heritage between Malawi and Zimbabwe. Instrument names, construction methods and tuning vary between makers, so a photograph from one country or region is not proof of another community's exact design."
+        },
+        {
+          "heading": "The rhythm of participation",
+          "body": "Drums and rattles can support collective dance, accompany a singer, or structure a ceremonial occasion. The badza, a gourd-based voice-modifying instrument, demonstrates how local makers adapt materials and invent sounds. The most useful way to appreciate these objects is to hear them in their own musical setting, not simply as decorative crafts. A maker or performer can explain the instrument's role much better than an isolated photograph can."
+        },
+        {
+          "heading": "Learn through listening",
+          "body": "Start with the documented ulimba and bangwe tracks in Smithsonian Folkways' Malawi collection, then hear contemporary babatoni in Gasper Nali's official recordings. Listen for changes in pulse, repetition and the interaction of voice and instrument. If you meet a maker or musician on a trip, ask permission before recording, agree on payment when appropriate, and never assume a performance is free to reuse in a video."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Smithsonian Folkways: traditional recordings",
+          "url": "https://folkways.si.edu/music-tradition-of-malawi/world/music/album/smithsonian"
+        },
+        {
+          "name": "SAGE: instruments and regional practices",
+          "url": "https://sk.sagepub.com/ency/edvol/embed/the-sage-international-encyclopedia-of-music-and-culture/chpt/malawi-history-culture-geography-music"
+        },
+        {
+          "name": "UNESCO: Mbira/Sansi",
+          "url": "https://ich.unesco.org/en/RL/art-of-crafting-and-playing-mbira-sansi-the-finger-plucking-traditional-musical-instrument-in-malawi-and-zimbabwe-01541?RL=01541"
+        },
+        {
+          "name": "Instrument revitalisation research",
+          "url": "https://www.tandfonline.com/doi/abs/10.1080/21681392.2025.2553539"
+        },
+        {
+          "name": "Spare Dog Records: Gasper Nali",
+          "url": "https://www.sparedogrecords.com/gasper-nali/"
+        }
+      ]
+    },
+    {
+      "id": "music-dance-and-community",
+      "author": "Feel Malawi Editors",
+      "category": "Music & culture",
+      "title": "When music becomes movement: dance and community",
+      "publishedAt": "2026-12-06",
+      "summary": "Gule Wamkulu, Vimbuza, Tchopa and malipenga illustrate distinct relationships between sound, community identity and movement.",
+      "sections": [
+        {
+          "heading": "No single dance tradition",
+          "body": "A drum pattern may signal a celebration, a collective dance or a ceremony, depending on its context. Malawi's cultural landscape includes many languages, communities and forms of performance; describing all of them as one tradition obscures their meaning. Visitors should begin by asking who is performing, what the occasion is and what can be shared with outsiders."
+        },
+        {
+          "heading": "Three living heritage traditions",
+          "body": "Gule Wamkulu belongs to Chewa cultural life across Malawi and neighbouring countries; access to its ritual meanings is not unrestricted. Vimbuza is associated with Tumbuka healing traditions, in which music and movement have roles understood within the community's own belief system. Tchopa is recognised as a Lhomwe tradition in southern Malawi and brings dance, song and percussion together. UNESCO documentation helps establish their cultural significance; it does not make ceremonies public entertainment or demonstrate medical effectiveness."
+        },
+        {
+          "heading": "Marching rhythms, local imagination",
+          "body": "Malipenga and related mganda performances offer a different way to hear collective rhythm. Their historical connections to military-style marching demonstrate that adaptation is itself part of cultural heritage. Local singers, dancers and makers can explain what the form means in the particular place where it is performed. A museum record or older recording is a starting point for understanding, not a substitute for today's practitioners."
+        },
+        {
+          "heading": "Visit with respect",
+          "body": "Look for a publicly announced cultural performance or a community-approved demonstration. Ask before photographing or recording, especially where masks, spiritual practices or children are involved. A host may limit the audience, decline filming or request payment; respect those decisions. The aim is to learn from the people who carry these practices forward, not to collect footage of a supposedly mysterious tradition."
+        }
+      ],
+      "sources": [
+        {
+          "name": "UNESCO: Malawi heritage list",
+          "url": "https://ich.unesco.org/en/state/malawi-MW"
+        },
+        {
+          "name": "UNESCO: Gule Wamkulu safeguarding",
+          "url": "https://ich.unesco.org/en/projects/safeguarding-of-the-gulu-wamkulu-the-great-dance-of-the-chewa-people-00027"
+        },
+        {
+          "name": "UNESCO: Vimbuza safeguarding",
+          "url": "https://ich.unesco.org/en/projects/action-plan-for-the-safeguarding-of-the-vimbuza-healing-dance-00043"
+        },
+        {
+          "name": "UNESCO: Tchopa",
+          "url": "https://ich.unesco.org/en/RL/tchopa-sacrificial-dance-of-the-lhomwe-people-of-southern-malawi-00999?lang=en"
+        },
+        {
+          "name": "Smithsonian Folkways",
+          "url": "https://folkways.si.edu/music-tradition-of-malawi/world/music/album/smithsonian"
+        }
+      ]
+    },
+    {
+      "id": "music-peter-mawanga",
+      "author": "Feel Malawi Editors",
+      "category": "Music & culture",
+      "title": "Peter Mawanga: a Malawian sound in motion",
+      "publishedAt": "2026-12-06",
+      "summary": "Peter Mawanga's Amaravi Movement brings locally rooted songwriting and instrumentation into conversation with contemporary production.",
+      "sections": [
+        {
+          "heading": "An artist with a distinctive direction",
+          "body": "Peter Mawanga's work is an invitation to hear Malawian music on its own terms. His Amaravi Movement places African-rooted instrumental textures within carefully arranged contemporary songs. Rather than reducing the music to a mixture of traditional and modern, listen to how the voice, bass line and repeating figures establish their own identity. The recorded song Samala provides a useful entry point into the repertoire."
+        },
+        {
+          "heading": "From stage to studio",
+          "body": "Live performance and recording demand different decisions from a musician. A studio can layer instruments, refine the balance of a song and introduce sounds that are difficult to reproduce on a small stage. Peter's recorded releases and rehearsal footage offer two perspectives on the same creative process. His artist profile documents collaborations, and Malawian reporting also describes his work in developing a recording and music-school environment."
+        },
+        {
+          "heading": "Music as a local creative economy",
+          "body": "For listeners, the most immediate way to engage is to use the artist's authorised releases and follow the original channels. For travellers, a publicly advertised performance can offer a deeper experience than a generic soundtrack added to a tour. Local artists, technicians and teachers are part of the creative economy; their time and work have value even when an online recording is freely accessible."
+        },
+        {
+          "heading": "Start here",
+          "body": "Listen to Samala by Peter Mawanga and the Amaravi Movement on Spotify, then explore Nambala Wani through the artist's released video. Notice the interplay between repeated instrumental lines and the vocal phrasing. Do not copy clips for a travel reel without explicit permission. Share the link and give the music space to be heard in its original form."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Music In Africa: Peter Mawanga",
+          "url": "https://musicinafrica.net/directory/peter-mawanga/"
+        },
+        {
+          "name": "The Times Group: Amaravi Records and music school",
+          "url": "https://times.mw/peter-mawanga-widens-musical-net/"
+        },
+        {
+          "name": "Spotify: Samala",
+          "url": "https://open.spotify.com/track/01JPcXgSz6WmIVTb3YoECp"
+        },
+        {
+          "name": "YouTube: Nambala Wani official music video",
+          "url": "https://www.youtube.com/watch?v=brz_7TVFLA0"
+        }
+      ]
+    },
+    {
+      "id": "music-new-voices",
+      "author": "Feel Malawi Editors",
+      "category": "Music & culture",
+      "title": "Beyond the familiar: Malawi's new musical voices",
+      "publishedAt": "2026-12-06",
+      "summary": "A listening route across contemporary folk, gospel, Afropop, hip-hop and dance music, with a special focus on locally rooted artists.",
+      "sections": [
+        {
+          "heading": "Folk is not frozen in time",
+          "body": "Keturah's recordings connect village-based musical memories to new arrangements and collaborations. NyaGo draws on northern Malawian traditions alongside jazz and soul, and describes her approach as Afro-spiritual. Their work offers contrasting ways to understand continuity: a new recording need not sound like an archival performance to be deeply connected to Malawi."
+        },
+        {
+          "heading": "Voices across genres",
+          "body": "Theresa Phondo explores the meeting point of contemporary gospel and R&B. Eli Njuchi's Afropop and dancehall-inflected work opens another path through the country's popular music. Temwah's performances illustrate the energy of the contemporary live and studio scene. These artists are not grouped because they sound alike, but because they offer distinct ways into a diverse local musical culture."
+        },
+        {
+          "heading": "Listen to the emerging scene",
+          "body": "Joe Ikon was recognised as a new artist at the 2025 MASO Awards and was nominated in the 2026 Zikomo Africa Awards coverage. Oana also appears among the emerging talents recognised in that reporting. Award results are one indicator of visibility, not a ranking of artistic worth. Follow a few new releases, compare different performances, and use artist credits to discover producers and collaborators rather than simply following the largest streaming counts."
+        },
+        {
+          "heading": "Make discovery a habit",
+          "body": "Begin with an artist you already like, then explore a genre collection such as Malawian folk or hip-hop. Follow a new artist through their official platform profile when available, and return to check their latest work. Feel Malawi's selection focuses on local musical identities and does not imply artist sponsorship or endorsement. The best way to support this scene is to recognise the people behind it and direct attention to their authorised music."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Keturah official artist channel",
+          "url": "https://www.youtube.com/watch?v=Nod3RCZ75LI"
+        },
+        {
+          "name": "Music In Africa: NyaGo",
+          "url": "https://musicinafrica.net/directory/nyago/"
+        },
+        {
+          "name": "Music In Africa: Eli Njuchi",
+          "url": "https://musicinafrica.net/node/377382"
+        },
+        {
+          "name": "Spotify: Theresa Phondo",
+          "url": "https://open.spotify.com/artist/6mCpEfb5IMFQ2Iqtl1h8iX"
+        },
+        {
+          "name": "Temwah official website",
+          "url": "https://www.temwah.com/"
+        },
+        {
+          "name": "Music In Africa: MASO Awards 2025",
+          "url": "https://musicinafrica.net/node/379262"
+        },
+        {
+          "name": "Nation: Zikomo nominations",
+          "url": "https://mwnation.com/malawi-stars-shine-in-zikomo-africa-awards-nominations/"
+        }
+      ]
+    },
+    {
+      "id": "music-festival-travel",
+      "author": "Feel Malawi Editors",
+      "category": "Music & culture",
+      "title": "Follow the music: a guide to Malawi's festivals",
+      "publishedAt": "2026-12-06",
+      "summary": "From lakeshore stages to Zomba's arts venues and community-led festivals, musical travel is an opportunity to discover local creativity beyond the postcard.",
+      "sections": [
+        {
+          "heading": "The lakeshore",
+          "body": "Lake of Stars began in 2004 and has become a recognised platform for music and arts. Sand Music Festival also brings live music to the lakeshore. Both showcase performers from Malawi and elsewhere. Treat their official websites as the source for each edition's dates, site, line-up and ticket arrangements rather than assuming that a previous programme will recur."
+        },
+        {
+          "heading": "The cities and the next generation",
+          "body": "Zomba City Festival has combined music with other art forms across city venues; its 2026 edition was announced for 1–3 May. Music Crossroads Malawi supports training and opportunities for young artists and promotes the Pakhonde Ethno Music Festival. These activities illustrate why musical travel need not be limited to a large outdoor concert. A city venue, arts programme or public workshop can be an equally meaningful experience."
+        },
+        {
+          "heading": "The importance of community-led stages",
+          "body": "Tumaini Festival at Dzaleka was created as a refugee-led platform for cultural exchange. The local Dzaleka information service reported in October 2026 that the 2026 festival was cancelled because of funding challenges, with a hoped-for return in 2027. Do not treat a future edition as confirmed. Respect camp access requirements, organisers' guidance and the privacy of residents. A music event is not permission to film vulnerable people."
+        },
+        {
+          "heading": "Plan around confirmed information",
+          "body": "Before making a journey, check the organiser's announcement and ask about transport, venue access, accommodation and ticket conditions. Buy tickets from authorised sellers only, pay performers and guides fairly, and obtain consent before recording. Use the guide's organiser links to find future dates. There is no confirmed 2027 calendar in this article, and Feel Malawi does not sell tickets or claim a festival partnership."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Lake of Stars official site",
+          "url": "https://lakeofstars.org/"
+        },
+        {
+          "name": "Sand Music Festival official site",
+          "url": "https://sandmusicfestival.com/"
+        },
+        {
+          "name": "Zomba City Festival official site",
+          "url": "https://zombacityfestival.com/"
+        },
+        {
+          "name": "Malawi Tourism: 2026 Zomba edition",
+          "url": "https://www.malawitourism.com/news-blogs/zomba-city-festival-returns-1-3-may-2026/"
+        },
+        {
+          "name": "Music Crossroads Malawi",
+          "url": "https://music-crossroads.net/countries/malawi/"
+        },
+        {
+          "name": "Tumaini Letu",
+          "url": "https://tumainiletu.org/tumaini-festival/"
+        },
+        {
+          "name": "Dzaleka: 2026 cancellation",
+          "url": "https://services.dzaleka.com/news/tumaini-festival-cancelled-for-2026"
         }
       ]
     }
