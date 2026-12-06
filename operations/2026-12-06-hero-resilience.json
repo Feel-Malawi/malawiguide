@@ -1,0 +1,75 @@
+{
+  "project_id": "africa-guide",
+  "source_base": "31e6dee41b47d6eb8a38fa540002b43c4614f04d",
+  "state": "STAGED_BROWSER_QA_PASS",
+  "results": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mode": "native",
+      "pass": true
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mode": "seek",
+      "pass": true
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mode": "failure",
+      "pass": true
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mode": "reduced",
+      "pass": true
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mode": "native",
+      "pass": true
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mode": "seek",
+      "pass": true
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mode": "failure",
+      "pass": true
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mode": "reduced",
+      "pass": true
+    }
+  ],
+  "provider_real_playback": "NOT_VERIFIED_BY_CONTROLLED_TEST",
+  "photos_changed": false,
+  "engine_changed": false,
+  "production_modified": false
+}
