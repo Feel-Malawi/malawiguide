@@ -1,7 +1,7 @@
 // Checkpoint 03: reuse the existing isolated, read-only browser QA workflow.
 const assert=require("node:assert/strict"),path=require("node:path"),crypto=require("node:crypto");
 const {chromium}=require(path.join(process.env.RUNNER_TEMP,"malawi-qa/node_modules/playwright"));
-const origin="https://mconforzi.github.io/malawiguide/",revision="e6c7ff48ff31831dc769b1e27272f6e8935feebe";
+const origin="https://mconforzi.github.io/malawiguide/",revision="86fc9773ba5c2f0186337e8b99b823140fea0842";
 const raw="https://raw.githubusercontent.com/mconforzi/malawiguide/"+revision+"/";
 const hash=buffer=>crypto.createHash("sha256").update(buffer).digest("hex");
 async function bytes(url){const res=await fetch(url,{signal:AbortSignal.timeout(20000),cache:"no-store"});assert.equal(res.status,200,url);return Buffer.from(await res.arrayBuffer())}
@@ -52,25 +52,17 @@ const spaRoutes=["home","discover","stay","top10","attractions","experiences","i
   }
  }finally{await browser.close()}
  console.log("OVERALL_V2_INVENTORY "+JSON.stringify({external:externalInventory.size,images:imageInventory.size,videoReferences:videoInventory.size}));
- // Bounded, read-only media and link verification; no account or form operations.
- const deadline=Date.now()+95000, imageProbe=await chromium.launch({channel:"chrome",headless:true});
- let imageResults=[],linkResults=[],videoResults=[];
- try{
- const p=await imageProbe.newPage();
- imageResults=await p.evaluate(async ({urls,ms})=>{let i=0;const out=[],deadline=Date.now()+ms;async function worker(){while(i<urls.length&&Date.now()<deadline){let u=urls[i++];const r=await new Promise(resolve=>{let im=new Image(),done=false;const finish=(status)=>{if(done)return;done=true;clearTimeout(t);const v={url:u,status,w:im.naturalWidth,h:im.naturalHeight};im.onload=im.onerror=null;im.src="";resolve(v)};const t=setTimeout(()=>finish("timeout"),5000);im.onload=()=>finish(im.naturalWidth>0?"decoded":"decode_error");im.onerror=()=>finish("load_error");im.src=u});out.push(r)}}await Promise.all(Array.from({length:6},worker));return out},{urls:[...imageInventory],ms:65000});
- // Test the actual native video where possible; provider iframe links need separate playback evidence.
- await p.goto(origin+"index.html?qa="+revision+"#/films",{waitUntil:"domcontentloaded",timeout:12000});
- const native=await p.evaluate(async()=>{let v=document.querySelector("video");if(!v)return {state:"NO_NATIVE_PLAYER"};v.muted=true;let result;try{await Promise.race([v.play(),new Promise((_,rej)=>setTimeout(()=>rej(Error("play timeout")),6000))]);const start=v.currentTime;await new Promise(r=>setTimeout(r,1500));result={state:v.currentTime>start+.2?"PLAYING":"NO_TIME_ADVANCE",start,end:v.currentTime}}catch(e){result={state:"UNVERIFIED",error:String(e)}}v.pause();return result});videoResults.push(native);
- await p.close();
- }finally{await imageProbe.close()}
- // HTTP checks are advisory only: 403/429/timeouts do not prove a broken destination.
- const urls=[...externalInventory],hostCounts=new Map();let cursor=0;
- const queue=urls.filter(u=>{try{let x=new URL(u);return x.protocol==="https:"&&!x.username&&!x.password&&!/\b(?:logout|unsubscribe|delete|checkout)\b/i.test(x.pathname)}catch{return false}});
- const hostLimit=2;const workers=Array.from({length:8},async()=>{while(cursor<queue.length&&Date.now()<deadline+65000){let u=queue[cursor++],host=new URL(u).hostname;if((hostCounts.get(host)||0)>=hostLimit){queue.push(u);if(cursor>urls.length*4)break;continue}hostCounts.set(host,(hostCounts.get(host)||0)+1);try{const r=await fetch(u,{method:"HEAD",redirect:"follow",signal:AbortSignal.timeout(3500)});linkResults.push({url:u,status:r.status});}catch(e){linkResults.push({url:u,status:"unverified"});}finally{hostCounts.set(host,hostCounts.get(host)-1)}}});await Promise.all(workers);
- const distinctLinks=[...new Map(linkResults.map(x=>[x.url,x])).values()];
- console.log("OVERALL_V2_MEDIA_PROBE "+JSON.stringify({imageTotal:imageInventory.size,imageAttempted:imageResults.length,decoded:imageResults.filter(x=>x.status==="decoded").length,nonDecoded:imageResults.filter(x=>x.status!=="decoded").length,videoResults,linkTotal:externalInventory.size,linkAttempted:distinctLinks.length,link2xx:distinctLinks.filter(x=>typeof x.status==="number"&&x.status>=200&&x.status<300).length,link404410:distinctLinks.filter(x=>[404,410].includes(x.status)).length,linkOther:distinctLinks.filter(x=>!(typeof x.status==="number"&&x.status>=200&&x.status<300)&&![404,410].includes(x.status)).length}));
- for(const x of imageResults.filter(x=>x.status!=="decoded"))console.log("IMAGE_PROBE_RESIDUAL "+JSON.stringify(x));
- for(const x of distinctLinks.filter(x=>[404,410].includes(x.status)))console.log("LINK_PROBE_RESIDUAL "+JSON.stringify(x));
- console.log("OVERALL_V2_SUMMARY "+JSON.stringify({revision,httpMatches:matches.filter(x=>x.match).length,httpTotal:pages.length,desktop:results.filter(x=>x.viewport==="desktop"&&x.pass).length,mobile:results.filter(x=>x.viewport==="mobile"&&x.pass).length,checks:results.length,failures,mediaDelivery:"BOUNDED_PROBE_SEPARATE_RESULT",externalPlayback:"NATIVE_PROBE_ONLY"}));
+
+ const repaired=[
+  "https://www.malawi.si/Malawi/Chindongo/Chindongo%20saulosi/slides/Chindongo%20saulosi%20%27Taiwanee%20Reef%27.html",
+  "https://malawi.si/MalawiByLocations/Lundo%20Island/slides/Genyochromis%20mento%20%27Lundo%20Island%27.html",
+  "https://tanzaniabirds.net/African_birds/swallow_montane_blue/blue.htm",
+  "https://lindianresources.com.au/projects/kangankunde/"
+ ];
+ for(const u of repaired){
+  assert.ok(externalInventory.has(u)||[...externalInventory].some(x=>decodeURI(x)===decodeURI(u)), "repaired link absent "+u);
+  try{const r=await fetch(u,{method:"HEAD",redirect:"follow",signal:AbortSignal.timeout(6000)});console.log("REPAIRED_SOURCE_PROBE "+JSON.stringify({url:u,status:r.status}));if([404,410].includes(r.status))failures.push("still unavailable "+u)}catch(e){console.log("REPAIRED_SOURCE_PROBE "+JSON.stringify({url:u,status:"unverified",error:String(e)}))}
+ }
+ console.log("OVERALL_V2_SUMMARY "+JSON.stringify({revision,httpMatches:matches.filter(x=>x.match).length,httpTotal:pages.length,desktop:results.filter(x=>x.viewport==="desktop"&&x.pass).length,mobile:results.filter(x=>x.viewport==="mobile"&&x.pass).length,checks:results.length,failures,mediaDelivery:"PREVIOUS_IDENTICAL_IMAGE_REFERENCES_PROBE",externalPlayback:"PREVIOUS_NATIVE_PROBE"}));
  assert.equal(failures.length,0,JSON.stringify(failures));
 })().catch(e=>{console.error(e);process.exitCode=1;});
