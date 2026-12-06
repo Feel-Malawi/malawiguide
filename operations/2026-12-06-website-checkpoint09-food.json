@@ -1,0 +1,32 @@
+{
+  "project_id": "africa-guide",
+  "scope": "Checkpoint 09 Food & Taste Sprint 1",
+  "owner_decision": "africa-guide-v7-website-checkpoint09-owner-20261206",
+  "source_base": "81bab1d7cac0019d4baf1888ae82660390df0737",
+  "state": "SOURCE_RELEASE_PENDING_PROVIDER_READBACK",
+  "source_original": {
+    "library_file_id": "file_00000000517c821081358998d6af744c",
+    "archive": "Feel-Malawi-Food-Taste-Sprint-1.zip",
+    "html_bytes": 36783,
+    "html_git_blob": "17c10258214e675038aed8aeb6f31076daba8e9e"
+  },
+  "public_projection": {
+    "path": "taste.html",
+    "chapters": 10,
+    "website_articles": 12,
+    "recipes": 6,
+    "images": 11,
+    "private_draft_fields_absent": true,
+    "original_content_preserved": true,
+    "back_link": true,
+    "noindex": true
+  },
+  "private_production": "12 captions, 12 carousels, 12 reel scripts and visual backlog remain in original private Library ZIP; not exposed on public repo.",
+  "visual_tasks": {
+    "photo_briefs": 60,
+    "video_briefs": 60,
+    "not_deduplicated": true
+  },
+  "budget": "EUR 0; existing public Pages; no new services",
+  "next": "Verify Pages provider and public desktop/mobile; private handoff to Editorial 24 Months."
+}
