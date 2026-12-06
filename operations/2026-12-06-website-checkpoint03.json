@@ -1,0 +1,46 @@
+{
+  "project_id": "africa-guide",
+  "scope": "Website Checkpoint 03; existing public website text integration, navigation, display identity",
+  "owner_decision": "africa-guide-v7-website-consolidation-checkpoint03-owner-20261206",
+  "source_base": "fa6505d4517b28a47adee500ef6ad67e4696a144",
+  "state": "SOURCE_RELEASE_PENDING_PROVIDER_READBACK",
+  "source_recovery": {
+    "wildlife": {
+      "file": "wildlife-v6.html",
+      "library_file_id": "file_0000000004148210aef86152424227d7",
+      "bytes": 251371
+    },
+    "taste": {
+      "file": "feel-malawi-taste-v2.html",
+      "library_file_id": "file_0000000027708210b599bad3f6eeaa13",
+      "bytes": 14944
+    }
+  },
+  "checks": {
+    "base": "fa6505d4517b28a47adee500ef6ad67e4696a144",
+    "homepage_parity": true,
+    "homepage_scripts": 4,
+    "wildlife_scripts": 1,
+    "taste_scripts": 0,
+    "home_photo_reference_before": 138,
+    "home_photo_reference_after": 138,
+    "wildlife_original_bytes": 251371,
+    "taste_original_bytes": 14944,
+    "wildlife_image_urls_preserved": true,
+    "taste_image_urls_preserved": true,
+    "public_author_legacy_compatibility": true,
+    "indexing_policy_preserved": true,
+    "wildlife_link_count": 2,
+    "taste_link_count": 2
+  },
+  "notes": [
+    "Existing V7 root and design entrypoints made identical; original Extraordinary Stories route preserved.",
+    "Wildlife and Taste integrated as existing standalone guides with contextual links and back navigation; existing food/culture and conservation content retained.",
+    "Source photo credits and URLs preserved. Public wildlife candidate-search controls hidden; no new visual generation or outreach.",
+    "Existing feed and schedule unchanged; legacy author values accepted for compatibility; public byline mapped to approved Thandiwe Kaira.",
+    "Noindex retained until launch approval; duplicate removed from homepage.",
+    "Private editorial archive not published; remaining logo/visual assets require source readback. Desktop/mobile browser and external media delivery pending."
+  ],
+  "budget": "EUR 0; existing public Pages; no new paid resources or workflows; billing invoice not independently visible",
+  "hq_runtime": "SYNC_PENDING"
+}
