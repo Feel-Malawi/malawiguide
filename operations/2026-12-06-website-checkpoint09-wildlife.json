@@ -1,0 +1,27 @@
+{
+  "project_id": "africa-guide",
+  "scope": "Checkpoint 09 Wildlife Sprint 1 public text projection",
+  "owner_decision": "africa-guide-v7-website-checkpoint09-owner-20261206",
+  "source_base": "48fefc3cda9e2ba09510bb7591248fb5fe8458df",
+  "state": "SOURCE_RELEASE_PENDING_PROVIDER_READBACK",
+  "source_original": {
+    "library_file_id": "file_00000000088c8210ad3047270e2d41d3",
+    "bytes": 370303,
+    "private_archive_commit": "4f0623c445bd17b8779a9d95d144def90c855845",
+    "private_blob": "769b836542b63b5b660ad71f9ebb2377063484bd"
+  },
+  "public_projection": {
+    "profiles": 92,
+    "selected_photos": 86,
+    "missing_photos": 6,
+    "article_excerpts": 20,
+    "private_production_packages": 20,
+    "caption_carousel_reel_visual_brief_dates_removed_from_public": true,
+    "syntax_pass": true,
+    "site_back_link": true
+  },
+  "food_status": "Latest Food Sprint 1 exact source unavailable to read/materialize; retain verified Taste V2 rather than invent or overwrite",
+  "publication": "No social publication, no new imagery; existing noindex and aesthetic retained",
+  "budget": "EUR 0; existing public GitHub Pages; no new services",
+  "next": "Verify Pages provider and public desktop/mobile; private handoff to Editorial 24 Months."
+}
