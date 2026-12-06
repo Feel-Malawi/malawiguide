@@ -1,4 +1,4 @@
-# Feel Malawi — Dynamic identity v1
+# Feel Malawi — Dynamic identity v1.1
 
 Approved brand: Feel Malawi. Manifesto: **One country. Many colours. Endless feelings.** Payoff: **Don't just visit. Feel it.** Retire the 101 brand concept. Preserve all site routes, photographs, weather and editorial engines.
 
@@ -17,7 +17,7 @@ Concept 08 baobab and stacked lettering; the geometric fill from concept 03 is i
 - people: #531451, #8c235e, #b64a28, #a85b1b, #a33956
 - live: #07525b, #157d83, #005c73, #1f8d92, #388b8c
 
-Lake blue is explicitly approved. Other semantic assignments follow the approved dynamic identity principle: Safari olive, Highlands forest and earth, Culture terracotta, Taste sunset, Escape neutral, Adventure pop, People magenta, LIVE teal. Use the same polygon geometry for headlines and variants, not backgrounds everywhere; body text stays readable. Dark surfaces use lighter variants of the same hues. Logo variants are self-contained SVGs. No third-party font or runtime dependencies.
+Lake blue is explicitly approved. Other semantic assignments follow the approved dynamic identity principle: Safari olive, Highlands forest and earth, Culture terracotta, Taste sunset, Escape neutral, Adventure pop, People magenta, LIVE teal. Preserve every original V7 section background, original heading typography and ordinary text colour. Apply the same polygon geometry to only one significant word in a multi-word heading, like Feel (solid) Malawi (patterned). Lake headings use blue: A world of (solid) blue (patterned). The manifesto accents only colours; the hero accents Malawi. Single-word headings remain solid. Dark surfaces use lighter variants of the same hues. Never apply the pattern to body copy, navigation, or a full heading. Logo variants are self-contained SVGs. No third-party font or runtime dependencies.
 
 ## Implementation
 Both V7 HTML entrypoints load shared CSS and JS. Route/category matching applies palettes, including filtered destinations. Keep editorial headings, photographs, maps, existing navigation and features. No new hosting or subscriptions. Visual QA on mobile/desktop and public Pages readback are required before final acceptance.

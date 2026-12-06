@@ -16,21 +16,13 @@
 .footer .fm-brand img{width:160px;height:auto;max-height:none;object-fit:contain}
 .footer .fm-brand .fm-logo-light{display:none!important}
 .footer .fm-brand .fm-logo-dark{display:block!important}
-.fm-title{font-family:var(--display,system-ui),system-ui,-apple-system,sans-serif!important;font-weight:800!important;letter-spacing:-.055em!important}
-.fm-title em{font-family:inherit;font-style:normal}
+/* Keep V7's existing backgrounds, headline typography and normal text colours.
+   One accent word only; the heading itself is never clipped or recoloured. */
 @supports ((background-clip:text) or (-webkit-background-clip:text)){
-.fm-title{background-image:var(--fm-pattern);background-color:var(--fm-accent,#183e35);background-size:auto 1em;background-repeat:repeat;-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent}
-.fm-title[data-fm-on-dark]{background-image:var(--fm-pattern-dark);background-color:#f8edd2}
-.fm-title em{color:inherit!important;-webkit-text-fill-color:inherit}
+.fm-accent-word{background-image:var(--fm-pattern);background-color:var(--fm-accent,#183e35);background-size:auto 1em;background-repeat:repeat;-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent}
+.fm-accent-word[data-fm-on-dark]{background-image:var(--fm-pattern-dark);background-color:#f8edd2}
 }
-.mg7-scene-copy{background:#fffaf0;color:var(--fm-accent,#173e35)}
-.mg7-scene-copy h2{color:var(--fm-accent,#173e35)}
-.mg7-scene-copy .mg7-outline{border-color:var(--fm-accent,#173e35);color:var(--fm-accent,#173e35)}
-.mg7-scene-copy .mg7-chapter-number{color:var(--fm-accent,#173e35)}
 .fm-footer-manifesto{font-weight:750;margin:8px 0 16px}
-#app [data-fm-theme] .eyebrow,#app [data-fm-theme] .mg7-overline{color:var(--fm-accent)}
-#app .mg7-hero .mg7-overline{color:inherit}
-.fm-manifesto{max-width:15ch}
-@media(max-width:680px){.top .fm-brand{max-width:94px;height:52px}.top .fm-brand img{max-width:94px}.mg7-scene-copy h2.fm-title{font-size:clamp(46px,12vw,68px)}}
-@media(forced-colors:active){.fm-title{background:none!important;color:CanvasText!important;-webkit-text-fill-color:CanvasText!important}}
-@media print{.fm-title{background:none!important;color:#173e35!important;-webkit-text-fill-color:#173e35!important}}
+@media(max-width:680px){.top .fm-brand{max-width:94px;height:52px}.top .fm-brand img{max-width:94px}}
+@media(forced-colors:active){.fm-accent-word{background:none!important;color:CanvasText!important;-webkit-text-fill-color:CanvasText!important}}
+@media print{.fm-accent-word{background:none!important;color:inherit!important;-webkit-text-fill-color:currentColor!important}}
