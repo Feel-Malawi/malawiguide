@@ -5,7 +5,7 @@ function fmApplyThemeV1(route,cat,seed){
  const [r,id,area]=String(route||'home').split('/');
  let theme=r==='discover'?fmThemeV1(cat&&cat!=='All'?cat:id):r==='place'?fmThemeV1((seed.find(p=>p.id===id)?.cat||'')+' '+id):r==='area'?fmThemeV1(id):r==='top10'?fmThemeV1(area&&area!=='malawi'?area:({beaches:'lake',eat:'taste',stay:'escape',do:'adventure'}[id]||id)):fmThemeV1(r);
  root.dataset.fmTheme=theme;
- const groups=[['.mg7-lake','lake'],['.mg7-wild','wild'],['.mg7-high','high'],['.mg7-culture','culture'],['.mg7-luxury,.mg-stays','escape'],['.mg7-plan','adventure'],['.mg7-watch,.mg7-live-camera-section','live'],['.mg6-local,.mg7-people','people'],['.mg7-intro,.mg7-places,.mg7-top-home,.mg7-home-map','master']];
+ const groups=[['.mg7-lake','lake'],['.mg7-wild','wild'],['.mg7-high','high'],['.mg7-culture','culture'],['.mg7-luxury,.mg-stays','escape'],['.mg7-plan','adventure'],['.mg7-watch,.mg7-live-camera-section','live'],['.mg6-local,.mg7-people','people'],['.mg7-intro,.mg7-top-home','green'],['.mg7-places','lake'],['.mg7-home-map','master']];
  for(const [selector,t] of groups)root.querySelectorAll(selector).forEach(n=>n.dataset.fmTheme=t);
  // Headings retain their original CSS. Wrap just one meaningful word in the pattern.
  const titles='.mg7-hero h1,.mg7-scene-copy h2,.mg7-section-head h2,.mg7-intro h2,.mg7-luxury-intro h2,.mg7-plan h2,.subhead h1,.mg7-article-intro h1,.chapter-head h2,.mg-south-feature-heading h2';
