@@ -1,4 +1,4 @@
 {
-  "request_id": "gfs-20261206-06CAT-recovery",
-  "purpose": "Read-only recovery of missed 06 CAT weather refresh; existing provider and standard public runner; no recurring schedule changes"
+  "request_id": "gfs-20261206-20CAT",
+  "purpose": "Scheduled read-only NOAA GFS export"
 }
