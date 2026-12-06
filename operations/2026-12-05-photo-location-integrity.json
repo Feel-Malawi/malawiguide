@@ -1,6 +1,6 @@
 {
   "project_id": "africa-guide",
-  "source_base": "33c4a6264d6e1c3f37275fb5bc03e5350b3321ff",
+  "source_base": "152ee08862b994ec9c08a8c1c50915d93936421a",
   "decision_event": "africa-guide-v7-photo-location-integrity-owner-decision-20261205",
   "state": "STAGED_BROWSER_QA_PASS",
   "acquired": {
@@ -191,7 +191,7 @@
         "status": "source-matched",
         "src": "assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
         "alt": "Mangochi lakeshore · Conforzi Beach House — Lakefront",
-        "source": "http://127.0.0.1:34893/assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
+        "source": "http://127.0.0.1:44913/assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
         "context": false
       },
       "card": {
@@ -199,7 +199,7 @@
         "status": "source-matched",
         "src": "assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
         "alt": "Mangochi lakeshore · Conforzi Beach House — Lakefront",
-        "source": "http://127.0.0.1:34893/assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
+        "source": "http://127.0.0.1:44913/assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
         "context": false
       },
       "top": {
@@ -207,7 +207,7 @@
         "status": "source-matched",
         "src": "assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
         "alt": "Mangochi lakeshore · Conforzi Beach House — Lakefront",
-        "source": "http://127.0.0.1:34893/assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
+        "source": "http://127.0.0.1:44913/assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
         "context": false
       }
     },
@@ -481,7 +481,7 @@
         "status": "source-matched",
         "src": "assets/images/destinations/mount-mulanje-hero-8699.jpeg",
         "alt": "Mount Mulanje — tea fields and mountain at sunset",
-        "source": "http://127.0.0.1:34893/assets/images/destinations/mount-mulanje-hero-8699.jpeg",
+        "source": "http://127.0.0.1:44913/assets/images/destinations/mount-mulanje-hero-8699.jpeg",
         "context": false
       },
       "card": {
@@ -489,7 +489,7 @@
         "status": "source-matched",
         "src": "assets/images/destinations/mount-mulanje-hero-8699.jpeg",
         "alt": "Mount Mulanje — tea fields and mountain at sunset",
-        "source": "http://127.0.0.1:34893/assets/images/destinations/mount-mulanje-hero-8699.jpeg",
+        "source": "http://127.0.0.1:44913/assets/images/destinations/mount-mulanje-hero-8699.jpeg",
         "context": false
       },
       "top": {
@@ -497,7 +497,7 @@
         "status": "source-matched",
         "src": "assets/images/destinations/mount-mulanje-hero-8699.jpeg",
         "alt": "Mount Mulanje — tea fields and mountain at sunset",
-        "source": "http://127.0.0.1:34893/assets/images/destinations/mount-mulanje-hero-8699.jpeg",
+        "source": "http://127.0.0.1:44913/assets/images/destinations/mount-mulanje-hero-8699.jpeg",
         "context": false
       }
     },
@@ -539,7 +539,7 @@
         "status": "source-matched",
         "src": "assets/images/destinations/thyolo-tea-hero-8716.jpeg",
         "alt": "Tea estates and flowering gardens",
-        "source": "http://127.0.0.1:34893/assets/images/destinations/thyolo-tea-hero-8716.jpeg",
+        "source": "http://127.0.0.1:44913/assets/images/destinations/thyolo-tea-hero-8716.jpeg",
         "context": false
       },
       "card": {
@@ -547,7 +547,7 @@
         "status": "source-matched",
         "src": "assets/images/destinations/thyolo-tea-hero-8716.jpeg",
         "alt": "Tea estates and flowering gardens",
-        "source": "http://127.0.0.1:34893/assets/images/destinations/thyolo-tea-hero-8716.jpeg",
+        "source": "http://127.0.0.1:44913/assets/images/destinations/thyolo-tea-hero-8716.jpeg",
         "context": false
       },
       "top": {
@@ -555,7 +555,7 @@
         "status": "source-matched",
         "src": "assets/images/destinations/thyolo-tea-hero-8716.jpeg",
         "alt": "Tea estates and flowering gardens",
-        "source": "http://127.0.0.1:34893/assets/images/destinations/thyolo-tea-hero-8716.jpeg",
+        "source": "http://127.0.0.1:44913/assets/images/destinations/thyolo-tea-hero-8716.jpeg",
         "context": false
       }
     },
@@ -713,7 +713,7 @@
         "status": "source-matched",
         "src": "assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
         "alt": "Conforzi Lake House — Pool veranda",
-        "source": "http://127.0.0.1:34893/assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
+        "source": "http://127.0.0.1:44913/assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
         "context": false
       },
       "card": {
@@ -721,7 +721,7 @@
         "status": "source-matched",
         "src": "assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
         "alt": "Conforzi Lake House — Pool veranda",
-        "source": "http://127.0.0.1:34893/assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
+        "source": "http://127.0.0.1:44913/assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
         "context": false
       },
       "top": {
@@ -729,7 +729,7 @@
         "status": "source-matched",
         "src": "assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
         "alt": "Conforzi Lake House — Pool veranda",
-        "source": "http://127.0.0.1:34893/assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
+        "source": "http://127.0.0.1:44913/assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
         "context": false
       }
     },
@@ -742,7 +742,7 @@
         "status": "source-matched",
         "src": "assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
         "alt": "Conforzi Beach House — Pool facade wide",
-        "source": "http://127.0.0.1:34893/assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
+        "source": "http://127.0.0.1:44913/assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
         "context": false
       },
       "card": {
@@ -750,7 +750,7 @@
         "status": "source-matched",
         "src": "assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
         "alt": "Conforzi Beach House — Pool facade wide",
-        "source": "http://127.0.0.1:34893/assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
+        "source": "http://127.0.0.1:44913/assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
         "context": false
       },
       "top": {
@@ -758,7 +758,7 @@
         "status": "source-matched",
         "src": "assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
         "alt": "Conforzi Beach House — Pool facade wide",
-        "source": "http://127.0.0.1:34893/assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
+        "source": "http://127.0.0.1:44913/assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
         "context": false
       }
     },
@@ -1989,7 +1989,7 @@
         "status": "missing",
         "src": null,
         "alt": null,
-        "source": "https://www.mangodrift.com/",
+        "source": "https://visitmalawi.mw/directories/mango-drift/",
         "context": false
       },
       "card": {
@@ -1997,7 +1997,7 @@
         "status": "missing",
         "src": null,
         "alt": null,
-        "source": "https://www.mangodrift.com/",
+        "source": "https://visitmalawi.mw/directories/mango-drift/",
         "context": false
       },
       "top": {
@@ -2005,7 +2005,7 @@
         "status": "missing",
         "src": null,
         "alt": null,
-        "source": "https://www.mangodrift.com/",
+        "source": "https://visitmalawi.mw/directories/mango-drift/",
         "context": false
       }
     },
@@ -2569,7 +2569,7 @@
         "status": "missing",
         "src": null,
         "alt": null,
-        "source": "https://greensafaris.com/kaya-mawa/accommodation.php",
+        "source": "https://greensafaris.com/kaya-mawa/accommodation",
         "context": false
       },
       "card": {
@@ -2577,7 +2577,7 @@
         "status": "missing",
         "src": null,
         "alt": null,
-        "source": "https://greensafaris.com/kaya-mawa/accommodation.php",
+        "source": "https://greensafaris.com/kaya-mawa/accommodation",
         "context": false
       },
       "top": {
@@ -2585,7 +2585,7 @@
         "status": "missing",
         "src": null,
         "alt": null,
-        "source": "https://greensafaris.com/kaya-mawa/accommodation.php",
+        "source": "https://greensafaris.com/kaya-mawa/accommodation",
         "context": false
       }
     },
@@ -2627,7 +2627,7 @@
         "status": "missing",
         "src": null,
         "alt": null,
-        "source": "https://www.malawitourism.com/regions/south-malawi/mount-mulanje/africawildtruck-camp-lodge/",
+        "source": "https://www.africawildtruck.com/en/lodge-camp/",
         "context": false
       },
       "card": {
@@ -2635,7 +2635,7 @@
         "status": "missing",
         "src": null,
         "alt": null,
-        "source": "https://www.malawitourism.com/regions/south-malawi/mount-mulanje/africawildtruck-camp-lodge/",
+        "source": "https://www.africawildtruck.com/en/lodge-camp/",
         "context": false
       },
       "top": {
@@ -2643,7 +2643,7 @@
         "status": "missing",
         "src": null,
         "alt": null,
-        "source": "https://www.malawitourism.com/regions/south-malawi/mount-mulanje/africawildtruck-camp-lodge/",
+        "source": "https://www.africawildtruck.com/en/lodge-camp/",
         "context": false
       }
     },
@@ -2685,7 +2685,7 @@
         "status": "missing",
         "src": null,
         "alt": null,
-        "source": "https://www.kumbali.com/the-bush",
+        "source": "https://buariverlodge.com/",
         "context": false
       },
       "card": {
@@ -2693,7 +2693,7 @@
         "status": "missing",
         "src": null,
         "alt": null,
-        "source": "https://www.kumbali.com/the-bush",
+        "source": "https://buariverlodge.com/",
         "context": false
       },
       "top": {
@@ -2701,7 +2701,7 @@
         "status": "missing",
         "src": null,
         "alt": null,
-        "source": "https://www.kumbali.com/the-bush",
+        "source": "https://buariverlodge.com/",
         "context": false
       }
     },
@@ -2743,7 +2743,7 @@
         "status": "missing",
         "src": null,
         "alt": null,
-        "source": "https://www.kumbali.com/the-bush",
+        "source": "https://rafikicamp.com/",
         "context": false
       },
       "card": {
@@ -2751,7 +2751,7 @@
         "status": "missing",
         "src": null,
         "alt": null,
-        "source": "https://www.kumbali.com/the-bush",
+        "source": "https://rafikicamp.com/",
         "context": false
       },
       "top": {
@@ -2759,7 +2759,7 @@
         "status": "missing",
         "src": null,
         "alt": null,
-        "source": "https://www.kumbali.com/the-bush",
+        "source": "https://rafikicamp.com/",
         "context": false
       }
     },
@@ -2772,7 +2772,7 @@
         "status": "missing",
         "src": null,
         "alt": null,
-        "source": "https://visitmalawi.mw/where-to-stay/",
+        "source": "https://www.sunbirdmalawi.com/hotels/sunbird-livingstonia.html",
         "context": false
       },
       "card": {
@@ -2780,7 +2780,7 @@
         "status": "missing",
         "src": null,
         "alt": null,
-        "source": "https://visitmalawi.mw/where-to-stay/",
+        "source": "https://www.sunbirdmalawi.com/hotels/sunbird-livingstonia.html",
         "context": false
       },
       "top": {
@@ -2788,7 +2788,7 @@
         "status": "missing",
         "src": null,
         "alt": null,
-        "source": "https://visitmalawi.mw/where-to-stay/",
+        "source": "https://www.sunbirdmalawi.com/hotels/sunbird-livingstonia.html",
         "context": false
       }
     },
@@ -2830,7 +2830,7 @@
         "status": "missing",
         "src": null,
         "alt": null,
-        "source": "https://www.malawitourism.com/regions/north-malawi/chintheche/sunbird-chintheche/",
+        "source": "https://www.sunbirdmalawi.com/hotels/sunbird-chintheche.html",
         "context": false
       },
       "card": {
@@ -2838,7 +2838,7 @@
         "status": "missing",
         "src": null,
         "alt": null,
-        "source": "https://www.malawitourism.com/regions/north-malawi/chintheche/sunbird-chintheche/",
+        "source": "https://www.sunbirdmalawi.com/hotels/sunbird-chintheche.html",
         "context": false
       },
       "top": {
@@ -2846,7 +2846,7 @@
         "status": "missing",
         "src": null,
         "alt": null,
-        "source": "https://www.malawitourism.com/regions/north-malawi/chintheche/sunbird-chintheche/",
+        "source": "https://www.sunbirdmalawi.com/hotels/sunbird-chintheche.html",
         "context": false
       }
     },
@@ -2917,7 +2917,7 @@
         "status": "missing",
         "src": null,
         "alt": null,
-        "source": "https://www.malawitourism.com/accommodation/",
+        "source": "https://cawsmw.com/places/nyika-national-park/chelinda-camp/",
         "context": false
       },
       "card": {
@@ -2925,7 +2925,7 @@
         "status": "missing",
         "src": null,
         "alt": null,
-        "source": "https://www.malawitourism.com/accommodation/",
+        "source": "https://cawsmw.com/places/nyika-national-park/chelinda-camp/",
         "context": false
       },
       "top": {
@@ -2933,7 +2933,7 @@
         "status": "missing",
         "src": null,
         "alt": null,
-        "source": "https://www.malawitourism.com/accommodation/",
+        "source": "https://cawsmw.com/places/nyika-national-park/chelinda-camp/",
         "context": false
       }
     },
@@ -3004,7 +3004,7 @@
         "status": "missing",
         "src": null,
         "alt": null,
-        "source": "https://www.malawitourism.com/regions/south-malawi/blantyre-limbe/sunbird-mount-soche/",
+        "source": "https://www.sunbirdmalawi.com/hotels/sunbird-mount-soche.html",
         "context": false
       },
       "card": {
@@ -3012,7 +3012,7 @@
         "status": "missing",
         "src": null,
         "alt": null,
-        "source": "https://www.malawitourism.com/regions/south-malawi/blantyre-limbe/sunbird-mount-soche/",
+        "source": "https://www.sunbirdmalawi.com/hotels/sunbird-mount-soche.html",
         "context": false
       },
       "top": {
@@ -3020,7 +3020,7 @@
         "status": "missing",
         "src": null,
         "alt": null,
-        "source": "https://www.malawitourism.com/regions/south-malawi/blantyre-limbe/sunbird-mount-soche/",
+        "source": "https://www.sunbirdmalawi.com/hotels/sunbird-mount-soche.html",
         "context": false
       }
     },
