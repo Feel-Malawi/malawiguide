@@ -1,6 +1,6 @@
 {
   "project_id": "africa-guide",
-  "source_base": "341d500f5c72c45d4fbdebe309cd53408f7c2925",
+  "source_base": "af13a0514a2093bc5a7820fe15968c52e384aef5",
   "decision_event": "africa-guide-v7-photo-location-integrity-owner-decision-20261205",
   "state": "STAGED_BROWSER_QA_PASS",
   "acquired": {
@@ -54,7 +54,7 @@
       "height": 790,
       "sha256": "07f1c098f408b2010adc8f07442e51af39d27fdf7f58bc5b66bdbf118de0c896",
       "bytes": 639327,
-      "sourceDescription": "Fort Johnston in present day Mangochi, Malawi"
+      "sourceDescription": "National Archives of Malawi source page identifies the historic fort atop Mangochi mountain inside Mangochi Forest Reserve."
     },
     "dzalanyama-forest-reserve": {
       "url": "assets/images/commons-originals/c81c5341a1a27beacd5f972341ace0c4f7c8cdc2ba1434eea06f156c8c14a245.jpg",
@@ -68,20 +68,74 @@
       "sha256": "c81c5341a1a27beacd5f972341ace0c4f7c8cdc2ba1434eea06f156c8c14a245",
       "bytes": 109167,
       "sourceDescription": "Dzalanyama protected forest reserve illegal deforestation"
+    },
+    "chongoni-rock-art-area": {
+      "url": "assets/images/commons-originals/5244fe635397b3a3b4b4a5b6439542d5456cab4b992e6db398000e198d08f8fb.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chongoni_Rock-Art_Area-110126.jpg",
+      "title": "Chongoni Rock-Art Area (UNESCO archive)",
+      "author": "Lazare Eloundou Assomo / UNESCO",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "width": 2048,
+      "height": 1536,
+      "sha256": "5244fe635397b3a3b4b4a5b6439542d5456cab4b992e6db398000e198d08f8fb",
+      "bytes": 1636127,
+      "sourceDescription": "Chongoni Rock-Art Area (Malawi)"
+    },
+    "chizumulu-island": {
+      "url": "assets/images/commons-originals/9315d7e4497c0ffacd1bb70ac12967ad17365a6c0423d6216783a853f3a52c1e.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:ISS023-E-35151_-_View_of_Earth_-_Lake_Malawi_-_Likoma_-_Ilha_Chizumulu_%28cropped%29.jpg",
+      "title": "Chizumulu and Likoma from orbit (2010)",
+      "author": "Earth Science and Remote Sensing Unit ,   Lyndon B. Johnson Space Center (NASA)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "width": 1531,
+      "height": 1078,
+      "sha256": "9315d7e4497c0ffacd1bb70ac12967ad17365a6c0423d6216783a853f3a52c1e",
+      "bytes": 373480,
+      "sourceDescription": "View of Earth taken during ISS Expedition 23.  Lake Malawi , island Likoma, Ilha Chizumulu, lake shore of  Mozambique ."
+    },
+    "ntchisi-forest-reserve": {
+      "url": "assets/images/commons-originals/1a3c4752788cebe64470ba34b6a855bc0f23e21c7ab1e47b2a4352a8e255d434.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Wiki_nchisiforest.jpg",
+      "title": "Indigenous rainforest, Ntchisi Forest Reserve",
+      "author": "Dr. Thomas Wagner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "width": 1024,
+      "height": 682,
+      "sha256": "1a3c4752788cebe64470ba34b6a855bc0f23e21c7ab1e47b2a4352a8e255d434",
+      "bytes": 576193,
+      "sourceDescription": "Nchisi Forest Reserve. Indigenous rain forest"
+    },
+    "chitimba": {
+      "url": "assets/images/commons-originals/7705b41b51e24eef67f00e4be3d4c064944ee05f2b520b762f28d1ef82e8c18e.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chitimba_%286645764577%29.jpg",
+      "title": "Chitimba (archival photograph, 2011)",
+      "author": "Martijn.Munneke  from Netherlands",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "width": 1280,
+      "height": 960,
+      "sha256": "7705b41b51e24eef67f00e4be3d4c064944ee05f2b520b762f28d1ef82e8c18e",
+      "bytes": 430991,
+      "sourceDescription": "Chitimba \n \nMalawi"
+    },
+    "the-makokola-retreat": {
+      "url": "assets/images/commons-originals/7735e340194502fa6a4d2483d44c5755aae9cb18f9d997c758783d93ec00ea47.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Club_Makokola%2C_Malawi.jpg",
+      "title": "Club Makokola, now the Makokola Retreat (2011 archival photograph)",
+      "author": "Felefuchs",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "width": 720,
+      "height": 540,
+      "sha256": "7735e340194502fa6a4d2483d44c5755aae9cb18f9d997c758783d93ec00ea47",
+      "bytes": 58036,
+      "sourceDescription": "Club Makokola in Mangochi, Malawi along Lake Malawi."
     }
   },
-  "unresolved_candidates": [
-    {
-      "id": "chongoni-rock-art-area",
-      "source": "Chongoni Rock-Art Area-110126.jpg",
-      "error": "license not approved CC BY-SA 3.0 igo"
-    },
-    {
-      "id": "chizumulu-island",
-      "source": "ISS023-E-35151 - View of Earth - Lake Malawi - Likoma - Ilha Chizumulu (cropped).jpg",
-      "error": "artist mismatch Earth Science and Remote Sensing Unit ,   Lyndon B. Johnson Space Center"
-    }
-  ],
+  "unresolved_candidates": [],
   "policy": "No misleading regional or property substitute. Source-matched photo or explicit official source link.",
   "production_modified": false,
   "upscale": false,
@@ -124,7 +178,7 @@
         "status": "source-matched",
         "src": "assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
         "alt": "Mangochi lakeshore · Conforzi Beach House — Lakefront",
-        "source": "http://127.0.0.1:46149/assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
+        "source": "http://127.0.0.1:40157/assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
         "context": false
       },
       "card": {
@@ -132,7 +186,7 @@
         "status": "source-matched",
         "src": "assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
         "alt": "Mangochi lakeshore · Conforzi Beach House — Lakefront",
-        "source": "http://127.0.0.1:46149/assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
+        "source": "http://127.0.0.1:40157/assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
         "context": false
       },
       "top": {
@@ -140,7 +194,7 @@
         "status": "source-matched",
         "src": "assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
         "alt": "Mangochi lakeshore · Conforzi Beach House — Lakefront",
-        "source": "http://127.0.0.1:46149/assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
+        "source": "http://127.0.0.1:40157/assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
         "context": false
       }
     },
@@ -414,7 +468,7 @@
         "status": "source-matched",
         "src": "assets/images/destinations/mount-mulanje-hero-8699.jpeg",
         "alt": "Mount Mulanje — tea fields and mountain at sunset",
-        "source": "http://127.0.0.1:46149/assets/images/destinations/mount-mulanje-hero-8699.jpeg",
+        "source": "http://127.0.0.1:40157/assets/images/destinations/mount-mulanje-hero-8699.jpeg",
         "context": false
       },
       "card": {
@@ -422,7 +476,7 @@
         "status": "source-matched",
         "src": "assets/images/destinations/mount-mulanje-hero-8699.jpeg",
         "alt": "Mount Mulanje — tea fields and mountain at sunset",
-        "source": "http://127.0.0.1:46149/assets/images/destinations/mount-mulanje-hero-8699.jpeg",
+        "source": "http://127.0.0.1:40157/assets/images/destinations/mount-mulanje-hero-8699.jpeg",
         "context": false
       },
       "top": {
@@ -430,7 +484,7 @@
         "status": "source-matched",
         "src": "assets/images/destinations/mount-mulanje-hero-8699.jpeg",
         "alt": "Mount Mulanje — tea fields and mountain at sunset",
-        "source": "http://127.0.0.1:46149/assets/images/destinations/mount-mulanje-hero-8699.jpeg",
+        "source": "http://127.0.0.1:40157/assets/images/destinations/mount-mulanje-hero-8699.jpeg",
         "context": false
       }
     },
@@ -472,7 +526,7 @@
         "status": "source-matched",
         "src": "assets/images/destinations/thyolo-tea-hero-8716.jpeg",
         "alt": "Tea estates and flowering gardens",
-        "source": "http://127.0.0.1:46149/assets/images/destinations/thyolo-tea-hero-8716.jpeg",
+        "source": "http://127.0.0.1:40157/assets/images/destinations/thyolo-tea-hero-8716.jpeg",
         "context": false
       },
       "card": {
@@ -480,7 +534,7 @@
         "status": "source-matched",
         "src": "assets/images/destinations/thyolo-tea-hero-8716.jpeg",
         "alt": "Tea estates and flowering gardens",
-        "source": "http://127.0.0.1:46149/assets/images/destinations/thyolo-tea-hero-8716.jpeg",
+        "source": "http://127.0.0.1:40157/assets/images/destinations/thyolo-tea-hero-8716.jpeg",
         "context": false
       },
       "top": {
@@ -488,7 +542,7 @@
         "status": "source-matched",
         "src": "assets/images/destinations/thyolo-tea-hero-8716.jpeg",
         "alt": "Tea estates and flowering gardens",
-        "source": "http://127.0.0.1:46149/assets/images/destinations/thyolo-tea-hero-8716.jpeg",
+        "source": "http://127.0.0.1:40157/assets/images/destinations/thyolo-tea-hero-8716.jpeg",
         "context": false
       }
     },
@@ -527,26 +581,26 @@
       "cat": "Culture",
       "hero": {
         "id": "chongoni-rock-art-area",
-        "status": "missing",
-        "src": null,
-        "alt": null,
-        "source": "https://whc.unesco.org/en/list/476/",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/5244fe635397b3a3b4b4a5b6439542d5456cab4b992e6db398000e198d08f8fb.jpg",
+        "alt": "Chongoni Rock-Art Area (UNESCO archive)",
+        "source": "https://commons.wikimedia.org/wiki/File:Chongoni_Rock-Art_Area-110126.jpg",
         "context": false
       },
       "card": {
         "id": "chongoni-rock-art-area",
-        "status": "missing",
-        "src": null,
-        "alt": null,
-        "source": "https://whc.unesco.org/en/list/476/",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/5244fe635397b3a3b4b4a5b6439542d5456cab4b992e6db398000e198d08f8fb.jpg",
+        "alt": "Chongoni Rock-Art Area (UNESCO archive)",
+        "source": "https://commons.wikimedia.org/wiki/File:Chongoni_Rock-Art_Area-110126.jpg",
         "context": false
       },
       "top": {
         "id": "chongoni-rock-art-area",
-        "status": "missing",
-        "src": null,
-        "alt": null,
-        "source": "https://whc.unesco.org/en/list/476/",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/5244fe635397b3a3b4b4a5b6439542d5456cab4b992e6db398000e198d08f8fb.jpg",
+        "alt": "Chongoni Rock-Art Area (UNESCO archive)",
+        "source": "https://commons.wikimedia.org/wiki/File:Chongoni_Rock-Art_Area-110126.jpg",
         "context": false
       }
     },
@@ -646,7 +700,7 @@
         "status": "source-matched",
         "src": "assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
         "alt": "Conforzi Lake House — Pool veranda",
-        "source": "http://127.0.0.1:46149/assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
+        "source": "http://127.0.0.1:40157/assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
         "context": false
       },
       "card": {
@@ -654,7 +708,7 @@
         "status": "source-matched",
         "src": "assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
         "alt": "Conforzi Lake House — Pool veranda",
-        "source": "http://127.0.0.1:46149/assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
+        "source": "http://127.0.0.1:40157/assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
         "context": false
       },
       "top": {
@@ -662,7 +716,7 @@
         "status": "source-matched",
         "src": "assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
         "alt": "Conforzi Lake House — Pool veranda",
-        "source": "http://127.0.0.1:46149/assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
+        "source": "http://127.0.0.1:40157/assets/images/conforzi/lake-house/conforzi-84b044511cd4bd3d.webp",
         "context": false
       }
     },
@@ -675,7 +729,7 @@
         "status": "source-matched",
         "src": "assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
         "alt": "Conforzi Beach House — Pool facade wide",
-        "source": "http://127.0.0.1:46149/assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
+        "source": "http://127.0.0.1:40157/assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
         "context": false
       },
       "card": {
@@ -683,7 +737,7 @@
         "status": "source-matched",
         "src": "assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
         "alt": "Conforzi Beach House — Pool facade wide",
-        "source": "http://127.0.0.1:46149/assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
+        "source": "http://127.0.0.1:40157/assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
         "context": false
       },
       "top": {
@@ -691,7 +745,7 @@
         "status": "source-matched",
         "src": "assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
         "alt": "Conforzi Beach House — Pool facade wide",
-        "source": "http://127.0.0.1:46149/assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
+        "source": "http://127.0.0.1:40157/assets/images/conforzi/beach-house/conforzi-fedece28cf784109.webp",
         "context": false
       }
     },
@@ -1252,26 +1306,26 @@
       "cat": "Mountains",
       "hero": {
         "id": "ntchisi-forest-reserve",
-        "status": "missing",
-        "src": null,
-        "alt": null,
-        "source": "https://www.malawitourism.com/regions/central-malawi/",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/1a3c4752788cebe64470ba34b6a855bc0f23e21c7ab1e47b2a4352a8e255d434.jpg",
+        "alt": "Indigenous rainforest, Ntchisi Forest Reserve",
+        "source": "https://commons.wikimedia.org/wiki/File:Wiki_nchisiforest.jpg",
         "context": false
       },
       "card": {
         "id": "ntchisi-forest-reserve",
-        "status": "missing",
-        "src": null,
-        "alt": null,
-        "source": "https://www.malawitourism.com/regions/central-malawi/",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/1a3c4752788cebe64470ba34b6a855bc0f23e21c7ab1e47b2a4352a8e255d434.jpg",
+        "alt": "Indigenous rainforest, Ntchisi Forest Reserve",
+        "source": "https://commons.wikimedia.org/wiki/File:Wiki_nchisiforest.jpg",
         "context": false
       },
       "top": {
         "id": "ntchisi-forest-reserve",
-        "status": "missing",
-        "src": null,
-        "alt": null,
-        "source": "https://www.malawitourism.com/regions/central-malawi/",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/1a3c4752788cebe64470ba34b6a855bc0f23e21c7ab1e47b2a4352a8e255d434.jpg",
+        "alt": "Indigenous rainforest, Ntchisi Forest Reserve",
+        "source": "https://commons.wikimedia.org/wiki/File:Wiki_nchisiforest.jpg",
         "context": false
       }
     },
@@ -1484,26 +1538,26 @@
       "cat": "Lake",
       "hero": {
         "id": "chizumulu-island",
-        "status": "missing",
-        "src": null,
-        "alt": null,
-        "source": "https://www.malawitourism.com/regions/north-malawi/likoma-island/",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/9315d7e4497c0ffacd1bb70ac12967ad17365a6c0423d6216783a853f3a52c1e.jpg",
+        "alt": "Chizumulu and Likoma from orbit (2010)",
+        "source": "https://commons.wikimedia.org/wiki/File:ISS023-E-35151_-_View_of_Earth_-_Lake_Malawi_-_Likoma_-_Ilha_Chizumulu_%28cropped%29.jpg",
         "context": false
       },
       "card": {
         "id": "chizumulu-island",
-        "status": "missing",
-        "src": null,
-        "alt": null,
-        "source": "https://www.malawitourism.com/regions/north-malawi/likoma-island/",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/9315d7e4497c0ffacd1bb70ac12967ad17365a6c0423d6216783a853f3a52c1e.jpg",
+        "alt": "Chizumulu and Likoma from orbit (2010)",
+        "source": "https://commons.wikimedia.org/wiki/File:ISS023-E-35151_-_View_of_Earth_-_Lake_Malawi_-_Likoma_-_Ilha_Chizumulu_%28cropped%29.jpg",
         "context": false
       },
       "top": {
         "id": "chizumulu-island",
-        "status": "missing",
-        "src": null,
-        "alt": null,
-        "source": "https://www.malawitourism.com/regions/north-malawi/likoma-island/",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/9315d7e4497c0ffacd1bb70ac12967ad17365a6c0423d6216783a853f3a52c1e.jpg",
+        "alt": "Chizumulu and Likoma from orbit (2010)",
+        "source": "https://commons.wikimedia.org/wiki/File:ISS023-E-35151_-_View_of_Earth_-_Lake_Malawi_-_Likoma_-_Ilha_Chizumulu_%28cropped%29.jpg",
         "context": false
       }
     },
@@ -1542,26 +1596,26 @@
       "cat": "Lake",
       "hero": {
         "id": "chitimba",
-        "status": "missing",
-        "src": null,
-        "alt": null,
-        "source": "https://www.malawitourism.com/regions/north-malawi/",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/7705b41b51e24eef67f00e4be3d4c064944ee05f2b520b762f28d1ef82e8c18e.jpg",
+        "alt": "Chitimba (archival photograph, 2011)",
+        "source": "https://commons.wikimedia.org/wiki/File:Chitimba_%286645764577%29.jpg",
         "context": false
       },
       "card": {
         "id": "chitimba",
-        "status": "missing",
-        "src": null,
-        "alt": null,
-        "source": "https://www.malawitourism.com/regions/north-malawi/",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/7705b41b51e24eef67f00e4be3d4c064944ee05f2b520b762f28d1ef82e8c18e.jpg",
+        "alt": "Chitimba (archival photograph, 2011)",
+        "source": "https://commons.wikimedia.org/wiki/File:Chitimba_%286645764577%29.jpg",
         "context": false
       },
       "top": {
         "id": "chitimba",
-        "status": "missing",
-        "src": null,
-        "alt": null,
-        "source": "https://www.malawitourism.com/regions/north-malawi/",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/7705b41b51e24eef67f00e4be3d4c064944ee05f2b520b762f28d1ef82e8c18e.jpg",
+        "alt": "Chitimba (archival photograph, 2011)",
+        "source": "https://commons.wikimedia.org/wiki/File:Chitimba_%286645764577%29.jpg",
         "context": false
       }
     },
@@ -1803,26 +1857,26 @@
       "cat": "Stays",
       "hero": {
         "id": "the-makokola-retreat",
-        "status": "missing",
-        "src": null,
-        "alt": null,
-        "source": "https://makokola.com/",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/7735e340194502fa6a4d2483d44c5755aae9cb18f9d997c758783d93ec00ea47.jpg",
+        "alt": "Club Makokola, now the Makokola Retreat (2011 archival photograph)",
+        "source": "https://commons.wikimedia.org/wiki/File:Club_Makokola%2C_Malawi.jpg",
         "context": false
       },
       "card": {
         "id": "the-makokola-retreat",
-        "status": "missing",
-        "src": null,
-        "alt": null,
-        "source": "https://makokola.com/",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/7735e340194502fa6a4d2483d44c5755aae9cb18f9d997c758783d93ec00ea47.jpg",
+        "alt": "Club Makokola, now the Makokola Retreat (2011 archival photograph)",
+        "source": "https://commons.wikimedia.org/wiki/File:Club_Makokola%2C_Malawi.jpg",
         "context": false
       },
       "top": {
         "id": "the-makokola-retreat",
-        "status": "missing",
-        "src": null,
-        "alt": null,
-        "source": "https://makokola.com/",
+        "status": "source-matched",
+        "src": "assets/images/commons-originals/7735e340194502fa6a4d2483d44c5755aae9cb18f9d997c758783d93ec00ea47.jpg",
+        "alt": "Club Makokola, now the Makokola Retreat (2011 archival photograph)",
+        "source": "https://commons.wikimedia.org/wiki/File:Club_Makokola%2C_Malawi.jpg",
         "context": false
       }
     },
@@ -3277,6 +3331,134 @@
       }
     }
   ],
-  "source_matched": 36,
-  "exact_photo_pending": 74
+  "source_matched": 41,
+  "exact_photo_pending": 69,
+  "incremental_acquired": [
+    "chongoni-rock-art-area",
+    "chizumulu-island",
+    "ntchisi-forest-reserve",
+    "chitimba",
+    "the-makokola-retreat"
+  ],
+  "discovery_candidates": {
+    "chintheche": [
+      {
+        "file": "File:ISS023-E-35154 - View of Earth.jpg",
+        "description": "View of  Malawi  taken during ISS Expedition 23.  Lake Malawi , Mangwina, Ruvuo forest, Chintheche",
+        "author": "Earth Science and Remote Sensing Unit ,   Lyndon B. Johnson Space Center",
+        "license": "Public domain",
+        "width": 4256,
+        "height": 2913,
+        "source": "https://commons.wikimedia.org/wiki/File:ISS023-E-35154_-_View_of_Earth.jpg"
+      }
+    ],
+    "dedza-pottery": [],
+    "misuku-hills": [
+      {
+        "file": "File:Malawi relief location map.jpg",
+        "description": "Location map of  Malawi",
+        "author": "Zambezi_river_basin-fr.svg :  Sting  \n  Zambia_location_map.svg :  NordNordWest  \n derivative work:  Milenioscuro",
+        "license": "CC BY-SA 3.0",
+        "width": 945,
+        "height": 1937,
+        "source": "https://commons.wikimedia.org/wiki/File:Malawi_relief_location_map.jpg"
+      },
+      {
+        "file": "File:Polyptychus marshalli, male, underside. Malawi, N., Misuku Hills.jpg",
+        "description": "Polyptychus marshalli, male, underside. Malawi, N., Misuku Hills",
+        "author": "The Trustees of the Natural History Museum, London",
+        "license": "CC BY 3.0",
+        "width": 1600,
+        "height": 1067,
+        "source": "https://commons.wikimedia.org/wiki/File:Polyptychus_marshalli,_male,_underside._Malawi,_N.,_Misuku_Hills.jpg"
+      },
+      {
+        "file": "File:Polyptychus marshalli, male, upperside. Malawi, N., Misuku Hills.jpg",
+        "description": "Polyptychus marshalli, male, upperside. Malawi, N., Misuku Hills",
+        "author": "The Trustees of the Natural History Museum, London",
+        "license": "CC BY 3.0",
+        "width": 1600,
+        "height": 1067,
+        "source": "https://commons.wikimedia.org/wiki/File:Polyptychus_marshalli,_male,_upperside._Malawi,_N.,_Misuku_Hills.jpg"
+      },
+      {
+        "file": "File:Wernoryctes werneri (from projects.biodiversity.be) ID-3337.jpg",
+        "description": "",
+        "author": "Noël Mal",
+        "license": "CC BY-SA 4.0",
+        "width": 450,
+        "height": 602,
+        "source": "https://commons.wikimedia.org/wiki/File:Wernoryctes_werneri_(from_projects.biodiversity.be)_ID-3337.jpg"
+      },
+      {
+        "file": "File:Wernoryctes werneri (from projects.biodiversity.be) ID-3338.jpg",
+        "description": "",
+        "author": "Noël Mal",
+        "license": "CC BY-SA 4.0",
+        "width": 450,
+        "height": 796,
+        "source": "https://commons.wikimedia.org/wiki/File:Wernoryctes_werneri_(from_projects.biodiversity.be)_ID-3338.jpg"
+      }
+    ],
+    "elephant-marsh": [
+      {
+        "file": "File:Weg am Thyloescarpment.jpg",
+        "description": "Conreted ford under the mountain Thyolo on the east side of the Elephants Marsh in Malawi",
+        "author": "Dr. Ferdinand Groeger,  Ferdinand Groeger  at  German Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "width": 1139,
+        "height": 757,
+        "source": "https://commons.wikimedia.org/wiki/File:Weg_am_Thyloescarpment.jpg"
+      },
+      {
+        "file": "File:Foreign agriculture -weekly magazine of the United States Department of Agriculture, Foreign Agricultural Service, U.S. Department of Agriculture (IA CAT10252662079).pdf",
+        "description": "Title from cover \n Formed by the merger of an earlier publication with the same title, and Foreign crops and markets \n Has monthly supplements: Foreign crops and markets. Statistical supplement, Jan. 1963; and: World agricultural production and trade, Feb. 1963-1975  \n Subjects: Agriculture Economic aspects Periodicals; Produce trade Periodicals",
+        "author": "United States. Foreign Agricultural Service",
+        "license": "Public domain",
+        "width": 1139,
+        "height": 1583,
+        "source": "https://commons.wikimedia.org/wiki/File:Foreign_agriculture_-weekly_magazine_of_the_United_States_Department_of_Agriculture,_Foreign_Agricultural_Service,_U.S._Department_of_Agriculture_(IA_CAT10252662079).pdf"
+      },
+      {
+        "file": "File:1,000 miles in a machilla- travel and sport in Nyasaland, Angoniland, and Rhodesia, with some account of the resources of these countries; (IA 1000milesinmachi00colviala).pdf",
+        "description": "Subjects: Hunting -- Zambia; Malawi -- Description and travel; Zambia -- Description and travel",
+        "author": "Colville, Olivia Spencer-Churchill \n Colville, Arthur Edward William, b. 1857",
+        "license": "Public domain",
+        "width": 789,
+        "height": 1297,
+        "source": "https://commons.wikimedia.org/wiki/File:1,000_miles_in_a_machilla-_travel_and_sport_in_Nyasaland,_Angoniland,_and_Rhodesia,_with_some_account_of_the_resources_of_these_countries;_(IA_1000milesinmachi00colviala).pdf"
+      },
+      {
+        "file": "File:California Digital Library (IA 1000milesinmachi00colvrich).pdf",
+        "description": "Subjects: Hunting -- Rhodesia; Malawi -- Description and travel; Rhodesia -- Description and travel",
+        "author": "Colville, Olivia Spencer-Churchill \n Colville, Arthur Edward William, 1857-1942",
+        "license": "Public domain",
+        "width": 831,
+        "height": 1343,
+        "source": "https://commons.wikimedia.org/wiki/File:California_Digital_Library_(IA_1000milesinmachi00colvrich).pdf"
+      },
+      {
+        "file": "File:Streams in the desert; a picture of life in Livingstonia (IA streamsindesertp00morriala).pdf",
+        "description": "Subjects: Rhodesia; Missions -- Africa, Central; Malawi",
+        "author": "Morrison, James Horne",
+        "license": "Public domain",
+        "width": 720,
+        "height": 1116,
+        "source": "https://commons.wikimedia.org/wiki/File:Streams_in_the_desert;_a_picture_of_life_in_Livingstonia_(IA_streamsindesertp00morriala).pdf"
+      }
+    ],
+    "mwabvi-wildlife-reserve": [],
+    "mvuu-lodge": [],
+    "kuthengo-camp": [],
+    "mkulumadzi-lodge": [],
+    "kaya-mawa": [],
+    "blue-zebra-island-lodge": [],
+    "pumulani-lodge": [],
+    "sunbird-nkopola": [],
+    "mayoka-village": [],
+    "domwe-island-adventure-camp": [],
+    "chelinda-lodge": [],
+    "nkwichi-lodge": []
+  },
+  "photo_stage": "3aa2108b081129ec684a5d7ff7d3fc0671ab8ebd"
 }

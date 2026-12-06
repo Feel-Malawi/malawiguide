@@ -1,0 +1,492 @@
+{
+  "project_id": "africa-guide",
+  "source_base": "af13a0514a2093bc5a7820fe15968c52e384aef5",
+  "source_stage": "3aa2108b081129ec684a5d7ff7d3fc0671ab8ebd",
+  "pending": [
+    {
+      "id": "chintheche",
+      "name": "Chintheche",
+      "category": "Lake",
+      "original_source": "https://visitmalawi.mw/northern-region/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "mvuu-lodge",
+      "name": "Mvuu Lodge",
+      "category": "Stays",
+      "original_source": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "kuthengo-camp",
+      "name": "Kuthengo Camp",
+      "category": "Stays",
+      "original_source": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "mkulumadzi-lodge",
+      "name": "Mkulumadzi Lodge",
+      "category": "Stays",
+      "original_source": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "huntingdon-house",
+      "name": "Huntingdon House",
+      "category": "Stays",
+      "original_source": "https://www.satemwalodges.com/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "zomba-forest-lodge",
+      "name": "Zomba Forest Lodge",
+      "category": "Stays",
+      "original_source": "https://www.zombaforestlodge.com/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "kaya-mawa",
+      "name": "Kaya Mawa",
+      "category": "Stays",
+      "original_source": "https://greensafaris.com/kaya-mawa/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "blue-zebra-island-lodge",
+      "name": "Blue Zebra Island Lodge",
+      "category": "Stays",
+      "original_source": "https://bluezebra.mw/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "pumulani-lodge",
+      "name": "Pumulani Lodge",
+      "category": "Stays",
+      "original_source": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "thawale-lodge",
+      "name": "Thawale Lodge",
+      "category": "Stays",
+      "original_source": "https://visitmajete.org/thawale-lodge/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "pure-likoma",
+      "name": "Pure Likoma",
+      "category": "Stays",
+      "original_source": "https://purelikoma.com/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "safari-beach-lodge",
+      "name": "Safari Beach Lodge",
+      "category": "Stays",
+      "original_source": "https://sblmalawi.com/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "ntchisi-forest-lodge",
+      "name": "Ntchisi Forest Lodge",
+      "category": "Stays",
+      "original_source": "https://www.thecommonage.mw/lodge",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "makuzi-beach-lodge",
+      "name": "Makuzi Beach Lodge",
+      "category": "Stays",
+      "original_source": "https://www.makuzibeachlodge.com/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "wheelhouse-marina",
+      "name": "Wheelhouse Marina",
+      "category": "Stays",
+      "original_source": "https://www.africaguide.com/accomm/index.php?ItemID=761",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "tongole-wilderness-lodge",
+      "name": "Tongole Wilderness Lodge",
+      "category": "Stays",
+      "original_source": "https://tongole.com/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "chembe-eagles-nest",
+      "name": "Chembe Eagles Nest",
+      "category": "Stays",
+      "original_source": "https://www.chembenest.com/about.html",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "dedza-pottery",
+      "name": "Dedza Pottery",
+      "category": "Culture",
+      "original_source": "https://visitmalawi.mw/central-region/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "misuku-hills",
+      "name": "Misuku Hills",
+      "category": "Mountains",
+      "original_source": "https://visitmalawi.mw/northern-region/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "elephant-marsh",
+      "name": "Elephant Marsh",
+      "category": "Lake",
+      "original_source": "https://www.malawitourism.com/regions/south-malawi/elephant-marsh/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "mwabvi-wildlife-reserve",
+      "name": "Mwabvi Wildlife Reserve",
+      "category": "Safari",
+      "original_source": "https://www.malawitourism.com/regions/south-malawi/mwabvi-wildlife-reserve/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "sunbird-nkopola",
+      "name": "Sunbird Nkopola",
+      "category": "Stays",
+      "original_source": "https://sunbirdmalawi.com/hotels/sunbird-nkopola.html",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "butterfly-space",
+      "name": "Butterfly Space",
+      "category": "Stays",
+      "original_source": "https://butterflyspacemalawi.com/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "mayoka-village",
+      "name": "Mayoka Village",
+      "category": "Stays",
+      "original_source": "https://www.mayokavillagebeachlodge.com/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "mango-drift",
+      "name": "Mango Drift",
+      "category": "Stays",
+      "original_source": "https://www.mangodrift.com/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "domwe-island-adventure-camp",
+      "name": "Domwe Island Adventure Camp",
+      "category": "Stays",
+      "original_source": "https://kayakafrica.co.za/domwe-island/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "kumbali-country-lodge",
+      "name": "Kumbali Country Lodge",
+      "category": "Stays",
+      "original_source": "https://www.kumbali.com/kcl-accommodation",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "luwawa-forest-lodge",
+      "name": "Luwawa Forest Lodge",
+      "category": "Stays",
+      "original_source": "https://luwawalodge.com/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "chawani-bungalow",
+      "name": "Chawani Bungalow",
+      "category": "Stays",
+      "original_source": "https://www.satemwalodges.com/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "sunbird-ku-chawe",
+      "name": "Sunbird Ku Chawe",
+      "category": "Stays",
+      "original_source": "https://www.sunbirdmalawi.com/hotels/sunbird-ku-chawe.html",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "jb-shoreline-villa",
+      "name": "JB Shoreline Villa",
+      "category": "Stays",
+      "original_source": "https://www.airbnb.com/rooms/1483847953819677543",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "the-bay-cottage",
+      "name": "The Bay Cottage",
+      "category": "Stays",
+      "original_source": "https://www.airbnb.com/rooms/1559287173406684329",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "escapes",
+      "name": "Escapes",
+      "category": "Stays",
+      "original_source": "https://www.airbnb.com/rooms/617365996808377403",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "chelinda-lodge",
+      "name": "Chelinda Lodge",
+      "category": "Stays",
+      "original_source": "https://cawsmw.com/places/nyika-national-park/chelinda-lodge/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "the-thyolo-house",
+      "name": "The Thyolo House",
+      "category": "Stays",
+      "original_source": "https://thyolohouse.com/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "latitude-13",
+      "name": "Latitude 13",
+      "category": "Stays",
+      "original_source": "https://13.thelatitudehotels.com/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "protea-hotel-blantyre-ryalls",
+      "name": "Protea Hotel Blantyre Ryalls",
+      "category": "Stays",
+      "original_source": "https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/overview/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "lakeshore-romantic-bungalow",
+      "name": "Lakeshore Romantic Bungalow",
+      "category": "Stays",
+      "original_source": "https://www.airbnb.com/rooms/9303197",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "the-cabana",
+      "name": "The Cabana",
+      "category": "Stays",
+      "original_source": "https://www.airbnb.com/rooms/661408212506670424",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "norman-carr-cottage",
+      "name": "Norman Carr Cottage",
+      "category": "Stays",
+      "original_source": "https://www.malawitourism.com/regions/south-malawi/monkey-bay/norman-carr-cottage/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "mgoza-lodge",
+      "name": "Mgoza Lodge",
+      "category": "Stays",
+      "original_source": "https://mgozalodge.com/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "thumbi-view-lodge",
+      "name": "Thumbi View Lodge",
+      "category": "Stays",
+      "original_source": "https://thumbiviewlodge.com/capemaclear/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "ndomo-private-house",
+      "name": "Ndomo Private House",
+      "category": "Stays",
+      "original_source": "https://greensafaris.com/kaya-mawa/accommodation.php",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "ulisa-bay-lodge",
+      "name": "Ulisa Bay Lodge",
+      "category": "Stays",
+      "original_source": "https://www.ulisabaylodge.com/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "africawildtruck-camp-lodge",
+      "name": "AfricaWildTruck Camp & Lodge",
+      "category": "Stays",
+      "original_source": "https://www.malawitourism.com/regions/south-malawi/mount-mulanje/africawildtruck-camp-lodge/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "kara-o-mula-country-lodge",
+      "name": "Kara O’Mula Country Lodge",
+      "category": "Stays",
+      "original_source": "https://www.malawitourism.com/touring-malawi/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "bua-river-lodge",
+      "name": "Bua River Lodge",
+      "category": "Stays",
+      "original_source": "https://www.kumbali.com/the-bush",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "kachenga-bush-camp",
+      "name": "Kachenga Bush Camp",
+      "category": "Stays",
+      "original_source": "https://www.malawitourism.com/regions/central-malawi/nkhotakota-wildlife-reserve/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "rafiki-safari-camp",
+      "name": "Rafiki Safari Camp",
+      "category": "Stays",
+      "original_source": "https://www.kumbali.com/the-bush",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "sunbird-livingstonia-beach",
+      "name": "Sunbird Livingstonia Beach",
+      "category": "Stays",
+      "original_source": "https://visitmalawi.mw/where-to-stay/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "kumbali-lake-retreat",
+      "name": "Kumbali Lake Retreat",
+      "category": "Stays",
+      "original_source": "https://www.malawitourism.com/touring-malawi/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "sunbird-chintheche",
+      "name": "Sunbird Chintheche",
+      "category": "Stays",
+      "original_source": "https://www.malawitourism.com/regions/north-malawi/chintheche/sunbird-chintheche/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "kande-beach",
+      "name": "Kande Beach",
+      "category": "Stays",
+      "original_source": "https://www.kandebeach.com/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "njaya-lodge",
+      "name": "Njaya Lodge",
+      "category": "Stays",
+      "original_source": "https://www.njayalodge.com/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "chelinda-camp",
+      "name": "Chelinda Camp",
+      "category": "Stays",
+      "original_source": "https://www.malawitourism.com/accommodation/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "president-hotel-at-umodzi-park",
+      "name": "President Hotel at Umodzi Park",
+      "category": "Stays",
+      "original_source": "https://visitmalawi.mw/where-to-stay/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "amaryllis-hotel",
+      "name": "Amaryllis Hotel",
+      "category": "Stays",
+      "original_source": "https://www.myatlaspass.com/malawi/places",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "sunbird-mount-soche",
+      "name": "Sunbird Mount Soche",
+      "category": "Stays",
+      "original_source": "https://www.malawitourism.com/regions/south-malawi/blantyre-limbe/sunbird-mount-soche/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "nkwichi-lodge",
+      "name": "Nkwichi Lodge",
+      "category": "Stays",
+      "original_source": "https://www.nkwichi.com/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "21-grill-on-hannover",
+      "name": "21 Grill on Hannover",
+      "category": "Restaurant",
+      "original_source": "https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/photos/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "kabula-grill",
+      "name": "Kabula Grill",
+      "category": "Restaurant",
+      "original_source": "https://www.casamiamw.com/restaurant/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "kumbali-country-lodge-restaurant",
+      "name": "Kumbali Country Lodge Restaurant",
+      "category": "Restaurant",
+      "original_source": "https://www.kumbali.com/restaurant",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "the-thyolo-house-restaurant",
+      "name": "The Thyolo House Restaurant",
+      "category": "Restaurant",
+      "original_source": "https://thyolohouse.com/gallery/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "mayoka-village-restaurant",
+      "name": "Mayoka Village Restaurant",
+      "category": "Restaurant",
+      "original_source": "https://www.mayokavillagebeachlodge.com/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "ryalls-restaurant",
+      "name": "Ryalls Restaurant",
+      "category": "Restaurant",
+      "original_source": "https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/photos/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "ama-khofi",
+      "name": "Ama Khofi",
+      "category": "Restaurant",
+      "original_source": "https://www.fourseasonsmalawi.com/shops-dinning",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "kaya-mawa-dining",
+      "name": "Kaya Mawa dining",
+      "category": "Restaurant",
+      "original_source": "https://greensafaris.com/kaya-mawa/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "kips-mangochi",
+      "name": "Kips Mangochi",
+      "category": "Restaurant",
+      "original_source": "https://www.kipsrestaurants.com/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    },
+    {
+      "id": "orchid-caf-restaurant",
+      "name": "Orchid Café & Restaurant",
+      "category": "Restaurant",
+      "original_source": "https://malawiplus.com/best-restaurants-lilongwe/",
+      "status": "SOURCE_OR_REUSE_PERMISSION_REQUIRED"
+    }
+  ],
+  "contacted": false,
+  "notes": "No image copied without confirmed permission or compatible license. Original-source links are not proof of permission."
+}
