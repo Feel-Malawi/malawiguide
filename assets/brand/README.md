@@ -1,4 +1,4 @@
-# Feel Malawi — Dynamic identity v1.4
+# Feel Malawi — Dynamic identity v1.5
 
 Approved brand: Feel Malawi. Manifesto: **One country. Many colours. Endless feelings.** Payoff: **Don't just visit. Feel it.** Retire the 101 brand concept. Preserve all site routes, photographs, weather and editorial engines.
 
@@ -35,3 +35,6 @@ Homepage hero only: white Feel; Malawi in ivory, cream, sand, red, golden yellow
 - teal: #78BBB4
 - sage: #C4CFC7
 - yellow: #F2B445
+
+## Fixed hero wordmark — owner reference IMG_8763(1).jpeg
+Replaced the repeated-pattern text with a transparent SVG traced from the supplied image. It uses the two-line reference proportions, white Feel, individual angular colour placements in Malawi, white i dot and golden full stop. This is a vector reconstruction, not the original raster pixels; source outlines and colour boundaries have been simplified. Original background video, eyebrow, payoff, navigation and other sections unchanged. Mobile width scales proportionally.

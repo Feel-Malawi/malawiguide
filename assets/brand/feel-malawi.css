@@ -54,3 +54,7 @@
 /* Owner reference IMG_8763.jpeg: hero-only colour correction. */
 #app .mg7-home .mg7-hero h1 .fm-accent-word{background-size:auto 1em}
 #app .mg7-home .mg7-hero h1>span:last-child:not(.fm-accent-word){color:#F2B445}
+
+/* Owner reference IMG_8763(1).jpeg: letter outlines and fixed colour positions, not a repeating fill. */
+#app .mg7-home .mg7-hero h1.fm-reference-hero{line-height:1;text-shadow:none}
+#app .mg7-home .mg7-hero h1.fm-reference-hero img{display:block;width:min(100%,3.85em);max-width:100%;height:auto;object-fit:contain;filter:drop-shadow(0 2px 12px #0002)}
