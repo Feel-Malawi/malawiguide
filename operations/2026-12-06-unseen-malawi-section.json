@@ -1,0 +1,28 @@
+{
+  "project_id": "africa-guide",
+  "scope": "The Unseen Malawi photographic edition; menu, directory and standalone page only",
+  "source_base": "ddb5abf58a38e6b0e77cc54c9297e54d209dfb08",
+  "decision_event": "africa-guide-unseen-malawi-section-owner-decision-20261206",
+  "source_artifact": {
+    "name": "feel-malawi-the-unseen-photographic.html",
+    "verified_utf16_fnv1a": 116863214,
+    "articles": 33,
+    "photo_selections": 28,
+    "html_images": 29
+  },
+  "verification": {
+    "entrypoints_identical": true,
+    "menu_anchors": 2,
+    "source_reversibility": true,
+    "standalone_script_syntax": "PASS",
+    "public_browser": "NOT_VERIFIED",
+    "external_photo_delivery": "NOT_VERIFIED",
+    "ai_hq_runtime_sync": "NOT_VERIFIED"
+  },
+  "design_policy": "Preserve all existing routes and images; no secondary navigation restored. Existing owner-supplied Mulanje photograph is a fallback for new hero only, with distinct credit.",
+  "photo_policy": "Original credited photo selections and rights flags preserved; unverified reuse rights are not clearance.",
+  "budget": "EUR 0 existing public GitHub Pages; no new workflows or services",
+  "state": "SOURCE_RELEASE_PENDING_PROVIDER_READBACK",
+  "sync_in": "Canonical owner repository and AI.HQ decision read back; existing AI.HQ integrity failures remain.",
+  "next_action": "Verify exact commit, Pages deployment, public page and photograph delivery; reconcile HQ runtime only after its existing integrity issue is resolved."
+}
