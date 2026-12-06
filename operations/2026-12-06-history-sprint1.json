@@ -1,0 +1,38 @@
+{
+  "project_id": "africa-guide",
+  "scope": "Feel Malawi / History / Sprint 1",
+  "owner_decision": "africa-guide-history-sprint1-owner-20261206",
+  "canonical_owner": "mconforzi/malawiguide",
+  "base_commit": "4cf152923091740f14f26a15d81b1d039e489501",
+  "source_state": "SOURCE_RELEASE_PENDING_PROVIDER_READBACK",
+  "sync_in": "Project link, registry, exact source and current owner decision read and matched",
+  "outputs": {
+    "website": "history.html",
+    "editorial_data": "editorial/history-sprint1.json",
+    "editorial_view": "editorial/history-sprint1.html",
+    "timeline": 47,
+    "chapters": 14,
+    "articles": 14,
+    "article_words": 5101,
+    "captions": 28,
+    "video_scripts": 14,
+    "storyboard_shots": 70,
+    "media_tasks": 20,
+    "images_distinct": 30,
+    "chapter_graphics": 14,
+    "sources": 29
+  },
+  "verification": {
+    "static": "PASS: zero duplicate IDs or dangling internal anchors; 74 image placements preserved",
+    "local_browser": "PASS: both HTML documents at 1440,390,320px; eight archive filters, 14 editorial disclosure controls, no JS errors; offline DOM tests",
+    "external_image_delivery": "NOT_VERIFIED",
+    "provider_deploy": "PENDING",
+    "public_browser": "NOT_VERIFIED",
+    "hq_runtime": "SYNC_PENDING"
+  },
+  "editorial_policy": "Future drafts, no dates assigned, no social or schedule mutation, active editorial.json and social-queue.json unchanged. Promote through existing editorial engine when appropriate.",
+  "budget": "EUR 0. Existing public Pages; no new services, workflows or paid runners. Private HQ runtime and mirror not invoked.",
+  "knowledge_note": "Retain original V3 chapter content, figures, credits, and Deep Time link. Expand timeline to 47 evidence-linked events and add 14 theme reading links; use separate evergreen draft collection instead of live feed because active renderer treats dated records as published. Media gaps do not block text release.",
+  "next_action": "Verify provider Pages deployment, public browser and remote assets; reconcile existing HQ integrity and mirror via existing owner workflow. Keep pending visuals separate from text release.",
+  "concurrent_changes": "Deep Time Sprint 1 commit 4cf1529 preserved; unchanged history base blob db9a78a verified before rebasing."
+}

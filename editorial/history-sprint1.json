@@ -1,0 +1,2687 @@
+{
+  "schemaVersion": 1,
+  "project": "Feel Malawi",
+  "workstream": "History",
+  "sprint": "1",
+  "language": "en",
+  "budgetEur": 0,
+  "mode": "evergreen_drafts_no_scheduling",
+  "source_base": {
+    "repository": "mconforzi/malawiguide",
+    "prior_release_commit": "eb56cd0e2ec04dde21d4514ef8956e89fde5b706",
+    "history_blob_sha": "db9a78af80c81d88cdde61bc1c0f767d4bf7f0c8",
+    "local_base": "History V3 release, with current Deep Time link preserved"
+  },
+  "timeline": [
+    {
+      "id": "hist-milestone-01",
+      "date": "Late medieval period",
+      "chapter": "origins",
+      "title": "Formation of Maravi political networks",
+      "description": "Chewa-related societies develop regional centres of authority, exchange and settlement.",
+      "source_ids": [
+        2,
+        5
+      ]
+    },
+    {
+      "id": "hist-milestone-02",
+      "date": "c. 1650",
+      "chapter": "origins",
+      "title": "The Maravi world",
+      "description": "At its broadest extent, networks associated with Maravi reach beyond the borders of modern Malawi; the map is an approximation.",
+      "source_ids": [
+        2,
+        5
+      ]
+    },
+    {
+      "id": "hist-milestone-03",
+      "date": "18th–19th centuries",
+      "chapter": "trade",
+      "title": "Indian Ocean trade",
+      "description": "Ivory and enslaved people are traded through routes connecting the interior and coastal markets.",
+      "source_ids": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "hist-milestone-04",
+      "date": "19th century",
+      "chapter": "origins",
+      "title": "Migration and new political communities",
+      "description": "Ngoni and Yao migration, commerce and settlement reshape existing communities and political relations.",
+      "source_ids": [
+        2,
+        5
+      ]
+    },
+    {
+      "id": "hist-milestone-05",
+      "date": "1858",
+      "chapter": "livingstone",
+      "title": "Zambezi expedition begins",
+      "description": "Livingstone leads a British expedition investigating rivers, trade and navigation in south-central Africa.",
+      "source_ids": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "hist-milestone-06",
+      "date": "1859",
+      "chapter": "livingstone",
+      "title": "Livingstone reaches Lake Malawi",
+      "description": "The expedition travels through the Shire region to the lake, already known to local communities.",
+      "source_ids": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "hist-milestone-07",
+      "date": "1860s",
+      "chapter": "trade",
+      "title": "Encounters at Nkhotakota",
+      "description": "Livingstone documents the inland slave trade and engages with authorities associated with the Jumbe title.",
+      "source_ids": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "hist-milestone-08",
+      "date": "1873",
+      "chapter": "livingstone",
+      "title": "Death of Livingstone",
+      "description": "His death in present-day Zambia helps galvanise new missionary initiatives in Britain.",
+      "source_ids": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "hist-milestone-09",
+      "date": "1875",
+      "chapter": "missions",
+      "title": "Livingstonia mission founded",
+      "description": "The first Scottish mission associated with Livingstonia begins at Cape Maclear.",
+      "source_ids": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "hist-milestone-10",
+      "date": "1876",
+      "chapter": "missions",
+      "title": "Blantyre mission established",
+      "description": "A second Scottish mission develops in the Shire Highlands.",
+      "source_ids": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "hist-milestone-11",
+      "date": "1878",
+      "chapter": "missions",
+      "title": "African Lakes Company",
+      "description": "Scottish commerce and transport develop alongside the mission network.",
+      "source_ids": [
+        17,
+        5
+      ]
+    },
+    {
+      "id": "hist-milestone-12",
+      "date": "1881",
+      "chapter": "missions",
+      "title": "Mission relocates to Bandawe",
+      "description": "The Livingstonia mission moves north from Cape Maclear.",
+      "source_ids": [
+        5,
+        28
+      ]
+    },
+    {
+      "id": "hist-milestone-13",
+      "date": "1885",
+      "chapter": "missions",
+      "title": "Likoma mission base",
+      "description": "Anglican mission activity develops at Likoma Island and links the lake to wider church networks.",
+      "source_ids": [
+        5
+      ]
+    },
+    {
+      "id": "hist-milestone-14",
+      "date": "1891",
+      "chapter": "protectorate",
+      "title": "British protectorate established",
+      "description": "Imperial competition results in formal British administration over the territory.",
+      "source_ids": [
+        4,
+        5,
+        20
+      ]
+    },
+    {
+      "id": "hist-milestone-15",
+      "date": "1894",
+      "chapter": "missions",
+      "title": "Livingstonia moves to Khondowe",
+      "description": "The mission's main centre relocates to the high plateau.",
+      "source_ids": [
+        5,
+        28
+      ]
+    },
+    {
+      "id": "hist-milestone-16",
+      "date": "1890s–1900s",
+      "chapter": "protectorate",
+      "title": "Land and labour under colonial rule",
+      "description": "Land alienation, taxation and estate labour transform livelihoods in the protectorate.",
+      "source_ids": [
+        5,
+        26
+      ]
+    },
+    {
+      "id": "hist-milestone-17",
+      "date": "1907",
+      "chapter": "protectorate",
+      "title": "Nyasaland Protectorate",
+      "description": "The name British Central Africa Protectorate is replaced by Nyasaland Protectorate.",
+      "source_ids": [
+        4,
+        5,
+        20
+      ]
+    },
+    {
+      "id": "hist-milestone-18",
+      "date": "1907",
+      "chapter": "conforzi",
+      "title": "Ignazio Conforzi arrives",
+      "description": "An Italian-trained agricultural specialist enters the commercial farming sector.",
+      "source_ids": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "hist-milestone-19",
+      "date": "1908",
+      "chapter": "industry",
+      "title": "Railway reaches Blantyre",
+      "description": "Rail access begins to transform transport between the southern highlands and routes towards the coast.",
+      "source_ids": [
+        17,
+        23
+      ]
+    },
+    {
+      "id": "hist-milestone-20",
+      "date": "1909",
+      "chapter": "conforzi",
+      "title": "Independent tobacco venture",
+      "description": "The early company chronology records Conforzi starting his own farming enterprise.",
+      "source_ids": [
+        8
+      ]
+    },
+    {
+      "id": "hist-milestone-21",
+      "date": "1915",
+      "chapter": "resistance",
+      "title": "Chilembwe uprising",
+      "description": "Anti-colonial resistance exposes grievances about racial inequality and labour exploitation.",
+      "source_ids": [
+        5,
+        20
+      ]
+    },
+    {
+      "id": "hist-milestone-22",
+      "date": "1923–1924",
+      "chapter": "conforzi",
+      "title": "New markets and buying networks",
+      "description": "Gallaher commercial links and purchasing relationships with independent African growers feature in the company history.",
+      "source_ids": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "hist-milestone-23",
+      "date": "Mid-1920s",
+      "chapter": "italians",
+      "title": "An Italian community takes shape",
+      "description": "Economic ties, regional origins and kinship connect immigrant families and businesses.",
+      "source_ids": [
+        7,
+        19
+      ]
+    },
+    {
+      "id": "hist-milestone-24",
+      "date": "1928",
+      "chapter": "conforzi",
+      "title": "Diversification into tea",
+      "description": "Conforzi converts Cholo holdings towards tea and expands agricultural activity in the central districts.",
+      "source_ids": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "hist-milestone-25",
+      "date": "1930s",
+      "chapter": "industry",
+      "title": "Tea and tobacco during depression",
+      "description": "Export agriculture faces difficult markets and international restrictions; producers respond unevenly.",
+      "source_ids": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "hist-milestone-26",
+      "date": "1939",
+      "chapter": "conforzi",
+      "title": "Company incorporated in Britain",
+      "description": "The I. Conforzi enterprise adopts a British corporate structure on the eve of war.",
+      "source_ids": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "hist-milestone-27",
+      "date": "1940–1945",
+      "chapter": "italians",
+      "title": "Wartime uncertainty",
+      "description": "Italy's entry into the war changes the legal and social position of Italians living under British rule.",
+      "source_ids": [
+        7,
+        19
+      ]
+    },
+    {
+      "id": "hist-milestone-28",
+      "date": "1944",
+      "chapter": "resistance",
+      "title": "Nyasaland African Congress formed",
+      "description": "Organised African political representation takes a new national form.",
+      "source_ids": [
+        12,
+        20
+      ]
+    },
+    {
+      "id": "hist-milestone-29",
+      "date": "1953",
+      "chapter": "federation",
+      "title": "Central African Federation",
+      "description": "Nyasaland is federated with Northern and Southern Rhodesia; African opposition grows.",
+      "source_ids": [
+        4,
+        5,
+        20
+      ]
+    },
+    {
+      "id": "hist-milestone-30",
+      "date": "1958",
+      "chapter": "federation",
+      "title": "Kamuzu Banda returns",
+      "description": "The anti-federation and nationalist movement gains a prominent leader.",
+      "source_ids": [
+        4,
+        20
+      ]
+    },
+    {
+      "id": "hist-milestone-31",
+      "date": "1958",
+      "chapter": "bizzaro",
+      "title": "S.R. Nicholas partnership",
+      "description": "The company's own history dates the construction partnership involving Umberto Bizzaro to this year.",
+      "source_ids": [
+        10
+      ]
+    },
+    {
+      "id": "hist-milestone-32",
+      "date": "March 1959",
+      "chapter": "federation",
+      "title": "State of emergency",
+      "description": "Colonial authorities arrest nationalist leaders, including Banda.",
+      "source_ids": [
+        4,
+        5,
+        20
+      ]
+    },
+    {
+      "id": "hist-milestone-33",
+      "date": "1960",
+      "chapter": "federation",
+      "title": "Banda released",
+      "description": "Constitutional negotiations move the territory towards self-government.",
+      "source_ids": [
+        4,
+        20
+      ]
+    },
+    {
+      "id": "hist-milestone-34",
+      "date": "1961",
+      "chapter": "federation",
+      "title": "MCP election victory",
+      "description": "The Malawi Congress Party gains a decisive role in territorial politics.",
+      "source_ids": [
+        4,
+        20
+      ]
+    },
+    {
+      "id": "hist-milestone-35",
+      "date": "1963",
+      "chapter": "federation",
+      "title": "Internal self-government",
+      "description": "Banda becomes prime minister; constitutional changes expand territorial self-government.",
+      "source_ids": [
+        4,
+        20
+      ]
+    },
+    {
+      "id": "hist-milestone-36",
+      "date": "31 December 1963",
+      "chapter": "federation",
+      "title": "Federation dissolved",
+      "description": "The three territories take separate constitutional paths.",
+      "source_ids": [
+        4,
+        20
+      ]
+    },
+    {
+      "id": "hist-milestone-37",
+      "date": "6 July 1964",
+      "chapter": "independence",
+      "title": "Independence",
+      "description": "Nyasaland becomes Malawi, initially retaining the British monarch as head of state.",
+      "source_ids": [
+        4,
+        20
+      ]
+    },
+    {
+      "id": "hist-milestone-38",
+      "date": "August–September 1964",
+      "chapter": "independence",
+      "title": "Cabinet crisis",
+      "description": "Disagreement among independence leaders brings resignations and removals, revealing a struggle over power.",
+      "source_ids": [
+        5,
+        20
+      ]
+    },
+    {
+      "id": "hist-milestone-39",
+      "date": "6 July 1966",
+      "chapter": "independence",
+      "title": "Republic and one-party constitution",
+      "description": "The republic is established with Banda as president and the MCP as the sole legal party.",
+      "source_ids": [
+        4,
+        20,
+        29
+      ]
+    },
+    {
+      "id": "hist-milestone-40",
+      "date": "1971",
+      "chapter": "banda",
+      "title": "Life presidency",
+      "description": "Banda becomes president for life, further concentrating political authority.",
+      "source_ids": [
+        4,
+        20
+      ]
+    },
+    {
+      "id": "hist-milestone-41",
+      "date": "1975",
+      "chapter": "banda",
+      "title": "Lilongwe becomes capital",
+      "description": "The administrative centre moves from Zomba to Lilongwe.",
+      "source_ids": [
+        4,
+        20
+      ]
+    },
+    {
+      "id": "hist-milestone-42",
+      "date": "March 1992",
+      "chapter": "democracy",
+      "title": "Living Our Faith",
+      "description": "The Catholic bishops' pastoral letter opens a wider public debate on rights and social conditions.",
+      "source_ids": [
+        13,
+        16,
+        21
+      ]
+    },
+    {
+      "id": "hist-milestone-43",
+      "date": "14 June 1993",
+      "chapter": "democracy",
+      "title": "Multiparty referendum",
+      "description": "Voters choose political pluralism over the continuation of one-party rule.",
+      "source_ids": [
+        15,
+        16,
+        21
+      ]
+    },
+    {
+      "id": "hist-milestone-44",
+      "date": "16 May 1994",
+      "chapter": "democracy",
+      "title": "Provisional constitution adopted",
+      "description": "A new constitutional framework is adopted immediately before the multiparty election.",
+      "source_ids": [
+        14,
+        27
+      ]
+    },
+    {
+      "id": "hist-milestone-45",
+      "date": "17 May 1994",
+      "chapter": "democracy",
+      "title": "Multiparty elections",
+      "description": "Bakili Muluzi defeats Banda in the presidential election; parliamentary competition returns.",
+      "source_ids": [
+        14,
+        16
+      ]
+    },
+    {
+      "id": "hist-milestone-46",
+      "date": "May 1995",
+      "chapter": "democracy",
+      "title": "Democratic constitution",
+      "description": "The provisional framework is succeeded by the definitive democratic constitutional arrangements.",
+      "source_ids": [
+        27,
+        29
+      ]
+    },
+    {
+      "id": "hist-milestone-47",
+      "date": "8 June 2001",
+      "chapter": "conforzi",
+      "title": "Conforzi court proceeding",
+      "description": "The High Court record concerning the company and Fincom Bank is a documented point in the liquidation history, not a finding of wrongdoing.",
+      "source_ids": [
+        9
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "history-origins-feature",
+      "chapter": "origins",
+      "sequence": 1,
+      "title": "Before the borders: the world of the Maravi",
+      "category": "History & heritage",
+      "author": "Feel Malawi Editors",
+      "summary": "Malawi’s history began long before the country’s modern name or colonial boundaries.",
+      "sections": [
+        {
+          "heading": "Opening",
+          "body": "A map of present-day Malawi is a useful guide for a traveller, but a poor starting point for understanding the distant past. The political communities, languages and routes that shaped this region were never confined to the lines we now see on a map. Begin instead with the evidence left in landscapes, material culture and remembered histories."
+        },
+        {
+          "heading": "The people before the borders",
+          "body": "Long before the name Nyasaland appeared on European maps, the lands surrounding Lake Malawi were home to communities with their own languages, political institutions, agricultural knowledge and spiritual traditions. The rock shelters of Chongoni in Dedza preserve evidence of successive ways of life, from hunter-gatherers to farming communities. Their paintings should be understood not simply as archaeological objects but as part of a cultural inheritance that includes living ritual traditions."
+        },
+        {
+          "heading": "The Maravi world",
+          "body": "From roughly the late medieval period, Chewa-related communities formed the political networks now remembered as the Maravi kingdom or confederacy. Authority was distributed across royal lineages and territorial chiefs rather than organised like a modern nation-state. The Kalonga, Undi and Lundu traditions help explain the links between present-day Malawi, Zambia and Mozambique. Oral histories and archaeology do not always provide the same dates; maps of the kingdom are reconstructions, not surveyed borders."
+        },
+        {
+          "heading": "A changing cultural landscape",
+          "body": "Trade, marriage, migration and conflict shaped the identities of Chewa, Tumbuka, Yao, Ngoni, Tonga, Sena, Lomwe and Ngonde communities. The expansion of Yao trading networks linked the interior to the Indian Ocean, while nineteenth-century Ngoni migrations transformed political authority across several regions. These communities are not relics of an earlier age: their descendants continue to shape the country through languages, institutions, music and social life."
+        },
+        {
+          "heading": "History beyond the written record",
+          "body": "Archaeology, oral accounts, pottery and rock art help recover histories that precede colonial paperwork. These sources answer different questions: material remains reveal settlement and technology, while traditions of origin convey how communities understood ancestry and authority. The Chongoni rock-art landscape is particularly significant because its paintings preserve traditions associated with both hunter-gatherer communities and later agricultural peoples. The region should not be imagined as a collection of unchanging tribes. Marriage, migration, trade and changing political alliances created overlapping identities."
+        },
+        {
+          "heading": "Discover the legacy",
+          "body": "At Chongoni, a visitor encounters a record that cannot be reduced to the dates of a colonial administration. Ask a knowledgeable local guide about the meanings of the images and the histories of the communities who preserve them. The story of Malawi is first and foremost a story of people who lived here."
+        }
+      ],
+      "sources": [
+        {
+          "name": "UNESCO — Chongoni Rock-Art Area",
+          "url": "https://whc.unesco.org/en/list/476"
+        },
+        {
+          "name": "Y. M. Juwayeyi — Archaeology and Oral Tradition in Malawi: the demise of the Maravi empire",
+          "url": "https://www.cambridge.org/core/books/abs/archaeology-and-oral-tradition-in-malawi/demise-of-the-maravi-empire/15F5FAF1B12794D90B601FA874FC52A4"
+        },
+        {
+          "name": "Oxford Research Encyclopedia — History of Malawi (2024)",
+          "url": "https://academic.oup.com/edited-volume/61663/chapter-abstract/553493355"
+        }
+      ],
+      "status": "copy_ready_future_publication",
+      "publishedAt": null,
+      "publication_gate": "owner timing / media approval; no auto-publication",
+      "chapter_url": "https://mconforzi.github.io/malawiguide/history.html#origins",
+      "social": {
+        "instagram_facebook": "Before Nyasaland, there was a world of kingdoms, trade, migration and memory. Discover the Maravi inheritance and the communities whose histories stretch far beyond today’s borders.\n\nRead the full chapter on Feel Malawi. #FeelMalawi #MalawiHistory #AfricanHeritage",
+        "short_video_caption": "Malawi’s history began long before the country’s modern name or colonial boundaries. Discover the full story on Feel Malawi.",
+        "carousel": [
+          "Before the borders: the world of the Maravi",
+          "Malawi’s history began long before the country’s modern name or colonial boundaries.",
+          "The people before the borders",
+          "The Maravi world",
+          "A changing cultural landscape",
+          "Read the full chapter · Feel Malawi"
+        ],
+        "alt_text_policy": "Describe actual image; credit archival source, date and rights; never present reconstruction as archive."
+      },
+      "video": {
+        "format": "9:16",
+        "duration_seconds": 45,
+        "voiceover": "Before the name Malawi appeared on modern maps, people had already built communities, traded across vast distances and formed political alliances. The Maravi world connected parts of today’s Malawi, Mozambique and Zambia. Its history survives not just in documents, but in oral traditions, archaeology and rock art. Modern borders are only one chapter. At Chongoni, the landscape itself invites us to look much further back. Discover the story before Nyasaland.",
+        "storyboard": [
+          {
+            "start_s": 0,
+            "end_s": 5,
+            "visual": "Rock-art wide shot",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 5,
+            "end_s": 13,
+            "visual": "modern map marked approximate",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 13,
+            "end_s": 23,
+            "visual": "pottery or archaeological exhibit",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 23,
+            "end_s": 34,
+            "visual": "lake and village landscape with consent",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 34,
+            "end_s": 45,
+            "visual": "Chongoni/source end card",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          }
+        ],
+        "production_status": "script_and_storyboard_ready_visuals_pending",
+        "disclosure": "If AI presenter Thandiwe Kaira is used, label as fictional AI-assisted presenter; no claim of eyewitness experience."
+      },
+      "existing_visual_candidates": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Maravi_Kingdom_map_c._1650s.svg",
+          "caption": "Approximate extent of the Maravi kingdom around 1650. Modern reconstruction, not a contemporary map. Eric Gaba (Sting) and Moyogo, based on Malyn Newitt · CC BY-SA 3.0 · Original archive record",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Maravi_Kingdom_map_c._1650s.svg",
+          "status": "external_delivery_not_verified"
+        },
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Chief_Kapeni%2C_Yao_Tribe.jpg",
+          "caption": "Chief Kapeni, a Yao leader; date not established. Later archival portrait, not a depiction of the Maravi period. Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Unaltered · Original archive record",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Chief_Kapeni%2C_Yao_Tribe.jpg",
+          "status": "external_delivery_not_verified"
+        },
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Angoni_Warriors_at_King_George_Vs_Coronation_celebrations%2C_Zomba%2C_1911.jpg",
+          "caption": "Ngoni participants at the coronation celebrations in Zomba, 1911. Historical context for Ngoni identity. Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Unaltered · Original archive record",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Angoni_Warriors_at_King_George_Vs_Coronation_celebrations%2C_Zomba%2C_1911.jpg",
+          "status": "external_delivery_not_verified"
+        }
+      ]
+    },
+    {
+      "id": "history-trade-feature",
+      "chapter": "trade",
+      "sequence": 2,
+      "title": "The lake that connected a continent",
+      "category": "History & heritage",
+      "author": "Feel Malawi Editors",
+      "summary": "The beauty of the lakeshore conceals a difficult history of commerce and human captivity.",
+      "sections": [
+        {
+          "heading": "Opening",
+          "body": "The same waters that carry fishing boats and travellers today once connected communities to long-distance markets. That history cannot be understood through the experiences of explorers alone. It belongs equally to those who worked, traded, resisted, survived or were forcibly displaced along the lake."
+        },
+        {
+          "heading": "An inland world connected to the ocean",
+          "body": "Lake Malawi and the Shire were part of wider networks linking the central African interior to Indian Ocean markets. Ivory, agricultural goods and imported commodities moved through these routes. The growth of slave trading added devastating human costs: families were separated, settlements displaced and captives forced to travel across great distances."
+        },
+        {
+          "heading": "Nkhotakota and Karonga",
+          "body": "Nkhotakota was associated with Jumbe, the title used by Salim-bin Abdullah and his successors. Karonga was linked to Mlozi, while powerful Yao chiefs controlled routes farther south. Traders, rulers and intermediaries played different roles; neither Islam nor any single ethnic group should be treated as synonymous with slavery. The history also includes people who resisted capture, sought refuge or negotiated protection."
+        },
+        {
+          "heading": "A heritage route of remembrance",
+          "body": "The surviving sites around Nkhotakota, Karonga, Mangochi and other centres connect this inland history with routes toward Kilwa and the East African coast. Malawi has proposed a heritage trail to UNESCO. It remains a Tentative List property, not an inscribed World Heritage Site. Visit these places as sites of human memory, not as romantic curiosities."
+        },
+        {
+          "heading": "Commerce, coercion and survival",
+          "body": "The lake was never merely a frontier between powers. It connected fishermen, farmers, traders and villages on both shores. Nineteenth-century ivory and slave networks expanded through existing trade routes, but ordinary commerce continued alongside them. The growth of these networks also altered political authority inland. Chiefs and merchant communities could gain power through trade while other communities faced displacement and captivity. The heritage route proposed to UNESCO connects surviving sites of this history, but individual routes changed over time and should not be treated as a single fixed road."
+        },
+        {
+          "heading": "Discover the legacy",
+          "body": "The heritage route offers a way to approach this subject without turning suffering into spectacle. The UNESCO record is a Tentative List entry, not an inscribed World Heritage property. Seek local interpretation, listen to community histories, and treat places of remembrance with respect."
+        }
+      ],
+      "sources": [
+        {
+          "name": "UNESCO Tentative List — Malawi Slave Heritage Route and Dr. David Livingstone Trail",
+          "url": "https://whc.unesco.org/en/tentativelists/6904/"
+        },
+        {
+          "name": "Oxford Research Encyclopedia — History of Malawi (2024)",
+          "url": "https://academic.oup.com/edited-volume/61663/chapter-abstract/553493355"
+        }
+      ],
+      "status": "copy_ready_future_publication",
+      "publishedAt": null,
+      "publication_gate": "owner timing / media approval; no auto-publication",
+      "chapter_url": "https://mconforzi.github.io/malawiguide/history.html#trade",
+      "social": {
+        "instagram_facebook": "The lake was never an isolated paradise. It connected villages and distant markets, and it was also part of a devastating system of human captivity. Discover the history of Nkhotakota with care and respect.\n\nRead the full chapter on Feel Malawi. #FeelMalawi #MalawiHistory #AfricanHeritage",
+        "short_video_caption": "The beauty of the lakeshore conceals a difficult history of commerce and human captivity. Discover the full story on Feel Malawi.",
+        "carousel": [
+          "The lake that connected a continent",
+          "The beauty of the lakeshore conceals a difficult history of commerce and human captivity.",
+          "An inland world connected to the ocean",
+          "Nkhotakota and Karonga",
+          "A heritage route of remembrance",
+          "Read the full chapter · Feel Malawi"
+        ],
+        "alt_text_policy": "Describe actual image; credit archival source, date and rights; never present reconstruction as archive."
+      },
+      "video": {
+        "format": "9:16",
+        "duration_seconds": 45,
+        "voiceover": "Lake Malawi connected the African interior to Indian Ocean trade networks. Alongside legitimate exchange, enslaved people were transported through these routes. Nkhotakota and Karonga are among the places that preserve this difficult history. Livingstone recorded and opposed the trade, but African communities were not simply spectators in the story. Today, heritage sites offer a chance to remember the people affected, rather than romanticise the routes.",
+        "storyboard": [
+          {
+            "start_s": 0,
+            "end_s": 5,
+            "visual": "Present-day calm lake",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 5,
+            "end_s": 13,
+            "visual": "schematic trade map with nonliteral routes",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 13,
+            "end_s": 23,
+            "visual": "verified archive of dhow",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 23,
+            "end_s": 34,
+            "visual": "Nkhotakota memorial/site with consent",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 34,
+            "end_s": 45,
+            "visual": "respectful source card",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          }
+        ],
+        "production_status": "script_and_storyboard_ready_visuals_pending",
+        "disclosure": "If AI presenter Thandiwe Kaira is used, label as fictional AI-assisted presenter; no claim of eyewitness experience."
+      },
+      "existing_visual_candidates": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Slave_Dhow_or_sailing_ship%2C_Malawi%2C_%28s.d.%29_%28imp-cswc-GB-237-CSWC47-LS5-1-012%29.jpg",
+          "caption": "Historic lantern slide catalogued as a slave dhow; exact date unknown. Unknown photographer / University of Edinburgh, CSWC / USC Libraries · Public domain · Original archive record",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Slave_Dhow_or_sailing_ship%2C_Malawi%2C_%28s.d.%29_%28imp-cswc-GB-237-CSWC47-LS5-1-012%29.jpg",
+          "status": "external_delivery_not_verified"
+        },
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Royal_Society_of_Tropical_Medicine_Wellcome_L0032523.jpg",
+          "caption": "A market on the water, Nyasaland, 1911 The archive identifies people arriving with dried bananas and clay pots. This later photograph illustrates everyday lake commerce, not the slave trade. Wellcome Library, London, L0032523 · CC BY 4.0 · Archive record",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Royal_Society_of_Tropical_Medicine_Wellcome_L0032523.jpg",
+          "status": "external_delivery_not_verified"
+        }
+      ]
+    },
+    {
+      "id": "history-livingstone-feature",
+      "chapter": "livingstone",
+      "sequence": 3,
+      "title": "Livingstone: the expedition behind the legend",
+      "category": "History & heritage",
+      "author": "Feel Malawi Editors",
+      "summary": "An explorer’s legacy is more complex than a story of discovery.",
+      "sections": [
+        {
+          "heading": "Opening",
+          "body": "A photograph of David Livingstone and an old map can suggest that one man opened an unknown region to the world. Yet the lake was already central to local lives. The better question is what his expedition changed, whose knowledge made it possible, and how its ambitions were understood by those he encountered."
+        },
+        {
+          "heading": "A Scottish doctor in Central Africa",
+          "body": "David Livingstone (1813–1873) studied medicine and theology before travelling to Africa. During his Zambezi expedition, he and his party reached Lake Malawi in September 1859. He was neither the discoverer of an uninhabited lake nor the first person to understand its geography: the expedition relied on African knowledge, guides, interpreters and labour."
+        },
+        {
+          "heading": "Commerce, Christianity and empire",
+          "body": "Livingstone argued that lawful commerce, Christianity and what Victorian Europeans called civilisation could undermine the trade in enslaved people. In 1861 and 1864 he visited Nkhotakota and attempted to negotiate with local leaders. His writings brought the region to wider British attention. Yet the humanitarian aims of his campaign must be distinguished from the later imperial expansion that drew legitimacy from anti-slavery rhetoric."
+        },
+        {
+          "heading": "The unfinished journey",
+          "body": "Livingstone died in 1873 in what is now Zambia. His reputation inspired new missions, commercial ventures and journeys around the lake. The enduring legacy is visible in the names Livingstonia and Blantyre and in archival maps, letters and photographs. The archive is also a reminder to look beyond the explorer: much of the practical knowledge behind these expeditions was African."
+        },
+        {
+          "heading": "An explorer’s legacy, seen from both sides",
+          "body": "Livingstone travelled with African guides, crew and interpreters, whose knowledge of languages, rivers and local politics made expeditions possible. His public campaign against slave trading was influential in Britain, but the idea that outside commercial intervention could solve African problems also fitted imperial assumptions of the period. His account is therefore valuable evidence of what he saw and believed, not a complete or neutral account of African society. The names Lake Nyasa and Lake Malawi themselves reflect different linguistic and political histories."
+        },
+        {
+          "heading": "Discover the legacy",
+          "body": "Read Livingstone alongside local histories and the work of modern historians. The documents tell us about the explorer’s priorities; they are not a complete account of the societies he visited. His legacy includes opposition to slavery and a much more complicated relationship with European expansion."
+        }
+      ],
+      "sources": [
+        {
+          "name": "UNESCO Tentative List — Malawi Slave Heritage Route and Dr. David Livingstone Trail",
+          "url": "https://whc.unesco.org/en/tentativelists/6904/"
+        },
+        {
+          "name": "US Department of State — Malawi historical background (archived, 2005)",
+          "url": "https://2009-2017.state.gov/outofdate/bgn/malawi/47161.htm"
+        },
+        {
+          "name": "Oxford Research Encyclopedia — History of Malawi (2024)",
+          "url": "https://academic.oup.com/edited-volume/61663/chapter-abstract/553493355"
+        }
+      ],
+      "status": "copy_ready_future_publication",
+      "publishedAt": null,
+      "publication_gate": "owner timing / media approval; no auto-publication",
+      "chapter_url": "https://mconforzi.github.io/malawiguide/history.html#livingstone",
+      "social": {
+        "instagram_facebook": "1859: Livingstone reached a lake already known intimately to the people who lived beside it. Explore the expedition, its African guides and the lasting contradictions of exploration.\n\nRead the full chapter on Feel Malawi. #FeelMalawi #MalawiHistory #AfricanHeritage",
+        "short_video_caption": "An explorer’s legacy is more complex than a story of discovery. Discover the full story on Feel Malawi.",
+        "carousel": [
+          "Livingstone: the expedition behind the legend",
+          "An explorer’s legacy is more complex than a story of discovery.",
+          "A Scottish doctor in Central Africa",
+          "Commerce, Christianity and empire",
+          "The unfinished journey",
+          "Read the full chapter · Feel Malawi"
+        ],
+        "alt_text_policy": "Describe actual image; credit archival source, date and rights; never present reconstruction as archive."
+      },
+      "video": {
+        "format": "9:16",
+        "duration_seconds": 45,
+        "voiceover": "In 1859, Scottish doctor David Livingstone reached Lake Malawi during the Zambezi expedition. His journeys attracted British attention to the region and exposed the violence of the slave trade. But this was no empty landscape waiting to be discovered. African guides, crews and communities supplied the knowledge that made travel possible. His campaign influenced missions and commerce, and also helped open the way for imperial expansion. The real story is more complex than the legend.",
+        "storyboard": [
+          {
+            "start_s": 0,
+            "end_s": 5,
+            "visual": "Original portrait with credit",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 5,
+            "end_s": 13,
+            "visual": "archival map of lake",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 13,
+            "end_s": 23,
+            "visual": "Shire River landscape",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 23,
+            "end_s": 34,
+            "visual": "textual card on African knowledge and guides",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 34,
+            "end_s": 45,
+            "visual": "Cape Maclear/Livingstone Trail end card",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          }
+        ],
+        "production_status": "script_and_storyboard_ready_visuals_pending",
+        "disclosure": "If AI presenter Thandiwe Kaira is used, label as fictional AI-assisted presenter; no claim of eyewitness experience."
+      },
+      "existing_visual_candidates": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:David_Livingstone%27s_Map_of_Lake_Malawi%2C_Africa_%285372468299%29.jpg",
+          "caption": "A hand-drawn map catalogued by the National Library of Scotland as David Livingstone’s map of Lake Malawi. National Library of Scotland · No known copyright restrictions · Original archive record",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/David_Livingstone%27s_Map_of_Lake_Malawi%2C_Africa_%285372468299%29.jpg",
+          "status": "external_delivery_not_verified"
+        },
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:David_Livingstone_by_Thomas_Annan.jpg",
+          "caption": "David Livingstone, 1864 A studio portrait by Scottish photographer Thomas Annan. Thomas Annan · Public Domain Mark · Archive record",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/David_Livingstone_by_Thomas_Annan.jpg",
+          "status": "external_delivery_not_verified"
+        }
+      ]
+    },
+    {
+      "id": "history-missions-feature",
+      "chapter": "missions",
+      "sequence": 4,
+      "title": "Livingstonia: three sites, one mission",
+      "category": "History & heritage",
+      "author": "Feel Malawi Editors",
+      "summary": "From the lake to the escarpment, the mission changed the geography of education.",
+      "sections": [
+        {
+          "heading": "Opening",
+          "body": "At the edge of the northern escarpment, Livingstonia’s setting makes its history feel tangible. It was not the site of the first settlement of the mission that bears its name. The institution moved as its leaders tried to maintain a presence in a demanding physical and political environment."
+        },
+        {
+          "heading": "Livingstonia",
+          "body": "The Scottish mission founded in 1875 first operated at Cape Maclear, subsequently moved to Bandawe and eventually established itself on the Khondowe plateau. Robert Laws helped develop a centre for education, medical care and technical instruction. Its archival plans reveal the scale of the ambitions: classrooms, residences, a hospital and power facilities."
+        },
+        {
+          "heading": "Blantyre, Likoma and the commercial networks",
+          "body": "The Blantyre mission followed in 1876. In 1878 Scottish traders established the African Lakes Company to support commerce and missionary supply. Anglican activity on the lake later made Likoma an important religious centre. These institutions did not develop in isolation: local teachers, craftspeople, porters and church members sustained them, translated ideas into local languages and built organisations of their own."
+        },
+        {
+          "heading": "The contradictions of education",
+          "body": "Mission schooling could create new opportunities for literacy, professional employment and political organising. It could also challenge indigenous religious practices and introduce European hierarchies. Graduates and African clergy increasingly demanded authority over their own institutions. The social transformations of the missionary era helped lay the groundwork for twentieth-century nationalism."
+        },
+        {
+          "heading": "Education and new forms of authority",
+          "body": "Mission schools offered literacy and professional training in a colonial setting where access to education was uneven. African teachers, evangelists, medical workers and craftspeople sustained institutions across considerable distances. Mission education could create a space for criticism of colonial policies, even while mission institutions participated in changing local cultural and religious practices. The later development of African-led churches demonstrates that Christianity was interpreted and reshaped by local communities, rather than simply imposed in a uniform form."
+        },
+        {
+          "heading": "Discover the legacy",
+          "body": "The buildings at Livingstonia, Bandawe and Blantyre are worth visiting as evidence of different periods of social change, not simply as architectural curiosities. Their history includes African students, teachers, medical workers and ministers whose contributions deserve to be remembered alongside those of European founders."
+        }
+      ],
+      "sources": [
+        {
+          "name": "US Department of State — Malawi historical background (archived, 2005)",
+          "url": "https://2009-2017.state.gov/outofdate/bgn/malawi/47161.htm"
+        },
+        {
+          "name": "Oxford Research Encyclopedia — History of Malawi (2024)",
+          "url": "https://academic.oup.com/edited-volume/61663/chapter-abstract/553493355"
+        },
+        {
+          "name": "Environment & Society Portal — Rivers, Empire, and a Scottish Transport Company in Colonial Malawi",
+          "url": "https://www.environmentandsociety.org/arcadia/what-change-when-tide-had-ebbed-rivers-empire-and-scottish-transport-company-colonial-malawi"
+        },
+        {
+          "name": "Malawi Tourism — Livingstonia",
+          "url": "https://www.malawitourism.com/regions/north-malawi/livingstonia-mission/"
+        }
+      ],
+      "status": "copy_ready_future_publication",
+      "publishedAt": null,
+      "publication_gate": "owner timing / media approval; no auto-publication",
+      "chapter_url": "https://mconforzi.github.io/malawiguide/history.html#missions",
+      "social": {
+        "instagram_facebook": "Cape Maclear. Bandawe. Khondowe. Three locations, one mission story. Discover the schools, churches and communities that transformed Malawi’s history.\n\nRead the full chapter on Feel Malawi. #FeelMalawi #MalawiHistory #AfricanHeritage",
+        "short_video_caption": "From the lake to the escarpment, the mission changed the geography of education. Discover the full story on Feel Malawi.",
+        "carousel": [
+          "Livingstonia: three sites, one mission",
+          "From the lake to the escarpment, the mission changed the geography of education.",
+          "Livingstonia",
+          "Blantyre, Likoma and the commercial networks",
+          "The contradictions of education",
+          "Read the full chapter · Feel Malawi"
+        ],
+        "alt_text_policy": "Describe actual image; credit archival source, date and rights; never present reconstruction as archive."
+      },
+      "video": {
+        "format": "9:16",
+        "duration_seconds": 45,
+        "voiceover": "Livingstonia did not begin on the escarpment. In 1875, its Scottish mission opened at Cape Maclear. It moved to Bandawe and finally to Khondowe in 1894. Through schools, medicine and training, mission stations became centres of opportunity and new authority. Their legacy was complicated, and African teachers, students and ministers played central roles. Visit the historic sites to see how one institution moved across the map, leaving lasting traces.",
+        "storyboard": [
+          {
+            "start_s": 0,
+            "end_s": 5,
+            "visual": "Cape Maclear lake scene",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 5,
+            "end_s": 13,
+            "visual": "animated route diagram",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 13,
+            "end_s": 23,
+            "visual": "historical Bandawe station",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 23,
+            "end_s": 34,
+            "visual": "plan of Livingstonia plus present-day building",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 34,
+            "end_s": 45,
+            "visual": "map and source card",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          }
+        ],
+        "production_status": "script_and_storyboard_ready_visuals_pending",
+        "disclosure": "If AI presenter Thandiwe Kaira is used, label as fictional AI-assisted presenter; no claim of eyewitness experience."
+      },
+      "existing_visual_candidates": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Plan_of_Livingstonia_Institiution%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-037%29.jpg",
+          "caption": "Plan of Livingstonia Institution, c. 1894–1904. Unknown author / University of Edinburgh, CSWC / USC Libraries · Public domain · Original archive record",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Plan_of_Livingstonia_Institiution%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-037%29.jpg",
+          "status": "external_delivery_not_verified"
+        },
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:%22Taking_Loads_up_from_the_Lake%22%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-038%29.jpg",
+          "caption": "Workers carrying materials uphill from the lake, c. 1894–1904. Unknown photographer / University of Edinburgh, CSWC / USC Libraries · Public domain · Original archive record",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/%22Taking_Loads_up_from_the_Lake%22%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-038%29.jpg",
+          "status": "external_delivery_not_verified"
+        },
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:%22Old_Mission_Station%2C_Bandawe%2C_Livingstonia%22%2C_Malawi%2C_ca.1910_%28imp-cswc-GB-237-CSWC47-LS4-1-003%29.jpg",
+          "caption": "The former mission at Bandawe, c. 1910 Historic lantern slide showing buildings at the former Livingstonia mission station. Unknown photographer / University of Edinburgh, CSWC / USC Libraries · Public Domain Mark · Archive record",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/%22Old_Mission_Station%2C_Bandawe%2C_Livingstonia%22%2C_Malawi%2C_ca.1910_%28imp-cswc-GB-237-CSWC47-LS4-1-003%29.jpg",
+          "status": "external_delivery_not_verified"
+        },
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:31_May_1913._Wedding_of_Lewis_and_Grace_Bandawe_at_St._Michaels_Church.jpg",
+          "caption": "Wedding of Lewis and Grace Bandawe at St Michael’s Church, 31 May 1913. Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Unaltered · Original archive record",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/31_May_1913._Wedding_of_Lewis_and_Grace_Bandawe_at_St._Michaels_Church.jpg",
+          "status": "external_delivery_not_verified"
+        }
+      ]
+    },
+    {
+      "id": "history-protectorate-feature",
+      "chapter": "protectorate",
+      "sequence": 5,
+      "title": "The country once called Nyasaland",
+      "category": "History & heritage",
+      "author": "Feel Malawi Editors",
+      "summary": "Three names reveal the changing status of a territory and its people.",
+      "sections": [
+        {
+          "heading": "Opening",
+          "body": "Names can make political change appear straightforward. British Central Africa, Nyasaland and Malawi refer to three important stages, but the transition between them was experienced differently by the many communities within the territory. Colonial paperwork records administration; it does not by itself explain how people lived."
+        },
+        {
+          "heading": "The contest for territory",
+          "body": "Late nineteenth-century rivalry between Britain and Portugal changed the region’s political geography. British power expanded through agreements, commercial interests and military coercion. In 1891 a British protectorate was established, known as the British Central Africa Protectorate until 1907, when the name Nyasaland was adopted. The borders inherited by independent Malawi reflect this history, rather than the boundaries of earlier African polities."
+        },
+        {
+          "heading": "The colonial state",
+          "body": "Harry Johnston and his successors built a system of administration centred on Zomba. Blantyre and Limbe developed as business and transport centres. Colonial officials negotiated with and imposed authority upon chiefs, and residents experienced the state through taxation, land regulation and labour demands. Europeans occupied a privileged position in institutions that governed a predominantly African population."
+        },
+        {
+          "heading": "Work, land and mobility",
+          "body": "European agricultural estates occupied substantial areas in the southern highlands. In systems commonly described as thangata, estate residents could owe labour or rent in return for access to land. Cash taxes and limited wage employment encouraged migration to mines and farms elsewhere in southern Africa. A narrative of railways, factories and architecture would be incomplete without these unequal working conditions and the strategies African families developed to survive them."
+        },
+        {
+          "heading": "The machinery of colonial rule",
+          "body": "The protectorate’s administration depended on a small official establishment, local intermediaries, taxation and control of land. African farmers and labourers were essential to revenue and export growth. The state’s priorities differed from the needs of rural households: where new roads, railways and towns linked producers to regional markets, they also strengthened the ability of authorities and estates to control labour and extract income. Zomba’s government buildings and Blantyre’s commercial architecture preserve the material traces of these unequal arrangements."
+        },
+        {
+          "heading": "Discover the legacy",
+          "body": "In Zomba and Blantyre, surviving buildings and historical records help visitors connect national history with everyday life. The institutions of the protectorate developed alongside dispossession and restrictions on political participation. Looking at both sides is essential to understanding the independence movement that followed."
+        }
+      ],
+      "sources": [
+        {
+          "name": "US Department of State — Malawi historical background (archived, 2005)",
+          "url": "https://2009-2017.state.gov/outofdate/bgn/malawi/47161.htm"
+        },
+        {
+          "name": "Oxford Research Encyclopedia — History of Malawi (2024)",
+          "url": "https://academic.oup.com/edited-volume/61663/chapter-abstract/553493355"
+        },
+        {
+          "name": "U.S. Department of State — Malawi historical background, archived June 2006",
+          "url": "https://2009-2017.state.gov/outofdate/bgn/malawi/62758.htm"
+        },
+        {
+          "name": "John McCracken — The Making of the Colonial Economy, 1891–1915",
+          "url": "https://www.cambridge.org/core/books/abs/history-of-malawi/making-of-the-colonial-economy-18911915/36CE2F07C3497952A91DD2AC228F5E9F"
+        }
+      ],
+      "status": "copy_ready_future_publication",
+      "publishedAt": null,
+      "publication_gate": "owner timing / media approval; no auto-publication",
+      "chapter_url": "https://mconforzi.github.io/malawiguide/history.html#protectorate",
+      "social": {
+        "instagram_facebook": "Why was Malawi once called Nyasaland? Follow the changing maps and names, and the lives behind them, from British Central Africa to an independent nation.\n\nRead the full chapter on Feel Malawi. #FeelMalawi #MalawiHistory #AfricanHeritage",
+        "short_video_caption": "Three names reveal the changing status of a territory and its people. Discover the full story on Feel Malawi.",
+        "carousel": [
+          "The country once called Nyasaland",
+          "Three names reveal the changing status of a territory and its people.",
+          "The contest for territory",
+          "The colonial state",
+          "Work, land and mobility",
+          "Read the full chapter · Feel Malawi"
+        ],
+        "alt_text_policy": "Describe actual image; credit archival source, date and rights; never present reconstruction as archive."
+      },
+      "video": {
+        "format": "9:16",
+        "duration_seconds": 45,
+        "voiceover": "In 1891 Britain established a protectorate in this part of Africa. It later became known as Nyasaland. Zomba served as its administrative centre, while Blantyre and Limbe grew through trade and industry. Colonial rule brought new institutions, but also imposed unequal systems of land ownership, taxation and labour. For African communities, the question of who controlled land and political authority remained central. The name Malawi arrived with independence in 1964.",
+        "storyboard": [
+          {
+            "start_s": 0,
+            "end_s": 5,
+            "visual": "Three-name typographic timeline",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 5,
+            "end_s": 13,
+            "visual": "old Government House image",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 13,
+            "end_s": 23,
+            "visual": "Zomba and Blantyre street scenes",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 23,
+            "end_s": 34,
+            "visual": "labour/land explanatory graphic",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 34,
+            "end_s": 45,
+            "visual": "independence date end card",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          }
+        ],
+        "production_status": "script_and_storyboard_ready_visuals_pending",
+        "disclosure": "If AI presenter Thandiwe Kaira is used, label as fictional AI-assisted presenter; no claim of eyewitness experience."
+      },
+      "existing_visual_candidates": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Government_House_Zomba-Nyasaland.jpg",
+          "caption": "Government House, Zomba, the former colonial capital. Historic postcard, date not established. National Archives of Malawi · CC BY-SA 4.0 · Original archive record",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Government_House_Zomba-Nyasaland.jpg",
+          "status": "external_delivery_not_verified"
+        }
+      ]
+    },
+    {
+      "id": "history-industry-feature",
+      "chapter": "industry",
+      "sequence": 6,
+      "title": "Tea, tobacco and the making of an export economy",
+      "category": "History & heritage",
+      "author": "Feel Malawi Editors",
+      "summary": "The estates of Thyolo and the central districts tell a story that stretches beyond the fields.",
+      "sections": [
+        {
+          "heading": "Opening",
+          "body": "A visit to a tea estate offers a striking view of the southern highlands. Behind the orderly rows of plants is a history of people, technology, transport and international markets. Tobacco, meanwhile, connected the central districts to a different commercial system and to the ambitions of both estate owners and independent growers."
+        },
+        {
+          "heading": "The southern highlands",
+          "body": "Thyolo (formerly Cholo) and Mulanje (formerly Mlanje) became important tea-growing districts. Their rainfall, elevation and soils supported plantation agriculture. The expansion of tea in the 1930s also reflected an international market regime which limited the exports of established producing countries and created opportunities for smaller producers."
+        },
+        {
+          "heading": "Tobacco and the Central Province",
+          "body": "Tobacco became a major commercial crop around Lilongwe and the Central Province. African smallholders were central to its expansion. Traders, buying stations and government marketing rules determined how producers gained access to export markets and how income was distributed. Large European estates and independent farmers were part of a connected but unequal economy."
+        },
+        {
+          "heading": "Roads, railways and shipping",
+          "body": "Landlocked Nyasaland depended on transport corridors across neighbouring territories. River steamers faced fluctuating water levels; rail transport increasingly connected inland markets to Mozambique and maritime trade. Freight costs shaped plantation profitability. In this context the ability to organise local buying, storage, haulage and reliable overseas sales mattered almost as much as the ability to grow the crops."
+        },
+        {
+          "heading": "Railways and the geography of exports",
+          "body": "Transport was critical in a landlocked territory. Tea and tobacco travelled from estates and buying stations towards rail links and ports in neighbouring territories. River transport and railways were not just technological achievements: they helped determine which districts attracted investment and which producers could reach markets. African labour built and operated these networks. The costs of transport, commodity price swings and trade regulation made export agriculture a risky activity for growers and estate owners alike."
+        },
+        {
+          "heading": "Discover the legacy",
+          "body": "A responsible estate visit begins with questions about people and production, not simply a tasting. Ask how leaves are grown, processed and transported and how employment has changed over time. Agricultural heritage is the story of the growers and workers who shaped the landscape as much as the companies whose names appear in the records."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Oxford Research Encyclopedia — History of Malawi (2024)",
+          "url": "https://academic.oup.com/edited-volume/61663/chapter-abstract/553493355"
+        },
+        {
+          "name": "Robin Palmer — The Nyasaland Tea Industry in the Era of International Tea Restrictions, 1933–1950",
+          "url": "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/nyasaland-tea-industry-in-the-era-of-international-tea-restrictions-19331950/753913C61416B8231F5C0E7F66D22A75"
+        },
+        {
+          "name": "Environment & Society Portal — Rivers, Empire, and a Scottish Transport Company in Colonial Malawi",
+          "url": "https://www.environmentandsociety.org/arcadia/what-change-when-tide-had-ebbed-rivers-empire-and-scottish-transport-company-colonial-malawi"
+        },
+        {
+          "name": "John McCracken — The Making of the Colonial Economy, 1891–1915",
+          "url": "https://www.cambridge.org/core/books/abs/history-of-malawi/making-of-the-colonial-economy-18911915/36CE2F07C3497952A91DD2AC228F5E9F"
+        }
+      ],
+      "status": "copy_ready_future_publication",
+      "publishedAt": null,
+      "publication_gate": "owner timing / media approval; no auto-publication",
+      "chapter_url": "https://mconforzi.github.io/malawiguide/history.html#industry",
+      "social": {
+        "instagram_facebook": "The green slopes of Thyolo and the tobacco fields of the Central Region are not just scenery. They tell the story of growers, workers, railways and global trade.\n\nRead the full chapter on Feel Malawi. #FeelMalawi #MalawiHistory #AfricanHeritage",
+        "short_video_caption": "The estates of Thyolo and the central districts tell a story that stretches beyond the fields. Discover the full story on Feel Malawi.",
+        "carousel": [
+          "Tea, tobacco and the making of an export economy",
+          "The estates of Thyolo and the central districts tell a story that stretches beyond the fields.",
+          "The southern highlands",
+          "Tobacco and the Central Province",
+          "Roads, railways and shipping",
+          "Read the full chapter · Feel Malawi"
+        ],
+        "alt_text_policy": "Describe actual image; credit archival source, date and rights; never present reconstruction as archive."
+      },
+      "video": {
+        "format": "9:16",
+        "duration_seconds": 45,
+        "voiceover": "Malawi’s tea landscapes look timeless, but they grew out of changing markets, land arrangements and labour. Tea became closely associated with the southern highlands, while tobacco expanded around Lilongwe and the Central Region. Crops moved through buying networks, processing plants and transport routes towards overseas markets. African growers and workers were indispensable. When you visit an estate today, look beyond the landscape: the history is also in the work behind every harvest.",
+        "storyboard": [
+          {
+            "start_s": 0,
+            "end_s": 5,
+            "visual": "Thyolo estate panorama",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 5,
+            "end_s": 13,
+            "visual": "leaf detail",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 13,
+            "end_s": 23,
+            "visual": "archived tobacco plantation",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 23,
+            "end_s": 34,
+            "visual": "original supply-chain animation",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 34,
+            "end_s": 45,
+            "visual": "historical train image and end card",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          }
+        ],
+        "production_status": "script_and_storyboard_ready_visuals_pending",
+        "disclosure": "If AI presenter Thandiwe Kaira is used, label as fictional AI-assisted presenter; no claim of eyewitness experience."
+      },
+      "existing_visual_candidates": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Teeplantage_bei_Thyolo.jpg",
+          "caption": "Tea plantation near Thyolo, 1984. Regional context only; not identified as a Conforzi estate. Dr Ferdinand Groeger · CC BY-SA 3.0 · Original archive record",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Teeplantage_bei_Thyolo.jpg",
+          "status": "external_delivery_not_verified"
+        },
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:1908_first_train_arrives_in_Blantyre.jpg",
+          "caption": "The first train reaches Blantyre, 1908 A milestone in the transport network that reshaped trade and agriculture. Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Archive record",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/1908_first_train_arrives_in_Blantyre.jpg",
+          "status": "external_delivery_not_verified"
+        },
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:The_National_Archives_UK_-_Tobacco_Plantation_in_Nyasaland.jpg",
+          "caption": "Tobacco Plantation in Nyasaland, 1928. Empire Marketing Board promotional artwork, not a photograph. Frank C. Papé / The National Archives UK · CC BY-SA 3.0 · Unaltered · Original archive record",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/The_National_Archives_UK_-_Tobacco_Plantation_in_Nyasaland.jpg",
+          "status": "external_delivery_not_verified"
+        }
+      ]
+    },
+    {
+      "id": "history-conforzi-feature",
+      "chapter": "conforzi",
+      "sequence": 7,
+      "title": "Ignazio Conforzi: an Italian enterprise in Nyasaland",
+      "category": "History & heritage",
+      "author": "Feel Malawi Editors",
+      "summary": "From one agricultural specialist to a diversified business, told through documentary evidence.",
+      "sections": [
+        {
+          "heading": "Opening",
+          "body": "In 1980 a photograph captured the Conforzi Building in Blantyre. The building is a useful entry point into a much earlier history: the arrival of an Italian agricultural specialist in 1907 and the development of a business whose activities extended from tea estates to tobacco purchasing networks. The story is recorded in academic research as well as company material."
+        },
+        {
+          "heading": "From agronomy to entrepreneurship",
+          "body": "Ignazio Conforzi, recorded as Ignaco Conforzi in English-language sources, arrived in Nyasaland in 1907 with agricultural training. He initially worked for the Blantyre and East Africa Company before establishing his own tobacco venture in Cholo in 1909. During the following decades he built a diversified agricultural and trading business."
+        },
+        {
+          "heading": "A different commercial model",
+          "body": "A relationship with the Belfast tobacco company Gallaher was established in 1923. From 1924 the business expanded buying from independent African growers. In 1928 it shifted its Cholo operations towards tea and acquired land in the Central Province. These changes brought together production, commercial relationships and supply networks rather than relying on one estate or crop."
+        },
+        {
+          "heading": "The scale of the business",
+          "body": "A secondary account based on McCracken reports ten tobacco estates and six tea plantations and a 54 per cent market share in 1935. The precise denominator of that percentage is not established by the accessible summary, so it must not be presented as a share of all national production. McCracken’s academic article identifies Conforzi as a highly successful and diversified entrepreneur, less dependent on state support than many other settler farmers."
+        },
+        {
+          "heading": "Market power and the colonial context",
+          "body": "The enterprise participated in a system in which African producers did not enjoy equal political or bargaining power. McCracken’s archival references also record concern from officials about commercially interested members of the Native Tobacco Board, including Conforzi. A balanced history therefore recognises both business innovation and the need to examine how colonial regulation affected the incomes of African farmers."
+        },
+        {
+          "heading": "War and corporate continuity",
+          "body": "In 1939 the private enterprise became the British-based I. Conforzi (Tea & Tobacco) Ltd. When Italy entered the war in 1940, the company’s legal structure helped protect the business against expropriation. Other Italians faced restrictions or discrimination. The historical distinction between the nationality of shareholders, company registration and the treatment of individual residents is important."
+        },
+        {
+          "heading": "The final chapter: documents before conclusions",
+          "body": "A High Court proceeding dated 8 June 2001 involving I. Conforzi (Tea Tobacco Ltd) and Fincom Bank of Malawi concerns a dispute around financial obligations and threatened liquidation. It is an important starting point, not a complete reconstruction of ownership changes. The subsequent liquidation, acquisitions and family claims require a chronological examination of company records, land titles, court orders and testimony. This edition does not assert an unlawful taking or identify responsible parties without the necessary evidence."
+        },
+        {
+          "heading": "Reading the company’s legacy",
+          "body": "A full business history would reconstruct the estates individually, locate buying stations, trace managers and employees, and compare export figures over successive seasons. It would also connect the company’s decisions to the changing regulation of African-grown tobacco. The surviving correspondence identified by collectors provides a different kind of evidence from the court record: envelopes, postmarks and company letterheads document business relationships and places, but cannot by themselves establish legal ownership. The academic literature and family archives should be read together, without treating either as a substitute for land and company records."
+        },
+        {
+          "heading": "Discover the legacy",
+          "body": "The surviving building photograph, business correspondence and court record are different kinds of evidence. Together they make the story worth researching, but they do not establish an unbroken corporate history or settle every disputed event. The most valuable next discoveries would be authenticated family photographs, estate maps, business records and the voices of the people who worked there."
+        }
+      ],
+      "sources": [
+        {
+          "name": "John McCracken — Economics and Ethnicity: The Italian Community in Malawi (1991)",
+          "url": "https://doi.org/10.1017/S0021853700025743"
+        },
+        {
+          "name": "Rhodesian Study Circle — I. Conforzi (Tea & Tobacco) Ltd; secondary account citing McCracken",
+          "url": "https://www.rhodesianstudycircle.org.uk/i-conforzi-tea-tobacco-ltd/"
+        },
+        {
+          "name": "High Court of Malawi — I. Conforzi (Tea Tobacco Ltd) v Fincom Bank of Malawi Ltd, 2001",
+          "url": "https://sheriahub.com/cases/mw/caselaw/1-conforzi-tea-tobacco-ltd-v-fincom-bank-of-malawi-ltd-795709b89c71b557"
+        },
+        {
+          "name": "John McCracken — Family fortunes: aspects of the history of the Italian community in Malawi",
+          "url": "https://www.africabib.org/rec.php?RID=316098957"
+        }
+      ],
+      "status": "copy_ready_future_publication",
+      "publishedAt": null,
+      "publication_gate": "owner timing / media approval; no auto-publication",
+      "chapter_url": "https://mconforzi.github.io/malawiguide/history.html#conforzi",
+      "social": {
+        "instagram_facebook": "An Italian agronomist arrived in Nyasaland in 1907. The enterprise he developed connected tea, tobacco, transport and international markets. Discover the documented Conforzi story, from the early farms to the surviving archives.\n\nRead the full chapter on Feel Malawi. #FeelMalawi #MalawiHistory #AfricanHeritage",
+        "short_video_caption": "From one agricultural specialist to a diversified business, told through documentary evidence. Discover the full story on Feel Malawi.",
+        "carousel": [
+          "Ignazio Conforzi: an Italian enterprise in Nyasaland",
+          "From one agricultural specialist to a diversified business, told through documentary evidence.",
+          "From agronomy to entrepreneurship",
+          "A different commercial model",
+          "The scale of the business",
+          "Read the full chapter · Feel Malawi"
+        ],
+        "alt_text_policy": "Describe actual image; credit archival source, date and rights; never present reconstruction as archive."
+      },
+      "video": {
+        "format": "9:16",
+        "duration_seconds": 45,
+        "voiceover": "In 1907 Ignazio Conforzi arrived in Nyasaland with agricultural training. His business grew through tobacco, tea and commercial connections with independent growers. In 1928, the Cholo estates turned towards tea. The enterprise survived the disruption of the Second World War. Decades later, a photograph of the Conforzi Building preserves a trace of that history. It is an extraordinary business story, but also part of a colonial economy shaped by unequal land and labour systems. The archives still have more to tell.",
+        "storyboard": [
+          {
+            "start_s": 0,
+            "end_s": 5,
+            "visual": "1980 Conforzi Building photograph",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 5,
+            "end_s": 13,
+            "visual": "original 1907–1939 timeline",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 13,
+            "end_s": 23,
+            "visual": "contextual tea landscape explicitly labelled",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 23,
+            "end_s": 34,
+            "visual": "licensed correspondence or text-only transcription summary",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 34,
+            "end_s": 45,
+            "visual": "archival research end card",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          }
+        ],
+        "production_status": "script_and_storyboard_ready_visuals_pending",
+        "disclosure": "If AI presenter Thandiwe Kaira is used, label as fictional AI-assisted presenter; no claim of eyewitness experience."
+      },
+      "existing_visual_candidates": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:March_1980._Conforzi_Building_on_Victoria_Avenue%2C_Blantyre%2C_Malawi.jpg",
+          "caption": "Conforzi Building on Victoria Avenue, Blantyre, March 1980; Plantation House visible behind it. This is a documented building, not a family portrait. Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Unaltered · Original archive record",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/March_1980._Conforzi_Building_on_Victoria_Avenue%2C_Blantyre%2C_Malawi.jpg",
+          "status": "external_delivery_not_verified"
+        },
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Imperial_Tobacco_Company_offices_pre_1931.jpg",
+          "caption": "Imperial Tobacco Company offices before 1931. Commercial context for Conforzi’s early tobacco business; not a Conforzi property. Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Unaltered · Original archive record",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Imperial_Tobacco_Company_offices_pre_1931.jpg",
+          "status": "external_delivery_not_verified"
+        }
+      ]
+    },
+    {
+      "id": "history-italians-feature",
+      "chapter": "italians",
+      "sequence": 8,
+      "title": "The Italians of Nyasaland: a community shaped by kinship",
+      "category": "History & heritage",
+      "author": "Feel Malawi Editors",
+      "summary": "A small migrant community reveals the complexity of colonial society.",
+      "sections": [
+        {
+          "heading": "Opening",
+          "body": "The Italian community in Nyasaland cannot be understood simply as an extension of British settlement. Its members arrived through particular networks of family, work and regional origin. The community was small, but its economic role and the documentary traces it left make it a distinctive subject for historians."
+        },
+        {
+          "heading": "A network of people, not only companies",
+          "body": "John McCracken’s study traces the formation of a small Italian community through employment, kinship and regional connections to Conforzi. Agricultural technicians, managers and mechanics brought particular skills, and new arrivals often found work through people from the same district in Italy. The Sabbatini family appears in the archival material as another significant family."
+        },
+        {
+          "heading": "Belonging and exclusion",
+          "body": "Italian residents inhabited an unusual position in colonial society: their European status offered privileges compared with African residents, while nationality and wartime politics could expose them to hostility from British authorities. The Second World War made these distinctions especially consequential. After the war, some families were reintegrated into the wider settler community."
+        },
+        {
+          "heading": "The archive still to be assembled",
+          "body": "Family albums, letters, immigration records, business correspondence, estate maps and oral accounts would allow this story to move beyond the perspective of colonial administrators. These documents should be gathered with the permission of their owners, identified by date and location, and cross-checked before publication. No unidentified portrait is labelled as a member of the Conforzi or Sabbatini families."
+        },
+        {
+          "heading": "Community, migration and memory",
+          "body": "McCracken’s research places family ties at the centre of the Italian community’s economic organisation. Its small size makes personal networks particularly important: migration could follow an existing connection to an employer or a relative rather than a broad national migration programme. The wartime classification of Italians as nationals of an enemy country exposed the fragility of identities based on European settlement. A history of this community should include African employees and neighbours as well as family stories, and distinguish between remembered events, documentary evidence and subsequent interpretation."
+        },
+        {
+          "heading": "Discover the legacy",
+          "body": "Family photographs, business letters and oral accounts would allow this history to extend beyond the names that appear in commercial archives. Any future collection should also include the memories of Malawian employees, colleagues and neighbours. Together, these sources can reveal relationships that business statistics alone cannot capture."
+        }
+      ],
+      "sources": [
+        {
+          "name": "John McCracken — Economics and Ethnicity: The Italian Community in Malawi (1991)",
+          "url": "https://doi.org/10.1017/S0021853700025743"
+        },
+        {
+          "name": "John McCracken — Family fortunes: aspects of the history of the Italian community in Malawi",
+          "url": "https://www.africabib.org/rec.php?RID=316098957"
+        }
+      ],
+      "status": "copy_ready_future_publication",
+      "publishedAt": null,
+      "publication_gate": "owner timing / media approval; no auto-publication",
+      "chapter_url": "https://mconforzi.github.io/malawiguide/history.html#italians",
+      "social": {
+        "instagram_facebook": "A small Italian community left a distinctive trace in Nyasaland. Its story is about migration, work, family ties and the contradictions of colonial identity.\n\nRead the full chapter on Feel Malawi. #FeelMalawi #MalawiHistory #AfricanHeritage",
+        "short_video_caption": "A small migrant community reveals the complexity of colonial society. Discover the full story on Feel Malawi.",
+        "carousel": [
+          "The Italians of Nyasaland: a community shaped by kinship",
+          "A small migrant community reveals the complexity of colonial society.",
+          "A network of people, not only companies",
+          "Belonging and exclusion",
+          "The archive still to be assembled",
+          "Read the full chapter · Feel Malawi"
+        ],
+        "alt_text_policy": "Describe actual image; credit archival source, date and rights; never present reconstruction as archive."
+      },
+      "video": {
+        "format": "9:16",
+        "duration_seconds": 45,
+        "voiceover": "In the 1920s a recognisable Italian community took shape in Nyasaland, connected by family ties, employment and regional origins. Historian John McCracken studied how its role grew beyond its small size. Wartime restrictions complicated its position within the British colony. The records offer insight into class, ethnicity and economic power. Yet family albums and Malawian memories remain essential to recovering the fuller story of this community.",
+        "storyboard": [
+          {
+            "start_s": 0,
+            "end_s": 5,
+            "visual": "Historical Blantyre photograph",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 5,
+            "end_s": 13,
+            "visual": "neutral network diagram",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 13,
+            "end_s": 23,
+            "visual": "source title card",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 23,
+            "end_s": 34,
+            "visual": "authenticated family album if permission available, otherwise contextual archive photo",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 34,
+            "end_s": 45,
+            "visual": "community-history invitation",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          }
+        ],
+        "production_status": "script_and_storyboard_ready_visuals_pending",
+        "disclosure": "If AI presenter Thandiwe Kaira is used, label as fictional AI-assisted presenter; no claim of eyewitness experience."
+      },
+      "existing_visual_candidates": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Lilongwe%2C_Nyasaland..jpg",
+          "caption": "Historic view of Lilongwe in Nyasaland; date not established. Urban context, not a photograph of the Italian community. Society of Malawi, Historical and Scientific · CC BY 3.0 · Unaltered · Original archive record",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Lilongwe%2C_Nyasaland..jpg",
+          "status": "external_delivery_not_verified"
+        }
+      ]
+    },
+    {
+      "id": "history-resistance-feature",
+      "chapter": "resistance",
+      "sequence": 9,
+      "title": "John Chilembwe and the struggle for dignity",
+      "category": "History & heritage",
+      "author": "Feel Malawi Editors",
+      "summary": "The history of independence begins with earlier acts of resistance, not just constitutional negotiations.",
+      "sections": [
+        {
+          "heading": "Opening",
+          "body": "John Chilembwe’s portrait is one of the most recognisable historical images in Malawi. Behind that familiar face lies a history of independent religious institutions, education and the fight against racial discrimination. His uprising in 1915 was a turning point in the country’s historical memory, not the beginning or end of African opposition to colonial rule."
+        },
+        {
+          "heading": "An independent church",
+          "body": "John Chilembwe, a Baptist minister who received education in the United States, established the Providence Industrial Mission near Chiradzulu. His work linked Christian education and African self-determination. The mission offered an alternative to institutions controlled by European missionaries and officials."
+        },
+        {
+          "heading": "The uprising of 1915",
+          "body": "Chilembwe challenged racial discrimination and coercive labour conditions. The First World War intensified grievances over the participation of Africans in a conflict they had not chosen. In January 1915 he led an uprising against colonial authority, which was suppressed. The mission church was demolished afterwards; the archival photographs record this destruction. Chilembwe is commemorated on 15 January in Malawi."
+        },
+        {
+          "heading": "Beyond one individual",
+          "body": "Resistance also took the form of petitions, independent churches, labour organising and associations representing educated Africans. The Nyasaland African Congress, founded in 1944, helped connect demands for political representation with opposition to colonial rule. Its surviving records provide a route into the ideas and activities of activists who are often less visible than the famous leaders."
+        },
+        {
+          "heading": "From protest to organised politics",
+          "body": "The 1915 uprising became a powerful symbol of the injustice of colonial rule. In subsequent decades, political organisation developed through African associations, churches, schools and workers’ networks. The Nyasaland African Congress, founded in 1944, helped connect demands for rights and representation across the territory. This movement was neither a simple continuation of Chilembwe’s revolt nor the work of one individual. The independence struggle drew on different generations of organisers, and debates about strategy and leadership persisted throughout it."
+        },
+        {
+          "heading": "Discover the legacy",
+          "body": "In remembering Chilembwe, it is important to recognise a wider tradition of resistance: associations, petitions, churches and collective organising as well as political confrontations. The path towards independence was created through many different efforts, some of which left very few records."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Oxford Research Encyclopedia — History of Malawi (2024)",
+          "url": "https://academic.oup.com/edited-volume/61663/chapter-abstract/553493355"
+        },
+        {
+          "name": "British Library Endangered Archives Programme — Preserving Nyasaland African Congress historical records",
+          "url": "https://eap.bl.uk/project/EAP942"
+        },
+        {
+          "name": "U.S. Department of State — Malawi historical background, archived June 2006",
+          "url": "https://2009-2017.state.gov/outofdate/bgn/malawi/62758.htm"
+        }
+      ],
+      "status": "copy_ready_future_publication",
+      "publishedAt": null,
+      "publication_gate": "owner timing / media approval; no auto-publication",
+      "chapter_url": "https://mconforzi.github.io/malawiguide/history.html#resistance",
+      "social": {
+        "instagram_facebook": "Before the independence celebrations came decades of resistance. Meet John Chilembwe, educator and minister, and discover the wider struggle for political voice in Nyasaland.\n\nRead the full chapter on Feel Malawi. #FeelMalawi #MalawiHistory #AfricanHeritage",
+        "short_video_caption": "The history of independence begins with earlier acts of resistance, not just constitutional negotiations. Discover the full story on Feel Malawi.",
+        "carousel": [
+          "John Chilembwe and the struggle for dignity",
+          "The history of independence begins with earlier acts of resistance, not just constitutional negotiations.",
+          "An independent church",
+          "The uprising of 1915",
+          "Beyond one individual",
+          "Read the full chapter · Feel Malawi"
+        ],
+        "alt_text_policy": "Describe actual image; credit archival source, date and rights; never present reconstruction as archive."
+      },
+      "video": {
+        "format": "9:16",
+        "duration_seconds": 45,
+        "voiceover": "John Chilembwe studied abroad and established an independent mission in Nyasaland. He challenged the inequalities of colonial society and the pressures placed on African workers. In 1915 he led an uprising that was suppressed by the authorities. Today he is remembered as a national hero. The wider story includes churches, associations and ordinary people who organised for change long before the independence of 1964.",
+        "storyboard": [
+          {
+            "start_s": 0,
+            "end_s": 5,
+            "visual": "Authenticated Chilembwe portrait",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 5,
+            "end_s": 13,
+            "visual": "education and mission title card",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 13,
+            "end_s": 23,
+            "visual": "memorial site, not reenactment",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 23,
+            "end_s": 34,
+            "visual": "Congress records/1944 timeline",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 34,
+            "end_s": 45,
+            "visual": "national remembrance end card",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          }
+        ],
+        "production_status": "script_and_storyboard_ready_visuals_pending",
+        "disclosure": "If AI presenter Thandiwe Kaira is used, label as fictional AI-assisted presenter; no claim of eyewitness experience."
+      },
+      "existing_visual_candidates": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:John_Chilembwe.jpg",
+          "caption": "John Chilembwe (left), 1914. Unknown photographer, government source; reproduced in Shepperson & Price · Public domain · Original archive record",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/John_Chilembwe.jpg",
+          "status": "external_delivery_not_verified"
+        },
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Demolition_of_Chilembwe_church.jpg",
+          "caption": "Providence Industrial Mission church, demolished following the 1915 uprising. National Archives of Malawi · CC BY-SA 4.0 · Original archive record",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Demolition_of_Chilembwe_church.jpg",
+          "status": "external_delivery_not_verified"
+        }
+      ]
+    },
+    {
+      "id": "history-federation-feature",
+      "chapter": "federation",
+      "sequence": 10,
+      "title": "Three territories, one federation",
+      "category": "History & heritage",
+      "author": "Feel Malawi Editors",
+      "summary": "The 1953 regional experiment helped bring the independence question to the foreground.",
+      "sections": [
+        {
+          "heading": "Opening",
+          "body": "The map of the Central African Federation is one of the most revealing documents of the 1950s. Three territories were joined under a shared structure, but their populations did not agree about the political future it represented. In Nyasaland, the federation became a focus of opposition because it threatened to preserve an unequal distribution of power."
+        },
+        {
+          "heading": "A regional political experiment",
+          "body": "In 1953 Nyasaland entered the Federation of Rhodesia and Nyasaland alongside Northern Rhodesia (now Zambia) and Southern Rhodesia (now Zimbabwe). Its advocates anticipated economic integration and larger infrastructure networks. For many African nationalists, however, closer union with Southern Rhodesia threatened to entrench white-minority political power."
+        },
+        {
+          "heading": "From protest to emergency",
+          "body": "Hastings Kamuzu Banda returned to Nyasaland in 1958. The anti-federation movement grew, and in March 1959 colonial authorities proclaimed a state of emergency, detained nationalist leaders and banned the Nyasaland African Congress. The Malawi Congress Party emerged in its place. The confrontation increased pressure for constitutional change."
+        },
+        {
+          "heading": "The road to self-government",
+          "body": "Banda was released in 1960; the MCP won the 1961 territorial election and he became prime minister in February 1963. The federation was dissolved at the end of 1963, clearing the way for the independence of Malawi. Zambia followed in 1964, while Southern Rhodesia took a very different path to eventual internationally recognised independence as Zimbabwe in 1980."
+        },
+        {
+          "heading": "Why the constitutional question mattered",
+          "body": "The proposed federation was framed by supporters as an answer to the economic limitations of three separate territories. Copper in Northern Rhodesia, agriculture and manufacturing in Southern Rhodesia, and Nyasaland’s labour and agricultural economy were linked under a new federal structure. For many African nationalists the decisive issue was political rather than economic: the federation risked entrenching settler power. Its dissolution reflected sustained political opposition and changing British policy, and opened the way for the independence of Nyasaland and Northern Rhodesia."
+        },
+        {
+          "heading": "Discover the legacy",
+          "body": "The federation lasted only a decade. Its dissolution illustrates why economic arguments cannot be separated from questions of political representation. The emergence of Malawi, Zambia and Zimbabwe as independent states followed different timelines, despite their temporarily shared federal structure."
+        }
+      ],
+      "sources": [
+        {
+          "name": "US Department of State — Malawi historical background (archived, 2005)",
+          "url": "https://2009-2017.state.gov/outofdate/bgn/malawi/47161.htm"
+        },
+        {
+          "name": "Oxford Research Encyclopedia — History of Malawi (2024)",
+          "url": "https://academic.oup.com/edited-volume/61663/chapter-abstract/553493355"
+        },
+        {
+          "name": "U.S. Department of State — Malawi historical background, archived June 2006",
+          "url": "https://2009-2017.state.gov/outofdate/bgn/malawi/62758.htm"
+        }
+      ],
+      "status": "copy_ready_future_publication",
+      "publishedAt": null,
+      "publication_gate": "owner timing / media approval; no auto-publication",
+      "chapter_url": "https://mconforzi.github.io/malawiguide/history.html#federation",
+      "social": {
+        "instagram_facebook": "In 1953 three territories were joined together. Ten years later the federation was gone. Explore the political experiment that helped accelerate Nyasaland’s road to independence.\n\nRead the full chapter on Feel Malawi. #FeelMalawi #MalawiHistory #AfricanHeritage",
+        "short_video_caption": "The 1953 regional experiment helped bring the independence question to the foreground. Discover the full story on Feel Malawi.",
+        "carousel": [
+          "Three territories, one federation",
+          "The 1953 regional experiment helped bring the independence question to the foreground.",
+          "A regional political experiment",
+          "From protest to emergency",
+          "The road to self-government",
+          "Read the full chapter · Feel Malawi"
+        ],
+        "alt_text_policy": "Describe actual image; credit archival source, date and rights; never present reconstruction as archive."
+      },
+      "video": {
+        "format": "9:16",
+        "duration_seconds": 45,
+        "voiceover": "From 1953 to 1963, Nyasaland shared a federal government with Northern and Southern Rhodesia, now Zambia and Zimbabwe. Supporters emphasised economic cooperation. Opponents feared that the system would entrench minority political power. Nationalist opposition grew, and Banda was detained during the 1959 emergency. Constitutional negotiations and elections changed the balance of power. The federation dissolved on the last day of 1963, just months before Malawi gained independence.",
+        "storyboard": [
+          {
+            "start_s": 0,
+            "end_s": 5,
+            "visual": "Federation map with three territories",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 5,
+            "end_s": 13,
+            "visual": "1953 date",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 13,
+            "end_s": 23,
+            "visual": "archive of political leaders/market context",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 23,
+            "end_s": 34,
+            "visual": "1959–1963 constitutional sequence",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 34,
+            "end_s": 45,
+            "visual": "three modern country names",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          }
+        ],
+        "production_status": "script_and_storyboard_ready_visuals_pending",
+        "disclosure": "If AI presenter Thandiwe Kaira is used, label as fictional AI-assisted presenter; no claim of eyewitness experience."
+      },
+      "existing_visual_candidates": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Late_1930s._View_down_Haile_Selassie_Road%2C_Blantyre%2C_Malawi.jpg",
+          "caption": "Blantyre street scene in the late 1930s. W. H. Stansfield / Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Original archive record",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Late_1930s._View_down_Haile_Selassie_Road%2C_Blantyre%2C_Malawi.jpg",
+          "status": "external_delivery_not_verified"
+        },
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Map_of_Federation_of_Rhodesia_and_Nyasaland.png",
+          "caption": "The Central African Federation, 1953–1963 Modern map distinguishing the three former territories. Created in 2016, not a contemporary colonial document. Howard61313 · CC BY-SA 4.0 · Archive record",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Map_of_Federation_of_Rhodesia_and_Nyasaland.png",
+          "status": "external_delivery_not_verified"
+        },
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Malawian_rural_market%2C_c._1960.jpg",
+          "caption": "A Malawian rural market around 1960, during the federation era. The archive notes a Roman Catholic priest as the source. Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Unaltered · Original archive record",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Malawian_rural_market%2C_c._1960.jpg",
+          "status": "external_delivery_not_verified"
+        }
+      ]
+    },
+    {
+      "id": "history-bizzaro-feature",
+      "chapter": "bizzaro",
+      "sequence": 11,
+      "title": "Building a country: the Bizzaro story",
+      "category": "History & heritage",
+      "author": "Feel Malawi Editors",
+      "summary": "Construction and historical writing offer two perspectives on Malawi’s transformation.",
+      "sections": [
+        {
+          "heading": "Opening",
+          "body": "A country’s transition to independence changes more than its constitution. New public buildings, housing, roads and institutions become part of the visible record of national development. The history of S.R. Nicholas, associated with Umberto Bizzaro, is one example of how construction companies participated in that transformation."
+        },
+        {
+          "heading": "From partnership to construction company",
+          "body": "The engineering and construction story of Umberto Bizzaro offers a complementary perspective to Conforzi’s agricultural enterprise. The company history of S.R. Nicholas Ltd records the formation of a partnership between S.R. Nicholas and Umberto Bizzaro in 1958. When Nicholas returned to South Africa, Bizzaro took responsibility for the company."
+        },
+        {
+          "heading": "Construction after independence",
+          "body": "The independent state required new public buildings, housing, infrastructure and technical capacity. According to the company’s own account, its work expanded across these sectors, including building projects and the development of local construction skills. In the late 1980s Bizzaro’s sons, trained as civil engineers in Italy, joined the business. Individual project attributions and completion dates should be checked against contracts or archives before being presented as definitive."
+        },
+        {
+          "heading": "Giuseppe Bizzaro and the historical record",
+          "body": "Giuseppe Bizzaro’s book From British Central Africa through Nyasaland to Malawi: Events and People of Pre-Independence Times is a relevant reading source for the pre-independence era. It should be acquired and read as part of the next archival edition rather than quoted from its catalogue description. The accompanying city photograph provides period context; no photograph is presented as a Bizzaro portrait or a Bizzaro-built project without evidence."
+        },
+        {
+          "heading": "Architecture as historical evidence",
+          "body": "Construction companies preserve a different kind of national history from official political records. Their project drawings, site photographs, contracts and staff records show how a country’s new institutions were translated into physical buildings. In the Bizzaro case, the company’s own account provides a starting point for a project-by-project chronology. It should be checked against public works records and contemporary press before specific structures are attributed. A future architectural archive could document designers, engineers, contractors, African craftspeople and the buildings’ later lives."
+        },
+        {
+          "heading": "Discover the legacy",
+          "body": "Giuseppe Bizzaro’s historical writing offers a second route into the past. The company record and the historical book are valuable starting points, but the next task is to verify the individual buildings, dates, architectural drawings and people behind the projects. A photographic history of the built environment would make this chapter much richer."
+        }
+      ],
+      "sources": [
+        {
+          "name": "S.R. Nicholas — Company history (corporate account)",
+          "url": "https://www.srnicholas.africa/about-us"
+        },
+        {
+          "name": "Giuseppe Bizzaro — From British Central Africa through Nyasaland to Malawi, ISBN 9791221416930",
+          "url": "https://www.libreriauniversitaria.it/from-british-central-africa-through/libro/9791221416930"
+        },
+        {
+          "name": "The Society of Malawi — Library and archives",
+          "url": "https://societyofmalawi.wordpress.com/library-and-archives/"
+        }
+      ],
+      "status": "copy_ready_future_publication",
+      "publishedAt": null,
+      "publication_gate": "owner timing / media approval; no auto-publication",
+      "chapter_url": "https://mconforzi.github.io/malawiguide/history.html#bizzaro",
+      "social": {
+        "instagram_facebook": "The Bizzaro story is not only about buildings. It is about a changing country, its engineers and workers, and the effort to record Malawi’s pre-independence past.\n\nRead the full chapter on Feel Malawi. #FeelMalawi #MalawiHistory #AfricanHeritage",
+        "short_video_caption": "Construction and historical writing offer two perspectives on Malawi’s transformation. Discover the full story on Feel Malawi.",
+        "carousel": [
+          "Building a country: the Bizzaro story",
+          "Construction and historical writing offer two perspectives on Malawi’s transformation.",
+          "From partnership to construction company",
+          "Construction after independence",
+          "Giuseppe Bizzaro and the historical record",
+          "Read the full chapter · Feel Malawi"
+        ],
+        "alt_text_policy": "Describe actual image; credit archival source, date and rights; never present reconstruction as archive."
+      },
+      "video": {
+        "format": "9:16",
+        "duration_seconds": 45,
+        "voiceover": "In 1958, according to the S.R. Nicholas company history, Umberto Bizzaro became part of a construction partnership in Nyasaland. After independence, Malawi needed new buildings, infrastructure and technical capacity. Engineers and Malawian construction workers helped shape that environment. Giuseppe Bizzaro later wrote about the country’s pre-independence history. Architecture and archives offer two different ways to see the same national transformation. The next step is to identify and document the buildings themselves.",
+        "storyboard": [
+          {
+            "start_s": 0,
+            "end_s": 5,
+            "visual": "Blantyre archival city view",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 5,
+            "end_s": 13,
+            "visual": "1958 title card",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 13,
+            "end_s": 23,
+            "visual": "generic contemporary construction detail labelled as illustration",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 23,
+            "end_s": 34,
+            "visual": "company projects only after evidence",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 34,
+            "end_s": 45,
+            "visual": "book title/author end card",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          }
+        ],
+        "production_status": "script_and_storyboard_ready_visuals_pending",
+        "disclosure": "If AI presenter Thandiwe Kaira is used, label as fictional AI-assisted presenter; no claim of eyewitness experience."
+      },
+      "existing_visual_candidates": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Blantyre_circa_1964._Horizon_left%2C_Sanjika_before_the_Palace_was_built.jpg",
+          "caption": "Blantyre around 1964, with Sanjika on the horizon before the palace was built. Context for the construction era; no project attribution to Bizzaro. Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Unaltered · Original archive record",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Blantyre_circa_1964._Horizon_left%2C_Sanjika_before_the_Palace_was_built.jpg",
+          "status": "external_delivery_not_verified"
+        }
+      ]
+    },
+    {
+      "id": "history-independence-feature",
+      "chapter": "independence",
+      "sequence": 12,
+      "title": "6 July 1964: the birth of Malawi",
+      "category": "History & heritage",
+      "author": "Feel Malawi Editors",
+      "summary": "Independence brought national sovereignty, but not an immediate resolution of political differences.",
+      "sections": [
+        {
+          "heading": "Opening",
+          "body": "An independence ceremony captures a moment of collective significance: a new country takes its place on the world stage. In Malawi, however, the celebrations of 6 July 1964 were followed by difficult decisions about how the new state would be governed. Sovereignty and democracy were related, but they were not the same achievement."
+        },
+        {
+          "heading": "6 July 1964",
+          "body": "Nyasaland became the independent state of Malawi on 6 July 1964, with Kamuzu Banda as prime minister. Independence represented the outcome of years of African political organising, opposition to federation and negotiation with the British state. The new name recalled the Maravi heritage and expressed a new national identity."
+        },
+        {
+          "heading": "The cabinet crisis",
+          "body": "Within months of independence, senior ministers challenged Banda’s decisions and his increasingly centralised leadership. Disputes involved domestic policy, foreign relations and the distribution of authority. The cabinet crisis of 1964 led to dismissals, resignations and exile, weakening the pluralism that had characterised the nationalist movement."
+        },
+        {
+          "heading": "From monarchy to republic",
+          "body": "On 6 July 1966 Malawi became a republic, and Banda became president. The MCP was established as the sole legal political party. These changes formalised the concentration of authority that would define the next three decades."
+        },
+        {
+          "heading": "A new state, an unresolved political question",
+          "body": "The first independent government inherited a civil service, export economy and territorial boundaries shaped by colonial rule. Its task was to establish sovereignty while building institutions capable of serving a much wider population. Independence ceremonies marked a decisive break, but disputes over government policy and the concentration of power emerged almost immediately. The 1964 cabinet crisis showed that the leaders who had campaigned together against colonialism did not necessarily agree on how the independent country should be governed."
+        },
+        {
+          "heading": "Discover the legacy",
+          "body": "Independence Day remains a moment to reflect on the work of many people who helped secure self-government. It is also an opportunity to recognise how challenging the first years of nationhood were. The story continues with the formation of the republic and the later struggle for pluralism."
+        }
+      ],
+      "sources": [
+        {
+          "name": "US Department of State — Malawi historical background (archived, 2005)",
+          "url": "https://2009-2017.state.gov/outofdate/bgn/malawi/47161.htm"
+        },
+        {
+          "name": "Oxford Research Encyclopedia — History of Malawi (2024)",
+          "url": "https://academic.oup.com/edited-volume/61663/chapter-abstract/553493355"
+        },
+        {
+          "name": "U.S. Department of State — Malawi historical background, archived June 2006",
+          "url": "https://2009-2017.state.gov/outofdate/bgn/malawi/62758.htm"
+        }
+      ],
+      "status": "copy_ready_future_publication",
+      "publishedAt": null,
+      "publication_gate": "owner timing / media approval; no auto-publication",
+      "chapter_url": "https://mconforzi.github.io/malawiguide/history.html#independence",
+      "social": {
+        "instagram_facebook": "6 July 1964: Nyasaland became Malawi. Two years later the country became a republic. Discover the celebrations, the early cabinet crisis and the choices that shaped a new nation.\n\nRead the full chapter on Feel Malawi. #FeelMalawi #MalawiHistory #AfricanHeritage",
+        "short_video_caption": "Independence brought national sovereignty, but not an immediate resolution of political differences. Discover the full story on Feel Malawi.",
+        "carousel": [
+          "6 July 1964: the birth of Malawi",
+          "Independence brought national sovereignty, but not an immediate resolution of political differences.",
+          "6 July 1964",
+          "The cabinet crisis",
+          "From monarchy to republic",
+          "Read the full chapter · Feel Malawi"
+        ],
+        "alt_text_policy": "Describe actual image; credit archival source, date and rights; never present reconstruction as archive."
+      },
+      "video": {
+        "format": "9:16",
+        "duration_seconds": 45,
+        "voiceover": "On 6 July 1964, Nyasaland became independent as Malawi, with Kamuzu Banda as prime minister. It was a victory for a movement built over decades. But within months, disagreement among independence leaders led to a cabinet crisis. In July 1966 the republic was established, with Banda as president and a one-party political system. Independence was a remarkable national milestone. The story of political freedom would continue for another generation.",
+        "storyboard": [
+          {
+            "start_s": 0,
+            "end_s": 5,
+            "visual": "Independence date and flag graphic",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 5,
+            "end_s": 13,
+            "visual": "licensed ceremony footage or still",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 13,
+            "end_s": 23,
+            "visual": "authentic early cabinet photograph if identified",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 23,
+            "end_s": 34,
+            "visual": "1964–1966 dual timeline",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 34,
+            "end_s": 45,
+            "visual": "national heritage end card",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          }
+        ],
+        "production_status": "script_and_storyboard_ready_visuals_pending",
+        "disclosure": "If AI presenter Thandiwe Kaira is used, label as fictional AI-assisted presenter; no claim of eyewitness experience."
+      },
+      "existing_visual_candidates": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Dr_HK_Banda%2C_first_president_of_Malawi.jpg",
+          "caption": "Hastings Kamuzu Banda, Malawi’s first president. Original date not established. National Archives of Malawi · CC BY-SA 4.0 · Original archive record",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Dr_HK_Banda%2C_first_president_of_Malawi.jpg",
+          "status": "external_delivery_not_verified"
+        },
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Dr_Banda_and_Kanyama_Chiume_on_an_official_visit%2C_early_1960s.jpg",
+          "caption": "Banda and Kanyama Chiume, early 1960s The National Archives of Malawi catalogue identifies both men on an official visit. National Archives of Malawi · CC BY-SA 4.0 · Archive record",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Dr_Banda_and_Kanyama_Chiume_on_an_official_visit%2C_early_1960s.jpg",
+          "status": "external_delivery_not_verified"
+        },
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Blantyre_looking_north_circa_1964_up_Hanover_Avenue.jpg",
+          "caption": "Blantyre looking north up Hanover Avenue, circa 1964. A city at the time of independence; not a photograph of the ceremony. Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Unaltered · Original archive record",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Blantyre_looking_north_circa_1964_up_Hanover_Avenue.jpg",
+          "status": "external_delivery_not_verified"
+        }
+      ]
+    },
+    {
+      "id": "history-banda-feature",
+      "chapter": "banda",
+      "sequence": 13,
+      "title": "The Banda years: nation-building and the limits of power",
+      "category": "History & heritage",
+      "author": "Feel Malawi Editors",
+      "summary": "A period of infrastructure and state-building coexisted with authoritarian rule.",
+      "sections": [
+        {
+          "heading": "Opening",
+          "body": "The long presidency of Kamuzu Banda is one of the most debated periods in Malawi’s modern history. The movement of the capital, expansion of institutions and agricultural policies changed the country. At the same time, repression and restrictions on political freedom affected lives across society. A balanced account has to examine both realities without confusing development with justification for authoritarian government."
+        },
+        {
+          "heading": "The nation-building project",
+          "body": "Banda pursued an economic model focused on agricultural exports, large estates, state-linked investment and infrastructure. Lilongwe replaced Zomba as capital in 1975. Institutions and educational projects became expressions of his vision of a modern nation, while many rural households continued to face limited resources and vulnerability. The development record cannot be understood independently of the distribution of its benefits."
+        },
+        {
+          "heading": "The president for life",
+          "body": "Banda became president for life in 1971. The party-state restricted independent political activity, the press and public criticism. The Malawi Young Pioneers became part of the system of surveillance and control. Opponents faced exile, detention or persecution. Orton and Vera Chirwa are especially important to the history of dissent; Orton died in prison in 1992."
+        },
+        {
+          "heading": "Foreign policy and contradictions",
+          "body": "Banda maintained ties with Britain and adopted a strongly anti-communist foreign policy. Relations with apartheid South Africa distinguished Malawi from many neighbouring states. His government’s supporters emphasised stability and development; critics emphasised the lack of political freedom and unequal access to state resources. Both the material record and the experiences of Malawians living under the regime belong in the historical account."
+        },
+        {
+          "heading": "Development and the limits of dissent",
+          "body": "The relocation of the capital to Lilongwe symbolised the ambition to create a national administrative centre. Investment in education and agricultural production formed part of the government’s development strategy. Yet the institutions of a one-party state also placed strict limits on public disagreement. Political loyalties affected daily life, and people who challenged authority risked imprisonment or exclusion. By the early 1990s domestic criticism and international scrutiny were making it increasingly difficult to sustain the regime’s claims to unity and stability."
+        },
+        {
+          "heading": "Discover the legacy",
+          "body": "The physical landscape preserves some of the ambitions of the period, while human-rights records and personal histories reveal its costs. Visitors and readers should approach this chapter through multiple sources, rather than relying on official imagery or a single political narrative."
+        }
+      ],
+      "sources": [
+        {
+          "name": "US Department of State — Malawi historical background (archived, 2005)",
+          "url": "https://2009-2017.state.gov/outofdate/bgn/malawi/47161.htm"
+        },
+        {
+          "name": "Oxford Research Encyclopedia — History of Malawi (2024)",
+          "url": "https://academic.oup.com/edited-volume/61663/chapter-abstract/553493355"
+        },
+        {
+          "name": "U.S. Department of State — Malawi historical background, archived June 2006",
+          "url": "https://2009-2017.state.gov/outofdate/bgn/malawi/62758.htm"
+        },
+        {
+          "name": "Human rights report, 1993 — U.S. Department of State / Refworld",
+          "url": "https://www.refworld.org/reference/annualreport/usdos/1994/25321"
+        }
+      ],
+      "status": "copy_ready_future_publication",
+      "publishedAt": null,
+      "publication_gate": "owner timing / media approval; no auto-publication",
+      "chapter_url": "https://mconforzi.github.io/malawiguide/history.html#banda",
+      "social": {
+        "instagram_facebook": "From the new capital to the one-party state, the Banda years changed Malawi profoundly. Explore development, foreign relations and the human cost of concentrated political power.\n\nRead the full chapter on Feel Malawi. #FeelMalawi #MalawiHistory #AfricanHeritage",
+        "short_video_caption": "A period of infrastructure and state-building coexisted with authoritarian rule. Discover the full story on Feel Malawi.",
+        "carousel": [
+          "The Banda years: nation-building and the limits of power",
+          "A period of infrastructure and state-building coexisted with authoritarian rule.",
+          "The nation-building project",
+          "The president for life",
+          "Foreign policy and contradictions",
+          "Read the full chapter · Feel Malawi"
+        ],
+        "alt_text_policy": "Describe actual image; credit archival source, date and rights; never present reconstruction as archive."
+      },
+      "video": {
+        "format": "9:16",
+        "duration_seconds": 45,
+        "voiceover": "Kamuzu Banda became president when Malawi became a republic in 1966 and president for life in 1971. His government promoted agricultural exports and national infrastructure, including the relocation of the capital to Lilongwe. But opposition, independent political activity and freedom of expression were severely restricted. The country also maintained controversial relations with apartheid South Africa. The Banda years cannot be understood through achievements or repression alone. Both shaped the country that emerged in 1994.",
+        "storyboard": [
+          {
+            "start_s": 0,
+            "end_s": 5,
+            "visual": "Banda authenticated portrait",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 5,
+            "end_s": 13,
+            "visual": "original chronology",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 13,
+            "end_s": 23,
+            "visual": "Lilongwe public architecture",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 23,
+            "end_s": 34,
+            "visual": "abstract human-rights text card with documented sources",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 34,
+            "end_s": 45,
+            "visual": "1992 transition end card",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          }
+        ],
+        "production_status": "script_and_storyboard_ready_visuals_pending",
+        "disclosure": "If AI presenter Thandiwe Kaira is used, label as fictional AI-assisted presenter; no claim of eyewitness experience."
+      },
+      "existing_visual_candidates": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Vice_President_Dan_Quayle_visits_with_Life_President_Dr._H._Kamuzu_Banda_of_Malawi%2C_Africa.jpg",
+          "caption": "Banda and US Vice President Dan Quayle, 11 September 1991 A diplomatic encounter in the final years of Banda’s presidency. George H. W. Bush Presidential Library and Museum · Public Domain Mark · Archive record",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Vice_President_Dan_Quayle_visits_with_Life_President_Dr._H._Kamuzu_Banda_of_Malawi%2C_Africa.jpg",
+          "status": "external_delivery_not_verified"
+        }
+      ]
+    },
+    {
+      "id": "history-democracy-feature",
+      "chapter": "democracy",
+      "sequence": 14,
+      "title": "The vote that changed Malawi",
+      "category": "History & heritage",
+      "author": "Feel Malawi Editors",
+      "summary": "From a pastoral letter to a competitive election and a new constitution.",
+      "sections": [
+        {
+          "heading": "Opening",
+          "body": "A democratic transition is not created by a single ballot. In Malawi, the years 1992 to 1995 connected the public challenge of a pastoral letter with a referendum, negotiations, elections and constitutional reform. Churches, civic organisations, political movements and ordinary citizens all had a role in the change."
+        },
+        {
+          "heading": "The letter that changed the atmosphere",
+          "body": "In March 1992 the Catholic bishops issued Living Our Faith, a pastoral letter openly addressing social inequality and political restrictions. It was read in churches and became a focal point of public debate. Trade unionist Chakufwa Chihana, civil society and emerging opposition movements also challenged the one-party system. International pressure reinforced domestic demands for reform."
+        },
+        {
+          "heading": "14 June 1993: the referendum",
+          "body": "Malawians voted to introduce multiparty politics. Approximately 63–64 per cent of all ballots supported change; published percentages differ depending on the treatment of invalid votes. The referendum led to legal and constitutional changes that enabled competing parties to organise and contest elections."
+        },
+        {
+          "heading": "17 May 1994: a new government",
+          "body": "The first multiparty general elections brought Bakili Muluzi and the United Democratic Front to power, ending Banda’s presidency. The new constitutional order expanded political competition and protected civil liberties. Democracy did not erase economic hardship or political disputes, but it created mechanisms for peaceful changes in government and accountability."
+        },
+        {
+          "heading": "The continuing democratic journey",
+          "body": "After 1994 Malawi experienced further changes in leadership, contested elections and debates over constitutional limits. Its modern political history belongs to its citizens, courts, journalists, civil society and voters, not solely to presidents. This edition ends its main narrative at the democratic transition; subsequent elections warrant a separate, regularly verified contemporary history chapter."
+        },
+        {
+          "heading": "Why democracy required institutions",
+          "body": "Elections were one part of a larger transition. Legal recognition of parties, space for independent media, civic education, courts and a new constitution were all necessary to turn an electoral victory into a durable political system. Regional differences in voting patterns also demonstrated that political competition would involve diverse interests, not a single unified national preference. The election of 1994 established a precedent for the peaceful replacement of a sitting president, while leaving future generations to address institutional and economic challenges."
+        },
+        {
+          "heading": "Discover the legacy",
+          "body": "The 1994 election ended the one-party era, but building lasting democratic institutions remained a continuing responsibility. This story belongs to the people who spoke, organised and voted, and to the institutions that made those choices possible. It is an invitation to understand democracy as a living process rather than a finished event."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Episcopal Conference of Malawi — Living Our Faith (March 1992), primary document",
+          "url": "https://digitalcommons.du.edu/pastorallettersproject_malawi/2/"
+        },
+        {
+          "name": "Inter-Parliamentary Union — Malawi 1994 parliamentary elections",
+          "url": "https://data.ipu.org/election-summary/HTML/2195_94.htm"
+        },
+        {
+          "name": "Malawi’s Transition from One-Party Autocracy to Enfeebled Democracy",
+          "url": "https://www.jstor.org/stable/jj.23301344"
+        },
+        {
+          "name": "Refworld — Malawi: Between the Referendum and the Elections (1994)",
+          "url": "https://www.refworld.org/reference/countryrep/writenet/1994/en/94255"
+        },
+        {
+          "name": "Human rights report, 1993 — U.S. Department of State / Refworld",
+          "url": "https://www.refworld.org/reference/annualreport/usdos/1994/25321"
+        },
+        {
+          "name": "The 1995 Democratic Constitution of Malawi — Journal of African Law",
+          "url": "https://www.cambridge.org/core/journals/journal-of-african-law/article/abs/1995-democratic-constitution-of-malawi/C42F6D202ADE745851BA2E079F7718C4"
+        },
+        {
+          "name": "Globalex — Malawi Legal System and Research Resources",
+          "url": "https://www.nyulawglobal.org/globalex/malawi1.html"
+        }
+      ],
+      "status": "copy_ready_future_publication",
+      "publishedAt": null,
+      "publication_gate": "owner timing / media approval; no auto-publication",
+      "chapter_url": "https://mconforzi.github.io/malawiguide/history.html#democracy",
+      "social": {
+        "instagram_facebook": "A pastoral letter in 1992. A referendum in 1993. An election in 1994. A new constitution in 1995. Discover the people and decisions behind Malawi’s democratic transition.\n\nRead the full chapter on Feel Malawi. #FeelMalawi #MalawiHistory #AfricanHeritage",
+        "short_video_caption": "From a pastoral letter to a competitive election and a new constitution. Discover the full story on Feel Malawi.",
+        "carousel": [
+          "The vote that changed Malawi",
+          "From a pastoral letter to a competitive election and a new constitution.",
+          "The letter that changed the atmosphere",
+          "14 June 1993: the referendum",
+          "17 May 1994: a new government",
+          "Read the full chapter · Feel Malawi"
+        ],
+        "alt_text_policy": "Describe actual image; credit archival source, date and rights; never present reconstruction as archive."
+      },
+      "video": {
+        "format": "9:16",
+        "duration_seconds": 45,
+        "voiceover": "In March 1992 Catholic bishops published Living Our Faith, challenging social injustice and political restrictions. In June 1993 Malawians voted for multiparty politics. On 17 May 1994 Bakili Muluzi defeated Banda in the presidential election. Constitutional reform followed, with the definitive democratic constitution in 1995. This was not the work of one person alone. Citizens, churches and political movements helped turn public debate into a new political system. Democracy became a continuing responsibility.",
+        "storyboard": [
+          {
+            "start_s": 0,
+            "end_s": 5,
+            "visual": "Pastoral letter title and date",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 5,
+            "end_s": 13,
+            "visual": "referendum graphic with denominator caveat",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 13,
+            "end_s": 23,
+            "visual": "IPU election result graphic",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 23,
+            "end_s": 34,
+            "visual": "Muluzi portrait dated 2002, labelled as later image",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          },
+          {
+            "start_s": 34,
+            "end_s": 45,
+            "visual": "constitution and democracy end card",
+            "audio": "Narration; original or authorised ambient sound only.",
+            "credit": "Original archive credit for each selected asset; graphics marked as explanatory."
+          }
+        ],
+        "production_status": "script_and_storyboard_ready_visuals_pending",
+        "disclosure": "If AI presenter Thandiwe Kaira is used, label as fictional AI-assisted presenter; no claim of eyewitness experience."
+      },
+      "existing_visual_candidates": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Visit_of_Bakili_Muluzi%2C_President_of_Malawi%2C_to_the_EC_-_2002.jpg",
+          "caption": "President Bakili Muluzi, 2002 A later image of Malawi’s first president elected in the multiparty era; not a photograph of the 1994 election. © European Communities, 2002 / EC, Photo: Alain Dereymaeker; © European Union, 2026 · CC BY 4.0 · Archive record",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Visit_of_Bakili_Muluzi%2C_President_of_Malawi%2C_to_the_EC_-_2002.jpg",
+          "status": "external_delivery_not_verified"
+        }
+      ]
+    }
+  ],
+  "media_todo": [
+    {
+      "id": "HIST-MEDIA-01",
+      "priority": "P0",
+      "chapter": "conforzi",
+      "asset": "Authenticated portrait of Ignazio Conforzi",
+      "candidate_source": "Family archive or documented historical collection",
+      "acceptance": "Identify date, photographer and person from documentary evidence",
+      "state": "pending",
+      "cost_limit_eur": 0,
+      "owner": "HISTORY / WEBSITE (visual production)",
+      "blocking_text_release": false
+    },
+    {
+      "id": "HIST-MEDIA-02",
+      "priority": "P0",
+      "chapter": "conforzi",
+      "asset": "Conforzi estate photographs and estate maps in Cholo/Thyolo and central districts",
+      "candidate_source": "Family archive; estate records; Society of Malawi",
+      "acceptance": "Identify property and date; distinguish from generic tea photographs",
+      "state": "pending",
+      "cost_limit_eur": 0,
+      "owner": "HISTORY / WEBSITE (visual production)",
+      "blocking_text_release": false
+    },
+    {
+      "id": "HIST-MEDIA-03",
+      "priority": "P0",
+      "chapter": "bizzaro",
+      "asset": "Authenticated portrait of Umberto Bizzaro",
+      "candidate_source": "Bizzaro family or S.R. Nicholas archive",
+      "acceptance": "Confirm identity, date and rights",
+      "state": "pending",
+      "cost_limit_eur": 0,
+      "owner": "HISTORY / WEBSITE (visual production)",
+      "blocking_text_release": false
+    },
+    {
+      "id": "HIST-MEDIA-04",
+      "priority": "P0",
+      "chapter": "bizzaro",
+      "asset": "Authenticated construction project photographs and plans",
+      "candidate_source": "S.R. Nicholas archive; client archives; official plans",
+      "acceptance": "Confirm building, date, location and contractor role",
+      "state": "pending",
+      "cost_limit_eur": 0,
+      "owner": "HISTORY / WEBSITE (visual production)",
+      "blocking_text_release": false
+    },
+    {
+      "id": "HIST-MEDIA-05",
+      "priority": "P0",
+      "chapter": "independence",
+      "asset": "1964 ceremony footage and original stills",
+      "candidate_source": "British Pathé; national archives",
+      "acceptance": "Record catalogue ID and permission/terms before embedding",
+      "state": "pending",
+      "cost_limit_eur": 0,
+      "owner": "HISTORY / WEBSITE (visual production)",
+      "blocking_text_release": false
+    },
+    {
+      "id": "HIST-MEDIA-06",
+      "priority": "P0",
+      "chapter": "democracy",
+      "asset": "1993 referendum and 1994 election photographs/footage",
+      "candidate_source": "National Archives of Malawi; news archives",
+      "acceptance": "Confirm date and location; later portrait is not election-day evidence",
+      "state": "pending",
+      "cost_limit_eur": 0,
+      "owner": "HISTORY / WEBSITE (visual production)",
+      "blocking_text_release": false
+    },
+    {
+      "id": "HIST-MEDIA-07",
+      "priority": "P1",
+      "chapter": "origins",
+      "asset": "Chongoni rock-art location and museum photography",
+      "candidate_source": "UNESCO record; local guide and custodian",
+      "acceptance": "Verify actual site and culturally appropriate use",
+      "state": "pending",
+      "cost_limit_eur": 0,
+      "owner": "HISTORY / WEBSITE (visual production)",
+      "blocking_text_release": false
+    },
+    {
+      "id": "HIST-MEDIA-08",
+      "priority": "P1",
+      "chapter": "trade",
+      "asset": "Nkhotakota slave-heritage sites and memorials",
+      "candidate_source": "UNESCO Tentative List; Society of Malawi",
+      "acceptance": "Confirm exact site; avoid reenactment and sensationalism",
+      "state": "pending",
+      "cost_limit_eur": 0,
+      "owner": "HISTORY / WEBSITE (visual production)",
+      "blocking_text_release": false
+    },
+    {
+      "id": "HIST-MEDIA-09",
+      "priority": "P1",
+      "chapter": "livingstone",
+      "asset": "High-resolution historical map and portrait",
+      "candidate_source": "Wikimedia Commons / named archive originals",
+      "acceptance": "Check actual rendering and image rights",
+      "state": "pending",
+      "cost_limit_eur": 0,
+      "owner": "HISTORY / WEBSITE (visual production)",
+      "blocking_text_release": false
+    },
+    {
+      "id": "HIST-MEDIA-10",
+      "priority": "P1",
+      "chapter": "missions",
+      "asset": "Cape Maclear, Bandawe and Khondowe then/now",
+      "candidate_source": "Mission archives; own photography",
+      "acceptance": "Match each actual location; get permissions for interiors",
+      "state": "pending",
+      "cost_limit_eur": 0,
+      "owner": "HISTORY / WEBSITE (visual production)",
+      "blocking_text_release": false
+    },
+    {
+      "id": "HIST-MEDIA-11",
+      "priority": "P1",
+      "chapter": "protectorate",
+      "asset": "Zomba government buildings and Blantyre historical streets",
+      "candidate_source": "Society of Malawi; National Archives",
+      "acceptance": "Confirm date, viewpoint and building attribution",
+      "state": "pending",
+      "cost_limit_eur": 0,
+      "owner": "HISTORY / WEBSITE (visual production)",
+      "blocking_text_release": false
+    },
+    {
+      "id": "HIST-MEDIA-12",
+      "priority": "P1",
+      "chapter": "industry",
+      "asset": "Tea workers, process, tobacco buyers and railway archive",
+      "candidate_source": "Society of Malawi; British Library; own estate photography",
+      "acceptance": "Respect workers; distinguish estate and dates",
+      "state": "pending",
+      "cost_limit_eur": 0,
+      "owner": "HISTORY / WEBSITE (visual production)",
+      "blocking_text_release": false
+    },
+    {
+      "id": "HIST-MEDIA-13",
+      "priority": "P1",
+      "chapter": "italians",
+      "asset": "Italian community albums and oral histories",
+      "candidate_source": "Family archives and consenting interviewees",
+      "acceptance": "Document identification, date and oral-history consent",
+      "state": "pending",
+      "cost_limit_eur": 0,
+      "owner": "HISTORY / WEBSITE (visual production)",
+      "blocking_text_release": false
+    },
+    {
+      "id": "HIST-MEDIA-14",
+      "priority": "P1",
+      "chapter": "resistance",
+      "asset": "Chilembwe mission and remembrance sites",
+      "candidate_source": "Museum/archives; own photography",
+      "acceptance": "Use authenticated portrait and safe contextual imagery",
+      "state": "pending",
+      "cost_limit_eur": 0,
+      "owner": "HISTORY / WEBSITE (visual production)",
+      "blocking_text_release": false
+    },
+    {
+      "id": "HIST-MEDIA-15",
+      "priority": "P1",
+      "chapter": "federation",
+      "asset": "Federation maps, public political archives",
+      "candidate_source": "British Library EAP; national archives",
+      "acceptance": "Verify date, names and archive credit",
+      "state": "pending",
+      "cost_limit_eur": 0,
+      "owner": "HISTORY / WEBSITE (visual production)",
+      "blocking_text_release": false
+    },
+    {
+      "id": "HIST-MEDIA-16",
+      "priority": "P1",
+      "chapter": "banda",
+      "asset": "Banda-era Lilongwe and state institutions",
+      "candidate_source": "National Archives; university archives",
+      "acceptance": "Verify actual dates; avoid misleading montage",
+      "state": "pending",
+      "cost_limit_eur": 0,
+      "owner": "HISTORY / WEBSITE (visual production)",
+      "blocking_text_release": false
+    },
+    {
+      "id": "HIST-MEDIA-17",
+      "priority": "P1",
+      "chapter": "democracy",
+      "asset": "Pastoral letter scan and constitutional records",
+      "candidate_source": "University of Denver archive; Parliament/official legal source",
+      "acceptance": "Link originals; permission check for scan reproduction",
+      "state": "pending",
+      "cost_limit_eur": 0,
+      "owner": "HISTORY / WEBSITE (visual production)",
+      "blocking_text_release": false
+    },
+    {
+      "id": "HIST-MEDIA-18",
+      "priority": "P1",
+      "chapter": "all",
+      "asset": "Download/verify all existing external images locally",
+      "candidate_source": "30 distinct existing URLs and credited source records",
+      "acceptance": "HTTP 200, image MIME, meaningful decode, dimensions, SHA, attribution; replace failures with approved source or link-only fallback",
+      "state": "pending",
+      "cost_limit_eur": 0,
+      "owner": "HISTORY / WEBSITE (visual production)",
+      "blocking_text_release": false
+    },
+    {
+      "id": "HIST-MEDIA-19",
+      "priority": "P2",
+      "chapter": "all",
+      "asset": "14 vertical short films",
+      "candidate_source": "Existing cleared stills, original timeline/map animation, new owner footage",
+      "acceptance": "Render and inspect 1080x1920, captions, narration, per-shot source credit; no copyrighted music without rights",
+      "state": "pending",
+      "cost_limit_eur": 0,
+      "owner": "HISTORY / WEBSITE (visual production)",
+      "blocking_text_release": false
+    },
+    {
+      "id": "HIST-MEDIA-20",
+      "priority": "P2",
+      "chapter": "all",
+      "asset": "One history hero montage and chapter transitions",
+      "candidate_source": "Cleared archives and owner footage",
+      "acceptance": "Keep historical dates and image context; no synthetic archive masquerading as evidence",
+      "state": "pending",
+      "cost_limit_eur": 0,
+      "owner": "HISTORY / WEBSITE (visual production)",
+      "blocking_text_release": false
+    }
+  ],
+  "source_register": {
+    "1": {
+      "name": "UNESCO — Chongoni Rock-Art Area",
+      "url": "https://whc.unesco.org/en/list/476"
+    },
+    "2": {
+      "name": "Y. M. Juwayeyi — Archaeology and Oral Tradition in Malawi: the demise of the Maravi empire",
+      "url": "https://www.cambridge.org/core/books/abs/archaeology-and-oral-tradition-in-malawi/demise-of-the-maravi-empire/15F5FAF1B12794D90B601FA874FC52A4"
+    },
+    "3": {
+      "name": "UNESCO Tentative List — Malawi Slave Heritage Route and Dr. David Livingstone Trail",
+      "url": "https://whc.unesco.org/en/tentativelists/6904/"
+    },
+    "4": {
+      "name": "US Department of State — Malawi historical background (archived, 2005)",
+      "url": "https://2009-2017.state.gov/outofdate/bgn/malawi/47161.htm"
+    },
+    "5": {
+      "name": "Oxford Research Encyclopedia — History of Malawi (2024)",
+      "url": "https://academic.oup.com/edited-volume/61663/chapter-abstract/553493355"
+    },
+    "6": {
+      "name": "Robin Palmer — The Nyasaland Tea Industry in the Era of International Tea Restrictions, 1933–1950",
+      "url": "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/nyasaland-tea-industry-in-the-era-of-international-tea-restrictions-19331950/753913C61416B8231F5C0E7F66D22A75"
+    },
+    "7": {
+      "name": "John McCracken — Economics and Ethnicity: The Italian Community in Malawi (1991)",
+      "url": "https://doi.org/10.1017/S0021853700025743"
+    },
+    "8": {
+      "name": "Rhodesian Study Circle — I. Conforzi (Tea & Tobacco) Ltd; secondary account citing McCracken",
+      "url": "https://www.rhodesianstudycircle.org.uk/i-conforzi-tea-tobacco-ltd/"
+    },
+    "9": {
+      "name": "High Court of Malawi — I. Conforzi (Tea Tobacco Ltd) v Fincom Bank of Malawi Ltd, 2001",
+      "url": "https://sheriahub.com/cases/mw/caselaw/1-conforzi-tea-tobacco-ltd-v-fincom-bank-of-malawi-ltd-795709b89c71b557"
+    },
+    "10": {
+      "name": "S.R. Nicholas — Company history (corporate account)",
+      "url": "https://www.srnicholas.africa/about-us"
+    },
+    "11": {
+      "name": "Giuseppe Bizzaro — From British Central Africa through Nyasaland to Malawi, ISBN 9791221416930",
+      "url": "https://www.libreriauniversitaria.it/from-british-central-africa-through/libro/9791221416930"
+    },
+    "12": {
+      "name": "British Library Endangered Archives Programme — Preserving Nyasaland African Congress historical records",
+      "url": "https://eap.bl.uk/project/EAP942"
+    },
+    "13": {
+      "name": "Episcopal Conference of Malawi — Living Our Faith (March 1992), primary document",
+      "url": "https://digitalcommons.du.edu/pastorallettersproject_malawi/2/"
+    },
+    "14": {
+      "name": "Inter-Parliamentary Union — Malawi 1994 parliamentary elections",
+      "url": "https://data.ipu.org/election-summary/HTML/2195_94.htm"
+    },
+    "15": {
+      "name": "Malawi’s Transition from One-Party Autocracy to Enfeebled Democracy",
+      "url": "https://www.jstor.org/stable/jj.23301344"
+    },
+    "16": {
+      "name": "Refworld — Malawi: Between the Referendum and the Elections (1994)",
+      "url": "https://www.refworld.org/reference/countryrep/writenet/1994/en/94255"
+    },
+    "17": {
+      "name": "Environment & Society Portal — Rivers, Empire, and a Scottish Transport Company in Colonial Malawi",
+      "url": "https://www.environmentandsociety.org/arcadia/what-change-when-tide-had-ebbed-rivers-empire-and-scottish-transport-company-colonial-malawi"
+    },
+    "18": {
+      "name": "MalawiLII — Parliamentary and Presidential Elections Act (1993)",
+      "url": "https://malawilii.org/akn/mw/act/1993/31/eng%402020-11-03"
+    },
+    "19": {
+      "name": "John McCracken — Family fortunes: aspects of the history of the Italian community in Malawi",
+      "url": "https://www.africabib.org/rec.php?RID=316098957"
+    },
+    "20": {
+      "name": "U.S. Department of State — Malawi historical background, archived June 2006",
+      "url": "https://2009-2017.state.gov/outofdate/bgn/malawi/62758.htm"
+    },
+    "21": {
+      "name": "Human rights report, 1993 — U.S. Department of State / Refworld",
+      "url": "https://www.refworld.org/reference/annualreport/usdos/1994/25321"
+    },
+    "22": {
+      "name": "The politics of ethnicity in Malawi’s democratic transition — Journal of Modern African Studies",
+      "url": "https://www.cambridge.org/core/journals/journal-of-modern-african-studies/article/abs/politics-of-ethnicity-in-malawis-democratic-transition/A833191C8A5A75A79E6FC3318AAF6236"
+    },
+    "23": {
+      "name": "The National Archives — Colonial Malawi photographs via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/Category:Colonial_Malawi"
+    },
+    "24": {
+      "name": "The Society of Malawi — Library and archives",
+      "url": "https://societyofmalawi.wordpress.com/library-and-archives/"
+    },
+    "25": {
+      "name": "National Archives of Malawi — image collection on Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/Category:National_Archives_of_Malawi"
+    },
+    "26": {
+      "name": "John McCracken — The Making of the Colonial Economy, 1891–1915",
+      "url": "https://www.cambridge.org/core/books/abs/history-of-malawi/making-of-the-colonial-economy-18911915/36CE2F07C3497952A91DD2AC228F5E9F"
+    },
+    "27": {
+      "name": "The 1995 Democratic Constitution of Malawi — Journal of African Law",
+      "url": "https://www.cambridge.org/core/journals/journal-of-african-law/article/abs/1995-democratic-constitution-of-malawi/C42F6D202ADE745851BA2E079F7718C4"
+    },
+    "28": {
+      "name": "Malawi Tourism — Livingstonia",
+      "url": "https://www.malawitourism.com/regions/north-malawi/livingstonia-mission/"
+    },
+    "29": {
+      "name": "Globalex — Malawi Legal System and Research Resources",
+      "url": "https://www.nyulawglobal.org/globalex/malawi1.html"
+    }
+  },
+  "publication_status": "drafts_not_sent",
+  "integration": "Do not append future drafts to live editorial.json; existing editorial engine may promote one record after publication approval and assign actual publishedAt, using existing ID and no duplicate engine."
+}
