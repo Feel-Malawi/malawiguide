@@ -1,0 +1,39 @@
+{
+  "project_id": "africa-guide",
+  "event_id": "africa-guide-masks-costumes-expansion-source-20261208",
+  "date": "2026-12-08",
+  "repository": "mconforzi/malawiguide",
+  "base_commit": "98ab1b81aa54f65c2556a333bb13ca2d201bee00",
+  "state": "SOURCE_READY_PROVIDER_QA_PENDING",
+  "scope": "Expansion of existing masks and art page with actual licensed photographs and filterable atlas",
+  "counts": {
+    "previous_unique_photos": 11,
+    "new_unique_photos": 53,
+    "total_unique_photos": 64,
+    "atlas_photos": 59,
+    "visual_groups": 37,
+    "full_costume_photos": 11,
+    "new_jpeg_variants": 106
+  },
+  "rights": {
+    "new_sources": {
+      "Wikimedia_Commons": 24,
+      "Cleveland_Museum_of_Art_CC0": 29
+    },
+    "source_metadata": "culture/masks-art/photos.json",
+    "all_sources_recorded": true,
+    "original_hash_deduplication": "PASS",
+    "visual_contact_sheet_review": "PASS",
+    "generated_documentary_imagery": false,
+    "upscale": false
+  },
+  "validation": {
+    "jpeg_variants_and_licenses": "PASS",
+    "page_script_syntax": "PASS",
+    "filter_search_region_form_reset_and_empty_state": "PASS",
+    "public_browser_and_deployment": "PENDING"
+  },
+  "budget_eur": 0,
+  "delivery": "Existing public GitHub Pages; no new services or workflows",
+  "hq_runtime_sync": "PENDING; source receipts do not prove runtime synchronization"
+}

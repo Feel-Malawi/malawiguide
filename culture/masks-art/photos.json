@@ -296,6 +296,1861 @@
           "width": 1048
         }
       ]
+    },
+    {
+      "id": "nyau-elvis",
+      "title": "File:Brooklyn Museum 2010.41 Elvis Mask for Nyau Society.jpg",
+      "label": "Elvis mask for Nyau society",
+      "tradition": "Chewa / Nyau",
+      "place": "Malawi",
+      "form": "Face mask",
+      "region": "Southern & Eastern Africa",
+      "caption": "Elvis mask for Nyau society · Malawi",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_2010.41_Elvis_Mask_for_Nyau_Society.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Brooklyn_Museum_2010.41_Elvis_Mask_for_Nyau_Society.jpg",
+      "author": "Brooklyn Museum",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "source_sha256": "51af64019447a14b67071b7762f30a885fc4287a9aa6a53690109cf6204b8ef1",
+      "source_width": 1152,
+      "source_height": 1536,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/nyau-elvis-480.jpg",
+          "bytes": 24106,
+          "sha256": "97c3395fe2b4bd88d4e89890fc76d630e593aa5194cc1df9f375f394fe480cbb",
+          "width": 360,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/nyau-elvis-1440.jpg",
+          "bytes": 165500,
+          "sha256": "b95330667c09b7ffa9b394ac15a617fc642dc541ab6b84fa0a795d4663de6df4",
+          "width": 1080,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "nyau-animal",
+      "title": "File:Chewa masquerade costume BM Af1993 09 150.jpg",
+      "label": "Kasiyamaliro animal construction",
+      "tradition": "Chewa / Nyau",
+      "place": "Malawi · British Museum",
+      "form": "Full costume",
+      "region": "Southern & Eastern Africa",
+      "caption": "Kasiyamaliro animal construction · Malawi · British Museum",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Chewa_masquerade_costume_BM_Af1993_09_150.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Chewa_masquerade_costume_BM_Af1993_09_150.jpg",
+      "author": "Photo: Andreas Praefcke",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_sha256": "838078b7b374d35d132f5401e563c223118ef2000ea5d5f5755d4c506ae1ece4",
+      "source_width": 2447,
+      "source_height": 4108,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/nyau-animal-480.jpg",
+          "bytes": 35285,
+          "sha256": "34470791478e95764a8fa1be1db2de9946d20b8c29db83b19cb6e82b4f437e5e",
+          "width": 286,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/nyau-animal-1440.jpg",
+          "bytes": 275863,
+          "sha256": "e39a5e782b5b8c51f239135d349b1e7e6dfd4881393b5e89106e4244495633e8",
+          "width": 858,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "nyau-dancers",
+      "title": "File:Nyau dancers.jpg",
+      "label": "Nyau dancers in performance",
+      "tradition": "Chewa / Nyau",
+      "place": "Chewa tradition · see photograph record",
+      "form": "Performance",
+      "region": "Southern & Eastern Africa",
+      "caption": "Nyau dancers in performance · Chewa tradition · see photograph record",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Nyau_dancers.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Nyau_dancers.jpg",
+      "author": "SebastiaanMatla",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_sha256": "e287ed1e8f765ac79df11a3a41b9e176260324a18c55d376e16c51388c34ef9a",
+      "source_width": 5184,
+      "source_height": 3456,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/nyau-dancers-480.jpg",
+          "bytes": 45507,
+          "sha256": "b3576aebf0f607019de5b0cd12e2687ab47ca3e30422752b24bfb9a718705a86",
+          "width": 480,
+          "height": 320
+        },
+        {
+          "path": "assets/images/masks-art/atlas/nyau-dancers-1440.jpg",
+          "bytes": 355538,
+          "sha256": "5e28dde674f898e60877b4a44f311f43fa7c43550beb008522f288e075a91a9d",
+          "width": 1440,
+          "height": 960
+        }
+      ]
+    },
+    {
+      "id": "gule-archive-4",
+      "title": "File:Gule wamkulu, the big dance (4).jpg",
+      "label": "Gule Wamkulu · costume and movement",
+      "tradition": "Chewa / Nyau",
+      "place": "Malawi · National Archives photograph",
+      "form": "Performance",
+      "region": "Southern & Eastern Africa",
+      "caption": "Gule Wamkulu · costume and movement · Malawi · National Archives photograph",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gule_wamkulu,_the_big_dance_(4).jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Gule_wamkulu%2C_the_big_dance_%284%29.jpg",
+      "author": "National Archives of Malawi",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_sha256": "2d2e615bb36f92258a0a9ea73bfb98bb04e97ecdddeefa41c4ada826edd08b71",
+      "source_width": 1229,
+      "source_height": 959,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/gule-archive-4-480.jpg",
+          "bytes": 46177,
+          "sha256": "d929495f1821e25b1d56be50d6353af898a1c1d1586c3e5135fd6b017cb1c6e6",
+          "width": 480,
+          "height": 375
+        },
+        {
+          "path": "assets/images/masks-art/atlas/gule-archive-4-1440.jpg",
+          "bytes": 174242,
+          "sha256": "42f9a31798dff9dedf0602cdfdbd4168152b07e7d40e0012f13bb6eebf49c992",
+          "width": 1229,
+          "height": 959
+        }
+      ]
+    },
+    {
+      "id": "gule-archive-5",
+      "title": "File:Gule wamkulu, the big dance (5).jpg",
+      "label": "Gule Wamkulu · archival scene",
+      "tradition": "Chewa / Nyau",
+      "place": "Malawi · National Archives photograph",
+      "form": "Performance",
+      "region": "Southern & Eastern Africa",
+      "caption": "Gule Wamkulu · archival scene · Malawi · National Archives photograph",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gule_wamkulu,_the_big_dance_(5).jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Gule_wamkulu%2C_the_big_dance_%285%29.jpg",
+      "author": "National Archives of Malawi",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_sha256": "1a3bc863d01619a63e67c1d34212d55cc52f1007e57a3493f0cf1123e3210e93",
+      "source_width": 1219,
+      "source_height": 902,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/gule-archive-5-480.jpg",
+          "bytes": 40741,
+          "sha256": "26b5ea1e8cc149cef08165ce5688eab7e0532e0859baa18acb804d7202c94d65",
+          "width": 480,
+          "height": 355
+        },
+        {
+          "path": "assets/images/masks-art/atlas/gule-archive-5-1440.jpg",
+          "bytes": 221746,
+          "sha256": "3307aaa68580f4c8c1b87c45bb8f33a9020155c10d4539df29e98c6bcd7b396b",
+          "width": 1219,
+          "height": 902
+        }
+      ]
+    },
+    {
+      "id": "gule-archive-main",
+      "title": "File:Gule wamkulu, the Big dance.jpg",
+      "label": "The Great Dance · archival photograph",
+      "tradition": "Chewa / Nyau",
+      "place": "Malawi · National Archives photograph",
+      "form": "Performance",
+      "region": "Southern & Eastern Africa",
+      "caption": "The Great Dance · archival photograph · Malawi · National Archives photograph",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gule_wamkulu,_the_Big_dance.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Gule_wamkulu%2C_the_Big_dance.jpg",
+      "author": "National Archives of Malawi",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_sha256": "ffc419219a6ef9498a5d18ebcaec4c940d209a8affb6850d7a40accb9ddf8cc5",
+      "source_width": 1636,
+      "source_height": 1173,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/gule-archive-main-480.jpg",
+          "bytes": 41308,
+          "sha256": "a9668a8e73b41503a3e350df2f520c36425edd85a364eddef54a54fdf3bc74c4",
+          "width": 480,
+          "height": 344
+        },
+        {
+          "path": "assets/images/masks-art/atlas/gule-archive-main-1440.jpg",
+          "bytes": 278414,
+          "sha256": "95166b9dd77a4b90c46345be658bfe18960f1c0361f42a0c063717814e2ba1a4",
+          "width": 1440,
+          "height": 1032
+        }
+      ]
+    },
+    {
+      "id": "makishi-water",
+      "title": "File:Makishi Dancing.jpg",
+      "label": "Makishi at Likumbi Lya Mize",
+      "tradition": "Makishi",
+      "place": "Zambia",
+      "form": "Full costume",
+      "region": "Southern & Eastern Africa",
+      "caption": "Makishi at Likumbi Lya Mize · Zambia",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Makishi_Dancing.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Makishi_Dancing.jpg",
+      "author": "ChaloNiZambia",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_sha256": "8c42e365613b33bbf18142e51023941b33919a018fed11f91918488d5490b2f7",
+      "source_width": 540,
+      "source_height": 720,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/makishi-water-480.jpg",
+          "bytes": 31127,
+          "sha256": "bef5f0ec06faf6dd755b9e0da8b962b62cd9072005537020de31e7ab72261750",
+          "width": 360,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/makishi-water-1440.jpg",
+          "bytes": 59426,
+          "sha256": "1c1ada41daf8ad043b544144450f3c40243a57715d943df5bcdcdde272a9647d",
+          "width": 540,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "id": "makishi-dance-2",
+      "title": "File:Makishi Dancing 2.jpg",
+      "label": "Makishi · another performance view",
+      "tradition": "Makishi",
+      "place": "Zambia",
+      "form": "Performance",
+      "region": "Southern & Eastern Africa",
+      "caption": "Makishi · another performance view · Zambia",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Makishi_Dancing_2.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Makishi_Dancing_2.jpg",
+      "author": "ChaloNiZambia",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_sha256": "e32ba77c5ee3b6ecc70dac6506074637462d49186e96e9094d8692ec21987afe",
+      "source_width": 720,
+      "source_height": 540,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/makishi-dance-2-480.jpg",
+          "bytes": 43135,
+          "sha256": "836a365001a112852e444187de808ff69f8d951fb01ca3dc99f2db4d2a9bee6b",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "path": "assets/images/masks-art/atlas/makishi-dance-2-1440.jpg",
+          "bytes": 90726,
+          "sha256": "443f43f366f7c5d21ebe5ea1d0c89272d940bb9890e38894450bdce7bacc1a44",
+          "width": 720,
+          "height": 540
+        }
+      ]
+    },
+    {
+      "id": "mapiko-helmet",
+      "title": "File:Mapiko Lapiko Mask in the National Ethnographic Museum, Warsaw.jpg",
+      "label": "Mapiko / lipiko helmet mask",
+      "tradition": "Makonde / Mapiko",
+      "place": "Tanzania · museum display in Warsaw",
+      "form": "Helmet mask",
+      "region": "Southern & Eastern Africa",
+      "caption": "Mapiko / lipiko helmet mask · Tanzania · museum display in Warsaw",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Mapiko_Lapiko_Mask_in_the_National_Ethnographic_Museum,_Warsaw.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Mapiko_Lapiko_Mask_in_the_National_Ethnographic_Museum%2C_Warsaw.jpg",
+      "author": "Ethan Doyle White",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_sha256": "f490013a9ec85e9c93aad2236811cca5e7fe67758ddf206b8ddd5af8b86a15c8",
+      "source_width": 3264,
+      "source_height": 4896,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/mapiko-helmet-480.jpg",
+          "bytes": 26704,
+          "sha256": "b3bf992d928ca63f3cd4b01c5510eeb81e0ff736ea7eb7f449265dda45e26b1c",
+          "width": 320,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/mapiko-helmet-1440.jpg",
+          "bytes": 150306,
+          "sha256": "3b3c43ca7c709fc340ed577766854ff4ac9d8fb906f9c0576eb2dede06c06848",
+          "width": 960,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "kanaga-brooklyn",
+      "title": "File:Brooklyn Museum 1995.171.11a-c Kanaga Mask in Three Pieces.jpg",
+      "label": "Kanaga · a sculptural superstructure",
+      "tradition": "Dogon / Kanaga",
+      "place": "Mali · Brooklyn Museum",
+      "form": "Headdress",
+      "region": "West Africa",
+      "caption": "Kanaga · a sculptural superstructure · Mali · Brooklyn Museum",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_1995.171.11a-c_Kanaga_Mask_in_Three_Pieces.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Brooklyn_Museum_1995.171.11a-c_Kanaga_Mask_in_Three_Pieces.jpg",
+      "author": "Photographer unrecorded",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "source_sha256": "fc850242b4478dc4376bdbb9e1d71617c083a6fbebd52724d298b51cabc05a53",
+      "source_width": 1176,
+      "source_height": 1536,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/kanaga-brooklyn-480.jpg",
+          "bytes": 23954,
+          "sha256": "0ea0f64038c044bff669d17437534e330b5cd89102e6b9fd42d110828eb19f60",
+          "width": 368,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/kanaga-brooklyn-1440.jpg",
+          "bytes": 243766,
+          "sha256": "7d7c9a886b547202fa0df6aaa9c1e96a75695d3118fb88d9fcfd3d3af0408244",
+          "width": 1102,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "mapiko-helmets",
+      "title": "File:Makondemasksetwaw.jpg",
+      "label": "Makonde helmet masks and sculpture",
+      "tradition": "Makonde / Mapiko",
+      "place": "Mozambique / Tanzania · museum display",
+      "form": "Helmet mask",
+      "region": "Southern & Eastern Africa",
+      "caption": "Makonde helmet masks and sculpture · Mozambique / Tanzania · museum display",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Makondemasksetwaw.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Makondemasksetwaw.jpg",
+      "author": "Giorgiomonteforti",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_sha256": "c3cdb5898ac01823f412d6a5d12ac1097f2b7926d085ef3ee8ecbcd07fa9883c",
+      "source_width": 2270,
+      "source_height": 1698,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/mapiko-helmets-480.jpg",
+          "bytes": 33345,
+          "sha256": "ca3c63f41c657bd5a00e7bb96892cc3079ec6bad52e4862232c682783c8407d8",
+          "width": 480,
+          "height": 359
+        },
+        {
+          "path": "assets/images/masks-art/atlas/mapiko-helmets-1440.jpg",
+          "bytes": 193082,
+          "sha256": "bc0660cc9a7880aa6bf27556774b2b894325346bed2ce3ee6fc3fe0ba5ae9b46",
+          "width": 1440,
+          "height": 1077
+        }
+      ]
+    },
+    {
+      "id": "dogon-collection",
+      "title": "File:Masques dogon du Mali-Musée du quai Branly.jpg",
+      "label": "Different Dogon mask forms",
+      "tradition": "Dogon / Kanaga",
+      "place": "Mali · Musée du quai Branly",
+      "form": "Headdress",
+      "region": "West Africa",
+      "caption": "Different Dogon mask forms · Mali · Musée du quai Branly",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Masques_dogon_du_Mali-Mus%C3%A9e_du_quai_Branly.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Masques_dogon_du_Mali-Mus%C3%A9e_du_quai_Branly.jpg",
+      "author": "Ji-Elle",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_sha256": "cd52c0d082ed0457b670a086a259f3fe5cac72ba5382057892f2e626d7db571d",
+      "source_width": 2524,
+      "source_height": 2228,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/dogon-collection-480.jpg",
+          "bytes": 40830,
+          "sha256": "3f2fc9fd0a68a3d886531992f2009fa4a1137fa53b962ae090acef7874490df5",
+          "width": 480,
+          "height": 424
+        },
+        {
+          "path": "assets/images/masks-art/atlas/dogon-collection-1440.jpg",
+          "bytes": 325063,
+          "sha256": "a795663e70e21d73193191c85e156f54141ff390f881b687880a06c8b5e5850c",
+          "width": 1440,
+          "height": 1271
+        }
+      ]
+    },
+    {
+      "id": "kanaga-strasbourg",
+      "title": "File:Kanaga-Dogon-Institut d'ethnologie de Strasbourg.jpg",
+      "label": "Kanaga · painted wood and fibre",
+      "tradition": "Dogon / Kanaga",
+      "place": "Mali · Strasbourg collection",
+      "form": "Headdress",
+      "region": "West Africa",
+      "caption": "Kanaga · painted wood and fibre · Mali · Strasbourg collection",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Kanaga-Dogon-Institut_d%27ethnologie_de_Strasbourg.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Kanaga-Dogon-Institut_d%27ethnologie_de_Strasbourg.jpg",
+      "author": "Ji-Elle",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_sha256": "bf2540a310857674389859a86085dc4d6a7ce2258aa3243d583cc5af1c1ca566",
+      "source_width": 3240,
+      "source_height": 4320,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/kanaga-strasbourg-480.jpg",
+          "bytes": 28039,
+          "sha256": "f3a24e1d79b6c6364e2f873f4082bbbb55cc6f5d866c59e28d8b8df6a2fef8c3",
+          "width": 360,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/kanaga-strasbourg-1440.jpg",
+          "bytes": 283439,
+          "sha256": "a3cbcab12b697cb00d14a9b1470c5df16283f6f46e8af54a8c4f5d2a8e03d8e6",
+          "width": 1080,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "gelede-performance",
+      "title": "File:Gelede masquerade, Benin, Nigeria.jpg",
+      "label": "Gèlèdé in performance",
+      "tradition": "Yoruba / Gelede",
+      "place": "Benin / Nigeria tradition · source attribution",
+      "form": "Performance",
+      "region": "West Africa",
+      "caption": "Gèlèdé in performance · Benin / Nigeria tradition · source attribution",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gelede_masquerade,_Benin,_Nigeria.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Gelede_masquerade%2C_Benin%2C_Nigeria.jpg",
+      "author": "Gogeafrica",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_sha256": "4f6476fd3ecaf685a4e17a9a437c64c7807c7ff4ace24d23c62e561cf0050155",
+      "source_width": 3008,
+      "source_height": 2000,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/gelede-performance-480.jpg",
+          "bytes": 68001,
+          "sha256": "3a1f6ded221f454a27cfb24792b2cf993459e543fe0d4651b8c85a0921d05780",
+          "width": 480,
+          "height": 319
+        },
+        {
+          "path": "assets/images/masks-art/atlas/gelede-performance-1440.jpg",
+          "bytes": 453938,
+          "sha256": "6263dd51cac232e58c6e5c360e7486c2fb932f7bffde7bb3784e7083dd3bb20a",
+          "width": 1440,
+          "height": 957
+        }
+      ]
+    },
+    {
+      "id": "gelede-costume",
+      "title": "File:Gelede Society dancer, Yoruba - African objects in the American Museum of Natural History - DSC06003.JPG",
+      "label": "Gèlèdé · full museum costume",
+      "tradition": "Yoruba / Gelede",
+      "place": "Yoruba · American Museum of Natural History",
+      "form": "Full costume",
+      "region": "West Africa",
+      "caption": "Gèlèdé · full museum costume · Yoruba · American Museum of Natural History",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gelede_Society_dancer,_Yoruba_-_African_objects_in_the_American_Museum_of_Natural_History_-_DSC06003.JPG",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Gelede_Society_dancer%2C_Yoruba_-_African_objects_in_the_American_Museum_of_Natural_History_-_DSC06003.JPG",
+      "author": "Daderot",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_sha256": "26d14f33316a569ea8d7ddf25a9a891e007f34306d9a7a2758dc47720566823b",
+      "source_width": 3240,
+      "source_height": 4320,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/gelede-costume-480.jpg",
+          "bytes": 40966,
+          "sha256": "0dc6f8e99f0bf7e093dc66f8b8443bd0aaaa826f8f13a6c16ec4ffbf51b2dd5f",
+          "width": 360,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/gelede-costume-1440.jpg",
+          "bytes": 276560,
+          "sha256": "4b01f3f5a115eb5c1be31d19fb8a602bd7ea1a1d3af7841bae320d6225f784d0",
+          "width": 1080,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "gelede-headdress",
+      "title": "File:Gelede 4.JPG",
+      "label": "Gèlèdé · carved headdress",
+      "tradition": "Yoruba / Gelede",
+      "place": "Yoruba tradition · see object record",
+      "form": "Headdress",
+      "region": "West Africa",
+      "caption": "Gèlèdé · carved headdress · Yoruba tradition · see object record",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gelede_4.JPG",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Gelede_4.JPG",
+      "author": "Toluaye",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_sha256": "d0d85e25ebba0ff11b4306a4b68be513dee84755706923d6ca71eaaa2962f114",
+      "source_width": 4000,
+      "source_height": 3000,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/gelede-headdress-480.jpg",
+          "bytes": 36913,
+          "sha256": "63f2242c177cc421125a7bd1e8a6dd03a1ce996b18a96d28a7839624ff8506fe",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "path": "assets/images/masks-art/atlas/gelede-headdress-1440.jpg",
+          "bytes": 244797,
+          "sha256": "b13c32f444f0882e7591d9ac4002435e07e859ccd2d1f64f2b5aa4c7acef4469",
+          "width": 1440,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "id": "egungun-layewu",
+      "title": "File:Egungun Layewu.jpg",
+      "label": "Egungun Layewu · layered costume",
+      "tradition": "Yoruba / Egungun",
+      "place": "Yoruba tradition · see photograph record",
+      "form": "Full costume",
+      "region": "West Africa",
+      "caption": "Egungun Layewu · layered costume · Yoruba tradition · see photograph record",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Egungun_Layewu.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Egungun_Layewu.jpg",
+      "author": "Royalesignature",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_sha256": "8b6f2da4f25cd6dafe8120a84c6505372c180f6a1b7da8d994f2ed0c67e23d88",
+      "source_width": 3072,
+      "source_height": 4080,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/egungun-layewu-480.jpg",
+          "bytes": 66145,
+          "sha256": "2a1305be2b65ba9e0cbdc982eaa2bb0ac2b319c617e916e891ad4939eab38640",
+          "width": 361,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/egungun-layewu-1440.jpg",
+          "bytes": 493801,
+          "sha256": "8d7a75eb91d75e234d4804afc2c9e641ded4ea35985122667c0bbc4174ca1d89",
+          "width": 1084,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "egungun-allada",
+      "title": "File:Egungun Allada et Porto 21.jpg",
+      "label": "Egungun · textile and movement",
+      "tradition": "Yoruba / Egungun",
+      "place": "Allada / Porto-Novo, Benin",
+      "form": "Full costume",
+      "region": "West Africa",
+      "caption": "Egungun · textile and movement · Allada / Porto-Novo, Benin",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Egungun_Allada_et_Porto_21.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Egungun_Allada_et_Porto_21.jpg",
+      "author": "Fermi12",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_sha256": "27ede378a217dd39c57437107f5b9a32ae80d8fa62663ade1fe4d7108234d7ba",
+      "source_width": 2160,
+      "source_height": 3840,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/egungun-allada-480.jpg",
+          "bytes": 43550,
+          "sha256": "41967fbaebf996280237d5bcc720346ecda0349c30fef9e448e516fcc4a9ab82",
+          "width": 270,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/egungun-allada-1440.jpg",
+          "bytes": 306668,
+          "sha256": "7c2b1a29129208c05ace5e7997aaf22cce7ed41b51dddfd788ad929edb77355a",
+          "width": 810,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "egungun-ade",
+      "title": "File:Egungun Adé Obah de gbégamey.jpg",
+      "label": "Egungun Adé Obah",
+      "tradition": "Yoruba / Egungun",
+      "place": "Benin · Vodoun Days photograph",
+      "form": "Full costume",
+      "region": "West Africa",
+      "caption": "Egungun Adé Obah · Benin · Vodoun Days photograph",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Egungun_Ad%C3%A9_Obah_de_gb%C3%A9gamey.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Egungun_Ad%C3%A9_Obah_de_gb%C3%A9gamey.jpg",
+      "author": "Fermi12",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_sha256": "5d63a7724f92083cc47d43b123e49ada77f2fe3fccc0a59713a25b8adc37cabd",
+      "source_width": 2160,
+      "source_height": 3840,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/egungun-ade-480.jpg",
+          "bytes": 36169,
+          "sha256": "72309405b10078e229bfda08fe856027aa6ef0d0c7dd9b2aef05a3e9e6f1758d",
+          "width": 270,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/egungun-ade-1440.jpg",
+          "bytes": 254510,
+          "sha256": "56e38cd8aaf499408867c550ce970f5f8f09a0e20dd770bedd5c8ed26d38942e",
+          "width": 810,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "zaouli-manfla",
+      "title": "File:The Zaouli de Manfla dance of the Ivory Coast, West Africa.jpg",
+      "label": "Zaouli de Manfla · dance",
+      "tradition": "Guro / Zaouli",
+      "place": "Côte d’Ivoire",
+      "form": "Performance",
+      "region": "West Africa",
+      "caption": "Zaouli de Manfla · dance · Côte d’Ivoire",
+      "source_page": "https://commons.wikimedia.org/wiki/File:The_Zaouli_de_Manfla_dance_of_the_Ivory_Coast,_West_Africa.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/The_Zaouli_de_Manfla_dance_of_the_Ivory_Coast%2C_West_Africa.jpg",
+      "author": "Amhogas",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_sha256": "1b8537e567317c1d2574578552a103f6856a183b4f8c8eb71ba5a7af6ea8efae",
+      "source_width": 1616,
+      "source_height": 1080,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/zaouli-manfla-480.jpg",
+          "bytes": 46554,
+          "sha256": "f4f7492de56fad65b4d341845631257378d5c0f79c268da874ac3159dd72edc0",
+          "width": 480,
+          "height": 321
+        },
+        {
+          "path": "assets/images/masks-art/atlas/zaouli-manfla-1440.jpg",
+          "bytes": 291646,
+          "sha256": "6c038c3db98a2a18abbae7ea3c19d1f06a6efa5a65724e14385a6d92c9cc3e3a",
+          "width": 1440,
+          "height": 962
+        }
+      ]
+    },
+    {
+      "id": "zaouli-costume",
+      "title": "File:The Zaouli de Manfla dance of the Ivory Coast, West Africa 6.jpg",
+      "label": "Zaouli · the full figure",
+      "tradition": "Guro / Zaouli",
+      "place": "Côte d’Ivoire",
+      "form": "Full costume",
+      "region": "West Africa",
+      "caption": "Zaouli · the full figure · Côte d’Ivoire",
+      "source_page": "https://commons.wikimedia.org/wiki/File:The_Zaouli_de_Manfla_dance_of_the_Ivory_Coast,_West_Africa_6.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/The_Zaouli_de_Manfla_dance_of_the_Ivory_Coast%2C_West_Africa_6.jpg",
+      "author": "Amhogas",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_sha256": "c1e3b794f872b5539161898d7acb54d83fe49ec21ab0f108b63ddb6096268f19",
+      "source_width": 1080,
+      "source_height": 1616,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/zaouli-costume-480.jpg",
+          "bytes": 33384,
+          "sha256": "4f4779e8b0148d48a09f8129c099c84c7168f25271db085d3828d1941137c275",
+          "width": 321,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/zaouli-costume-1440.jpg",
+          "bytes": 198004,
+          "sha256": "f738b1dcc5f05cbaa47a25c662cc28e381d016ad0a490b5151b8618abab63f21",
+          "width": 962,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "zaouli-portrait",
+      "title": "File:Portrait du zaouli 2.jpg",
+      "label": "Zaouli · mask portrait",
+      "tradition": "Guro / Zaouli",
+      "place": "Côte d’Ivoire",
+      "form": "Face mask",
+      "region": "West Africa",
+      "caption": "Zaouli · mask portrait · Côte d’Ivoire",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_du_zaouli_2.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Portrait_du_zaouli_2.jpg",
+      "author": "Emmanuel Dabo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_sha256": "1314087b41a673b6a18ccfd36ea00fddcaf83bdaa0186412f2edfe4406bcb1ed",
+      "source_width": 2736,
+      "source_height": 4864,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/zaouli-portrait-480.jpg",
+          "bytes": 46341,
+          "sha256": "fbff268581d52c1d51f4f9d67f5832ce313d85bb0336b38819f73c50cab864f3",
+          "width": 270,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/zaouli-portrait-1440.jpg",
+          "bytes": 326619,
+          "sha256": "c36fe6e16f2ac38352faa6d2332253e84ed03f58ab680155a3c7974e54ec47dd",
+          "width": 810,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "zangbeto-05",
+      "title": "File:ZANGBETO 05.jpg",
+      "label": "Zangbeto · fibre costume",
+      "tradition": "Zangbeto",
+      "place": "Ouidah, Benin",
+      "form": "Full costume",
+      "region": "West Africa",
+      "caption": "Zangbeto · fibre costume · Ouidah, Benin",
+      "source_page": "https://commons.wikimedia.org/wiki/File:ZANGBETO_05.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/ZANGBETO_05.jpg",
+      "author": "Blacklaine",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_sha256": "b9e63b8e19bbee7406e39447a294b9ebf09e65884b50d82598b121a569be11aa",
+      "source_width": 4608,
+      "source_height": 3456,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/zangbeto-05-480.jpg",
+          "bytes": 63341,
+          "sha256": "1c6596c87d673cf47ecb15b615ee489fdb3efbcbcd7e8529fc515a4c3ce98534",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "path": "assets/images/masks-art/atlas/zangbeto-05-1440.jpg",
+          "bytes": 481642,
+          "sha256": "19409c07f80a81ece21feca9eb6cf3c90115e44a0eb7fa1de38607907facebfc",
+          "width": 1440,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "id": "zangbeto-15",
+      "title": "File:ZANGBETO 15.jpg",
+      "label": "Zangbeto · colour and scale",
+      "tradition": "Zangbeto",
+      "place": "Ouidah, Benin",
+      "form": "Full costume",
+      "region": "West Africa",
+      "caption": "Zangbeto · colour and scale · Ouidah, Benin",
+      "source_page": "https://commons.wikimedia.org/wiki/File:ZANGBETO_15.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/ZANGBETO_15.jpg",
+      "author": "Blacklaine",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_sha256": "ade8d7181de27116ef9372e0dfb57c02ee3f3a6871a9028c1a43363ee929c3b8",
+      "source_width": 4608,
+      "source_height": 3456,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/zangbeto-15-480.jpg",
+          "bytes": 39665,
+          "sha256": "b24d5f306c0b81ce4d56a40a1c7a9ec2469dd4b39c8c6b18e7ad34cc8f73bbe7",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "path": "assets/images/masks-art/atlas/zangbeto-15-1440.jpg",
+          "bytes": 292419,
+          "sha256": "def666bae3b400b893757afc5908ea53b7390982b99cf4908088982eee22a6a0",
+          "width": 1440,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "id": "cma-144495",
+      "title": "Buffalo Mask",
+      "label": "Buffalo mask · possibly Bwa-style",
+      "tradition": "Bwa-style / Buffalo",
+      "place": "Burkina Faso · possible Bwa attribution · Cleveland Museum of Art",
+      "form": "Headdress",
+      "region": "West Africa",
+      "caption": "Buffalo mask · possibly Bwa-style · Burkina Faso · possible Bwa attribution · Cleveland Museum of Art",
+      "source_page": "https://www.clevelandart.org/art/1969.2",
+      "source_url": "https://openaccess-cdn.clevelandart.org/1969.2/1969.2_print.jpg",
+      "author": "Cleveland Museum of Art",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_sha256": "67be9c433f7085e6e45237cda1e586e1e92044dd00cfaa021110baf863c533e5",
+      "source_width": 2267,
+      "source_height": 3400,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/cma-144495-480.jpg",
+          "bytes": 23599,
+          "sha256": "440a0b3bc377646f869956acafb91bf2cefb28a78b92268eae773e9bb76c36ae",
+          "width": 320,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/cma-144495-1440.jpg",
+          "bytes": 150449,
+          "sha256": "c77892efa86ff5808b60b92102131d2b711906b0edf2dd39a37a39b3ca136df8",
+          "width": 960,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "cma-163542",
+      "title": "Helmet Mask",
+      "label": "Malinke-style helmet mask",
+      "tradition": "Malinke-style",
+      "place": "Mali · Cleveland Museum of Art",
+      "form": "Helmet mask",
+      "region": "West Africa",
+      "caption": "Malinke-style helmet mask · Mali · Cleveland Museum of Art",
+      "source_page": "https://www.clevelandart.org/art/2004.84",
+      "source_url": "https://openaccess-cdn.clevelandart.org/2004.84/2004.84_print.jpg",
+      "author": "Cleveland Museum of Art",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_sha256": "88f827a35ec9dcd202b276525469e697d2ec36ebcfb5aabe3f6b0c120a5a1f6b",
+      "source_width": 1855,
+      "source_height": 3400,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/cma-163542-480.jpg",
+          "bytes": 13534,
+          "sha256": "a183f724f8f166e271fdfd227909a3d56ec23bc90beee427a368804214ea3778",
+          "width": 262,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/cma-163542-1440.jpg",
+          "bytes": 85116,
+          "sha256": "7382b97f823dd346a949fface37802175c0468af65a32f94c673d366637523c7",
+          "width": 786,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "cma-115157",
+      "title": "Mask (Bwoom)",
+      "label": "Bwoom · helmet mask",
+      "tradition": "Kuba / Bwoom",
+      "place": "DR Congo · Cleveland Museum of Art",
+      "form": "Helmet mask",
+      "region": "Central Africa",
+      "caption": "Bwoom · helmet mask · DR Congo · Cleveland Museum of Art",
+      "source_page": "https://www.clevelandart.org/art/1935.304",
+      "source_url": "https://openaccess-cdn.clevelandart.org/1935.304/1935.304_print.jpg",
+      "author": "Cleveland Museum of Art",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_sha256": "7188349b0424924748e480f703c312a7d26393ea418894396c42d96badc4b078",
+      "source_width": 2681,
+      "source_height": 3400,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/cma-115157-480.jpg",
+          "bytes": 28428,
+          "sha256": "97988a275f484a975cf759a77d7c0c7a61071cbea4d7bb14e3e706c88325f39c",
+          "width": 378,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/cma-115157-1440.jpg",
+          "bytes": 193107,
+          "sha256": "99c1dab4d2227f876a295a4198a564e97697418f419ac505ca70b0dc62f49395",
+          "width": 1135,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "cma-130743",
+      "title": "Mask",
+      "label": "Mano-style mask",
+      "tradition": "Mano-style",
+      "place": "Liberia · Cleveland Museum of Art",
+      "form": "Face mask",
+      "region": "West Africa",
+      "caption": "Mano-style mask · Liberia · Cleveland Museum of Art",
+      "source_page": "https://www.clevelandart.org/art/1953.457",
+      "source_url": "https://openaccess-cdn.clevelandart.org/1953.457/1953.457_print.jpg",
+      "author": "Cleveland Museum of Art",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_sha256": "68955e1764c1234431015d63662108a48c02899e9ea41be6c2cfdab64d1d5d1f",
+      "source_width": 2180,
+      "source_height": 3400,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/cma-130743-480.jpg",
+          "bytes": 17800,
+          "sha256": "d391f51d82de2acef27240b7b00832c9bf16aa1ee3dcacf70b9bf31cff19fe62",
+          "width": 308,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/cma-130743-1440.jpg",
+          "bytes": 114509,
+          "sha256": "1b24a041f17432ce7e2395e9f01bd6e789cfa02efdd6e4e880ca7386ffa5ccd0",
+          "width": 923,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "cma-146109",
+      "title": "Face Mask",
+      "label": "Face mask · possibly Yaure-style",
+      "tradition": "Yaure-style",
+      "place": "Côte d’Ivoire · possible Yaure attribution · Cleveland Museum of Art",
+      "form": "Face mask",
+      "region": "West Africa",
+      "caption": "Face mask · possibly Yaure-style · Côte d’Ivoire · possible Yaure attribution · Cleveland Museum of Art",
+      "source_page": "https://www.clevelandart.org/art/1971.296",
+      "source_url": "https://openaccess-cdn.clevelandart.org/1971.296/1971.296_print.jpg",
+      "author": "Cleveland Museum of Art",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_sha256": "ce535dbc944819f5a7031f7ae613cf3a7ba1fcdc5aa69a6c4407869776061112",
+      "source_width": 2611,
+      "source_height": 3400,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/cma-146109-480.jpg",
+          "bytes": 22427,
+          "sha256": "f1d9028512369771a484170194031b8cff81029c56882a45447b8bc184c3fe48",
+          "width": 369,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/cma-146109-1440.jpg",
+          "bytes": 150912,
+          "sha256": "82f26afd8cd7cdea35f5c4549d216c2111677a8427438ef1484a5807dced0877",
+          "width": 1106,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "cma-146930",
+      "title": "Face Mask",
+      "label": "Dan-style face mask",
+      "tradition": "Dan",
+      "place": "Côte d’Ivoire or Liberia · Cleveland Museum of Art",
+      "form": "Face mask",
+      "region": "West Africa",
+      "caption": "Dan-style face mask · Côte d’Ivoire or Liberia · Cleveland Museum of Art",
+      "source_page": "https://www.clevelandart.org/art/1972.331",
+      "source_url": "https://openaccess-cdn.clevelandart.org/1972.331/1972.331_print.jpg",
+      "author": "Cleveland Museum of Art",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_sha256": "8ed59c8510afe7ecbef019fd852382ea87e51ee4959db668a989ef3eec01e3a5",
+      "source_width": 2692,
+      "source_height": 3400,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/cma-146930-480.jpg",
+          "bytes": 27441,
+          "sha256": "6cc8098eed87a680894558d5a37995bb39ed409068cc41fa860fe4155c0479d9",
+          "width": 380,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/cma-146930-1440.jpg",
+          "bytes": 200398,
+          "sha256": "ef75d2043562bd35fe43c1a17efd6044c8cfb5541d05ad238b8f5deee1fdaf26",
+          "width": 1140,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "cma-169324",
+      "title": "Helmet Mask",
+      "label": "Bamana-style helmet mask",
+      "tradition": "Bamana / Helmet masks",
+      "place": "Mali · Cleveland Museum of Art",
+      "form": "Helmet mask",
+      "region": "West Africa",
+      "caption": "Bamana-style helmet mask · Mali · Cleveland Museum of Art",
+      "source_page": "https://www.clevelandart.org/art/2011.196",
+      "source_url": "https://openaccess-cdn.clevelandart.org/2011.196/2011.196_print.jpg",
+      "author": "Cleveland Museum of Art",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_sha256": "6101b9fd02623124223ae9b3bbc17b3af9555478fbb7744fe9111784999381d7",
+      "source_width": 3400,
+      "source_height": 2950,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/cma-169324-480.jpg",
+          "bytes": 33473,
+          "sha256": "a2d4611b5542c46994680b8a6330f00058b72693a0633810c3aed29ac6f0281a",
+          "width": 480,
+          "height": 416
+        },
+        {
+          "path": "assets/images/masks-art/atlas/cma-169324-1440.jpg",
+          "bytes": 248936,
+          "sha256": "997dbc9c457ba5442e1d24e2c2c95f89cc97b7f19f25995478bdca515488b37a",
+          "width": 1440,
+          "height": 1249
+        }
+      ]
+    },
+    {
+      "id": "cma-166209",
+      "title": "Female Mask (Gambanda or Kambanda)",
+      "label": "Gambanda / Kambanda · female mask",
+      "tradition": "Pende / Gambanda",
+      "place": "DR Congo · Cleveland Museum of Art",
+      "form": "Face mask",
+      "region": "Central Africa",
+      "caption": "Gambanda / Kambanda · female mask · DR Congo · Cleveland Museum of Art",
+      "source_page": "https://www.clevelandart.org/art/2008.150",
+      "source_url": "https://openaccess-cdn.clevelandart.org/2008.150/2008.150_print.jpg",
+      "author": "Cleveland Museum of Art",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_sha256": "6d8d22e3b637edafc84a3425b307e0a7a0ceaf7d56781a91f937b008098aece0",
+      "source_width": 2675,
+      "source_height": 3400,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/cma-166209-480.jpg",
+          "bytes": 26017,
+          "sha256": "5b9f2b51295a4fb2119975ee18e4d289e2a97411fbfcc843d001f947098217f7",
+          "width": 378,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/cma-166209-1440.jpg",
+          "bytes": 188261,
+          "sha256": "93b6a7387363deea52b5c6e7681f78358ee7f333ce9a3e6cbe24ef6096d81a64",
+          "width": 1133,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "cma-146107",
+      "title": "Face Mask (Tehe gla)",
+      "label": "Tehe gla · Wè-style face mask",
+      "tradition": "We / Tehe gla",
+      "place": "Côte d’Ivoire or Liberia · Cleveland Museum of Art",
+      "form": "Face mask",
+      "region": "West Africa",
+      "caption": "Tehe gla · Wè-style face mask · Côte d’Ivoire or Liberia · Cleveland Museum of Art",
+      "source_page": "https://www.clevelandart.org/art/1971.294",
+      "source_url": "https://openaccess-cdn.clevelandart.org/1971.294/1971.294_print.jpg",
+      "author": "Cleveland Museum of Art",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_sha256": "2b4217845191fd6e2fba2c9dea759fe6a527d9ff99ddca9818d2854a88d4d4c2",
+      "source_width": 2326,
+      "source_height": 3000,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/cma-146107-480.jpg",
+          "bytes": 31741,
+          "sha256": "c63762de3680ae97a379469709671db6cfaa5b8e1f4fa2c460062821a7f8ee48",
+          "width": 372,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/cma-146107-1440.jpg",
+          "bytes": 234803,
+          "sha256": "cb363d6510654fc1c770abc69ec4e75d5120f730fc46547efccc164b660bb21c",
+          "width": 1116,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "cma-286706",
+      "title": "Ram Mask (Bolo)",
+      "label": "Bolo · ram mask",
+      "tradition": "Bobo / Bolo",
+      "place": "Burkina Faso · Cleveland Museum of Art",
+      "form": "Face mask",
+      "region": "West Africa",
+      "caption": "Bolo · ram mask · Burkina Faso · Cleveland Museum of Art",
+      "source_page": "https://www.clevelandart.org/art/2016.56",
+      "source_url": "https://openaccess-cdn.clevelandart.org/2016.56/2016.56_print.jpg",
+      "author": "Cleveland Museum of Art",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_sha256": "af1a44ae452ce3a7a777852c40cfad2bf464fd139a23871127274ecf27eee6bf",
+      "source_width": 2927,
+      "source_height": 3400,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/cma-286706-480.jpg",
+          "bytes": 25632,
+          "sha256": "d578ef609339a3a5896ebe287634421f58767a33e2a21825d2894de68ffffb4a",
+          "width": 413,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/cma-286706-1440.jpg",
+          "bytes": 165525,
+          "sha256": "c223fb9e0273239a520b70b8ad5f86ce5da778e413c78df0a84c80f51b9c3550",
+          "width": 1240,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "cma-148156",
+      "title": "Mask (Kple Kple or Kouassi Gbe)",
+      "label": "Kple kple / Kouassi Gbe",
+      "tradition": "Baule / Goli",
+      "place": "Côte d’Ivoire · Cleveland Museum of Art",
+      "form": "Face mask",
+      "region": "West Africa",
+      "caption": "Kple kple / Kouassi Gbe · Côte d’Ivoire · Cleveland Museum of Art",
+      "source_page": "https://www.clevelandart.org/art/1975.155",
+      "source_url": "https://openaccess-cdn.clevelandart.org/1975.155/1975.155_print.jpg",
+      "author": "Cleveland Museum of Art",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_sha256": "9d00efc03e259d9d27537801677dabef3f9108d5c83d11c0edcc1bdee325be1d",
+      "source_width": 2298,
+      "source_height": 3400,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/cma-148156-480.jpg",
+          "bytes": 20052,
+          "sha256": "ff443ca335d4da843a543b9af27a188a824e4e1c68df90092cb0dfce6702366d",
+          "width": 324,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/cma-148156-1440.jpg",
+          "bytes": 135484,
+          "sha256": "45ef7032e858f0d11a55843e99ffee3c53c0060bcd8da392b3f6f2048af7ba53",
+          "width": 973,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "cma-147842",
+      "title": "Portrait Mask (mblo)",
+      "label": "Mblo · portrait mask",
+      "tradition": "Baule / Mblo",
+      "place": "Côte d’Ivoire · Cleveland Museum of Art",
+      "form": "Face mask",
+      "region": "West Africa",
+      "caption": "Mblo · portrait mask · Côte d’Ivoire · Cleveland Museum of Art",
+      "source_page": "https://www.clevelandart.org/art/1974.203",
+      "source_url": "https://openaccess-cdn.clevelandart.org/1974.203/1974.203_print.jpg",
+      "author": "Cleveland Museum of Art",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_sha256": "44ae140818ca3b4e9611d6c7e3610a68428e545be4e5a3a2509fed2384d6a9d8",
+      "source_width": 2476,
+      "source_height": 3400,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/cma-147842-480.jpg",
+          "bytes": 20259,
+          "sha256": "bde807a5ab74f44af8dfd8bf57fbc77e2a2f11f75cec9792445f31963624ad9a",
+          "width": 350,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/cma-147842-1440.jpg",
+          "bytes": 129732,
+          "sha256": "4384b7945bf01bb65165d5d81539e4cd5bb31d4e8a8d0aebd87c1b0d3cd787da",
+          "width": 1049,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "cma-164593",
+      "title": "Mask (Emangungu)",
+      "label": "Emangungu · Bembe-style mask",
+      "tradition": "Bembe / Emangungu",
+      "place": "DR Congo · Cleveland Museum of Art",
+      "form": "Helmet mask",
+      "region": "Central Africa",
+      "caption": "Emangungu · Bembe-style mask · DR Congo · Cleveland Museum of Art",
+      "source_page": "https://www.clevelandart.org/art/2006.116",
+      "source_url": "https://openaccess-cdn.clevelandart.org/2006.116/2006.116_print.jpg",
+      "author": "Cleveland Museum of Art",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_sha256": "ae3d299c6ee616563b66e4d89e9d3128e8ee7a911af60015971b2dd7347be528",
+      "source_width": 2334,
+      "source_height": 3400,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/cma-164593-480.jpg",
+          "bytes": 23255,
+          "sha256": "2a646817d47ee5fbe320b7789d79b14c67440efb6a781a895a58b4b1a634c421",
+          "width": 330,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/cma-164593-1440.jpg",
+          "bytes": 164165,
+          "sha256": "31e75f54e613a9812a1dda1f43a850a9a754cf9093a2250e1582822a6404705c",
+          "width": 989,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "cma-171268",
+      "title": "Mask (wan-balinga)",
+      "label": "Wan-balinga · Mossi-style mask",
+      "tradition": "Mossi / Wan-balinga",
+      "place": "Burkina Faso · Cleveland Museum of Art",
+      "form": "Headdress",
+      "region": "West Africa",
+      "caption": "Wan-balinga · Mossi-style mask · Burkina Faso · Cleveland Museum of Art",
+      "source_page": "https://www.clevelandart.org/art/2014.1",
+      "source_url": "https://openaccess-cdn.clevelandart.org/2014.1/2014.1_print.jpg",
+      "author": "Cleveland Museum of Art",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_sha256": "cbe7e5c3fa40e62eaa393568d844deccd61b83ffd2651d3d66d42acb76b6e67f",
+      "source_width": 2311,
+      "source_height": 3400,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/cma-171268-480.jpg",
+          "bytes": 25404,
+          "sha256": "bee1c28d5735643f344a0614607cc6c981238f3e8d7bf8cfb0ed385f80be1591",
+          "width": 326,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/cma-171268-1440.jpg",
+          "bytes": 165495,
+          "sha256": "0063d1f909c79939d35ce987102246ee1ae3f7412e6734ce8b3324440e51a0d9",
+          "width": 979,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "cma-144863",
+      "title": "Mask (ndeemba)",
+      "label": "Ndeemba · Yaka-style mask",
+      "tradition": "Yaka / Ndeemba",
+      "place": "DR Congo · Cleveland Museum of Art",
+      "form": "Helmet mask",
+      "region": "Central Africa",
+      "caption": "Ndeemba · Yaka-style mask · DR Congo · Cleveland Museum of Art",
+      "source_page": "https://www.clevelandart.org/art/1969.8",
+      "source_url": "https://openaccess-cdn.clevelandart.org/1969.8/1969.8_web.jpg",
+      "author": "Cleveland Museum of Art",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_sha256": "497288f182bd7606d955087ab25868ad142b1f08b50cea323be654a762f06534",
+      "source_width": 713,
+      "source_height": 893,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/cma-144863-480.jpg",
+          "bytes": 33829,
+          "sha256": "8efef8a60008ec9f40bc4333dd571435b377c7866a74c888e3b25841c33a4065",
+          "width": 383,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/cma-144863-1440.jpg",
+          "bytes": 106858,
+          "sha256": "528f6e9553889e7b6e65f9cbc74de1047e7d88a84678c3171cd8be5404113bea",
+          "width": 713,
+          "height": 893
+        }
+      ]
+    },
+    {
+      "id": "cma-136279",
+      "title": "Face Mask with Female Figure (satimbe)",
+      "label": "Satimbe · mask with female figure",
+      "tradition": "Dogon / Satimbe",
+      "place": "Mali · Cleveland Museum of Art",
+      "form": "Headdress",
+      "region": "West Africa",
+      "caption": "Satimbe · mask with female figure · Mali · Cleveland Museum of Art",
+      "source_page": "https://www.clevelandart.org/art/1960.169",
+      "source_url": "https://openaccess-cdn.clevelandart.org/1960.169/1960.169_web.jpg",
+      "author": "Cleveland Museum of Art",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_sha256": "a361bc4476107d76d30f29c114c7ee50e7707046067f752ef84ac60f91de3674",
+      "source_width": 595,
+      "source_height": 893,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/cma-136279-480.jpg",
+          "bytes": 16068,
+          "sha256": "79c2d8e6385822a9490380bb8c715d58fa4a40f6e950b781837dd03ff7c9e770",
+          "width": 320,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/cma-136279-1440.jpg",
+          "bytes": 41095,
+          "sha256": "3af6fb678e4830db60c4c9b325c99a50e0b75a0c0d3c4c5f27fb8277715fcbdd",
+          "width": 595,
+          "height": 893
+        }
+      ]
+    },
+    {
+      "id": "cma-148152",
+      "title": "Mask (Omono or Tana Wurum Bogoro)",
+      "label": "Omono / Tana Wurum Bogoro",
+      "tradition": "Dogon / Omono",
+      "place": "Mali · Cleveland Museum of Art",
+      "form": "Face mask",
+      "region": "West Africa",
+      "caption": "Omono / Tana Wurum Bogoro · Mali · Cleveland Museum of Art",
+      "source_page": "https://www.clevelandart.org/art/1975.151",
+      "source_url": "https://openaccess-cdn.clevelandart.org/1975.151/1975.151_print.jpg",
+      "author": "Cleveland Museum of Art",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_sha256": "c1cefd0eb5c50072e2a4d5d765825735873611c72a48b456c16a39acdfdb8fcd",
+      "source_width": 1922,
+      "source_height": 3400,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/cma-148152-480.jpg",
+          "bytes": 12460,
+          "sha256": "f180d5c8e36cfb3d8a00b23a1e404b8732f49a0e2b61d15b3f79606450764b8d",
+          "width": 271,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/cma-148152-1440.jpg",
+          "bytes": 85892,
+          "sha256": "f34bfecde9df400254a5e29afb2324d2f5272a59f76de13a285f6f17ec0fc8b6",
+          "width": 814,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "cma-148153",
+      "title": "Helmet Mask",
+      "label": "Senufo-style helmet mask",
+      "tradition": "Senufo",
+      "place": "Côte d’Ivoire · Cleveland Museum of Art",
+      "form": "Helmet mask",
+      "region": "West Africa",
+      "caption": "Senufo-style helmet mask · Côte d’Ivoire · Cleveland Museum of Art",
+      "source_page": "https://www.clevelandart.org/art/1975.152",
+      "source_url": "https://openaccess-cdn.clevelandart.org/1975.152/1975.152_print.jpg",
+      "author": "Cleveland Museum of Art",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_sha256": "9f12c940fbe093824b7446efbced9a3307b30af2d8707fa94576f827391f15df",
+      "source_width": 2697,
+      "source_height": 3400,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/cma-148153-480.jpg",
+          "bytes": 23877,
+          "sha256": "0d1a646a3008bde7ec2d59f31621721cc0709f2bfcdf3c0cf43a71e3435272d1",
+          "width": 381,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/cma-148153-1440.jpg",
+          "bytes": 158001,
+          "sha256": "2f55cd540d3cec863e2c7ade69eafc4102eaf7406987ede1a45bc7694fde78d3",
+          "width": 1142,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "cma-287334",
+      "title": "Mask (munyangi or kindjinga)",
+      "label": "Munyangi / kindjinga",
+      "tradition": "Pende / Munyangi",
+      "place": "DR Congo · Cleveland Museum of Art",
+      "form": "Face mask",
+      "region": "Central Africa",
+      "caption": "Munyangi / kindjinga · DR Congo · Cleveland Museum of Art",
+      "source_page": "https://www.clevelandart.org/art/2025.136",
+      "source_url": "https://openaccess-cdn.clevelandart.org/2025.136/2025.136_web.jpg",
+      "author": "Cleveland Museum of Art",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_sha256": "6ccee1551af4ca6e2a63cbd50f6d1062f9eae164634f058f3f9fe478ddee3f96",
+      "source_width": 736,
+      "source_height": 900,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/cma-287334-480.jpg",
+          "bytes": 27281,
+          "sha256": "900f07a2e7b8f67bcb35f3976d27fa3d34bd6a37c99732cc33c404ae00484f89",
+          "width": 393,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/cma-287334-1440.jpg",
+          "bytes": 95723,
+          "sha256": "ca9cb691f44ee109dd1b1a44f0c71d482dce22a9e8a5b41219f6dfa1e1c11d62",
+          "width": 736,
+          "height": 900
+        }
+      ]
+    },
+    {
+      "id": "cma-282135",
+      "title": "Face Mask (Agboho mmuo)",
+      "label": "Agboho mmuo · Igbo-style face mask",
+      "tradition": "Igbo / Agboho mmuo",
+      "place": "Nigeria · Cleveland Museum of Art",
+      "form": "Face mask",
+      "region": "West Africa",
+      "caption": "Agboho mmuo · Igbo-style face mask · Nigeria · Cleveland Museum of Art",
+      "source_page": "https://www.clevelandart.org/art/2016.10",
+      "source_url": "https://openaccess-cdn.clevelandart.org/2016.10/2016.10_web.jpg",
+      "author": "Cleveland Museum of Art",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_sha256": "8f399d5b0740f346c0956debabc3c198b64f9ff36d9575cd304f2f59e3623761",
+      "source_width": 628,
+      "source_height": 900,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/cma-282135-480.jpg",
+          "bytes": 25868,
+          "sha256": "674b66db96a838b28a9695f8eaeb5c9e3d2cfe1c069ae5f5de8b4f616e6fe977",
+          "width": 335,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/cma-282135-1440.jpg",
+          "bytes": 88525,
+          "sha256": "6dffdf65ec27969dc9c99684855196a7d41d7a986c1dbda0ea8d319639577ae5",
+          "width": 628,
+          "height": 900
+        }
+      ]
+    },
+    {
+      "id": "cma-168746",
+      "title": "Mask (hemba)",
+      "label": "Hemba · Suku-style mask",
+      "tradition": "Suku / Hemba",
+      "place": "DR Congo · Cleveland Museum of Art",
+      "form": "Helmet mask",
+      "region": "Central Africa",
+      "caption": "Hemba · Suku-style mask · DR Congo · Cleveland Museum of Art",
+      "source_page": "https://www.clevelandart.org/art/2010.450",
+      "source_url": "https://openaccess-cdn.clevelandart.org/2010.450/2010.450_web.jpg",
+      "author": "Cleveland Museum of Art",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_sha256": "379157d29bb86f7a3c4c9c1f44cbcde4bf88464ca4cd66d8b0642350ba9c9d56",
+      "source_width": 620,
+      "source_height": 893,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/cma-168746-480.jpg",
+          "bytes": 20892,
+          "sha256": "829c32bad1ecef406bb15200a9e7e2684fe0b0509c75df1a95e27b4816ddbb81",
+          "width": 333,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/cma-168746-1440.jpg",
+          "bytes": 57587,
+          "sha256": "c9df5c652b8fb7e93799f6430dc6d70414a4664f496bb40fce83418f34e73ce3",
+          "width": 620,
+          "height": 893
+        }
+      ]
+    },
+    {
+      "id": "cma-152164",
+      "title": "Mask (mbap mteng): Elephant (aka)",
+      "label": "Mbap mteng · elephant mask",
+      "tradition": "Bamileke / Elephant",
+      "place": "Grassfields, Cameroon · Cleveland Museum of Art",
+      "form": "Headdress",
+      "region": "Central Africa",
+      "caption": "Mbap mteng · elephant mask · Grassfields, Cameroon · Cleveland Museum of Art",
+      "source_page": "https://www.clevelandart.org/art/1985.1082",
+      "source_url": "https://openaccess-cdn.clevelandart.org/1985.1082/1985.1082_web.jpg",
+      "author": "Cleveland Museum of Art",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_sha256": "f438cd2e09dae4eac5fca06dbe13743eeab58ae2d5c3c261a7a39b78b00f8abe",
+      "source_width": 512,
+      "source_height": 893,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/cma-152164-480.jpg",
+          "bytes": 22798,
+          "sha256": "018949c1cb905ffe0a9dbe8f4a12afce7b694dec8b4c0758b7c0c1160500e177",
+          "width": 275,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/cma-152164-1440.jpg",
+          "bytes": 70903,
+          "sha256": "d393a218e3dd5718548571a17e521393b588ca5d1f87d28360f5d601437ffeb0",
+          "width": 512,
+          "height": 893
+        }
+      ]
+    },
+    {
+      "id": "cma-146172",
+      "title": "Helmet Mask",
+      "label": "Helmet mask · possibly Kom-style",
+      "tradition": "Kom-style",
+      "place": "Cameroon · possible Kom attribution · Cleveland Museum of Art",
+      "form": "Helmet mask",
+      "region": "Central Africa",
+      "caption": "Helmet mask · possibly Kom-style · Cameroon · possible Kom attribution · Cleveland Museum of Art",
+      "source_page": "https://www.clevelandart.org/art/1971.66",
+      "source_url": "https://openaccess-cdn.clevelandart.org/1971.66/1971.66_web.jpg",
+      "author": "Cleveland Museum of Art",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_sha256": "537c049d6d783672202637838160490cc36c63ced15af715a4bc817a61c422ab",
+      "source_width": 689,
+      "source_height": 893,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/cma-146172-480.jpg",
+          "bytes": 29758,
+          "sha256": "ea4cf36b32e72a1c0a2935a636e31557052cbb2ae6e9778e6e5472d250333d69",
+          "width": 370,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/cma-146172-1440.jpg",
+          "bytes": 83459,
+          "sha256": "f35b937cf909a821898645f1aea3d3156a861090451fd4718fb8eba0a36453ce",
+          "width": 689,
+          "height": 893
+        }
+      ]
+    },
+    {
+      "id": "cma-146942",
+      "title": "Headdress Mask: Buffalo",
+      "label": "Bamileke · buffalo headdress",
+      "tradition": "Bamileke / Buffalo",
+      "place": "Grassfields, Cameroon · Cleveland Museum of Art",
+      "form": "Headdress",
+      "region": "Central Africa",
+      "caption": "Bamileke · buffalo headdress · Grassfields, Cameroon · Cleveland Museum of Art",
+      "source_page": "https://www.clevelandart.org/art/1972.340",
+      "source_url": "https://openaccess-cdn.clevelandart.org/1972.340/1972.340_web.jpg",
+      "author": "Cleveland Museum of Art",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_sha256": "8aaff089ab827db8744b5e36ebf1fd5e6bdf0332c1edea82e72a19a5c0161d0b",
+      "source_width": 787,
+      "source_height": 893,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/cma-146942-480.jpg",
+          "bytes": 27982,
+          "sha256": "2627313f5cd78d43427168e2c06f14e1d21f3413b4b25f8b949fb648305cc2fa",
+          "width": 423,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/cma-146942-1440.jpg",
+          "bytes": 80004,
+          "sha256": "c1f2359c495a803963e29c05a71fed2c34a7afba093f6218b496736646f02cb8",
+          "width": 787,
+          "height": 893
+        }
+      ]
+    },
+    {
+      "id": "cma-140461",
+      "title": "Headdress (Zigiren-Wɔndɛ)",
+      "label": "Zigiren-Wɔndɛ · Baga-style headdress",
+      "tradition": "Baga / Zigiren-Wonde",
+      "place": "Guinea · Cleveland Museum of Art",
+      "form": "Headdress",
+      "region": "West Africa",
+      "caption": "Zigiren-Wɔndɛ · Baga-style headdress · Guinea · Cleveland Museum of Art",
+      "source_page": "https://www.clevelandart.org/art/1964.376",
+      "source_url": "https://openaccess-cdn.clevelandart.org/1964.376/1964.376_web.jpg",
+      "author": "Cleveland Museum of Art",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_sha256": "89d1c96682932ff08a421e67af87673102712ea082a50058ba8a252962cb8704",
+      "source_width": 590,
+      "source_height": 893,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/cma-140461-480.jpg",
+          "bytes": 16623,
+          "sha256": "ed48aa620f5aaf7b0ab61a248bd173fe8947cb68e3f9e2120aab825c2231061d",
+          "width": 317,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/cma-140461-1440.jpg",
+          "bytes": 47578,
+          "sha256": "2c847eee3c33fd132a287a3a9af68b90122931f74ae5eb571d59fb9d9d5c5e60",
+          "width": 590,
+          "height": 893
+        }
+      ]
+    },
+    {
+      "id": "cma-141206",
+      "title": "Headdress",
+      "label": "Idoma-style headdress",
+      "tradition": "Idoma",
+      "place": "Nigeria · Cleveland Museum of Art",
+      "form": "Headdress",
+      "region": "West Africa",
+      "caption": "Idoma-style headdress · Nigeria · Cleveland Museum of Art",
+      "source_page": "https://www.clevelandart.org/art/1964.444",
+      "source_url": "https://openaccess-cdn.clevelandart.org/1964.444/1964.444_web.jpg",
+      "author": "Cleveland Museum of Art",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_sha256": "90653ad714202969f33758e100d66f56fffc7a27fc5e9642baf5273c439c601f",
+      "source_width": 678,
+      "source_height": 893,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/cma-141206-480.jpg",
+          "bytes": 30463,
+          "sha256": "daef6475dad525249159f093fe4dc9a3b54bcf3ba35cb64456f64b5d29af6680",
+          "width": 364,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/cma-141206-1440.jpg",
+          "bytes": 90014,
+          "sha256": "b9baa5478ee4aec651f1bb1a50d3d1ee21c29b2fb0c6f449c736fc18117a7402",
+          "width": 678,
+          "height": 893
+        }
+      ]
+    },
+    {
+      "id": "cma-155510",
+      "title": "Headdress",
+      "label": "Ejagham-style headdress",
+      "tradition": "Ejagham / Ekoi",
+      "place": "Nigeria · Cleveland Museum of Art",
+      "form": "Headdress",
+      "region": "West Africa",
+      "caption": "Ejagham-style headdress · Nigeria · Cleveland Museum of Art",
+      "source_page": "https://www.clevelandart.org/art/1990.23",
+      "source_url": "https://openaccess-cdn.clevelandart.org/1990.23/1990.23_print.jpg",
+      "author": "Cleveland Museum of Art",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_sha256": "489463508aac3b0c8d61b35b2a2b0d0f46c35d2aa686f07b4e584c67c645a8ea",
+      "source_width": 2356,
+      "source_height": 3400,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/cma-155510-480.jpg",
+          "bytes": 21088,
+          "sha256": "65ac92cf9bb1979de0641cce7faa05f3ebe18da3c5ac2821f64a32eff15a2272",
+          "width": 333,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/cma-155510-1440.jpg",
+          "bytes": 132233,
+          "sha256": "52af048d53196d72332b34b06860ee179c147ef691350e4501a669c33ca5c2c4",
+          "width": 998,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "cma-148746",
+      "title": "Egúngún Masquerade Dance Costume",
+      "label": "Egúngún · museum dance costume",
+      "tradition": "Yoruba / Egungun",
+      "place": "Nigeria · museum costume · Cleveland Museum of Art",
+      "form": "Full costume",
+      "region": "West Africa",
+      "caption": "Egúngún · museum dance costume · Nigeria · museum costume · Cleveland Museum of Art",
+      "source_page": "https://www.clevelandart.org/art/1976.187",
+      "source_url": "https://openaccess-cdn.clevelandart.org/1976.187/1976.187_web.jpg",
+      "author": "Cleveland Museum of Art",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_sha256": "98d179b7c77fb381e82c0f955708e2dc902759faa68f92938d6687d6e2591f76",
+      "source_width": 543,
+      "source_height": 893,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/cma-148746-480.jpg",
+          "bytes": 27628,
+          "sha256": "4c47f8c9b06d693498b85dfcad913f07f3e467079828b136849159d5b69eed4e",
+          "width": 292,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/cma-148746-1440.jpg",
+          "bytes": 80922,
+          "sha256": "c9b6ca514c64c87c2c35aa15a7249472ca81a4061ff6ff88efb5abfc6cfa5ea3",
+          "width": 543,
+          "height": 893
+        }
+      ]
+    },
+    {
+      "id": "cma-148747",
+      "title": "Egúngún Masquerade Dance Costume",
+      "label": "Egúngún · another complete costume",
+      "tradition": "Yoruba / Egungun",
+      "place": "Nigeria · museum costume · Cleveland Museum of Art",
+      "form": "Full costume",
+      "region": "West Africa",
+      "caption": "Egúngún · another complete costume · Nigeria · museum costume · Cleveland Museum of Art",
+      "source_page": "https://www.clevelandart.org/art/1976.188",
+      "source_url": "https://openaccess-cdn.clevelandart.org/1976.188/1976.188_web.jpg",
+      "author": "Cleveland Museum of Art",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_sha256": "216a459434dcc7fa25e6b22126ba244e2cecb3db6a0e4ce4f65671460685d884",
+      "source_width": 668,
+      "source_height": 893,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/cma-148747-480.jpg",
+          "bytes": 29140,
+          "sha256": "67dff53091272cd74d3ce8589093585fc92d663ec6c8c102d8587185e32b5b0c",
+          "width": 359,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/cma-148747-1440.jpg",
+          "bytes": 82460,
+          "sha256": "9fbdb8bbe016efc30a3966ddb2bb6fdeea11d8042bff0345b1e2acf9710226b5",
+          "width": 668,
+          "height": 893
+        }
+      ]
     }
   ]
 }
