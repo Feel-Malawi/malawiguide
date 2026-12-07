@@ -1,0 +1,301 @@
+{
+  "images": [
+    {
+      "id": "chewa-mask",
+      "caption": "Chewa Nyau mask, Malawi. British Museum, Af1993,09.21.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Chewa_mask_-_Malawi.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Chewa_mask_-_Malawi.jpg",
+      "author": "Hans Hillewaert",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_sha256": "038c150f8455248ef54d85292da7d514a8282e5b964508f8b736b52bda7dcb02",
+      "source_width": 1746,
+      "source_height": 1750,
+      "transform": "downsize only; JPEG quality 88; no crop, enlargement or colour effects",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/chewa-mask-800.jpg",
+          "bytes": 151495,
+          "sha256": "8cdd96221bc79aacf882fcfa78fe7f6b580751e1b9fafaf1c685ffcfadfc259d",
+          "width": 800
+        },
+        {
+          "path": "assets/images/masks-art/chewa-mask-1600.jpg",
+          "bytes": 536409,
+          "sha256": "278964d3f35e54a804fcd9383dbb8082f7ca6b40fd23324a27b3d295572127a1",
+          "width": 1600
+        }
+      ]
+    },
+    {
+      "id": "gule-wamkulu",
+      "caption": "Gule Wamkulu performer, Malawi, 24 July 2016.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gule_Wamkulu.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Gule_Wamkulu.jpg",
+      "author": "Twiggalite",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_sha256": "a399a485d86adc1929198320ea4823e57e7e21966574bef7c4dbbbb3e03d44df",
+      "source_width": 5184,
+      "source_height": 3456,
+      "transform": "downsize only; JPEG quality 88; no crop, enlargement or colour effects",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/gule-wamkulu-800.jpg",
+          "bytes": 134959,
+          "sha256": "dab1c0f89d8b9403a6a58ef1223096caca53c21f737aa874f7d0aa94f575a5cc",
+          "width": 800
+        },
+        {
+          "path": "assets/images/masks-art/gule-wamkulu-1600.jpg",
+          "bytes": 392109,
+          "sha256": "6bf54117d976a0ea4a91a1059e7dd471ae19b71bf3fc28c26699cf9de504045f",
+          "width": 1600
+        }
+      ]
+    },
+    {
+      "id": "gule-mask",
+      "caption": "Chewa Gule Wamkulu mask from Malawi, exhibited at Michigan State University Museum.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gule_Wamkulu_mask.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Gule_Wamkulu_mask.jpg",
+      "author": "Rachael Zylstra from East Lansing, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_sha256": "70bb8f50ba085d0daaed7af1c14810fa414c3867fc262bfd4db77a83252ebaac",
+      "source_width": 4928,
+      "source_height": 3264,
+      "transform": "downsize only; JPEG quality 88; no crop, enlargement or colour effects",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/gule-mask-800.jpg",
+          "bytes": 98831,
+          "sha256": "15ce8dcddef4664ea04ff9bc0245d140c543aeb13c37011aa059cd97f1c868d4",
+          "width": 800
+        },
+        {
+          "path": "assets/images/masks-art/gule-mask-1600.jpg",
+          "bytes": 278123,
+          "sha256": "a178a89644bb53478ac26c9c5258ab75ed6288cb6f1dc0545cb415584ff3daed",
+          "width": 1600
+        }
+      ]
+    },
+    {
+      "id": "kungoni-museum",
+      "caption": "Chamare Museum at the Kungoni Centre, Mua, Malawi. Archival photograph, 2009.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Museum_rand.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Museum_rand.jpg",
+      "author": "Snickers-rocks",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_sha256": "5078c4fe1f7aa662822fa1a0593eb8ead0134a8443faf8a0d360a12a42e5d247",
+      "source_width": 582,
+      "source_height": 419,
+      "transform": "downsize only; JPEG quality 88; no crop, enlargement or colour effects",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/kungoni-museum-800.jpg",
+          "bytes": 84952,
+          "sha256": "c16aec108775ec2f01bc48ba69034a30ad87616c4bc2b3aba07b912a2ceb7966",
+          "width": 582
+        },
+        {
+          "path": "assets/images/masks-art/kungoni-museum-1600.jpg",
+          "bytes": 84952,
+          "sha256": "c16aec108775ec2f01bc48ba69034a30ad87616c4bc2b3aba07b912a2ceb7966",
+          "width": 582
+        }
+      ]
+    },
+    {
+      "id": "kungoni-carving",
+      "caption": "Carving Centre at Kungoni, Mua, Malawi. Archival photograph, 2009.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Carving_center_rand.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Carving_center_rand.jpg",
+      "author": "Snickers-rocks",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_sha256": "6f85d6392c1e8781feb1f58e53fcec60b90f0df2ae34d467ae2228c4cc948540",
+      "source_width": 585,
+      "source_height": 418,
+      "transform": "downsize only; JPEG quality 88; no crop, enlargement or colour effects",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/kungoni-carving-800.jpg",
+          "bytes": 94442,
+          "sha256": "89203b4ec8b77741fb8c9deb357ce7fdaf0a00f9d1fb074bc39a8165b25bbcb5",
+          "width": 585
+        },
+        {
+          "path": "assets/images/masks-art/kungoni-carving-1600.jpg",
+          "bytes": 94442,
+          "sha256": "89203b4ec8b77741fb8c9deb357ce7fdaf0a00f9d1fb074bc39a8165b25bbcb5",
+          "width": 585
+        }
+      ]
+    },
+    {
+      "id": "kungoni-craft",
+      "caption": "Jewellery and craft at Ku Mbewu, Kungoni, Malawi. Archival photograph, 2009.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Kumbewu_schmuck_rand.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Kumbewu_schmuck_rand.jpg",
+      "author": "Snickers-rocks",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_sha256": "651ccc60dfab931bf7f83d779e890333c0272a8109c7d23246de062f5e989f52",
+      "source_width": 2292,
+      "source_height": 1666,
+      "transform": "downsize only; JPEG quality 88; no crop, enlargement or colour effects",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/kungoni-craft-800.jpg",
+          "bytes": 145229,
+          "sha256": "a04d0664560c22028e9c8249878ed1b3ba81bff2665109274282cd914a8de628",
+          "width": 800
+        },
+        {
+          "path": "assets/images/masks-art/kungoni-craft-1600.jpg",
+          "bytes": 462915,
+          "sha256": "c77c4575edff3b1d45cd4d636e21da1a8488681f850b121542165ded8c868e99",
+          "width": 1600
+        }
+      ]
+    },
+    {
+      "id": "makishi",
+      "caption": "Makishi dancers at Likumbi Lya Mize, Zambia.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Makishi_dancers_in_action_3.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Makishi_dancers_in_action_3.jpg",
+      "author": "ChaloNiZambia",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_sha256": "606592504961af79c3af912a1f5277d9bbede3cda2a0368b3064debdeb795d65",
+      "source_width": 3072,
+      "source_height": 2304,
+      "transform": "downsize only; JPEG quality 88; no crop, enlargement or colour effects",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/makishi-800.jpg",
+          "bytes": 189391,
+          "sha256": "cf8c38a2895dcfcb5de3ad57ff9d7bfc7615c1f36433af13698693ee9b2fcbfc",
+          "width": 800
+        },
+        {
+          "path": "assets/images/masks-art/makishi-1600.jpg",
+          "bytes": 596890,
+          "sha256": "19ab73c4d2534a78f9fe215c16bbd70806de59e7e94404346f5c140a928240df",
+          "width": 1600
+        }
+      ]
+    },
+    {
+      "id": "pwo",
+      "caption": "Pwo mask, Chokwe, Angola, mid twentieth century. Chazen Museum of Art.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Pwo_mask,_Angola,_Chokwe_people,_view_1,_mid_20th_century,_wood,_raffia,_twine_-_Chazen_Museum_of_Art_-_DSC01739.JPG",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Pwo_mask%2C_Angola%2C_Chokwe_people%2C_view_1%2C_mid_20th_century%2C_wood%2C_raffia%2C_twine_-_Chazen_Museum_of_Art_-_DSC01739.JPG",
+      "author": "Daderot",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_sha256": "aad1da1b545fe699fc2dc05dc6bc504d57e18f3ea0a10e55b693b68d6de1ee27",
+      "source_width": 3165,
+      "source_height": 3777,
+      "transform": "downsize only; JPEG quality 88; no crop, enlargement or colour effects",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/pwo-800.jpg",
+          "bytes": 147680,
+          "sha256": "dd029917f0c6de6f728603720bd55cd8a50942387f44682881195b8f7d576f8d",
+          "width": 800
+        },
+        {
+          "path": "assets/images/masks-art/pwo-1600.jpg",
+          "bytes": 500193,
+          "sha256": "c0757aeb02e17e79f7716babbe144caf9e10d4ac6c3eaa2b4f795f6e7608d625",
+          "width": 1600
+        }
+      ]
+    },
+    {
+      "id": "ci-wara",
+      "caption": "Male ci wara headdress, Bamana, Mali. The Metropolitan Museum of Art.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Male_Ci_Wara_Headdress_MET_CiWaraHeaddress.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Male_Ci_Wara_Headdress_MET_CiWaraHeaddress.jpg",
+      "author": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_sha256": "22c0ac145779f37aa07f31f8db2e38c2a52ae690c3bdf7891038d6b79d5eaa52",
+      "source_width": 610,
+      "source_height": 976,
+      "transform": "downsize only; JPEG quality 88; no crop, enlargement or colour effects",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/ci-wara-800.jpg",
+          "bytes": 73703,
+          "sha256": "a1d0ef0877c72df3735c915605121efebdeb66569b38759932c41cc978b6058d",
+          "width": 610
+        },
+        {
+          "path": "assets/images/masks-art/ci-wara-1600.jpg",
+          "bytes": 73703,
+          "sha256": "a1d0ef0877c72df3735c915605121efebdeb66569b38759932c41cc978b6058d",
+          "width": 610
+        }
+      ]
+    },
+    {
+      "id": "samson-kambalu",
+      "caption": "Samson Kambalu, still from a Scotland Malawi Partnership video.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Samson_Kambalu.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Samson_Kambalu.jpg",
+      "author": "Scotland Malawi Partnership (individual photographer unrecorded)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_sha256": "c6ddc7688bc4db4b764a8d8cc20e7f9d0da547570e4727192ff6c246c9f2f1bf",
+      "source_width": 1280,
+      "source_height": 720,
+      "transform": "downsize only; JPEG quality 88; no crop, enlargement or colour effects",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/samson-kambalu-800.jpg",
+          "bytes": 59044,
+          "sha256": "86dd016f749555889b053063a90bb9112b50f6e8159cd95d9344d367b4d7f760",
+          "width": 800
+        },
+        {
+          "path": "assets/images/masks-art/samson-kambalu-1600.jpg",
+          "bytes": 98326,
+          "sha256": "981f5893872e077531ac644203b4618c68b407c528a05ae269b579beaec2adff",
+          "width": 1280
+        }
+      ]
+    },
+    {
+      "id": "romuald-hazoume",
+      "caption": "Romuald Hazoumè in Marrakech, 2010. Portrait of the artist.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:2010-08-09_Marrakech_54_Romuald_Hazum%C3%A8.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/2010-08-09_Marrakech_54_Romuald_Hazum%C3%A8.jpg",
+      "author": "Saâd A. Tazi",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_sha256": "b10f03a3ca814a8336d4ec700ddb3c0efd6a949cad04e2284112afdf36a9895c",
+      "source_width": 1048,
+      "source_height": 1575,
+      "transform": "downsize only; JPEG quality 88; no crop, enlargement or colour effects",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/romuald-hazoume-800.jpg",
+          "bytes": 258954,
+          "sha256": "bee89cc9594e08cd6ed8c66230f255e23e75ce1afefd1609f5eae2e4e18f80c3",
+          "width": 800
+        },
+        {
+          "path": "assets/images/masks-art/romuald-hazoume-1600.jpg",
+          "bytes": 527499,
+          "sha256": "5b51b2c7660e321ee686c6a29247d1fd3f4e57df234e0697b70276a1824f9336",
+          "width": 1048
+        }
+      ]
+    }
+  ]
+}

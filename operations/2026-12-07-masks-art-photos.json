@@ -1,0 +1,118 @@
+{
+  "project_id": "africa-guide",
+  "scope": "Masks and African art section photo release",
+  "source_base": "86fc9773ba5c2f0186337e8b99b823140fea0842",
+  "owner_decision": "operations/2026-12-07-masks-art-owner-decision.json",
+  "state": "SOURCE_READY_PROVIDER_AND_RESPONSIVE_QA_PENDING",
+  "changes": [
+    "11 unique photographs acquired from licensed originals; 22 local JPEG variants; 12 photographic placements",
+    "Every article illustrated, source and licence linked; responsive sizes; full-photo links",
+    "New /culture/masks-art/ section linked from existing menu/footer and directory; both V7 entrypoints identical",
+    "Thandiwe Kaira attribution; noindex preserved; no other page content or media replaced"
+  ],
+  "verification": {
+    "culture/masks-art/index.html": {
+      "scripts": 1,
+      "syntax": "PASS"
+    },
+    "index.html": {
+      "scripts": 4,
+      "syntax": "PASS"
+    },
+    "design-v7.html": {
+      "scripts": 4,
+      "syntax": "PASS"
+    },
+    "photos": {
+      "unique": 11,
+      "variants": 22,
+      "placements": 12,
+      "rights": "PASS",
+      "anchors": "PASS",
+      "enlargement": false
+    }
+  },
+  "decision_gate": {
+    "allowed": true,
+    "status": "PASS",
+    "reasons": [],
+    "decision_event_id": "africa-guide-masks-art-photo-owner-20261207",
+    "decision_at": "2026-12-07T22:49:55.705Z",
+    "previous_decision_event_id": null,
+    "operation": "MUTATION",
+    "external_account_and_permission_verification": "STILL_REQUIRED",
+    "ci_budget_and_provider_readback": "STILL_REQUIRED"
+  },
+  "budget": "EUR 0; existing public GitHub Pages; no new services, workflows or paid runners",
+  "mailbox": "Personal Gmail verified and project technical alert read; prior weather QA failure superseded by subsequent successful runs",
+  "runtime": "HQ runtime sync remains pending; no continuous monitoring claimed",
+  "photos": [
+    {
+      "id": "chewa-mask",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Chewa_mask_-_Malawi.jpg",
+      "license": "CC BY-SA 4.0",
+      "sha256": "038c150f8455248ef54d85292da7d514a8282e5b964508f8b736b52bda7dcb02"
+    },
+    {
+      "id": "gule-wamkulu",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gule_Wamkulu.jpg",
+      "license": "CC BY-SA 4.0",
+      "sha256": "a399a485d86adc1929198320ea4823e57e7e21966574bef7c4dbbbb3e03d44df"
+    },
+    {
+      "id": "gule-mask",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gule_Wamkulu_mask.jpg",
+      "license": "CC BY 2.0",
+      "sha256": "70bb8f50ba085d0daaed7af1c14810fa414c3867fc262bfd4db77a83252ebaac"
+    },
+    {
+      "id": "kungoni-museum",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Museum_rand.jpg",
+      "license": "CC BY-SA 3.0",
+      "sha256": "5078c4fe1f7aa662822fa1a0593eb8ead0134a8443faf8a0d360a12a42e5d247"
+    },
+    {
+      "id": "kungoni-carving",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Carving_center_rand.jpg",
+      "license": "CC BY-SA 3.0",
+      "sha256": "6f85d6392c1e8781feb1f58e53fcec60b90f0df2ae34d467ae2228c4cc948540"
+    },
+    {
+      "id": "kungoni-craft",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Kumbewu_schmuck_rand.jpg",
+      "license": "CC BY-SA 3.0",
+      "sha256": "651ccc60dfab931bf7f83d779e890333c0272a8109c7d23246de062f5e989f52"
+    },
+    {
+      "id": "makishi",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Makishi_dancers_in_action_3.jpg",
+      "license": "CC BY-SA 4.0",
+      "sha256": "606592504961af79c3af912a1f5277d9bbede3cda2a0368b3064debdeb795d65"
+    },
+    {
+      "id": "pwo",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Pwo_mask,_Angola,_Chokwe_people,_view_1,_mid_20th_century,_wood,_raffia,_twine_-_Chazen_Museum_of_Art_-_DSC01739.JPG",
+      "license": "CC0",
+      "sha256": "aad1da1b545fe699fc2dc05dc6bc504d57e18f3ea0a10e55b693b68d6de1ee27"
+    },
+    {
+      "id": "ci-wara",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Male_Ci_Wara_Headdress_MET_CiWaraHeaddress.jpg",
+      "license": "CC0",
+      "sha256": "22c0ac145779f37aa07f31f8db2e38c2a52ae690c3bdf7891038d6b79d5eaa52"
+    },
+    {
+      "id": "samson-kambalu",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Samson_Kambalu.jpg",
+      "license": "CC BY-SA 4.0",
+      "sha256": "c6ddc7688bc4db4b764a8d8cc20e7f9d0da547570e4727192ff6c246c9f2f1bf"
+    },
+    {
+      "id": "romuald-hazoume",
+      "source_page": "https://commons.wikimedia.org/wiki/File:2010-08-09_Marrakech_54_Romuald_Hazum%C3%A8.jpg",
+      "license": "CC BY-SA 4.0",
+      "sha256": "b10f03a3ca814a8336d4ec700ddb3c0efd6a949cad04e2284112afdf36a9895c"
+    }
+  ],
+  "next_action": "Read back exact GitHub commit and successful Pages deployment; HTTP-verify every variant and perform desktop/mobile browser QA; issue source-bound HQ receipt"
+}
