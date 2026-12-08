@@ -127,4 +127,43 @@ async function weatherAudit(){
  assert.ok(results.length===2&&results.every(r=>r.dropdown===16&&r.details===16&&r.zones===16&&r.zoneFailures.length===0&&r.pageErrors.length===0),JSON.stringify(results));
  console.log("WEATHER_PUBLIC_QA_PASS "+JSON.stringify({revision,desktop:results[0],mobile:results[1]}));
 }
-(process.env.FM_QA_FULL==="1"?fullAudit():weatherAudit()).catch(e=>{console.error(e);process.exitCode=1;});
+/* Responsive header test: same isolated QA runner, candidate served only in browser until deployed. */
+async function responsiveHeaderAudit(){
+ const fs=require("node:fs"),candidate=fs.readFileSync("live/live.js"),publicScript=await bytes(origin+"live/live.js?responsiveqa="+Date.now());
+ const deployed=hash(candidate)===hash(publicScript);
+ const live=JSON.parse((await bytes(origin+"live/snapshot.json?responsiveqa="+Date.now())).toString());
+ assert.equal(live.locations.length,16);
+ assert.ok(Date.now()-Date.parse(live.generated_at)<14*3600000);
+ const browser=await chromium.launch({channel:"chrome",headless:true}),results=[];
+ try{
+  for(const [mode,widths] of [["mobile",[320,390,680]],["desktop",[768,1024,1440,1920,2560]]]){
+   const page=await browser.newPage({viewport:{width:widths[0],height:850},isMobile:mode==="mobile",hasTouch:mode==="mobile",reducedMotion:"reduce"}),errors=[];
+   page.on("pageerror",e=>errors.push(String(e.message||e)));
+   await page.route("**/*",route=>{const u=new URL(route.request().url());if(!deployed&&u.hostname==="feelmalawi.com"&&u.pathname==="/live/live.js")return route.fulfill({status:200,contentType:"application/javascript",body:candidate});return ["image","media","font"].includes(route.request().resourceType())?route.abort():route.continue()});
+   await page.goto(origin+"?responsiveqa="+Date.now(),{waitUntil:"domcontentloaded",timeout:25000});
+   await page.waitForFunction(()=>document.querySelectorAll(".ml-header-cell").length===16&&[...document.querySelectorAll(".ml-header-cell b")].every(x=>/-?\d+°/.test(x.textContent)),{},{timeout:20000});
+   const counts=[];
+   for(const width of widths){
+    await page.setViewportSize({width,height:850});await page.waitForTimeout(250);
+    const d=await page.evaluate(()=>{
+     const s=document.querySelector(".ml-header-summary"),bar=document.querySelector("#mg-live-bar"),brand=document.querySelector("#brand"),tools=document.querySelector("header.top .tools");
+     const all=[...s.children],shown=all.filter(c=>!c.hidden),hidden=all.filter(c=>c.hidden),r=s.getBoundingClientRect(),b=bar.getBoundingClientRect(),l=brand.getBoundingClientRect(),t=tools.getBoundingClientRect(),gap=parseFloat(getComputedStyle(s).columnGap)||0;
+     const used=shown.reduce((n,c)=>n+c.getBoundingClientRect().width,0)+Math.max(0,shown.length-1)*gap;
+     let next=null;if(hidden[0]){hidden[0].hidden=false;next=hidden[0].getBoundingClientRect().width;hidden[0].hidden=true}
+     return {viewport:innerWidth,barWidth:b.width,summaryWidth:r.width,visible:shown.length,declared:Number(s.dataset.visibleCount),used,next,gap,logoRight:l.right,barLeft:b.left,barRight:b.right,menuLeft:t.left,all:all.length,overlap:shown.some(c=>{const x=c.getBoundingClientRect();return x.left<r.left-1||x.right>r.right+1}),maxWidth:getComputedStyle(bar).maxWidth};
+    });
+    assert.equal(d.all,16);assert.equal(d.visible,d.declared);assert.ok(d.visible>=1,JSON.stringify(d));assert.ok(d.barLeft>=d.logoRight-1&&d.barRight<=d.menuLeft+1,JSON.stringify(d));assert.equal(d.overlap,false,JSON.stringify(d));assert.equal(d.maxWidth,"none");
+    assert.ok(d.used<=d.summaryWidth+1,JSON.stringify(d));
+    if(d.next!==null)assert.ok(d.used+(d.visible?d.gap:0)+d.next>d.summaryWidth-1,JSON.stringify(d));
+    counts.push(d.visible);results.push({...d,mode});console.log("RESPONSIVE_HEADER_VIEWPORT "+JSON.stringify({...d,mode}));
+   }
+   assert.ok(counts.every((n,i)=>i===0||n>=counts[i-1]),JSON.stringify(counts));
+   await page.locator("#mg-live-bar .ml-header-toggle").click();
+   await page.waitForFunction(()=>document.querySelectorAll("#ml-weather-dropdown .ml-dropdown-tile").length===16);
+   await page.keyboard.press("Escape");assert.equal(await page.locator("#ml-weather-dropdown").isVisible(),false);assert.equal(errors.length,0,JSON.stringify(errors));await page.close();
+  }
+ }finally{await browser.close()}
+ assert.ok(results.at(-1).visible>results[0].visible&&results.at(-1).visible>3,JSON.stringify(results));
+ console.log("RESPONSIVE_HEADER_QA_PASS "+JSON.stringify({mode:deployed?"PRODUCTION":"STAGING",candidateSHA256:hash(candidate),counts:results.map(x=>[x.viewport,x.visible]),allDropdown:16}));
+}
+(process.env.FM_QA_FULL==="1"?fullAudit():process.env.FM_QA_WEATHER==="1"?weatherAudit():responsiveHeaderAudit()).catch(e=>{console.error(e);process.exitCode=1;});
