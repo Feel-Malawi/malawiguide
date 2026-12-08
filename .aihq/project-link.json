@@ -11,12 +11,12 @@
   "sync_contract": "mconforzi/HQ:docs/PROJECT_TASK_SYNC_CONTRACT.md",
   "event_schema": "mconforzi/HQ:schemas/project-event-v1.schema.json",
   "storage_mode": "FEDERATED",
-  "storage_owner_ref": "mconforzi/malawiguide",
-  "event_sink": "mconforzi/malawiguide:operations/",
+  "storage_owner_ref": "Feel-Malawi/malawiguide",
+  "event_sink": "Feel-Malawi/malawiguide:operations/",
   "task_cycle": "IDENTITY_PREFLIGHT -> SYNC_IN -> EXECUTE -> VERIFY -> SYNC_OUT",
   "canonical_sources": [
-    "mconforzi/malawiguide:operations/2026-12-04.md",
-    "mconforzi/malawiguide:operations/MALAWI-LIVE-RELEASE.md"
+    "Feel-Malawi/malawiguide:operations/2026-12-04.md",
+    "Feel-Malawi/malawiguide:operations/MALAWI-LIVE-RELEASE.md"
   ],
   "database_event_sink": "NONE_CONFIGURED",
   "rule": "Pointer only. Project-owned operational checkpoints stay here; HQ receives source-linked compact receipts. Continuous sync is not verified."
