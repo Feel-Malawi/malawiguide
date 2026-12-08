@@ -1,0 +1,64 @@
+{
+  "event_id": "africa-guide-nkwichi-photo-recovery-20261209",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-08T23:38:44.231719+00:00",
+  "actor": "Project operator on owner-approved exact photo acquisition",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/5400a97f418908b5355b306d08e881510775c952"
+  },
+  "idempotency_key": "africa-guide-nkwichi-photo-recovery-20261209",
+  "state_after": "STAGING_BROWSER_QA_PASS_RELEASE_CANDIDATE",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48188410797",
+    "https://www.flickr.com/photos/travelingotter/8467035818/",
+    "https://creativecommons.org/licenses/by-sa/2.0/"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing GitHub Pages main / https://feelmalawi.com"
+  },
+  "detail": {
+    "decision_event": "africa-guide-v7-photo-workstream-reopened-owner-20261208",
+    "base": "f41e982cf7d0e2b971511d502f587c742279c7eb",
+    "stage_commit": "5400a97f418908b5355b306d08e881510775c952",
+    "source_photo": {
+      "url": "assets/images/commons-originals/nkwichi-lodge-travelingotter-13c5122ffc8e.webp",
+      "source": "https://www.flickr.com/photos/travelingotter/8467035818/",
+      "title": "Nkwazi Chalet Sun Deck, Nkwichi Lodge, Mozambique (photographed 2012)",
+      "author": "TravelingOtter",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "width": 1024,
+      "height": 683,
+      "sha256": "13c5122ffc8e6f34f375fe25086b2667805c7a1187920ec92718cbbe3c3cbaa9",
+      "bytes": 290192,
+      "sourceDescription": "Exact Nkwazi Chalet Sun Deck at Nkwichi Lodge, source title and license verified. Re-encoded WebP at original delivered dimensions; display crop; archival photograph."
+    },
+    "candidate_sha256": {
+      "index.html": "23ecc319fec42193993f7cf478fb3fea72179d06a9b976caf81c2cbf839fadeb",
+      "design-v7.html": "27bd76c0ea46ef84753343a49a7850fa9d745b6701edf0ee1826aa90b479f4f2",
+      "assets/images/commons-originals/nkwichi-lodge-travelingotter-13c5122ffc8e.webp": "13c5122ffc8e6f34f375fe25086b2667805c7a1187920ec92718cbbe3c3cbaa9"
+    },
+    "qa": "4/4 browser cases 390/1440 both HTML; local Nkwichi image decoded at 1024px; exact source and license links; no JS errors; 4 photographic cards, 4 fallback links, 0 blanks",
+    "photo_recovery": {
+      "new": 1,
+      "remaining": [
+        "Kaya Mawa",
+        "Mkulumadzi Lodge",
+        "The Thyolo House",
+        "Pumulani Lodge"
+      ]
+    },
+    "search": "Openverse exact/alternate commercial searches: Nkwichi 47 results; four others no qualifying exact property photos; Pumulani Flickr CC BY-NC-SA and Kaya Mawa Flickr all rights reserved or CC BY-NC-ND excluded; official galleries retained.",
+    "public_live_verification": "PENDING",
+    "rights_outreach": false,
+    "new_paid_resources": 0,
+    "new_scheduler": false
+  },
+  "next_action": "Verify exact live deployment and public image; find four remaining authentic licensed property photos; reconcile source-bound HQ receipt."
+}
