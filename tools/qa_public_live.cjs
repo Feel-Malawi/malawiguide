@@ -244,4 +244,29 @@ async function masterPostOptimizationAudit(){
  await masterPerformanceAudit();
 }
 
-(process.env.FM_QA_FULL==="1"?fullAudit():process.env.FM_QA_WEATHER==="1"?weatherAudit():process.env.FM_QA_HEADER==="1"?responsiveHeaderAudit():process.env.FM_QA_MASTER==="1"?masterReleaseAudit():process.env.FM_QA_PERF==="1"?masterPerformanceAudit():process.env.FM_QA_IMAGE==="1"?masterImageDerivatives():masterPostOptimizationAudit()).catch(e=>{console.error(e);process.exitCode=1;});
+
+// Isolated candidate: exact current production HTML, mobile derivative bytes from this QA branch.
+async function mobileDestinationImageAudit(){
+ const fs=require('node:fs');const root='https://feelmalawi.com/';const dir=path.join(process.cwd(),'tools','qa-mobile-candidate');
+ const m=JSON.parse(fs.readFileSync(path.join(dir,'manifest.json'),'utf8'));
+ const base=await bytes(root+'index.html'); assert.equal(hash(base),m.source_html_sha256,'main changed; rebase candidate rather than overwrite');
+ const candidate=fs.readFileSync(path.join(dir,'index.html'));assert.equal(hash(candidate),m.candidate_html_sha256);assert.ok(candidate.toString().includes('noindex,nofollow'));
+ const assets=new Map(m.assets.map(a=>[a.original,a]));const variants=new Map(m.assets.map(a=>[a.display_mobile,a]));
+ for(const a of m.assets){const b=fs.readFileSync(a.display_mobile);assert.equal(hash(b),a.sha256);assert.equal(b.length,a.bytes);assert.ok(a.bytes<a.original_bytes);}
+ const browser=await chromium.launch({channel:'chrome',headless:true});const findings=[];
+ const routes=[['','assets/images/destinations/likoma-hero-01-owner.jpeg'],['#/place/likoma-island','assets/images/destinations/likoma-hero-01-owner.jpeg'],['#/place/mangochi-boadzulu-island','assets/images/destinations/mangochi-hero-8028.jpeg'],['#/place/satemwa-thyolo-tea-estates','assets/images/destinations/thyolo-tea-hero-8716.jpeg'],['#/place/mount-mulanje','assets/images/destinations/mount-mulanje-hero-8699.jpeg']];
+ try{for(const width of [390,1440]){const results={};for(const mode of ['baseline','candidate']){
+ const page=await browser.newPage({viewport:{width,height:844},isMobile:width===390,hasTouch:width===390,reducedMotion:'reduce'});const errors=[];page.on('pageerror',e=>errors.push(String(e.message)));
+ try{await page.route('**/*',async r=>{const req=r.request(),u=new URL(req.url()),p=u.pathname.replace(/^\//,'');if(u.origin!==new URL(root).origin)return r.abort();if(req.resourceType()==='document'&&(!p||p==='index.html'))return r.fulfill({status:200,contentType:'text/html; charset=utf-8',body:mode==='candidate'?candidate:base});if(variants.has(p))return r.fulfill({status:200,contentType:'image/webp',body:fs.readFileSync(p)});if(req.resourceType()==='image'&&!assets.has(p))return r.abort();if(['media','font'].includes(req.resourceType()))return r.abort();return r.continue();});
+ await page.goto(root+'?mobile-image-qa='+mode,{waitUntil:'domcontentloaded',timeout:25000});await page.waitForSelector('#app .mg7-home',{state:'attached'});
+ const data=[];for(const [route,original] of routes){if(route)await page.evaluate(h=>{location.hash=h},route);const img=page.locator('figure.photo img[src="'+original+'"]').first();await img.waitFor({state:'attached',timeout:12000});await img.scrollIntoViewIfNeeded({timeout:8000});const v=await img.evaluate(async el=>{await el.decode();const f=el.closest('figure'),ir=el.getBoundingClientRect(),fr=f.getBoundingClientRect(),s=getComputedStyle(el);return {src:new URL(el.currentSrc).pathname.slice(1),alt:el.alt,credit:f.querySelector('figcaption a')?.getAttribute('href'),w:ir.width,h:ir.height,fw:fr.width,fh:fr.height,fit:s.objectFit,pos:s.objectPosition,overflow:document.documentElement.scrollWidth-innerWidth,naturalWidth:el.naturalWidth,naturalHeight:el.naturalHeight};});const expected=mode==='candidate'&&width===390?assets.get(original).display_mobile:original;assert.equal(v.src,expected,JSON.stringify({route,width,mode,v}));assert.equal(v.credit,original,'original credit changed');assert.ok(v.naturalWidth>0&&v.naturalHeight>0);assert.ok(v.overflow<=3);data.push({route,original,...v});}
+ assert.deepEqual(errors,[]);results[mode]=data;
+ }finally{await page.close();}}
+ for(let i=0;i<routes.length;i++){const a=results.baseline[i],b=results.candidate[i];for(const k of ['w','h','fw','fh'])assert.ok(Math.abs(a[k]-b[k])<=1,JSON.stringify({route:a.route,width,k,baseline:a[k],candidate:b[k]}));for(const k of ['alt','credit','fit','pos'])assert.equal(a[k],b[k],JSON.stringify({route:a.route,width,k}));}
+ findings.push({width,checks:results.candidate.length,originalsRetained:true,geometryParity:true,decoded:true,selected:results.candidate.map(x=>({route:x.route,src:x.src,naturalWidth:x.naturalWidth,naturalHeight:x.naturalHeight}))});
+ console.log('MOBILE_IMAGE_CANDIDATE_PASS '+JSON.stringify(findings.at(-1)));
+ }}finally{await browser.close()}
+ console.log('MOBILE_IMAGE_CANDIDATE_COMPLETE '+JSON.stringify({base:m.revision_base,sourceSHA:m.source_html_sha256,candidateSHA:m.candidate_html_sha256,assets:m.assets.length,results:findings}));
+}
+
+(process.env.FM_QA_FULL==="1"?fullAudit():process.env.FM_QA_WEATHER==="1"?weatherAudit():process.env.FM_QA_HEADER==="1"?responsiveHeaderAudit():process.env.FM_QA_MASTER==="1"?masterReleaseAudit():process.env.FM_QA_PERF==="1"?masterPerformanceAudit():process.env.FM_QA_IMAGE==="1"?masterImageDerivatives():process.env.FM_QA_POST_OPTIMIZATION==="1"?masterPostOptimizationAudit():mobileDestinationImageAudit()).catch(e=>{console.error(e);process.exitCode=1;});
