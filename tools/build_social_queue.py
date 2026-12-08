@@ -24,7 +24,7 @@ def private_target():
 
 def author_name(value):
     return {'Thandi Banda':'Thandiwe Kaira','101 Malawi Editors':'Feel Malawi Editors'}.get(value,value)
-BASE='https://mconforzi.github.io/malawiguide/design-v7.html'
+BASE='https://feelmalawi.com/design-v7.html'
 
 def build(raw, old=None):
     feed=json.loads(raw)
