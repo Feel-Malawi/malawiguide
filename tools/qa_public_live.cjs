@@ -209,4 +209,26 @@ async function masterPerformanceAudit(){
  assert.equal(out.length,2);console.log("MASTER_LIGHTHOUSE_COMPLETE "+JSON.stringify(out.map(x=>({mode:x.mode,score:x.score}))));
 }
 
-(process.env.FM_QA_FULL==="1"?fullAudit():process.env.FM_QA_WEATHER==="1"?weatherAudit():process.env.FM_QA_HEADER==="1"?responsiveHeaderAudit():process.env.FM_QA_MASTER==="1"?masterReleaseAudit():masterPerformanceAudit()).catch(e=>{console.error(e);process.exitCode=1;});
+
+// One-off responsive image derivatives. Public, already attributed local originals only.
+// Read-only QA runner, transfer encoded WebP bytes through bounded diagnostic log chunks.
+async function masterImageDerivatives(){
+ const fs=require("node:fs"),cp=require("node:child_process"),dir=path.join(process.env.RUNNER_TEMP,"malawi-webp");
+ fs.mkdirSync(dir,{recursive:true});
+ cp.execFileSync("npm",["install","--prefix",dir,"--no-audit","--no-fund","sharp@0.33.5"],{stdio:"inherit",timeout:60000});
+ const sharp=require(path.join(dir,"node_modules","sharp"));
+ const pin="f569f976abc21cd9a2efd47d5951ce1948bc5c50",src="https://raw.githubusercontent.com/Feel-Malawi/malawiguide/"+pin+"/assets/images/commons-originals/";
+ const items=[["elephants","acd08d41f43825c0707cf154cbadd2c7a4890bc615211cd1b13742febe53c19e.jpg",3909899],["lake","7435a298e808f1979d17afa2baf1fa39bddc45c532b08e59b24632b83af84278.jpg",2302715],["nyika","de8205cd8c644aed3839b7134a2f9eedfa36df4fd2614ba07e4c6ce52348b371.jpg",2019895]];
+ for(const [key,file,expected] of items){
+  const original=await bytes(src+file);assert.equal(original.length,expected,"source length changed");
+  const sourceMeta=await sharp(original).metadata();
+  const data=await sharp(original).rotate().resize({width:1600,height:1600,fit:"inside",withoutEnlargement:true}).webp({quality:84,effort:5}).toBuffer();
+  const meta=await sharp(data).metadata();assert.equal(meta.format,"webp");assert.ok(Math.max(meta.width,meta.height)<=1600);assert.ok(data.length<original.length*.6);assert.ok(data.length<750000);
+  const originalOriented=sourceMeta.orientation>=5&&sourceMeta.orientation<=8?[sourceMeta.height,sourceMeta.width]:[sourceMeta.width,sourceMeta.height];assert.ok(Math.abs(meta.width/meta.height-originalOriented[0]/originalOriented[1])<.006,"aspect ratio changed");
+  const b64=data.toString("base64"),chunks=b64.match(/.{1,12000}/g);console.log("FM_WEBP_META "+JSON.stringify({key,file,originalBytes:original.length,newBytes:data.length,width:meta.width,height:meta.height,sourceWidth:sourceMeta.width,sourceHeight:sourceMeta.height,sha256:hash(data),chunks:chunks.length}));
+  chunks.forEach((s,i)=>console.log("FM_WEBP_CHUNK "+key+" "+i+" "+s));
+ }
+ console.log("FM_WEBP_COMPLETE 3");
+}
+
+(process.env.FM_QA_FULL==="1"?fullAudit():process.env.FM_QA_WEATHER==="1"?weatherAudit():process.env.FM_QA_HEADER==="1"?responsiveHeaderAudit():process.env.FM_QA_MASTER==="1"?masterReleaseAudit():process.env.FM_QA_PERF==="1"?masterPerformanceAudit():masterImageDerivatives()).catch(e=>{console.error(e);process.exitCode=1;});
