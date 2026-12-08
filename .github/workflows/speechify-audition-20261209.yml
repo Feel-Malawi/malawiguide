@@ -51,28 +51,63 @@ jobs:
               raise SystemExit("BLOCKED: free tier and recharge status not proven")
           if not isinstance(b.get("available_usd"),(int,float)) or b["available_usd"] < 0.01:
               raise SystemExit("BLOCKED: insufficient included balance")
+          import urllib.parse, time, re
           from speechify import Speechify
-          client=Speechify(token=key)
-          r=client.audio.speech(input="Some places stay with you forever. The warm sunshine, the gentle water, and those quiet moments when everything feels just right.",voice_id="geffen_32",model="simba-3.5",audio_format="mp3",request_options={"max_retries":0,"timeout":45})
-          raw=r.audio_data
-          if isinstance(raw,str): raw=base64.b64decode(raw,validate=True)
-          elif isinstance(raw,bytes) and not (raw.startswith(b"ID3") or raw[0]==255): raw=base64.b64decode(raw,validate=True)
-          if not raw or len(raw)>1000000: raise SystemExit("Invalid audio")
-          Path("audition.mp3").write_bytes(raw)
           from mutagen.mp3 import MP3
-          info=MP3("audition.mp3").info
-          if not 0.1 < info.length < 60: raise SystemExit("Invalid duration")
-          print("AUDIO_DURATION_SECONDS="+str(info.length))
-          print("AUDIO_SAMPLE_RATE="+str(info.sample_rate))
-          print("AUDIO_BYTES="+str(len(raw)))
-          print("BILLABLE_CHARACTERS="+str(r.billable_characters_count))
-          # Generic QA sample only; logs in public repositories are public.
-          # No artifact upload or storage fees.
-          print("AUDIO_SHA256="+hashlib.sha256(raw).hexdigest())
-          compressed=raw
-          print("QA_AUDIO_SHA256="+hashlib.sha256(compressed).hexdigest())
-          s=base64.b64encode(compressed).decode()
-          for i in range(0,len(s),800):
-              print("QA_AUDIO_CHUNK_%04d=%s"%(i//800,s[i:i+800]))
-          print("QA_AUDIO_COMPLETE")
+          def voices(locale):
+              found=[]
+              cursor=None
+              for _ in range(10):
+                  q={"type":"shared","locale":locale,"gender":"female","model":"simba-3.5","limit":200}
+                  if cursor: q["cursor"]=cursor
+                  req=urllib.request.Request("https://api.speechify.ai/v1/voices?"+urllib.parse.urlencode(q),headers={"Authorization":"Bearer "+key})
+                  with urllib.request.urlopen(req,timeout=20) as resp:
+                      page=json.load(resp)
+                  found.extend(page["voices"])
+                  if not page.get("has_more"): return found
+                  cursor=page.get("next_cursor")
+                  if not cursor: raise SystemExit("Invalid pagination")
+              raise SystemExit("Catalogue pagination incomplete")
+          all_en=voices("en")
+          def rank(v):
+              r=v.get("staff_pick_rank")
+              return (r if isinstance(r,int) and r>0 else 999,str(v.get("display_name","")),str(v["id"]))
+          african_locales={"en-mw","en-za","en-ke","en-ng","en-gh","en-zw","en-zm","en-ug","en-tz","en-bw","en-na","en-rw","en-mu"}
+          african=sorted([v for v in all_en if v.get("locale","").lower() in african_locales],key=lambda v:(v.get("locale","").lower()!="en-mw",rank(v)))
+          british=sorted([v for v in all_en if v.get("locale","").lower()=="en-gb"],key=rank)
+          def safe_meta(v):
+              return {"id":v["id"],"name":v.get("display_name"),"locale":v.get("locale"),"staff_pick_rank":v.get("staff_pick_rank")}
+          print("CATALOGUE="+json.dumps({"english_female_count":len(all_en),"african":[safe_meta(v) for v in african],"british":[safe_meta(v) for v in british]},ensure_ascii=True))
+          selected=[]
+          for v in african[:2]+british:
+              if v["id"] not in [w["id"] for w in selected]:
+                  selected.append(v)
+              if len(selected)==3: break
+          if not selected: raise SystemExit("No African or British female voices available")
+          client=Speechify(token=key)
+          script="Some places stay with you forever. The warm sunshine, the gentle water, and those quiet moments when everything feels just right."
+          for n,v in enumerate(selected,1):
+              if not re.fullmatch(r"[a-zA-Z0-9_-]+",v["id"]): raise SystemExit("Invalid voice id")
+              b=get("balance")
+              if b.get("auto_recharge",{}).get("enabled") is not False or not isinstance(b.get("available_usd"),(int,float)) or b["available_usd"] < 0.01:
+                  raise SystemExit("BLOCKED: free balance/recharge safeguard")
+              if not free_plan(get("entitlements")): raise SystemExit("BLOCKED: plan changed")
+              time.sleep(1.1)
+              try:
+                  r=client.audio.speech(input=script,voice_id=v["id"],model="simba-3.5",audio_format="mp3",request_options={"max_retries":0,"timeout":45})
+                  raw=r.audio_data
+                  if isinstance(raw,str): raw=base64.b64decode(raw,validate=True)
+                  elif isinstance(raw,bytes) and not (raw.startswith(b"ID3") or raw[0]==255): raw=base64.b64decode(raw,validate=True)
+                  if not raw or len(raw)>1000000: raise ValueError("Invalid audio")
+                  file=Path("audition-%d.mp3"%n)
+                  file.write_bytes(raw)
+                  info=MP3(file).info
+                  if not 0.1 < info.length < 60: raise ValueError("Invalid duration")
+                  print("AUDITION_META="+json.dumps(dict(safe_meta(v),index=n,seconds=info.length,sample_rate=info.sample_rate,bytes=len(raw),characters=r.billable_characters_count,sha256=hashlib.sha256(raw).hexdigest()),ensure_ascii=True))
+                  encoded=base64.b64encode(raw).decode()
+                  for i in range(0,len(encoded),800):
+                      print("AUDITION_%02d_CHUNK_%04d=%s"%(n,i//800,encoded[i:i+800]))
+                  print("AUDITION_COMPLETE="+str(n))
+              except Exception as exc:
+                  print("AUDITION_ERROR="+json.dumps({"index":n,"voice":v["id"],"error_type":type(exc).__name__}))
           PY
