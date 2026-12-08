@@ -1,0 +1,62 @@
+{
+  "event_id": "africa-guide-noaa-00cat-recovery-20261209",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-08T23:48:50.0036860Z",
+  "actor": "Project operator via feelmalawi-hue",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/edd3f0f48f600a6079710b4d35649e15b45904b4"
+  },
+  "idempotency_key": "africa-guide-noaa-00cat-recovery-20261209",
+  "state_after": "MANUAL_RECOVERY_PUBLIC_HTTP_PASS_AUTONOMOUS_NOT_VERIFIED",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing Pages and public live/snapshot.json"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48189887309",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48190039137",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48190128426",
+    "https://github.com/Feel-Malawi/malawiguide/blob/d5cc8e3b12bbdb6c4cc77d88f16abe77190fb9e7/operations/2026-12-09-dccms-outlook-refresh.json"
+  ],
+  "detail": {
+    "scope": "Recover missed 00 CAT cycle through existing branch request; no new scheduler",
+    "schedule_slot": "2026-12-09T00:00:00+02:00",
+    "task_id": "Automation_19b7375babec8191acfc5bdc09cc03f2",
+    "scheduled_run_id": "136b6059-50a4-832e-822e-5677d8e05373",
+    "scheduled_result": "completed platform run; actual execution incomplete",
+    "request_id": "gfs-20261209-00CAT",
+    "acquisition_run": 48189887309,
+    "acquisition_job": 147914618877,
+    "acquisition_commit": "ce236cf76ab47c00cf8b78ad4403391ee6b45931",
+    "source_blob": "aec6a648d23c5cd78633fdabe81fc6ce411cd05c",
+    "public_sha256": "f8325d9b05ddab9f760501f31aeb8d3310327289bb1594a69e3e591472da85d7",
+    "source_public_exact_bytes": true,
+    "source_revision": "edd3f0f48f600a6079710b4d35649e15b45904b4",
+    "qa_revision": "8efde002f7498a0625add60b6f392f1453e17b6b",
+    "qa_job": 147915462779,
+    "model_init_at": "2026-12-08T18:00:00Z",
+    "fetched_at": "2026-12-08T23:46:45.430626Z",
+    "locations": 16,
+    "hourly_records": 1152,
+    "all_seven_fields_exact_log_match": true,
+    "official_forecast_preserved": true,
+    "alerts_preserved": true,
+    "active_CAP": "NOT_VERIFIED",
+    "runtime": "NOT_VERIFIED; current task enabled, latest autonomous result incomplete; no new scheduler",
+    "static_seo_qa": {
+      "scope": "19 sitemap routes at 4a8fdd0 / edd3f0f unchanged HTML revisions; literal static src/href only",
+      "canonical_correct": 19,
+      "missing_local_static_image_paths": 0,
+      "broken_relative_static_href_targets": 0,
+      "live_browser_and_external_image_coverage": "NOT_VERIFIED by this audit",
+      "noindex_retained": true
+    },
+    "budget_eur": 0
+  },
+  "next_action": "Verify next actual unattended scheduled execution or resolve approved runtime P0 access architecture without duplicate cadence; preserve current verified snapshot; complete DCCMS primary document/CAP checks, other launch gates and missing photos."
+}
