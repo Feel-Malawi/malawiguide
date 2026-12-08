@@ -7,6 +7,7 @@ on:
       - live/gfs-request.json
       - tools/noaa_gfs_probe.py
       - tools/noaa_gfs_candidate.py
+      - tools/noaa_gfs_public_verify.py
       - tools/noaa_gfs_publish.py
       - live/gfs-publish-request.json
       - .github/workflows/noaa-gfs-probe.yml
@@ -28,10 +29,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          python3 -m py_compile tools/noaa_gfs_probe.py tools/noaa_gfs_candidate.py
+          python3 -m py_compile tools/noaa_gfs_probe.py tools/noaa_gfs_candidate.py tools/noaa_gfs_public_verify.py
           changed="$(git diff --name-only HEAD^ HEAD)"
           if grep -Fxq 'live/gfs-request.json' <<< "$changed"; then
             python3 tools/noaa_gfs_probe.py
+          elif grep -Fxq 'tools/noaa_gfs_public_verify.py' <<< "$changed"; then
+            python3 tools/noaa_gfs_public_verify.py
           else
             python3 tools/noaa_gfs_candidate.py
           fi

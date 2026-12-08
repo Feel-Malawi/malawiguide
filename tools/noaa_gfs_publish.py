@@ -94,15 +94,15 @@ def main():
     print("CONTROLLED_PUBLICATION_COMMIT "+json.dumps({"commit":commit,"blob":new_blob,"candidate_sha256":sha(payload),"locations":16,"records":proof["records"]}),flush=True)
     build=api("repos/"+OWNER+"/pages/builds","POST")
     print("EXPLICIT_PAGES_BUILD_REQUEST "+json.dumps(build),flush=True)
-    for n in range(10):
-        time.sleep(8)
+    for n in range(5):
+        time.sleep(45)
         try:
             status=api("repos/"+OWNER+"/pages/builds/latest")
             public=read_url("https://feelmalawi.com/live/snapshot.json?weather_verify="+os.environ["GITHUB_RUN_ID"]+"-"+str(n))
             if status["status"]=="built" and sha(public)==sha(payload):
                 print("DETERMINISTIC_PRODUCTION_PASS "+json.dumps({"commit":commit,"build_commit":status.get("commit"),"public_sha256":sha(public),"records":proof["records"],"locations":16,"runtime":"CONTROLLED_ONE_TIME","automatic_schedule":"NOT_ACTIVATED"}),flush=True)
                 return
-        except (OSError,ValueError,subprocess.CalledProcessError) as exc:
+        except (OSError,ValueError,subprocess.CalledProcessError,RuntimeError) as exc:
             print("Public verification attempt "+str(n+1)+": "+type(exc).__name__,flush=True)
     raise RuntimeError("PUBLICATION_COMMIT_EXISTS; exact public snapshot not yet verified")
 
