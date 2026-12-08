@@ -6,18 +6,29 @@ on:
     paths:
       - live/gfs-request.json
       - tools/noaa_gfs_probe.py
+      - tools/noaa_gfs_candidate.py
       - .github/workflows/noaa-gfs-probe.yml
 permissions:
   contents: read
+  actions: read
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+          fetch-depth: 2
       - name: Validate source and public API
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          python3 -m py_compile tools/noaa_gfs_probe.py
-          python3 tools/noaa_gfs_probe.py
+          set -euo pipefail
+          python3 -m py_compile tools/noaa_gfs_probe.py tools/noaa_gfs_candidate.py
+          changed="$(git diff --name-only HEAD^ HEAD)"
+          if grep -Fxq 'live/gfs-request.json' <<< "$changed"; then
+            python3 tools/noaa_gfs_probe.py
+          else
+            python3 tools/noaa_gfs_candidate.py
+          fi
