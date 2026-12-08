@@ -83,7 +83,7 @@ async function weatherAudit(){
  assert.equal(hash(script),hash(await bytes(raw+"live/live.js")),"weather script differs from release");
  const ids=snapshot.locations.map(x=>x.id);
  console.log("PUBLIC_WEATHER_HTTP_PASS "+JSON.stringify({revision,generatedAt:snapshot.generated_at,locations:16,hourly:1152,snapshotSHA256:hash(served)}));
- const direct=[["cape-maclear","cape-maclear"],["mangochi-boadzulu-island","mangochi"],["likoma-island","likoma"],["nkhata-bay","nkhata-bay"],["senga-bay","senga-bay"],["chintheche","chintheche"],["karonga","karonga"],["mount-mulanje","mulanje"],["zomba-plateau","zomba"],["nyika-national-park","nyika"],["viphya-highlands","viphya"],["liwonde-national-park","liwonde"],["majete-wildlife-reserve","majete"],["nkhotakota-wildlife-reserve","nkhotakota"],["lilongwe","lilongwe"],["blantyre","blantyre"]];
+ const direct=[["cape-maclear","cape-maclear"],["mangochi-boadzulu-island","mangochi"],["likoma-island","likoma"],["nkhata-bay","nkhata-bay"],["senga-bay","senga-bay"],["chintheche","chintheche"],["karonga-cultural-and-museum-centre","karonga"],["mount-mulanje","mulanje"],["zomba-plateau","zomba"],["nyika-national-park","nyika"],["viphya-highlands","viphya"],["liwonde-national-park","liwonde"],["majete-wildlife-reserve","majete"],["nkhotakota-wildlife-reserve","nkhotakota"],["lilongwe","lilongwe"],["blantyre","blantyre"]];
  const browser=await chromium.launch({channel:"chrome",headless:true});
  const results=[];
  try{
