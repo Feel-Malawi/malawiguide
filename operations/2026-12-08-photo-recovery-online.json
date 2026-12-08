@@ -1,0 +1,463 @@
+{
+  "project_id": "africa-guide",
+  "decision_event": "africa-guide-v7-photo-workstream-reopened-owner-20261208",
+  "source_base": "509226af43c8f145bc73c6e718016302ab5a1cd1",
+  "state": "STAGED_BROWSER_QA_PASS",
+  "acquired": [
+    {
+      "key": "kampango",
+      "path": "assets/images/commons-originals/kampango-b0c57f2ee6a4.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kampango-1.jpg",
+      "author": "Dendrometer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_description": "Kampango (Bagrus meridionalis)",
+      "original_sha256": "bd83550c029defd08f55c3e493767ed2c1c1c1650f0bbff9e22120013cba2661",
+      "sha256": "b0c57f2ee6a4759da14523c927500f1547185b644ad6606e5eea73e097b4bd3a",
+      "bytes": 177888,
+      "width": 1600,
+      "height": 1200,
+      "modification": "resized and encoded as WebP; no crop in saved file; original attribution and compatible license preserved"
+    },
+    {
+      "key": "blue-swallow",
+      "path": "assets/images/commons-originals/blue-swallow-7f4fd6e624d9.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Hirundo_atrocaerulea_103451851.jpg",
+      "author": "i_c_riddell",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source_description": "Blue Swallow ( Hirundo atrocaerulea )",
+      "original_sha256": "4260538594f6165ad32bb9aa7a7087ec3f1645344e1ab1f4f820604562a5760f",
+      "sha256": "7f4fd6e624d9636ce3eedde0a238a0eb178f8ba7b744c60a8b3d9ac1af8f96c0",
+      "bytes": 57832,
+      "width": 1600,
+      "height": 1039,
+      "modification": "resized and encoded as WebP; no crop in saved file; original attribution and compatible license preserved"
+    },
+    {
+      "key": "malawisaurus-karonga",
+      "path": "assets/images/commons-originals/malawisaurus-karonga-15cd67a635ad.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Malawisaurus_04.jpg",
+      "author": "Alexander Leisser",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_description": "Malawisaurus (Malawisaurus dixeyi) at the museum in Karonga, Malawi.",
+      "original_sha256": "bab47c093efbce990c0d2b66dea9c337c2163244957249d9d0d8ac8cb73fda91",
+      "sha256": "15cd67a635ad31793301a4ff10e2cfc2d529f100fc7858cfe7142b465005c528",
+      "bytes": 107302,
+      "width": 1600,
+      "height": 1064,
+      "modification": "resized and encoded as WebP; no crop in saved file; original attribution and compatible license preserved"
+    }
+  ],
+  "hotel_research": {
+    "mvuu-lodge": {
+      "name": "Mvuu Lodge",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "kuthengo-camp": {
+      "name": "Kuthengo Camp",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "mkulumadzi-lodge": {
+      "name": "Mkulumadzi Lodge",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "huntingdon-house": {
+      "name": "Huntingdon House",
+      "status": "SOURCE_CANDIDATE_REVIEW_REQUIRED",
+      "candidates": [
+        {
+          "file": "File:Huntingdon House, Coleford - geograph.org.uk - 1574327.jpg",
+          "description": "Huntingdon House, Coleford Now Number 35 Newland Street, Huntingdon House was built in 1790 and was once a Chapel of the Countess of Huntingdon's Connection, a Calvinistic Methodist Church",
+          "author": "Joss O'Kelly",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Huntingdon_House,_Coleford_-_geograph.org.uk_-_1574327.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "file": "File:Entrance to Huntingdon House - geograph.org.uk - 2062363.jpg",
+          "description": "Entrance to Huntingdon House",
+          "author": "N Chadwick",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Entrance_to_Huntingdon_House_-_geograph.org.uk_-_2062363.jpg",
+          "width": 640,
+          "height": 430
+        },
+        {
+          "file": "File:Huntingdon House, 87 Market Street, Ashby-de-la-Zouch - geograph.org.uk - 5862019.jpg",
+          "description": "Huntingdon House, 87 Market Street, Ashby-de-la-Zouch",
+          "author": "Alan Murray-Rust",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Huntingdon_House,_87_Market_Street,_Ashby-de-la-Zouch_-_geograph.org.uk_-_5862019.jpg",
+          "width": 1280,
+          "height": 914
+        },
+        {
+          "file": "File:Huntingdon House, Ashby de la Zouch - geograph.org.uk - 7774611.jpg",
+          "description": "Huntingdon House, Ashby de la Zouch",
+          "author": "Jonathan Thacker",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Huntingdon_House,_Ashby_de_la_Zouch_-_geograph.org.uk_-_7774611.jpg",
+          "width": 1024,
+          "height": 768
+        },
+        {
+          "file": "File:Huntingdon House on the Cromwell Road (A4) - geograph.org.uk - 8326341.jpg",
+          "description": "Huntingdon House on the Cromwell Road (A4)",
+          "author": "Mr Ignavy",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Huntingdon_House_on_the_Cromwell_Road_(A4)_-_geograph.org.uk_-_8326341.jpg",
+          "width": 4284,
+          "height": 5184
+        }
+      ]
+    },
+    "zomba-forest-lodge": {
+      "name": "Zomba Forest Lodge",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "kaya-mawa": {
+      "name": "Kaya Mawa",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "blue-zebra-island-lodge": {
+      "name": "Blue Zebra Island Lodge",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "pumulani-lodge": {
+      "name": "Pumulani Lodge",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "thawale-lodge": {
+      "name": "Thawale Lodge",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "pure-likoma": {
+      "name": "Pure Likoma",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "safari-beach-lodge": {
+      "name": "Safari Beach Lodge",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "ntchisi-forest-lodge": {
+      "name": "Ntchisi Forest Lodge",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "makuzi-beach-lodge": {
+      "name": "Makuzi Beach Lodge",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "wheelhouse-marina": {
+      "name": "Wheelhouse Marina",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "tongole-wilderness-lodge": {
+      "name": "Tongole Wilderness Lodge",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "chembe-eagles-nest": {
+      "name": "Chembe Eagles Nest",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "sunbird-nkopola": {
+      "name": "Sunbird Nkopola",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "butterfly-space": {
+      "name": "Butterfly Space",
+      "status": "SOURCE_CANDIDATE_REVIEW_REQUIRED",
+      "candidates": [
+        {
+          "file": "File:PennsylvaniaMonarch01LB.jpg",
+          "description": "monarch butterfly, Space Mountain, Pennsylvania",
+          "author": "Lesbardd",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:PennsylvaniaMonarch01LB.jpg",
+          "width": 2288,
+          "height": 1712
+        }
+      ]
+    },
+    "mayoka-village": {
+      "name": "Mayoka Village",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "mango-drift": {
+      "name": "Mango Drift",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "domwe-island-adventure-camp": {
+      "name": "Domwe Island Adventure Camp",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "kumbali-country-lodge": {
+      "name": "Kumbali Country Lodge",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "luwawa-forest-lodge": {
+      "name": "Luwawa Forest Lodge",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "chawani-bungalow": {
+      "name": "Chawani Bungalow",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "sunbird-ku-chawe": {
+      "name": "Sunbird Ku Chawe",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "jb-shoreline-villa": {
+      "name": "JB Shoreline Villa",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "the-bay-cottage": {
+      "name": "The Bay Cottage",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "escapes": {
+      "name": "Escapes",
+      "status": "SOURCE_CANDIDATE_REVIEW_REQUIRED",
+      "candidates": [
+        {
+          "file": "File:Mandarin drake, Eyeworth Pond - geograph.org.uk - 711501.jpg",
+          "description": "Mandarin drake, Eyeworth Pond These ducks were introduced to the UK from China and have become established following escapes from captivity.",
+          "author": "Trish Steel",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Mandarin_drake,_Eyeworth_Pond_-_geograph.org.uk_-_711501.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "file": "File:Columbus City Hall, Dickason Boulevard and James Street, Columbus, WI - 52808429580.jpg",
+          "description": "Built in 1891-1892, this Romanesque Revival and Queen Anne-style building was designed by Truman Dudley Allen (T. D. Allen) to serve as the city hall for Columbus, Wisconsin.  The building historically housed the Columbus Fire Department, Columbus Police Department, Columbus Jail, Columbus Public Library, and a public auditorium, though most of these government services have since found their own homes elsewhere in town outside of the building.  The building is clad in buff brick with a rusticated Waukesha stone base and rusticated Doylestown red sandstone trim, including lintels, arch surrounds, sills, and lintels.  The building features three towers, with square towers at the east and west corners with low-slope and pyramidal hipped roofs, and a large cylindrical tower at the south corner, which features a truncated conical roof, open belfry lantern, clock faces, and a pyramidal hipped roof supporting a flagpole.  The building features one-over-one windows, arched bays with entrances on the first floor, brick corbeling at the base of the building’s hipped roof, parapets on the James street and Dickason Boulevard facades flanked by chimneys with the words “City Hall” and the year 1892 displayed on them in lettering, small windows on the third floor, and modified window bays at the west end of the James Street facade that used to house garage doors until the Fire Department moved out in 1948.  The building also features remnants of metal fire escapes that once provided emergency egress from the second floor auditorium, and features a modified front entrance door on Dickason Boulevard with a modern aluminum storefront and vestibule, and an addition on the north side of the building, recessed behind a courtyard along Dickason Boulevard, which houses a modern staircase, elevator, and other support facilities, as well as a handicapped accessible entrance, and matches the brick exterior, mansard roof, and arched transoms of the historic building.  Inside, the building features offices and a council chamber on the first floor, with a large auditorium or assembly hall on the second floor, which features a balcony on the third floor, as well as attic storage and mechanical space.  The building was listed on the National Register of Historic Places in 1979, and is a contributing structure in the Columbus Downtown Historic District, listed on the National Register of Historic Places in 1992.  The building continues to serve as the city hall for Columbus.",
+          "author": "w_lemay",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Columbus_City_Hall,_Dickason_Boulevard_and_James_Street,_Columbus,_WI_-_52808429580.jpg",
+          "width": 2784,
+          "height": 3713
+        },
+        {
+          "file": "File:Yachats Basalt (Upper Eocene, ~36-37 Ma; Devil's Churn, Oregon, USA) 27.jpg",
+          "description": "Basalt in the Tertiary of Oregon, USA.\n This is Devil's Churn in far-western Oregon.  The site is usually incorrectly spelled \"Devils Churn\".  The bedrock in the area is the Yachats Basalt, a Late Eocene unit consisting of basaltic lava flows and agglomerates, plus some andesite and trachyandesite.  Igneous dikes are also present - most are basalt, plus minor andesite and rhyodacite.  The basalt lava flows are often porphyritic, with labradorite plagioclase feldspar phenocrysts.  Glomeroporphyritic varieties are present, with clusters of blade-shaped plagioclase phenocrysts.\n  The linear valley at Devil's Churn is a fault zone that has been erosively enlarged by wave action from the Pacific Ocean.  Landward, the chasm ends at a sea cave, which suggests that the entire feature was formerly a sea cave, but most of the roof has collapsed.\n \n \n From park signage:\n  The Power of Devils Churn\n  Pulverizing and pounding.\nCrashing and smashing.\nEndlessly, relentlessly, the Pacific Ocean careens into Devils Churn, until the crescendo of waves explodes in a riot of white froth . . . and then escapes back to the sea.\n  Showtime!\nDevils Churn puts on its most dramatic shows during high tides and storms.\n  Devils Churn began as a small fracture - a weak area in the ancient volcanic rock.\n  Thunderous waves have gnawed at the rock for eons, eroding it away grain by grain, enlarging the crack into a chasm.\n  As you approach, you'll feel the power of the churn like thunder in your bones, and anticipate each collision of wave and rock like bursting fireworks!\n  The sea never finishes its work . . . \n  All along the coast, you'll see chasms-in-the-making.  Some are only tiny fissures today - reminders of the Devils Churn's modest beginning.\n  If you venture closer, watch your footing on slippery rocks, and never turn your back on the ocean!\n \n \n Stratigraphy: Yachats Basalt, Upper Eocene, ~36-37 Ma\n \nLocality: Devil's Churn, south of Yachats, coastal Oregon, USA",
+          "author": "James St. John",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Yachats_Basalt_(Upper_Eocene,_~36-37_Ma;_Devil%27s_Churn,_Oregon,_USA)_27.jpg",
+          "width": 4288,
+          "height": 2848
+        }
+      ]
+    },
+    "chelinda-lodge": {
+      "name": "Chelinda Lodge",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "the-thyolo-house": {
+      "name": "The Thyolo House",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "latitude-13": {
+      "name": "Latitude 13",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "protea-hotel-blantyre-ryalls": {
+      "name": "Protea Hotel Blantyre Ryalls",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "lakeshore-romantic-bungalow": {
+      "name": "Lakeshore Romantic Bungalow",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "the-cabana": {
+      "name": "The Cabana",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "norman-carr-cottage": {
+      "name": "Norman Carr Cottage",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "mgoza-lodge": {
+      "name": "Mgoza Lodge",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "thumbi-view-lodge": {
+      "name": "Thumbi View Lodge",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "ndomo-private-house": {
+      "name": "Ndomo Private House",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "ulisa-bay-lodge": {
+      "name": "Ulisa Bay Lodge",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "africawildtruck-camp-lodge": {
+      "name": "AfricaWildTruck Camp & Lodge",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "kara-o-mula-country-lodge": {
+      "name": "Kara O’Mula Country Lodge",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "bua-river-lodge": {
+      "name": "Bua River Lodge",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "kachenga-bush-camp": {
+      "name": "Kachenga Bush Camp",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "rafiki-safari-camp": {
+      "name": "Rafiki Safari Camp",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "sunbird-livingstonia-beach": {
+      "name": "Sunbird Livingstonia Beach",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "kumbali-lake-retreat": {
+      "name": "Kumbali Lake Retreat",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "sunbird-chintheche": {
+      "name": "Sunbird Chintheche",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "kande-beach": {
+      "name": "Kande Beach",
+      "status": "SOURCE_CANDIDATE_REVIEW_REQUIRED",
+      "candidates": [
+        {
+          "file": "File:Kande Beach (6645710637).jpg",
+          "description": "Kande Beach \n \nMalawi",
+          "author": "Martijn.Munneke  from Netherlands",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Kande_Beach_(6645710637).jpg",
+          "width": 1280,
+          "height": 960
+        }
+      ]
+    },
+    "njaya-lodge": {
+      "name": "Njaya Lodge",
+      "status": "SOURCE_CANDIDATE_REVIEW_REQUIRED",
+      "candidates": [
+        {
+          "file": "File:Nkhata Bay, Malawi.jpg",
+          "description": "A small jetty into  Lake Malawi  at  Nkhata Bay , northern  Malawi . Three fishermen in two canoes are heading home for the evening, to the town's main beach 100 m ahead of them. A good distance around the headland is Njaya Lodge. Taken from Africa Bay Beach Village in December 1996, on film. A larger jetty extends from the peninsula in the right background but cannot be seen in this picture.",
+          "author": "JackyR",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Nkhata_Bay,_Malawi.jpg",
+          "width": 994,
+          "height": 688
+        }
+      ]
+    },
+    "chelinda-camp": {
+      "name": "Chelinda Camp",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "president-hotel-at-umodzi-park": {
+      "name": "President Hotel at Umodzi Park",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "amaryllis-hotel": {
+      "name": "Amaryllis Hotel",
+      "status": "SOURCE_CANDIDATE_REVIEW_REQUIRED",
+      "candidates": [
+        {
+          "file": "File:Odos Nikiforou Mandilara in Rhodes 2 September 2023.jpg",
+          "description": "Odos Nikiforou Mandilara in Rhodes 2 September 2023 (Svea Hotel, Ambassador Hotel, Vassilia Hotel and Ristorante Alexandra (Alexandra Restaurant), Athena Hotel on the left; Amaryllis Hotel, Mitsis Grand Hotel Beach Hotel on the right)",
+          "author": "Pjotr Mahhonin",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Odos_Nikiforou_Mandilara_in_Rhodes_2_September_2023.jpg",
+          "width": 2592,
+          "height": 1944
+        }
+      ]
+    },
+    "sunbird-mount-soche": {
+      "name": "Sunbird Mount Soche",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    },
+    "nkwichi-lodge": {
+      "name": "Nkwichi Lodge",
+      "status": "NO_CONFIRMED_MATCH",
+      "candidates": []
+    }
+  },
+  "search_errors": [],
+  "hotel_photos_added": 0,
+  "operator_outreach": false,
+  "main_modified": false,
+  "budget": "existing public standard runner; org zero budget",
+  "browser_checks": {
+    "mobile": 390,
+    "desktop": 1440,
+    "images": 3,
+    "credits": true,
+    "entrypoint_parity": true
+  }
+}
