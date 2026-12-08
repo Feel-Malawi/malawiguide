@@ -1,0 +1,101 @@
+{
+  "event_id": "africa-guide-discovery-release-readiness-20261208",
+  "project_id": "africa-guide",
+  "event_type": "ACTION_RECORDED",
+  "occurred_at": "2026-12-08T19:14:35.985Z",
+  "actor": "Project operator",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/5cbc7b81c197c68109450476f2b1e22fc0b34de2"
+  },
+  "idempotency_key": "africa-guide-discovery-release-readiness-20261208",
+  "parent_event_id": "africa-guide-discovery-e2e-20261208",
+  "state_after": "PARTIAL_RELEASE_GATED",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/commit/976bc77c681ab2b997bfee4788238cfc77514109",
+    "https://buariverlodge.com/",
+    "https://buariverlodge.com/contact/",
+    "https://www.malawitourism.com/news-blogs/a-new-chapter-for-bua-river-lodge-malawis-wildest-secret/",
+    "https://www.likomaexpress.com/about",
+    "https://www.ulisabaylodge.com/",
+    "https://commons.wikimedia.org/w/api.php",
+    "https://creativecommons.org/faq/",
+    "https://support.google.com/webmasters/answer/9008080",
+    "https://www.bing.com/webmasters/help/add-and-verify-site-12184f8b"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing V7 and legal policy; offline SEO preview"
+  },
+  "detail": {
+    "decision_gate": "PASS scoped launch contract; noindex retained",
+    "source_candidate": "976bc77c681ab2b997bfee4788238cfc77514109",
+    "tests": {
+      "node_groups": "7/7",
+      "inline_js_syntax": "4/4",
+      "index_v7_identical": true,
+      "preview_catalogue_records": 100,
+      "preview_content_recovered": 98,
+      "operator_review_required": 2,
+      "preview_new_urls": 106,
+      "candidate_sitemap_urls": 125,
+      "geo_questions_mapped": 100,
+      "graph_entities": 100
+    },
+    "operator_research": {
+      "bua_river_lodge": "Operator reopening August 2026 confirmed on official homepage and contact email/WhatsApp independently read from official contact page; no reservation availability claim.",
+      "mango_drift": "Ferry operator reports public landing and restaurant/bar operation. Former lodge URL now returns parked/privacy-only page in live fetch, despite older cached search results. Direct operator contacts still unconfirmed; retain directory.",
+      "ulisa_bay_lodge": "Former owner confirms sale and renaming Ulisa Bay Resort; old facilities, images and contacts unreliable. Current operator website unverified."
+    },
+    "photo_evidence": {
+      "scope": "41 source-matched catalogue hero placements, not entire website",
+      "commons_unique_sources": 34,
+      "source_license_and_original_bytes_match_placements": 35,
+      "owner_or_editor_provenance_pending": 6,
+      "missing_or_held_exact_photo_placements": 59,
+      "source_or_license_mismatches": 0,
+      "artist_label_variants": 6,
+      "duplicate_asset_placements": 2,
+      "duplicate_entity_ids": [
+        "blantyre",
+        "mandala-house"
+      ],
+      "method": "Wikimedia Commons imageinfo API for license/artist/description/original SHA1; compare SHA1 of exact repository original bytes, resolve original source of derivative by existing asset naming; 35 matches. No blanket legal approval or independent verification of every person's image rights/geographic identity.",
+      "artist_label_variants_ids": [
+        "bandawe-mission",
+        "chizumulu-island",
+        "chongoni-rock-art-area",
+        "mua-mission-kungoni",
+        "nkhotakota-wildlife-reserve",
+        "nyika-national-park"
+      ],
+      "limitations": "Remote sandbox terminated during separate photo search; per-asset temporary audit output unavailable for persistence. Aggregate observed results preserved; no new photos published. Six editor/owner images still require chain of rights; distinct property media remain missing; credits under all existing site photos not verified."
+    },
+    "legal": {
+      "page": "/editorial-policy/",
+      "changes": "Existing legal/editorial page includes separate English photography copyright, search discovery and prompt dispute suspension procedure; source discovery is not permission. Existing public contact retained, not a complete privacy notice.",
+      "remaining": "Verified identity of controller, actual processing/consent network check, privacy particulars, attribution and rights verification for all public assets."
+    },
+    "external_access": {
+      "gsc": "Dedicated Feel Malawi account not connected; no verification token obtained.",
+      "bing": "No dedicated verified property evidence; can import once GSC verified.",
+      "automation": "Existing Africa Timing OS retained; no new scheduler; latest runtime result not verified.",
+      "hq_mirror": "Existing Neon mirror incident not resolved."
+    },
+    "cost_preflight": {
+      "github_org_net_usd": 0,
+      "zero_enforced_budgets": 4,
+      "cloudflare_plan": "Free Website",
+      "new_paid_services": 0
+    },
+    "limitations": [
+      "No publication of 106 candidate routes; existing noindex and 19-URL sitemap preserved.",
+      "No paid connector or new scheduler; no change to analytics, DNS, photos or global layout.",
+      "Browser QA not completed: remote workbench has no browser; separate QA branch failure remains. Final release blocked on current legal/privacy/rights and verification gates."
+    ]
+  },
+  "next_action": "Verify production deploy, then complete missing exact photographs and attribution/rights coverage, two operator contacts, actual browser and privacy checks, dedicated GSC/Bing verification and launch gate. Do not remove noindex or submit sitemap before release eligibility."
+}

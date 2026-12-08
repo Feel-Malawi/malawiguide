@@ -122,6 +122,9 @@ export function catalogueCandidates(html){
   const correction=corrections.find(c=>c.id===r.id);
   // Don't reintroduce a superseded operator description/conditions.
   const stale=!!correction?.description||!!correction?.note;
+  const operationConfirmed=correction?.operation_status==='OPERATOR_REOPENING_SOURCE_CONFIRMED'&&validUrl(correction.operation_evidence)&&validUrl(correction.source)&&!!correction.email;
+  r.operationStatus=correction?.operation_status||null;
+  if(operationConfirmed)r.operationEvidence=correction.operation_evidence;
   if(Array.isArray(t))for(const [i,b] of t.entries())if(labels[i]&&typeof b==='string'&&b.trim()&&(!stale||i===0))sections.push([labels[i],b]);
   for(const s of source?.sections||[])if(Array.isArray(s)&&s.length===2&&s.every(v=>typeof v==='string'&&v.trim())&&(!stale||s[0]==='Current operator information'||s[0]==='Operator status evidence'))sections.push(s);
   if(p?.note)sections.push(['Before choosing',p.note]);
@@ -134,8 +137,8 @@ export function catalogueCandidates(html){
   // Generic booking cautions must not be mistaken for real editorial depth.
   const specific=r.sections.filter(([h,b])=>h==='Current operator information'||contextRows.some(([name,title,body])=>name===r.name&&title===h&&body===b)||(!addedNames.has(r.name)&&b!==genericPromoted&&b!==genericNote&&b!==stayPlanning&&!b.startsWith('Confirm current operation,')&&!b.startsWith('Compare the published accommodation')));
   r.reviewStatus=specific.length?'DETAIL_RECOVERED_REVIEW_REQUIRED':'THIN_SOURCE_REVIEW_REQUIRED';
-  if(stale)r.reviewStatus='OPERATOR_STATUS_REVIEW_REQUIRED';
-  r.reviewReasons=['No release or rights approval inferred',...(!specific.length?['Source lacks destination/property-specific detail beyond its description']:[]),...(stale?['Operator status or information correction requires review']:[])];
+  if(stale&&!operationConfirmed)r.reviewStatus='OPERATOR_STATUS_REVIEW_REQUIRED';
+  r.reviewReasons=['No release or rights approval inferred',...(!specific.length?['Source lacks destination/property-specific detail beyond its description']:[]),...(stale&&!operationConfirmed?['Operator status or information correction requires review']:[]),...(operationConfirmed?['Operator reopening and contact source confirmed; availability not verified']:[])];
   if(!r.sources.length||!r.desc||!r.path)throw Error('Missing required data '+r.id);
  }
  return [...rows.values()].sort((a,b)=>a.path.localeCompare(b.path));

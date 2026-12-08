@@ -59,7 +59,12 @@ test('late V7 research, stay promotions and operator corrections are reconciled'
  assert.ok(by('ulisa-bay-lodge').desc.includes('Ulisa Bay Resort'));
  assert.equal(by('ulisa-bay-lodge').reviewStatus,'OPERATOR_STATUS_REVIEW_REQUIRED');
  assert.equal(by('mango-drift').reviewStatus,'OPERATOR_STATUS_REVIEW_REQUIRED');
- assert.equal(by('bua-river-lodge').reviewStatus,'OPERATOR_STATUS_REVIEW_REQUIRED');
+ assert.equal(by('bua-river-lodge').reviewStatus,'DETAIL_RECOVERED_REVIEW_REQUIRED');
+ assert.equal(by('bua-river-lodge').operationStatus,'OPERATOR_REOPENING_SOURCE_CONFIRMED');
+ assert.equal(by('bua-river-lodge').operationEvidence,'https://buariverlodge.com/');
+ assert.ok(by('bua-river-lodge').sources.includes('https://buariverlodge.com/contact/'));
+ assert.equal(by('mango-drift').operationStatus,'THIRD_PARTY_OPERATION_REPORTED_CONTACT_UNCONFIRMED');
+ assert.equal(by('ulisa-bay-lodge').operationStatus,'NEW_OPERATOR_CONTACT_UNCONFIRMED');
  assert.equal(by('nkwichi-lodge').reviewStatus,'DETAIL_RECOVERED_REVIEW_REQUIRED');
  assert.ok(by('mzuzu').sections.some(([h])=>h==='A useful northern stop'));
  assert.ok(by('bua-river-lodge').sections.some(([h])=>h==='Operator status evidence'));
