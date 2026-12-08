@@ -1,0 +1,31 @@
+{
+  "event_id": "africa-guide-website-media-autoplay-source-20261208",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-08T21:11:12.802988+00:00",
+  "actor": "Project operator",
+  "source": {
+    "kind": "PROJECT_CHAT",
+    "ref": "Owner-approved website media autoplay override, 8 December 2026"
+  },
+  "idempotency_key": "africa-guide-website-media-autoplay-source-20261208",
+  "state_after": "SOURCE_CANDIDATE_TESTED_PROVIDER_PENDING",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/commit/1d3c31db16985b898b8a77ce535517f1f8703f36"
+  ],
+  "detail": {
+    "decision": "africa-guide-website-media-autoplay-owner-20261208",
+    "base_commit": "1d3c31db16985b898b8a77ce535517f1f8703f36",
+    "scope": "Autoplay existing hero and wildlife webcams; remove their activation controls; preserve other film controls and existing design; retain prelaunch noindex; updated external media disclosure.",
+    "tests": {
+      "javascript_syntax": "PASS",
+      "baseline_camera": "0 instead of 3; regression reproduced",
+      "candidate_camera": "3 primary and 5 optional on expansion; no activation buttons; muted inline autoplay URLs",
+      "baseline_hero": "blocked by additional film switch; regression reproduced",
+      "candidate_hero": "starts independently of additional film switch; mute and playback callback verified with mock",
+      "actual_provider_playback": "NOT_VERIFIED",
+      "privacy_compliance": "NOT_VERIFIED"
+    },
+    "incremental_paid_resources": 0
+  }
+}
