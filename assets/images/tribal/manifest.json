@@ -1,0 +1,222 @@
+{
+  "project": "africa-guide",
+  "scope": "Tribal / The Unseen Malawi exact-source image localization",
+  "source_revision": "509226af43c8f145bc73c6e718016302ab5a1cd1",
+  "source_blob": "7703671baffb19e1420b39df66dc2ff66db8e73f",
+  "records": [
+    {
+      "id": "heritage-photo-06",
+      "title": "File:Vimbuza dancer.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "National Archives of Malawi",
+      "source": "https://commons.wikimedia.org/wiki/File:Vimbuza_dancer.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Vimbuza_dancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "description": "Vimbuza dancer from Malawi",
+      "http": 200,
+      "file": "heritage-photo-06.webp",
+      "width": 692,
+      "height": 960,
+      "size": 96580,
+      "sha256": "47537f0d84e69a1bfc0c71b7815d7bc0e32171d37c715ddab2f8515aa26d1c5b",
+      "transform": "downsize and WebP encoding; no crop or color changes",
+      "git_blob_sha": "e35b7066f6b3777efaadcc9ec9aee812d714dc59",
+      "path": "assets/images/tribal/heritage-photo-06.webp"
+    },
+    {
+      "id": "heritage-photo-08",
+      "title": "File:Chongoni rock art.jpg",
+      "license": "Public domain",
+      "license_url": null,
+      "author": "「Malawi」",
+      "source": "https://commons.wikimedia.org/wiki/File:Chongoni_rock_art.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Chongoni_rock_art.jpg/960px-Chongoni_rock_art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "Rock painting at Mphunzi in Chongoni Rock Art Area",
+      "http": 200,
+      "file": "heritage-photo-08.webp",
+      "width": 960,
+      "height": 665,
+      "size": 217086,
+      "sha256": "bdf4d2263a5165d1c030bc4e0899402f6fc3620d5e0aab894b9335f38ff47df0",
+      "transform": "downsize and WebP encoding; no crop or color changes",
+      "git_blob_sha": "23738766e17f00e31a11197c15e0cb4ea110c6d8",
+      "path": "assets/images/tribal/heritage-photo-08.webp"
+    },
+    {
+      "id": "heritage-photo-09",
+      "title": "File:The big dance, Gule wamkulu.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "National Archives of Malawi",
+      "source": "https://commons.wikimedia.org/wiki/File:The_big_dance,_Gule_wamkulu.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/The_big_dance%2C_Gule_wamkulu.jpg/960px-The_big_dance%2C_Gule_wamkulu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "The big dance, Gule wamkulu, Malawi",
+      "http": 200,
+      "file": "heritage-photo-09.webp",
+      "width": 960,
+      "height": 764,
+      "size": 211120,
+      "sha256": "afc85811e9c85d3ca77e97175b5a65968e3f588adcd7814f51a94d5fd251fa6c",
+      "transform": "downsize and WebP encoding; no crop or color changes",
+      "git_blob_sha": "a315cebad42cb19118fb0c4766f4f0fc93a49138",
+      "path": "assets/images/tribal/heritage-photo-09.webp"
+    },
+    {
+      "id": "heritage-photo-16",
+      "title": "File:Likwata Majuni Malawi 2006-4.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Tim Cowley",
+      "source": "https://commons.wikimedia.org/wiki/File:Likwata_Majuni_Malawi_2006-4.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Likwata_Majuni_Malawi_2006-4.jpg/960px-Likwata_Majuni_Malawi_2006-4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "Yao Likwata dance in Majuni, Mangochi, Malawi 2006",
+      "http": 200,
+      "file": "heritage-photo-16.webp",
+      "width": 960,
+      "height": 638,
+      "size": 267712,
+      "sha256": "bb06513c254485a3fd8f2d2dd74445385e5bfbd058b2bfa7de3982d5db623001",
+      "transform": "downsize and WebP encoding; no crop or color changes",
+      "git_blob_sha": "2969842dbd3c317584892dd7951f5332d4b0eb27",
+      "path": "assets/images/tribal/heritage-photo-16.webp"
+    },
+    {
+      "id": "heritage-photo-10",
+      "title": "File:Ngoni warrior.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "National Archives of Malawi",
+      "source": "https://commons.wikimedia.org/wiki/File:Ngoni_warrior.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Ngoni_warrior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "description": "Ngoni warrior, Malawi",
+      "http": 200,
+      "file": "heritage-photo-10.webp",
+      "width": 723,
+      "height": 960,
+      "size": 112312,
+      "sha256": "9d062db8468dbe3b2f1c28854656a513d6aae2cc3c6d7a59c69dcf2483299f8c",
+      "transform": "downsize and WebP encoding; no crop or color changes",
+      "git_blob_sha": "393734748bfb8195f7a80aca23233015d93f0052",
+      "path": "assets/images/tribal/heritage-photo-10.webp"
+    },
+    {
+      "id": "heritage-photo-26",
+      "title": "File:Mwinoghe drummers.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "National Archives of Malawi",
+      "source": "https://commons.wikimedia.org/wiki/File:Mwinoghe_drummers.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Mwinoghe_drummers.jpg/960px-Mwinoghe_drummers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "Mwinoghe drummers from nothern Malawi",
+      "http": 200,
+      "file": "heritage-photo-26.webp",
+      "width": 960,
+      "height": 752,
+      "size": 156238,
+      "sha256": "6405832f708e1d256a8edba0cd8eca045db760e533e83962d2d346a8ef2ecdcd",
+      "transform": "downsize and WebP encoding; no crop or color changes",
+      "git_blob_sha": "f3f2ceaf9a0a1218fd881f6020ed1b383911533d",
+      "path": "assets/images/tribal/heritage-photo-26.webp"
+    },
+    {
+      "id": "heritage-photo-11",
+      "title": "File:Malawi Village.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Dr. Ondřej Havelka (cestovatel)",
+      "source": "https://commons.wikimedia.org/wiki/File:Malawi_Village.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Malawi_Village.jpg/960px-Malawi_Village.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "Village near Malawi Lake, Malawi, Africa",
+      "http": 200,
+      "file": "heritage-photo-11.webp",
+      "width": 960,
+      "height": 600,
+      "size": 166272,
+      "sha256": "6f55e363b2f52982fe2b7e7be4e72a797079f9d19c83a2c0f7da02b2a7cab42d",
+      "transform": "downsize and WebP encoding; no crop or color changes",
+      "git_blob_sha": "7a4d296f302c3e8e1b9cc4f3d1083d9ea21c3471",
+      "path": "assets/images/tribal/heritage-photo-11.webp"
+    },
+    {
+      "id": "heritage-photo-01",
+      "title": "File:Mount Mulanje.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "author": "africankelli africankelli",
+      "source": "https://commons.wikimedia.org/wiki/File:Mount_Mulanje.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Mount_Mulanje.jpg/960px-Mount_Mulanje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "Mulanje Massif (en) , Malawi",
+      "http": 200,
+      "file": "heritage-photo-01.webp",
+      "width": 960,
+      "height": 640,
+      "size": 172188,
+      "sha256": "69ec2b0940036868d3d9b846e56df8a0deb279b273ed3652886b02a3c02ed2c4",
+      "transform": "downsize and WebP encoding; no crop or color changes",
+      "git_blob_sha": "ba541496a61ef1954550d06a90c8d7043f52d43c",
+      "path": "assets/images/tribal/heritage-photo-01.webp"
+    },
+    {
+      "id": "heritage-photo-12",
+      "title": "File:A Malawian traditional dancer.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "National Archives of Malawi",
+      "source": "https://commons.wikimedia.org/wiki/File:A_Malawian_traditional_dancer.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/A_Malawian_traditional_dancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "description": "A Malawian traditional dancer",
+      "http": 200,
+      "file": "heritage-photo-12.webp",
+      "width": 735,
+      "height": 960,
+      "size": 108938,
+      "sha256": "a797bb04de622f9c33d1361b06ee83c34afea48bc375b66fc5513c2551cae555",
+      "transform": "downsize and WebP encoding; no crop or color changes",
+      "git_blob_sha": "9ea30bd3bae5c413c4095e14a428d562c2b21004",
+      "path": "assets/images/tribal/heritage-photo-12.webp"
+    }
+  ],
+  "placements": [
+    {
+      "id": "mount-mulanje-secondary",
+      "path": "assets/images/tribal/heritage-photo-01.webp"
+    },
+    {
+      "id": "heritage-photo-06",
+      "path": "assets/images/tribal/heritage-photo-06.webp"
+    },
+    {
+      "id": "heritage-photo-01",
+      "path": "assets/images/tribal/heritage-photo-01.webp"
+    },
+    {
+      "id": "heritage-photo-08",
+      "path": "assets/images/tribal/heritage-photo-08.webp"
+    },
+    {
+      "id": "heritage-photo-09",
+      "path": "assets/images/tribal/heritage-photo-09.webp"
+    },
+    {
+      "id": "heritage-photo-16",
+      "path": "assets/images/tribal/heritage-photo-16.webp"
+    },
+    {
+      "id": "heritage-photo-10",
+      "path": "assets/images/tribal/heritage-photo-10.webp"
+    },
+    {
+      "id": "heritage-photo-26",
+      "path": "assets/images/tribal/heritage-photo-26.webp"
+    },
+    {
+      "id": "heritage-photo-11",
+      "path": "assets/images/tribal/heritage-photo-11.webp"
+    },
+    {
+      "id": "heritage-photo-12",
+      "path": "assets/images/tribal/heritage-photo-12.webp"
+    }
+  ],
+  "policy": "Exact same source photo, verified Commons attribution and license; WebP derivative under same license; no crop or color changes. Existing non-licensed remote references not acquired."
+}
