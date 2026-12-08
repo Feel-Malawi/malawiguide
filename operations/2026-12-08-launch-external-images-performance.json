@@ -1,0 +1,61 @@
+{
+  "event_id": "africa-guide-launch-external-images-performance-20261208",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-08T17:04:28.883661+00:00",
+  "actor": "Project operator",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/8fd319b847c64d5d6dd78e9a6f5543a23887fc5d"
+  },
+  "idempotency_key": "africa-guide-launch-external-images-performance-20261208",
+  "state_after": "PARTIAL",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/blob/428c753a8eea18a85b95f6ab23e52101bf6d9096/operations/2026-12-08-launch-external-images-localization.json",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48113043018",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48113410397",
+    "https://github.com/mconforzi/HQ/actions/runs/48113175272"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing GitHub Pages main"
+  },
+  "detail": {
+    "owner_decision": "africa-guide-feel-malawi-domain-launch-owner-20261208",
+    "scope": [
+      "07",
+      "09"
+    ],
+    "release_commit": "8fd319b847c64d5d6dd78e9a6f5543a23887fc5d",
+    "deployed_revision": "3f1965959e8fbf275b6180002a74a948f9dea451",
+    "deploy_run": 48113043018,
+    "public_files_parity": "6/6",
+    "lab_run": 48113410397,
+    "method": "Lighthouse 12.6.0 existing public runner, one mobile and desktop lab test, not field CWV",
+    "mobile": {
+      "previous_score": 47,
+      "score": 61,
+      "previous_lcp_ms": 12193.139,
+      "lcp_ms": 4216.2845,
+      "tbt_ms": 1162.5,
+      "previous_bytes": 5264531,
+      "bytes": 2866979,
+      "cls": 0
+    },
+    "desktop": {
+      "previous_score": 85,
+      "score": 100,
+      "lcp_ms": 734.157,
+      "bytes": 3443641,
+      "cls": 0.0015208155,
+      "tbt_ms": 5
+    },
+    "noindex_retained": true,
+    "budget_net_usd": 0,
+    "remaining": "Mobile LCP and main-thread blocking still above targets; legal controller and remaining media/network review pending; HQ mirror test blocked by unrelated concurrent incomplete masks receipt, no test bypass."
+  },
+  "next_action": "Fix incomplete masks receipt in its owning workstream; coalesce existing mirror and projection reconciliation after valid receipt; profile mobile long tasks, retain noindex."
+}
