@@ -1,0 +1,54 @@
+{
+  "event_id": "africa-guide-tribal-image-repair-20261208",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-08T19:24:17.923Z",
+  "actor": "Project operator via feelmalawi-hue",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/47ba1bf4725cbb82058d4dae0b9e37040f0f3e3b"
+  },
+  "idempotency_key": "africa-guide-tribal-image-repair-20261208",
+  "state_after": "PARTIAL",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing GitHub Pages main"
+  },
+  "hierarchy": {
+    "portfolio": "SIDE",
+    "project": "africa-guide",
+    "workstream": "Tribal / The Unseen",
+    "task": "Restore inaccessible photos",
+    "action": "Release exact browser-verified candidate"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48139678901",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48141590111",
+    "https://github.com/Feel-Malawi/malawiguide/commit/509226af43c8f145bc73c6e718016302ab5a1cd1"
+  ],
+  "detail": {
+    "owner_decision": "africa-guide-v7-photo-workstream-reopened-owner-20261208",
+    "decision_gate": "PASS",
+    "first_release": "509226af43c8f145bc73c6e718016302ab5a1cd1",
+    "baseline_main": "73863b953079d99ef5bd959bac0e0b19ecd69546",
+    "staging_commit": "47ba1bf4725cbb82058d4dae0b9e37040f0f3e3b",
+    "staging_candidate_sha256": "f2c663a462e0f294f539bdf061f579e776bd6416cddb4397d1190396ad0921e8",
+    "html_blob": "7be2451286abb372b4dee9bbf51072479bec498e",
+    "new_assets": 11,
+    "localized_placements": 17,
+    "baseline_image_elements": 29,
+    "stage_browser_checks": "34/34 PASS at 390px and 1440px, includes open-license toggle",
+    "replacements": [
+      "Mulanje waterfall; exact mountain context",
+      "Malipenga archival dance; accurately labeled, not 2024 Tonga festival"
+    ],
+    "unresolved": "Mulhako wa Alhomwe festival original unavailable; no verified reusable exact-event photograph; current official cultural archive linked. Other preexisting external images and Art Edition 40 visual requests not all reconciled.",
+    "budget_eur": 0,
+    "noindex_retained": true,
+    "provider_deploy": "PENDING_READBACK"
+  },
+  "next_action": "Verify production deploy, byte parity, image HTTP/decode and source-linked HQ receipt; retain unresolved source reference and noindex."
+}
