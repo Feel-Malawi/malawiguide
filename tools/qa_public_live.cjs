@@ -269,4 +269,12 @@ async function mobileDestinationImageAudit(){
  console.log('MOBILE_IMAGE_CANDIDATE_COMPLETE '+JSON.stringify({base:m.revision_base,sourceSHA:m.source_html_sha256,candidateSHA:m.candidate_html_sha256,assets:m.assets.length,results:findings}));
 }
 
-(process.env.FM_QA_FULL==="1"?fullAudit():process.env.FM_QA_WEATHER==="1"?weatherAudit():process.env.FM_QA_HEADER==="1"?responsiveHeaderAudit():process.env.FM_QA_MASTER==="1"?masterReleaseAudit():process.env.FM_QA_PERF==="1"?masterPerformanceAudit():process.env.FM_QA_IMAGE==="1"?masterImageDerivatives():process.env.FM_QA_POST_OPTIMIZATION==="1"?masterPostOptimizationAudit():mobileDestinationImageAudit()).catch(e=>{console.error(e);process.exitCode=1;});
+
+async function mobileDestinationReleaseAudit(){
+ const fs=require('node:fs');const m=JSON.parse(fs.readFileSync('tools/qa-mobile-candidate/manifest.json','utf8')),root='https://feelmalawi.com/';const expected=m.candidate_html_sha256;
+ for(const name of ['index.html','design-v7.html'])assert.equal(hash(await bytes(root+name)),expected,name);
+ const checks=await Promise.all(m.assets.map(async a=>{const [webp,original]=await Promise.all([bytes(root+a.display_mobile),bytes(root+a.original)]);assert.equal(hash(webp),a.sha256);assert.equal(webp.length,a.bytes);assert.equal(original.length,a.original_bytes);return {original:a.original,mobile:a.display_mobile,bytes:webp.length,originalBytes:original.length,shaMatch:true};}));
+ console.log('MOBILE_IMAGE_PRODUCTION_PASS '+JSON.stringify({revision:'89b6a590ba5395cf7a2091776e088c970d14081c',checks}));await masterPerformanceAudit();
+}
+
+(process.env.FM_QA_FULL==="1"?fullAudit():process.env.FM_QA_WEATHER==="1"?weatherAudit():process.env.FM_QA_HEADER==="1"?responsiveHeaderAudit():process.env.FM_QA_MASTER==="1"?masterReleaseAudit():process.env.FM_QA_PERF==="1"?masterPerformanceAudit():process.env.FM_QA_IMAGE==="1"?masterImageDerivatives():process.env.FM_QA_POST_OPTIMIZATION==="1"?masterPostOptimizationAudit():process.env.FM_QA_MOBILE_IMAGES==="1"?mobileDestinationImageAudit():mobileDestinationReleaseAudit()).catch(e=>{console.error(e);process.exitCode=1;});
