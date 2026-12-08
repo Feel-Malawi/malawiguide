@@ -506,7 +506,7 @@ function mg73Hero(){
  if(play&&!frame.getAttribute('src')){
   if(!v7){frame.setAttribute('src',frame.dataset.mg73Src);return;}
   frame.dataset.mgHeroState='loading';
-  const session={playing:false,seeked:false,seeking:false,attempted:false,lastTime:null};
+  const session={playing:false,seeked:false,seeking:false,attempted:false,lastTime:null,loopRetryAt:0};
   mg73HeroSessions.set(frame,session);
   const active=()=>frame.isConnected&&mg73HeroSessions.get(frame)===session&&!!frame.getAttribute('src')&&mg73HeroMotionAllowed();
   const fallback=()=>{if(active()&&!session.playing)frame.dataset.mgHeroState='fallback';};
@@ -517,9 +517,19 @@ function mg73Hero(){
    if(!active())return;
    const player=new Vimeo.Player(frame);session.player=player;
    const seek=async()=>{if(!active()||session.attempted||session.playing)return;session.attempted=true;session.seeking=true;try{await bounded(player.setCurrentTime(40));session.seeked=true;}catch(e){fallback();}finally{session.seeking=false}};
+   // Repeat only the owner-approved 00:40–02:50 segment; keep this iframe alive.
+   const rewindSegment=async()=>{
+    if(!active()||session.seeking||Date.now()<session.loopRetryAt)return;
+    session.seeking=true;
+    try{await bounded(player.setCurrentTime(40));if(active())await bounded(player.play());session.lastTime=null;}
+    catch(e){session.loopRetryAt=Date.now()+1500;}
+    finally{session.seeking=false;}
+   };
    const onTime=d=>{
-    if(!active()||session.playing)return;
+    if(!active()||session.seeking)return;
     const t=Number(d?.seconds);if(!Number.isFinite(t))return;
+    if(t>=170||(session.playing&&t<39)){rewindSegment();return;}
+    if(session.playing)return;
     if(t<39){session.lastTime=null;seek();return;}
     if(session.lastTime!==null&&t>session.lastTime+.05&&!session.seeking){session.playing=true;clearTimeout(session.timer);frame.dataset.mgHeroState='playing';}
     session.lastTime=t;

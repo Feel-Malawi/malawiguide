@@ -1,0 +1,29 @@
+{
+  "event_id": "africa-guide-hero-segment-loop-source-20261208",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-08T22:07:09.912967+00:00",
+  "actor": "Project operator",
+  "source": {
+    "kind": "PROJECT_CHAT",
+    "ref": "Owner-confirmed 00:40–02:50 homepage video segment, 8 December 2026"
+  },
+  "idempotency_key": "africa-guide-hero-segment-loop-source-20261208",
+  "state_after": "SOURCE_CANDIDATE_TESTED_PROVIDER_PENDING",
+  "evidence_refs": [
+    "https://vimeo.com/218284065",
+    "https://github.com/Feel-Malawi/malawiguide/commit/a38c103a54ccbe55679043cfa3f716adb66091bd"
+  ],
+  "detail": {
+    "decision": "africa-guide-hero-segment-loop-owner-20261208",
+    "base_commit": "a38c103a54ccbe55679043cfa3f716adb66091bd",
+    "scope": "existing hero only, timeupdate seek from 170 seconds to 40 seconds without reloading player; preserve autoplay mute and native fallback",
+    "tests": {
+      "syntax": "PASS",
+      "baseline": "missing seek at 170 seconds",
+      "candidate": "repeated cycles, simultaneous events and native wrap recovery PASS with mocked player",
+      "actual_provider_playback": "NOT_VERIFIED"
+    },
+    "incremental_paid_resources": 0
+  }
+}
