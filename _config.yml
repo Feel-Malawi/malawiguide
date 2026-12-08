@@ -1,0 +1,4 @@
+exclude:
+  - operations
+  - tools
+  - .aihq
