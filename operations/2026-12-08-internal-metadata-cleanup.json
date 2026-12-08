@@ -1,0 +1,39 @@
+{
+  "event_id": "africa-guide-internal-metadata-cleanup-20261208",
+  "event_type": "STATE_CHANGED",
+  "project_id": "africa-guide",
+  "occurred_at": "2026-12-08T16:58:44.913Z",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/b1e68898e56fe8664f97c94f4acd4f170222274b"
+  },
+  "state_after": "SOURCE_VALIDATED_DEPLOY_PENDING",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/blob/main/operations/2026-12-08-internal-metadata-owner-decision.json"
+  ],
+  "detail": {
+    "scope": [
+      "history.html",
+      "wildlife.html",
+      "culture/the-unseen/index.html",
+      "extraordinary-stories/index.html"
+    ],
+    "decision_gate": "PASS",
+    "checks": {
+      "body_bytes_unchanged": true,
+      "homepage_untouched": true,
+      "noindex_retained": true,
+      "one_description_and_robots_per_page": true,
+      "incremental_paid_services": 0
+    },
+    "changes": [
+      "Remove Sprint 1 from history and wildlife title, Open Graph title and WebPage name",
+      "Remove older duplicate description from The Unseen",
+      "Remove duplicate noindex robots tag from Extraordinary Stories"
+    ],
+    "verification": "In-memory exact body equality and head metadata checks passed before commit",
+    "deploy": "PENDING",
+    "hq_sync": "SYNC_PENDING"
+  },
+  "next_action": "Read back commit diff, GitHub Pages deployment and dedicated Gmail; reconcile compact source receipt."
+}
