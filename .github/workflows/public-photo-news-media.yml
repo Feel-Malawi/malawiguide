@@ -13,29 +13,15 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
-          path: stage-candidate
+          ref: 4a8fdd02b33b7996a828d400558e61d9ce10d55d
           persist-credentials: false
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
-        with:
-          ref: f41e982cf7d0e2b971511d502f587c742279c7eb
-          path: site
-          persist-credentials: false
-      - name: Apply exact reviewed photo candidate
-        run: |
-          python - <<'PY'
-          import pathlib,shutil,hashlib
-          hashes={'index.html': '23ecc319fec42193993f7cf478fb3fea72179d06a9b976caf81c2cbf839fadeb', 'design-v7.html': '27bd76c0ea46ef84753343a49a7850fa9d745b6701edf0ee1826aa90b479f4f2', 'assets/images/commons-originals/nkwichi-lodge-travelingotter-13c5122ffc8e.webp': '13c5122ffc8e6f34f375fe25086b2667805c7a1187920ec92718cbbe3c3cbaa9'}
-          for f,h in hashes.items():
-           src=pathlib.Path('stage-candidate')/f; dst=pathlib.Path('site')/f
-           assert hashlib.sha256(src.read_bytes()).hexdigest()==h,f
-           dst.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(src,dst)
-          print('CANDIDATE_BYTES_MATCH',hashes)
-          PY
-      - name: Responsive browser regression with real local photo bytes
+      - name: Verify live source bytes and responsive Nkwichi photo delivery
         run: |
           npm install --prefix "$RUNNER_TEMP/stay-photo-qa" --no-audit --no-fund playwright@1.51.1
-          python -m http.server 8765 --directory site --bind 127.0.0.1 > "$RUNNER_TEMP/stay-photo-server.log" 2>&1 &
           node - <<'JS'
-          const assert=require('node:assert/strict'),{chromium}=require(process.env.RUNNER_TEMP+'/stay-photo-qa/node_modules/playwright');
-          (async()=>{const browser=await chromium.launch({channel:'chrome',headless:true});try{for(const width of [390,1440]){for(const f of ['index.html','design-v7.html']){const p=await browser.newPage({viewport:{width,height:900}});const errors=[];p.on('pageerror',e=>errors.push(e.message));await p.route('**/*',r=>new URL(r.request().url()).hostname==='127.0.0.1'?r.continue():r.request().resourceType()==='image'?r.continue():r.abort());await p.goto('http://127.0.0.1:8765/'+f+'#/home',{waitUntil:'domcontentloaded'});const feature=p.locator('.mg7-stay-feature').first();await feature.waitFor({state:'attached'});const nw=feature.locator('[data-entity-photo="nkwichi-lodge"]');assert.equal(await nw.count(),1);await nw.scrollIntoViewIfNeeded();const img=nw.locator('img');await img.evaluate(async i=>{i.loading='eager';await i.decode()});assert.equal(await img.evaluate(i=>i.naturalWidth),1024);assert((await img.getAttribute('src')).includes('nkwichi-lodge-travelingotter'));assert.equal(await nw.locator('a[href*="flickr.com/photos/travelingotter/8467035818"]').count()>0,true);assert.equal(await nw.locator('a[href*="creativecommons.org/licenses/by-sa/2.0/"]').count(),1);const result=await p.evaluate(()=>{const e=document.createElement('div');e.innerHTML=mgStayRailV7(mgStayHomeV7,true);return {total:mgStayHomeV7.length,tiles:[...e.querySelectorAll('.mg7-stay-tile h3')].map(x=>x.textContent),links:[...e.querySelectorAll('.fm-stay-compact-item>a:first-child')].map(x=>x.textContent),blank:e.querySelectorAll('.mg-exact-photo-pending').length}});assert.equal(result.total,8);assert.equal(result.tiles.length,4);assert.equal(result.links.length,4);assert.equal(result.blank,0);assert(result.tiles.includes('Nkwichi Lodge'));assert.deepEqual(errors,[]);console.log('NKWICHI_STAGED_BROWSER_PASS',f,width,JSON.stringify(result));await p.close();}}}finally{await browser.close()}})().catch(e=>{console.error(e);process.exitCode=1});
+          const assert=require('node:assert/strict'),crypto=require('node:crypto'),fs=require('node:fs');const {chromium}=require(process.env.RUNNER_TEMP+'/stay-photo-qa/node_modules/playwright');
+          const origin='https://feelmalawi.com/',hash=b=>crypto.createHash('sha256').update(b).digest('hex'),delay=ms=>new Promise(r=>setTimeout(r,ms));
+          const files=["index.html", "design-v7.html", "assets/images/commons-originals/nkwichi-lodge-travelingotter-13c5122ffc8e.webp"];
+          (async()=>{for(const f of files){let ok=false;for(let i=0;i<8;i++){try{const r=await fetch(origin+f+'?qa=4a8fdd0-'+i,{cache:'no-store',signal:AbortSignal.timeout(10000)});const b=Buffer.from(await r.arrayBuffer());if(r.ok&&hash(b)===hash(fs.readFileSync(f))){ok=true;console.log('PUBLIC_HASH_MATCH',f,hash(b));break;}}catch(e){console.log('public fetch attempt',i,String(e).slice(0,100))}await delay(6000)}assert(ok,'Public bytes do not match '+f)}
+          const browser=await chromium.launch({channel:'chrome',headless:true});try{for(const width of [390,1440]){const p=await browser.newPage({viewport:{width,height:900}});p.setDefaultTimeout(15000);const errors=[];p.on('pageerror',e=>errors.push(e.message));await p.route('**/*',r=>{const u=new URL(r.request().url());return u.origin===new URL(origin).origin||r.request().resourceType()==='image'?r.continue():r.abort()});await p.goto(origin+'?qa=4a8fdd0-'+width+'#/home',{waitUntil:'domcontentloaded'});const feature=p.locator('.mg7-stay-feature').first();await feature.waitFor({state:'attached'});await feature.scrollIntoViewIfNeeded();const observed=await feature.evaluate(async e=>{const imgs=[...e.querySelectorAll('.mg7-stay-tile img')];for(const img of imgs)img.loading='eager';await Promise.race([Promise.allSettled(imgs.map(i=>i.decode())),new Promise(r=>setTimeout(r,12000))]);const tiles=[...e.querySelectorAll('.mg7-stay-tile')].map(t=>({name:t.querySelector('h3')?.textContent,width:t.querySelector('img')?.naturalWidth||0,src:t.querySelector('img')?.getAttribute('src')}));const links=[...e.querySelectorAll('.fm-stay-compact-item>a:first-child')].map(a=>a.textContent);return {tiles,links,blank:e.querySelectorAll('.mg-exact-photo-pending').length,creditStrips:e.querySelectorAll('.fm-stay-source').length,fits:e.getBoundingClientRect().width<=innerWidth+1}});assert.equal(observed.blank,0);assert.equal(observed.creditStrips,0);assert(observed.fits);assert.equal(new Set([...observed.tiles.map(t=>t.name),...observed.links]).size,8);assert(observed.tiles.every(t=>t.width>0));assert.equal(observed.tiles.length,4);assert.equal(observed.links.length,4);const nw=feature.locator('[data-entity-photo="nkwichi-lodge"]');assert.equal(await nw.count(),1);assert.equal(await nw.locator('img').evaluate(i=>i.naturalWidth),1024);assert.equal(await nw.locator('a[href*="creativecommons.org/licenses/by-sa/2.0/"]').count(),1);assert.equal(await nw.locator('a[href*="flickr.com/photos/travelingotter/8467035818"]').count()>0,true);assert.deepEqual(errors,[]);console.log('NKWICHI_PUBLIC_BROWSER_PASS',width,JSON.stringify(observed));await p.close();}}finally{await browser.close()}})().catch(e=>{console.error(e);process.exitCode=1});
           JS
