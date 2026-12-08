@@ -19957,9 +19957,15 @@
   ],
   "alerts": {
     "status": "active",
-    "checked_at": "2026-12-08T17:51:18.105Z",
-    "source": "https://www.metmalawi.gov.mw/documents/1689/WEATHER_FORECAST_FOR_TONIGHT_AND_TOMORROW_08TH_DECEMBER__2026..pdf#page=1",
+    "checked_at": "2026-12-08T23:41:33.601Z",
+    "source": "https://www.metmalawi.gov.mw/products/five-day-weather-forecast/five-day-weather-forecast-issued-on-07th-december-2026/",
     "items": [
+      {
+        "title": "DCCMS 7 December five-day bulletin caution: flash flooding and moderate to strong Mwera winds. Check the latest official advice before lake travel.",
+        "url": "https://www.metmalawi.gov.mw/products/five-day-weather-forecast/five-day-weather-forecast-issued-on-07th-december-2026/",
+        "expires_at": "2026-12-09T22:00:00Z",
+        "expires_at_basis": "Conservative display recheck cutoff, not an official warning expiration"
+      },
       {
         "title": "DCCMS daily bulletin (8 December): flash-flood risk and moderate to strong Mwera winds; avoid lake travel until conditions improve",
         "url": "https://www.metmalawi.gov.mw/documents/1689/WEATHER_FORECAST_FOR_TONIGHT_AND_TOMORROW_08TH_DECEMBER__2026..pdf#page=1",
@@ -19971,7 +19977,8 @@
         "issued_at": "2026-12-03T13:10:00Z",
         "expires_at": "2026-12-07T21:00:00Z"
       }
-    ]
+    ],
+    "verification": "DCCMS dated five-day bulletin caution from indexed official page; active CAP not verified"
   },
   "news": [
     {
@@ -20001,87 +20008,21 @@
   ],
   "official_forecast": {
     "source": "DCCMS Malawi",
-    "url": "https://www.metmalawi.gov.mw/products/daily-forecast/weather-forecast-08th-december-2026/",
-    "document_url": "https://www.metmalawi.gov.mw/documents/1689/WEATHER_FORECAST_FOR_TONIGHT_AND_TOMORROW_08TH_DECEMBER__2026..pdf#page=1",
+    "url": "https://www.metmalawi.gov.mw/products/daily-forecast/weather-forecast-09th-december-2026/",
     "published_date": "2026-12-08",
-    "forecast_date": "2026-12-08",
-    "checked_at": "2026-12-08T17:51:18.105Z",
-    "valid_until": "2026-12-08T22:00:00Z",
-    "summary": "The 8 December bulletin forecasts heavy rain and thunderstorms mainly in northern and central Malawi. DCCMS cautions against crossing floodwater and advises lake users to stay ashore during moderate to strong Mwera winds.",
-    "regions": [
-      {
-        "id": "shire",
-        "name": "Shire Valley",
-        "reference": "Ngabu",
-        "min_c": 22,
-        "max_c": 32,
-        "summary": "Cloudy; isolated afternoon storms possible."
-      },
-      {
-        "id": "southern",
-        "name": "Southern Highlands",
-        "reference": "Blantyre",
-        "location_id": "blantyre",
-        "min_c": 17,
-        "max_c": 26,
-        "sunrise": "05:00",
-        "sunset": "18:02",
-        "summary": "Cloud and scattered thunderstorms through the day."
-      },
-      {
-        "id": "central",
-        "name": "Central Areas",
-        "reference": "Lilongwe",
-        "location_id": "lilongwe",
-        "min_c": 19,
-        "max_c": 25,
-        "sunrise": "05:08",
-        "sunset": "18:04",
-        "summary": "Periods of wind, thunderstorms and heavy rain."
-      },
-      {
-        "id": "lake",
-        "name": "Lakeshore Areas",
-        "reference": "Mangochi",
-        "location_id": "mangochi",
-        "min_c": 23,
-        "max_c": 30,
-        "summary": "Windy with thunderstorms and locally heavy rainfall; heed official Mwera caution."
-      },
-      {
-        "id": "north",
-        "name": "Northern Areas (inland)",
-        "reference": "Mzuzu",
-        "min_c": 17,
-        "max_c": 24,
-        "sunrise": "05:12",
-        "sunset": "17:59",
-        "summary": "Windy, cloudy and stormy, with heavy rainfall."
-      }
-    ],
-    "regional_context": {
-      "mangochi": "lake",
-      "cape-maclear": "lake",
-      "senga-bay": "lake",
-      "likoma": "lake",
-      "nkhata-bay": "lake",
-      "chintheche": "lake",
-      "karonga": "lake",
-      "mulanje": "southern",
-      "zomba": "southern",
-      "nyika": "north",
-      "viphya": "north",
-      "liwonde": "shire",
-      "majete": "shire",
-      "lilongwe": "central",
-      "blantyre": "southern"
-    },
+    "forecast_date": "2026-12-09",
+    "checked_at": "2026-12-08T23:41:33.601Z",
+    "valid_until": "2026-12-09T22:00:00Z",
+    "summary": "The official 9 December outlook describes partly cloudy conditions, with scattered local thunderstorms and rain particularly in central and northern Malawi. Regional temperature values and the complete daily document have not been independently verified; consult DCCMS directly.",
+    "regions": [],
+    "regional_context": {},
     "five_day": {
-      "url": "https://www.metmalawi.gov.mw/products/daily-forecast/five-day-weather-forecast-issued-on-03rd-december-2026/",
-      "issued_date": "2026-12-03",
-      "end_date": "2026-12-08",
-      "summary": "Thunderstorms and episodes of heavy rain remain possible across the forecast period."
-    }
+      "url": "https://www.metmalawi.gov.mw/products/five-day-weather-forecast/five-day-weather-forecast-issued-on-07th-december-2026/",
+      "issued_date": "2026-12-07",
+      "summary": "The 7 December outlook cautions about heavy rain and thunderstorms in northern and central areas, localized flash flooding and moderate to strong Mwera winds over Lake Malawi. Avoid flooded or fast-flowing water and consult DCCMS before lake travel. Current warning-feed status is not independently verified."
+    },
+    "verification": "OFFICIAL_INDEXED_WEB_PAGE_SUMMARY_ONLY; PDF and live CAP not verified",
+    "valid_until_basis": "Conservative display recheck cutoff, not an official warning expiry"
   },
   "weather_acquisition": {
     "provider": "NOAA GFS via dynamical.org",
