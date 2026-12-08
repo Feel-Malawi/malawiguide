@@ -1,0 +1,348 @@
+{
+  "event_id": "africa-guide-discovery-audit-20261208",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-08T14:56:26.925Z",
+  "actor": "Project operator",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/72849870da32237d247942cf21b25d8b31ad67c6"
+  },
+  "idempotency_key": "africa-guide-discovery-audit-20261208",
+  "state_after": "PARTIAL",
+  "evidence_refs": [
+    "https://feelmalawi.com/",
+    "https://feelmalawi.com/sitemap.xml",
+    "https://feelmalawi.com/robots.txt",
+    "https://github.com/Feel-Malawi/malawiguide/blob/72849870da32237d247942cf21b25d8b31ad67c6/operations/2026-12-08-launch-public-qa-performance.json",
+    "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+    "https://developers.google.com/search/docs/crawling-indexing/url-structure"
+  ],
+  "detail": {
+    "scope": "Discovery master checklist: evidence for source and public SEO audit plus initial GEO question candidates, no release authorization inferred",
+    "supersedes": null,
+    "public_http_audit": {
+      "method": "Direct HTTP GET of every current sitemap URL, HTMLParser and JSON parse, no JavaScript execution. Public responses observed separately from provider build; do not infer byte parity with commit.",
+      "sitemap_urls": 19,
+      "http_200": 19,
+      "exact_canonical": 19,
+      "unique_titles": 19,
+      "jsonld_present_and_parseable": 19,
+      "single_meta_description": 18,
+      "single_initial_h1": 18,
+      "og_image_present": 0,
+      "noindex": 19,
+      "initial_img_elements": 343,
+      "missing_alt_attributes": 0,
+      "empty_alt_attributes": 1,
+      "www_redirect_to_apex": true,
+      "operational_paths_checked_404": 3,
+      "homepage_initial_h1": 0,
+      "homepage_initial_img": 0,
+      "homepage_routing": "location.hash; place and stay catalogue rendered in JavaScript"
+    },
+    "provider": {
+      "observed_build": "1444639160",
+      "observed_build_commit": "72849870da32237d247942cf21b25d8b31ad67c6",
+      "status": "built",
+      "zone_plan": "Free Website",
+      "observed_net_usage_usd": 0,
+      "zero_caps_verified": 4
+    },
+    "decision": "Keep noindex until P0 legal/media rights and release gates pass. No changes to public HTML, DNS, settings, scheduler, analytics or editorial content in this audit.",
+    "findings": [
+      "One duplicate meta description on culture/the-unseen/",
+      "Duplicate robots meta on extraordinary-stories/",
+      "Internal development labels in history and wildlife title",
+      "No og:image on any sitemap URL",
+      "No independent destination or stay HTML pages in observed tree",
+      "Existing tools/build_public_articles.mjs projects approved neutral editorial content into static HTML; use it as architectural precedent and retain source ownership"
+    ],
+    "benchmark_sources": [
+      {
+        "url": "https://www.malawitourism.com/touring-malawi/",
+        "observed": "destination and itinerary coverage"
+      },
+      {
+        "url": "https://www.malawitourism.com/news-blogs/best-of-malawi-2027-brochure-now-available/",
+        "observed": "2027 travel directory"
+      },
+      {
+        "url": "https://mtc.mw/best-places-to-visit/",
+        "observed": "destination guide"
+      },
+      {
+        "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-malawi",
+        "observed": "destination editorial pillar"
+      },
+      {
+        "url": "https://www.lonelyplanet.com/articles/guide-to-malawi",
+        "observed": "practical guide"
+      },
+      {
+        "url": "https://visitmalawi.mw/travel-information/",
+        "observed": "practical tourism information"
+      },
+      {
+        "url": "https://www.bradtguides.com/product/malawi-9-pb/",
+        "observed": "specialist guidebook"
+      }
+    ],
+    "query_seed": {
+      "status": "CANDIDATE_NOT_MEASURED",
+      "count": 100,
+      "clusters": [
+        {
+          "cluster": "country-overview",
+          "target_path": "/",
+          "target_status": "existing",
+          "questions": [
+            "Malawi travel guide",
+            "Why visit Malawi?",
+            "Best places to visit in Malawi",
+            "What is Malawi famous for?",
+            "Is Malawi worth visiting?"
+          ]
+        },
+        {
+          "cluster": "itinerary",
+          "target_path": "/travel-guide/itineraries/",
+          "target_status": "candidate",
+          "questions": [
+            "Malawi one week itinerary",
+            "Malawi two week itinerary",
+            "Malawi safari and lake itinerary",
+            "How many days do you need in Malawi?",
+            "Malawi road trip itinerary"
+          ]
+        },
+        {
+          "cluster": "planning",
+          "target_path": "/travel-guide/",
+          "target_status": "candidate",
+          "questions": [
+            "Best time to visit Malawi",
+            "How to get to Malawi",
+            "How to travel around Malawi",
+            "Malawi travel costs",
+            "What to pack for Malawi"
+          ]
+        },
+        {
+          "cluster": "safety-practical",
+          "target_path": "/travel-guide/practical-information/",
+          "target_status": "candidate",
+          "questions": [
+            "Is Malawi safe for tourists?",
+            "Malawi visa requirements",
+            "What vaccines are recommended for Malawi?",
+            "Can I swim in Lake Malawi?",
+            "What currency do tourists use in Malawi?"
+          ]
+        },
+        {
+          "cluster": "lake-malawi",
+          "target_path": "/destinations/lake-malawi/",
+          "target_status": "candidate",
+          "questions": [
+            "Lake Malawi travel guide",
+            "Best beaches on Lake Malawi",
+            "Best time to visit Lake Malawi",
+            "Things to do on Lake Malawi",
+            "Where to stay on Lake Malawi"
+          ]
+        },
+        {
+          "cluster": "likoma-island",
+          "target_path": "/destinations/likoma-island/",
+          "target_status": "candidate",
+          "questions": [
+            "Likoma Island travel guide",
+            "How to get to Likoma Island",
+            "Best hotels on Likoma Island",
+            "Things to do on Likoma Island",
+            "Likoma Island beaches"
+          ]
+        },
+        {
+          "cluster": "cape-maclear",
+          "target_path": "/destinations/cape-maclear/",
+          "target_status": "candidate",
+          "questions": [
+            "Cape Maclear travel guide",
+            "Best lodges in Cape Maclear",
+            "Things to do in Cape Maclear",
+            "Cape Maclear snorkelling",
+            "How to get to Cape Maclear"
+          ]
+        },
+        {
+          "cluster": "mangochi",
+          "target_path": "/destinations/mangochi/",
+          "target_status": "candidate",
+          "questions": [
+            "Mangochi Malawi travel guide",
+            "Best resorts in Mangochi",
+            "Lake Malawi southern lakeshore accommodation",
+            "Things to do in Mangochi",
+            "Private lake houses in Mangochi"
+          ]
+        },
+        {
+          "cluster": "nkhata-bay",
+          "target_path": "/destinations/nkhata-bay/",
+          "target_status": "candidate",
+          "questions": [
+            "Nkhata Bay travel guide",
+            "Nkhata Bay accommodation",
+            "Things to do in Nkhata Bay",
+            "Nkhata Bay diving",
+            "How to get to Nkhata Bay"
+          ]
+        },
+        {
+          "cluster": "mulanje",
+          "target_path": "/destinations/mount-mulanje/",
+          "target_status": "candidate",
+          "questions": [
+            "Mount Mulanje hiking guide",
+            "Mount Mulanje trails",
+            "Best time to climb Mount Mulanje",
+            "Where to stay near Mount Mulanje",
+            "Mount Mulanje travel itinerary"
+          ]
+        },
+        {
+          "cluster": "liwonde",
+          "target_path": "/destinations/liwonde-national-park/",
+          "target_status": "candidate",
+          "questions": [
+            "Liwonde National Park safari",
+            "Best lodges in Liwonde National Park",
+            "Liwonde boat safari",
+            "Best time to visit Liwonde",
+            "Animals in Liwonde National Park"
+          ]
+        },
+        {
+          "cluster": "majete",
+          "target_path": "/destinations/majete-wildlife-reserve/",
+          "target_status": "candidate",
+          "questions": [
+            "Majete Wildlife Reserve travel guide",
+            "Majete safari lodges",
+            "Can you see the Big Five in Majete?",
+            "Best time to visit Majete",
+            "Majete versus Liwonde safari"
+          ]
+        },
+        {
+          "cluster": "nyika",
+          "target_path": "/destinations/nyika-national-park/",
+          "target_status": "candidate",
+          "questions": [
+            "Nyika National Park travel guide",
+            "Nyika Plateau wildlife",
+            "Nyika National Park accommodation",
+            "Best time to visit Nyika",
+            "Things to do on Nyika Plateau"
+          ]
+        },
+        {
+          "cluster": "zomba",
+          "target_path": "/destinations/zomba-plateau/",
+          "target_status": "candidate",
+          "questions": [
+            "Zomba Plateau travel guide",
+            "Best hikes on Zomba Plateau",
+            "Zomba accommodation",
+            "Things to do in Zomba",
+            "How to reach Zomba Plateau"
+          ]
+        },
+        {
+          "cluster": "stays",
+          "target_path": "/stays/",
+          "target_status": "candidate",
+          "questions": [
+            "Best hotels in Malawi",
+            "Best luxury lodges in Malawi",
+            "Best Lake Malawi resorts",
+            "Malawi safari camps",
+            "Malawi honeymoon accommodation"
+          ]
+        },
+        {
+          "cluster": "wildlife",
+          "target_path": "/wildlife.html",
+          "target_status": "existing",
+          "questions": [
+            "Malawi wildlife guide",
+            "Best safari parks in Malawi",
+            "What animals live in Malawi?",
+            "Malawi birdwatching guide",
+            "Where to see elephants in Malawi"
+          ]
+        },
+        {
+          "cluster": "flora",
+          "target_path": "/flora.html",
+          "target_status": "existing",
+          "questions": [
+            "Malawi flora guide",
+            "Malawi baobab trees",
+            "Malawi orchids",
+            "Malawi tea plantations",
+            "Where to see native plants in Malawi"
+          ]
+        },
+        {
+          "cluster": "culture",
+          "target_path": "/culture/the-unseen/",
+          "target_status": "existing",
+          "questions": [
+            "Malawi culture and traditions",
+            "Gule Wamkulu in Malawi",
+            "Malawi cultural heritage",
+            "Traditional beliefs in Malawi",
+            "Cultural experiences in Malawi"
+          ]
+        },
+        {
+          "cluster": "history",
+          "target_path": "/history.html",
+          "target_status": "existing",
+          "questions": [
+            "History of Malawi",
+            "Malawi independence history",
+            "Malawi historical sites",
+            "Livingstonia history Malawi",
+            "Malawi colonial history"
+          ]
+        },
+        {
+          "cluster": "food",
+          "target_path": "/taste.html",
+          "target_status": "existing",
+          "questions": [
+            "Traditional Malawi food",
+            "What to eat in Malawi",
+            "Malawian chambo fish",
+            "Malawi coffee and tea",
+            "Malawian cuisine guide"
+          ]
+        }
+      ],
+      "notes": "No search-volume, ranking, AI answer, conversion or demand claim. Candidate paths are not published or approved URL contracts. High-risk travel advice must use current authoritative sources. Use existing source catalogues and Editorial Center; do not create a competing scheduler."
+    },
+    "remaining": [
+      "privacy controller/jurisdiction and rights verification",
+      "dedicated Search Console and Bing access",
+      "pre-render destination/stay architecture and approved content validation",
+      "mobile LCP/TBT optimization",
+      "GEO citation benchmark",
+      "AI.HQ mirror/projection verification"
+    ]
+  },
+  "next_action": "Prepare reversible static destination/stay projection using existing catalogue and generator design, test route coverage and content parity; preserve prelaunch noindex and resolve legal release gate; verify dedicated GSC/Bing access and integrate only existing Timing OS."
+}
