@@ -1,0 +1,61 @@
+{
+  "event_id": "africa-guide-tribal-image-delivery-20261208",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-08T19:26:41Z",
+  "actor": "Project operator via feelmalawi-hue",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/44be68f5b4545dd2f623ab9ec44291c7c770b505"
+  },
+  "idempotency_key": "africa-guide-tribal-image-delivery-20261208",
+  "state_after": "PARTIAL",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "https://feelmalawi.com/culture/the-unseen/"
+  },
+  "hierarchy": {
+    "portfolio": "SIDE",
+    "project": "africa-guide",
+    "workstream": "Tribal / The Unseen",
+    "task": "Restore inaccessible photos",
+    "action": "Record verified public delivery"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48141590111",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48141954489",
+    "https://github.com/Feel-Malawi/malawiguide/blob/44be68f5b4545dd2f623ab9ec44291c7c770b505/operations/2026-12-08-tribal-image-repair.json",
+    "https://feelmalawi.com/culture/the-unseen/",
+    "https://feelmalawi.com/assets/images/tribal/manifest.json"
+  ],
+  "detail": {
+    "owner_decision": "africa-guide-v7-photo-workstream-reopened-owner-20261208",
+    "release_commit": "44be68f5b4545dd2f623ab9ec44291c7c770b505",
+    "deployed_revision": "eb4b3f1f6d3feebf50e3a869cdf92439096c7c89",
+    "provider_run": 48141954489,
+    "public_html_sha256": "f2c663a462e0f294f539bdf061f579e776bd6416cddb4397d1190396ad0921e8",
+    "exact_release_files": 14,
+    "staged_browser_checks": 34,
+    "viewports": [
+      390,
+      1440
+    ],
+    "public_image_elements": 29,
+    "public_image_http_and_decode_pass": 28,
+    "local_placements": 17,
+    "local_http_and_decode_pass": 17,
+    "new_unique_assets": 11,
+    "new_placement_hash_match": 12,
+    "remaining_external_placements": 12,
+    "remaining_external_decode_pass": 11,
+    "missing_image": "heritage-photo-27 Mulhako wa Alhomwe festival 2014 HTTP 404; official source link preserved; no verified reusable exact-event photograph found",
+    "editorial_visual_backlog": "40 requests across 13 articles and Art Edition not reconciled in full by this scoped page repair",
+    "noindex_retained": true,
+    "additional_cost_eur": 0,
+    "qa_incidents": "Two staging tests initially failed due to fallback count and the intentional licensed-hero display toggle; fixed and passed. Subsequent deploy superseded initial cancelled release run and includes exact release files. NOAA workflow notifications separate."
+  },
+  "next_action": "Maintain remaining third-party photo links; reconcile the remaining Alhomwe photo and editorial visual backlog; return compact receipt to HQ; no duplicate workflow."
+}
