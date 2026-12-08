@@ -1,21 +1,10 @@
 {
   "project_id": "africa-guide",
-  "event_type": "DECISION_RECORDED",
-  "event_id": "masks-malawi-only-owner-20261208",
-  "occurred_at": "2026-12-08T17:45:22.195Z",
-  "source": {
-    "kind": "PROJECT_CHAT",
-    "ref": "Owner: tutta la sezione è dedicata a maschere malawiane non africane"
-  },
-  "supersedes": "masks-costumes-pan-African-expansion",
-  "scope": "Malawian masks and costumes only; remove foreign atlas cards, comparisons and non-Malawian artist; preserve route and existing layout",
-  "counts": {
-    "atlas": 9,
-    "section_unique_photos": 13
-  },
-  "budget_eur": 0,
-  "verification": {
-    "atlas_client_syntax": "PASS",
-    "foreign_tradition_labels_absent": true
-  }
+  "owner_instruction": "tutta la sezione è dedicata a maschere malawiane non africane",
+  "state": "MALAWI_ONLY",
+  "atlas_photos": 8,
+  "section_photos": 12,
+  "removed": "Foreign traditions and Nyau dancers photograph taken in Zambia",
+  "evidence": "https://commons.wikimedia.org/wiki/File:Nyau_dancers.jpg",
+  "budget_eur": 0
 }

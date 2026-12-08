@@ -260,41 +260,6 @@
       ]
     },
     {
-      "id": "nyau-dancers",
-      "title": "File:Nyau dancers.jpg",
-      "label": "Nyau dancers in performance",
-      "tradition": "Chewa / Nyau",
-      "place": "Chewa tradition · see photograph record",
-      "form": "Performance",
-      "region": "Southern & Eastern Africa",
-      "caption": "Nyau dancers in performance · Chewa tradition · see photograph record",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Nyau_dancers.jpg",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Nyau_dancers.jpg",
-      "author": "SebastiaanMatla",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source_sha256": "e287ed1e8f765ac79df11a3a41b9e176260324a18c55d376e16c51388c34ef9a",
-      "source_width": 5184,
-      "source_height": 3456,
-      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
-      "variants": [
-        {
-          "path": "assets/images/masks-art/atlas/nyau-dancers-480.jpg",
-          "bytes": 45507,
-          "sha256": "b3576aebf0f607019de5b0cd12e2687ab47ca3e30422752b24bfb9a718705a86",
-          "width": 480,
-          "height": 320
-        },
-        {
-          "path": "assets/images/masks-art/atlas/nyau-dancers-1440.jpg",
-          "bytes": 355538,
-          "sha256": "5e28dde674f898e60877b4a44f311f43fa7c43550beb008522f288e075a91a9d",
-          "width": 1440,
-          "height": 960
-        }
-      ]
-    },
-    {
       "id": "gule-archive-4",
       "title": "File:Gule wamkulu, the big dance (4).jpg",
       "label": "Gule Wamkulu · costume and movement",
