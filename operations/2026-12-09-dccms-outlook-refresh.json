@@ -1,0 +1,49 @@
+{
+  "event_id": "africa-guide-dccms-outlook-refresh-20261209",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-08T23:43:28.0994386Z",
+  "actor": "Project operator via feelmalawi-hue",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/eb6c55a3f871b9b10942f6d21ca3ef433139f583"
+  },
+  "idempotency_key": "africa-guide-dccms-outlook-refresh-20261209",
+  "state_after": "OFFICIAL_SUMMARY_PUBLIC_HTTP_VERIFIED_RUNTIME_PARTIAL",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing Pages and public live/snapshot.json"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48189204403",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48189382030",
+    "https://www.metmalawi.gov.mw/products/daily-forecast/weather-forecast-09th-december-2026/",
+    "https://www.metmalawi.gov.mw/products/five-day-weather-forecast/five-day-weather-forecast-issued-on-07th-december-2026/"
+  ],
+  "detail": {
+    "scope": "Current dated official indexed page summaries; no new model acquisition or autonomous cutover",
+    "source_blob": "c3c1749e95e96d65651a90d46a9ae3d86aefff35",
+    "public_sha256": "065e96674811d972b6804031fba97ec3ae73ae4b8c5cdbd6387d5a13932ffa93",
+    "source_public_exact_bytes": true,
+    "source_revision": "eb6c55a3f871b9b10942f6d21ca3ef433139f583",
+    "qa_revision": "ec71c7cd9813570dbcda2f25f60d3628815a16a0",
+    "qa_job": 147912884516,
+    "forecast_date": "2026-12-09",
+    "five_day_issue": "2026-12-07",
+    "previous_model_unchanged": true,
+    "locations": 16,
+    "hourly_records": 1168,
+    "previous_model_fetched_at": "2026-12-08T19:17:43.433925Z",
+    "previous_cautions_preserved": 2,
+    "regional_values_omitted": true,
+    "official_pdf_direct_access": "NOT_VERIFIED",
+    "active_CAP": "NOT_VERIFIED",
+    "display_cutoff": "2026-12-09T22:00:00Z (conservative display recheck only; not official warning expiry)",
+    "runtime": "NOT_VERIFIED; no new scheduler",
+    "budget_eur": 0
+  },
+  "next_action": "Refresh NOAA under the existing authorized pipeline when due; verify complete original DCCMS bulletin, CAP and actual scheduled P0 cycle. Keep conservative warnings and no all-clear. Source-bound HQ mirror receipt separately."
+}
