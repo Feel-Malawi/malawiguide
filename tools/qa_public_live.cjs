@@ -341,4 +341,29 @@ async function finalLaunchLiveAudit(){
  await launchPrivacyNetworkAudit();
 }
 
-(process.env.FM_QA_FULL==="1"?fullAudit():process.env.FM_QA_WEATHER==="1"?weatherAudit():process.env.FM_QA_HEADER==="1"?responsiveHeaderAudit():process.env.FM_QA_MASTER==="1"?masterReleaseAudit():process.env.FM_QA_PERF==="1"?masterPerformanceAudit():process.env.FM_QA_IMAGE==="1"?masterImageDerivatives():process.env.FM_QA_POST_OPTIMIZATION==="1"?masterPostOptimizationAudit():process.env.FM_QA_MOBILE_IMAGES==="1"?mobileDestinationImageAudit():process.env.FM_QA_MOBILE_RELEASE==="1"?mobileDestinationReleaseAudit():process.env.FM_QA_EXTERNAL_IMAGES==="1"?externalImageLocalizationAudit():process.env.FM_QA_EXTERNAL_RELEASE==="1"?externalImageReleaseAudit():process.env.FM_QA_PRIVACY==="1"?launchPrivacyNetworkAudit():process.env.FM_QA_PRELOAD_CANDIDATE==="1"?heroPreloadCandidateAudit():finalLaunchLiveAudit()).catch(e=>{console.error(e);process.exitCode=1;});
+
+async function tribalCandidateAudit(){
+ const baseline=await bytes('https://raw.githubusercontent.com/Feel-Malawi/malawiguide/5cbc7b81c197c68109450476f2b1e22fc0b34de2/culture/the-unseen/index.html');
+ const targets={"heritage-photo-02":"assets/images/masks-art/atlas/gule-archive-main-1440.jpg","heritage-photo-03":"assets/images/masks-art/gule-wamkulu-1600.jpg","heritage-photo-04":"assets/images/masks-art/gule-mask-1600.jpg","heritage-photo-05":"assets/images/masks-art/chewa-mask-1600.jpg","heritage-photo-07":"assets/images/commons-originals/294f5dc53cb2b98751c1c5c614860d7c3123730440233f0512f77b35e293c313.jpg"};
+ const re=/<img\b(?:[^>"']|"[^"]*"|'[^']*')*>/gi;
+ const before=baseline.toString('utf8');let changed=0;
+ const candidate=before.replace(re,t=>{const id=t.match(/\sid="([^"]*)"/)?.[1];if(!targets[id])return t;changed++;const p='../../'+targets[id];return t.replace(/(\s)(src|data-alternate)="[^"]*"/g,(_,s,k)=>s+k+'="'+p+'"')});
+ assert.equal(changed,5);assert.equal(before.replace(re,''),candidate.replace(re,''));assert.ok(candidate.includes('noindex,nofollow'));
+ const imageBodies=new Map();for(const p of Object.values(targets))imageBodies.set('/'+p,await bytes(origin+p));
+ const browser=await chromium.launch({channel:'chrome',headless:true});
+ try{for(const width of [390,1440]){
+ const context=await browser.newContext({viewport:{width,height:844},isMobile:width===390,hasTouch:width===390,reducedMotion:'reduce'});
+ const page=await context.newPage();let errors=[];page.on('pageerror',e=>errors.push(String(e.message)));
+ await page.route('**/*',async route=>{const req=route.request(),u=new URL(req.url());
+ if(req.resourceType()==='document'&&u.pathname==='/culture/the-unseen/')return route.fulfill({status:200,contentType:'text/html; charset=utf-8',body:candidate});
+ if(u.origin===new URL(origin).origin&&imageBodies.has(u.pathname))return route.fulfill({status:200,contentType:'image/jpeg',body:imageBodies.get(u.pathname)});
+ if(['image','font','media'].includes(req.resourceType())||u.origin!==new URL(origin).origin)return route.abort();return route.continue();});
+ await page.goto(origin+'culture/the-unseen/?tribal-candidate=1',{waitUntil:'domcontentloaded'});
+ assert.equal(await page.locator('img').count(),29);
+ for(const [id,p] of Object.entries(targets)){const loc=page.locator('#'+id);await loc.scrollIntoViewIfNeeded();const v=await loc.evaluate(async el=>{await el.decode();return {w:el.naturalWidth,h:el.naturalHeight,visible:!el.hidden&&el.getBoundingClientRect().width>0,src:new URL(el.currentSrc).pathname,credit:el.closest('figure').querySelector('figcaption').textContent.trim()}});assert.ok(v.w>0&&v.h>0&&v.visible&&v.credit);assert.equal(v.src,'/'+p);console.log('TRIBAL_IMAGE_PASS '+JSON.stringify({width,id,...v}));}
+ assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+3));assert.deepEqual(errors,[]);await context.close();
+ }}finally{await browser.close()}
+ console.log('TRIBAL_CANDIDATE_PASS '+JSON.stringify({base:'5cbc7b81c197c68109450476f2b1e22fc0b34de2',candidateSHA256:hash(Buffer.from(candidate)),images:5,viewports:2}));
+}
+
+(process.env.FM_QA_TRIBAL==='0'?(process.env.FM_QA_FULL==="1"?fullAudit():process.env.FM_QA_WEATHER==="1"?weatherAudit():process.env.FM_QA_HEADER==="1"?responsiveHeaderAudit():process.env.FM_QA_MASTER==="1"?masterReleaseAudit():process.env.FM_QA_PERF==="1"?masterPerformanceAudit():process.env.FM_QA_IMAGE==="1"?masterImageDerivatives():process.env.FM_QA_POST_OPTIMIZATION==="1"?masterPostOptimizationAudit():process.env.FM_QA_MOBILE_IMAGES==="1"?mobileDestinationImageAudit():process.env.FM_QA_MOBILE_RELEASE==="1"?mobileDestinationReleaseAudit():process.env.FM_QA_EXTERNAL_IMAGES==="1"?externalImageLocalizationAudit():process.env.FM_QA_EXTERNAL_RELEASE==="1"?externalImageReleaseAudit():process.env.FM_QA_PRIVACY==="1"?launchPrivacyNetworkAudit():process.env.FM_QA_PRELOAD_CANDIDATE==="1"?heroPreloadCandidateAudit():finalLaunchLiveAudit()):tribalCandidateAudit()).catch(e=>{console.error(e);process.exitCode=1;});
