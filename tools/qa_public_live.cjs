@@ -294,4 +294,11 @@ async function externalImageLocalizationAudit(){
  console.log('EXTERNAL_IMAGE_CANDIDATE_COMPLETE '+JSON.stringify({checks:findings.length,base:m.base_revision,source:m.source_html_sha256,candidate:m.candidate_html_sha256}));assert.equal(findings.length,2);
 }
 
-(process.env.FM_QA_FULL==="1"?fullAudit():process.env.FM_QA_WEATHER==="1"?weatherAudit():process.env.FM_QA_HEADER==="1"?responsiveHeaderAudit():process.env.FM_QA_MASTER==="1"?masterReleaseAudit():process.env.FM_QA_PERF==="1"?masterPerformanceAudit():process.env.FM_QA_IMAGE==="1"?masterImageDerivatives():process.env.FM_QA_POST_OPTIMIZATION==="1"?masterPostOptimizationAudit():process.env.FM_QA_MOBILE_IMAGES==="1"?mobileDestinationImageAudit():process.env.FM_QA_MOBILE_RELEASE==="1"?mobileDestinationReleaseAudit():externalImageLocalizationAudit()).catch(e=>{console.error(e);process.exitCode=1;});
+
+async function externalImageReleaseAudit(){
+ const fs=require('node:fs');const m=JSON.parse(fs.readFileSync('tools/qa-external-candidate/manifest.json','utf8'));for(const name of ['index.html','design-v7.html'])assert.equal(hash(await bytes(origin+name)),m.candidate_html_sha256,name);
+ const checks=[];for(const a of m.assets)for(const v of a.variants){const b=await bytes(origin+v.path);assert.equal(hash(b),v.sha256);assert.equal(b.length,v.size);checks.push({key:a.key,path:v.path,size:b.length,hashMatch:true});}
+ console.log('EXTERNAL_IMAGE_PRODUCTION_PASS '+JSON.stringify({checks,revision:'3f1965959e8fbf275b6180002a74a948f9dea451'}));await masterPerformanceAudit();
+}
+
+(process.env.FM_QA_FULL==="1"?fullAudit():process.env.FM_QA_WEATHER==="1"?weatherAudit():process.env.FM_QA_HEADER==="1"?responsiveHeaderAudit():process.env.FM_QA_MASTER==="1"?masterReleaseAudit():process.env.FM_QA_PERF==="1"?masterPerformanceAudit():process.env.FM_QA_IMAGE==="1"?masterImageDerivatives():process.env.FM_QA_POST_OPTIMIZATION==="1"?masterPostOptimizationAudit():process.env.FM_QA_MOBILE_IMAGES==="1"?mobileDestinationImageAudit():process.env.FM_QA_MOBILE_RELEASE==="1"?mobileDestinationReleaseAudit():process.env.FM_QA_EXTERNAL_IMAGES==="1"?externalImageLocalizationAudit():externalImageReleaseAudit()).catch(e=>{console.error(e);process.exitCode=1;});
