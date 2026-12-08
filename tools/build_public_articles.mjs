@@ -2,6 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {buildCataloguePreview} from './catalogue_preview.mjs';
 function buildPages(feed,sitemap){
 const base="https://feelmalawi.com/",esc=x=>String(x).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"),validUrl=x=>typeof x==="string"&&/^https:\/\/[a-z0-9.-]+(?::\d+)?(?:[/?#][^\s<>"']*)?$/i.test(x),iso=x=>typeof x==="string"&&/^\d{4}-\d{2}-\d{2}(?:T.*)?$/.test(x)&&Number.isFinite(Date.parse(x));
 if(feed?.schemaVersion!==1||!iso(feed.updatedAt)||!Array.isArray(feed.articles))throw Error("Invalid editorial feed");
@@ -17,10 +18,17 @@ const urls=[base+"journal/",...sorted.map(urlFor)];pages["sitemap.xml"]=stripped
 return pages}
 export {buildPages};
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
+ if(process.argv[2]==='--catalogue-preview'){
+  if(process.argv.length!==4)throw Error('Provide exactly one new output directory outside the repository');
+  const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+  const result=buildCataloguePreview(path.join(root,'index.html'),process.argv[3],root);
+  console.log(JSON.stringify({...result,paths:undefined},null,2));
+ }else{
  const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..'),check=process.argv.includes('--check'),read=p=>fs.readFileSync(path.join(root,p),'utf8');
  const pages=buildPages(JSON.parse(read('editorial.json')),read('sitemap.xml'));
  const journal=path.join(root,'journal');
  if(fs.existsSync(journal))for(const d of fs.readdirSync(journal,{withFileTypes:true})){if(d.isDirectory()&&!Object.hasOwn(pages,'journal/'+d.name+'/index.html'))throw Error('Stale journal projection; reconcile removed article before release: '+d.name)}
  for(const [p,s] of Object.entries(pages)){const dest=path.join(root,p);if(check){if(!fs.existsSync(dest)||fs.readFileSync(dest,'utf8')!==s)throw Error('Stale generated page: '+p)}else{fs.mkdirSync(path.dirname(dest),{recursive:true});fs.writeFileSync(dest,s,'utf8')}}
  console.log('Verified public journal projection:',Object.keys(pages).length,'files');
+ }
 }

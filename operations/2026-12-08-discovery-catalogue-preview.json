@@ -1,0 +1,64 @@
+{
+  "event_id": "africa-guide-discovery-catalogue-preview-20261208",
+  "project_id": "africa-guide",
+  "event_type": "ACTION_RECORDED",
+  "occurred_at": "2026-12-08T15:35:08.492Z",
+  "actor": "Project operator",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/c58acedbea8e8b3699d85bbfd71281fac397919a"
+  },
+  "idempotency_key": "africa-guide-discovery-catalogue-preview-20261208",
+  "state_after": "OFFLINE_PREVIEW_TESTED_RELEASE_BLOCKED",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/blob/c58acedbea8e8b3699d85bbfd71281fac397919a/operations/2026-12-08-discovery-audit.json",
+    "https://github.com/Feel-Malawi/malawiguide/blob/c58acedbea8e8b3699d85bbfd71281fac397919a/index.html"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing publisher; offline preview only"
+  },
+  "detail": {
+    "source_sha256": "3764dacd0c71083be4593e12d5b9bb54fadd57790ced7192b642680778dad7be",
+    "implementation": "Extend tools/build_public_articles.mjs with explicit --catalogue-preview <new output directory outside repository>. Helper and test under existing excluded tools directory. No separate runtime, data store, scheduler or public pages.",
+    "observed": {
+      "candidate_pages": 100,
+      "destinations": 40,
+      "stays": 60,
+      "malawi": 99,
+      "cross_border": 1,
+      "duplicate_paths": 0,
+      "contact_corrections_processed": 17,
+      "without_research_sections": 41,
+      "tests_pass": 4,
+      "tests_fail": 0,
+      "journal_output_byte_parity_files": 11,
+      "all_preview_pages_noindex": true
+    },
+    "limitations": [
+      "Source-literal extraction is not full live JavaScript rendering parity; later runtime mutations and 41 candidates without detail sections need reconciliation.",
+      "Preview layout is text-first, based on journal styling, not an approved replacement of V7 visual design.",
+      "No source images, media rights, fresh operator facts, or rich-result eligibility certified.",
+      "Production HTML, sitemap, DNS, settings, and scheduler are unchanged; noindex release gate stays.",
+      "Budget observed: organization net USD 0, four zero caps, Cloudflare Free Website."
+    ],
+    "decision_gate": "PASS scoped existing domain launch decision; no release authorization inferred",
+    "test_command": "node --test tools/catalogue_preview.test.mjs",
+    "preview_command": "node tools/build_public_articles.mjs --catalogue-preview /tmp/feelmalawi-catalogue-review",
+    "rebase": {
+      "parent": "fbe027dd91af9c16cb542dbad32aa9dfd4bfdb4e",
+      "verified_unchanged_source_blobs": {
+        "index": "3a918fa230d1b71f9f3b4e6b3483c4ed7ee90413",
+        "existing_publisher": "1594e884052d9d19b0977b4a92e8800bdf072e67",
+        "editorial": "10b90385e292863564041a91a33640ee34d60a64",
+        "sitemap": "28c5d7f2a3524bd13824048f5514d7dc859ddb95",
+        "jekyll_config": "865fac9e28d78e54a828eb8bd43f064b8da3d2cf"
+      },
+      "concurrent_change": "live/snapshot.json, preserved"
+    }
+  },
+  "next_action": "Reconcile later runtime updates and enrich source-backed thin candidates; compare actual rendered content; add approved visual assets and canonical links; keep generated pages offline until privacy/rights and publication gates pass; use existing publisher only."
+}
