@@ -1,0 +1,206 @@
+{
+  "event_id": "africa-guide-discovery-catalogue-reconciliation-20261208",
+  "project_id": "africa-guide",
+  "event_type": "ACTION_RECORDED",
+  "occurred_at": "2026-12-08T16:59:20.824Z",
+  "actor": "Project operator",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/59a0aff9f728de928bff17508b386a92d4b04cd1"
+  },
+  "idempotency_key": "africa-guide-discovery-catalogue-reconciliation-20261208",
+  "parent_event_id": "africa-guide-discovery-catalogue-preview-20261208",
+  "state_after": "OFFLINE_RECONCILIATION_TESTED_RELEASE_BLOCKED",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/blob/9a2b42b67fc44cbc23d0d5d112d54dfa612985fd/index.html",
+    "https://www.malawitourism.com/regions/north-malawi/mzuzu/",
+    "https://buariverlodge.com/",
+    "https://www.ulisabaylodge.com/",
+    "https://www.likomaexpress.com/about",
+    "https://support.google.com/business/answer/13763036?hl=en-GB"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing publisher offline preview only"
+  },
+  "detail": {
+    "source_sha256": "be203427b126bd92010a4cb3fd50e848142527d45413dd7c883846209aa099e9",
+    "source_blob": "1f8f94809e72e48979ed3e105afd0dcfdc6ab3a6",
+    "implementation": "Reconcile existing data-literal selection, extras, promotions, regional grouping, named overrides, research append blocks and operator corrections in existing preview generator. No runtime execution of public app, no new content database or new scheduler.",
+    "observed": {
+      "candidate_pages": 100,
+      "destinations": 40,
+      "stays": 60,
+      "previous_without_sections": 41,
+      "current_without_sections": 1,
+      "review_status_counts": {
+        "DETAIL_RECOVERED_REVIEW_REQUIRED": 73,
+        "THIN_SOURCE_REVIEW_REQUIRED": 24,
+        "OPERATOR_STATUS_REVIEW_REQUIRED": 3
+      },
+      "tests_pass": 6,
+      "tests_fail": 0
+    },
+    "review_queue": [
+      {
+        "id": "mzuzu",
+        "status": "THIN_SOURCE_REVIEW_REQUIRED"
+      },
+      {
+        "id": "africawildtruck-camp-lodge",
+        "status": "THIN_SOURCE_REVIEW_REQUIRED"
+      },
+      {
+        "id": "amaryllis-hotel",
+        "status": "THIN_SOURCE_REVIEW_REQUIRED"
+      },
+      {
+        "id": "bua-river-lodge",
+        "status": "OPERATOR_STATUS_REVIEW_REQUIRED"
+      },
+      {
+        "id": "butterfly-space",
+        "status": "THIN_SOURCE_REVIEW_REQUIRED"
+      },
+      {
+        "id": "chelinda-camp",
+        "status": "THIN_SOURCE_REVIEW_REQUIRED"
+      },
+      {
+        "id": "domwe-island-adventure-camp",
+        "status": "THIN_SOURCE_REVIEW_REQUIRED"
+      },
+      {
+        "id": "kachenga-bush-camp",
+        "status": "THIN_SOURCE_REVIEW_REQUIRED"
+      },
+      {
+        "id": "kande-beach",
+        "status": "THIN_SOURCE_REVIEW_REQUIRED"
+      },
+      {
+        "id": "kara-o-mula-country-lodge",
+        "status": "THIN_SOURCE_REVIEW_REQUIRED"
+      },
+      {
+        "id": "kumbali-lake-retreat",
+        "status": "THIN_SOURCE_REVIEW_REQUIRED"
+      },
+      {
+        "id": "luwawa-forest-lodge",
+        "status": "THIN_SOURCE_REVIEW_REQUIRED"
+      },
+      {
+        "id": "mango-drift",
+        "status": "OPERATOR_STATUS_REVIEW_REQUIRED"
+      },
+      {
+        "id": "mayoka-village",
+        "status": "THIN_SOURCE_REVIEW_REQUIRED"
+      },
+      {
+        "id": "mgoza-lodge",
+        "status": "THIN_SOURCE_REVIEW_REQUIRED"
+      },
+      {
+        "id": "mushroom-farm-eco-lodge",
+        "status": "THIN_SOURCE_REVIEW_REQUIRED"
+      },
+      {
+        "id": "ndomo-private-house",
+        "status": "THIN_SOURCE_REVIEW_REQUIRED"
+      },
+      {
+        "id": "njaya-lodge",
+        "status": "THIN_SOURCE_REVIEW_REQUIRED"
+      },
+      {
+        "id": "nkwichi-lodge",
+        "status": "THIN_SOURCE_REVIEW_REQUIRED"
+      },
+      {
+        "id": "norman-carr-cottage",
+        "status": "THIN_SOURCE_REVIEW_REQUIRED"
+      },
+      {
+        "id": "president-hotel-at-umodzi-park",
+        "status": "THIN_SOURCE_REVIEW_REQUIRED"
+      },
+      {
+        "id": "rafiki-safari-camp",
+        "status": "THIN_SOURCE_REVIEW_REQUIRED"
+      },
+      {
+        "id": "sunbird-chintheche",
+        "status": "THIN_SOURCE_REVIEW_REQUIRED"
+      },
+      {
+        "id": "sunbird-livingstonia-beach",
+        "status": "THIN_SOURCE_REVIEW_REQUIRED"
+      },
+      {
+        "id": "sunbird-mount-soche",
+        "status": "THIN_SOURCE_REVIEW_REQUIRED"
+      },
+      {
+        "id": "thumbi-view-lodge",
+        "status": "THIN_SOURCE_REVIEW_REQUIRED"
+      },
+      {
+        "id": "ulisa-bay-lodge",
+        "status": "OPERATOR_STATUS_REVIEW_REQUIRED"
+      }
+    ],
+    "source_research": [
+      {
+        "id": "mzuzu",
+        "source": "https://www.malawitourism.com/regions/north-malawi/mzuzu/",
+        "finding": "Tourism guide identifies Mzuzu as a northern service hub with market, shops, banks and fuel; potential source-backed planning detail; no current flight claims or new public copy."
+      },
+      {
+        "id": "bua-river-lodge",
+        "source": "https://buariverlodge.com/",
+        "finding": "Operator announces reopening in August 2026; accommodation availability not verified."
+      },
+      {
+        "id": "ulisa-bay-lodge",
+        "source": "https://www.ulisabaylodge.com/",
+        "finding": "Former owners announce sale and renaming to Ulisa Bay Resort and warn old website details and some photographs are outdated. Current operator website/contact unverified."
+      },
+      {
+        "id": "mango-drift",
+        "source": "https://www.likomaexpress.com/about",
+        "finding": "Ferry operator describes functioning restaurant/bar and landing arrangements at Mango Drift. Own-site reachability/authority and booking availability not certified."
+      },
+      {
+        "id": "google-business-profile",
+        "source": "https://support.google.com/business/answer/13763036?hl=en-GB",
+        "finding": "Gmail requests verification. Official eligibility requires in-person contact during stated hours; online-only brands ineligible. Do not invent physical presence or pursue verification without eligibility evidence. Search Console remains independent."
+      }
+    ],
+    "limitations": [
+      "Classification is a source-specific heuristic, not editorial approval or complete browser-render parity; generic planning content does not qualify as researched detail.",
+      "No changes to public HTML, sitemap, photos, analytics, DNS, operator listings, or scheduler. No new public pages. Noindex retained.",
+      "27 candidates need content/operator research. Media rights, privacy and approval gates open.",
+      "Organization usage report net USD 0; four enforced zero budgets; Cloudflare Free Website."
+    ],
+    "decision_gate": "PASS scoped offline preview source maintenance only",
+    "tested_file_sha256": {
+      "tools/catalogue_preview.mjs": "5120f7b3867b98e1de252ac4ea74d92e8e4288a326f16034193d395ace137bbe",
+      "tools/catalogue_preview.test.mjs": "0113900e293a64dacb86469a842b11f4a3d0daf926094dc2e0b8b631b7ac4a8b"
+    },
+    "rebase": {
+      "parent": "59a0aff9f728de928bff17508b386a92d4b04cd1",
+      "previous_candidate": "1c35e8374d6e8fcbbfc00beb2257e145f62b372d",
+      "tests": "6/6 repeated on latest index source",
+      "counts": "100 pages; 73/24/3; 1 without sections unchanged",
+      "concurrent_changes": "preserved",
+      "latest_parent": "30878c391cb28d778259185f88ab7e8ec8b8a1d3",
+      "latest_index_blob_unchanged": "1f8f94809e72e48979ed3e105afd0dcfdc6ab3a6"
+    }
+  },
+  "next_action": "Use existing source catalogue to address 24 thin records and 3 operator status reviews, verify exact rendered V7 parity and approved visual assets; resolve legal release, GSC/Bing access and AI.HQ mirror."
+}

@@ -36,37 +36,104 @@ function editorialLiteral(html){
  });
  return JSON.parse(tokens);
 }
+function parseDataLiteral(source){
+ // Deliberately restricted data grammar: strings and JSON-like object keys.
+ // Never eval HTML or run the public app.
+ const normalized=source.replace(/"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|[A-Za-z_$][\w$]*(?=\s*:)/g,t=>{
+  if(t[0]==='"')return t;
+  if(t[0]==="'"){if(t.includes('\\'))throw Error('Unsupported literal escape');return JSON.stringify(t.slice(1,-1));}
+  return JSON.stringify(t);
+ });
+ return JSON.parse(normalized);
+}
+function exactBlock(html,start,end){
+ const i=html.indexOf(start);if(i<0||html.indexOf(start,i+start.length)>=0)throw Error('Missing/ambiguous source block '+start);
+ const j=html.indexOf(end,i+start.length);if(j<0)throw Error('Unterminated block '+start);
+ return html.slice(i+start.length,j);
+}
 export function catalogueCandidates(html){
  const raw=html.match(/\bconst raw=`([^\x60]*?)`;/s);
  if(!raw||raw[1].includes('${'))throw Error('Invalid raw catalogue');
- const originalEditorial=editorialLiteral(html),research=jsonDeclaration(html,'mgResearch'),selection=jsonDeclaration(html,'mgStaySelection'),added=jsonDeclaration(html,'mgStayNewV7'),corrections=jsonDeclaration(html,'mgContactCorrectionsV7');
- const rows=new Map();
+ const originalEditorial=editorialLiteral(html),research=jsonDeclaration(html,'mgResearch'),selection=jsonDeclaration(html,'mgStaySelection'),added=jsonDeclaration(html,'mgStayNewV7'),promoted=jsonDeclaration(html,'mgStayPromotedV7'),groups=jsonDeclaration(html,'mgStayRegionsV7'),corrections=jsonDeclaration(html,'mgContactCorrectionsV7');
+ const extras=parseDataLiteral('{'+exactBlock(html,'const mgStayExtras={','\n};')+'}');
+ const rows=new Map(), byName=new Map(), addedNames=new Set();
+ const genericNote='Confirm current operation, room types, rates and transport directly with the operator.';
+ const genericPromoted='Confirm current operation, rooms, rates and transfers with the operator.';
+ const stayPlanning='Review the original property gallery and confirm rates, cancellation terms, room or unit details, safety and accessibility before travel. Follow travel-health guidance on freshwater exposure.';
  function add(name,cat,region,desc,url,location=null,collection=null){
   const id=slug(name);if(!name||!id||!desc||!validUrl(url)||rows.has(id))throw Error('Invalid/duplicate catalogue row '+id);
-  rows.set(id,{id,name,cat,region,desc,url,location,collection,country:region==='Cross-border'?'Mozambique':'Malawi',affiliate:name==='Conforzi Lake House'||name==='Conforzi Beach House'});
+  const r={id,name,cat,region,desc,url,location,collection,country:region==='Cross-border'?'Mozambique':'Malawi',affiliate:name==='Conforzi Lake House'||name==='Conforzi Beach House'};
+  rows.set(id,r);byName.set(name,r);
  }
  for(const line of raw[1].split('\n').filter(Boolean)){const a=line.split('|');if(a.length!==5)throw Error('Invalid base row');add(...a);}
- for(const a of added){const [name,location,region,collection,desc,url]=a;add(name,'Stays',region,desc,url,location,collection);}
- for(const r of rows.values()){
-  const source=research[r.name],p=selection[r.name];
-  if(p){r.location=p.location;r.collection=p.collection;r.desc=p.description;r.url=p.url;}
-  r.sections=(source?.sections||[]).filter(s=>Array.isArray(s)&&s.length===2&&s.every(v=>typeof v==='string'&&v.trim()));
-  if(p?.note)r.sections.push(['Before choosing',p.note]);
-  else if(Array.isArray(originalEditorial[r.name])){const labels=r.cat==='Stays'?['The setting','The experience','Plan your visit']:['The story','What to see & do','Plan your visit'];for(const [i,t] of originalEditorial[r.name].entries())if(typeof t==='string'&&t.trim()&&labels[i])r.sections.push([labels[i],t]);}
-  r.sources=unique([r.url,...(source?.sources||[]),...(p?.sources||[])]).filter(validUrl);
-  r.relatedNames=source?.related||[];
+ // Reconcile the original selection and extra records in their V7 order.
+ for(const [name,p] of Object.entries(selection)){
+  const r=byName.get(name);if(!r)throw Error('Missing selected stay '+name);
+  originalEditorial[name]=[p.description,'Location: '+p.location+'. '+p.note,stayPlanning];
+  research[name]={sources:[p.url,...p.sources],sections:[['Why consider this stay',p.description],['Before choosing',p.note]],related:[...rows.values()].filter(x=>x.name!==name&&x.cat==='Stays'&&x.region===r.region).slice(0,3).map(x=>x.name)};
  }
+ for(const [name,p] of Object.entries(extras)){
+  if(!byName.has(name))throw Error('Missing extra stay '+name);
+  originalEditorial[name]=[p.description,'Location: '+p.location+'. '+p.note,'Contact the operator or host through the original listing. Confirm all details before arranging transport. Follow current travel-health guidance.'];
+  research[name]={sources:[p.url,...p.sources],sections:[['Accommodation details',p.description],['Planning notes',p.note]],related:p.related};
+ }
+ // Named assignments and append-only research deltas are parsed from the
+ // actual public source, not copied into a competing catalogue.
+ for(const m of html.matchAll(/^mgResearch\['([^']+)'\]\.related=(\[[^\n]*\]);$/gm)){
+  if(!research[m[1]])throw Error('Missing related source '+m[1]);research[m[1]].related=parseDataLiteral(m[2]);
+ }
+ const specificEditorial=html.match(/^editorial\['Sunbird Ku Chawe'\]=(\[[^\n]*\]);$/m);
+ const specificResearch=html.match(/^mgResearch\['Sunbird Ku Chawe'\]=(\{[^\n]*\});$/m);
+ if(!specificEditorial||!specificResearch)throw Error('Missing existing Ku Chawe override');
+ originalEditorial['Sunbird Ku Chawe']=parseDataLiteral(specificEditorial[1]);research['Sunbird Ku Chawe']=parseDataLiteral(specificResearch[1]);
+ for(const a of added){
+  const [name,location,region,collection,desc,url]=a;add(name,'Stays',region,desc,url,location,collection);addedNames.add(name);
+  const note=genericNote+(region==='Cross-border'?' Check entry requirements, customs and boat transfers before travel.':'');
+  originalEditorial[name]=[desc,'Compare the published accommodation and activities to your itinerary.',note];
+  research[name]={sources:[url],sections:[],related:[]};selection[name]={location,collection,description:desc,note,url,sources:[url]};
+ }
+ for(const [name,location,collection] of promoted){
+  const r=byName.get(name);if(!r)throw Error('Missing promoted stay '+name);
+  if(!selection[name])selection[name]={...(extras[name]||{}),location,collection,description:extras[name]?.description||r.desc,note:extras[name]?.note||genericPromoted,url:extras[name]?.url||r.url,sources:extras[name]?.sources||[r.url]};
+ }
+ for(const name of ['Conforzi Lake House','Conforzi Beach House'])selection[name].location='Mdala Chikowa, Mangochi, Malawi';
+ let directDeltaCount=0;
+ for(const m of html.matchAll(/^mgResearch\['([^']+)'\]\.(sources|sections)\.push\(([^\n]*)\);$/gm)){
+  const r=research[m[1]];if(!r)throw Error('Missing research delta target '+m[1]);
+  r[m[2]].push(...parseDataLiteral('['+m[3]+']'));directDeltaCount++;
+ }
+ if(!directDeltaCount)throw Error('Expected research deltas not found');
+ const contextRows=parseDataLiteral(exactBlock(html,'for(const [name,title,body,url] of ','){const r=mgResearch[name]'));
+ for(const [name,title,body,url] of contextRows){const r=research[name];if(!r||!validUrl(url))throw Error('Invalid context delta '+name);r.sections.push([title,body]);if(!r.sources.includes(url))r.sources.push(url);}
  for(const c of corrections){
   const r=rows.get(c.id);if(!r||!validUrl(c.website)||!validUrl(c.source))throw Error('Unresolved contact correction '+c.id);
-  const old=r.url;r.url=c.website;r.sources=unique([c.website,c.source,...r.sources.filter(u=>u!==old)]);
-  if(c.description){r.desc=c.description;r.sections=r.sections.filter(([h])=>h!=='The setting'&&h!=='The story');}
-  if(c.note)r.sections.unshift(['Current operator information',c.note]);
+  const old=r.url;r.url=c.website;
+  const p=selection[r.name];if(p){p.url=c.website;p.sources=unique([c.website,c.source,...(p.sources||[]).filter(u=>u!==old)]);if(c.description)p.description=c.description;if(c.note)p.note=c.note;}
+  const q=research[r.name];if(q){q.sources=unique([c.website,c.source,...(q.sources||[]).filter(u=>u!==old)]);if(c.note||c.description)q.sections.unshift(['Current operator information',c.note||c.description]);}
+  if(c.description){r.desc=c.description;if(Array.isArray(originalEditorial[r.name]))originalEditorial[r.name][0]=c.description;}
  }
  for(const r of rows.values()){
+  const source=research[r.name],p=selection[r.name],t=originalEditorial[r.name];
+  if(p){r.location=p.location;r.collection=p.collection;r.desc=p.description;r.url=p.url;}
+  const labels=r.cat==='Stays'?['The setting','The experience','Plan your visit']:['The story','What to see & do','Plan your visit'];
+  const sections=[];
+  const correction=corrections.find(c=>c.id===r.id);
+  // Don't reintroduce a superseded operator description/conditions.
+  const stale=!!correction?.description||!!correction?.note;
+  if(Array.isArray(t))for(const [i,b] of t.entries())if(labels[i]&&typeof b==='string'&&b.trim()&&(!stale||i===0))sections.push([labels[i],b]);
+  for(const s of source?.sections||[])if(Array.isArray(s)&&s.length===2&&s.every(v=>typeof v==='string'&&v.trim())&&(!stale||s[0]==='Current operator information'))sections.push(s);
+  if(p?.note)sections.push(['Before choosing',p.note]);
+  r.sections=sections.filter((v,i,a)=>v[1]!==r.desc&&a.findIndex(x=>x[1]===v[1])===i);
+  r.sources=unique([r.url,...(source?.sources||[]),...(p?.sources||[])]).filter(validUrl);
+  const group=groups.find(g=>g[1].includes(r.name));
+  const relatedNames=unique([...(source?.related||[]),...(group?.[1]||[])]);
   r.path=(r.cat==='Stays'?'/stays/':'/destinations/')+r.id+'/';
-  r.related=r.relatedNames.map(n=>rows.get(slug(n))).filter(x=>x&&x.id!==r.id).map(x=>({name:x.name,path:(x.cat==='Stays'?'/stays/':'/destinations/')+x.id+'/'}));
-  delete r.relatedNames;
-  r.sections=r.sections.filter((v,i,a)=>a.findIndex(x=>x[0]===v[0]&&x[1]===v[1])===i);
+  r.related=relatedNames.map(n=>byName.get(n)).filter(x=>x&&x.id!==r.id).slice(0,8).map(x=>({name:x.name,path:(x.cat==='Stays'?'/stays/':'/destinations/')+x.id+'/'}));
+  // Generic booking cautions must not be mistaken for real editorial depth.
+  const specific=r.sections.filter(([h,b])=>h==='Current operator information'||(!addedNames.has(r.name)&&b!==genericPromoted&&b!==genericNote&&b!==stayPlanning&&!b.startsWith('Confirm current operation,')&&!b.startsWith('Compare the published accommodation')));
+  r.reviewStatus=specific.length?'DETAIL_RECOVERED_REVIEW_REQUIRED':'THIN_SOURCE_REVIEW_REQUIRED';
+  if(stale)r.reviewStatus='OPERATOR_STATUS_REVIEW_REQUIRED';
+  r.reviewReasons=['No release or rights approval inferred',...(!specific.length?['Source lacks destination/property-specific detail beyond its description']:[]),...(stale?['Operator status or information correction requires review']:[])];
   if(!r.sources.length||!r.desc||!r.path)throw Error('Missing required data '+r.id);
  }
  return [...rows.values()].sort((a,b)=>a.path.localeCompare(b.path));
@@ -87,7 +154,7 @@ export function buildCataloguePreview(sourceFile,outputDir,repoRoot){
  const html=fs.readFileSync(src,'utf8'),rows=catalogueCandidates(html);
  if(new Set(rows.map(r=>r.path)).size!==rows.length)throw Error('Duplicate candidate path');
  const pages=rows.map(r=>({r,html:previewPage(r)}));
- const summary={status:'OFFLINE_PREVIEW_NOT_APPROVED_FOR_PUBLICATION',source_sha256:createHash('sha256').update(html).digest('hex'),count:rows.length,destinations:rows.filter(r=>r.cat!=='Stays').length,stays:rows.filter(r=>r.cat==='Stays').length,malawi:rows.filter(r=>r.country==='Malawi').length,cross_border:rows.filter(r=>r.country!=='Malawi').length,without_research_sections:rows.filter(r=>!r.sections.length).length,paths:rows.map(r=>({path:r.path,id:r.id,category:r.cat,country:r.country,sources:r.sources.length,sections:r.sections.length}))};
+ const summary={status:'OFFLINE_PREVIEW_NOT_APPROVED_FOR_PUBLICATION',source_sha256:createHash('sha256').update(html).digest('hex'),count:rows.length,destinations:rows.filter(r=>r.cat!=='Stays').length,stays:rows.filter(r=>r.cat==='Stays').length,malawi:rows.filter(r=>r.country==='Malawi').length,cross_border:rows.filter(r=>r.country!=='Malawi').length,without_research_sections:rows.filter(r=>!r.sections.length).length,review_status_counts:Object.fromEntries([...new Set(rows.map(r=>r.reviewStatus))].map(k=>[k,rows.filter(r=>r.reviewStatus===k).length])),paths:rows.map(r=>({path:r.path,id:r.id,category:r.cat,country:r.country,sources:r.sources.length,sections:r.sections.length,reviewStatus:r.reviewStatus,reviewReasons:r.reviewReasons}))};
  fs.mkdirSync(out);for(const p of pages){const dest=path.join(out,p.r.path.slice(1),'index.html');fs.mkdirSync(path.dirname(dest),{recursive:true});fs.writeFileSync(dest,p.html);}
  fs.writeFileSync(path.join(out,'preview-manifest.json'),JSON.stringify(summary,null,2)+'\n');
  return summary;
