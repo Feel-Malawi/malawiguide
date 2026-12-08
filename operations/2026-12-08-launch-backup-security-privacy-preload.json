@@ -1,0 +1,190 @@
+{
+  "event_id": "africa-guide-launch-backup-security-privacy-preload-20261208",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-08T18:16:09.080883+00:00",
+  "actor": "Project operator",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/762e0334ac9c20d0316ec428e772e2ff0a633410"
+  },
+  "idempotency_key": "africa-guide-launch-backup-security-privacy-preload-20261208",
+  "state_after": "PARTIAL",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48126085035",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48126727909",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48127021258",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48127357059",
+    "https://codeload.github.com/Feel-Malawi/malawiguide/legacy.zip/12ac954507044d7beb4382814a1b7d0f4a06a563",
+    "https://developers.cloudflare.com/dns/dnssec/",
+    "https://docs.github.com/en/code-security/how-tos/secure-your-secrets/detect-secret-leaks/enable-secret-scanning"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing GitHub Pages main"
+  },
+  "detail": {
+    "owner_decision": "africa-guide-feel-malawi-domain-launch-owner-20261208",
+    "scope": [
+      "01",
+      "02",
+      "03",
+      "07",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "backup": {
+      "revision": "12ac954507044d7beb4382814a1b7d0f4a06a563",
+      "tree": "a4d75b1bfcaff2f54a14c9be770774a6890a71ad",
+      "archive_bytes": 167520233,
+      "archive_sha256": "3b70832e1d750944da718ae96e3a0755eb97ff6a1f1fbe152a5bd2b13ade88db",
+      "zip_crc": "PASS_ALL_STREAMED_ENTRIES",
+      "tree_blobs": 412,
+      "verified_blobs": 412,
+      "all_git_blob_hashes_match": true,
+      "isolated_local_http_checks": [
+        {
+          "path": "index.html",
+          "http": 200,
+          "git_blob_match": true,
+          "bytes": 659861
+        },
+        {
+          "path": "design-v7.html",
+          "http": 200,
+          "git_blob_match": true,
+          "bytes": 659861
+        },
+        {
+          "path": "editorial-policy/index.html",
+          "http": 200,
+          "git_blob_match": true,
+          "bytes": 3048
+        },
+        {
+          "path": "sitemap.xml",
+          "http": 200,
+          "git_blob_match": true,
+          "bytes": 1451
+        },
+        {
+          "path": "live/snapshot.json",
+          "http": 200,
+          "git_blob_match": true,
+          "bytes": 618388
+        },
+        {
+          "path": "culture/masks-art/index.html",
+          "http": 200,
+          "git_blob_match": true,
+          "bytes": 49543
+        },
+        {
+          "path": "culture/masks-art/photos.json",
+          "http": 200,
+          "git_blob_match": true,
+          "bytes": 16092
+        },
+        {
+          "path": "assets/images/optimized-v1/lake-sails-1200-26fa12b60660.webp",
+          "http": 200,
+          "git_blob_match": true,
+          "bytes": 75208
+        },
+        {
+          "path": "assets/images/optimized-v1/gule-wamkulu-1200-f15adc3cfb11.webp",
+          "http": 200,
+          "git_blob_match": true,
+          "bytes": 140002
+        }
+      ],
+      "custody": "temporary independent working copy; permanent owner storage not yet verified",
+      "production_mutation": false
+    },
+    "domain": {
+      "registrar": "Cloudflare",
+      "registration": "2026-12-07T16:21:42Z",
+      "expiration": "2027-12-07T16:21:42Z",
+      "transfer_lock": true,
+      "https_certificate": "approved",
+      "dnssec_status": "pending",
+      "ds_public": "absent",
+      "registrar_auto_ds_expected": "one to two days per official docs; no forced retry"
+    },
+    "security": {
+      "secret_scanning": "enabled_verified",
+      "push_protection": "enabled_verified",
+      "open_secret_alerts_at_readback": 0,
+      "owner_access_protection": "owner enrollment outstanding; no forced organization access change"
+    },
+    "performance": {
+      "lab_measurements_before_preload": [
+        {
+          "run": 48126085035,
+          "mobile": 94,
+          "desktop": 99,
+          "mobile_lcp_ms": 2893.023,
+          "mobile_tbt_ms": 67.5
+        },
+        {
+          "run": 48127021258,
+          "mobile": 95,
+          "desktop": 100,
+          "mobile_lcp_ms": 2793.531,
+          "mobile_tbt_ms": 42
+        }
+      ],
+      "variability": "prior mobile 61; same design; no field CWV claim",
+      "preload_release_commit": "762e0334ac9c20d0316ec428e772e2ff0a633410",
+      "deploy_run": 48127357059,
+      "live_html_sha256": "e1150b6cf7964636f9ab554cb84353b992e1ce3b3ec63735d366fe69c9b4ceb3",
+      "public_file_parity": "2/2",
+      "candidate_mobile_logo_request_start_ms": {
+        "baseline": 414.9,
+        "candidate": 26.7
+      },
+      "candidate_desktop_logo_request_start_ms": {
+        "baseline": 142.7,
+        "candidate": 29.3
+      },
+      "layout": "same logo dimensions, source, alt and object fit; one request; no additional logo request on detail route",
+      "post_release_lighthouse": "not measured"
+    },
+    "privacy": {
+      "audit_run": 48127021258,
+      "valid_routes": 6,
+      "first_party_only_initial_routes": 5,
+      "external_image_attempts": {
+        "films": "five YouTube thumbnail image requests; external requests intercepted before transmission"
+      },
+      "non_image_external_attempts": 0,
+      "active_external_frames": 0,
+      "cookie_names_observed": 0,
+      "first_party_storage": "editorial cache observed; saved/health/referrals keys source-confirmed; no full legal compliance claim",
+      "disclosure_candidate_sha256": "d7daf1834c40ffbd98fa486ecc61a81308518391065956968f1f7f98dc91bcee",
+      "disclosure_publication": "pending deploy at receipt time",
+      "noindex_retained": true,
+      "legal_controller": "not verified; complete privacy notice and remaining image rights deferred until legal gate"
+    },
+    "seo": {
+      "four_corrected_static_pages_live": "HTTP200 single description/robots/canonical; noindex retained",
+      "sitemap_urls": 19,
+      "unique_urls": 19
+    },
+    "integrations": {
+      "search_console": "dedicated account not available; paid alternative rejected",
+      "ga4": "no verified dedicated property; do not activate before legal gate",
+      "email_routing": "scoped token HTTP403; no DNS modifications",
+      "timing_os": "public snapshot generated 2026-12-08T17:51:18.105Z; autonomous scheduling proof still missing; automation read action 404"
+    },
+    "hq": "canonical previous receipt missing actor and unreviewed receipt guard; no modification to immutable source or validation bypass",
+    "budget": "EUR0 incremental; GitHub usage net0 at last verified readback"
+  },
+  "next_action": "Verify public disclosure exact bytes, persist compact HQ receipt, projection sync; preserve noindex. Obtain owner access enrollment, permanent authorized backup custody, dedicated integration permissions and legal/controller facts. Resolve immutable receipt through approved provenance correction in HQ owner scope."
+}

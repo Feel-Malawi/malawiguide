@@ -1,0 +1,30 @@
+{
+  "project_id": "africa-guide",
+  "scope": "Website Checkpoint 09 draft containment, rebrand normalization and indexing protection",
+  "owner_decision": "africa-guide-v7-website-checkpoint09-owner-20261206",
+  "source_base": "399d6b25bfa291b3937da3e59215949e0cc37f9d",
+  "state": "SOURCE_RELEASE_PENDING_PROVIDER_READBACK",
+  "private_custody": {
+    "repository_visibility": "private",
+    "verified_archive_commit": "c86181f3ad1378f8951108ce44fea35d92d1a42e",
+    "files": 5,
+    "exact_git_blob_matches": 5,
+    "history_drafts": 14,
+    "culture_drafts": 13,
+    "social_drafts": 3
+  },
+  "public_changes": [
+    "remove four future editorial archive files from current main tree",
+    "replace public social queue with non-content status only",
+    "existing compiler requires explicit existing private queue file outside public checkout",
+    "normalize authors in public editorial data without changing IDs or content",
+    "retire obsolete V5/V6 public preview interfaces by redirecting to current V7, preserving hash and query",
+    "ensure Culture has noindex,nofollow"
+  ],
+  "history_exposure": "Existing public Git history, other refs, forks, caches and already downloaded copies remain possible; no history rewrite or force push.",
+  "publication_policy": "No social publication. Current dated public feed retained. Private queue consumer connection not verified; fail closed. Noindex retained.",
+  "visual_scope": "No image or video changes; no cinemagraph.",
+  "budget": "EUR 0; existing public Pages and existing private HQ, no new workflows, services, paid runners or scheduler. Invoice not independently visible.",
+  "next_action": "Verify public absence, redirect navigation and current browser QA; coordinate restricted archive location and output path with Editorial 24 Months / Timing OS; newer Wildlife/Food sources still need exact recovery.",
+  "runtime_sync": "PENDING"
+}

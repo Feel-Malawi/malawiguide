@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-07",
+  "project_id": "africa-guide",
+  "workstream": "Music V2",
+  "decision_event_id": "africa-guide-music-v2-owner-decision-20261207",
+  "base_revision": "a2709c6f96ab0621f5a5cb203dec985115fb7212",
+  "scope": "Existing public guide attribution, source and rights corrections only. No new drafts or scheduled releases.",
+  "counts": {
+    "artists": 16,
+    "articles": 6,
+    "direct_spotify": 13,
+    "playlist_fallback": 2,
+    "artist_source_only": 1,
+    "external_playlists": 4,
+    "youtube": 5,
+    "festivals": 5,
+    "cc_photo_records": 3,
+    "archival_photo_held": 1
+  },
+  "photo_review": {
+    "wambali": "Source confirms CC BY-SA 4.0 Erik Wannee; remote delivery not verified",
+    "giddes": "Prior close-up source unavailable for exact rights readback; related Commons group image marked US public domain; Library of Congress advises separate rights assessment. Existing close-up held from display pending clearance.",
+    "previous_giddes": {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Gidesi_Chalamanda_-_July_2016.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Gidesi_Chalamanda_-_July_2016.jpg",
+      "author": "Library of Congress: African & Middle Eastern Division (2016)",
+      "license": "Public Domain Mark 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "verification": {
+    "decision": "PASS",
+    "syntax": "PASS",
+    "identity": "mconforzi personal, public repository with push permission",
+    "budget": "EUR 0; existing public Pages only, no new API, workflow, scheduler, service",
+    "live_browser": "NOT_VERIFIED",
+    "source_links": "Spotify direct destinations identified; 4 playlists, 5 videos identified from provider or original publisher results; no regional playback guarantee",
+    "festival": "Lake of Stars 2026 postponed to 2027 per Malawi Tourism and Music In Africa; date unconfirmed.",
+    "social": "NO PUBLICATION, private archive separately reconciled"
+  },
+  "next": "Verify deploy and private archive, remaining artist-photo rights and direct listening links, AI.HQ runtime sync."
+}

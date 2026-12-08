@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-06",
+  "project_id": "africa-guide",
+  "workstream": "Music from Malawi / Sprint 1",
+  "decision_event_id": "africa-guide-music-sprint1-owner-decision-20261206",
+  "base_revision": "8d4f01a62996afc26081faf1ebead03e5c621592",
+  "state": "SOURCE_PREPARED_PROVIDER_READBACK_PENDING",
+  "scope": "Music route, 6 evergreen public guide articles, existing Journal integration. Draft social and visual production assets remain private.",
+  "counts": {
+    "artist_profiles": 16,
+    "artist_photos": 3,
+    "missing_artist_photos": 13,
+    "instruments": 6,
+    "traditions": 4,
+    "genre_groups": 5,
+    "external_playlists": 4,
+    "festivals": 5,
+    "guide_articles": 6,
+    "youtube_links": 5,
+    "direct_spotify": 13
+  },
+  "article_ids": [
+    "music-a-country-in-rhythm",
+    "music-instruments",
+    "music-dance-and-community",
+    "music-peter-mawanga",
+    "music-new-voices",
+    "music-festival-travel"
+  ],
+  "verification": {
+    "inline_script_syntax": "PASS on both HTML entry points",
+    "stable_ids": "PASS",
+    "source_links": "Source pages consulted; live availability and regional playback not guaranteed",
+    "public_browser": "NOT_VERIFIED",
+    "rights": "Retain existing three credited photographs; no copied recordings, new unlicensed photos or video files.",
+    "mail": "Personal Gmail checked; prior QA and HQ sync failures remain open",
+    "budget": "EUR 0, existing public GitHub Pages; no new API or runner"
+  },
+  "next": "Provider deploy readback; public desktop/mobile visual QA; private editorial package ingestion; missing rights and source links; HQ receipt and runtime sync."
+}

@@ -1,0 +1,21 @@
+{
+  "project_id": "africa-guide",
+  "scope": "Sprint 1 Deep Time scientific review, timeline and additional research",
+  "source_base": "eb56cd0e2ec04dde21d4514ef8956e89fde5b706",
+  "prior_blob": "ecc6c0a3939c84a7db99277ce7e87f0c4e139f24",
+  "chapters": 14,
+  "chronology_panel": 15,
+  "photographic_records": 21,
+  "edits": 14,
+  "scientific_changes": [
+    "UR 501 age and attribution qualified",
+    "Rift/lake/core timescales separated",
+    "Malape Pillars tentative listing and Mulanje status",
+    "Mwenirondo isotope evidence",
+    "Mwanganda reassessment",
+    "Evidence versus interpretation"
+  ],
+  "state": "SOURCE_COMMITTED_PROVIDER_PENDING",
+  "budget": "EUR 0 existing public GitHub Pages; no new services",
+  "visual_delivery": "NOT_VERIFIED"
+}

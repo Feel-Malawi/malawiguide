@@ -1,0 +1,49 @@
+{
+  "event_id": "africa-guide-masks-art-photo-owner-20261207",
+  "project_id": "africa-guide",
+  "event_type": "DECISION_RECORDED",
+  "occurred_at": "2026-12-07T22:49:55.705Z",
+  "actor": "Project operator recording current explicit owner instruction",
+  "source": {
+    "kind": "PROJECT_CHAT",
+    "ref": "SIDE. Africa guide / Maschere e arte africana / 7 December 2026"
+  },
+  "evidence_refs": [
+    "Owner request: fammi una sezione intera su mascheree arte africana",
+    "Owner follow-up: Fai tutto il percorso di caricare le foto"
+  ],
+  "account_context": {
+    "account": "mconforzi",
+    "organization": "personal",
+    "project": "africa-guide",
+    "resource": "mconforzi/malawiguide",
+    "target": "existing Pages main /culture/masks-art/"
+  },
+  "detail": {
+    "decision_contract": {
+      "project_id": "africa-guide",
+      "subject": "masks-art-photo-release",
+      "approval": "OWNER_APPROVED",
+      "required_configuration": {
+        "repository": "mconforzi/malawiguide",
+        "storage_mode": "FEDERATED",
+        "budget": "EUR 0",
+        "scope": "complete masks and African art section photo acquisition, licensed local assets, navigation, responsive QA and existing Pages release",
+        "design_policy": "preserve other site sections, noindex, no generated documentary images, no upscale",
+        "execution": "existing public GitHub Pages; local free image processing and browser QA; no new services or workflows"
+      },
+      "forbidden_required_components": [
+        "paid service",
+        "paid api",
+        "paid runner",
+        "new scheduler",
+        "new repository",
+        "social publication",
+        "upscale",
+        "history rewrite",
+        "force push"
+      ]
+    },
+    "authorization_interpretation": "Owner requested the complete photo upload path for the section just prepared; authorizes licensed photo acquisition, local optimization, integration and existing website release. No other sections or social channels included."
+  }
+}

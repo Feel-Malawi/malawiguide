@@ -1,0 +1,29 @@
+{
+  "project_id": "africa-guide",
+  "scope": "Deep Time / geology and prehistory only",
+  "source_base": "3b724cf7d6d74d1129253491f508d0b640bf2367",
+  "owner_approval": "2026-12-06 project chat: detailed section, photographic revision, attributed external images with explicit reuse risk accepted, repeated Ttt continuation.",
+  "source_artifact": {
+    "name": "deep-time.html",
+    "verified_utf16_fnv1a": 3233711711,
+    "original_chars": 64908,
+    "chapters": 14,
+    "images": 21
+  },
+  "navigation": {
+    "entrypoints_patched_independently": true,
+    "existing_entrypoint_differences_preserved": true,
+    "menu_and_directory_links_per_entrypoint": 2,
+    "history_quicknav": 1,
+    "source_reversibility": true,
+    "standalone_path": "deep-time/index.html"
+  },
+  "verification": {
+    "public_browser": "NOT_VERIFIED",
+    "external_photo_delivery": "NOT_VERIFIED",
+    "hq_runtime": "NOT_VERIFIED_EXISTING_PM_INTEGRITY_FAILURE"
+  },
+  "budget": "EUR 0; existing public GitHub Pages; no new workflows, paid resources or services; actual account billing dashboard not accessible.",
+  "photo_policy": "Source credits and rights uncertainty preserved; attribution is not reuse clearance; external hosting only.",
+  "state": "SOURCE_RELEASE_PENDING_PROVIDER_READBACK"
+}

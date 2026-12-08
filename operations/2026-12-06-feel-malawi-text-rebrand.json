@@ -1,0 +1,17 @@
+{
+  "project_id": "africa-guide",
+  "source_base": "c780b641a34fbdf4c9b3a5b61a8899cad4f820d3",
+  "scope": "Public-facing naming and removal of 101 hook in V7 and root index; provisional text-only wordmark, no final logo selected",
+  "approved_name": "Feel Malawi",
+  "legacy_author_compatibility": "Existing validator preserved; displayed editorial byline mapped only",
+  "unchanged": [
+    "photographs",
+    "navigation",
+    "routes",
+    "editorial source data",
+    "social engine",
+    "scheduler"
+  ],
+  "budget": "EUR 0 existing public Pages",
+  "public_browser": "NOT_VERIFIED"
+}

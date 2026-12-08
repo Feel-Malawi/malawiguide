@@ -1,0 +1,86 @@
+{
+  "event_id": "africa-guide-launch-external-images-localization-20261208",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-08T17:01:50.057264+00:00",
+  "actor": "Project operator",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/8fd319b847c64d5d6dd78e9a6f5543a23887fc5d"
+  },
+  "idempotency_key": "africa-guide-launch-external-images-localization-20261208",
+  "state_after": "PARTIAL",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48112345160",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48112632528",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48112785291",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48112839305",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48113043018",
+    "https://www.pexels.com/photo/colorful-sailboats-on-lake-malawi-beach-34504509/",
+    "https://commons.wikimedia.org/wiki/File:Gule_Wamkulu_2.jpg"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing GitHub Pages main"
+  },
+  "detail": {
+    "owner_decision": "africa-guide-feel-malawi-domain-launch-owner-20261208",
+    "scope": [
+      "07",
+      "09"
+    ],
+    "source_revision": "8fd319b847c64d5d6dd78e9a6f5543a23887fc5d",
+    "latest_verified_source": "3f1965959e8fbf275b6180002a74a948f9dea451",
+    "source_files_matching": 6,
+    "staging_browser_run": 48112345160,
+    "staging_checks": {
+      "390px": "PASS",
+      "1440px": "PASS",
+      "exact_credits_and_geometry": true,
+      "two_original_image_hosts_requests": 0
+    },
+    "rights": [
+      {
+        "key": "lake-sails",
+        "author": "Ros NL",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/colorful-sailboats-on-lake-malawi-beach-34504509/",
+        "modification": "resized and encoded as WebP; same photograph, no crop or upscale"
+      },
+      {
+        "key": "gule-wamkulu",
+        "author": "Twiggalite / Eamon Kaponda",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gule_Wamkulu_2.jpg",
+        "modification": "resized and encoded as WebP; same photograph, no crop or upscale"
+      }
+    ],
+    "image_bytes": {
+      "before": 2609871,
+      "mobile_after": 215210,
+      "desktop_after": 429338
+    },
+    "deployment": "Public byte parity verified after superseding builds; latest exact provider run still to be checked.",
+    "public_readback": "6/6 exact current public bytes verified",
+    "privacy_source_inventory": {
+      "storage_keys": [
+        "mg4-health",
+        "mg4-referrals",
+        "mg4-saved",
+        "malawi-editorial-v1"
+      ],
+      "purposes": "local checklist, local referral attribution, saved items, editorial cache; controller and full network verification still missing",
+      "noindex_retained": true
+    },
+    "budget": {
+      "net_usd": 0,
+      "new_paid_services": 0
+    }
+  },
+  "next_action": "Verify newest concurrent Pages release contains six exact files and run Lighthouse once after publication; preserve noindex and avoid colliding with other project writers."
+}

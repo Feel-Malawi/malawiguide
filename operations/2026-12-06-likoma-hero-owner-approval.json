@@ -1,0 +1,52 @@
+{
+  "event_id": "africa-guide-likoma-hero-owner-approval-20261206",
+  "project_id": "africa-guide",
+  "event_type": "DECISION_RECORDED",
+  "occurred_at": "2026-12-06T10:13:40.879Z",
+  "actor": "Project operator recording current owner instruction",
+  "source": {
+    "kind": "PROJECT_CHAT",
+    "ref": "Current project conversation: This is hero shot 1 for likoma; Image 1 is heroshot 2 for likoma; Integra nel sito adesso"
+  },
+  "evidence_refs": [
+    "https://github.com/mconforzi/malawiguide/commit/0749cc1f1416bb04f8db834620816bea52fc56e0",
+    "https://github.com/mconforzi/malawiguide/git/blobs/1f8a016e728b36a263ce5c04162f6db9c341a9ce",
+    "https://github.com/mconforzi/malawiguide/git/blobs/4099ca4a55af65a441771e7cb55f9d30e648811c"
+  ],
+  "detail": {
+    "decision_contract": {
+      "project_id": "africa-guide",
+      "subject": "v7-photo-location-integrity",
+      "approval": "OWNER_APPROVED",
+      "required_configuration": {
+        "repository": "mconforzi/malawiguide",
+        "storage_mode": "FEDERATED",
+        "budget": "EUR 0",
+        "scope": "replace only two owner-approved Likoma Island hero slots",
+        "design_policy": "retain all other photography, original source links, content, design and engines; disclose AI-assisted enhancement",
+        "execution": "existing public GitHub Pages deployment on main"
+      },
+      "forbidden_required_components": [
+        "paid service",
+        "paid api",
+        "paid runner",
+        "new scheduler",
+        "photo-permission outreach",
+        "photo-focused contact enrichment",
+        "unrelated photo replacement"
+      ]
+    },
+    "limited_reopening": true,
+    "prior_closure_retained_for_other_photos": true,
+    "verification": {
+      "hero_01_git_blob": "1f8a016e728b36a263ce5c04162f6db9c341a9ce",
+      "hero_02_git_blob": "4099ca4a55af65a441771e7cb55f9d30e648811c",
+      "hero_02_encoding": "WebP lossless",
+      "syntax_checked_scripts": 4,
+      "public_deployment": "PENDING",
+      "sync_in": "canonical identity and checkpoint read",
+      "cost": "EUR 0 incremental public Pages"
+    },
+    "source_base": "0749cc1f1416bb04f8db834620816bea52fc56e0"
+  }
+}

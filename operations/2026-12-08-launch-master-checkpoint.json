@@ -1,0 +1,87 @@
+{
+  "event_id": "africa-guide-launch-master-checkpoint-20261208",
+  "project_id": "africa-guide",
+  "event_type": "STATE_CHANGED",
+  "occurred_at": "2026-12-08T14:20:52.710Z",
+  "actor": "Project operator",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/1c1db4d5b072e9f6e12687c00a4a1421d0b5b24f"
+  },
+  "idempotency_key": "africa-guide-launch-master-checkpoint-20261208",
+  "state_after": "PARTIAL",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/commit/f6e374b996adb72bc57451fa117f8c12f3e2c1e6",
+    "https://github.com/Feel-Malawi/malawiguide/commit/16fa92ad146421ed6f97c43e3d0b9c84d04d16c9",
+    "https://github.com/Feel-Malawi/malawiguide/commit/1c1db4d5b072e9f6e12687c00a4a1421d0b5b24f",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48079565385",
+    "https://github.com/Feel-Malawi/malawiguide/settings/branches"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing Pages main"
+  },
+  "detail": {
+    "owner_decision": "africa-guide-feel-malawi-domain-launch-owner-20261208",
+    "scope": [
+      "01",
+      "02",
+      "03",
+      "07",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "verified_source_revision": "1c1db4d5b072e9f6e12687c00a4a1421d0b5b24f",
+    "verified_provider_deploy": 48079565385,
+    "checks": {
+      "canonical_domain": "feelmalawi.com",
+      "dns_records": 5,
+      "https_enforced": true,
+      "cloudflare_zone_plan": "Free",
+      "github_budget_caps_zero": 4,
+      "github_usage_report_before_changes": "No usage items returned for Dec 2026",
+      "no_new_paid_services": true,
+      "branch_protection": {
+        "force_pushes": false,
+        "deletions": false,
+        "admins_enforced": true,
+        "ordinary_pushes_not_locked": true
+      },
+      "dependency_alerts": "ENABLED_VERIFIED",
+      "dnssec": "PENDING",
+      "domain_references_migrated": 24,
+      "seo_static_sitemap_urls": 19,
+      "article_source_parity": "10/10 journal pages equal generated source, sitemap idempotent",
+      "article_source": "editorial.json",
+      "noindex_retained": true,
+      "media_controls": "SOURCE_AND_PROVIDER_DEPLOY_VERIFIED_BROWSER_QA_PENDING",
+      "operational_files": "Jekyll excludes operations, tools, .aihq; public repository and historic exposure not resolved",
+      "image_inventory": {
+        "raster_files": 287,
+        "bytes": 165877563,
+        "files_over_2MB": 23
+      },
+      "technical_mail_reviewed": true
+    },
+    "remaining": {
+      "10": "Dedicated Search Console absent; Google/Bing submissions, OG image and indexing held pending privacy gate",
+      "11": "Static journal schema and sources deployed; Timing OS regeneration runtime unavailable, AI visibility not tested",
+      "12": "Dedicated Google Analytics connector active, no account/property returned, no tracker activated pending privacy",
+      "13": "Dedicated Gmail active, Cloudflare email routing permission 403, no forwarding/MX/SPF/DKIM/DMARC delivery verification",
+      "01": "Independent public DNS/HTTP/redirect and GitHub Pages domain-ownership verification and renewal status",
+      "02": "DNSSEC DS propagation, full security inventory, 2FA, secret/privacy history review and independent TLS readback",
+      "03": "Final browser smoke test, offline backup/restore, rollback/staging verification, quota/storage monitoring",
+      "07": "Verified legal controller, full privacy/cookie notice, media rights and real browser consent/network test; repository operational-file privacy",
+      "09": "Actual mobile/desktop PageSpeed/CWV unavailable; verified image derivatives and cache strategy still required"
+    },
+    "automation": "Existing Africa Timing OS retained unchanged; get returned 404 Action not found; no duplicate scheduler",
+    "release_verdict": "PARTIAL; prelaunch noindex preserved; no final compliance claim"
+  },
+  "next_action": "Verify DNSSEC and public HTTP/browser QA; complete privacy and correct provider authorizations; regenerate journal from existing Editorial Center producer; no new paid services or scheduler."
+}

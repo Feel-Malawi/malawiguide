@@ -1,0 +1,121 @@
+{
+  "event_id": "africa-guide-launch-public-qa-performance-20261208",
+  "project_id": "africa-guide",
+  "event_type": "STATE_CHANGED",
+  "occurred_at": "2026-12-08T14:49:31.202Z",
+  "actor": "Project operator",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/ed376d09006395bdff449d13c5748bbe5efc1b4c"
+  },
+  "idempotency_key": "africa-guide-launch-public-qa-performance-20261208",
+  "state_after": "PARTIAL",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48083876053",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48084268872",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48084788958",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48085356336",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48085537842"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing public GitHub Pages"
+  },
+  "detail": {
+    "supersedes_checkpoint_for_observed_scope": "africa-guide-launch-master-checkpoint-20261208",
+    "scope": [
+      "01",
+      "02",
+      "03",
+      "07",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "verified_public_revision": "ed376d09006395bdff449d13c5748bbe5efc1b4c",
+    "public_qa": {
+      "revision": "f569f976abc21cd9a2efd47d5951ce1948bc5c50",
+      "run": 48083876053,
+      "groups_passed": 7,
+      "files_equal": 8,
+      "sitemap_http_canonical_noindex_pass": 19,
+      "http_www_redirects": 2,
+      "operational_paths_404": 3,
+      "structural_mobile_desktop_no_page_errors": true,
+      "optional_video_map_requests_only_after_opt_in": true,
+      "limitation": "Media playback, all third-party image traffic and complete privacy compliance not verified."
+    },
+    "dns": {
+      "public_A_records": 4,
+      "DS": "ABSENT_AT_QA",
+      "MX": "ABSENT_AT_QA",
+      "TXT": "ABSENT_AT_QA",
+      "cloudflare_dnssec": "pending",
+      "certificate": "approved",
+      "domain_ownership_protection": "NOT_VERIFIED"
+    },
+    "performance": {
+      "method": "Lighthouse 12.6.0 lab on existing public standard GitHub runner",
+      "baseline_run": 48084268872,
+      "optimized_run": 48085537842,
+      "baseline": {
+        "mobile": {
+          "score": 38,
+          "lcp_ms": 11492.3265,
+          "tbt_ms": 1475.5,
+          "bytes": 13760454
+        },
+        "desktop": {
+          "score": 80,
+          "lcp_ms": 2881.2364,
+          "tbt_ms": 8,
+          "bytes": 13192949
+        }
+      },
+      "optimized": {
+        "mobile": {
+          "score": 43,
+          "lcp_ms": 12620.2445,
+          "tbt_ms": 2402,
+          "bytes": 6195671
+        },
+        "desktop": {
+          "score": 85,
+          "lcp_ms": 2748.998,
+          "tbt_ms": 3,
+          "bytes": 5626989
+        }
+      },
+      "local_derivatives": 3,
+      "original_bytes": 8232509,
+      "derivative_bytes": 670306,
+      "originals_retained": true,
+      "public_sha256_parity": "3/3",
+      "original_http": "3/3",
+      "remaining": "Mobile LCP and TBT worse in second lab run; investigate main-thread/LCP attribution and remaining images; no field CWV."
+    },
+    "remaining": {
+      "legal": "Verified controller and jurisdiction not available; full privacy notice, media-rights and complete network/cookie inventory remain open. Noindex retained.",
+      "performance": "Continue measured mobile optimization.",
+      "analytics": "Dedicated connected GA has no accessible account/property; user acceptance of terms and privacy gate required.",
+      "seo": "Search Console dedicated connection missing, noindex retained, no submissions.",
+      "mail": "DNS-scoped token has zone read and DNS read/write only, email routing not permitted; public MX absent.",
+      "security": "DNSSEC pending, 2FA/domain ownership protection and source privacy still open.",
+      "backup": "Independent backup/restore not verified.",
+      "sync": "Source receipt and portfolio owner mapping verified, generated alignment and Neon mirror not verified.",
+      "automation": "No new scheduler, existing Timing OS binding not verified."
+    },
+    "budget": {
+      "github_net_usd": 0,
+      "cloudflare_plan": "Free Website",
+      "new_paid_services": 0
+    },
+    "qa_branch": "qa/noaa-gfs-ui-20261204"
+  },
+  "next_action": "Resolve legal controller/rights and account gates, investigate mobile LCP/TBT, preserve noindex until release gates pass, use existing publisher and existing HQ sync."
+}

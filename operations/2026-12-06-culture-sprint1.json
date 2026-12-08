@@ -1,0 +1,39 @@
+{
+  "project_id": "africa-guide",
+  "scope": "Feel Malawi / Culture & beliefs / OVERALL CONTROL Sprint 1",
+  "owner_decision": "africa-guide-culture-sprint1-archive-scope-20261206",
+  "canonical_owner": "mconforzi/malawiguide",
+  "base_commit": "afbf563429b54cf33a6a60dd938d5396bc5cb36d",
+  "source_state": "SOURCE_RELEASE_PENDING_PROVIDER_READBACK",
+  "sync_in": "Project link, authenticated personal GitHub account, exact source and current owner decision read; source-matched portable Decision Integrity guard executed at write boundary",
+  "outputs": {
+    "website": "culture/the-unseen/index.html",
+    "editorial_data": "editorial/culture-sprint1.json",
+    "editorial_view": "editorial/culture-sprint1.html",
+    "website_stories": 38,
+    "previous_stories": 33,
+    "expanded": 13,
+    "new_stories": 5,
+    "article_drafts": 13,
+    "platform_captions": 26,
+    "video_scripts": 13,
+    "storyboard_shots": 52,
+    "media_tasks": 40,
+    "original_photo_selections": 28,
+    "html_images": 29,
+    "inline_svgs": 8,
+    "source_register": 25
+  },
+  "verification": {
+    "static": "PASS: all 38 unique story IDs, 13 in-place expansions, 5 new cards, old image tags and original script unchanged; exact archive transfer verified",
+    "local_browser": "NOT_VERIFIED_ON_EXACT_PROVIDER_SOURCE",
+    "external_image_delivery": "NOT_VERIFIED",
+    "provider_deploy": "PENDING",
+    "public_browser": "NOT_VERIFIED",
+    "hq_runtime": "SYNC_PENDING"
+  },
+  "editorial_policy": "Future drafts, no publication date; existing dated feed, social queue and compiler unchanged. Reuse established history-sprint1 archive convention; no parallel publishing mechanism.",
+  "budget": "EUR 0 existing public GitHub Pages; no new services, workflows or paid runners; private HQ runtime not invoked.",
+  "knowledge_note": "Reuse existing 33-story photographic section. Add historical context to ethnic profiles, evidence versus oral tradition, 5 new profiles/topics, Nsima and Mbira/Sansi dates. Keep existing photos and source credits. Existing photo workstream remains closed; backlog is planning only.",
+  "next_action": "Verify source readback, exact Pages run, public page and photograph delivery; send source-linked checkpoint to OVERALL CONTROL. Existing HQ integrity failure remains separate."
+}

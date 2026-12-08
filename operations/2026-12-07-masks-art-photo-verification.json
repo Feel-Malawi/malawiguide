@@ -1,0 +1,34 @@
+{
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "source_revision": "3a056c3d2b023dbb3beaf06e7cadc8025ba75c47",
+  "provider_deployment": {
+    "id": 47938999531,
+    "conclusion": "success"
+  },
+  "http": {
+    "total": 28,
+    "matched": 28,
+    "photo_variants": 22
+  },
+  "browser": {
+    "desktop": {
+      "width": 1280,
+      "photos": 12,
+      "loaded": 12,
+      "overflow": false
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "photos": 12,
+      "loaded": 12,
+      "overflow": false,
+      "details_toggle": "PASS"
+    }
+  },
+  "checked_at": "2026-12-07T22:55:39.359Z",
+  "followup": "Clarify reference to opening mask photograph, use concise museum credit, preserve canonical fictional-persona authorship disclosure. Assets unchanged; text-only follow-up readback required.",
+  "budget": "EUR 0; existing public Pages; no new services or workflows",
+  "hq_runtime": "SYNC_PENDING; no continuous monitoring claim"
+}

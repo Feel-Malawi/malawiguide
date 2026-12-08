@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-08",
+  "project_id": "africa-guide",
+  "scope": "Expand Malawi-only masks and costumes",
+  "owner_request": "cerca molti piu contenuti maschere e costumi malawiani",
+  "profiles": [
+    {
+      "name": "Achisale Nyirenda",
+      "place": "Dedza / Lilongwe",
+      "form": "Day mask",
+      "summary": "A yellow face mask with a divided nose, moustache and goatskin hair. Kungoni records a plain jute outfit and flywhisks. Its local interpretation centres on a character who presents one identity in public while concealing another.",
+      "source": "https://www.kungoni.org/kasiyamaliro/pdf/achisale_nyirenda.pdf"
+    },
+    {
+      "name": "Adametameta adasiya m’chonjo",
+      "place": "Mua",
+      "form": "Day mask",
+      "summary": "A black hunter-like face with a ridge of hair, paired with a loincloth and ornaments around the limbs. Kungoni documents a spear and a distinctive stepping movement. Its accompanying riddle belongs to a local teaching context about consideration within marriage.",
+      "source": "https://www.kungoni.org/kasiyamaliro/pdf/adametameta_adasiya_mchonjo.pdf"
+    },
+    {
+      "name": "Adasiya mwana m’mbande",
+      "place": "Mua",
+      "form": "Animal structure",
+      "summary": "A large animal construction related to Kasiya Maliro, with an arched bamboo frame and a long tail. Kungoni distinguishes grass and palm-leaf night versions from maize-husk day versions. The documented theme is parental responsibility and care for children.",
+      "source": "https://www.kungoni.org/kasiyamaliro/pdf/adasiya_mwana_mmbande.pdf"
+    },
+    {
+      "name": "Afumu aitana",
+      "place": "Golomoti",
+      "form": "Day mask",
+      "summary": "A red face mask accompanied by a tatter suit and a flywhisk. Kungoni records the character’s introduction in Golomoti in 2005 and connects it with the role of chiefs and community unity. Its appearance shows how Gule can respond to changes in Malawian public life.",
+      "source": "https://www.kungoni.org/kasiyamaliro/pdf/afumu_aitana.pdf"
+    },
+    {
+      "name": "Akupha aononga",
+      "place": "Mua",
+      "form": "Day mask",
+      "summary": "A brown-toned mask with a stern expression, sackcloth attachments and a costume of fabric strips. Kungoni describes more than one facial version. The character addresses loss, inequality and destructive behaviour through an unsettling performance.",
+      "source": "https://www.kungoni.org/kasiyamaliro/pdf/akupha_aononga.pdf"
+    },
+    {
+      "name": "Alimbanane",
+      "place": "Dedza / Diamphwi",
+      "form": "Day mask",
+      "summary": "A black mask representing an elderly figure, with white facial hair and two contrasting horns. A jacket, trousers and flywhisk complete the costume. Kungoni places its emergence in the political changes of 1993, making this a specific example of historical commentary.",
+      "source": "https://www.kungoni.org/kasiyamaliro/pdf/alimbanane.pdf"
+    },
+    {
+      "name": "Anzeru zawo",
+      "place": "Diamphwi",
+      "form": "Face mask",
+      "summary": "A black face with pale eyebrows and moustache, combined with a smart jacket and contrasting sackcloth trousers. In Kungoni’s account, this contrast supports a critique of self-interest, authority and succession. The documented meaning belongs to this particular character.",
+      "source": "https://www.kungoni.org/kasiyamaliro/pdf/anzeru_zawo.pdf"
+    },
+    {
+      "name": "Aroma",
+      "place": "Golomoti / Mua",
+      "form": "Face mask",
+      "summary": "A yellow or orange face mask with distinct costume versions in Mua and Golomoti. Kungoni records a white robe and reed rosary in one version, and a tatter suit in another. The character explores the historical encounter between local Chewa communities and Christian missions.",
+      "source": "https://www.kungoni.org/kasiyamaliro/pdf/aroma.pdf"
+    },
+    {
+      "name": "Atsikana amakono",
+      "place": "Mua",
+      "form": "Day and night costume",
+      "summary": "Kungoni distinguishes a daytime face mask from a night figure concealed by a conical palm-leaf head covering. The night costume includes a bamboo-framed, grass-covered skirt. Comparing the versions reveals how materials, light and silhouette change the whole figure.",
+      "source": "https://www.kungoni.org/kasiyamaliro/pdf/atsikana_amakono.pdf"
+    },
+    {
+      "name": "Bola akufawa",
+      "place": "Mua",
+      "form": "Day mask",
+      "summary": "A red face mask with a strained expression, fabric-strip costume and two flywhisks. Kungoni traces the character to 1981 and describes its use in funeral and remembrance settings. Its account places the figure within social and political concerns of that period.",
+      "source": "https://www.kungoni.org/kasiyamaliro/pdf/bola_akufawa.pdf"
+    },
+    {
+      "name": "Bonya",
+      "place": "Mua / lakeshore",
+      "form": "Day mask",
+      "summary": "A small fish-like mask divided into red and black areas, with a fabric-strip costume. Kungoni records its appearance in 2010. The figure links the availability of small fish and affordable goods with a wider commentary on food, livelihoods and economic vulnerability.",
+      "source": "https://www.kungoni.org/kasiyamaliro/pdf/bonya.pdf"
+    },
+    {
+      "name": "Chatenga Apemba",
+      "place": "Mua",
+      "form": "Day mask",
+      "summary": "A large red face with horns, skin and fabric attachments, and an elaborate costume. Kungoni connects this character with the memory of a herbalist from the Mua area and documents its creation in 1995. The profile includes both a mask close-up and a full-costume photograph.",
+      "source": "https://www.kungoni.org/kasiyamaliro/pdf/chatenga_apemba.pdf"
+    },
+    {
+      "name": "Msaka m’dzinja",
+      "place": "Dedza / Dowa",
+      "form": "Day mask",
+      "summary": "A red hunter figure with long cow horns, shaggy headgear and a tattered jute costume. Kungoni’s illustrated record includes the complete outfit. Its local performance comments on responsibility, work and consideration within family life.",
+      "source": "https://www.kungoni.org/kasiyamaliro/pdf/msaka_mdzinja.pdf"
+    },
+    {
+      "name": "Mutu umodzi",
+      "place": "Mua",
+      "form": "Night structure",
+      "summary": "A broad roof-like construction that conceals the performer. Kungoni illustrates a miniature model and relates the character to a proverb about the need for cooperation. The structure provides a striking contrast to a carved face mask.",
+      "source": "https://www.kungoni.org/kasiyamaliro/pdf/mutu_umodzi.pdf"
+    },
+    {
+      "name": "Kachala",
+      "place": "Mua / Lilongwe plain",
+      "form": "Day and night structure",
+      "summary": "A towering human-shaped construction with outstretched arms and prominent hands. Kungoni describes differences between day and night materials and illustrates a miniature model. The character is associated in that account with theft, trust and changes in community life.",
+      "source": "https://www.kungoni.org/kasiyamaliro/pdf/kachala.pdf"
+    }
+  ],
+  "new_visuals": [
+    {
+      "path": "assets/images/masks-art/kungoni/achisale_nyrenda_01.jpg",
+      "name": "achisale_nyrenda_01",
+      "ext": "jpg",
+      "bytes": 101304,
+      "source": "https://www.kungoni.org/kasiyamaliro/images/achisale_nyrenda_01.jpg",
+      "sha256": "9dd8d92caa1efde3f5becdfb0bb40bcfcd7d79f19c6cf8efc949685ae7231537"
+    },
+    {
+      "path": "assets/images/masks-art/kungoni/adametameta_adasiya_mchonjo_01.jpg",
+      "name": "adametameta_adasiya_mchonjo_01",
+      "ext": "jpg",
+      "bytes": 67618,
+      "source": "https://www.kungoni.org/kasiyamaliro/images/adametameta_adasiya_mchonjo_01.jpg",
+      "sha256": "62c66ce1eb77388584b72ba4d49cbebca037218f129ea5545b49bc90347af2fe"
+    },
+    {
+      "path": "assets/images/masks-art/kungoni/adasiya_mwana_mmbande_01.jpg",
+      "name": "adasiya_mwana_mmbande_01",
+      "ext": "jpg",
+      "bytes": 304363,
+      "source": "https://www.kungoni.org/kasiyamaliro/images/adasiya_mwana_mmbande_01.jpg",
+      "sha256": "35c91c6dc044ffb8dcb077e034812780e037fcac75ef0bdc3578d2efb011cd51"
+    },
+    {
+      "path": "assets/images/masks-art/kungoni/afuma_aitana_01.jpg",
+      "name": "afuma_aitana_01",
+      "ext": "jpg",
+      "bytes": 82791,
+      "source": "https://www.kungoni.org/kasiyamaliro/images/afuma_aitana_01.jpg",
+      "sha256": "c69d2a38241c12572cb322db86396049e9ca2fabbbadf6ef86330d7b25cf627f"
+    },
+    {
+      "path": "assets/images/masks-art/kungoni/akupha_aononga_01.jpg",
+      "name": "akupha_aononga_01",
+      "ext": "jpg",
+      "bytes": 44963,
+      "source": "https://www.kungoni.org/kasiyamaliro/images/akupha_aononga_01.jpg",
+      "sha256": "cb4c9046a0b5ccc7e26e875b03c530795fe27f049535c661554753479516af9b"
+    },
+    {
+      "path": "assets/images/masks-art/kungoni/alimbanane_01.jpg",
+      "name": "alimbanane_01",
+      "ext": "jpg",
+      "bytes": 183917,
+      "source": "https://www.kungoni.org/kasiyamaliro/images/alimbanane_01.jpg",
+      "sha256": "22c7f76e5860fbd476990c1fd645e0a1ad3360f851aaeb0c64c1331a7e88b82f"
+    },
+    {
+      "path": "assets/images/masks-art/kungoni/aroma_01.jpg",
+      "name": "aroma_01",
+      "ext": "jpg",
+      "bytes": 103311,
+      "source": "https://www.kungoni.org/kasiyamaliro/images/aroma_01.jpg",
+      "sha256": "34683ccfb478dd5d1b0371baa9a841bd206b1b59c5a3150870565a1abcac59d8"
+    },
+    {
+      "path": "assets/images/masks-art/kungoni/atsikana_amkono_01.jpg",
+      "name": "atsikana_amkono_01",
+      "ext": "jpg",
+      "bytes": 147898,
+      "source": "https://www.kungoni.org/kasiyamaliro/images/atsikana_amkono_01.jpg",
+      "sha256": "1fe96bba1e4a728b5d49496d162e0663086189deb09f31f298c874a6952e4a3c"
+    },
+    {
+      "path": "assets/images/masks-art/kungoni/bola_akufawa_01.jpg",
+      "name": "bola_akufawa_01",
+      "ext": "jpg",
+      "bytes": 285872,
+      "source": "https://www.kungoni.org/kasiyamaliro/images/bola_akufawa_01.jpg",
+      "sha256": "2af4fd70963e359fc8e639832ef6a924b25d4c540791e7708e97937d0a5fe232"
+    },
+    {
+      "path": "assets/images/masks-art/kungoni/bonya_01.jpg",
+      "name": "bonya_01",
+      "ext": "jpg",
+      "bytes": 107037,
+      "source": "https://www.kungoni.org/kasiyamaliro/images/bonya_01.jpg",
+      "sha256": "62feb118ebe4ae74c0b2e77b8ca6940529b54df607d87325bd86329cbb182fab"
+    }
+  ],
+  "notes": [
+    "10 actual archive visuals: nine photographs and one illustration; not generated",
+    "Unavailable Anzeru zawo thumbnail excluded; illustrated original dossier retained",
+    "Malawian variants only; archive’s mixed-origin Akuzambezi omitted",
+    "Original eight-image atlas preserved",
+    "Source images retain original sizes and credited contributors; not represented as Creative Commons"
+  ],
+  "source_index": "https://www.kungoni.org/kasiyamaliro/more-gule-characters.html",
+  "archive_character_count": 227,
+  "budget_eur": 0
+}

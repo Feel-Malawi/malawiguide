@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /operations/
+Disallow: /tools/
+Disallow: /.aihq/
+Sitemap: https://feelmalawi.com/sitemap.xml

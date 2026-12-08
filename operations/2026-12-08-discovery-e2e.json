@@ -1,0 +1,86 @@
+{
+  "event_id": "africa-guide-discovery-e2e-20261208",
+  "date": "2026-12-08",
+  "status": "PARTIAL_RELEASE_GATED",
+  "source": {
+    "repo": "Feel-Malawi/malawiguide",
+    "branch": "main",
+    "validated_parent": "41ec0d7c595223267920b8b146c2db6bd7264901",
+    "validated_index_blob": "b4779d714e3b20f7654deb69c15848b7fd7688d3",
+    "catalogue_enrichment_commit": "ea7c42810727e638bfe65ad691f01d0da084c975"
+  },
+  "owner_instruction": "Complete feasible work end-to-end without interim approval requests; legal and photographic rights last, before public indexing. No new paid service.",
+  "results": {
+    "catalogue_records": 100,
+    "destinations": 40,
+    "stays": 60,
+    "malawi": 99,
+    "cross_border": 1,
+    "new_source_sections": 30,
+    "thin_records": 0,
+    "operator_status_review": 3,
+    "preview_directory_pages": 2,
+    "preview_pillar_pages": 4,
+    "preview_new_candidate_urls": 106,
+    "preview_total_pages": 107,
+    "production_sitemap_urls": 19,
+    "candidate_sitemap_urls": 125,
+    "knowledge_graph_entities": 100,
+    "geo_questions_mapped": 100,
+    "geo_clusters": 20,
+    "source_matched_local_image_candidates": 41,
+    "rendered_hero_images": 41,
+    "media_rights_independently_verified": 0,
+    "node_test_groups_passed": 7,
+    "node_test_groups_failed": 0
+  },
+  "artifacts": {
+    "generator": "tools/catalogue_preview.mjs",
+    "tests": "tools/catalogue_preview.test.mjs",
+    "command": "node tools/build_public_articles.mjs --catalogue-preview /tmp/new-directory",
+    "publication": "Offline only; never output into repository. Candidate sitemap must not be submitted. Existing V7 remains live."
+  },
+  "benchmark": {
+    "method": "qualitative search-result review; not ranking, traffic, or AI citations",
+    "queries": [
+      "Malawi travel guide best places",
+      "Malawi one week itinerary",
+      "Malawi best time to visit",
+      "Likoma Island",
+      "Liwonde National Park",
+      "Malawi best hotels"
+    ],
+    "competitive_sources": [
+      "Malawi Tourism",
+      "Malawi Travel Consortium",
+      "Lonely Planet",
+      "SafariBookings",
+      "African Parks",
+      "Visit Malawi"
+    ],
+    "opportunities": [
+      "source-linked destination and accommodation catalogue",
+      "seasonal planning",
+      "itineraries with realistic transfers and constraints",
+      "park-specific advice",
+      "primary sources for health and entry requirements",
+      "original imagery and practical local knowledge"
+    ]
+  },
+  "remaining": [
+    "V7 visual browser parity and mobile QA",
+    "59 exact image candidates missing or held; rights verification and credits on existing public images",
+    "3 operator-status reviews",
+    "privacy controller and actual data flow; final legal notice",
+    "dedicated Search Console and Bing verification; no paid GSC Wizard subscription",
+    "production release approval gate and indexing",
+    "offsite authority and measurable search/GEO analytics",
+    "verify existing Timing OS runtime and HQ mirror"
+  ],
+  "cost": {
+    "new_paid_services": 0,
+    "currency": "EUR",
+    "incremental_cost": 0
+  },
+  "note": "Catalogue content was enriched in existing source; no new publication routes or sitemap mutation. 97 records have recovered detail, not an independent certification of all facts. No claim of search performance or rights clearance."
+}

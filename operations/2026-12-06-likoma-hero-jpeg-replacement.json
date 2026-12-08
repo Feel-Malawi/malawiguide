@@ -1,0 +1,19 @@
+{
+  "project_id": "africa-guide",
+  "source_base": "af277c993e1ff6bcfc1aa5716014684db229f37d",
+  "scope": "Only two Likoma V7 hero slots; owner-supplied JPEGs unchanged",
+  "hero_1": {
+    "path": "assets/images/destinations/likoma-hero-01-owner.jpeg",
+    "blob_sha": "624e1ee9c86d35904c44666180d9b454a0ec7a0c",
+    "size": 611116,
+    "source": "second uploaded image"
+  },
+  "hero_2": {
+    "path": "assets/images/destinations/likoma-hero-02-owner.jpeg",
+    "blob_sha": "d5745bfc5cb1f45767d1a1908d4a0cd81c9adeb0",
+    "size": 757737,
+    "source": "first uploaded image"
+  },
+  "budget": "EUR 0 existing public Pages",
+  "verification": "local original Git blob hashes match uploaded repository blobs; deployment pending"
+}

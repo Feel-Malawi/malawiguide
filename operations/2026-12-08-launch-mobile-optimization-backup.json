@@ -1,0 +1,141 @@
+{
+  "event_id": "africa-guide-launch-mobile-optimization-backup-20261208",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-08T15:44:03.404599+00:00",
+  "actor": "Project operator",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/89b6a590ba5395cf7a2091776e088c970d14081c"
+  },
+  "idempotency_key": "africa-guide-launch-mobile-optimization-backup-20261208",
+  "state_after": "PARTIAL",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48095825201",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48096253347",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48096700400",
+    "https://codeload.github.com/Feel-Malawi/malawiguide/legacy.zip/c58acedbea8e8b3699d85bbfd71281fac397919a",
+    "https://feelmalawi.com/"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing GitHub Pages main"
+  },
+  "detail": {
+    "owner_decision": "africa-guide-feel-malawi-domain-launch-owner-20261208",
+    "scope": [
+      "02",
+      "03",
+      "07",
+      "09"
+    ],
+    "release_commit": "89b6a590ba5395cf7a2091776e088c970d14081c",
+    "deploy_run": 48096253347,
+    "staging_run": 48095825201,
+    "candidate_browser_checks": {
+      "mobile": 6,
+      "desktop": 6,
+      "geometry_parity": true,
+      "original_credits_preserved": true,
+      "decoded": true,
+      "limitation": "isolated browser QA; no complete visual or all-route certification"
+    },
+    "image_bytes": {
+      "before": 1892405,
+      "mobile_after": 963088,
+      "desktop_unchanged": true,
+      "mobile_max_width_px": 600,
+      "variants": 4
+    },
+    "public_byte_parity": {
+      "checked": 7,
+      "matched": 7,
+      "weather_snapshot_checked": true,
+      "weather_generated_at": "2026-12-08T15:33:45.381162Z"
+    },
+    "backup": {
+      "revision": "c58acedbea8e8b3699d85bbfd71281fac397919a",
+      "archive_bytes": 165908839,
+      "archive_sha256": "b41782ca52da896123f96a98a19b85c1d176831fbe634a1b36a984c4e69bab53",
+      "tree_blobs": 392,
+      "restorable_blobs": 392,
+      "mismatch_count": 0,
+      "missing_count": 0,
+      "mismatches": [],
+      "missing": []
+    },
+    "backup_limit": "archive integrity and stream-decompressed Git blob equality, not durable independent storage or staging recovery",
+    "security": {
+      "revision": "c58acedbea8e8b3699d85bbfd71281fac397919a",
+      "text_files": 89,
+      "pattern_classes": [
+        "private_key",
+        "github_token",
+        "google_api_key",
+        "aws_access_key",
+        "jwt_shape",
+        "openai_key"
+      ],
+      "matches": 0,
+      "limitation": "current archived tree text files <3 MB; no history, binary, configuration privilege or complete secret-scanner assurance"
+    },
+    "privacy_source_scan": {
+      "files": 25,
+      "literal_storage_keys": [
+        "localStorage:mg4-",
+        "localStorage:malawi-editorial-v1"
+      ],
+      "tracking_pattern_matches": 0,
+      "limitations": "source inventory only; URLs include outbound links; not browser network evidence or legal compliance; dynamic storage keys and external providers require browser validation",
+      "noindex_retained": true
+    },
+    "remaining": [
+      "controller and jurisdiction, complete privacy/media-rights verification",
+      "DNSSEC propagation and history review",
+      "independent durable backup and staging recovery",
+      "Google Analytics, Search Console, Email Routing",
+      "automatic Timing OS execution",
+      "AI.HQ mirror/projection verification"
+    ],
+    "performance_lab_run": 48096700400,
+    "performance_status": "PUBLIC_LAB_VERIFIED_PARTIAL",
+    "budget": {
+      "org_net_usd": 0,
+      "hq_user_net_usd": 0,
+      "new_paid_services": 0
+    },
+    "performance": {
+      "method": "Lighthouse 12.6.0 existing public runner, one mobile and one desktop lab run, no field CWV",
+      "run": 48096700400,
+      "mobile": {
+        "previous_score": 43,
+        "score": 47,
+        "previous_lcp_ms": 12620.2445,
+        "lcp_ms": 12193.139,
+        "previous_tbt_ms": 2402,
+        "tbt_ms": 1494,
+        "previous_bytes": 6195671,
+        "bytes": 5264531,
+        "cls": 0
+      },
+      "desktop": {
+        "previous_score": 85,
+        "score": 85,
+        "lcp_ms": 2796.632,
+        "tbt_ms": 0,
+        "bytes": 5626921,
+        "cls": 0.0015208155
+      },
+      "remaining_image_savings_bytes_estimate": 1117630,
+      "observed_external_images": [
+        "images.pexels.com",
+        "upload.wikimedia.org"
+      ],
+      "limit": "mobile LCP remains poor; do not infer field performance or legal compliance"
+    }
+  },
+  "next_action": "Investigate remaining mobile LCP/TBT and rights-safe external image delivery; keep noindex until P0 privacy and release gates pass. Existing scheduler autonomous run and provider/account gates pending; reconcile this compact source receipt."
+}

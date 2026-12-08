@@ -1,0 +1,49 @@
+{
+  "event_id": "africa-guide-masks-costumes-expansion-owner-20261208",
+  "project_id": "africa-guide",
+  "event_type": "DECISION_RECORDED",
+  "occurred_at": "2026-12-07T23:30:41.153Z",
+  "actor": "Project operator recording current explicit owner instruction",
+  "source": {
+    "kind": "PROJECT_CHAT",
+    "ref": "SIDE. Africa guide / Maschere e arte africana / 8 December 2026"
+  },
+  "evidence_refs": [
+    "Current owner request: Molte molte piu foto e tipologie di maschere e costumi",
+    "Existing owner authorization: Fai tutto il percorso di caricare le foto"
+  ],
+  "account_context": {
+    "account": "mconforzi",
+    "organization": "personal",
+    "project": "africa-guide",
+    "resource": "mconforzi/malawiguide",
+    "target": "existing Pages main /culture/masks-art/"
+  },
+  "detail": {
+    "decision_contract": {
+      "project_id": "africa-guide",
+      "subject": "masks-art-photo-release",
+      "approval": "OWNER_APPROVED",
+      "required_configuration": {
+        "repository": "mconforzi/malawiguide",
+        "storage_mode": "FEDERATED",
+        "budget": "EUR 0",
+        "scope": "expand existing masks and art section with substantially more licensed photographs, mask and full-costume types, searchable filtered atlas and accessible photo enlargement; verify and publish through existing Pages",
+        "design_policy": "preserve other site sections, noindex, no generated documentary images, no upscale",
+        "execution": "existing public GitHub Pages; local free image processing and browser QA; no new services or workflows"
+      },
+      "forbidden_required_components": [
+        "paid service",
+        "paid api",
+        "paid runner",
+        "new scheduler",
+        "new repository",
+        "social publication",
+        "upscale",
+        "history rewrite",
+        "force push"
+      ]
+    },
+    "authorization_interpretation": "Continuation of the owner-approved photo release, extended by the explicit request for many more photos and types of masks and costumes. Same repository, section, public neutral cultural content and zero-budget boundaries."
+  }
+}

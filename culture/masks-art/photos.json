@@ -1,0 +1,538 @@
+{
+  "images": [
+    {
+      "id": "chewa-mask",
+      "caption": "Chewa Nyau mask, Malawi. British Museum, Af1993,09.21.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Chewa_mask_-_Malawi.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Chewa_mask_-_Malawi.jpg",
+      "author": "Hans Hillewaert",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_sha256": "038c150f8455248ef54d85292da7d514a8282e5b964508f8b736b52bda7dcb02",
+      "source_width": 1746,
+      "source_height": 1750,
+      "transform": "downsize only; JPEG quality 88; no crop, enlargement or colour effects",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/chewa-mask-800.jpg",
+          "bytes": 151495,
+          "sha256": "8cdd96221bc79aacf882fcfa78fe7f6b580751e1b9fafaf1c685ffcfadfc259d",
+          "width": 800
+        },
+        {
+          "path": "assets/images/masks-art/chewa-mask-1600.jpg",
+          "bytes": 536409,
+          "sha256": "278964d3f35e54a804fcd9383dbb8082f7ca6b40fd23324a27b3d295572127a1",
+          "width": 1600
+        }
+      ]
+    },
+    {
+      "id": "gule-wamkulu",
+      "caption": "Gule Wamkulu performer, Malawi, 24 July 2016.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gule_Wamkulu.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Gule_Wamkulu.jpg",
+      "author": "Twiggalite",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_sha256": "a399a485d86adc1929198320ea4823e57e7e21966574bef7c4dbbbb3e03d44df",
+      "source_width": 5184,
+      "source_height": 3456,
+      "transform": "downsize only; JPEG quality 88; no crop, enlargement or colour effects",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/gule-wamkulu-800.jpg",
+          "bytes": 134959,
+          "sha256": "dab1c0f89d8b9403a6a58ef1223096caca53c21f737aa874f7d0aa94f575a5cc",
+          "width": 800
+        },
+        {
+          "path": "assets/images/masks-art/gule-wamkulu-1600.jpg",
+          "bytes": 392109,
+          "sha256": "6bf54117d976a0ea4a91a1059e7dd471ae19b71bf3fc28c26699cf9de504045f",
+          "width": 1600
+        }
+      ]
+    },
+    {
+      "id": "gule-mask",
+      "caption": "Chewa Gule Wamkulu mask from Malawi, exhibited at Michigan State University Museum.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gule_Wamkulu_mask.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Gule_Wamkulu_mask.jpg",
+      "author": "Rachael Zylstra from East Lansing, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_sha256": "70bb8f50ba085d0daaed7af1c14810fa414c3867fc262bfd4db77a83252ebaac",
+      "source_width": 4928,
+      "source_height": 3264,
+      "transform": "downsize only; JPEG quality 88; no crop, enlargement or colour effects",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/gule-mask-800.jpg",
+          "bytes": 98831,
+          "sha256": "15ce8dcddef4664ea04ff9bc0245d140c543aeb13c37011aa059cd97f1c868d4",
+          "width": 800
+        },
+        {
+          "path": "assets/images/masks-art/gule-mask-1600.jpg",
+          "bytes": 278123,
+          "sha256": "a178a89644bb53478ac26c9c5258ab75ed6288cb6f1dc0545cb415584ff3daed",
+          "width": 1600
+        }
+      ]
+    },
+    {
+      "id": "kungoni-museum",
+      "caption": "Chamare Museum at the Kungoni Centre, Mua, Malawi. Archival photograph, 2009.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Museum_rand.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Museum_rand.jpg",
+      "author": "Snickers-rocks",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_sha256": "5078c4fe1f7aa662822fa1a0593eb8ead0134a8443faf8a0d360a12a42e5d247",
+      "source_width": 582,
+      "source_height": 419,
+      "transform": "downsize only; JPEG quality 88; no crop, enlargement or colour effects",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/kungoni-museum-800.jpg",
+          "bytes": 84952,
+          "sha256": "c16aec108775ec2f01bc48ba69034a30ad87616c4bc2b3aba07b912a2ceb7966",
+          "width": 582
+        },
+        {
+          "path": "assets/images/masks-art/kungoni-museum-1600.jpg",
+          "bytes": 84952,
+          "sha256": "c16aec108775ec2f01bc48ba69034a30ad87616c4bc2b3aba07b912a2ceb7966",
+          "width": 582
+        }
+      ]
+    },
+    {
+      "id": "kungoni-carving",
+      "caption": "Carving Centre at Kungoni, Mua, Malawi. Archival photograph, 2009.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Carving_center_rand.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Carving_center_rand.jpg",
+      "author": "Snickers-rocks",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_sha256": "6f85d6392c1e8781feb1f58e53fcec60b90f0df2ae34d467ae2228c4cc948540",
+      "source_width": 585,
+      "source_height": 418,
+      "transform": "downsize only; JPEG quality 88; no crop, enlargement or colour effects",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/kungoni-carving-800.jpg",
+          "bytes": 94442,
+          "sha256": "89203b4ec8b77741fb8c9deb357ce7fdaf0a00f9d1fb074bc39a8165b25bbcb5",
+          "width": 585
+        },
+        {
+          "path": "assets/images/masks-art/kungoni-carving-1600.jpg",
+          "bytes": 94442,
+          "sha256": "89203b4ec8b77741fb8c9deb357ce7fdaf0a00f9d1fb074bc39a8165b25bbcb5",
+          "width": 585
+        }
+      ]
+    },
+    {
+      "id": "kungoni-craft",
+      "caption": "Jewellery and craft at Ku Mbewu, Kungoni, Malawi. Archival photograph, 2009.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Kumbewu_schmuck_rand.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Kumbewu_schmuck_rand.jpg",
+      "author": "Snickers-rocks",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_sha256": "651ccc60dfab931bf7f83d779e890333c0272a8109c7d23246de062f5e989f52",
+      "source_width": 2292,
+      "source_height": 1666,
+      "transform": "downsize only; JPEG quality 88; no crop, enlargement or colour effects",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/kungoni-craft-800.jpg",
+          "bytes": 145229,
+          "sha256": "a04d0664560c22028e9c8249878ed1b3ba81bff2665109274282cd914a8de628",
+          "width": 800
+        },
+        {
+          "path": "assets/images/masks-art/kungoni-craft-1600.jpg",
+          "bytes": 462915,
+          "sha256": "c77c4575edff3b1d45cd4d636e21da1a8488681f850b121542165ded8c868e99",
+          "width": 1600
+        }
+      ]
+    },
+    {
+      "id": "samson-kambalu",
+      "caption": "Samson Kambalu, still from a Scotland Malawi Partnership video.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Samson_Kambalu.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Samson_Kambalu.jpg",
+      "author": "Scotland Malawi Partnership (individual photographer unrecorded)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_sha256": "c6ddc7688bc4db4b764a8d8cc20e7f9d0da547570e4727192ff6c246c9f2f1bf",
+      "source_width": 1280,
+      "source_height": 720,
+      "transform": "downsize only; JPEG quality 88; no crop, enlargement or colour effects",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/samson-kambalu-800.jpg",
+          "bytes": 59044,
+          "sha256": "86dd016f749555889b053063a90bb9112b50f6e8159cd95d9344d367b4d7f760",
+          "width": 800
+        },
+        {
+          "path": "assets/images/masks-art/samson-kambalu-1600.jpg",
+          "bytes": 98326,
+          "sha256": "981f5893872e077531ac644203b4618c68b407c528a05ae269b579beaec2adff",
+          "width": 1280
+        }
+      ]
+    },
+    {
+      "id": "nyau-elvis",
+      "title": "File:Brooklyn Museum 2010.41 Elvis Mask for Nyau Society.jpg",
+      "label": "Elvis mask for Nyau society",
+      "tradition": "Chewa / Nyau",
+      "place": "Malawi",
+      "form": "Face mask",
+      "region": "Southern & Eastern Africa",
+      "caption": "Elvis mask for Nyau society · Malawi",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_2010.41_Elvis_Mask_for_Nyau_Society.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Brooklyn_Museum_2010.41_Elvis_Mask_for_Nyau_Society.jpg",
+      "author": "Brooklyn Museum",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "source_sha256": "51af64019447a14b67071b7762f30a885fc4287a9aa6a53690109cf6204b8ef1",
+      "source_width": 1152,
+      "source_height": 1536,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/nyau-elvis-480.jpg",
+          "bytes": 24106,
+          "sha256": "97c3395fe2b4bd88d4e89890fc76d630e593aa5194cc1df9f375f394fe480cbb",
+          "width": 360,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/nyau-elvis-1440.jpg",
+          "bytes": 165500,
+          "sha256": "b95330667c09b7ffa9b394ac15a617fc642dc541ab6b84fa0a795d4663de6df4",
+          "width": 1080,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "nyau-animal",
+      "title": "File:Chewa masquerade costume BM Af1993 09 150.jpg",
+      "label": "Kasiyamaliro animal construction",
+      "tradition": "Chewa / Nyau",
+      "place": "Malawi · British Museum",
+      "form": "Full costume",
+      "region": "Southern & Eastern Africa",
+      "caption": "Kasiyamaliro animal construction · Malawi · British Museum",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Chewa_masquerade_costume_BM_Af1993_09_150.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Chewa_masquerade_costume_BM_Af1993_09_150.jpg",
+      "author": "Photo: Andreas Praefcke",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_sha256": "838078b7b374d35d132f5401e563c223118ef2000ea5d5f5755d4c506ae1ece4",
+      "source_width": 2447,
+      "source_height": 4108,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/nyau-animal-480.jpg",
+          "bytes": 35285,
+          "sha256": "34470791478e95764a8fa1be1db2de9946d20b8c29db83b19cb6e82b4f437e5e",
+          "width": 286,
+          "height": 480
+        },
+        {
+          "path": "assets/images/masks-art/atlas/nyau-animal-1440.jpg",
+          "bytes": 275863,
+          "sha256": "e39a5e782b5b8c51f239135d349b1e7e6dfd4881393b5e89106e4244495633e8",
+          "width": 858,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "gule-archive-4",
+      "title": "File:Gule wamkulu, the big dance (4).jpg",
+      "label": "Gule Wamkulu · costume and movement",
+      "tradition": "Chewa / Nyau",
+      "place": "Malawi · National Archives photograph",
+      "form": "Performance",
+      "region": "Southern & Eastern Africa",
+      "caption": "Gule Wamkulu · costume and movement · Malawi · National Archives photograph",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gule_wamkulu,_the_big_dance_(4).jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Gule_wamkulu%2C_the_big_dance_%284%29.jpg",
+      "author": "National Archives of Malawi",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_sha256": "2d2e615bb36f92258a0a9ea73bfb98bb04e97ecdddeefa41c4ada826edd08b71",
+      "source_width": 1229,
+      "source_height": 959,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/gule-archive-4-480.jpg",
+          "bytes": 46177,
+          "sha256": "d929495f1821e25b1d56be50d6353af898a1c1d1586c3e5135fd6b017cb1c6e6",
+          "width": 480,
+          "height": 375
+        },
+        {
+          "path": "assets/images/masks-art/atlas/gule-archive-4-1440.jpg",
+          "bytes": 174242,
+          "sha256": "42f9a31798dff9dedf0602cdfdbd4168152b07e7d40e0012f13bb6eebf49c992",
+          "width": 1229,
+          "height": 959
+        }
+      ]
+    },
+    {
+      "id": "gule-archive-5",
+      "title": "File:Gule wamkulu, the big dance (5).jpg",
+      "label": "Gule Wamkulu · archival scene",
+      "tradition": "Chewa / Nyau",
+      "place": "Malawi · National Archives photograph",
+      "form": "Performance",
+      "region": "Southern & Eastern Africa",
+      "caption": "Gule Wamkulu · archival scene · Malawi · National Archives photograph",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gule_wamkulu,_the_big_dance_(5).jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Gule_wamkulu%2C_the_big_dance_%285%29.jpg",
+      "author": "National Archives of Malawi",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_sha256": "1a3bc863d01619a63e67c1d34212d55cc52f1007e57a3493f0cf1123e3210e93",
+      "source_width": 1219,
+      "source_height": 902,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/gule-archive-5-480.jpg",
+          "bytes": 40741,
+          "sha256": "26b5ea1e8cc149cef08165ce5688eab7e0532e0859baa18acb804d7202c94d65",
+          "width": 480,
+          "height": 355
+        },
+        {
+          "path": "assets/images/masks-art/atlas/gule-archive-5-1440.jpg",
+          "bytes": 221746,
+          "sha256": "3307aaa68580f4c8c1b87c45bb8f33a9020155c10d4539df29e98c6bcd7b396b",
+          "width": 1219,
+          "height": 902
+        }
+      ]
+    },
+    {
+      "id": "gule-archive-main",
+      "title": "File:Gule wamkulu, the Big dance.jpg",
+      "label": "The Great Dance · archival photograph",
+      "tradition": "Chewa / Nyau",
+      "place": "Malawi · National Archives photograph",
+      "form": "Performance",
+      "region": "Southern & Eastern Africa",
+      "caption": "The Great Dance · archival photograph · Malawi · National Archives photograph",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gule_wamkulu,_the_Big_dance.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Gule_wamkulu%2C_the_Big_dance.jpg",
+      "author": "National Archives of Malawi",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_sha256": "ffc419219a6ef9498a5d18ebcaec4c940d209a8affb6850d7a40accb9ddf8cc5",
+      "source_width": 1636,
+      "source_height": 1173,
+      "transform": "Orientation corrected where required; downsize-only JPEG, no crop or colour effect",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/atlas/gule-archive-main-480.jpg",
+          "bytes": 41308,
+          "sha256": "a9668a8e73b41503a3e350df2f520c36425edd85a364eddef54a54fdf3bc74c4",
+          "width": 480,
+          "height": 344
+        },
+        {
+          "path": "assets/images/masks-art/atlas/gule-archive-main-1440.jpg",
+          "bytes": 278414,
+          "sha256": "95166b9dd77a4b90c46345be658bfe18960f1c0361f42a0c063717814e2ba1a4",
+          "width": 1440,
+          "height": 1032
+        }
+      ]
+    },
+    {
+      "id": "kungoni-achisale_nyrenda_01",
+      "type": "photograph",
+      "source_page": "https://www.kungoni.org/kasiyamaliro/more-gule-characters.html",
+      "source_url": "https://www.kungoni.org/kasiyamaliro/images/achisale_nyrenda_01.jpg",
+      "author": "Kungoni archive contributors; see https://www.kungoni.org/kasiyamaliro/credits-and-contacts.html",
+      "license": "Copyright Kungoni archive contributors; not represented as a Creative Commons image",
+      "source_sha256": "9dd8d92caa1efde3f5becdfb0bb40bcfcd7d79f19c6cf8efc949685ae7231537",
+      "transform": "Original file, no crop, no upscale",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/kungoni/achisale_nyrenda_01.jpg",
+          "bytes": 101304,
+          "sha256": "9dd8d92caa1efde3f5becdfb0bb40bcfcd7d79f19c6cf8efc949685ae7231537"
+        }
+      ]
+    },
+    {
+      "id": "kungoni-adametameta_adasiya_mchonjo_01",
+      "type": "photograph",
+      "source_page": "https://www.kungoni.org/kasiyamaliro/more-gule-characters.html",
+      "source_url": "https://www.kungoni.org/kasiyamaliro/images/adametameta_adasiya_mchonjo_01.jpg",
+      "author": "Kungoni archive contributors; see https://www.kungoni.org/kasiyamaliro/credits-and-contacts.html",
+      "license": "Copyright Kungoni archive contributors; not represented as a Creative Commons image",
+      "source_sha256": "62c66ce1eb77388584b72ba4d49cbebca037218f129ea5545b49bc90347af2fe",
+      "transform": "Original file, no crop, no upscale",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/kungoni/adametameta_adasiya_mchonjo_01.jpg",
+          "bytes": 67618,
+          "sha256": "62c66ce1eb77388584b72ba4d49cbebca037218f129ea5545b49bc90347af2fe"
+        }
+      ]
+    },
+    {
+      "id": "kungoni-adasiya_mwana_mmbande_01",
+      "type": "illustration",
+      "source_page": "https://www.kungoni.org/kasiyamaliro/more-gule-characters.html",
+      "source_url": "https://www.kungoni.org/kasiyamaliro/images/adasiya_mwana_mmbande_01.jpg",
+      "author": "Kungoni archive contributors; see https://www.kungoni.org/kasiyamaliro/credits-and-contacts.html",
+      "license": "Copyright Kungoni archive contributors; not represented as a Creative Commons image",
+      "source_sha256": "35c91c6dc044ffb8dcb077e034812780e037fcac75ef0bdc3578d2efb011cd51",
+      "transform": "Original file, no crop, no upscale",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/kungoni/adasiya_mwana_mmbande_01.jpg",
+          "bytes": 304363,
+          "sha256": "35c91c6dc044ffb8dcb077e034812780e037fcac75ef0bdc3578d2efb011cd51"
+        }
+      ]
+    },
+    {
+      "id": "kungoni-afuma_aitana_01",
+      "type": "photograph",
+      "source_page": "https://www.kungoni.org/kasiyamaliro/more-gule-characters.html",
+      "source_url": "https://www.kungoni.org/kasiyamaliro/images/afuma_aitana_01.jpg",
+      "author": "Kungoni archive contributors; see https://www.kungoni.org/kasiyamaliro/credits-and-contacts.html",
+      "license": "Copyright Kungoni archive contributors; not represented as a Creative Commons image",
+      "source_sha256": "c69d2a38241c12572cb322db86396049e9ca2fabbbadf6ef86330d7b25cf627f",
+      "transform": "Original file, no crop, no upscale",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/kungoni/afuma_aitana_01.jpg",
+          "bytes": 82791,
+          "sha256": "c69d2a38241c12572cb322db86396049e9ca2fabbbadf6ef86330d7b25cf627f"
+        }
+      ]
+    },
+    {
+      "id": "kungoni-akupha_aononga_01",
+      "type": "photograph",
+      "source_page": "https://www.kungoni.org/kasiyamaliro/more-gule-characters.html",
+      "source_url": "https://www.kungoni.org/kasiyamaliro/images/akupha_aononga_01.jpg",
+      "author": "Kungoni archive contributors; see https://www.kungoni.org/kasiyamaliro/credits-and-contacts.html",
+      "license": "Copyright Kungoni archive contributors; not represented as a Creative Commons image",
+      "source_sha256": "cb4c9046a0b5ccc7e26e875b03c530795fe27f049535c661554753479516af9b",
+      "transform": "Original file, no crop, no upscale",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/kungoni/akupha_aononga_01.jpg",
+          "bytes": 44963,
+          "sha256": "cb4c9046a0b5ccc7e26e875b03c530795fe27f049535c661554753479516af9b"
+        }
+      ]
+    },
+    {
+      "id": "kungoni-alimbanane_01",
+      "type": "photograph",
+      "source_page": "https://www.kungoni.org/kasiyamaliro/more-gule-characters.html",
+      "source_url": "https://www.kungoni.org/kasiyamaliro/images/alimbanane_01.jpg",
+      "author": "Kungoni archive contributors; see https://www.kungoni.org/kasiyamaliro/credits-and-contacts.html",
+      "license": "Copyright Kungoni archive contributors; not represented as a Creative Commons image",
+      "source_sha256": "22c7f76e5860fbd476990c1fd645e0a1ad3360f851aaeb0c64c1331a7e88b82f",
+      "transform": "Original file, no crop, no upscale",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/kungoni/alimbanane_01.jpg",
+          "bytes": 183917,
+          "sha256": "22c7f76e5860fbd476990c1fd645e0a1ad3360f851aaeb0c64c1331a7e88b82f"
+        }
+      ]
+    },
+    {
+      "id": "kungoni-aroma_01",
+      "type": "photograph",
+      "source_page": "https://www.kungoni.org/kasiyamaliro/more-gule-characters.html",
+      "source_url": "https://www.kungoni.org/kasiyamaliro/images/aroma_01.jpg",
+      "author": "Kungoni archive contributors; see https://www.kungoni.org/kasiyamaliro/credits-and-contacts.html",
+      "license": "Copyright Kungoni archive contributors; not represented as a Creative Commons image",
+      "source_sha256": "34683ccfb478dd5d1b0371baa9a841bd206b1b59c5a3150870565a1abcac59d8",
+      "transform": "Original file, no crop, no upscale",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/kungoni/aroma_01.jpg",
+          "bytes": 103311,
+          "sha256": "34683ccfb478dd5d1b0371baa9a841bd206b1b59c5a3150870565a1abcac59d8"
+        }
+      ]
+    },
+    {
+      "id": "kungoni-atsikana_amkono_01",
+      "type": "photograph",
+      "source_page": "https://www.kungoni.org/kasiyamaliro/more-gule-characters.html",
+      "source_url": "https://www.kungoni.org/kasiyamaliro/images/atsikana_amkono_01.jpg",
+      "author": "Kungoni archive contributors; see https://www.kungoni.org/kasiyamaliro/credits-and-contacts.html",
+      "license": "Copyright Kungoni archive contributors; not represented as a Creative Commons image",
+      "source_sha256": "1fe96bba1e4a728b5d49496d162e0663086189deb09f31f298c874a6952e4a3c",
+      "transform": "Original file, no crop, no upscale",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/kungoni/atsikana_amkono_01.jpg",
+          "bytes": 147898,
+          "sha256": "1fe96bba1e4a728b5d49496d162e0663086189deb09f31f298c874a6952e4a3c"
+        }
+      ]
+    },
+    {
+      "id": "kungoni-bola_akufawa_01",
+      "type": "photograph",
+      "source_page": "https://www.kungoni.org/kasiyamaliro/more-gule-characters.html",
+      "source_url": "https://www.kungoni.org/kasiyamaliro/images/bola_akufawa_01.jpg",
+      "author": "Kungoni archive contributors; see https://www.kungoni.org/kasiyamaliro/credits-and-contacts.html",
+      "license": "Copyright Kungoni archive contributors; not represented as a Creative Commons image",
+      "source_sha256": "2af4fd70963e359fc8e639832ef6a924b25d4c540791e7708e97937d0a5fe232",
+      "transform": "Original file, no crop, no upscale",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/kungoni/bola_akufawa_01.jpg",
+          "bytes": 285872,
+          "sha256": "2af4fd70963e359fc8e639832ef6a924b25d4c540791e7708e97937d0a5fe232"
+        }
+      ]
+    },
+    {
+      "id": "kungoni-bonya_01",
+      "type": "photograph",
+      "source_page": "https://www.kungoni.org/kasiyamaliro/more-gule-characters.html",
+      "source_url": "https://www.kungoni.org/kasiyamaliro/images/bonya_01.jpg",
+      "author": "Kungoni archive contributors; see https://www.kungoni.org/kasiyamaliro/credits-and-contacts.html",
+      "license": "Copyright Kungoni archive contributors; not represented as a Creative Commons image",
+      "source_sha256": "62feb118ebe4ae74c0b2e77b8ca6940529b54df607d87325bd86329cbb182fab",
+      "transform": "Original file, no crop, no upscale",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/kungoni/bonya_01.jpg",
+          "bytes": 107037,
+          "sha256": "62feb118ebe4ae74c0b2e77b8ca6940529b54df607d87325bd86329cbb182fab"
+        }
+      ]
+    }
+  ]
+}
