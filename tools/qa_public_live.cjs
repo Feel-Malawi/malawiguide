@@ -190,4 +190,23 @@ async function masterReleaseAudit(){
  console.log("MASTER_RELEASE_SUMMARY "+JSON.stringify({pin,tests}));assert.ok(tests.every(t=>t.pass),"One or more release checks failed");
 }
 
-(process.env.FM_QA_FULL==="1"?fullAudit():process.env.FM_QA_WEATHER==="1"?weatherAudit():process.env.FM_QA_HEADER==="1"?responsiveHeaderAudit():masterReleaseAudit()).catch(e=>{console.error(e);process.exitCode=1;});
+
+// One-off local Lighthouse lab run; no PageSpeed API key or metered provider.
+async function masterPerformanceAudit(){
+ const fs=require("node:fs"),cp=require("node:child_process"),dir=path.join(process.env.RUNNER_TEMP,"malawi-lighthouse");
+ fs.mkdirSync(dir,{recursive:true});
+ cp.execFileSync("npm",["install","--prefix",dir,"--no-audit","--no-fund","--ignore-scripts","lighthouse@12.6.0"],{stdio:"inherit",timeout:60000});
+ const binary=path.join(dir,"node_modules","lighthouse","cli","index.js"),out=[];
+ for(const mode of ["mobile","desktop"]){
+  const filename=path.join(dir,mode+".json"),args=[binary,"https://feelmalawi.com/","--only-categories=performance","--output=json","--output-path="+filename,"--quiet","--chrome-flags=--headless --no-sandbox --disable-dev-shm-usage","--max-wait-for-load=45000"];
+  if(mode==="desktop")args.push("--preset=desktop");
+  cp.execFileSync(process.execPath,args,{stdio:"inherit",timeout:95000});
+  const j=JSON.parse(fs.readFileSync(filename,"utf8"));assert.ok(!j.runtimeError,JSON.stringify(j.runtimeError));const metrics={};for(const k of ["first-contentful-paint","largest-contentful-paint","speed-index","total-blocking-time","cumulative-layout-shift","total-byte-weight","server-response-time"]){const a=j.audits[k];metrics[k]={numeric:a?.numericValue,display:a?.displayValue};}
+  const opportunities=Object.values(j.audits).filter(a=>a.details?.type==="opportunity"&&a.details?.overallSavingsMs>0).map(a=>({id:a.id,ms:a.details.overallSavingsMs,bytes:a.details.overallSavingsBytes??0,items:a.details.items?.slice(0,6).map(i=>({url:i.url,totalBytes:i.totalBytes,wastedBytes:i.wastedBytes,wastedMs:i.wastedMs}))})).sort((a,b)=>b.ms-a.ms).slice(0,8);
+  const resources=(j.audits["network-requests"]?.details?.items??[]).map(x=>({url:x.url,bytes:x.transferSize,type:x.resourceType})).sort((a,b)=>b.bytes-a.bytes).slice(0,12);
+  const result={mode,version:j.lighthouseVersion,fetchTime:j.fetchTime,finalUrl:j.finalDisplayedUrl??j.finalUrl,score:Math.round(j.categories.performance.score*100),metrics,opportunities,resources};out.push(result);console.log("MASTER_LIGHTHOUSE "+JSON.stringify(result));
+ }
+ assert.equal(out.length,2);console.log("MASTER_LIGHTHOUSE_COMPLETE "+JSON.stringify(out.map(x=>({mode:x.mode,score:x.score}))));
+}
+
+(process.env.FM_QA_FULL==="1"?fullAudit():process.env.FM_QA_WEATHER==="1"?weatherAudit():process.env.FM_QA_HEADER==="1"?responsiveHeaderAudit():process.env.FM_QA_MASTER==="1"?masterReleaseAudit():masterPerformanceAudit()).catch(e=>{console.error(e);process.exitCode=1;});
