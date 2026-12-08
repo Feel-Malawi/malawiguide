@@ -1,0 +1,17 @@
+{
+  "scope": "ONE_TIME_CONTROLLED_PUBLICATION",
+  "repository_id": "1478567027",
+  "actor": "feelmalawi-hue",
+  "decision_id": "africa-guide-live-deterministic-weather-owner-20261208",
+  "publication_decision_id": "africa-guide-live-repository-transfer-owner-20261208",
+  "p0_checked_at": "2026-12-08T19:22:22.943Z",
+  "expires_at": "2026-12-08T19:37:22.943Z",
+  "p0_session_verified": true,
+  "budget_net_eur": 0,
+  "run_id": 48140298048,
+  "job_id": 147739765205,
+  "source_commit": "fb8d79beb7451aead5a882a351b5013a2df46f93",
+  "candidate_sha256": "1f51aa40751522e395fc487a4d445afcd2a385b7907506bc8221d3dcdf1169ac",
+  "base_snapshot_sha256": "844e72e902772b70358c96b9b6c5ae62e7b9dcace5f4c16430357319307e505a",
+  "expected_snapshot_blob": "672e5883352d496b18c320c8e6f6bade89d543b0"
+}

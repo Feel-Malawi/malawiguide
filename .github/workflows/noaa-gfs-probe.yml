@@ -7,12 +7,15 @@ on:
       - live/gfs-request.json
       - tools/noaa_gfs_probe.py
       - tools/noaa_gfs_candidate.py
+      - tools/noaa_gfs_publish.py
+      - live/gfs-publish-request.json
       - .github/workflows/noaa-gfs-probe.yml
 permissions:
   contents: read
   actions: read
 jobs:
   probe:
+    if: ${{ !startsWith(github.event.head_commit.message, 'Publish approved deterministic weather candidate ') }}
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
@@ -32,3 +35,22 @@ jobs:
           else
             python3 tools/noaa_gfs_candidate.py
           fi
+  publish:
+    if: ${{ github.actor == 'feelmalawi-hue' && startsWith(github.event.head_commit.message, 'Publish approved deterministic weather candidate ') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+      pages: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Publish one approved candidate and verify public Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python3 -m py_compile tools/noaa_gfs_probe.py tools/noaa_gfs_candidate.py tools/noaa_gfs_publish.py
+          python3 tools/noaa_gfs_publish.py
