@@ -1,0 +1,20 @@
+{
+  "revision": "5cbc7b81c197c68109450476f2b1e22fc0b34de2",
+  "files": {
+    "index.html": "e1150b6cf7964636f9ab554cb84353b992e1ce3b3ec63735d366fe69c9b4ceb3",
+    "design-v7.html": "e1150b6cf7964636f9ab554cb84353b992e1ce3b3ec63735d366fe69c9b4ceb3",
+    "editorial-policy/index.html": "d7daf1834c40ffbd98fa486ecc61a81308518391065956968f1f7f98dc91bcee",
+    "sitemap.xml": "e0a0a13c29d5e7265347316e4e6774a50f4f33488f8d948e1ceacb3e98ac2ebd",
+    "robots.txt": "a6544d1f799171c1c00876dbd68744c24013f0fa5a8ed6789068aad1572c6695",
+    "live/snapshot.json": "844e72e902772b70358c96b9b6c5ae62e7b9dcace5f4c16430357319307e505a",
+    "live/live.js": "eec34fe9da7b122c8603bb3c21269b7aef2e2e8d177d671fa23dfa1541235a2d",
+    "editorial.json": "d698201a9a0018822298e9f6d46713c9201898bf82a535fc964088ac7cba8f61",
+    "history.html": "3072081d520a3f1973a3c72a5ff593132c28144252bf8a2dffd4654c357b0f4d",
+    "wildlife.html": "9fc6bdc4159e007df34108942d0ccc34bd2adfdc6a7cde0ee980af8e98744605",
+    "culture/the-unseen/index.html": "be74c5deb456ae058d40b5f14a5f775905c5e05343daa150d81b2155d1a58213",
+    "culture/masks-art/index.html": "6764b108947df4c84866e5f6462f2ac1d6cfa8486c0f51c53566e948ed8f1271",
+    "extraordinary-stories/index.html": "2b1a027c9379f1981c31860935580a552a54472fb5f9443538b897e9d18ea020",
+    "assets/brand/feel-malawi-hero-reference.svg": "4f3635cb84b66eee457f606be642fac8a638287f201bc2a97a35a69ed3087627"
+  },
+  "policy": "noindex retained; no private content release; post-preload production audit"
+}
