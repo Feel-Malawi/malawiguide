@@ -231,4 +231,17 @@ async function masterImageDerivatives(){
  console.log("FM_WEBP_COMPLETE 3");
 }
 
-(process.env.FM_QA_FULL==="1"?fullAudit():process.env.FM_QA_WEATHER==="1"?weatherAudit():process.env.FM_QA_HEADER==="1"?responsiveHeaderAudit():process.env.FM_QA_MASTER==="1"?masterReleaseAudit():process.env.FM_QA_PERF==="1"?masterPerformanceAudit():masterImageDerivatives()).catch(e=>{console.error(e);process.exitCode=1;});
+
+// Verify the exact deployed derivatives before reusing the same Lighthouse measurement.
+async function masterPostOptimizationAudit(){
+ const root="https://feelmalawi.com/",rev="ed376d09006395bdff449d13c5748bbe5efc1b4c",source="https://raw.githubusercontent.com/Feel-Malawi/malawiguide/"+rev+"/";
+ const manifest=JSON.parse((await bytes(source+"assets/images/optimized-v1/manifest.json")).toString());
+ const expected=hash(await bytes(source+"index.html"));let matched=false;
+ for(let i=0;i<5;i++){try{matched=hash(await bytes(root+"index.html?verified="+rev))===expected;if(matched)break}catch{}await new Promise(r=>setTimeout(r,5000))}
+ assert.ok(matched,"Production release not yet equal to optimized source");
+ const checks=await Promise.all(manifest.assets.map(async a=>{const [webp,original]=await Promise.all([bytes(root+a.display),bytes(root+a.original)]);assert.equal(hash(webp),a.sha256);assert.equal(webp.length,a.display_bytes);assert.equal(original.length,a.old_bytes);return {photo:a.photo_key,webpBytes:webp.length,originalBytes:original.length,shaMatch:true}}));
+ console.log("MASTER_OPTIMIZED_PUBLIC_PASS "+JSON.stringify({rev,checks}));
+ await masterPerformanceAudit();
+}
+
+(process.env.FM_QA_FULL==="1"?fullAudit():process.env.FM_QA_WEATHER==="1"?weatherAudit():process.env.FM_QA_HEADER==="1"?responsiveHeaderAudit():process.env.FM_QA_MASTER==="1"?masterReleaseAudit():process.env.FM_QA_PERF==="1"?masterPerformanceAudit():process.env.FM_QA_IMAGE==="1"?masterImageDerivatives():masterPostOptimizationAudit()).catch(e=>{console.error(e);process.exitCode=1;});
