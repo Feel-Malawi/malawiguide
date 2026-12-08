@@ -1,14 +1,14 @@
 // Checkpoint 03: reuse the existing isolated, read-only browser QA workflow.
 const assert=require("node:assert/strict"),path=require("node:path"),crypto=require("node:crypto");
 const {chromium}=require(path.join(process.env.RUNNER_TEMP,"malawi-qa/node_modules/playwright"));
-const origin="https://mconforzi.github.io/malawiguide/",revision="86fc9773ba5c2f0186337e8b99b823140fea0842";
-const raw="https://raw.githubusercontent.com/mconforzi/malawiguide/"+revision+"/";
+const origin="https://feelmalawi.com/",revision="c89aab27f8fd654fb749c1b065916410523a6d7a";
+const raw="https://raw.githubusercontent.com/Feel-Malawi/malawiguide/"+revision+"/";
 const hash=buffer=>crypto.createHash("sha256").update(buffer).digest("hex");
 async function bytes(url){const res=await fetch(url,{signal:AbortSignal.timeout(20000),cache:"no-store"});assert.equal(res.status,200,url);return Buffer.from(await res.arrayBuffer())}
 const pages=["index.html","design-v7.html","wildlife.html","taste.html","flora.html","history.html","deep-time/index.html","culture/the-unseen/index.html","extraordinary-stories/index.html","live/live.js","live/live.css","live/snapshot.json","editorial.json","social-queue.json","design-v5.html","design-v6.html","sitemap.xml"];
 const guides=[["wildlife.html","Wild by"],["taste.html","A taste of"],["flora.html","Rooted"],["history.html","Every land"],["deep-time/index.html","Before time"],["culture/the-unseen/index.html","The unseen Malawi"],["extraordinary-stories/index.html","Stranger"]];
 const spaRoutes=["home","discover","stay","top10","attractions","experiences","itineraries","journal","news","thandi","thandi/features","music","essentials","food-culture","conservation","giving-back","social","sitemap"];
-(async()=>{
+async function fullAudit(){
  const failures=[],matches=[];
  for(const p of pages){try{const [served,source]=await Promise.all([bytes(origin+p+"?qa="+revision),bytes(raw+p)]);const ok=hash(served)===hash(source);matches.push({path:p,match:ok});console.log("PUBLIC_HTTP_MATCH "+p+" "+ok);if(!ok)failures.push("revision drift: "+p)}catch(e){failures.push("HTTP "+p+": "+String(e))}}
 
@@ -65,4 +65,66 @@ const spaRoutes=["home","discover","stay","top10","attractions","experiences","i
  }
  console.log("OVERALL_V2_SUMMARY "+JSON.stringify({revision,httpMatches:matches.filter(x=>x.match).length,httpTotal:pages.length,desktop:results.filter(x=>x.viewport==="desktop"&&x.pass).length,mobile:results.filter(x=>x.viewport==="mobile"&&x.pass).length,checks:results.length,failures,mediaDelivery:"PREVIOUS_IDENTICAL_IMAGE_REFERENCES_PROBE",externalPlayback:"PREVIOUS_NATIVE_PROBE"}));
  assert.equal(failures.length,0,JSON.stringify(failures));
-})().catch(e=>{console.error(e);process.exitCode=1;});
+}
+
+/* Scoped recovery QA — same isolated workflow, no production mutations.
+ * Full legacy regression suite retained as opt-in FM_QA_FULL=1.
+ */
+async function weatherAudit(){
+ const expected=await bytes(raw+"live/snapshot.json");
+ const served=await bytes(origin+"live/snapshot.json?qa="+revision);
+ assert.equal(hash(served),hash(expected),"production snapshot differs from pinned release");
+ const snapshot=JSON.parse(served.toString());
+ assert.equal(snapshot.weather_acquisition.run_id,48074881842);
+ assert.equal(snapshot.locations.length,16);
+ assert.equal(snapshot.locations.reduce((n,x)=>n+x.forecast.reduce((k,y)=>k+y.hour.length,0),0),1152);
+ assert.ok(Date.now()-Date.parse(snapshot.generated_at)<14*3600000);
+ const script=await bytes(origin+"live/live.js?qa="+revision);
+ assert.equal(hash(script),hash(await bytes(raw+"live/live.js")),"weather script differs from release");
+ const ids=snapshot.locations.map(x=>x.id);
+ console.log("PUBLIC_WEATHER_HTTP_PASS "+JSON.stringify({revision,generatedAt:snapshot.generated_at,locations:16,hourly:1152,snapshotSHA256:hash(served)}));
+ const direct=[["cape-maclear","cape-maclear"],["mangochi-boadzulu-island","mangochi"],["likoma-island","likoma"],["nkhata-bay","nkhata-bay"],["senga-bay","senga-bay"],["chintheche","chintheche"],["karonga","karonga"],["mount-mulanje","mulanje"],["zomba-plateau","zomba"],["nyika-national-park","nyika"],["viphya-highlands","viphya"],["liwonde-national-park","liwonde"],["majete-wildlife-reserve","majete"],["nkhotakota-wildlife-reserve","nkhotakota"],["lilongwe","lilongwe"],["blantyre","blantyre"]];
+ const browser=await chromium.launch({channel:"chrome",headless:true});
+ const results=[];
+ try{
+ for(const [name,viewport] of [["desktop",{width:1440,height:900}],["mobile",{width:390,height:844}]]){
+  const page=await browser.newPage({viewport,isMobile:name==="mobile",hasTouch:name==="mobile",reducedMotion:"reduce"});
+  page.setDefaultTimeout(9000);
+  const errors=[];page.on("pageerror",e=>errors.push(String(e.message||e)));
+  await page.route("**/*",route=>["image","media","font"].includes(route.request().resourceType())?route.abort():route.continue());
+  const resp=await page.goto(origin+"?qa="+revision,{waitUntil:"domcontentloaded",timeout:25000});assert.equal(resp.status(),200);
+  assert.equal(new URL(page.url()).hostname,"feelmalawi.com");
+  await page.waitForFunction(()=>{const a=[...document.querySelectorAll(".ml-header-summary b")];return a.length===3&&a.every(x=>/-?\d+°/.test(x.textContent))});
+  await page.locator("#mg-live-bar .ml-header-toggle").click();
+  await page.locator("#ml-weather-dropdown").waitFor({state:"visible"});
+  await page.waitForFunction(()=>{const a=[...document.querySelectorAll(".ml-dropdown-tile")];return a.length===16&&a.every(x=>/-?\d+°/.test(x.querySelector("b")?.textContent||"")&&x.textContent.includes("Forecast"))});
+  const tiles=await page.locator(".ml-dropdown-tile").evaluateAll(xs=>xs.map(x=>({id:x.dataset.forecastId,value:x.querySelector("b").textContent})));
+  assert.deepEqual(tiles.map(x=>x.id),ids);
+  for(const t of tiles){const row=snapshot.locations.find(x=>x.id===t.id);const now=Date.now();const hour=row.forecast.flatMap(x=>x.hour).reduce((a,b)=>Math.abs(Date.parse(b.valid_at)-now)<Math.abs(Date.parse(a.valid_at)-now)?b:a);assert.equal(t.value.trim(),Math.round(hour.temp_c)+"°",t.id);}
+  await page.locator("#ml-weather-dropdown .ml-dropdown-full").click();
+  await page.locator("#mg-live-panel").waitFor({state:"visible"});
+  await page.waitForFunction(()=>{const a=[...document.querySelectorAll("#ml-weather .ml-grid .ml-temp")];return a.length===16&&a.every(x=>/-?\d+(?:\.\d+)?°C/.test(x.textContent))});
+  assert.equal(await page.locator("#ml-map-section svg").count(),1);
+  let details=0;
+  for(let i=0;i<ids.length;i++){
+   await page.locator("#ml-weather .ml-grid .ml-tile").nth(i).click();
+   await page.waitForFunction(()=>document.querySelectorAll("#ml-detail .ml-hour").length>=48);
+   const hours=await page.locator("#ml-detail .ml-hour").count();
+   assert.equal(hours,72,ids[i]);
+   details++;
+  }
+  await page.locator("#mg-live-panel").getByRole("button",{name:"Close",exact:true}).click();
+  const zoneFailures=[],zones=[];
+  for(const [slug,id] of direct){
+   await page.evaluate(slug=>{location.hash="#/place/"+slug},slug);
+   try{await page.waitForFunction(id=>{const el=document.querySelector("[data-ml-zone]");return el?.dataset.weatherStatus==="forecast"&&el.dataset.weatherReference===id&&/-?\d+°/.test(el.querySelector("strong")?.textContent||"")},id,{timeout:3500});zones.push(id);}catch(e){zoneFailures.push({slug,id,error:String(e).slice(0,200)});}
+  }
+  const result={viewport:name,header:3,dropdown:tiles.length,map:1,details,zones:zones.length,zoneFailures,pageErrors:errors};
+  console.log("WEATHER_BROWSER_RESULT "+JSON.stringify(result));results.push(result);
+  await page.close();
+ }
+ }finally{await browser.close()}
+ assert.ok(results.length===2&&results.every(r=>r.dropdown===16&&r.details===16&&r.zones===16&&r.zoneFailures.length===0&&r.pageErrors.length===0),JSON.stringify(results));
+ console.log("WEATHER_PUBLIC_QA_PASS "+JSON.stringify({revision,desktop:results[0],mobile:results[1]}));
+}
+(process.env.FM_QA_FULL==="1"?fullAudit():weatherAudit()).catch(e=>{console.error(e);process.exitCode=1;});
