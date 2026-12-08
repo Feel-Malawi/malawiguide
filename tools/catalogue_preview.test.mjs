@@ -70,3 +70,28 @@ test('late V7 research, stay promotions and operator corrections are reconciled'
 test('missing late research block fails closed rather than silently dropping content',()=>{
  assert.throws(()=>catalogueCandidates(html.replace('for(const [name,title,body,url] of ','for(const [name,title,body,other] of ')),/Missing\/ambiguous source block/);
 });
+test('offline release candidate has static directory, graph, sitemap, navigation and asset safety',()=>{
+ const parent=fs.mkdtempSync(path.join(os.tmpdir(),'fm-discovery-release-test-')),out=path.join(parent,'preview');
+ try{
+  const result=buildCataloguePreview(src,out,root);
+  assert.equal(result.directory_pages,2);assert.equal(result.candidate_sitemap_urls,result.existing_sitemap_urls+result.count+2+result.pillar_pages);
+  assert.equal(result.knowledge_graph_entities,result.count);assert.equal(result.media_rights_verified,0);
+  const graph=JSON.parse(fs.readFileSync(path.join(out,'knowledge-graph.preview.json'),'utf8'))['@graph'];
+  assert.equal(new Set(graph.map(x=>x['@id'])).size,result.count+3);
+  assert.equal(graph.filter(x=>['Place','LodgingBusiness'].includes(x['@type'])).length,result.count);
+  assert.equal(result.pillar_pages,4);assert.equal(result.geo_questions,100);assert.equal(result.geo_questions_mapped,100);
+  const geo=JSON.parse(fs.readFileSync(path.join(out,'geo-query-map.preview.json'),'utf8'));assert.equal(geo.unmapped_clusters.length,0);
+  assert.equal(geo.mappings.find(m=>m.cluster==='mangochi').target_path,'/destinations/mangochi-boadzulu-island/');
+  const allowed=new Set(['/','/destinations/','/stays/',...result.paths.map(x=>x.path),...result.pillar_paths]);
+  for(const route of allowed){
+   const html=fs.readFileSync(path.join(out,route.slice(1),'index.html'),'utf8');
+   assert.match(html,/<meta name="robots" content="noindex,nofollow">/);
+   assert.equal((html.match(/<h1>/g)||[]).length,1);assert.ok(html.includes('/assets/discovery-preview-v7.css'));
+   for(const [,url] of html.matchAll(/href="(\/[^"#]*\/|\/)"/g))assert.ok(allowed.has(url),'orphan route '+url);
+   for(const [,url] of html.matchAll(/(?:src|srcset)="\/(assets\/[^" ]+)"/g))assert.ok(fs.existsSync(path.join(out,url)),'missing asset '+url);
+  }
+  const xml=fs.readFileSync(path.join(out,'sitemap.candidate.xml'),'utf8');assert.equal((xml.match(/<loc>/g)||[]).length,result.candidate_sitemap_urls);
+  assert.ok(!fs.existsSync(path.join(out,'sitemap.xml')));assert.match(fs.readFileSync(path.join(out,'robots.txt'),'utf8'),/Disallow: \//);
+  assert.ok(result.paths.filter(p=>p.media.candidate).length>=30);assert.ok(result.paths.filter(p=>p.reviewStatus==='OPERATOR_STATUS_REVIEW_REQUIRED').every(p=>!p.media.candidate));
+ }finally{fs.rmSync(parent,{recursive:true,force:true});}
+});
