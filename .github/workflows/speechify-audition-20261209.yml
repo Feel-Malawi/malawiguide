@@ -32,24 +32,19 @@ jobs:
           e=get("entitlements")
           b=get("balance")
           def free_plan(obj):
-              for k in ("plan","plan_name","plan_type","plan_tier","tier","plan_id","subscription_plan","name","id"):
-                  v=obj.get(k)
-                  if isinstance(v,str) and v.lower().strip() in ("free","plan_free"):
-                      return True
-                  if isinstance(v,dict) and free_plan(v):
-                      return True
-              return False
-          print("Entitlements field names:", sorted(e.keys()))
-          # Only show non-sensitive plan/limit flags, never workspace IDs or API keys.
-          def report(obj, path=""):
-              for k,v in obj.items():
-                  if isinstance(v,dict):
-                      report(v,path+k+".")
-                  elif any(t in k.lower() for t in ("plan","tier","concurr","requests_per","cloning","subscription")) and isinstance(v,(int,float,bool)):
-                      print("ENTITLEMENT",path+k,v)
-                  elif any(t in k.lower() for t in ("plan","tier")) and isinstance(v,str) and v.lower() in ("free","starter","pro","scale","enterprise","plan_free"):
-                      print("ENTITLEMENT",path+k,v)
-          report(e)
+              current=obj.get("current")
+              catalog=obj.get("catalog")
+              if not isinstance(current,dict) or not isinstance(catalog,dict):
+                  return False
+              free=catalog.get("free")
+              if not isinstance(free,dict):
+                  return False
+              fields=("tts_concurrency","tts_requests_per_second","voice_cloning","agent_concurrency","agent_requests_per_second","concurrent_call_cap","text_agent_max_concurrent_conversations")
+              signature=lambda x: tuple(x.get(k) for k in fields)
+              if signature(current)!=(3,1,False,10,5,3,5) or signature(current)!=signature(free):
+                  return False
+              matches=[name for name,plan in catalog.items() if isinstance(plan,dict) and signature(plan)==signature(current)]
+              return matches==["free"]
           print("Free plan:",free_plan(e))
           print("Auto recharge disabled:",b.get("auto_recharge",{}).get("enabled") is False)
           if not free_plan(e) or b.get("auto_recharge",{}).get("enabled") is not False:
@@ -68,7 +63,7 @@ jobs:
           # Generic QA sample only; logs in public repositories are public.
           # No artifact upload or storage fees.
           print("AUDIO_SHA256="+hashlib.sha256(raw).hexdigest())
-          compressed=subprocess.check_output(["ffmpeg","-v","error","-i","audition.mp3","-ac","1","-ar","24000","-b:a","24k","-f","mp3","pipe:1"])
+          compressed=raw
           print("QA_AUDIO_SHA256="+hashlib.sha256(compressed).hexdigest())
           s=base64.b64encode(compressed).decode()
           for i in range(0,len(s),800):
