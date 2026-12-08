@@ -1,7 +1,7 @@
 {
-  "base_revision": "12ac954507044d7beb4382814a1b7d0f4a06a563",
-  "source_html_sha256": "be203427b126bd92010a4cb3fd50e848142527d45413dd7c883846209aa099e9",
-  "candidate_html_sha256": "84c944a5b2b5e478f596d712f396f2769c817e4560fd20f730ca42c300507808",
+  "base_revision": "66468292c0c5e253978454550d2fbbc70ce540fa",
+  "source_html_sha256": "d82dca718c25d13f0b25376ab40a7d250a7f1068739a677b9ad08d52ac196a7b",
+  "candidate_html_sha256": "e1150b6cf7964636f9ab554cb84353b992e1ce3b3ec63735d366fe69c9b4ceb3",
   "logo_sha256": "4f3635cb84b66eee457f606be642fac8a638287f201bc2a97a35a69ed3087627",
   "change": "early homepage-only preload of existing exact SVG; no visible markup changes, no new media or third-party providers, noindex retained"
 }
