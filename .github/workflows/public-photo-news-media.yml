@@ -1,47 +1,48 @@
 name: Malawi public photo news and media check
 on:
   push:
-    branches:
-      - media/exact-photo-next-20261206
-    paths:
-      - .github/workflows/public-photo-news-media.yml
+    branches: [media/exact-photo-next-20261206]
+    paths: [.github/workflows/public-photo-news-media.yml]
 permissions:
   contents: read
 jobs:
-  public:
-    if: github.repository == 'mconforzi/malawiguide' && github.ref == 'refs/heads/media/exact-photo-next-20261206'
+  stays:
+    if: github.repository == 'Feel-Malawi/malawiguide' && github.ref == 'refs/heads/media/exact-photo-next-20261206'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
-          fetch-depth: 0
+          ref: b78ad556e3379f7ab638276afefb8cf0a2267178
           persist-credentials: false
-      - name: Confirm exact released revision
+      - name: Apply exact reviewed candidate without repository writes
         run: |
-          git fetch origin main
-          test "$(git rev-parse origin/main)" = "152ee08862b994ec9c08a8c1c50915d93936421a"
-          git checkout --detach "152ee08862b994ec9c08a8c1c50915d93936421a"
-      - name: Verify published assets and attempt actual provider playback
+          python - <<'PY'
+          import pathlib,base64,hashlib,json
+          replacement=base64.b64decode('ZnVuY3Rpb24gbWdTdGF5UmFpbFY3KGxpc3QsZmVhdHVyZWQ9ZmFsc2UsbGFiZWw9J1BsYWNlcyB0byBzdGF5Jyl7CiBjb25zdCBwZW5kaW5nPVtdOwogY29uc3Qgc291cmNlTWFwPXsnS2F5YSBNYXdhJzonaHR0cHM6Ly9ncmVlbnNhZmFyaXMuY29tL2theWEtbWF3YS8nLCdNa3VsdW1hZHppIExvZGdlJzonaHR0cHM6Ly93ZXR1LmNvbS9pQnJvY2h1cmUvZW4vUGhvdG9zLzU2NzQ2LTI0Mzc5L21rdWx1bWFkemknLCdUaGUgVGh5b2xvIEhvdXNlJzonaHR0cHM6Ly90aHlvbG9ob3VzZS5jb20vZ2FsbGVyeS8nLCdQdW11bGFuaSBMb2RnZSc6J2h0dHBzOi8vd3d3LnJvYmlucG9wZXNhZmFyaXMubmV0L2NhbXBzLWxvZGdlcy9wdW11bGFuaS1sb2RnZS8nLCdOa3dpY2hpIExvZGdlJzonaHR0cHM6Ly93d3cubmt3aWNoaS5jb20vZ2FsbGVyeSd9OwogY29uc3QgaXRlbXM9bGlzdC5tYXAobmFtZT0+ewogIGlmKCFmZWF0dXJlZClyZXR1cm4gbWdTdGF5Q2FyZChuYW1lKTsKICBjb25zdCB4PW5hbWVzW25hbWVdLHA9bWdTdGF5U2VsZWN0aW9uW25hbWVdO2lmKCF4fHwhcClyZXR1cm4gJyc7CiAgY29uc3Qgc291cmNlPXNvdXJjZU1hcFtuYW1lXXx8eC51cmw7CiAgY29uc3QgdmlzdWFsPW1nTG9kZ2VDYXJkVmlzdWFsKHgsJ2hvbWUvc3RheXMvJyt4LmlkKTsKICBjb25zdCBmYWxsYmFjaz0nPHNwYW4gY2xhc3M9ImZtLXN0YXktY29tcGFjdC1pdGVtIj48YSBocmVmPSInK3BhdGgoJ3BsYWNlLycreC5pZCkrJyI+Jytlc2MobmFtZSkrJzwvYT4nKyhzb3VyY2U/JyA8YSBocmVmPSInK2VzYyhzb3VyY2UpKyciIHRhcmdldD0iX2JsYW5rIiByZWw9Im5vb3BlbmVyIG5vcmVmZXJyZXIiIGFyaWEtbGFiZWw9Ik9mZmljaWFsIHBob3RvZ3JhcGhzIGZvciAnK2VzYyhuYW1lKSsnIj7ihpc8L2E+JzonJykrJzwvc3Bhbj4nOwogIGlmKCF2aXN1YWx8fC9tZy1leGFjdC1waG90by1wZW5kaW5nfGRhdGEtcGhvdG8taW50ZWdyaXR5PSJtaXNzaW5nIi8udGVzdCh2aXN1YWwpfHwhLzxpbWdcYi9pLnRlc3QodmlzdWFsKSl7cGVuZGluZy5wdXNoKGZhbGxiYWNrKTtyZXR1cm4gJyc7fQogIHJldHVybiAnPGFydGljbGUgY2xhc3M9Im1nNy1kZXN0aW5hdGlvbiBtZzctc3RheS10aWxlIiBkYXRhLXN0YXktZ3VpZGU9IicrZXNjKHBhdGgoJ3BsYWNlLycreC5pZCkpKyciIGRhdGEtc3RheS1uYW1lPSInK2VzYyhuYW1lKSsnIiBkYXRhLXN0YXktc291cmNlPSInK2VzYyhzb3VyY2V8fCcnKSsnIj4nK3Zpc3VhbCsnPGEgaHJlZj0iJytwYXRoKCdwbGFjZS8nK3guaWQpKyciIGNsYXNzPSJtZzctZGVzdGluYXRpb24tbGluayI+PHNtYWxsPicrZXNjKHAubG9jYXRpb24pKyc8L3NtYWxsPjxoMz4nK2VzYyhuYW1lKSsnPC9oMz48c3BhbiBhcmlhLWhpZGRlbj0idHJ1ZSI+4oaXPC9zcGFuPjwvYT48L2FydGljbGU+JzsKIH0pLmpvaW4oJycpOwogY29uc3QgY29tcGFjdD1wZW5kaW5nLmxlbmd0aD8nPGRpdiBjbGFzcz0iZm0tc3RheS1jb21wYWN0LWxpbmtzIiBzdHlsZT0iZm9udC1zaXplOi44NzVyZW07bGluZS1oZWlnaHQ6MS43NTttYXJnaW46MTZweCAwIj48c3Bhbj5Nb3JlIHBsYWNlcyB0byBzdGF5OiA8L3NwYW4+JytwZW5kaW5nLmpvaW4oJyDCtyAnKSsnPC9kaXY+JzonJzsKIHJldHVybiAoaXRlbXM/JzxkaXYgY2xhc3M9Im1nNy1zdGF5LXJhaWwnKyhmZWF0dXJlZD8nJzonIG1nNy1zdGF5LWRpcmVjdG9yeS1yYWlsJykrJyIgdGFiaW5kZXg9IjAiIHJvbGU9InJlZ2lvbiIgYXJpYS1sYWJlbD0iJytlc2MobGFiZWwpKyciPicraXRlbXMrJzwvZGl2PjxkaXYgY2xhc3M9Im1nNy1zdGF5LW5hdiI+PHAgY2xhc3M9Im1nNy1zd2lwZS1oaW50Ij5Td2lwZSB0byBleHBsb3JlIOKGkjwvcD48ZGl2IGNsYXNzPSJtZzctc3RheS1hcnJvd3MiPjxidXR0b24gdHlwZT0iYnV0dG9uIiBkYXRhLXN0YXktc2Nyb2xsPSItMSIgYXJpYS1sYWJlbD0iUHJldmlvdXMgc3RheXMiPuKGkDwvYnV0dG9uPjxidXR0b24gdHlwZT0iYnV0dG9uIiBkYXRhLXN0YXktc2Nyb2xsPSIxIiBhcmlhLWxhYmVsPSJOZXh0IHN0YXlzIj7ihpI8L2J1dHRvbj48L2Rpdj48L2Rpdj4nOicnKStjb21wYWN0Owp9Ci8vIE5ldHdvcmsgZmFpbHVyZXMgbXVzdCBub3QgbGVhdmUgYSBibGFuayBwaG90byB0aWxlIGluIHRoZSBmZWF0dXJlZCByYWlsLgpkb2N1bWVudC5hZGRFdmVudExpc3RlbmVyKCdlcnJvcicsZT0+ewogY29uc3QgaW1nPWUudGFyZ2V0O2lmKCEoaW1nIGluc3RhbmNlb2YgSFRNTEltYWdlRWxlbWVudCkpcmV0dXJuOwogY29uc3QgdGlsZT1pbWcuY2xvc2VzdCgnYXJ0aWNsZS5tZzctc3RheS10aWxlW2RhdGEtc3RheS1ndWlkZV0nKTtpZighdGlsZSlyZXR1cm47CiBjb25zdCByYWlsPXRpbGUucGFyZW50RWxlbWVudCxuYXY9cmFpbD8ubmV4dEVsZW1lbnRTaWJsaW5nOwogaWYoIXJhaWw/LmNsYXNzTGlzdC5jb250YWlucygnbWc3LXN0YXktcmFpbCcpfHwhbmF2Py5jbGFzc0xpc3QuY29udGFpbnMoJ21nNy1zdGF5LW5hdicpKXJldHVybjsKIGxldCBjb21wYWN0PW5hdi5uZXh0RWxlbWVudFNpYmxpbmc7CiBpZighY29tcGFjdD8uY2xhc3NMaXN0LmNvbnRhaW5zKCdmbS1zdGF5LWNvbXBhY3QtbGlua3MnKSl7CiAgY29tcGFjdD1kb2N1bWVudC5jcmVhdGVFbGVtZW50KCdkaXYnKTtjb21wYWN0LmNsYXNzTmFtZT0nZm0tc3RheS1jb21wYWN0LWxpbmtzJztjb21wYWN0LnN0eWxlLmNzc1RleHQ9J2ZvbnQtc2l6ZTouODc1cmVtO2xpbmUtaGVpZ2h0OjEuNzU7bWFyZ2luOjE2cHggMCc7CiAgY29uc3QgbGFiZWw9ZG9jdW1lbnQuY3JlYXRlRWxlbWVudCgnc3BhbicpO2xhYmVsLnRleHRDb250ZW50PSdNb3JlIHBsYWNlcyB0byBzdGF5OiAnO2NvbXBhY3QuYXBwZW5kKGxhYmVsKTtuYXYuYWZ0ZXIoY29tcGFjdCk7CiB9CiBpZihjb21wYWN0LnF1ZXJ5U2VsZWN0b3IoJy5mbS1zdGF5LWNvbXBhY3QtaXRlbScpKWNvbXBhY3QuYXBwZW5kKGRvY3VtZW50LmNyZWF0ZVRleHROb2RlKCcgwrcgJykpOwogY29uc3QgaXRlbT1kb2N1bWVudC5jcmVhdGVFbGVtZW50KCdzcGFuJyk7aXRlbS5jbGFzc05hbWU9J2ZtLXN0YXktY29tcGFjdC1pdGVtJzsKIGNvbnN0IGE9ZG9jdW1lbnQuY3JlYXRlRWxlbWVudCgnYScpO2EuaHJlZj10aWxlLmRhdGFzZXQuc3RheUd1aWRlO2EudGV4dENvbnRlbnQ9dGlsZS5kYXRhc2V0LnN0YXlOYW1lO2l0ZW0uYXBwZW5kKGEpOwogaWYodGlsZS5kYXRhc2V0LnN0YXlTb3VyY2Upe2NvbnN0IGV4dGVybmFsPWRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoJ2EnKTtleHRlcm5hbC5ocmVmPXRpbGUuZGF0YXNldC5zdGF5U291cmNlO2V4dGVybmFsLnRhcmdldD0nX2JsYW5rJztleHRlcm5hbC5yZWw9J25vb3BlbmVyIG5vcmVmZXJyZXInO2V4dGVybmFsLnNldEF0dHJpYnV0ZSgnYXJpYS1sYWJlbCcsJ09mZmljaWFsIHBob3RvZ3JhcGhzIGZvciAnK3RpbGUuZGF0YXNldC5zdGF5TmFtZSk7ZXh0ZXJuYWwudGV4dENvbnRlbnQ9J+KGlyc7aXRlbS5hcHBlbmQoJyAnLGV4dGVybmFsKTt9CiBjb21wYWN0LmFwcGVuZChpdGVtKTt0aWxlLnJlbW92ZSgpO2lmKCFyYWlsLnF1ZXJ5U2VsZWN0b3IoJy5tZzctc3RheS10aWxlJykpe25hdi5yZW1vdmUoKTtyYWlsLnJlbW92ZSgpO30KfSx0cnVlKTsK').decode()
+          for f,digest in {'index.html': '18368b394ca7c85b5373b64bd2fc1ebaa2a0343f3c5e3b843709f3490676fd96', 'design-v7.html': 'e94c9cc094bac47f983609a1a873a1f64a563c9c442f91c562f1a432d4e1d3f3'}.items():
+           p=pathlib.Path(f);s=p.read_text();i=s.index('function mgStayRailV7(');j=s.index("document.addEventListener('click',e=>{const b=e.target.closest('[data-stay-scroll]')",i)
+           assert 'Official property photography' in s[i:j]
+           t=s[:i]+replacement+s[j:];assert hashlib.sha256(t.encode()).hexdigest()==digest,f;p.write_text(t)
+          print('CANDIDATE_BYTES_MATCH',{'index.html': '18368b394ca7c85b5373b64bd2fc1ebaa2a0343f3c5e3b843709f3490676fd96', 'design-v7.html': 'e94c9cc094bac47f983609a1a873a1f64a563c9c442f91c562f1a432d4e1d3f3'})
+          PY
+      - name: Responsive browser regression
         run: |
-          npm install --prefix "$RUNNER_TEMP/malawi-final-qa" --no-audit --no-fund playwright@1.51.1
+          npm install --prefix "$RUNNER_TEMP/stay-rail-qa" --no-audit --no-fund playwright@1.51.1
+          python -m http.server 8765 --bind 127.0.0.1 > "$RUNNER_TEMP/stay-rail-server.log" 2>&1 &
           node - <<'JS'
-          const fs=require('fs'),assert=require('assert/strict'),crypto=require('crypto');
-          const {chromium}=require(process.env.RUNNER_TEMP+'/malawi-final-qa/node_modules/playwright');
-          const origin='https://mconforzi.github.io/malawiguide/',hash=b=>crypto.createHash('sha256').update(b).digest('hex');
-          const receipt=JSON.parse(fs.readFileSync('operations/2026-12-05-photo-location-integrity.json')),news=JSON.parse(fs.readFileSync('editorial.json'));
-          (async()=>{for(const p of ['index.html','design-v7.html','live/live.js','live/snapshot.json','editorial.json',receipt.acquired.chintheche.url]){const r=await fetch(origin+p+'?qa=152ee08',{cache:'no-store',signal:AbortSignal.timeout(20000)});assert.equal(r.status,200,p);assert.equal(hash(Buffer.from(await r.arrayBuffer())),hash(fs.readFileSync(p)),p);console.log('PUBLIC_HASH_MATCH',p)}
-          assert.equal(receipt.source_matched,42);assert.equal(news.news.length,9);assert.equal(news.articles.length,3);
-          const browser=await chromium.launch({channel:'chrome',headless:true});try{for(const viewport of [{width:1440,height:900},{width:390,height:844}]){
-          const p=await browser.newPage({viewport});p.setDefaultTimeout(10000);const errors=[];p.on('pageerror',e=>errors.push(e.message));await p.route('**/*',r=>r.request().url().startsWith(origin)?r.continue():r.abort());await p.goto(origin+'design-v7.html?qa=152ee08#/home',{waitUntil:'domcontentloaded'});await p.waitForFunction(()=>document.querySelectorAll('.ml-dropdown-tile').length===16);await p.evaluate(()=>location.hash='#/news');await p.getByText(news.news[0].title,{exact:true}).first().waitFor({state:'visible'});await p.getByText(news.news[1].title,{exact:true}).first().waitFor({state:'visible'});await p.evaluate(()=>location.hash='#/place/chintheche');const image=p.locator('[data-entity-photo="chintheche"] img').first();await image.scrollIntoViewIfNeeded();await image.evaluate(i=>i.loading='eager');await image.evaluate(async i=>{await Promise.race([i.decode(),new Promise((_,reject)=>setTimeout(()=>reject(Error('decode timeout')),8000))]);if(!i.naturalWidth)throw Error('decode')});assert.equal(await image.getAttribute('src'),receipt.acquired.chintheche.url);assert.deepEqual(errors,[]);console.log('PUBLIC_BROWSER_PASS',viewport.width,'news',news.news.length,'exact photograph',await image.getAttribute('alt'));await p.close()}
-           // Bounded provider playback observation, separate from deterministic structural tests.
-           const p=await browser.newPage({viewport:{width:1440,height:900},reducedMotion:'no-preference'});p.setDefaultTimeout(10000);
-           let failures=[];p.on('requestfailed',r=>{if(/vimeo|youtube|googlevideo/.test(r.url())&&failures.length<20)failures.push({host:new URL(r.url()).hostname,error:r.failure()?.errorText})});
-           await p.goto(origin+'design-v7.html?media=152ee08#/home',{waitUntil:'domcontentloaded',timeout:30000});
-           const hero=await p.evaluate(async()=>{try{const frame=document.getElementById('mg-cinematic-player');if(!frame)return {status:'NOT_VERIFIED',reason:'hero frame absent'};const delay=ms=>new Promise(r=>setTimeout(r,ms));const deadline=Date.now()+14000;let player;while(Date.now()<deadline){player=mg73HeroSessions.get(frame)?.player;if(player)break;await delay(400)}if(!player)return {status:'NOT_VERIFIED',reason:'Vimeo SDK/player did not become available'};const bounded=promise=>Promise.race([promise,new Promise((_,reject)=>setTimeout(()=>reject(Error('provider timeout')),5000))]);await bounded(player.ready());const first=await bounded(player.getCurrentTime());await delay(2500);const second=await bounded(player.getCurrentTime());const paused=await bounded(player.getPaused());return {status:!paused&&second>first+.5&&first>=39?'PASS':'NOT_VERIFIED',first,second,paused,seeked:mg73HeroSessions.get(frame)?.seeked===true};}catch(e){return {status:'NOT_VERIFIED',reason:String(e).slice(0,200)}}});
-           console.log('HERO_PLAYBACK',JSON.stringify(hero));
-           const cameras=p.locator('.mg7-live-camera-section iframe');const section=p.locator('.mg7-live-camera-section');await section.scrollIntoViewIfNeeded().catch(()=>{});await p.waitForTimeout(5000);
-           const obs=[];for(let i=0;i<Math.min(await cameras.count(),3);i++){const src=await cameras.nth(i).getAttribute('src');let status={status:'NOT_VERIFIED',reason:'no playable video observed'};try{const frame=await (await cameras.nth(i).elementHandle()).contentFrame();const video=frame?.locator('video').first();if(video&&await video.count()){const first=await video.evaluate(v=>({time:v.currentTime,paused:v.paused,ready:v.readyState}));await p.waitForTimeout(1600);const second=await video.evaluate(v=>({time:v.currentTime,paused:v.paused,ready:v.readyState}));status={status:!second.paused&&second.time>first.time+.4?'PASS':'NOT_VERIFIED',first,second}}}catch(e){status={status:'NOT_VERIFIED',reason:String(e).slice(0,150)}}obs.push({src,...status})}
-           console.log('CAMERA_PLAYBACK',JSON.stringify(obs));console.log('PROVIDER_NETWORK_FAILURES',JSON.stringify(failures));await p.close()
+          const assert=require('node:assert/strict');const {chromium}=require(process.env.RUNNER_TEMP+'/stay-rail-qa/node_modules/playwright');
+          (async()=>{const browser=await chromium.launch({channel:'chrome',headless:true});try{
+          for(const width of [390,1440]){for(const file of ['index.html','design-v7.html']){
+           const page=await browser.newPage({viewport:{width,height:900}});const errors=[];page.on('pageerror',e=>errors.push(e.message));
+           // Structural test with deterministic image delivery; never represents verified public image bytes.
+           await page.route('**/*',r=>{const u=new URL(r.request().url());if(r.request().resourceType()==='image')return r.fulfill({contentType:'image/png',body:Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRZsAAAAASUVORK5CYII=','base64')});return u.hostname==='127.0.0.1'?r.continue():r.abort()});
+           await page.goto('http://127.0.0.1:8765/'+file+'#/home',{waitUntil:'domcontentloaded'});await page.locator('.mg7-stay-feature').first().waitFor({state:'attached',timeout:15000});
+           const result=await page.evaluate(()=>{const e=document.createElement('div');e.innerHTML=mgStayRailV7(mgStayHomeV7,true);return {total:mgStayHomeV7.length,tiles:[...e.querySelectorAll('.mg7-stay-tile h3')].map(x=>x.textContent),pending:[...e.querySelectorAll('.fm-stay-compact-item>a:first-child')].map(x=>x.textContent),missing:e.querySelectorAll('.mg-exact-photo-pending').length,creditStrip:e.querySelectorAll('.fm-stay-source').length}});
+           assert.equal(result.total,8);assert.equal(result.tiles.length,3);assert.equal(result.pending.length,5);assert.equal(result.missing,0);assert.equal(result.creditStrip,0);assert.deepEqual(new Set(result.pending),new Set(['Kaya Mawa','Mkulumadzi Lodge','The Thyolo House','Pumulani Lodge','Nkwichi Lodge']));
+           const feature=page.locator('.mg7-stay-feature').first();await feature.scrollIntoViewIfNeeded();const pending=feature.locator('.fm-stay-compact-item');assert.equal(await pending.count(),5);assert.equal(await feature.locator('.mg-exact-photo-pending').count(),0);
+           const t=feature.locator('.mg7-stay-tile').first();await t.locator('img').first().evaluate(i=>i.dispatchEvent(new Event('error')));assert.equal(await feature.locator('.mg7-stay-tile').count(),2);assert.equal(await pending.count(),6);assert.equal(await feature.locator('.mg-exact-photo-pending').count(),0);
+           assert(await feature.evaluate(e=>e.getBoundingClientRect().width<=innerWidth+1));console.log('STAY_RAIL_BROWSER_PASS',file,width,JSON.stringify(result),'failure converted to text link');await page.close();
+          }}
           }finally{await browser.close()}})().catch(e=>{console.error(e);process.exitCode=1});
           JS
