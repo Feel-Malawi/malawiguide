@@ -5,15 +5,40 @@ const link=(text,url)=>{let n=el('a',text);try{const u=new URL(url);if(u.protoco
 const v=(x,s='')=>x==null?'—':String(x)+s,cat=t=>new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Blantyre',dateStyle:'medium',timeStyle:'short'}).format(new Date(t)),clock=()=>new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Blantyre',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'}).format(new Date());
 
 const bar=el('aside');bar.id='mg-live-bar';bar.setAttribute('aria-label','Malawi LIVE weather');
-const primary=[['likoma','Likoma'],['lilongwe','Lilongwe'],['mangochi','Mangochi']];
+// Existing forecast points, in header priority order; no new data requests.
+const primary=[["likoma","Likoma"],["lilongwe","Lilongwe"],["mangochi","Mangochi"],["cape-maclear","Cape Maclear"],["blantyre","Blantyre"],["liwonde","Liwonde"],["mulanje","Mulanje"],["nkhata-bay","Nkhata Bay"],["zomba","Zomba"],["senga-bay","Senga Bay"],["nyika","Nyika"],["karonga","Karonga"],["chintheche","Chintheche"],["majete","Majete"],["viphya","Viphya"],["nkhotakota","Nkhotakota"]];
 const open=el('button',null,'ml-header-toggle');open.type='button';open.setAttribute('aria-expanded','false');open.setAttribute('aria-controls','ml-weather-dropdown');open.setAttribute('aria-label','Malawi LIVE — open all weather forecasts');
 const liveLabel=el('span',null,'ml-live-label'),dot=el('span',null,'ml-live-dot');dot.setAttribute('aria-hidden','true');append(liveLabel,dot,el('span','MALAWI LIVE'),el('span','⌄','ml-header-arrow'));
 const summary=el('span',null,'ml-header-summary'),summaryCells=new Map();
-for(const [id,name] of primary){const c=el('span',null,'ml-header-cell'),n=el('span',name),t=el('b','—');append(c,n,t);summary.append(c);summaryCells.set(id,t)}
+for(const [id,name] of primary){const c=el('span',null,'ml-header-cell'),n=el('span',name),t=el('b','—');c.dataset.forecastId=id;c.hidden=true;append(c,n,t);summary.append(c);summaryCells.set(id,t)}
 append(open,liveLabel,summary);
 const dropdown=el('div',null,'ml-weather-dropdown');dropdown.id='ml-weather-dropdown';dropdown.hidden=true;dropdown.setAttribute('aria-label','Weather across Malawi');
 const time=el('span','','ml-clock'),ddHead=el('div',null,'ml-dropdown-heading'),ddStatus=el('p','Forecast data loading','ml-dropdown-status'),ddGrid=el('div',null,'ml-dropdown-grid'),ddFull=el('button','Full weather, map & travel outlook','ml-dropdown-full');ddFull.type='button';append(ddHead,el('strong','Weather across Malawi'),time);append(dropdown,ddHead,ddStatus,ddGrid,ddFull);append(bar,open,dropdown);
 const tools=root.querySelector('.tools');if(tools)tools.before(bar);else root.append(bar);
+/* Responsive header: measure available space, including actual label/temperature widths. */
+const headerFitStyle=el('style');headerFitStyle.id='ml-responsive-header-style';headerFitStyle.textContent=`
+body[data-header-state] #mg-live-bar{flex:1 1 0%;max-width:none;margin:0;min-width:0}
+#mg-live-bar .ml-header-summary{display:flex;align-items:center;justify-content:space-evenly;flex-wrap:nowrap;width:100%;min-width:0;overflow:hidden;gap:5px}
+#mg-live-bar .ml-header-summary>.ml-header-cell{flex:0 0 auto;min-width:max-content}
+#mg-live-bar .ml-header-summary>.ml-header-cell[hidden]{display:none!important}
+`;document.head.append(headerFitStyle);
+function fitHeaderWeather(){
+ const cells=Array.from(summary.children),available=summary.clientWidth;
+ if(!available)return;
+ // Temporarily reveal every cell to measure intrinsic widths before hiding overflow.
+ for(const c of cells)c.hidden=false;
+ const gap=parseFloat(getComputedStyle(summary).columnGap)||0;
+ const widths=cells.map(c=>c.getBoundingClientRect().width);
+ let used=0,count=0;
+ for(let i=0;i<cells.length;i++){const cost=widths[i]+(count?gap:0);if(used+cost>available+0.01)break;used+=cost;count++}
+ for(let i=0;i<cells.length;i++)cells[i].hidden=i>=count;
+ summary.dataset.visibleCount=String(count);
+}
+let headerFitFrame=0;
+function queueHeaderFit(){if(headerFitFrame)return;headerFitFrame=requestAnimationFrame(()=>{headerFitFrame=0;fitHeaderWeather()})}
+if(typeof ResizeObserver==='function'){const observer=new ResizeObserver(queueHeaderFit);observer.observe(summary)}
+window.addEventListener('resize',queueHeaderFit,{passive:true});
+document.fonts?.ready.then(queueHeaderFit);queueHeaderFit();
 const setDropdown=(value,focus=false)=>{dropdown.hidden=!value;open.setAttribute('aria-expanded',String(value));if(focus)open.focus()};
 open.onclick=()=>setDropdown(dropdown.hidden);ddFull.onclick=()=>{setDropdown(false);openLive(null,'ml-weather')};
 document.addEventListener('pointerdown',e=>{if(!dropdown.hidden&&!bar.contains(e.target))setDropdown(false)});
@@ -133,6 +158,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button[data-ml-i
 function weatherValue(r){const f=r&&exactOfficial(r.id);if(r&&ok(r)&&Number.isFinite(r.current.temp_c))return {text:Math.round(r.current.temp_c)+'°',description:'Forecast · '+cat(r.valid_at||r.observed_at)+' CAT',kind:'forecast',condition:weatherCondition(r.current),wind:Number.isFinite(r.current.wind_kph)?Math.round(r.current.wind_kph)+' km/h '+(r.current.wind_dir||''):''};if(f&&Number.isFinite(f.min_c)&&Number.isFinite(f.max_c))return {text:f.min_c+'–'+f.max_c+'°',description:'Official daily min/max · '+bulletin().forecast_date,kind:'daily',wind:''};return {text:'—',description:'Forecast unavailable',kind:'unavailable',wind:''}}
 function renderHeaderWeather(all){
  for(const [id,t] of summaryCells){const r=all.find(x=>x.id===id),v=weatherValue(r);const label=v.text+(v.kind==='forecast'?' · '+v.condition:'');setWeatherLabel(t,v.text,v.condition,false);t.title=v.text+(v.condition?' · '+v.condition:'')+(v.kind==='forecast'?' · Forecast':'')}
+ fitHeaderWeather();
  const warning=(snapshot?.alerts?.items||[]).filter(x=>x.title&&x.url&&(!x.expires_at||Date.parse(x.expires_at)>Date.now()));
  ddStatus.textContent=(warning.length?'Weather warning · see full outlook. ':'')+(all.some(ok)?'Select a location for its forecast.':'Local forecasts unavailable. See the official daily outlook.');
  // Preserve keyboard focus while the feed updates.
