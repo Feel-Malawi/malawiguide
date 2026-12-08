@@ -363,6 +363,176 @@
           "height": 1032
         }
       ]
+    },
+    {
+      "id": "kungoni-achisale_nyrenda_01",
+      "type": "photograph",
+      "source_page": "https://www.kungoni.org/kasiyamaliro/more-gule-characters.html",
+      "source_url": "https://www.kungoni.org/kasiyamaliro/images/achisale_nyrenda_01.jpg",
+      "author": "Kungoni archive contributors; see https://www.kungoni.org/kasiyamaliro/credits-and-contacts.html",
+      "license": "Copyright Kungoni archive contributors; not represented as a Creative Commons image",
+      "source_sha256": "9dd8d92caa1efde3f5becdfb0bb40bcfcd7d79f19c6cf8efc949685ae7231537",
+      "transform": "Original file, no crop, no upscale",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/kungoni/achisale_nyrenda_01.jpg",
+          "bytes": 101304,
+          "sha256": "9dd8d92caa1efde3f5becdfb0bb40bcfcd7d79f19c6cf8efc949685ae7231537"
+        }
+      ]
+    },
+    {
+      "id": "kungoni-adametameta_adasiya_mchonjo_01",
+      "type": "photograph",
+      "source_page": "https://www.kungoni.org/kasiyamaliro/more-gule-characters.html",
+      "source_url": "https://www.kungoni.org/kasiyamaliro/images/adametameta_adasiya_mchonjo_01.jpg",
+      "author": "Kungoni archive contributors; see https://www.kungoni.org/kasiyamaliro/credits-and-contacts.html",
+      "license": "Copyright Kungoni archive contributors; not represented as a Creative Commons image",
+      "source_sha256": "62c66ce1eb77388584b72ba4d49cbebca037218f129ea5545b49bc90347af2fe",
+      "transform": "Original file, no crop, no upscale",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/kungoni/adametameta_adasiya_mchonjo_01.jpg",
+          "bytes": 67618,
+          "sha256": "62c66ce1eb77388584b72ba4d49cbebca037218f129ea5545b49bc90347af2fe"
+        }
+      ]
+    },
+    {
+      "id": "kungoni-adasiya_mwana_mmbande_01",
+      "type": "illustration",
+      "source_page": "https://www.kungoni.org/kasiyamaliro/more-gule-characters.html",
+      "source_url": "https://www.kungoni.org/kasiyamaliro/images/adasiya_mwana_mmbande_01.jpg",
+      "author": "Kungoni archive contributors; see https://www.kungoni.org/kasiyamaliro/credits-and-contacts.html",
+      "license": "Copyright Kungoni archive contributors; not represented as a Creative Commons image",
+      "source_sha256": "35c91c6dc044ffb8dcb077e034812780e037fcac75ef0bdc3578d2efb011cd51",
+      "transform": "Original file, no crop, no upscale",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/kungoni/adasiya_mwana_mmbande_01.jpg",
+          "bytes": 304363,
+          "sha256": "35c91c6dc044ffb8dcb077e034812780e037fcac75ef0bdc3578d2efb011cd51"
+        }
+      ]
+    },
+    {
+      "id": "kungoni-afuma_aitana_01",
+      "type": "photograph",
+      "source_page": "https://www.kungoni.org/kasiyamaliro/more-gule-characters.html",
+      "source_url": "https://www.kungoni.org/kasiyamaliro/images/afuma_aitana_01.jpg",
+      "author": "Kungoni archive contributors; see https://www.kungoni.org/kasiyamaliro/credits-and-contacts.html",
+      "license": "Copyright Kungoni archive contributors; not represented as a Creative Commons image",
+      "source_sha256": "c69d2a38241c12572cb322db86396049e9ca2fabbbadf6ef86330d7b25cf627f",
+      "transform": "Original file, no crop, no upscale",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/kungoni/afuma_aitana_01.jpg",
+          "bytes": 82791,
+          "sha256": "c69d2a38241c12572cb322db86396049e9ca2fabbbadf6ef86330d7b25cf627f"
+        }
+      ]
+    },
+    {
+      "id": "kungoni-akupha_aononga_01",
+      "type": "photograph",
+      "source_page": "https://www.kungoni.org/kasiyamaliro/more-gule-characters.html",
+      "source_url": "https://www.kungoni.org/kasiyamaliro/images/akupha_aononga_01.jpg",
+      "author": "Kungoni archive contributors; see https://www.kungoni.org/kasiyamaliro/credits-and-contacts.html",
+      "license": "Copyright Kungoni archive contributors; not represented as a Creative Commons image",
+      "source_sha256": "cb4c9046a0b5ccc7e26e875b03c530795fe27f049535c661554753479516af9b",
+      "transform": "Original file, no crop, no upscale",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/kungoni/akupha_aononga_01.jpg",
+          "bytes": 44963,
+          "sha256": "cb4c9046a0b5ccc7e26e875b03c530795fe27f049535c661554753479516af9b"
+        }
+      ]
+    },
+    {
+      "id": "kungoni-alimbanane_01",
+      "type": "photograph",
+      "source_page": "https://www.kungoni.org/kasiyamaliro/more-gule-characters.html",
+      "source_url": "https://www.kungoni.org/kasiyamaliro/images/alimbanane_01.jpg",
+      "author": "Kungoni archive contributors; see https://www.kungoni.org/kasiyamaliro/credits-and-contacts.html",
+      "license": "Copyright Kungoni archive contributors; not represented as a Creative Commons image",
+      "source_sha256": "22c7f76e5860fbd476990c1fd645e0a1ad3360f851aaeb0c64c1331a7e88b82f",
+      "transform": "Original file, no crop, no upscale",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/kungoni/alimbanane_01.jpg",
+          "bytes": 183917,
+          "sha256": "22c7f76e5860fbd476990c1fd645e0a1ad3360f851aaeb0c64c1331a7e88b82f"
+        }
+      ]
+    },
+    {
+      "id": "kungoni-aroma_01",
+      "type": "photograph",
+      "source_page": "https://www.kungoni.org/kasiyamaliro/more-gule-characters.html",
+      "source_url": "https://www.kungoni.org/kasiyamaliro/images/aroma_01.jpg",
+      "author": "Kungoni archive contributors; see https://www.kungoni.org/kasiyamaliro/credits-and-contacts.html",
+      "license": "Copyright Kungoni archive contributors; not represented as a Creative Commons image",
+      "source_sha256": "34683ccfb478dd5d1b0371baa9a841bd206b1b59c5a3150870565a1abcac59d8",
+      "transform": "Original file, no crop, no upscale",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/kungoni/aroma_01.jpg",
+          "bytes": 103311,
+          "sha256": "34683ccfb478dd5d1b0371baa9a841bd206b1b59c5a3150870565a1abcac59d8"
+        }
+      ]
+    },
+    {
+      "id": "kungoni-atsikana_amkono_01",
+      "type": "photograph",
+      "source_page": "https://www.kungoni.org/kasiyamaliro/more-gule-characters.html",
+      "source_url": "https://www.kungoni.org/kasiyamaliro/images/atsikana_amkono_01.jpg",
+      "author": "Kungoni archive contributors; see https://www.kungoni.org/kasiyamaliro/credits-and-contacts.html",
+      "license": "Copyright Kungoni archive contributors; not represented as a Creative Commons image",
+      "source_sha256": "1fe96bba1e4a728b5d49496d162e0663086189deb09f31f298c874a6952e4a3c",
+      "transform": "Original file, no crop, no upscale",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/kungoni/atsikana_amkono_01.jpg",
+          "bytes": 147898,
+          "sha256": "1fe96bba1e4a728b5d49496d162e0663086189deb09f31f298c874a6952e4a3c"
+        }
+      ]
+    },
+    {
+      "id": "kungoni-bola_akufawa_01",
+      "type": "photograph",
+      "source_page": "https://www.kungoni.org/kasiyamaliro/more-gule-characters.html",
+      "source_url": "https://www.kungoni.org/kasiyamaliro/images/bola_akufawa_01.jpg",
+      "author": "Kungoni archive contributors; see https://www.kungoni.org/kasiyamaliro/credits-and-contacts.html",
+      "license": "Copyright Kungoni archive contributors; not represented as a Creative Commons image",
+      "source_sha256": "2af4fd70963e359fc8e639832ef6a924b25d4c540791e7708e97937d0a5fe232",
+      "transform": "Original file, no crop, no upscale",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/kungoni/bola_akufawa_01.jpg",
+          "bytes": 285872,
+          "sha256": "2af4fd70963e359fc8e639832ef6a924b25d4c540791e7708e97937d0a5fe232"
+        }
+      ]
+    },
+    {
+      "id": "kungoni-bonya_01",
+      "type": "photograph",
+      "source_page": "https://www.kungoni.org/kasiyamaliro/more-gule-characters.html",
+      "source_url": "https://www.kungoni.org/kasiyamaliro/images/bonya_01.jpg",
+      "author": "Kungoni archive contributors; see https://www.kungoni.org/kasiyamaliro/credits-and-contacts.html",
+      "license": "Copyright Kungoni archive contributors; not represented as a Creative Commons image",
+      "source_sha256": "62feb118ebe4ae74c0b2e77b8ca6940529b54df607d87325bd86329cbb182fab",
+      "transform": "Original file, no crop, no upscale",
+      "variants": [
+        {
+          "path": "assets/images/masks-art/kungoni/bonya_01.jpg",
+          "bytes": 107037,
+          "sha256": "62feb118ebe4ae74c0b2e77b8ca6940529b54df607d87325bd86329cbb182fab"
+        }
+      ]
     }
   ]
 }
