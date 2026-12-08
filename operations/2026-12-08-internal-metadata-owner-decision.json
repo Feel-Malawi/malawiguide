@@ -1,0 +1,39 @@
+{
+  "event_id": "africa-guide-internal-metadata-cleanup-owner-20261208",
+  "event_type": "DECISION_RECORDED",
+  "occurred_at": "2026-12-08T16:57:54.680Z",
+  "project_id": "africa-guide",
+  "source": {
+    "kind": "PROJECT_CHAT",
+    "ref": "SIDE. Africa guide / Overall Control / current user Ttt execution request, continuing previously identified internal SEO corrections"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/tree/9a2b42b67fc44cbc23d0d5d112d54dfa612985fd"
+  ],
+  "detail": {
+    "decision_contract": {
+      "project_id": "africa-guide",
+      "subject": "internal-metadata-cleanup",
+      "approval": "OWNER_APPROVED",
+      "required_configuration": {
+        "repository": "Feel-Malawi/malawiguide",
+        "scope": "four-internal-page-head-metadata",
+        "indexing": "noindex-retained",
+        "homepage": "unchanged",
+        "budget": "EUR0"
+      },
+      "forbidden_required_components": [
+        "new scheduler",
+        "paid service",
+        "homepage redesign"
+      ]
+    },
+    "scope": [
+      "history.html",
+      "wildlife.html",
+      "culture/the-unseen/index.html",
+      "extraordinary-stories/index.html"
+    ],
+    "authorization_note": "Records the current execution instruction for the previously scoped reversible fixes only; no release or indexing approval."
+  }
+}
