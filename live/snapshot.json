@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-08T15:33:45.381162Z",
+  "generated_at": "2026-12-08T17:51:18.105Z",
   "timezone": "Africa/Blantyre",
   "schedule_cat": [
     "00:00",
@@ -19701,9 +19701,14 @@
   ],
   "alerts": {
     "status": "active",
-    "checked_at": "2026-12-06T04:50:04.991Z",
-    "source": "https://www.metmalawi.gov.mw/weather-warnings/severe-weather-warning/",
+    "checked_at": "2026-12-08T17:51:18.105Z",
+    "source": "https://www.metmalawi.gov.mw/documents/1689/WEATHER_FORECAST_FOR_TONIGHT_AND_TOMORROW_08TH_DECEMBER__2026..pdf#page=1",
     "items": [
+      {
+        "title": "DCCMS daily bulletin (8 December): flash-flood risk and moderate to strong Mwera winds; avoid lake travel until conditions improve",
+        "url": "https://www.metmalawi.gov.mw/documents/1689/WEATHER_FORECAST_FOR_TONIGHT_AND_TOMORROW_08TH_DECEMBER__2026..pdf#page=1",
+        "expires_at": "2026-12-08T22:00:00Z"
+      },
       {
         "title": "DCCMS severe weather warning: heavy thunderstorms, strong winds and possible flooding, 5–7 December CAT",
         "url": "https://www.metmalawi.gov.mw/weather-warnings/severe-weather-warning/",
@@ -19740,43 +19745,43 @@
   ],
   "official_forecast": {
     "source": "DCCMS Malawi",
-    "url": "https://www.metmalawi.gov.mw/products/daily-forecast/weather-forecast-06th-december-2026/",
-    "document_url": "https://www.metmalawi.gov.mw/documents/1687/WEATHER_FORECAST_FOR_TONIGHT_AND_TOMORROW_06TH_DECEMBER__2026..pdf",
-    "published_date": "2026-12-06",
-    "forecast_date": "2026-12-06",
-    "checked_at": "2026-12-06T04:50:04.991Z",
-    "valid_until": "2026-12-06T22:00:00Z",
-    "summary": "Widespread thunderstorms, heavy rain, lightning, gusty winds and hail are forecast, with a risk of local flash flooding. Rough conditions are forecast on Lake Malawi. Avoid storm exposure and flooded crossings.",
+    "url": "https://www.metmalawi.gov.mw/products/daily-forecast/weather-forecast-08th-december-2026/",
+    "document_url": "https://www.metmalawi.gov.mw/documents/1689/WEATHER_FORECAST_FOR_TONIGHT_AND_TOMORROW_08TH_DECEMBER__2026..pdf#page=1",
+    "published_date": "2026-12-08",
+    "forecast_date": "2026-12-08",
+    "checked_at": "2026-12-08T17:51:18.105Z",
+    "valid_until": "2026-12-08T22:00:00Z",
+    "summary": "The 8 December bulletin forecasts heavy rain and thunderstorms mainly in northern and central Malawi. DCCMS cautions against crossing floodwater and advises lake users to stay ashore during moderate to strong Mwera winds.",
     "regions": [
       {
         "id": "shire",
         "name": "Shire Valley",
         "reference": "Ngabu",
-        "min_c": 25,
-        "max_c": 30,
-        "summary": "Windy with heavy rain and thunderstorms through the day."
+        "min_c": 22,
+        "max_c": 32,
+        "summary": "Cloudy; isolated afternoon storms possible."
       },
       {
         "id": "southern",
         "name": "Southern Highlands",
         "reference": "Blantyre",
         "location_id": "blantyre",
-        "min_c": 21,
-        "max_c": 25,
+        "min_c": 17,
+        "max_c": 26,
         "sunrise": "05:00",
-        "sunset": "18:01",
-        "summary": "Heavy showers and storms; intermittent strong winds."
+        "sunset": "18:02",
+        "summary": "Cloud and scattered thunderstorms through the day."
       },
       {
         "id": "central",
         "name": "Central Areas",
         "reference": "Lilongwe",
         "location_id": "lilongwe",
-        "min_c": 20,
-        "max_c": 26,
+        "min_c": 19,
+        "max_c": 25,
         "sunrise": "05:08",
         "sunset": "18:04",
-        "summary": "Stormy with periods of intense rain and wind."
+        "summary": "Periods of wind, thunderstorms and heavy rain."
       },
       {
         "id": "lake",
@@ -19784,18 +19789,18 @@
         "reference": "Mangochi",
         "location_id": "mangochi",
         "min_c": 23,
-        "max_c": 28,
-        "summary": "Storms, wind and heavy rain; rough water conditions predicted, not observed."
+        "max_c": 30,
+        "summary": "Windy with thunderstorms and locally heavy rainfall; heed official Mwera caution."
       },
       {
         "id": "north",
         "name": "Northern Areas (inland)",
         "reference": "Mzuzu",
-        "min_c": 18,
-        "max_c": 28,
-        "sunrise": "05:11",
-        "sunset": "17:58",
-        "summary": "Wind and thunderstorms with heavy local rainfall."
+        "min_c": 17,
+        "max_c": 24,
+        "sunrise": "05:12",
+        "sunset": "17:59",
+        "summary": "Windy, cloudy and stormy, with heavy rainfall."
       }
     ],
     "regional_context": {
@@ -19813,8 +19818,7 @@
       "liwonde": "shire",
       "majete": "shire",
       "lilongwe": "central",
-      "blantyre": "southern",
-      "nkhotakota": "lake"
+      "blantyre": "southern"
     },
     "five_day": {
       "url": "https://www.metmalawi.gov.mw/products/daily-forecast/five-day-weather-forecast-issued-on-03rd-december-2026/",
