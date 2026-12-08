@@ -1,0 +1,137 @@
+{
+  "event_id": "africa-guide-launch-final-live-closeout-20261208",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-08T19:16:34.864709+00:00",
+  "actor": "Project operator",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/tree/5cbc7b81c197c68109450476f2b1e22fc0b34de2"
+  },
+  "idempotency_key": "africa-guide-launch-final-live-closeout-20261208",
+  "state_after": "BOUNDED_TECHNICAL_LIVE_QA_PASS_RELEASE_GATED",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48139561132",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48128366236",
+    "https://github.com/Feel-Malawi/malawiguide/blob/41ec0d7c595223267920b8b146c2db6bd7264901/operations/2026-12-08-launch-backup-security-privacy-preload.json",
+    "https://github.com/Feel-Malawi/malawiguide/blob/5cbc7b81c197c68109450476f2b1e22fc0b34de2/operations/2026-12-08-discovery-e2e.json",
+    "https://github.com/mconforzi/HQ/commit/c45953a9ea9d4b6ead67863cc2131ae7f7e23ddc",
+    "https://github.com/mconforzi/HQ/actions/runs/48139008973"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing GitHub Pages main"
+  },
+  "detail": {
+    "owner_decision": "africa-guide-feel-malawi-domain-launch-owner-20261208",
+    "scope": [
+      "01",
+      "02",
+      "03",
+      "07",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "tested_revision": "5cbc7b81c197c68109450476f2b1e22fc0b34de2",
+    "current_owner_head_before_receipt": "509226af43c8f145bc73c6e718016302ab5a1cd1",
+    "concurrent_changes_after_qa": [
+      "index.html",
+      "design-v7.html",
+      "editorial-policy/index.html",
+      "culture/the-unseen/index.html"
+    ],
+    "current_source_preload_retained": true,
+    "current_source_noindex_retained": true,
+    "qa_run": 48139561132,
+    "qa_commit": "634f42581ad3d3d844238c09ad33be2038684911",
+    "public_source_parity": {
+      "files": {
+        "index.html": "e1150b6cf7964636f9ab554cb84353b992e1ce3b3ec63735d366fe69c9b4ceb3",
+        "design-v7.html": "e1150b6cf7964636f9ab554cb84353b992e1ce3b3ec63735d366fe69c9b4ceb3",
+        "editorial-policy/index.html": "d7daf1834c40ffbd98fa486ecc61a81308518391065956968f1f7f98dc91bcee",
+        "sitemap.xml": "e0a0a13c29d5e7265347316e4e6774a50f4f33488f8d948e1ceacb3e98ac2ebd",
+        "robots.txt": "a6544d1f799171c1c00876dbd68744c24013f0fa5a8ed6789068aad1572c6695",
+        "live/snapshot.json": "844e72e902772b70358c96b9b6c5ae62e7b9dcace5f4c16430357319307e505a",
+        "live/live.js": "eec34fe9da7b122c8603bb3c21269b7aef2e2e8d177d671fa23dfa1541235a2d",
+        "editorial.json": "d698201a9a0018822298e9f6d46713c9201898bf82a535fc964088ac7cba8f61",
+        "history.html": "3072081d520a3f1973a3c72a5ff593132c28144252bf8a2dffd4654c357b0f4d",
+        "wildlife.html": "9fc6bdc4159e007df34108942d0ccc34bd2adfdc6a7cde0ee980af8e98744605",
+        "culture/the-unseen/index.html": "be74c5deb456ae058d40b5f14a5f775905c5e05343daa150d81b2155d1a58213",
+        "culture/masks-art/index.html": "6764b108947df4c84866e5f6462f2ac1d6cfa8486c0f51c53566e948ed8f1271",
+        "extraordinary-stories/index.html": "2b1a027c9379f1981c31860935580a552a54472fb5f9443538b897e9d18ea020",
+        "assets/brand/feel-malawi-hero-reference.svg": "4f3635cb84b66eee457f606be642fac8a638287f201bc2a97a35a69ed3087627"
+      },
+      "independent_http": "14/14 exact at frozen tested revision",
+      "browser_workflow": "14/14 exact at frozen tested revision"
+    },
+    "performance": {
+      "method": "Lighthouse 12.6.0 lab, post-preload production, not field CWV",
+      "mobile": {
+        "score": 90,
+        "lcp_ms": 3100.9204073486326,
+        "tbt_ms": 144.9980926513672,
+        "bytes": 2869992
+      },
+      "desktop": {
+        "score": 100,
+        "lcp_ms": 757.0759073486328,
+        "tbt_ms": 0,
+        "bytes": 3446713
+      },
+      "preload_live_mobile_start_ms": 113.2,
+      "preload_live_desktop_start_ms": 61.3,
+      "previous_lab_scores": [
+        [
+          94,
+          99
+        ],
+        [
+          95,
+          100
+        ]
+      ],
+      "assessment": "agreed >=90 lab score achieved at tested revision; mobile LCP remains above 2.5 seconds; later changes not covered"
+    },
+    "privacy": {
+      "routes_tested": 6,
+      "active_external_frames_before_consent": 0,
+      "non_image_third_party_attempts": 0,
+      "disclosure_live": true,
+      "legal_controller_and_full_rights_review": "OPEN",
+      "noindex_retained": true
+    },
+    "checklist": {
+      "01": "DNS/HTTPS and expiry verified; registrar auto-renew/ownership proof not fully verified",
+      "02": "secret scanning and push protection verified; DNSSEC pending DS and owner 2FA enrollment outstanding",
+      "03": "412/412 archive blobs, 9/9 isolated critical restore on 12ac954; independent durable owner storage not verified",
+      "07": "disclosure and bounded browser audit published; full controller/rights/legal gate open",
+      "09": "post-release lab target achieved at pinned revision",
+      "10": "19 live sitemap URLs; 100 records and 106 new offline candidate URLs prepared in discovery workstream; 59 candidate images missing/held and three operator reviews; dedicated GSC/Bing verification and publication gate open",
+      "11": "20 CAT scheduler run reported incomplete execution; public snapshot parity verified; no unattended E2E proof",
+      "12": "dedicated GA4 account summaries empty; no tracker activation",
+      "13": "MX absent; scoped Cloudflare email routing 403; required permissions missing"
+    },
+    "mirror": {
+      "first_receipt": "actor-only repair verified; original commit preserved",
+      "second_receipt": "africa-guide-malawi-mask-characters-expansion-20261208",
+      "missing_fields": [
+        "actor"
+      ],
+      "base_blob": "81a9eea00832ab1956dc2f84a24771d781c78c9f",
+      "failure_run": 48139008973,
+      "status": "BLOCKED_DISTINCT_OWNER_REPAIR_SCOPE_REQUIRED",
+      "no_historical_edits_or_test_bypass_in_this_session": true
+    },
+    "budget": {
+      "net_usd": 0,
+      "paid_resources_added": 0
+    }
+  },
+  "next_action": "Close owner-only permission and legal gates; separately scoped second actor repair; existing Neon reconciliation. Validate concurrent changes in owning workstream; preserve noindex."
+}
