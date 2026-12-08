@@ -55,6 +55,8 @@ export function catalogueCandidates(html){
  const raw=html.match(/\bconst raw=`([^\x60]*?)`;/s);
  if(!raw||raw[1].includes('${'))throw Error('Invalid raw catalogue');
  const originalEditorial=editorialLiteral(html),research=jsonDeclaration(html,'mgResearch'),selection=jsonDeclaration(html,'mgStaySelection'),added=jsonDeclaration(html,'mgStayNewV7'),promoted=jsonDeclaration(html,'mgStayPromotedV7'),groups=jsonDeclaration(html,'mgStayRegionsV7'),corrections=jsonDeclaration(html,'mgContactCorrectionsV7');
+ const extraEditorial=parseDataLiteral(exactBlock(html,'Object.assign(editorial,',');'));
+ Object.assign(originalEditorial,extraEditorial);
  const extras=parseDataLiteral('{'+exactBlock(html,'const mgStayExtras={','\n};')+'}');
  const rows=new Map(), byName=new Map(), addedNames=new Set();
  const genericNote='Confirm current operation, room types, rates and transport directly with the operator.';
@@ -121,7 +123,7 @@ export function catalogueCandidates(html){
   // Don't reintroduce a superseded operator description/conditions.
   const stale=!!correction?.description||!!correction?.note;
   if(Array.isArray(t))for(const [i,b] of t.entries())if(labels[i]&&typeof b==='string'&&b.trim()&&(!stale||i===0))sections.push([labels[i],b]);
-  for(const s of source?.sections||[])if(Array.isArray(s)&&s.length===2&&s.every(v=>typeof v==='string'&&v.trim())&&(!stale||s[0]==='Current operator information'))sections.push(s);
+  for(const s of source?.sections||[])if(Array.isArray(s)&&s.length===2&&s.every(v=>typeof v==='string'&&v.trim())&&(!stale||s[0]==='Current operator information'||s[0]==='Operator status evidence'))sections.push(s);
   if(p?.note)sections.push(['Before choosing',p.note]);
   r.sections=sections.filter((v,i,a)=>v[1]!==r.desc&&a.findIndex(x=>x[1]===v[1])===i);
   r.sources=unique([r.url,...(source?.sources||[]),...(p?.sources||[])]).filter(validUrl);
@@ -130,7 +132,7 @@ export function catalogueCandidates(html){
   r.path=(r.cat==='Stays'?'/stays/':'/destinations/')+r.id+'/';
   r.related=relatedNames.map(n=>byName.get(n)).filter(x=>x&&x.id!==r.id).slice(0,8).map(x=>({name:x.name,path:(x.cat==='Stays'?'/stays/':'/destinations/')+x.id+'/'}));
   // Generic booking cautions must not be mistaken for real editorial depth.
-  const specific=r.sections.filter(([h,b])=>h==='Current operator information'||(!addedNames.has(r.name)&&b!==genericPromoted&&b!==genericNote&&b!==stayPlanning&&!b.startsWith('Confirm current operation,')&&!b.startsWith('Compare the published accommodation')));
+  const specific=r.sections.filter(([h,b])=>h==='Current operator information'||contextRows.some(([name,title,body])=>name===r.name&&title===h&&body===b)||(!addedNames.has(r.name)&&b!==genericPromoted&&b!==genericNote&&b!==stayPlanning&&!b.startsWith('Confirm current operation,')&&!b.startsWith('Compare the published accommodation')));
   r.reviewStatus=specific.length?'DETAIL_RECOVERED_REVIEW_REQUIRED':'THIN_SOURCE_REVIEW_REQUIRED';
   if(stale)r.reviewStatus='OPERATOR_STATUS_REVIEW_REQUIRED';
   r.reviewReasons=['No release or rights approval inferred',...(!specific.length?['Source lacks destination/property-specific detail beyond its description']:[]),...(stale?['Operator status or information correction requires review']:[])];

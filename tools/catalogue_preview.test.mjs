@@ -60,7 +60,11 @@ test('late V7 research, stay promotions and operator corrections are reconciled'
  assert.equal(by('ulisa-bay-lodge').reviewStatus,'OPERATOR_STATUS_REVIEW_REQUIRED');
  assert.equal(by('mango-drift').reviewStatus,'OPERATOR_STATUS_REVIEW_REQUIRED');
  assert.equal(by('bua-river-lodge').reviewStatus,'OPERATOR_STATUS_REVIEW_REQUIRED');
- assert.equal(by('nkwichi-lodge').reviewStatus,'THIN_SOURCE_REVIEW_REQUIRED');
+ assert.equal(by('nkwichi-lodge').reviewStatus,'DETAIL_RECOVERED_REVIEW_REQUIRED');
+ assert.ok(by('mzuzu').sections.some(([h])=>h==='A useful northern stop'));
+ assert.ok(by('bua-river-lodge').sections.some(([h])=>h==='Operator status evidence'));
+ assert.equal(rows.filter(r=>r.reviewStatus==='THIN_SOURCE_REVIEW_REQUIRED').length,0);
+ assert.equal(rows.filter(r=>!r.sections.length).length,0);
  assert.ok(rows.every(r=>r.reviewReasons.includes('No release or rights approval inferred')));
 });
 test('missing late research block fails closed rather than silently dropping content',()=>{
