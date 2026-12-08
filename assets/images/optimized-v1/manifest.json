@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "source_revision": "f569f976abc21cd9a2efd47d5951ce1948bc5c50",
+  "qa_run": 48084788958,
+  "assets": [
+    {
+      "photo_key": "liwonde-elephants-hd",
+      "original": "assets/images/commons-originals/acd08d41f43825c0707cf154cbadd2c7a4890bc615211cd1b13742febe53c19e.jpg",
+      "display": "assets/images/optimized-v1/acd08d41f43825c0707cf154cbadd2c7a4890bc615211cd1b13742febe53c19e-1600.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Elephants_I_(15060901612).jpg",
+      "author": "Ludger Heide",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "change": "Aspect ratio preserved, max dimension 1600 px, WebP quality 84, original unchanged",
+      "old_bytes": 3909899,
+      "display_bytes": 382788,
+      "width": 1600,
+      "height": 1063,
+      "sha256": "1051c99915f055bf292768a33e7a94599fbff560be208b39f51b683b915c8bae"
+    },
+    {
+      "photo_key": "lake-wide",
+      "original": "assets/images/commons-originals/7435a298e808f1979d17afa2baf1fa39bddc45c532b08e59b24632b83af84278.jpg",
+      "display": "assets/images/optimized-v1/7435a298e808f1979d17afa2baf1fa39bddc45c532b08e59b24632b83af84278-1600.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_Malawi_(14874751957).jpg",
+      "author": "Ludger Heide",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "change": "Aspect ratio preserved, max dimension 1600 px, WebP quality 84, original unchanged",
+      "old_bytes": 2302715,
+      "display_bytes": 107848,
+      "width": 1600,
+      "height": 1066,
+      "sha256": "78f3ffc378686fe999aedb61c7ab6a7183af3069c69f58a7088b74c4418ce926"
+    },
+    {
+      "photo_key": "nyika-grassland",
+      "original": "assets/images/commons-originals/de8205cd8c644aed3839b7134a2f9eedfa36df4fd2614ba07e4c6ce52348b371.jpg",
+      "display": "assets/images/optimized-v1/de8205cd8c644aed3839b7134a2f9eedfa36df4fd2614ba07e4c6ce52348b371-1600.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nyika_grassland.jpg",
+      "author": "Dr. Thomas Wagner",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "change": "Aspect ratio preserved, max dimension 1600 px, WebP quality 84, original unchanged",
+      "old_bytes": 2019895,
+      "display_bytes": 179670,
+      "width": 1600,
+      "height": 1067,
+      "sha256": "3a0dcb78aca65663be0121b3e2a3bb4c8664e7229bf4bf7d950c67907466fa42"
+    }
+  ]
+}
