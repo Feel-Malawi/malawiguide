@@ -1,0 +1,78 @@
+{
+  "base_revision": "9a2b42b67fc44cbc23d0d5d112d54dfa612985fd",
+  "source_html_sha256": "a4780ca1f4e9083a9f10900e17be8462476352e094f1958366c0821da72a6996",
+  "candidate_html_sha256": "be203427b126bd92010a4cb3fd50e848142527d45413dd7c883846209aa099e9",
+  "assets": [
+    {
+      "key": "lake-sails",
+      "source_url": "https://www.pexels.com/photo/colorful-sailboats-on-lake-malawi-beach-34504509/",
+      "original_url": "https://images.pexels.com/photos/34504509/pexels-photo-34504509.jpeg?cs=srgb&dl=pexels-rosdel-34504509.jpg&fm=jpg",
+      "author": "Ros NL",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "original_bytes": 1387965,
+      "original_sha256": "d6627f0ddf9dabde55a4af034ff45d79c80f318830b4df2167ffc647115f634b",
+      "variants": [
+        {
+          "file": "lake-sails-1200-26fa12b60660.webp",
+          "size": 75208,
+          "width": 1200,
+          "height": 800,
+          "sha256": "26fa12b6066016240fd451ae84b8a7cbb26b04020768d0a59bfd624e8e721426",
+          "path": "assets/images/optimized-v1/lake-sails-1200-26fa12b60660.webp"
+        },
+        {
+          "file": "lake-sails-1920-4d49c53709bb.webp",
+          "size": 182640,
+          "width": 1920,
+          "height": 1280,
+          "sha256": "4d49c53709bb1c7ec8a12ebe301993c2f021424ffd8d3eeaccb50379c9bf96bb",
+          "path": "assets/images/optimized-v1/lake-sails-1920-4d49c53709bb.webp"
+        }
+      ],
+      "modification": "resized and encoded as WebP; same photograph, no crop or upscale",
+      "desktop": "assets/images/optimized-v1/lake-sails-1920-4d49c53709bb.webp",
+      "mobile": "assets/images/optimized-v1/lake-sails-1200-26fa12b60660.webp"
+    },
+    {
+      "key": "gule-wamkulu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gule_Wamkulu_2.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Gule_Wamkulu_2.jpg",
+      "author": "Twiggalite / Eamon Kaponda",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "original_bytes": 1221906,
+      "original_sha256": "c122cd675af74a39923a35e6f06f2f355958de6a703d14c5e196fe89ca9046bc",
+      "variants": [
+        {
+          "file": "gule-wamkulu-1200-f15adc3cfb11.webp",
+          "size": 140002,
+          "width": 800,
+          "height": 1200,
+          "sha256": "f15adc3cfb11c30122364feeba8c024c58d0ab5712f1425ee7316a1ab5d49a2c",
+          "path": "assets/images/optimized-v1/gule-wamkulu-1200-f15adc3cfb11.webp"
+        },
+        {
+          "file": "gule-wamkulu-1920-19f40a170f3c.webp",
+          "size": 246698,
+          "width": 1280,
+          "height": 1920,
+          "sha256": "19f40a170f3c95736c88194548b3ee1603fb31730b824ee61ea7a54040800387",
+          "path": "assets/images/optimized-v1/gule-wamkulu-1920-19f40a170f3c.webp"
+        }
+      ],
+      "modification": "resized and encoded as WebP; same photograph, no crop or upscale",
+      "desktop": "assets/images/optimized-v1/gule-wamkulu-1920-19f40a170f3c.webp",
+      "mobile": "assets/images/optimized-v1/gule-wamkulu-1200-f15adc3cfb11.webp"
+    }
+  ],
+  "policy": "same photos, original source and licenses retained; CC BY-SA 4.0 derivative licensed CC BY-SA 4.0; noindex retained",
+  "staging_run": 48112345160,
+  "staging_commit": "7774176244d482722a1a2562b54cd8bd910f3fdb",
+  "verified_base_head": "b1e68898e56fe8664f97c94f4acd4f170222274b",
+  "staging_checks": {
+    "390px": "PASS",
+    "1440px": "PASS",
+    "original_image_hosts_requests": 0
+  }
+}
