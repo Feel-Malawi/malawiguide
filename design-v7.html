@@ -861,9 +861,37 @@ for(const name of ['Conforzi Lake House','Conforzi Beach House'])mgStaySelection
 for(const name of ['Norman Carr Cottage','Mgoza Lodge','Thumbi View Lodge'])if(!mg101Geo['Cape Maclear & Mangochi'].includes(name))mg101Geo['Cape Maclear & Mangochi'].push(name);
 for(const [key,ns] of [['Likoma',['Ndomo Private House','Ulisa Bay Lodge']],['Mulanje & Thyolo',['AfricaWildTruck Camp & Lodge','Kara O’Mula Country Lodge']],['Blantyre',['Amaryllis Hotel','Sunbird Mount Soche']],['Lilongwe',['President Hotel at Umodzi Park']]])if(mg101Geo[key])for(const n of ns)if(!mg101Geo[key].includes(n))mg101Geo[key].push(n);
 function mgStayRailV7(list,featured=false,label='Places to stay'){
- const items=list.map(name=>{if(!featured)return mgStayCard(name);const x=names[name],p=mgStaySelection[name];if(!x||!p)return '';const source={'Kaya Mawa':'https://greensafaris.com/kaya-mawa/','Mkulumadzi Lodge':'https://wetu.com/iBrochure/en/Photos/56746-24379/mkulumadzi','The Thyolo House':'https://thyolohouse.com/gallery/','Pumulani Lodge':'https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/','Nkwichi Lodge':'https://www.nkwichi.com/gallery'}[name];return '<article class="mg7-destination mg7-stay-tile">'+mgLodgeCardVisual(x,'home/stays/'+x.id)+(source?'<a class="fm-stay-source" href="'+esc(source)+'" target="_blank" rel="noopener noreferrer">Official property photography ↗</a>':'') + '<a href="'+path('place/'+x.id)+'" class="mg7-destination-link"><small>'+esc(p.location)+'</small><h3>'+esc(name)+'</h3><span aria-hidden="true">↗</span></a></article>';}).join('');
- return '<div class="mg7-stay-rail'+(featured?'':' mg7-stay-directory-rail')+'" tabindex="0" role="region" aria-label="'+esc(label)+'">'+items+'</div><div class="mg7-stay-nav"><p class="mg7-swipe-hint">Swipe to explore →</p><div class="mg7-stay-arrows"><button type="button" data-stay-scroll="-1" aria-label="Previous stays">←</button><button type="button" data-stay-scroll="1" aria-label="Next stays">→</button></div></div>';
+ const pending=[];
+ const sourceMap={'Kaya Mawa':'https://greensafaris.com/kaya-mawa/','Mkulumadzi Lodge':'https://wetu.com/iBrochure/en/Photos/56746-24379/mkulumadzi','The Thyolo House':'https://thyolohouse.com/gallery/','Pumulani Lodge':'https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/','Nkwichi Lodge':'https://www.nkwichi.com/gallery'};
+ const items=list.map(name=>{
+  if(!featured)return mgStayCard(name);
+  const x=names[name],p=mgStaySelection[name];if(!x||!p)return '';
+  const source=sourceMap[name]||x.url;
+  const visual=mgLodgeCardVisual(x,'home/stays/'+x.id);
+  const fallback='<span class="fm-stay-compact-item"><a href="'+path('place/'+x.id)+'">'+esc(name)+'</a>'+(source?' <a href="'+esc(source)+'" target="_blank" rel="noopener noreferrer" aria-label="Official photographs for '+esc(name)+'">↗</a>':'')+'</span>';
+  if(!visual||/mg-exact-photo-pending|data-photo-integrity="missing"/.test(visual)||!/<img\b/i.test(visual)){pending.push(fallback);return '';}
+  return '<article class="mg7-destination mg7-stay-tile" data-stay-guide="'+esc(path('place/'+x.id))+'" data-stay-name="'+esc(name)+'" data-stay-source="'+esc(source||'')+'">'+visual+'<a href="'+path('place/'+x.id)+'" class="mg7-destination-link"><small>'+esc(p.location)+'</small><h3>'+esc(name)+'</h3><span aria-hidden="true">↗</span></a></article>';
+ }).join('');
+ const compact=pending.length?'<div class="fm-stay-compact-links" style="font-size:.875rem;line-height:1.75;margin:16px 0"><span>More places to stay: </span>'+pending.join(' · ')+'</div>':'';
+ return (items?'<div class="mg7-stay-rail'+(featured?'':' mg7-stay-directory-rail')+'" tabindex="0" role="region" aria-label="'+esc(label)+'">'+items+'</div><div class="mg7-stay-nav"><p class="mg7-swipe-hint">Swipe to explore →</p><div class="mg7-stay-arrows"><button type="button" data-stay-scroll="-1" aria-label="Previous stays">←</button><button type="button" data-stay-scroll="1" aria-label="Next stays">→</button></div></div>':'')+compact;
 }
+// Network failures must not leave a blank photo tile in the featured rail.
+document.addEventListener('error',e=>{
+ const img=e.target;if(!(img instanceof HTMLImageElement))return;
+ const tile=img.closest('article.mg7-stay-tile[data-stay-guide]');if(!tile)return;
+ const rail=tile.parentElement,nav=rail?.nextElementSibling;
+ if(!rail?.classList.contains('mg7-stay-rail')||!nav?.classList.contains('mg7-stay-nav'))return;
+ let compact=nav.nextElementSibling;
+ if(!compact?.classList.contains('fm-stay-compact-links')){
+  compact=document.createElement('div');compact.className='fm-stay-compact-links';compact.style.cssText='font-size:.875rem;line-height:1.75;margin:16px 0';
+  const label=document.createElement('span');label.textContent='More places to stay: ';compact.append(label);nav.after(compact);
+ }
+ if(compact.querySelector('.fm-stay-compact-item'))compact.append(document.createTextNode(' · '));
+ const item=document.createElement('span');item.className='fm-stay-compact-item';
+ const a=document.createElement('a');a.href=tile.dataset.stayGuide;a.textContent=tile.dataset.stayName;item.append(a);
+ if(tile.dataset.staySource){const external=document.createElement('a');external.href=tile.dataset.staySource;external.target='_blank';external.rel='noopener noreferrer';external.setAttribute('aria-label','Official photographs for '+tile.dataset.stayName);external.textContent='↗';item.append(' ',external);}
+ compact.append(item);tile.remove();if(!rail.querySelector('.mg7-stay-tile')){nav.remove();rail.remove();}
+},true);
 document.addEventListener('click',e=>{const b=e.target.closest('[data-stay-scroll]');if(!b)return;const rail=b.closest('.mg7-stay-nav')?.previousElementSibling;if(!rail?.classList.contains('mg7-stay-rail'))return;const first=rail.firstElementChild;if(!first)return;rail.scrollBy({left:Number(b.dataset.stayScroll)*(first.getBoundingClientRect().width+16),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});});
 function mgNationalStayFeatureV7(){
  return '<div class="mg7-stay-feature">'+mgStayRailV7(mgStayHomeV7,true,'Featured places to stay')+'<p class="mg-clh-disclosure">Featured editorial selection, not a quality ranking. Conforzi Lake House is publisher-affiliated. Nkwichi is on the Mozambique shore.</p>'+link('stay','Explore all places to stay ↗','btn solid')+'</div>';

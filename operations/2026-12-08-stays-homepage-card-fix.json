@@ -1,0 +1,60 @@
+{
+  "event_id": "africa-guide-home-stays-blank-card-mitigation-20261208",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-08T22:27:10.758204+00:00",
+  "actor": "Project operator on owner-requested P0 photo correction",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/b78ad556e3379f7ab638276afefb8cf0a2267178"
+  },
+  "idempotency_key": "africa-guide-home-stays-blank-card-mitigation-20261208",
+  "state_after": "STAGING_BROWSER_QA_PASS_RELEASE_CANDIDATE",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48176218635",
+    "https://github.com/Feel-Malawi/malawiguide/commit/db3f69133a522235f69574f1a1ce51b1532549bb"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing GitHub Pages main / https://feelmalawi.com"
+  },
+  "detail": {
+    "decision_event": "africa-guide-v7-photo-workstream-reopened-owner-20261208",
+    "source_base": "b78ad556e3379f7ab638276afefb8cf0a2267178",
+    "candidate_sha256": {
+      "index.html": "18368b394ca7c85b5373b64bd2fc1ebaa2a0343f3c5e3b843709f3490676fd96",
+      "design-v7.html": "e94c9cc094bac47f983609a1a873a1f64a563c9c442f91c562f1a432d4e1d3f3"
+    },
+    "qa": {
+      "run": "https://github.com/Feel-Malawi/malawiguide/actions/runs/48176218635",
+      "stage_commit": "db3f69133a522235f69574f1a1ce51b1532549bb",
+      "status": "SUCCESS",
+      "files": [
+        "index.html",
+        "design-v7.html"
+      ],
+      "viewports_px": [
+        390,
+        1440
+      ],
+      "checks": "4/4 browser structural cases; 10 inline scripts; simulated image failure fallback; deterministic mocked image delivery, not proof of actual live image bytes"
+    },
+    "mitigation": "Featured rail only renders source-matched image markup. Five absent images use compact internal guide and original source links; on image error the same card becomes a compact link. Directory, existing exact photos, credits, disclosure, noindex, approved unrelated sections unchanged.",
+    "pending_authentic_photos": [
+      "Kaya Mawa",
+      "Mkulumadzi Lodge",
+      "The Thyolo House",
+      "Pumulani Lodge",
+      "Nkwichi Lodge"
+    ],
+    "new_photos": 0,
+    "new_paid_resources": 0,
+    "new_scheduler": false,
+    "public_live_verification": "PENDING",
+    "rights_outreach": false
+  },
+  "next_action": "Verify exact provider deployment and real public browser/readback; find licensed authentic property images without outreach, then restore all eight photographic cards. Mirror reconciliation separate."
+}
