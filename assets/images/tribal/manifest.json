@@ -174,6 +174,44 @@
       "transform": "downsize and WebP encoding; no crop or color changes",
       "git_blob_sha": "9ea30bd3bae5c413c4095e14a428d562c2b21004",
       "path": "assets/images/tribal/heritage-photo-12.webp"
+    },
+    {
+      "id": "heritage-photo-21",
+      "title": "File:Waterfall on Mount Mulanje.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "author": "fffriendly",
+      "source": "https://commons.wikimedia.org/wiki/File:Waterfall_on_Mount_Mulanje.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Waterfall_on_Mount_Mulanje.jpg/960px-Waterfall_on_Mount_Mulanje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "Waterfall on Mount Mulanje, Malawi .",
+      "file": "heritage-photo-21.webp",
+      "path": "assets/images/tribal/heritage-photo-21.webp",
+      "width": 960,
+      "height": 720,
+      "size": 211794,
+      "sha256": "c9fec3db53415d5923f1b80c2aebeb118f7daeaa7c4fcdc64e9468cc2e97cd7a",
+      "git_blob_sha": "fb6482adb682e61f28b0023dd5709000ea829661",
+      "transform": "downsize and WebP encoding; no crop or color changes",
+      "replacement": true
+    },
+    {
+      "id": "heritage-photo-22",
+      "title": "File:Malipenga dance.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "National Archives of Malawi",
+      "source": "https://commons.wikimedia.org/wiki/File:Malipenga_dance.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Malipenga_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "description": "Malipenga dance from Malawi",
+      "file": "heritage-photo-22.webp",
+      "path": "assets/images/tribal/heritage-photo-22.webp",
+      "width": 766,
+      "height": 960,
+      "size": 212094,
+      "sha256": "2707cd14b22fda260fcff316bed329f4da00492c5fa37565d4d7f1f19b285c06",
+      "git_blob_sha": "46cb38cd6cea680610d08f063e9c8adac1d8512d",
+      "transform": "downsize and WebP encoding; no crop or color changes",
+      "replacement": true
     }
   ],
   "placements": [
@@ -216,7 +254,22 @@
     {
       "id": "heritage-photo-12",
       "path": "assets/images/tribal/heritage-photo-12.webp"
+    },
+    {
+      "id": "heritage-photo-21",
+      "path": "assets/images/tribal/heritage-photo-21.webp"
+    },
+    {
+      "id": "heritage-photo-22",
+      "path": "assets/images/tribal/heritage-photo-22.webp"
     }
   ],
-  "policy": "Exact same source photo, verified Commons attribution and license; WebP derivative under same license; no crop or color changes. Existing non-licensed remote references not acquired."
+  "policy": "Exact same source photo, verified Commons attribution and license; WebP derivative under same license; no crop or color changes. Existing non-licensed remote references not acquired. Two unavailable third-party originals replaced with properly captioned licensed subject-context photographs, not representations of the exact former event or site; prior references retained as links.",
+  "unresolved": [
+    {
+      "id": "heritage-photo-27",
+      "subject": "Mulhako wa Alhomwe festival 2014",
+      "reason": "Original HTTP 404; no verified reusable exact-event photograph found; preserve original and current official cultural links."
+    }
+  ]
 }
