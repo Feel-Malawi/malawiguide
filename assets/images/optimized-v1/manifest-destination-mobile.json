@@ -1,0 +1,49 @@
+{
+  "revision_base": "c58acedbea8e8b3699d85bbfd71281fac397919a",
+  "source_html_sha256": "3764dacd0c71083be4593e12d5b9bb54fadd57790ced7192b642680778dad7be",
+  "candidate_html_sha256": "a4780ca1f4e9083a9f10900e17be8462476352e094f1958366c0821da72a6996",
+  "assets": [
+    {
+      "original": "assets/images/destinations/mangochi-hero-8028.jpeg",
+      "display_mobile": "assets/images/optimized-v1/mangochi-hero-8028-c0091a1d4574-mobile.webp",
+      "width": 864,
+      "height": 1536,
+      "sha256": "c0091a1d45746c1ea50f154018e82385c26526c599d947865d5ed6d198f61744",
+      "bytes": 393584,
+      "original_bytes": 743749
+    },
+    {
+      "original": "assets/images/destinations/likoma-hero-01-owner.jpeg",
+      "display_mobile": "assets/images/optimized-v1/likoma-hero-01-owner-0a161ee01601-mobile.webp",
+      "width": 960,
+      "height": 1383,
+      "sha256": "0a161ee01601983edadf53d8d1cdaf1ef43e6f645441a928aefa33cec00d2ecd",
+      "bytes": 224978,
+      "original_bytes": 611116
+    },
+    {
+      "original": "assets/images/destinations/thyolo-tea-hero-8716.jpeg",
+      "display_mobile": "assets/images/optimized-v1/thyolo-tea-hero-8716-aa4ee2e011b6-mobile.webp",
+      "width": 960,
+      "height": 411,
+      "sha256": "aa4ee2e011b69430594761cb1f50d39e514b6af0ff23ecf6352fe3b7065e71e8",
+      "bytes": 143434,
+      "original_bytes": 309618
+    },
+    {
+      "original": "assets/images/destinations/mount-mulanje-hero-8699.jpeg",
+      "display_mobile": "assets/images/optimized-v1/mount-mulanje-hero-8699-0cb27d245023-mobile.webp",
+      "width": 960,
+      "height": 960,
+      "sha256": "0cb27d245023fb53da0f4a3cb9012a5f79a00eee8baed6c5c54baf3eaafe80dd",
+      "bytes": 201092,
+      "original_bytes": 227922
+    }
+  ],
+  "policy": "same original images and credits; mobile <=600px only; desktop original; noindex unchanged",
+  "staging_run": 48095825201,
+  "staging_commit": "029f7cc5066608c3e4e5e23a78774e32758b014d",
+  "staging_desktop_checks": 6,
+  "staging_mobile_checks": 6,
+  "verified_base_head": "67faf161ffabf6ae852ae46cd13c671c22df6360"
+}
