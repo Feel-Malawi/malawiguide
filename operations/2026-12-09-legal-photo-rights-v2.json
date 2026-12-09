@@ -1,0 +1,95 @@
+{
+  "event_id": "africa-guide-legal-photo-rights-v2-20261209",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-09T07:24:19.018857+00:00",
+  "actor": "Project operator on owner-approved Legal and current-style photo credits",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/d8d431f8aada5c44bd15cb83d6d2e32a237b2c23"
+  },
+  "idempotency_key": "africa-guide-legal-photo-rights-v2-20261209",
+  "state_after": "STAGING_BROWSER_QA_PASS_RELEASE_CANDIDATE",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48251425146",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48249947818",
+    "https://github.com/mconforzi/HQ/commit/8e8170783b113daf3d641206528812c01f600cfb",
+    "https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/9677876",
+    "https://eur-lex.europa.eu/eli/reg/2016/679/",
+    "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing GitHub Pages main / https://feelmalawi.com"
+  },
+  "detail": {
+    "decision_event": "africa-guide-v7-photo-legal-protection-owner-20261209",
+    "original_base": "b974413bdbfc147a6d08b9d92564b20f6e54860d",
+    "rebase_preserving_subpage_ui": "8006cc3b5b4c1a5f934f5921ef6d516303b8f7c9",
+    "source_base": "8006cc3b5b4c1a5f934f5921ef6d516303b8f7c9",
+    "stage_commit": "d8d431f8aada5c44bd15cb83d6d2e32a237b2c23",
+    "candidate_sha256": {
+      "design-v7.html": "99332badc2b0ae534ee2ecc3e3aa774b20c6890b122f3aa1413cfd6f4512a60b",
+      "flora.html": "b63cdf5868628426918852b9bf826241d7183001f39fc2535801ca4533bf06f6",
+      "history.html": "cbb7af7b40d134e7227356edb9d73b6e69fe5327e4303fd1838e43ba46df3eed",
+      "index.html": "3badbfbed32b72ce735acceb94401a3486506ec31da029c2a21b86ebe0dcb6f4",
+      "taste.html": "8e9e61679f1ff954ca6ebc3480c31ec3e025dbbf5dcea511314d19dc04fa6c44",
+      "wildlife.html": "c8fe9e62548ac7c6ac61af75cd987842b5daa0de9fea0d8eeab5661339433c90",
+      "deep-time/index.html": "fa0c4d561a00cfc4f4fded2ec7068531baa2f6f770b21e26fc8b1d7c3d3b8975",
+      "editorial-policy/index.html": "85b8f1a410e221c7256bbac1411d595459a2a4e26224d28cce65d40c9cd580c2",
+      "extraordinary-stories/index.html": "4551350373fc36b03ff2a7e94c7f988abe3080fe8da860d4c6b49d303d1ee94f",
+      "journal/index.html": "48776fd50811cd6abf983dd0baf29a61779b9895e3c3280fc5eecefbdc1ff5df",
+      "photo-pack/RIGHTS_POLICY.md": "c9548efc201957725014570b76838974ebaa45cd15bb165edc8a815b59acc9b1",
+      "photo-pack/image-rights-register.json": "0f4d31ca0b41660ae7d60ebf42f5f736352e08cb7e7ce12cccb212ee2aebf3b7",
+      "tools/build_image_rights_registry.py": "170c1fcf45bcb5020ba142394adde0b17aac04a5ca8e474bd8498b9c3c55437b",
+      "tools/build_public_articles.mjs": "c3b7471e3a12590dffbe6da66526ecfbfe29631ebc37666e1e16def48acf1987",
+      "journal/lake-malawi-living-world-2026-12-04/index.html": "5758f0c853daf813fa4a4b4697f5cf35ddf5bb02451c1153b2022e43e3951b43",
+      "journal/mulanje-beyond-the-summit-2026-12-04/index.html": "9b4b0dea381b7a53a7bcd2cab01939c60b7bcdc7da409ea0cdc38b6d6f192a0c",
+      "journal/music-a-country-in-rhythm/index.html": "d98a44d607d91f6bfc8003b7cf252a66c4fa40a6cf98816802682f05a04e0d2b",
+      "journal/music-dance-and-community/index.html": "2d81f7ae88ef771e5f703c62a30ac718bbd0875904d5465f6d8b71a82d563959",
+      "journal/music-festival-travel/index.html": "e05751932e4feb40241544aa3a532efa0e656142a8b0588ff8c141b6e7856ad4",
+      "journal/music-instruments/index.html": "ba592518649f1fac6f04bffa9d2a378eaf8dac0fb0f33a89267b6acca112d1cc",
+      "journal/music-new-voices/index.html": "f26a2e2f0ba952da2866b9e2c0e8129269e02b9064e3ee278a2ab0ff47e21288",
+      "journal/music-peter-mawanga/index.html": "4ea987c16cc573b4f7508994c1488a4a5ee6fb725f67dedcb3c0ccb9b0c9b0a6",
+      "journal/nyika-beyond-the-view-2026-12-01/index.html": "03d5344bcf5647e0deb3e3cc89b131183c8be7bb865dee3874b06b05507e3d2b",
+      "culture/masks-art/index.html": "3b7675d00af1d3da6a424edf42d82e785cb61866c3766aa544340a5b0259d153",
+      "culture/the-unseen/index.html": "80432ed0ae8b653ea30bc295c6075f0fb4369d9bd0522a251dce39ea9d45156b"
+    },
+    "qa": {
+      "run": 48251425146,
+      "status": "SUCCESS",
+      "credit_style": "4/4 baseline vs candidate: position, font size 9px, colour, background, padding, offsets, line height, alignment and z-index identical; exact author/source/licence/modification links; local Nkwichi image decoded; no missing stay card markup",
+      "privacy_control": "2/2 mobile/desktop selective storage clear; unrelated key untouched",
+      "registry": "deterministic --check and --find passed; 21 HTML syntax checks; generator syntax checked",
+      "prior_failed_run": 48249801276,
+      "root_cause": "QA script heredoc terminator concatenated to JS final line; harness repaired; candidate bytes unchanged",
+      "concurrent_rebase": "Shared design system preserved, re-tested against latest base"
+    },
+    "registry": {
+      "records": 533,
+      "counts": {
+        "REVIEW_REQUIRED": 145,
+        "RECORDED_LICENCE_RECHECK_TERMS": 269,
+        "OWNER_ARCHIVE_RELEASE_RECORDED": 75,
+        "ACQUISITION_CANDIDATE_RECHECK": 43,
+        "RESTRICTED_REVIEW": 1
+      },
+      "scope": "source inventory including candidate records, not unique photos or verified licences; not all browser occurrences"
+    },
+    "change": "New English Legal, broader rights-compatible sourcing, same credit CSS, source/author/license and modification metadata, source register and takedown lookup, human-operated removal protocol, clear local storage, interim privacy notice and accurate AI/affiliation disclosures",
+    "limitations": [
+      "145 source records review-required; 1 restricted review; 269 recorded licenses not newly independently cleared; 43 candidates; legacy rights review remains",
+      "four featured stays still no verified exact photo",
+      "legal controller identity, legal bases, retention and transfers, actual consent requirement and autoplay tracking assessment not certified",
+      "no new photo rights or new unlicensed photos; no change to autoplay; no legal compliance claim",
+      "no automatic inbox monitoring or takedown promised"
+    ],
+    "public_live_verification": "PENDING",
+    "new_paid_resources": 0,
+    "new_scheduler": false
+  },
+  "next_action": "Verify exact provider deployment and actual public browser; observe first-load third-party requests/cookie names without values; mirror source receipt; continue unresolved legal identity, consent and rights review."
+}
