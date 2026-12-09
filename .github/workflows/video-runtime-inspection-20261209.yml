@@ -1,0 +1,56 @@
+name: Video engine alternate-runtime inspection
+on:
+  push:
+    branches: [qa/speechify-audition-20261209]
+    paths: ['.github/workflows/video-runtime-inspection-20261209.yml']
+permissions: {}
+jobs:
+  inspect:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Read public candidate runtime, generation signature and remaining free quota
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          python -m pip install --disable-pip-version-check huggingface_hub==2.2.0
+          python - <<'PY'
+          import json, urllib.request, re, os, concurrent.futures
+          from huggingface_hub import HfApi
+          api=HfApi(token=os.environ["HF_TOKEN"])
+          q=api.get_zero_gpu_quota()
+          print("QUOTA="+json.dumps({"base":q.base,"remaining":q.remaining,"overquota_used":q.overquota_used}))
+          candidates={"alexnasa/OmniAvatar":"app.py","jbilcke-hf/OmniAvatar":"app.py","fffiloni/EchoMimic":"webgui.py","multimodalart/EchoMimic-zero":"webgui.py","henrybit/SadTalker-Demo":"app.py","henrybit/musetalk-1-5":"app.py","fffiloni/space-factory-universal-20260622-171025-c10fa81f":"app.py"}
+          def get(url):
+              try:
+                  with urllib.request.urlopen(url,timeout=14) as r: return r.read()
+              except Exception: return b""
+          def inspect(item):
+              s,p=item
+              raw=get("https://huggingface.co/api/spaces/"+s+"/runtime")
+              if not raw: return {"space":s,"status":"UNAVAILABLE"}
+              r=json.loads(raw)
+              result={"space":s,"stage":r.get("stage"),"hardware":r.get("hardware"),"sha":r.get("sha")}
+              if r.get("stage")!="RUNNING" or not str(r.get("hardware",{}).get("current","")).startswith("zero"): return result
+              src=get("https://huggingface.co/spaces/"+s+"/resolve/"+r["sha"]+"/"+p).decode(errors="replace")
+              lines=src.splitlines()
+              excerpts=[]
+              for n,l in enumerate(lines):
+                  if re.search(r'@spaces\.GPU|^def get_duration|^def estimate_duration|^def infer_scene|^def generate|^def animation|^def predict|^def calculate.*duration|^def get.*duration',l):
+                      excerpts.extend(lines[n:min(n+17,len(lines))])
+              result["source_excerpts"]=[l[:240] for l in excerpts if not re.search(r'(?i)sk-[a-z0-9]{10,}|hf_[a-z0-9]{10,}|bearer [a-z0-9]{10,}',l)][:70]
+              domains=r.get("domains") or []
+              if not domains: return result
+              domain=domains[0].get("domain","")
+              if not domain.endswith(".hf.space"): return result
+              data=get("https://"+domain+"/gradio_api/info")
+              if data:
+                  try:
+                      info=json.loads(data)
+                      result["endpoints"]={k:{"parameters":[{"name":p.get("parameter_name"),"default":p.get("parameter_default"),"required":not p.get("parameter_has_default"),"type":p.get("python_type",{}).get("type")} for p in v.get("parameters",[])],"returns":[r.get("component") for r in v.get("returns",[])]} for k,v in info.get("named_endpoints",{}).items()}
+                  except Exception: pass
+              return result
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+              for item in pool.map(inspect,candidates.items()): print("ENGINE="+json.dumps(item))
+          PY
