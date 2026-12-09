@@ -1,0 +1,40 @@
+name: InfiniteTalk free-runtime preflight
+on:
+  push:
+    branches: [qa/speechify-audition-20261209]
+    paths: ['.github/workflows/infinitetalk-preflight-20261209.yml']
+permissions: {}
+jobs:
+  inspect:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Read public space runtime metadata, no inference or uploads
+        run: |
+          python - <<'PY'
+          import json, urllib.request, urllib.parse, concurrent.futures
+          def get(url):
+              try:
+                  with urllib.request.urlopen(url,timeout=12) as r:
+                      return json.load(r)
+              except Exception as e:
+                  return {"error":type(e).__name__+": "+str(e)}
+          spaces=get("https://huggingface.co/api/spaces?search=infinitetalk&limit=100")
+          if isinstance(spaces,list):
+              ids=[s["id"] for s in spaces if "id" in s][:50]
+          else:
+              print("SPACE_LIST_ERROR="+json.dumps(spaces))
+              ids=[]
+          ids=sorted(set(ids+["ShalomKing/infinitetalk","apexstudio/infinitetalk","FarmerlineML/infinitetalk","peterlllmm/infinitetalk","genfilm/infinitetalk"]))
+          def inspect(s):
+              d=get("https://huggingface.co/api/spaces/"+s+"/runtime")
+              return {"id":s,"stage":d.get("stage"),"hardware":d.get("hardware"),"error":d.get("error")}
+          with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
+              for item in pool.map(inspect,ids): print("SPACE="+json.dumps(item))
+          tree=get("https://api.github.com/repos/Feel-Malawi/malawiguide/git/trees/main?recursive=1")
+          if isinstance(tree.get("tree"),list):
+              paths=[x["path"] for x in tree["tree"] if "thandi" in x["path"].lower() or "thambi" in x["path"].lower() or "portrait" in x["path"].lower()]
+              print("ASSET_CANDIDATES="+json.dumps(paths[:100]))
+          else: print("TREE_ERROR="+json.dumps(tree))
+          PY
