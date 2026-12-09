@@ -1,33 +1,120 @@
-name: InfiniteTalk free-account authentication preflight
+name: InfiniteTalk single free-quota video benchmark
 on:
   push:
     branches: [qa/speechify-audition-20261209]
-    paths: ['.github/workflows/infinitetalk-preflight-20261209.yml']
-permissions: {}
+    paths:
+      - '.github/workflows/infinitetalk-preflight-20261209.yml'
+      - 'qa/speechify-auditions/5791AE84-6163-4933-8C05-5616492BC544.jpeg'
+permissions:
+  contents: read
+concurrency:
+  group: infinitetalk-qa-benchmark
+  cancel-in-progress: false
 jobs:
-  inspect:
+  benchmark:
     if: github.run_attempt == 1
     runs-on: ubuntu-latest
-    timeout-minutes: 2
+    timeout-minutes: 12
+    permissions:
+      contents: write
     steps:
-      - name: Verify newly configured Hugging Face credential without inference
+      - name: Read-only account, quota and input preflight
+        id: preflight
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
-          HUGGINGFACE_TOKEN: ${{ secrets.HUGGINGFACE_TOKEN }}
-          HUGGINGFACE_API_KEY: ${{ secrets.HUGGINGFACE_API_KEY }}
+        run: |
+          python -m pip install --disable-pip-version-check 'huggingface_hub==2.2.0' gradio_client 'imageio-ffmpeg==0.6.0'
+          python - <<'PY'
+          import hashlib, json, os, pathlib, urllib.request, urllib.error
+          from huggingface_hub import HfApi
+          token=os.environ.get("HF_TOKEN")
+          if not token: raise SystemExit("BLOCKED: HF_TOKEN absent")
+          api=HfApi(token=token)
+          who=api.whoami()
+          if who.get("type")!="user" or who.get("isPro") is not False or who.get("orgs"):
+              raise SystemExit("BLOCKED: personal free account not verified")
+          quota=api.get_zero_gpu_quota()
+          print("QUOTA="+json.dumps({"base":quota.base,"remaining":quota.remaining,"overquota_used":quota.overquota_used}))
+          if quota.base!=300 or quota.remaining<300 or quota.overquota_used!=0:
+              raise SystemExit("BLOCKED: entire free five-minute quota required")
+          def get(url):
+              with urllib.request.urlopen(url,timeout=20) as res: return res.read()
+          runtime=json.loads(get("https://huggingface.co/api/spaces/avila110/infinitetalk/runtime"))
+          if runtime.get("stage")!="RUNNING" or runtime.get("hardware",{}).get("current")!="zero-a10g" or runtime.get("sha")!="03a50fa245a83e218c2a5289a2bc13392ba80ab2":
+              raise SystemExit("BLOCKED: reviewed shared-GPU runtime not available")
+          root="https://raw.githubusercontent.com/Feel-Malawi/malawiguide/"
+          portrait=root+os.environ["GITHUB_SHA"]+"/qa/speechify-auditions/5791AE84-6163-4933-8C05-5616492BC544.jpeg"
+          output=pathlib.Path(os.environ["GITHUB_OUTPUT"])
+          try: photo=get(portrait)
+          except urllib.error.HTTPError as error:
+              if error.code!=404: raise
+              print("BLOCKED: approved portrait not yet in QA branch")
+              with output.open("a") as out: out.write("ready=false\n")
+              raise SystemExit(0)
+          if hashlib.sha256(photo).hexdigest()!="50e5253737eb13ea92876b94d70fd8bc078cf8dc90a710b26f8f8f7c63e6d3b3":
+              raise SystemExit("BLOCKED: portrait differs from user-selected original")
+          audio=get(root+"fb25a8690437a1ea842bfbdaac23c09b4f7234e3/qa/speechify-auditions/tasha-v2-infinitetalk-test-5s.mp3")
+          if hashlib.sha256(audio).hexdigest()!="34dfe42252b4cf9773f642d4a7dd79e46c4c4cf61515dd3e7ceaee5ff4156439":
+              raise SystemExit("BLOCKED: approved audio mismatch")
+          pathlib.Path("/tmp/portrait.jpeg").write_bytes(photo)
+          pathlib.Path("/tmp/tasha.mp3").write_bytes(audio)
+          with output.open("a") as out: out.write("ready=true\n")
+          PY
+      - name: One authenticated ZeroGPU invocation, no retries
+        if: steps.preflight.outputs.ready == 'true'
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |
           python - <<'PY'
-          import os, json, urllib.request, urllib.error
-          token = next((os.environ.get(k) for k in ("HF_TOKEN","HUGGINGFACE_TOKEN","HUGGINGFACE_API_KEY") if os.environ.get(k)),None)
-          if not token:
-              print("HF_PREFLIGHT="+json.dumps({"status":"BLOCKED","reason":"NO_CONFIGURED_CREDENTIAL"}))
-              raise SystemExit(0)
-          req=urllib.request.Request("https://huggingface.co/api/whoami-v2",headers={"Authorization":"Bearer "+token})
+          import json, pathlib, shutil, subprocess
+          import os
+          from gradio_client import Client, handle_file
+          from huggingface_hub import HfApi
+          import imageio_ffmpeg
+          quota=HfApi(token=os.environ["HF_TOKEN"]).get_zero_gpu_quota()
+          if quota.base!=300 or quota.remaining<300 or quota.overquota_used!=0:
+              raise SystemExit("BLOCKED: free quota changed")
+          client=Client("avila110/infinitetalk",token=os.environ["HF_TOKEN"],verbose=False)
+          result=client.predict(handle_file("/tmp/portrait.jpeg"),handle_file("/tmp/tasha.mp3"),"480p",15,3.0,42,api_name="/generate_video")
+          def files(obj):
+              if isinstance(obj,str):
+                  p=pathlib.Path(obj)
+                  if p.suffix.lower()==".mp4" and p.is_file(): yield p
+              elif isinstance(obj,dict):
+                  for value in obj.values(): yield from files(value)
+              elif isinstance(obj,(list,tuple)):
+                  for value in obj: yield from files(value)
+          videos=list(files(result))
+          if len(videos)!=1: raise SystemExit("BLOCKED: no unambiguous MP4 returned")
+          ffmpeg=imageio_ffmpeg.get_ffmpeg_exe()
+          # Preserve generated video and approved source audio; only delivery encoding.
+          subprocess.run([ffmpeg,"-hide_banner","-loglevel","error","-y","-i",str(videos[0]),"-i","/tmp/tasha.mp3","-map","0:v:0","-map","1:a:0","-t","5","-c:v","libx264","-pix_fmt","yuv420p","-crf","23","-c:a","aac","-movflags","+faststart","/tmp/infinitetalk-test-01.mp4"],check=True)
+          p=pathlib.Path("/tmp/infinitetalk-test-01.mp4")
+          if not 10000<p.stat().st_size<8000000: raise SystemExit("BLOCKED: output outside size bounds")
+          print("VIDEO_BYTES="+str(p.stat().st_size))
+          PY
+      - name: Save verified test result to fixed QA path only
+        if: steps.preflight.outputs.ready == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import os, json, base64, hashlib, urllib.request, urllib.error, pathlib
+          p=pathlib.Path("/tmp/infinitetalk-test-01.mp4")
+          b=p.read_bytes()
+          path="qa/speechify-auditions/infinitetalk-test-01.mp4"
+          url="https://api.github.com/repos/Feel-Malawi/malawiguide/contents/"+path
+          headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28","Content-Type":"application/json"}
+          branch="qa/speechify-audition-20261209"
+          # Never overwrite an existing approved or previous result.
           try:
-              with urllib.request.urlopen(req,timeout=15) as response:
-                  data=json.load(response)
-          except urllib.error.HTTPError as error:
-              print("HF_PREFLIGHT="+json.dumps({"status":"BLOCKED","http_status":error.code}))
-              raise SystemExit(0)
-          print("HF_PREFLIGHT="+json.dumps({"status":"ACCOUNT_READ","account_type":data.get("type"),"is_pro":data.get("isPro"),"has_orgs":bool(data.get("orgs")),"email_verified":data.get("emailVerified")}))
+              with urllib.request.urlopen(urllib.request.Request(url+"?ref="+branch,headers=headers),timeout=15): pass
+              raise SystemExit("BLOCKED: result already exists")
+          except urllib.error.HTTPError as e:
+              if e.code!=404: raise
+          data=json.dumps({"message":"QA: save first InfiniteTalk benchmark (free quota)","content":base64.b64encode(b).decode(),"branch":branch}).encode()
+          with urllib.request.urlopen(urllib.request.Request(url,data=data,headers=headers,method="PUT"),timeout=45) as r:
+              out=json.load(r)
+          commit=out["commit"]["sha"]
+          print("VIDEO_RESULT="+json.dumps({"commit":commit,"path":path,"bytes":len(b),"sha256":hashlib.sha256(b).hexdigest()}))
           PY
