@@ -15,16 +15,16 @@ jobs:
           persist-credentials: false
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
-          ref: aa56fd4ded99af5c1d277d8c42445ec064227222
+          ref: 8006cc3b5b4c1a5f934f5921ef6d516303b8f7c9
           path: ui-candidate
           persist-credentials: false
       - name: Validate deployed script
         run: node --check live/live.js
       - name: Install free browser test library
         run: npm install --prefix "$RUNNER_TEMP/malawi-qa" --no-audit --no-fund playwright@1.51.1
-      - name: Verify approved subpage UI candidate
+      - name: Verify published subpage UI
         env:
-          FM_QA_SUBPAGE: "1"
+          FM_QA_SUBPAGE_LIVE: "1"
           FM_QA_SUBPAGE_ROOT: ui-candidate
-          FM_QA_SUBPAGE_SHA: aa56fd4ded99af5c1d277d8c42445ec064227222
+          FM_QA_SUBPAGE_SHA: 8006cc3b5b4c1a5f934f5921ef6d516303b8f7c9
         run: node tools/qa_public_live.cjs
