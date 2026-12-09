@@ -15,7 +15,7 @@ jobs:
         with:
           ref: 24d933d5213d71ff417172b0648b22c29d3df5f6
           persist-credentials: false
-      - name: Validate latest weather publication and staged concierge
+      - name: Validate public concierge, weather and read-only photo source
         run: |
           set -euo pipefail
           python - <<'PY'
@@ -35,7 +35,7 @@ jobs:
           print('EVENING_WEATHER_PUBLIC_PASS',hashlib.sha256(src).hexdigest(),16,1168)
           PY
           npm install --prefix "$RUNNER_TEMP/ask-qa" --no-audit --no-fund playwright@1.51.1
-          python -m http.server 8765 --bind 127.0.0.1 > /tmp/ask-server.log 2>&1 &
+          
           node - <<'JS'
           const assert=require('node:assert/strict');
           const {chromium}=require(process.env.RUNNER_TEMP+'/ask-qa/node_modules/playwright');
@@ -44,14 +44,15 @@ jobs:
             const p=await browser.newPage({viewport:{width,height:900},isMobile:width===390,hasTouch:width===390});
             const errors=[], external=[];
             p.on('pageerror',e=>errors.push(String(e)));
-            await p.route('**/*',r=>{const u=new URL(r.request().url());if(u.hostname==='127.0.0.1')return r.continue();external.push(u.hostname);return r.abort()});
-            await p.goto('http://127.0.0.1:8765/'+file+'#/operators',{waitUntil:'domcontentloaded'});
+            await p.route('**/*',r=>{const u=new URL(r.request().url());if(['feelmalawi.com','www.feelmalawi.com'].includes(u.hostname))return r.continue();external.push(u.hostname);return r.abort()});
+            await p.goto('https://feelmalawi.com/'+file+'#/operators',{waitUntil:'domcontentloaded'});
             await p.locator('#fm-ask-thandi-form').waitFor({state:'visible'});
             assert.equal(await p.locator('#fm-ask-thandi-form input[type=checkbox]').count(),8);
             assert.equal(await p.locator('#app h1').textContent(),'Plan your dream trip.');
             assert.equal(await p.locator('#fm-ask-thandi-form button[type=submit]').textContent(),'Ask Thandi to organise your trip');
             const copy=await p.locator('#app').innerText();
             assert(copy.includes('fictional AI-assisted editorial persona')&&copy.includes('not a tour operator')&&copy.includes('Contract and pay them directly'));
+            assert.equal(await p.locator('a[href="#/operators"]').filter({hasText:'Ask Thandi'}).count()>0,true,'navigation label');
             const baseline=await p.evaluate(()=>Object.keys(localStorage).sort());
             await p.locator('#fm-ask-thandi-form input[value="4×4 & self-drive"]').check();
             await p.locator('#fm-ask-thandi-form input[value="Safari & wildlife"]').check();
@@ -69,13 +70,58 @@ jobs:
             assert.deepEqual(await p.evaluate(()=>Object.keys(localStorage).sort()),baseline);
             assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'horizontal overflow');
             assert.equal(errors.length,0,errors.join('\n'));
-            await p.goto('http://127.0.0.1:8765/'+file+'#/home',{waitUntil:'domcontentloaded'});
+            await p.goto('https://feelmalawi.com/'+file+'#/home',{waitUntil:'domcontentloaded'});
             await p.locator('.mg7-hero').waitFor({state:'visible'});
             assert.equal(await p.locator('#fm-ask-thandi-form').count(),0);
             assert.equal(await p.locator('#mg-map-local-canvas [data-map-local-id]').count(),65);
             assert.equal(errors.length,0,errors.join('\n'));
-            console.log('ASK_THANDI_STAGE_PASS',file,width,8,'email_draft_only','home_map_preserved');
+            console.log('ASK_THANDI_PUBLIC_PASS',file,width,8,'email_draft_only','home_map_preserved');
             await p.close();
           }
           }finally{await browser.close()}})().catch(e=>{console.error(e);process.exit(1)});
+          JS
+
+      - name: Independent public HTML byte parity and candidate bird rights metadata
+        run: |
+          python - <<'PY'
+          import hashlib,json,urllib.parse,urllib.request
+          for p in ['index.html','design-v7.html']:
+              expected=open(p,'rb').read()
+              url='https://feelmalawi.com/'+p+'?fm-ask-proof=24d933d'
+              req=urllib.request.Request(url,headers={'User-Agent':'FeelMalawi QA','Cache-Control':'no-cache'})
+              with urllib.request.urlopen(req,timeout=30) as resp: actual=resp.read()
+              assert expected==actual,p
+              print('ASK_PUBLIC_BYTES_PASS',p,hashlib.sha256(actual).hexdigest())
+          for title in ['File:Batis dimorpha - William Stephens - 441329073.jpeg','File:Batis dimorpha - William Stephens - 441329102.jpeg']:
+              try:
+                  q=urllib.parse.urlencode(dict(action='query',format='json',prop='imageinfo',iiprop='url|extmetadata|sha1|size',titles=title,iiurlwidth=1280))
+                  req=urllib.request.Request('https://commons.wikimedia.org/w/api.php?'+q,headers={'User-Agent':'FeelMalawi editorial rights QA (feelmalawi@gmail.com)'})
+                  data=json.load(urllib.request.urlopen(req,timeout=30))
+                  for page in data.get('query',{}).get('pages',{}).values():
+                      info=(page.get('imageinfo') or [{}])[0]
+                      meta=info.get('extmetadata',{})
+                      print('BIRD_RIGHTS_SOURCE',json.dumps({'title':page.get('title'),'missing':'missing' in page,'url':info.get('url'),'thumburl':info.get('thumburl'),'descriptionurl':info.get('descriptionurl'),'sha1':info.get('sha1'),'width':info.get('width'),'height':info.get('height'),'metadata':{k:meta.get(k,{}).get('value') for k in ['Artist','LicenseShortName','LicenseUrl','ImageDescription','DateTimeOriginal','Credit','UsageTerms','Restrictions']}}))
+              except Exception as e: print('BIRD_RIGHTS_SOURCE_UNVERIFIED',title,type(e).__name__,str(e))
+          PY
+      - name: Real provider playback observation without simulated player
+        run: |
+          node - <<'JS'
+          const {chromium}=require(process.env.RUNNER_TEMP+'/ask-qa/node_modules/playwright');
+          (async()=>{const browser=await chromium.launch({channel:'chrome',headless:true});try{
+          for(const width of [390,1440]){
+            const p=await browser.newPage({viewport:{width,height:900},isMobile:width===390,hasTouch:width===390});
+            const requests=new Set(), errors=[];
+            p.on('request',r=>{try{requests.add(new URL(r.url()).hostname)}catch{}});
+            p.on('pageerror',e=>errors.push(String(e)));
+            await p.addInitScript(()=>{window.__fmQAEvents=[];window.addEventListener('message',e=>{if(e.origin!=='https://player.vimeo.com')return;let v=e.data;try{if(typeof v==='string')v=JSON.parse(v)}catch{return}if(v?.event==='timeupdate'||v?.event==='play'||v?.event==='playing'||v?.event==='error')window.__fmQAEvents.push({event:v.event,seconds:v.data?.seconds});});});
+            try{
+              await p.goto('https://feelmalawi.com/?fm-media-proof=24d933d#/home',{waitUntil:'domcontentloaded',timeout:30000});
+              await p.waitForTimeout(14000);
+              const result=await p.evaluate(()=>({heroState:document.querySelector('#mg-cinematic-player')?.dataset.mgHeroState,src:document.querySelector('#mg-cinematic-player')?.getAttribute('src'),events:window.__fmQAEvents?.slice(-10)||[]}));
+              const times=result.events.filter(e=>e.event==='timeupdate'&&Number.isFinite(e.seconds)).map(e=>e.seconds);
+              console.log('REAL_HERO_OBSERVATION',JSON.stringify({width,result,progressObserved:times.length>1&&times.at(-1)>times[0],hosts:[...requests].filter(x=>/vimeo|youtube|googlevideo|cloudflare/.test(x)),errors,fullThreeLoopTest:'NOT_PERFORMED',physicalSafari:'NOT_PERFORMED'}));
+            }catch(e){console.log('REAL_HERO_UNVERIFIED',width,String(e));}
+            await p.close();
+          }
+          }finally{await browser.close()}})().catch(e=>{console.log('REAL_HERO_UNVERIFIED',String(e))});
           JS
