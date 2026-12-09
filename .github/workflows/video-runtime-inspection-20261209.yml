@@ -1,56 +1,127 @@
-name: Video engine alternate-runtime inspection
+name: EchoMimic single free-quota comparative video benchmark
 on:
   push:
     branches: [qa/speechify-audition-20261209]
     paths: ['.github/workflows/video-runtime-inspection-20261209.yml']
-permissions: {}
+permissions:
+  contents: read
+concurrency:
+  group: infinitetalk-qa-benchmark
+  cancel-in-progress: false
 jobs:
-  inspect:
+  benchmark:
     if: github.run_attempt == 1
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 10
+    permissions:
+      contents: write
     steps:
-      - name: Read public candidate runtime, generation signature and remaining free quota
+      - name: Verify unchanged account, quota, runtime, original inputs and no prior output
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |
-          python -m pip install --disable-pip-version-check huggingface_hub==2.2.0
+          python -m pip install --disable-pip-version-check huggingface_hub==2.2.0 gradio_client==2.7.2 imageio-ffmpeg==0.6.0
           python - <<'PY'
-          import json, urllib.request, re, os, concurrent.futures
+          import hashlib, json, os, pathlib, urllib.request, urllib.error, subprocess
           from huggingface_hub import HfApi
+          import imageio_ffmpeg
           api=HfApi(token=os.environ["HF_TOKEN"])
+          who=api.whoami()
+          if who.get("type")!="user" or who.get("isPro") is not False or who.get("orgs"):
+              raise SystemExit("BLOCKED: personal free account not verified")
           q=api.get_zero_gpu_quota()
           print("QUOTA="+json.dumps({"base":q.base,"remaining":q.remaining,"overquota_used":q.overquota_used}))
-          candidates={"alexnasa/OmniAvatar":"app.py","jbilcke-hf/OmniAvatar":"app.py","fffiloni/EchoMimic":"webgui.py","multimodalart/EchoMimic-zero":"webgui.py","henrybit/SadTalker-Demo":"app.py","henrybit/musetalk-1-5":"app.py","fffiloni/space-factory-universal-20260622-171025-c10fa81f":"app.py"}
+          if q.base!=300 or q.remaining<300 or q.overquota_used!=0:
+              raise SystemExit("BLOCKED: full free quota required")
           def get(url):
-              try:
-                  with urllib.request.urlopen(url,timeout=14) as r: return r.read()
-              except Exception: return b""
-          def inspect(item):
-              s,p=item
-              raw=get("https://huggingface.co/api/spaces/"+s+"/runtime")
-              if not raw: return {"space":s,"status":"UNAVAILABLE"}
-              r=json.loads(raw)
-              result={"space":s,"stage":r.get("stage"),"hardware":r.get("hardware"),"sha":r.get("sha")}
-              if r.get("stage")!="RUNNING" or not str(r.get("hardware",{}).get("current","")).startswith("zero"): return result
-              src=get("https://huggingface.co/spaces/"+s+"/resolve/"+r["sha"]+"/"+p).decode(errors="replace")
-              lines=src.splitlines()
-              excerpts=[]
-              for n,l in enumerate(lines):
-                  if re.search(r'@spaces\.GPU|^def get_duration|^def estimate_duration|^def infer_scene|^def generate|^def animation|^def predict|^def calculate.*duration|^def get.*duration',l):
-                      excerpts.extend(lines[n:min(n+17,len(lines))])
-              result["source_excerpts"]=[l[:240] for l in excerpts if not re.search(r'(?i)sk-[a-z0-9]{10,}|hf_[a-z0-9]{10,}|bearer [a-z0-9]{10,}',l)][:70]
-              domains=r.get("domains") or []
-              if not domains: return result
-              domain=domains[0].get("domain","")
-              if not domain.endswith(".hf.space"): return result
-              data=get("https://"+domain+"/gradio_api/info")
-              if data:
-                  try:
-                      info=json.loads(data)
-                      result["endpoints"]={k:{"parameters":[{"name":p.get("parameter_name"),"default":p.get("parameter_default"),"required":not p.get("parameter_has_default"),"type":p.get("python_type",{}).get("type")} for p in v.get("parameters",[])],"returns":[r.get("component") for r in v.get("returns",[])]} for k,v in info.get("named_endpoints",{}).items()}
-                  except Exception: pass
-              return result
-          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-              for item in pool.map(inspect,candidates.items()): print("ENGINE="+json.dumps(item))
+              with urllib.request.urlopen(url,timeout=25) as r: return r.read()
+          runtime=json.loads(get("https://huggingface.co/api/spaces/fffiloni/EchoMimic/runtime"))
+          if runtime.get("stage")!="RUNNING" or runtime.get("hardware",{}).get("current")!="zero-a10g" or runtime.get("sha")!="49a6ba0828aeee321af763a374199765c98b40df":
+              raise SystemExit("BLOCKED: reviewed shared runtime changed")
+          src=get("https://huggingface.co/spaces/fffiloni/EchoMimic/resolve/49a6ba0828aeee321af763a374199765c98b40df/webgui.py").decode()
+          if "@spaces.GPU(duration=200)" not in src:
+              raise SystemExit("BLOCKED: duration reservation changed")
+          root="https://raw.githubusercontent.com/Feel-Malawi/malawiguide/"
+          try:
+              get(root+os.environ["GITHUB_SHA"]+"/qa/speechify-auditions/echomimic-test-01.mp4")
+              raise SystemExit("BLOCKED: benchmark already exists")
+          except urllib.error.HTTPError as error:
+              if error.code!=404: raise
+          photo=get(root+"a819e4eb1fa5eea309966360e4ef4b742daf36b3/qa/speechify-auditions/5791AE84-6163-4933-8C05-5616492BC544.jpeg")
+          audio=get(root+"fb25a8690437a1ea842bfbdaac23c09b4f7234e3/qa/speechify-auditions/tasha-v2-infinitetalk-test-5s.mp3")
+          if hashlib.sha256(photo).hexdigest()!="50e5253737eb13ea92876b94d70fd8bc078cf8dc90a710b26f8f8f7c63e6d3b3" or hashlib.sha256(audio).hexdigest()!="34dfe42252b4cf9773f642d4a7dd79e46c4c4cf61515dd3e7ceaee5ff4156439":
+              raise SystemExit("BLOCKED: original input hash mismatch")
+          pathlib.Path("/tmp/portrait.jpeg").write_bytes(photo)
+          pathlib.Path("/tmp/tasha.mp3").write_bytes(audio)
+          subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(),"-hide_banner","-loglevel","error","-y","-i","/tmp/tasha.mp3","-t","5","-ac","1","-ar","16000","-c:a","pcm_s16le","/tmp/tasha.wav"],check=True)
+          print("INPUTS_VERIFIED")
+          PY
+      - name: Invoke EchoMimic exactly once within verified free quota
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          python - <<'PY'
+          import pathlib, os, subprocess, json, re
+          from gradio_client import Client, handle_file
+          from huggingface_hub import HfApi
+          import imageio_ffmpeg
+          q=HfApi(token=os.environ["HF_TOKEN"]).get_zero_gpu_quota()
+          if q.base!=300 or q.remaining<300 or q.overquota_used!=0: raise SystemExit("BLOCKED: free quota changed")
+          client=Client("fffiloni/EchoMimic",token=os.environ["HF_TOKEN"],verbose=False)
+          result=client.predict(uploaded_img=handle_file("/tmp/portrait.jpeg"),uploaded_audio=handle_file("/tmp/tasha.wav"),width=384,height=512,length=120,seed=42,facemask_dilation_ratio=0.1,facecrop_dilation_ratio=0.5,context_frames=12,context_overlap=3,cfg=2.5,steps=20,sample_rate=16000,fps=24,device="cuda",api_name="/generate_video")
+          def files(obj):
+              if isinstance(obj,str):
+                  p=pathlib.Path(obj)
+                  if p.suffix.lower()==".mp4" and p.is_file(): yield p
+              elif isinstance(obj,dict):
+                  for value in obj.values(): yield from files(value)
+              elif isinstance(obj,(list,tuple)):
+                  for value in obj: yield from files(value)
+          videos=list(dict.fromkeys(files(result)))
+          if len(videos)!=1: raise SystemExit("BLOCKED: no unambiguous video returned")
+          ff=imageio_ffmpeg.get_ffmpeg_exe()
+          # Native model motion plus original Tasha track, with no speed adjustment.
+          subprocess.run([ff,"-hide_banner","-loglevel","error","-y","-i",str(videos[0]),"-i","/tmp/tasha.wav","-map","0:v:0","-map","1:a:0","-t","5","-shortest","-c:v","libx264","-pix_fmt","yuv420p","-crf","23","-c:a","aac","-movflags","+faststart","/tmp/echomimic-test-01.mp4"],check=True)
+          p=pathlib.Path("/tmp/echomimic-test-01.mp4")
+          if not 10000<p.stat().st_size<8000000: raise SystemExit("BLOCKED: output outside size bounds")
+          check=subprocess.run([ff,"-hide_banner","-i",str(p),"-f","null","-"],capture_output=True,text=True,check=True)
+          match=re.search(r"Duration: (\d+):(\d+):(\d+\.\d+)",check.stderr)
+          if not match: raise SystemExit("BLOCKED: duration not verified")
+          h,m,s=map(float,match.groups())
+          duration=h*3600+m*60+s
+          if not 4.5<=duration<=5.2 or "Audio:" not in check.stderr or "Video:" not in check.stderr: raise SystemExit("BLOCKED: incomplete video")
+          print("OUTPUT_CHECK="+json.dumps({"duration":duration,"bytes":p.stat().st_size,"decoded":True}))
+          PY
+      - name: Save comparative result only if verified
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import os, json, base64, hashlib, urllib.request, urllib.error, pathlib
+          p=pathlib.Path("/tmp/echomimic-test-01.mp4")
+          b=p.read_bytes()
+          path="qa/speechify-auditions/echomimic-test-01.mp4"
+          url="https://api.github.com/repos/Feel-Malawi/malawiguide/contents/"+path
+          headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28","Content-Type":"application/json"}
+          branch="qa/speechify-audition-20261209"
+          try:
+              with urllib.request.urlopen(urllib.request.Request(url+"?ref="+branch,headers=headers),timeout=15): pass
+              raise SystemExit("BLOCKED: existing result")
+          except urllib.error.HTTPError as e:
+              if e.code!=404: raise
+          data=json.dumps({"message":"QA: store first verified EchoMimic comparative video","content":base64.b64encode(b).decode(),"branch":branch}).encode()
+          with urllib.request.urlopen(urllib.request.Request(url,data=data,headers=headers,method="PUT"),timeout=45) as res: out=json.load(res)
+          print("VIDEO_RESULT="+json.dumps({"commit":out["commit"]["sha"],"path":path,"bytes":len(b),"sha256":hashlib.sha256(b).hexdigest()}))
+          PY
+      - name: Read remaining free quota and never extend it
+        if: always()
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          python - <<'PY'
+          import os,json
+          from huggingface_hub import HfApi
+          q=HfApi(token=os.environ["HF_TOKEN"]).get_zero_gpu_quota()
+          print("QUOTA_FINAL="+json.dumps({"base":q.base,"remaining":q.remaining,"overquota_used":q.overquota_used}))
+          if q.overquota_used!=0: raise SystemExit("BLOCKED: overquota detected")
           PY
