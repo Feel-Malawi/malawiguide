@@ -1,0 +1,113 @@
+{
+  "event_id": "africa-guide-overall-ttt-evening-20261209",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-09T21:38:18Z",
+  "actor": "Project operator recording owner-approved scoped TTT execution",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/24d933d5213d71ff417172b0648b22c29d3df5f6"
+  },
+  "idempotency_key": "africa-guide-overall-ttt-evening-20261209",
+  "state_after": "PARTIAL_EXECUTION_PUBLIC_CONCIERGE_AND_WEATHER_VERIFIED",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48409582095",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48411147496",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48409927473",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48408663439",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48409100232"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing main and Pages"
+  },
+  "detail": {
+    "prior_verified": {
+      "ui_release": "8006cc3b5b4c1a5f934f5921ef6d516303b8f7c9",
+      "legal_v2": "3169978190355bb9fe91db5e85d03b32e24ba3fc",
+      "map_repair": "e330225112a7e225c77b218794b30bf45bd33c61",
+      "map_points": 65
+    },
+    "concierge": {
+      "owner_decision": "africa-guide-ask-thandi-concierge-owner-20261209",
+      "release": "24d933d5213d71ff417172b0648b22c29d3df5f6",
+      "route": "/#/operators",
+      "categories": 8,
+      "mail": "feelmalawi@gmail.com",
+      "storage": "no new local storage",
+      "delivery": "user-initiated mail draft only",
+      "staging_cases": 4,
+      "public_cases": 4,
+      "public_byte_parity": "2/2 on revision-specific URLs",
+      "initial_public_qa": "failed waiting for form without revision query; subsequent revision-specific test passed; cache timing suspected, not independently isolated",
+      "physical_iphone": "NOT_VERIFIED"
+    },
+    "weather": {
+      "owner_decision": "africa-guide-live-repository-transfer-owner-20261208",
+      "release": "e81285d7ba891da8bf623866dc4438a5adb00af4",
+      "acquisition_run": 48408663439,
+      "model_init_at": "2026-12-09T12:00:00Z",
+      "fetched_at": "2026-12-09T21:24:15.809298Z",
+      "locations": 16,
+      "hourly_rows": 1168,
+      "public_sha256": "948a3c3d71c99ac7a35c4d942a8f83080e8ae0264ca3c05220296f9d02087174",
+      "official_forecast": "existing dated DCCMS bulletin preserved; no all-clear inferred"
+    },
+    "timing_os": {
+      "existing_prompt_updated": true,
+      "readback": "PASS",
+      "cadence": "every two hours CAT unchanged",
+      "autonomous_runtime": "NOT_VERIFIED",
+      "previous_22_CAT": "BLOCKED",
+      "scheduler_count_change": 0
+    },
+    "media": {
+      "vimeo_real_observation": "fallback at 390 and 1440, no timeupdate or playback progression in 14-second observation; no JS errors; provider challenge hosts observed",
+      "three_loops": "NOT_VERIFIED",
+      "safari": "NOT_VERIFIED",
+      "photo_candidates": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Batis_dimorpha_-_William_Stephens_-_441329073.jpeg",
+          "author": "William Stephens",
+          "license": "CC BY 4.0",
+          "location": "Mulanje, Malawi",
+          "date": "2024-09-21",
+          "status": "source metadata verified, image not integrated or decode tested"
+        },
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Batis_dimorpha_-_William_Stephens_-_441329102.jpeg",
+          "author": "William Stephens",
+          "license": "CC BY 4.0",
+          "location": "Mulanje, Malawi",
+          "date": "2024-09-21",
+          "status": "source metadata verified, image not integrated or decode tested"
+        }
+      ]
+    },
+    "rights_registry": {
+      "references": 533,
+      "review_required": 145,
+      "restricted_review": 1,
+      "recorded_licence_recheck": 269,
+      "owner_archive_release_recorded": 75,
+      "acquisition_candidates": 43
+    },
+    "remaining_gates": [
+      "four exact accommodation photos and Tribal gap",
+      "catalogue imagery and licence reviews",
+      "real media playback, loops, webcams and Safari",
+      "editorial source validation and automation runtime",
+      "Search Console, Bing and analytics consent",
+      "controller identity, tracking assessment, DNSSEC, account MFA, durable backup, mail routing",
+      "full QA, Lighthouse and go-live indexing",
+      "Thandiwe and social production"
+    ],
+    "noindex": "retained",
+    "budget": "GitHub organization net zero at pre-release and post-QA checks; existing standard free runners; no paid resources created",
+    "security": "GitHub owner 2FA enrollment notice requires account holder action"
+  },
+  "next_action": "Verify real provider playback, resolve outstanding rights and privacy gates, certify autonomous runs, keep noindex until launch gates pass."
+}
