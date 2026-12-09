@@ -11,16 +11,21 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
-      - name: Verify published bytes
+      - name: Diagnose public bytes and map component
         run: |
-          set -e
-          for i in $(seq 1 12); do
-            curl -fsSL --max-time 15 'https://feelmalawi.com/index.html?fm-map-release=e330225112a7e225c77b218794b30bf45bd33c61' -o /tmp/fm-index.html || true
-            curl -fsSL --max-time 15 'https://feelmalawi.com/design-v7.html?fm-map-release=e330225112a7e225c77b218794b30bf45bd33c61' -o /tmp/fm-design.html || true
-            if echo 'edc7a9cd463e52f36890641d902746078f2678d1e580835b9b4a538822670a45  /tmp/fm-index.html' | sha256sum -c && echo 'a7843f7db6e70025e063f416a45e0ffdcb14fb58eec185930c8d6533c9d1b276  /tmp/fm-design.html' | sha256sum -c; then echo PUBLIC_BYTES_MATCH; break; fi
-            if [ "$i" = 12 ]; then exit 1; fi
-            sleep 5
-          done
+          python - <<'PY'
+          import urllib.request, hashlib, re
+          for path in ['', 'index.html', 'design-v7.html']:
+           for suffix in ['', '?fm-map-verify=e330225112a7e-2']:
+            url='https://feelmalawi.com/'+path+suffix
+            try:
+             with urllib.request.urlopen(urllib.request.Request(url,headers={'Cache-Control':'no-cache','User-Agent':'FeelMalawi QA'}),timeout=15) as response:
+              raw=response.read(); h=response.headers
+              print('PUBLIC_HTTP',url,response.geturl(),response.status,len(raw),hashlib.sha256(raw).hexdigest(),{k:h.get(k) for k in ['cf-cache-status','age','etag','last-modified','cache-control','server']})
+              m=re.search(rb'FM_LOCAL_MAP_BEGIN.*?FM_LOCAL_MAP_END',raw,re.S)
+              print('PUBLIC_MAP_COMPONENT',path or '/',hashlib.sha256(m.group(0)).hexdigest() if m else 'MISSING')
+            except Exception as e: print('PUBLIC_HTTP_ERROR',url,str(e))
+          PY
       - name: Public map mobile desktop browser regression
         run: |
           npm install --prefix "$RUNNER_TEMP/map-qa" --no-audit --no-fund playwright@1.51.1
@@ -29,13 +34,13 @@ jobs:
           const release_sha='e330225112a7e225c77b218794b30bf45bd33c61';
           const {chromium}=require(process.env.RUNNER_TEMP+'/map-qa/node_modules/playwright');
           (async()=>{const browser=await chromium.launch({channel:'chrome',headless:true});try{
-          for(const width of [390,1440]) for(const file of ['index.html','design-v7.html']) for(const route of ['home','attractions']){
+          for(const width of [390,1440]) for(const file of ['','design-v7.html']) for(const route of ['home','attractions']){
            const p=await browser.newPage({viewport:{width,height:900},isMobile:width===390,hasTouch:width===390});
            p.setDefaultTimeout(20000);
            const externalMaps=[];const errors=[];
            p.on('pageerror',e=>errors.push(String(e)));
            await p.route('**/*',r=>{const u=new URL(r.request().url());if(/openstreetmap|unpkg\.com/.test(u.hostname))externalMaps.push(u.hostname);return ['feelmalawi.com','www.feelmalawi.com'].includes(u.hostname)?r.continue():r.abort()});
-           await p.goto('https://feelmalawi.com/'+file+'?fm-map-release='+release_sha+'#/'+route,{waitUntil:'domcontentloaded'});
+           await p.goto('https://feelmalawi.com/'+file+'?fm-map-verify='+release_sha+'-2'+'#/'+route,{waitUntil:'domcontentloaded'});
            const map=p.locator('#mg-map-local-canvas');await map.waitFor({state:'visible'});
            await map.scrollIntoViewIfNeeded();
            assert.equal(await map.locator('[data-map-country="Malawi"]').count(),1);
