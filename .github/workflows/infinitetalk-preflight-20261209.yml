@@ -44,7 +44,9 @@ jobs:
         run: |
           curl -fsSL --max-time 25 'https://raw.githubusercontent.com/Feel-Malawi/malawiguide/465ee60e2c5826dce7943ab9106741eaba410361/qa/speechify-auditions/thandiwe-livingstone-tasha-v2-directed-20261209.mp3' -o /tmp/tasha.mp3
           echo 'db79675c0cc458d99320323bf163c4636c1a7cbf82aa90eea9d9562b2533f87f  /tmp/tasha.mp3' | sha256sum -c -
-          ffmpeg -hide_banner -loglevel error -i /tmp/tasha.mp3 -t 5 -ac 1 -ar 16000 -c:a libmp3lame -b:a 64k /tmp/tasha-test.mp3
+          python -m pip install --disable-pip-version-check imageio-ffmpeg==0.6.0
+          FFMPEG="$(python -c 'import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())')"
+          "$FFMPEG" -hide_banner -loglevel error -i /tmp/tasha.mp3 -t 5 -ac 1 -ar 16000 -c:a libmp3lame -b:a 64k /tmp/tasha-test.mp3
           python - <<'PY'
           import hashlib, base64, json
           b=open("/tmp/tasha-test.mp3","rb").read()
