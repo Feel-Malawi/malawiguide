@@ -1,0 +1,68 @@
+{
+  "event_id": "africa-guide-noaa-08cat-dccms-complete-20261209",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-09T06:48:47.5517902Z",
+  "actor": "Project operator via feelmalawi-hue",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/a25e0ccc4ced5d339ef111c06fc2a00632bafacc"
+  },
+  "idempotency_key": "africa-guide-noaa-08cat-dccms-complete-20261209",
+  "state_after": "MANUAL_RECOVERY_AND_COMPLETE_DCCMS_PUBLIC_HTTP_PASS_AUTONOMOUS_NOT_VERIFIED",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing Pages and public live/snapshot.json"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48246328884",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48246580517",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48246703234",
+    "https://www.metmalawi.gov.mw/documents/1691/WEATHER_FORECAST_FOR_TONIGHT_AND_TOMORROW_09TH_DECEMBER__2026..pdf",
+    "https://www.metmalawi.gov.mw/documents/1690/FIVE_DAY_WEATHER_FORECAST_-Issued_on_07th_December_2026.pdf",
+    "https://www.metmalawi.gov.mw/weather-warnings/"
+  ],
+  "detail": {
+    "scope": "Recover current 08 CAT forecast and complete previously omitted official regional fallback; reuse existing QA and scheduler",
+    "schedule_slot": "2026-12-09T08:00:00+02:00",
+    "task_id": "Automation_19b7375babec8191acfc5bdc09cc03f2",
+    "scheduled_run_ids_since_previous_checkpoint": [
+      "42315435-3960-832e-92e1-a3fc1c3f07de",
+      "756564fe-92d0-832e-99b2-8111a80969d6",
+      "2a846d7a-232c-832e-b57b-0531a99d4de6",
+      "8bbbba82-85b8-832e-9b49-a7a3f0ba4164"
+    ],
+    "scheduled_runtime_evidence": "Four platform-completed run records; latest_result null, no matching new GitHub acquisitions or publication before manual recovery, independent tool trace unavailable; verified reuse not proven.",
+    "request_id": "gfs-20261209-08CAT",
+    "acquisition_run": 48246328884,
+    "acquisition_job": 148105607789,
+    "acquisition_commit": "d5286a5774ba736610e0f171d0028779738b92d6",
+    "source_blob": "a4d81eb5934329ea661f6503154f9b72059dce6d",
+    "public_sha256": "51b854f97a795a9bf42b522ccd5b5195d0847c67289973225af78f67aa22d7c9",
+    "source_public_exact_bytes": true,
+    "source_revision": "a25e0ccc4ced5d339ef111c06fc2a00632bafacc",
+    "qa_revision": "703b3fc956ec6f71879baec353a4a841d7b6c2c8",
+    "qa_job": 148106865679,
+    "qa_reusable": true,
+    "qa_scope": "Existing isolated read-only workflow; pin latest source; registry IDs, locations, grid, timestamps, data bounds, current coverage, source/public exact byte parity; no production writes by verifier.",
+    "model_init_at": "2026-12-09T00:00:00Z",
+    "fetched_at": "2026-12-09T06:46:12.706083Z",
+    "locations": 16,
+    "hourly_records": 1152,
+    "all_seven_fields_exact_log_match": true,
+    "official_forecast_date": "2026-12-09",
+    "official_regions": 5,
+    "official_pdf_visually_verified": true,
+    "five_day_pdf_visually_verified": true,
+    "five_day_end_date": "2026-12-11",
+    "cap_public_listing": "no_active_listed; not all-clear; retain dated flood and Mwera cautions",
+    "cap_machine_feed": "NOT_VERIFIED",
+    "no_new_scheduler": true,
+    "runtime": "NOT_VERIFIED; current task enabled; cutover still gated by independent runtime Gmail/HQ and cost checks",
+    "budget_eur": 0
+  },
+  "next_action": "Resolve runtime P0 access before deterministic cutover; verify actual unattended execution; retain source-backed safety cautions and complete other launch workstreams. Reuse QA function without per-release hardcoding."
+}
