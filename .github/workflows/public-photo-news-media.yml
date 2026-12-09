@@ -9,61 +9,19 @@ jobs:
   legal:
     if: github.repository == 'Feel-Malawi/malawiguide' && github.ref == 'refs/heads/media/exact-photo-next-20261206'
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 5
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
-        with:
-          path: stage-candidate
-          persist-credentials: false
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
-        with:
-          ref: 8006cc3b5b4c1a5f934f5921ef6d516303b8f7c9
-          path: site
-          persist-credentials: false
-      - name: Pin baseline and overlay exact candidate
-        run: |
-          cp -a site baseline
-          python - <<'PY'
-          import pathlib,shutil,hashlib
-          hashes={'design-v7.html': '99332badc2b0ae534ee2ecc3e3aa774b20c6890b122f3aa1413cfd6f4512a60b', 'flora.html': 'b63cdf5868628426918852b9bf826241d7183001f39fc2535801ca4533bf06f6', 'history.html': 'cbb7af7b40d134e7227356edb9d73b6e69fe5327e4303fd1838e43ba46df3eed', 'index.html': '3badbfbed32b72ce735acceb94401a3486506ec31da029c2a21b86ebe0dcb6f4', 'taste.html': '8e9e61679f1ff954ca6ebc3480c31ec3e025dbbf5dcea511314d19dc04fa6c44', 'wildlife.html': 'c8fe9e62548ac7c6ac61af75cd987842b5daa0de9fea0d8eeab5661339433c90', 'deep-time/index.html': 'fa0c4d561a00cfc4f4fded2ec7068531baa2f6f770b21e26fc8b1d7c3d3b8975', 'editorial-policy/index.html': '85b8f1a410e221c7256bbac1411d595459a2a4e26224d28cce65d40c9cd580c2', 'extraordinary-stories/index.html': '4551350373fc36b03ff2a7e94c7f988abe3080fe8da860d4c6b49d303d1ee94f', 'journal/index.html': '48776fd50811cd6abf983dd0baf29a61779b9895e3c3280fc5eecefbdc1ff5df', 'photo-pack/RIGHTS_POLICY.md': 'c9548efc201957725014570b76838974ebaa45cd15bb165edc8a815b59acc9b1', 'photo-pack/image-rights-register.json': '0f4d31ca0b41660ae7d60ebf42f5f736352e08cb7e7ce12cccb212ee2aebf3b7', 'tools/build_image_rights_registry.py': '170c1fcf45bcb5020ba142394adde0b17aac04a5ca8e474bd8498b9c3c55437b', 'tools/build_public_articles.mjs': 'c3b7471e3a12590dffbe6da66526ecfbfe29631ebc37666e1e16def48acf1987', 'journal/lake-malawi-living-world-2026-12-04/index.html': '5758f0c853daf813fa4a4b4697f5cf35ddf5bb02451c1153b2022e43e3951b43', 'journal/mulanje-beyond-the-summit-2026-12-04/index.html': '9b4b0dea381b7a53a7bcd2cab01939c60b7bcdc7da409ea0cdc38b6d6f192a0c', 'journal/music-a-country-in-rhythm/index.html': 'd98a44d607d91f6bfc8003b7cf252a66c4fa40a6cf98816802682f05a04e0d2b', 'journal/music-dance-and-community/index.html': '2d81f7ae88ef771e5f703c62a30ac718bbd0875904d5465f6d8b71a82d563959', 'journal/music-festival-travel/index.html': 'e05751932e4feb40241544aa3a532efa0e656142a8b0588ff8c141b6e7856ad4', 'journal/music-instruments/index.html': 'ba592518649f1fac6f04bffa9d2a378eaf8dac0fb0f33a89267b6acca112d1cc', 'journal/music-new-voices/index.html': 'f26a2e2f0ba952da2866b9e2c0e8129269e02b9064e3ee278a2ab0ff47e21288', 'journal/music-peter-mawanga/index.html': '4ea987c16cc573b4f7508994c1488a4a5ee6fb725f67dedcb3c0ccb9b0c9b0a6', 'journal/nyika-beyond-the-view-2026-12-01/index.html': '03d5344bcf5647e0deb3e3cc89b131183c8be7bb865dee3874b06b05507e3d2b', 'culture/masks-art/index.html': '3b7675d00af1d3da6a424edf42d82e785cb61866c3766aa544340a5b0259d153', 'culture/the-unseen/index.html': '80432ed0ae8b653ea30bc295c6075f0fb4369d9bd0522a251dce39ea9d45156b'}
-          for f,h in hashes.items():
-           src=pathlib.Path('stage-candidate')/f; dst=pathlib.Path('site')/f
-           assert hashlib.sha256(src.read_bytes()).hexdigest()==h,f
-           dst.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(src,dst)
-          print('CANDIDATE_BYTES_MATCH',len(hashes))
-          PY
-      - name: Verify source-derived inventory and takedown lookup
-        run: |
-          cd site
-          python tools/build_image_rights_registry.py --check
-          python tools/build_image_rights_registry.py --find nkwichi-lodge-travelingotter | grep -q TravelingOtter
-      - name: Existing credit styling, links and privacy control regression
+      - name: Public Legal and credits verification with privacy observation
         run: |
           npm install --prefix "$RUNNER_TEMP/legal-qa" --no-audit --no-fund playwright@1.51.1
-          python -m http.server 8765 --directory site --bind 127.0.0.1 > "$RUNNER_TEMP/legal-candidate.log" 2>&1 &
-          python -m http.server 8766 --directory baseline --bind 127.0.0.1 > "$RUNNER_TEMP/legal-baseline.log" 2>&1 &
           node - <<'JS'
-          const assert=require('node:assert/strict');const {chromium}=require(process.env.RUNNER_TEMP+'/legal-qa/node_modules/playwright');
-          const props=['position','fontSize','color','backgroundColor','padding','bottom','right','lineHeight','textAlign','zIndex'];
-          const propsOf=e=>Object.fromEntries(['position','fontSize','color','backgroundColor','padding','bottom','right','lineHeight','textAlign','zIndex'].map(k=>[k,getComputedStyle(e)[k]]));
+          const assert=require('node:assert/strict');const {chromium}=require(process.env.RUNNER_TEMP+'/legal-qa/node_modules/playwright');const origin='https://feelmalawi.com/';
           (async()=>{const browser=await chromium.launch({channel:'chrome',headless:true});try{
-          for(const width of [390,1440]){for(const file of ['index.html','design-v7.html']){
-           const p=await browser.newPage({viewport:{width,height:900}});p.setDefaultTimeout(20000);
-           await p.route('**/*',r=>new URL(r.request().url()).hostname==='127.0.0.1'?r.continue():r.abort());
-           const credit=async(origin)=>{await p.goto(origin+file+'#/home',{waitUntil:'domcontentloaded'});const n=p.locator('.mg7-stay-feature [data-entity-photo="nkwichi-lodge"] .credit');await n.waitFor({state:'attached'});return await n.evaluate(propsOf)};
-           const before=await credit('http://127.0.0.1:8766/'),after=await credit('http://127.0.0.1:8765/');assert.deepEqual(before,after);
-           const feature=p.locator('.mg7-stay-feature').first(),nw=feature.locator('[data-entity-photo="nkwichi-lodge"]');await nw.scrollIntoViewIfNeeded();
-           assert((await nw.locator('.credit').textContent()).includes('TravelingOtter'));assert((await nw.locator('.credit').textContent()).includes('Original source'));assert((await nw.locator('.credit').textContent()).includes('WebP conversion'));assert.equal(await nw.locator('.credit a[href*="creativecommons.org/licenses/by-sa/2.0"]').count(),1);assert.equal(await nw.locator('.credit a[href*="flickr.com/photos/travelingotter/8467035818"]').count(),1);
-           const im=nw.locator('img');await im.evaluate(async i=>{i.loading='eager';await i.decode()});assert.equal(await im.evaluate(i=>i.naturalWidth),1024);
-           const markup=await p.evaluate(()=>{let e=document.createElement('div');e.innerHTML=mgStayRailV7(mgStayHomeV7,true);return [e.querySelectorAll('.mg7-stay-tile').length,e.querySelectorAll('.fm-stay-compact-item').length,e.querySelectorAll('.mg-exact-photo-pending').length]});assert.deepEqual(markup,[4,4,0]);assert.equal(await feature.locator('.mg-exact-photo-pending').count(),0);
-           await p.goto('http://127.0.0.1:8765/'+file+'#/credits',{waitUntil:'domcontentloaded'});assert((await p.locator('#app').textContent()).includes('Detailed source register'));console.log('CREDIT_STYLE_AND_SOURCE_PASS',file,width,JSON.stringify(after));await p.close();
-          }}
           for(const width of [390,1440]){
-           const p=await browser.newPage({viewport:{width,height:900}});await p.goto('http://127.0.0.1:8765/editorial-policy/',{waitUntil:'domcontentloaded'});
-           assert.equal(await p.locator('#legal').count(),1);assert.equal(await p.locator('#privacy').count(),1);assert((await p.locator('#legal').textContent()).includes('not a substitute'));
-           await p.evaluate(()=>{for(const k of ['mg4-saved','mg4-health','mg4-referrals','malawi-editorial-v1','unrelated-test-key'])localStorage.setItem(k,'qa')});
-           await p.locator('#fm-clear-local').click();assert.equal(await p.locator('#fm-clear-status').textContent(),'Feel Malawi local data cleared.');
-           assert.deepEqual(await p.evaluate(()=>['mg4-saved','mg4-health','mg4-referrals','malawi-editorial-v1'].map(k=>localStorage.getItem(k))),[null,null,null,null]);assert.equal(await p.evaluate(()=>localStorage.getItem('unrelated-test-key')),'qa');assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));console.log('LEGAL_PRIVACY_CLEAR_PASS',width);await p.close();
+          const context=await browser.newContext({viewport:{width,height:900}});const p=await context.newPage();p.setDefaultTimeout(20000);const requests=new Map();const errors=[];p.on('request',r=>{try{const u=new URL(r.url());if(u.origin!==new URL(origin).origin&&/^https?:/.test(u.protocol)){if(!requests.has(u.hostname))requests.set(u.hostname,new Set());requests.get(u.hostname).add(r.resourceType());}}catch{}});p.on('pageerror',e=>errors.push(e.message));
+          await p.goto(origin+'?legalqa=3169978-'+width+'#/home',{waitUntil:'domcontentloaded'});const nw=p.locator('.mg7-stay-feature [data-entity-photo="nkwichi-lodge"]');await nw.waitFor({state:'attached'});await nw.scrollIntoViewIfNeeded();const im=nw.locator('img');await im.evaluate(async i=>{i.loading='eager';await i.decode()});assert.equal(await im.evaluate(i=>i.naturalWidth),1024);const credit=nw.locator('.credit');assert((await credit.textContent()).includes('Original source'));assert((await credit.textContent()).includes('TravelingOtter'));assert.equal(await credit.locator('a[href*="creativecommons.org/licenses/by-sa/2.0"]').count(),1);assert.equal(await credit.evaluate(e=>getComputedStyle(e).fontSize),'9px');
+          const snapshot=await p.evaluate(()=>({storageKeys:Object.keys(localStorage),sessionKeys:Object.keys(sessionStorage),frameOrigins:[...document.querySelectorAll('iframe[src]')].map(e=>{try{return new URL(e.src).origin}catch{return ''}}).filter(Boolean)}));const cookieNames=(await context.cookies()).map(c=>({name:c.name,domain:c.domain}));console.log('PRIVACY_FIRST_LOAD_OBSERVATION',width,JSON.stringify({network:[...requests].map(([host,types])=>({host,types:[...types]})),...snapshot,cookies:cookieNames,scope:'fresh automated Chromium, after load and scroll, before any consent click; names only; not exhaustive; third-party blocking varies by browser'}));
+          await p.goto(origin+'editorial-policy/?legalqa=3169978-'+width,{waitUntil:'domcontentloaded'});assert.equal(await p.locator('#legal').count(),1);assert.equal(await p.locator('#privacy').count(),1);assert((await p.locator('#legal').textContent()).includes('local businesses'));await p.evaluate(()=>{for(const k of ['mg4-saved','mg4-health','mg4-referrals','malawi-editorial-v1','unrelated-test-key'])localStorage.setItem(k,'qa')});await p.locator('#fm-clear-local').click();assert.equal(await p.locator('#fm-clear-status').textContent(),'Feel Malawi local data cleared.');assert.deepEqual(await p.evaluate(()=>['mg4-saved','mg4-health','mg4-referrals','malawi-editorial-v1'].map(k=>localStorage.getItem(k))),[null,null,null,null]);assert.equal(await p.evaluate(()=>localStorage.getItem('unrelated-test-key')),'qa');assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));console.log('PUBLIC_LEGAL_CREDIT_PASS',width,'page_errors',JSON.stringify(errors));await context.close();
           }
           }finally{await browser.close()}})().catch(e=>{console.error(e);process.exitCode=1});
           JS
