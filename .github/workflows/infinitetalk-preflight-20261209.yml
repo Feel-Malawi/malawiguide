@@ -18,7 +18,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: Read-only account, quota and input preflight
+      - name: Verify updated quota permissions and approved inputs
         id: preflight
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
