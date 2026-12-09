@@ -45,7 +45,9 @@ jobs:
             const errors=[], external=[];
             p.on('pageerror',e=>errors.push(String(e)));
             await p.route('**/*',r=>{const u=new URL(r.request().url());if(['feelmalawi.com','www.feelmalawi.com'].includes(u.hostname))return r.continue();external.push(u.hostname);return r.abort()});
-            await p.goto('https://feelmalawi.com/'+file+'#/operators',{waitUntil:'domcontentloaded'});
+            const response=await p.goto('https://feelmalawi.com/'+file+'?fm-ask-proof=24d933d#/operators',{waitUntil:'domcontentloaded'});
+            console.log('ASK_ROUTE_DIAGNOSTIC',width,file,response.status(),p.url(),(await response.text()).includes('FM_ASK_THANDI_BEGIN'),await p.title(),errors);
+            assert.equal(response.status(),200);
             await p.locator('#fm-ask-thandi-form').waitFor({state:'visible'});
             assert.equal(await p.locator('#fm-ask-thandi-form input[type=checkbox]').count(),8);
             assert.equal(await p.locator('#app h1').textContent(),'Plan your dream trip.');
@@ -70,7 +72,7 @@ jobs:
             assert.deepEqual(await p.evaluate(()=>Object.keys(localStorage).sort()),baseline);
             assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'horizontal overflow');
             assert.equal(errors.length,0,errors.join('\n'));
-            await p.goto('https://feelmalawi.com/'+file+'#/home',{waitUntil:'domcontentloaded'});
+            await p.goto('https://feelmalawi.com/'+file+'?fm-ask-proof=24d933d#/home',{waitUntil:'domcontentloaded'});
             await p.locator('.mg7-hero').waitFor({state:'visible'});
             assert.equal(await p.locator('#fm-ask-thandi-form').count(),0);
             assert.equal(await p.locator('#mg-map-local-canvas [data-map-local-id]').count(),65);
