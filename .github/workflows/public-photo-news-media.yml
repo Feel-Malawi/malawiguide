@@ -1,0 +1,56 @@
+name: Malawi public photo news and media check
+on:
+  push:
+    branches: [qa/local-map-20261209]
+    paths: [.github/workflows/public-photo-news-media.yml]
+permissions:
+  contents: read
+jobs:
+  map:
+    if: github.repository == 'Feel-Malawi/malawiguide' && github.ref == 'refs/heads/qa/local-map-20261209'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Verify candidate exact hashes and mobile desktop browser regression
+        run: |
+          echo 'edc7a9cd463e52f36890641d902746078f2678d1e580835b9b4a538822670a45  index.html' | sha256sum -c
+          echo 'a7843f7db6e70025e063f416a45e0ffdcb14fb58eec185930c8d6533c9d1b276  design-v7.html' | sha256sum -c
+          npm install --prefix "$RUNNER_TEMP/map-qa" --no-audit --no-fund playwright@1.51.1
+          python -m http.server 8765 --directory . --bind 127.0.0.1 > "$RUNNER_TEMP/map-server.log" 2>&1 &
+          node - <<'JS'
+          const assert=require('node:assert/strict');
+          const {chromium}=require(process.env.RUNNER_TEMP+'/map-qa/node_modules/playwright');
+          (async()=>{const browser=await chromium.launch({channel:'chrome',headless:true});try{
+          for(const width of [390,1440]) for(const file of ['index.html','design-v7.html']) for(const route of ['home','attractions']){
+           const p=await browser.newPage({viewport:{width,height:900},isMobile:width===390,hasTouch:width===390});
+           p.setDefaultTimeout(20000);
+           const externalMaps=[];const errors=[];
+           p.on('pageerror',e=>errors.push(String(e)));
+           await p.route('**/*',r=>{const u=new URL(r.request().url());if(/openstreetmap|unpkg\.com/.test(u.hostname))externalMaps.push(u.hostname);return u.hostname==='127.0.0.1'?r.continue():r.abort()});
+           await p.goto('http://127.0.0.1:8765/'+file+'#/'+route,{waitUntil:'domcontentloaded'});
+           const map=p.locator('#mg-map-local-canvas');await map.waitFor({state:'visible'});
+           await map.scrollIntoViewIfNeeded();
+           assert.equal(await map.locator('[data-map-country="Malawi"]').count(),1);
+           assert.equal(await map.locator('[data-map-lake="Lake Malawi"]').count(),1);
+           assert.equal(await map.locator('[data-map-local-id]').count(),65);
+           assert.equal(await p.locator('#mg-map-count').textContent(),'65 mapped places');
+           assert(await map.evaluate(s=>{const r=s.getBoundingClientRect();return r.width>100&&r.height>100&&r.left>=-1&&r.right<=innerWidth+1}));
+           for(const [kind,n] of [['zones',30],['stays',26],['restaurants',9]]){
+            const filter=p.locator('[data-map-filter="'+kind+'"]');await filter.uncheck();assert.equal(await map.locator('[data-map-local-id]').count(),65-n);await filter.check();assert.equal(await map.locator('[data-map-local-id]').count(),65);
+           }
+           const before=await map.getAttribute('viewBox');await p.locator('[data-map-zoom="in"]').click();assert.notEqual(await map.getAttribute('viewBox'),before);
+           await p.locator('[data-map-zoom="reset"]').click();assert.equal(await map.getAttribute('viewBox'),before);
+           const locate=p.locator('[data-map-locate="zone:Likoma Island"]');await locate.click();
+           assert.equal(await p.locator('#mg-map-local-status').textContent(),'Likoma Island');
+           assert.notEqual(await map.getAttribute('viewBox'),before);
+           await p.locator('[data-map-zoom="reset"]').click();assert.equal(await map.getAttribute('viewBox'),before);
+           assert.equal(externalMaps.length,0,'external maps loaded before explicit activation');
+           assert.equal(errors.length,0,errors.join('\n'));
+           console.log('MAP_BROWSER_PASS',file,route,width,65);
+           await p.close();
+          }
+          }finally{await browser.close()}})().catch(e=>{console.error(e);process.exit(1)});
+          JS
