@@ -1,4 +1,4 @@
-name: Speechify one-off voice audition
+name: Speechify catalogue audit (read only)
 on:
   push:
     branches: [qa/speechify-audition-20261209]
@@ -10,9 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Install official SDK
-        run: python -m pip install --disable-pip-version-check speechify-api==5.0.0 mutagen==1.47.0
-      - name: Verify free tier and narrate original Livingstone social story
+      - name: Read all female catalogue metadata; no synthesis
         env:
           SPEECHIFY_API_KEY: ${{ secrets.SPEECHIFY_API_KEY }}
         run: |
@@ -49,25 +47,40 @@ jobs:
           print("Auto recharge disabled:",b.get("auto_recharge",{}).get("enabled") is False)
           if not free_plan(e) or b.get("auto_recharge",{}).get("enabled") is not False:
               raise SystemExit("BLOCKED: free tier and recharge status not proven")
-          if not isinstance(b.get("available_usd"),(int,float)) or b["available_usd"] < 0.1:
-              raise SystemExit("BLOCKED: insufficient included balance")
-          from speechify import Speechify
-          from mutagen.mp3 import MP3
-          script="Hey guys! Imagine stepping back in time to September 1859. After weeks of travelling through African bushland, crossing rivers and following ancient trading routes, Scottish explorer David Livingstone finally reached the shores of Lake Malawi. But here's something you might not know. He didn't discover an unknown land. African guides had led him there, and flourishing communities had lived around the lake for centuries. So why did Livingstone come here? What did he discover about the slave trade? And how did his expedition help change the destiny of an entire country? Discover the full story on Feel Malawi. The link is in my bio. I'm Thandiwe, and this is Malawi through my heart."
-          voice="beatrice_32"
-          if len(script)>1000: raise SystemExit("BLOCKED: narration exceeds fixed character ceiling")
-          client=Speechify(token=key)
-          r=client.audio.speech(input=script,voice_id=voice,model="simba-3.5",audio_format="mp3",request_options={"max_retries":0,"timeout":60})
-          raw=r.audio_data
-          if isinstance(raw,str): raw=base64.b64decode(raw,validate=True)
-          elif isinstance(raw,bytes) and not (raw.startswith(b"ID3") or raw[0]==255): raw=base64.b64decode(raw,validate=True)
-          if not raw or len(raw)>2500000: raise SystemExit("Invalid audio")
-          Path("livingstone.mp3").write_bytes(raw)
-          info=MP3("livingstone.mp3").info
-          if not 0.1 < info.length < 100: raise SystemExit("Invalid duration")
-          print("STORY_META="+json.dumps({"voice":voice,"seconds":info.length,"sample_rate":info.sample_rate,"bytes":len(raw),"characters":r.billable_characters_count,"sha256":hashlib.sha256(raw).hexdigest()}))
-          encoded=base64.b64encode(raw).decode()
-          for i in range(0,len(encoded),800):
-              print("STORY_CHUNK_%05d=%s"%(i//800,encoded[i:i+800]))
-          print("STORY_COMPLETE")
+          import urllib.parse, collections, re, time
+          def safe_preview(url):
+              if not isinstance(url,str): return None
+              p=urllib.parse.urlparse(url)
+              if p.scheme!="https" or p.username or p.password or p.query or p.fragment: return None
+              return url if p.hostname and (p.hostname=="storage.googleapis.com" or p.hostname.endswith(".speechify.ai") or p.hostname.endswith(".speechify.com") or p.hostname.endswith(".googleapis.com")) else None
+          found=[]
+          cursor=None
+          for _ in range(25):
+              q={"type":"shared","gender":"female","limit":200}
+              if cursor: q["cursor"]=cursor
+              req=urllib.request.Request("https://api.speechify.ai/v1/voices?"+urllib.parse.urlencode(q),headers={"Authorization":"Bearer "+key})
+              with urllib.request.urlopen(req,timeout=25) as resp: page=json.load(resp)
+              found.extend(page["voices"])
+              if not page.get("has_more"): break
+              cursor=page.get("next_cursor")
+              if not cursor: raise SystemExit("Invalid pagination")
+              time.sleep(1.1)
+          else: raise SystemExit("Catalogue pagination incomplete")
+          african=re.compile(r"afric|malawi|chichewa|nyanja|zambi|zimbabw|keny|tanzan|ugand|nigeri|ghana|swahili|kiswahili|botswan|namibi|rwand|mozambi|ethiopi|somali|sotho|zulu|xhosa|shona|afrikaans|yoruba|igbo|hausa|amharic|congo|senegal",re.I)
+          afr_langs={"af","sw","ny","sn","zu","xh","st","tn","ts","ve","ss","rw","am","so","ha","ig","yo","lg","om","ti","luo","ak","ee","wo","ln","kg","bem","nso"}
+          afr_countries={"MW","ZM","ZW","ZA","KE","TZ","UG","NG","GH","BW","NA","RW","MZ","ET","SO","CD","CG","SN","CM","SL","LR","GM","SD","SS","ER","BI","LS","SZ","AO","MU","SC","MG","BJ","TG","BF","ML","NE","TD","GA","GQ","CV","CI"}
+          counts=collections.Counter()
+          for v in found:
+              locale=str(v.get("locale") or "")
+              counts[locale]+=1
+              tags=v.get("tags") or []
+              meta=" ".join([str(v.get("display_name","")),str(v.get("description","")),str(v.get("accent","")),str(tags)])
+              models=v.get("models") or []
+              support=[m.get("name") for m in models if isinstance(m,dict)]
+              model=next((m for m in models if isinstance(m,dict) and m.get("name")=="simba-3.5"),{})
+              previews=[{"locale":l.get("locale"),"url":safe_preview(l.get("preview_audio"))} for l in model.get("languages",[]) if isinstance(l,dict) and str(l.get("locale","")).lower().startswith("en") and safe_preview(l.get("preview_audio"))]
+              relevant=locale.lower().startswith("en") or locale.split("-")[0].lower() in afr_langs or any(x.upper() in afr_countries for x in locale.split("-")[1:]) or bool(african.search(meta))
+              if relevant:
+                  print("VOICE="+json.dumps({"id":v["id"],"name":v.get("display_name"),"locale":locale,"tags":tags,"description":v.get("description"),"accent":v.get("accent"),"staff_rank":v.get("staff_pick_rank"),"models":support,"preview":safe_preview(v.get("preview_audio")),"english_previews":previews},ensure_ascii=True))
+          print("CATALOGUE_SUMMARY="+json.dumps({"female_total":len(found),"locale_counts":dict(counts),"unique_ids":len({v["id"] for v in found}),"voice_cloning":e["current"].get("voice_cloning"),"balance_available_usd":b.get("available_usd")}))
           PY
