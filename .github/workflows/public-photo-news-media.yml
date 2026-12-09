@@ -11,17 +11,22 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
-        with:
-          persist-credentials: false
-      - name: Verify candidate exact hashes and mobile desktop browser regression
+      - name: Verify published bytes
         run: |
-          echo 'edc7a9cd463e52f36890641d902746078f2678d1e580835b9b4a538822670a45  index.html' | sha256sum -c
-          echo 'a7843f7db6e70025e063f416a45e0ffdcb14fb58eec185930c8d6533c9d1b276  design-v7.html' | sha256sum -c
+          set -e
+          for i in $(seq 1 12); do
+            curl -fsSL --max-time 15 'https://feelmalawi.com/index.html?fm-map-release=e330225112a7e225c77b218794b30bf45bd33c61' -o /tmp/fm-index.html || true
+            curl -fsSL --max-time 15 'https://feelmalawi.com/design-v7.html?fm-map-release=e330225112a7e225c77b218794b30bf45bd33c61' -o /tmp/fm-design.html || true
+            if echo 'edc7a9cd463e52f36890641d902746078f2678d1e580835b9b4a538822670a45  /tmp/fm-index.html' | sha256sum -c && echo 'a7843f7db6e70025e063f416a45e0ffdcb14fb58eec185930c8d6533c9d1b276  /tmp/fm-design.html' | sha256sum -c; then echo PUBLIC_BYTES_MATCH; break; fi
+            if [ "$i" = 12 ]; then exit 1; fi
+            sleep 5
+          done
+      - name: Public map mobile desktop browser regression
+        run: |
           npm install --prefix "$RUNNER_TEMP/map-qa" --no-audit --no-fund playwright@1.51.1
-          python -m http.server 8765 --directory . --bind 127.0.0.1 > "$RUNNER_TEMP/map-server.log" 2>&1 &
           node - <<'JS'
           const assert=require('node:assert/strict');
+          const release_sha='e330225112a7e225c77b218794b30bf45bd33c61';
           const {chromium}=require(process.env.RUNNER_TEMP+'/map-qa/node_modules/playwright');
           (async()=>{const browser=await chromium.launch({channel:'chrome',headless:true});try{
           for(const width of [390,1440]) for(const file of ['index.html','design-v7.html']) for(const route of ['home','attractions']){
@@ -29,8 +34,8 @@ jobs:
            p.setDefaultTimeout(20000);
            const externalMaps=[];const errors=[];
            p.on('pageerror',e=>errors.push(String(e)));
-           await p.route('**/*',r=>{const u=new URL(r.request().url());if(/openstreetmap|unpkg\.com/.test(u.hostname))externalMaps.push(u.hostname);return u.hostname==='127.0.0.1'?r.continue():r.abort()});
-           await p.goto('http://127.0.0.1:8765/'+file+'#/'+route,{waitUntil:'domcontentloaded'});
+           await p.route('**/*',r=>{const u=new URL(r.request().url());if(/openstreetmap|unpkg\.com/.test(u.hostname))externalMaps.push(u.hostname);return ['feelmalawi.com','www.feelmalawi.com'].includes(u.hostname)?r.continue():r.abort()});
+           await p.goto('https://feelmalawi.com/'+file+'?fm-map-release='+release_sha+'#/'+route,{waitUntil:'domcontentloaded'});
            const map=p.locator('#mg-map-local-canvas');await map.waitFor({state:'visible'});
            await map.scrollIntoViewIfNeeded();
            assert.equal(await map.locator('[data-map-country="Malawi"]').count(),1);
@@ -49,7 +54,7 @@ jobs:
            await p.locator('[data-map-zoom="reset"]').click();assert.equal(await map.getAttribute('viewBox'),before);
            assert.equal(externalMaps.length,0,'external maps loaded before explicit activation');
            assert.equal(errors.length,0,errors.join('\n'));
-           console.log('MAP_BROWSER_PASS',file,route,width,65);
+           console.log('PUBLIC_MAP_BROWSER_PASS',file,route,width,65);
            await p.close();
           }
           }finally{await browser.close()}})().catch(e=>{console.error(e);process.exit(1)});
