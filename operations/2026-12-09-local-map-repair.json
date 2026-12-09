@@ -1,0 +1,68 @@
+{
+  "event_id": "africa-guide-local-map-repair-20261209",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-09T13:55:19.953470+00:00",
+  "actor": "Project operator on owner-requested map repair",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/87e387ec47ec14faaeb1471f558a10145f226673"
+  },
+  "idempotency_key": "africa-guide-local-map-repair-20261209",
+  "state_after": "STAGING_BROWSER_QA_PASS_RELEASE_CANDIDATE",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48317427222",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48317427222/job/148350482354",
+    "https://www.naturalearthdata.com/about/terms-of-use/"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing GitHub Pages main / https://feelmalawi.com"
+  },
+  "detail": {
+    "root_cause": "16fa92ad hid external Leaflet until explicit activation; the local fallback SVG had no geographic shapes",
+    "repair": "Natural Earth public domain 1:50m local vector paths, all original map data and filters, local zoom and locate; third-party detailed map still opt-in",
+    "base_sha": "3169978190355bb9fe91db5e85d03b32e24ba3fc",
+    "candidate_sha": "87e387ec47ec14faaeb1471f558a10145f226673",
+    "candidate_hashes": {
+      "index.html": "edc7a9cd463e52f36890641d902746078f2678d1e580835b9b4a538822670a45",
+      "design-v7.html": "a7843f7db6e70025e063f416a45e0ffdcb14fb58eec185930c8d6533c9d1b276"
+    },
+    "source_blobs": {
+      "countries": "9d99f26dc470fcdbd08b062c813005acbdf73ccb",
+      "lakes": "5ddced58279ea13ae5023929f135bb7ecfd12d95"
+    },
+    "qa": {
+      "run": 48317427222,
+      "job": 148350482354,
+      "browser_cases_passed": 8,
+      "viewport_widths": [
+        390,
+        1440
+      ],
+      "routes": [
+        "home",
+        "attractions"
+      ],
+      "files": [
+        "index.html",
+        "design-v7.html"
+      ],
+      "marker_counts": {
+        "zones": 30,
+        "stays": 26,
+        "restaurants": 9
+      },
+      "no_external_map_requests_before_activation": true,
+      "page_errors": 0,
+      "limit": "staged Chromium responsive browser, not physical Safari/iPhone; external detailed map and drag not independently tested"
+    },
+    "budget": "GitHub organization net zero at pre-release check, spend caps zero; no new paid resources or scheduler",
+    "decision_event": "feel-malawi-domain-launch",
+    "provider_deployment": "PENDING_AT_SOURCE_RECEIPT"
+  },
+  "next_action": "Verify exact provider deployment and independent public browser; reconcile source-linked AI.HQ receipt without changing historical records."
+}
