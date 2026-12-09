@@ -65,4 +65,5 @@ jobs:
            await p.locator('#fm-clear-local').click();assert.equal(await p.locator('#fm-clear-status').textContent(),'Feel Malawi local data cleared.');
            assert.deepEqual(await p.evaluate(()=>['mg4-saved','mg4-health','mg4-referrals','malawi-editorial-v1'].map(k=>localStorage.getItem(k))),[null,null,null,null]);assert.equal(await p.evaluate(()=>localStorage.getItem('unrelated-test-key')),'qa');assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));console.log('LEGAL_PRIVACY_CLEAR_PASS',width);await p.close();
           }
-          }finally{await browser.close()}})().catch(e=>{console.error(e);process.exitCode=1});          JS
+          }finally{await browser.close()}})().catch(e=>{console.error(e);process.exitCode=1});
+          JS
