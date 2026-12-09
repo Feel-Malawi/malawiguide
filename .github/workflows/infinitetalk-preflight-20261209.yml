@@ -10,31 +10,46 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
-      - name: Read public space runtime metadata, no inference or uploads
+      - name: Inspect public ZeroGPU app and prepare existing audio sample, without inference
         run: |
           python - <<'PY'
-          import json, urllib.request, urllib.parse, concurrent.futures
+          import json, urllib.request, re
           def get(url):
               try:
                   with urllib.request.urlopen(url,timeout=12) as r:
-                      return json.load(r)
+                      return r.read()
               except Exception as e:
-                  return {"error":type(e).__name__+": "+str(e)}
-          spaces=get("https://huggingface.co/api/spaces?search=infinitetalk&limit=100")
-          if isinstance(spaces,list):
-              ids=[s["id"] for s in spaces if "id" in s][:50]
-          else:
-              print("SPACE_LIST_ERROR="+json.dumps(spaces))
-              ids=[]
-          ids=sorted(set(ids+["ShalomKing/infinitetalk","apexstudio/infinitetalk","FarmerlineML/infinitetalk","peterlllmm/infinitetalk","genfilm/infinitetalk"]))
-          def inspect(s):
-              d=get("https://huggingface.co/api/spaces/"+s+"/runtime")
-              return {"id":s,"stage":d.get("stage"),"hardware":d.get("hardware"),"error":d.get("error")}
-          with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
-              for item in pool.map(inspect,ids): print("SPACE="+json.dumps(item))
-          tree=get("https://api.github.com/repos/Feel-Malawi/malawiguide/git/trees/main?recursive=1")
-          if isinstance(tree.get("tree"),list):
-              paths=[x["path"] for x in tree["tree"] if "thandi" in x["path"].lower() or "thambi" in x["path"].lower() or "portrait" in x["path"].lower()]
-              print("ASSET_CANDIDATES="+json.dumps(paths[:100]))
-          else: print("TREE_ERROR="+json.dumps(tree))
+                  print("GET_ERROR",url,type(e).__name__,str(e))
+                  return b""
+          root="https://huggingface.co/spaces/avila110/infinitetalk/resolve/main/"
+          for p in ["README.md","app.py"]:
+              raw=get(root+p).decode(errors="replace")
+              print("SOURCE",p,len(raw))
+              for n,l in enumerate(raw.splitlines(),1):
+                  if re.search(r"^sdk:|^app_file:|^license:|^title:|spaces.GPU|api_name|gr.Audio|gr.Image|gr.Video|gr.File|hf_hub_download|subprocess|generate|fal.ai|replicate|wavespeed|API_KEY|requests.post|InferenceClient|duration|\.click\(",l,re.I):
+                      if not re.search(r'(?i)sk-[a-z0-9]{10,}|hf_[a-z0-9]{10,}|bearer [a-z0-9]{10,}',l):
+                          print("SOURCE_LINE",n,l[:300])
+          meta=get("https://huggingface.co/api/spaces/avila110/infinitetalk/runtime")
+          print("RUNTIME",meta.decode()[:1500])
+          for endpoint in ["/gradio_api/info","/info"]:
+              raw=get("https://avila110-infinitetalk.hf.space"+endpoint)
+              if raw:
+                  try:
+                      data=json.loads(raw)
+                      print("GRADIO_INFO",json.dumps(data)[:14000])
+                      break
+                  except Exception: pass
+          PY
+      - name: Prepare five seconds of approved Tasha V2
+        run: |
+          curl -fsSL --max-time 25 'https://raw.githubusercontent.com/Feel-Malawi/malawiguide/465ee60e2c5826dce7943ab9106741eaba410361/qa/speechify-auditions/thandiwe-livingstone-tasha-v2-directed-20261209.mp3' -o /tmp/tasha.mp3
+          echo 'db79675c0cc458d99320323bf163c4636c1a7cbf82aa90eea9d9562b2533f87f  /tmp/tasha.mp3' | sha256sum -c -
+          ffmpeg -hide_banner -loglevel error -i /tmp/tasha.mp3 -t 5 -ac 1 -ar 16000 -c:a libmp3lame -b:a 64k /tmp/tasha-test.mp3
+          python - <<'PY'
+          import hashlib, base64, json
+          b=open("/tmp/tasha-test.mp3","rb").read()
+          print("AUDIO_META="+json.dumps({"bytes":len(b),"sha256":hashlib.sha256(b).hexdigest()}))
+          s=base64.b64encode(b).decode()
+          for i in range(0,len(s),800):
+              print("AUDIO_CHUNK_%05d=%s"%(i//800,s[i:i+800]))
           PY
