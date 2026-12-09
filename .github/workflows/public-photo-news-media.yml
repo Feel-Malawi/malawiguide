@@ -11,56 +11,71 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
-      - name: Diagnose public bytes and map component
+      - uses: actions/checkout@v4
+        with:
+          ref: 24d933d5213d71ff417172b0648b22c29d3df5f6
+          persist-credentials: false
+      - name: Validate latest weather publication and staged concierge
         run: |
+          set -euo pipefail
           python - <<'PY'
-          import urllib.request, hashlib, re
-          for path in ['', 'index.html', 'design-v7.html']:
-           for suffix in ['', '?fm-map-verify=e330225112a7e-2']:
-            url='https://feelmalawi.com/'+path+suffix
-            try:
-             with urllib.request.urlopen(urllib.request.Request(url,headers={'Cache-Control':'no-cache','User-Agent':'FeelMalawi QA'}),timeout=15) as response:
-              raw=response.read(); h=response.headers
-              print('PUBLIC_HTTP',url,response.geturl(),response.status,len(raw),hashlib.sha256(raw).hexdigest(),{k:h.get(k) for k in ['cf-cache-status','age','etag','last-modified','cache-control','server']})
-              m=re.search(rb'FM_LOCAL_MAP_BEGIN.*?FM_LOCAL_MAP_END',raw,re.S)
-              print('PUBLIC_MAP_COMPONENT',path or '/',hashlib.sha256(m.group(0)).hexdigest() if m else 'MISSING')
-            except Exception as e: print('PUBLIC_HTTP_ERROR',url,str(e))
+          import hashlib,json,urllib.request
+          rev='e81285d7ba891da8bf623866dc4438a5adb00af4'
+          src=open('live/snapshot.json','rb').read()
+          assert hashlib.sha1(('blob '+str(len(src))+'\0').encode()+src).hexdigest()=='d16366eb30fb28e04ade0e0ebffa5b3e6889ec07'
+          with urllib.request.urlopen(urllib.request.Request('https://feelmalawi.com/live/snapshot.json?verify='+rev,headers={'Cache-Control':'no-cache','User-Agent':'FeelMalawi QA'}),timeout=30) as resp:
+              actual=resp.read()
+          assert actual==src, 'Public snapshot mismatch'
+          data=json.loads(src)
+          assert data['weather_acquisition']['run_id']==48408663439
+          assert data['weather_acquisition']['model_init_at']=='2026-12-09T12:00:00Z'
+          assert len(data['locations'])==16
+          assert sum(len(day['hour']) for loc in data['locations'] for day in loc['forecast'])==1168
+          assert len(data['official_forecast']['regions'])==5
+          print('EVENING_WEATHER_PUBLIC_PASS',hashlib.sha256(src).hexdigest(),16,1168)
           PY
-      - name: Public map mobile desktop browser regression
-        run: |
-          npm install --prefix "$RUNNER_TEMP/map-qa" --no-audit --no-fund playwright@1.51.1
+          npm install --prefix "$RUNNER_TEMP/ask-qa" --no-audit --no-fund playwright@1.51.1
+          python -m http.server 8765 --bind 127.0.0.1 > /tmp/ask-server.log 2>&1 &
           node - <<'JS'
           const assert=require('node:assert/strict');
-          const release_sha='e330225112a7e225c77b218794b30bf45bd33c61';
-          const {chromium}=require(process.env.RUNNER_TEMP+'/map-qa/node_modules/playwright');
+          const {chromium}=require(process.env.RUNNER_TEMP+'/ask-qa/node_modules/playwright');
           (async()=>{const browser=await chromium.launch({channel:'chrome',headless:true});try{
-          for(const width of [390,1440]) for(const file of ['','design-v7.html']) for(const route of ['home','attractions']){
-           const p=await browser.newPage({viewport:{width,height:900},isMobile:width===390,hasTouch:width===390});
-           p.setDefaultTimeout(20000);
-           const externalMaps=[];const errors=[];
-           p.on('pageerror',e=>errors.push(String(e)));
-           await p.route('**/*',r=>{const u=new URL(r.request().url());if(/openstreetmap|unpkg\.com/.test(u.hostname))externalMaps.push(u.hostname);return ['feelmalawi.com','www.feelmalawi.com'].includes(u.hostname)?r.continue():r.abort()});
-           await p.goto('https://feelmalawi.com/'+file+'?fm-map-verify='+release_sha+'-2'+'#/'+route,{waitUntil:'domcontentloaded'});
-           const map=p.locator('#mg-map-local-canvas');await map.waitFor({state:'visible'});
-           await map.scrollIntoViewIfNeeded();
-           assert.equal(await map.locator('[data-map-country="Malawi"]').count(),1);
-           assert.equal(await map.locator('[data-map-lake="Lake Malawi"]').count(),1);
-           assert.equal(await map.locator('[data-map-local-id]').count(),65);
-           assert.equal(await p.locator('#mg-map-count').textContent(),'65 mapped places');
-           assert(await map.evaluate(s=>{const r=s.getBoundingClientRect();return r.width>100&&r.height>100&&r.left>=-1&&r.right<=innerWidth+1}));
-           for(const [kind,n] of [['zones',30],['stays',26],['restaurants',9]]){
-            const filter=p.locator('[data-map-filter="'+kind+'"]');await filter.uncheck();assert.equal(await map.locator('[data-map-local-id]').count(),65-n);await filter.check();assert.equal(await map.locator('[data-map-local-id]').count(),65);
-           }
-           const before=await map.getAttribute('viewBox');await p.locator('[data-map-zoom="in"]').click();assert.notEqual(await map.getAttribute('viewBox'),before);
-           await p.locator('[data-map-zoom="reset"]').click();assert.equal(await map.getAttribute('viewBox'),before);
-           const locate=p.locator('[data-map-locate="zone:Likoma Island"]');await locate.click();
-           assert.equal(await p.locator('#mg-map-local-status').textContent(),'Likoma Island');
-           assert.notEqual(await map.getAttribute('viewBox'),before);
-           await p.locator('[data-map-zoom="reset"]').click();assert.equal(await map.getAttribute('viewBox'),before);
-           assert.equal(externalMaps.length,0,'external maps loaded before explicit activation');
-           assert.equal(errors.length,0,errors.join('\n'));
-           console.log('PUBLIC_MAP_BROWSER_PASS',file,route,width,65);
-           await p.close();
+          for(const width of [390,1440]) for(const file of ['index.html','design-v7.html']){
+            const p=await browser.newPage({viewport:{width,height:900},isMobile:width===390,hasTouch:width===390});
+            const errors=[], external=[];
+            p.on('pageerror',e=>errors.push(String(e)));
+            await p.route('**/*',r=>{const u=new URL(r.request().url());if(u.hostname==='127.0.0.1')return r.continue();external.push(u.hostname);return r.abort()});
+            await p.goto('http://127.0.0.1:8765/'+file+'#/operators',{waitUntil:'domcontentloaded'});
+            await p.locator('#fm-ask-thandi-form').waitFor({state:'visible'});
+            assert.equal(await p.locator('#fm-ask-thandi-form input[type=checkbox]').count(),8);
+            assert.equal(await p.locator('#app h1').textContent(),'Plan your dream trip.');
+            assert.equal(await p.locator('#fm-ask-thandi-form button[type=submit]').textContent(),'Ask Thandi to organise your trip');
+            const copy=await p.locator('#app').innerText();
+            assert(copy.includes('fictional AI-assisted editorial persona')&&copy.includes('not a tour operator')&&copy.includes('Contract and pay them directly'));
+            const baseline=await p.evaluate(()=>Object.keys(localStorage).sort());
+            await p.locator('#fm-ask-thandi-form input[value="4×4 & self-drive"]').check();
+            await p.locator('#fm-ask-thandi-form input[value="Safari & wildlife"]').check();
+            await p.locator('#fm-trip-dates').fill('July & August');
+            await p.locator('#fm-trip-travellers').fill('2 adults');
+            await p.locator('#fm-trip-notes').fill('Lake < safari & mountain');
+            await p.locator('#fm-ask-thandi-form button[type=submit]').click();
+            const mail=p.locator('#fm-ask-thandi-result a');
+            const href=await mail.getAttribute('href');
+            assert(href.startsWith('mailto:feelmalawi@gmail.com?subject='));
+            const body=decodeURIComponent(href);
+            for(const needle of ['4×4 & self-drive','Safari & wildlife','July & August','2 adults','Lake < safari & mountain','not a reservation'])assert(body.includes(needle),needle);
+            assert(!body.includes('Airport & road transfers'));
+            assert.equal(await p.locator('#fm-ask-thandi-result a').count(),1);
+            assert.deepEqual(await p.evaluate(()=>Object.keys(localStorage).sort()),baseline);
+            assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'horizontal overflow');
+            assert.equal(errors.length,0,errors.join('\n'));
+            await p.goto('http://127.0.0.1:8765/'+file+'#/home',{waitUntil:'domcontentloaded'});
+            await p.locator('.mg7-hero').waitFor({state:'visible'});
+            assert.equal(await p.locator('#fm-ask-thandi-form').count(),0);
+            assert.equal(await p.locator('#mg-map-local-canvas [data-map-local-id]').count(),65);
+            assert.equal(errors.length,0,errors.join('\n'));
+            console.log('ASK_THANDI_STAGE_PASS',file,width,8,'email_draft_only','home_map_preserved');
+            await p.close();
           }
           }finally{await browser.close()}})().catch(e=>{console.error(e);process.exit(1)});
           JS
