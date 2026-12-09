@@ -1,0 +1,28 @@
+{
+  "project_id": "africa-guide",
+  "workstream": "website-ui",
+  "checkpoint": "approved-subpage-ui-candidate-20261209",
+  "actor": "Project operator",
+  "state": "CANDIDATE_SOURCE_QA",
+  "owner_decision": "africa-guide-v7-subpage-ui-harmonization-owner-20261209",
+  "candidate_parent": "4322848db0a78e862525210d83eff4e94500f37d",
+  "source_coverage": {
+    "v7_entrypoints": 2,
+    "standalone_html": 19,
+    "shared_ui_assets": 2,
+    "existing_journal_generator": 1
+  },
+  "evidence": {
+    "source_html_reversible_changes": 21,
+    "inline_script_syntax_pass": 20,
+    "generator_check_files": 11,
+    "fixture_viewports": [
+      390,
+      1440
+    ],
+    "source_photo_placement_preserved": true
+  },
+  "release": "Not deployed; actual full browser QA pending; homepage and content unchanged; noindex retained",
+  "budget_eur": 0,
+  "next": "Verify candidate through existing isolated read-only browser QA before main publication"
+}
