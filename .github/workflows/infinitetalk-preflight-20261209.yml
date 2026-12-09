@@ -1,4 +1,4 @@
-name: InfiniteTalk free-runtime preflight
+name: InfiniteTalk free-account authentication preflight
 on:
   push:
     branches: [qa/speechify-audition-20261209]
@@ -8,50 +8,26 @@ jobs:
   inspect:
     if: github.run_attempt == 1
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 2
     steps:
-      - name: Inspect public ZeroGPU app and prepare existing audio sample, without inference
+      - name: Check existing Hugging Face credential and account tier without inference
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HUGGINGFACE_TOKEN: ${{ secrets.HUGGINGFACE_TOKEN }}
+          HUGGINGFACE_API_KEY: ${{ secrets.HUGGINGFACE_API_KEY }}
         run: |
           python - <<'PY'
-          import json, urllib.request, re
-          def get(url):
-              try:
-                  with urllib.request.urlopen(url,timeout=12) as r:
-                      return r.read()
-              except Exception as e:
-                  print("GET_ERROR",url,type(e).__name__,str(e))
-                  return b""
-          root="https://huggingface.co/spaces/avila110/infinitetalk/resolve/main/"
-          for p in ["README.md","app.py"]:
-              raw=get(root+p).decode(errors="replace")
-              print("SOURCE",p,len(raw))
-              for n,l in enumerate(raw.splitlines(),1):
-                  if re.search(r"^sdk:|^app_file:|^license:|^title:|spaces.GPU|api_name|gr.Audio|gr.Image|gr.Video|gr.File|hf_hub_download|subprocess|generate|fal.ai|replicate|wavespeed|API_KEY|requests.post|InferenceClient|duration|\.click\(",l,re.I):
-                      if not re.search(r'(?i)sk-[a-z0-9]{10,}|hf_[a-z0-9]{10,}|bearer [a-z0-9]{10,}',l):
-                          print("SOURCE_LINE",n,l[:300])
-          meta=get("https://huggingface.co/api/spaces/avila110/infinitetalk/runtime")
-          print("RUNTIME",meta.decode()[:1500])
-          for endpoint in ["/gradio_api/info","/info"]:
-              raw=get("https://avila110-infinitetalk.hf.space"+endpoint)
-              if raw:
-                  try:
-                      data=json.loads(raw)
-                      print("GRADIO_INFO",json.dumps(data)[:14000])
-                      break
-                  except Exception: pass
-          PY
-      - name: Prepare five seconds of approved Tasha V2
-        run: |
-          curl -fsSL --max-time 25 'https://raw.githubusercontent.com/Feel-Malawi/malawiguide/465ee60e2c5826dce7943ab9106741eaba410361/qa/speechify-auditions/thandiwe-livingstone-tasha-v2-directed-20261209.mp3' -o /tmp/tasha.mp3
-          echo 'db79675c0cc458d99320323bf163c4636c1a7cbf82aa90eea9d9562b2533f87f  /tmp/tasha.mp3' | sha256sum -c -
-          python -m pip install --disable-pip-version-check imageio-ffmpeg==0.6.0
-          FFMPEG="$(python -c 'import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())')"
-          "$FFMPEG" -hide_banner -loglevel error -i /tmp/tasha.mp3 -t 5 -ac 1 -ar 16000 -c:a libmp3lame -b:a 64k /tmp/tasha-test.mp3
-          python - <<'PY'
-          import hashlib, base64, json
-          b=open("/tmp/tasha-test.mp3","rb").read()
-          print("AUDIO_META="+json.dumps({"bytes":len(b),"sha256":hashlib.sha256(b).hexdigest()}))
-          s=base64.b64encode(b).decode()
-          for i in range(0,len(s),800):
-              print("AUDIO_CHUNK_%05d=%s"%(i//800,s[i:i+800]))
+          import os, json, urllib.request, urllib.error
+          token = next((os.environ.get(k) for k in ("HF_TOKEN","HUGGINGFACE_TOKEN","HUGGINGFACE_API_KEY") if os.environ.get(k)),None)
+          if not token:
+              print("HF_PREFLIGHT="+json.dumps({"status":"BLOCKED","reason":"NO_CONFIGURED_CREDENTIAL"}))
+              raise SystemExit(0)
+          req=urllib.request.Request("https://huggingface.co/api/whoami-v2",headers={"Authorization":"Bearer "+token})
+          try:
+              with urllib.request.urlopen(req,timeout=15) as response:
+                  data=json.load(response)
+          except urllib.error.HTTPError as error:
+              print("HF_PREFLIGHT="+json.dumps({"status":"BLOCKED","http_status":error.code}))
+              raise SystemExit(0)
+          print("HF_PREFLIGHT="+json.dumps({"status":"ACCOUNT_READ","account_type":data.get("type"),"is_pro":data.get("isPro"),"has_orgs":bool(data.get("orgs")),"email_verified":data.get("emailVerified")}))
           PY
