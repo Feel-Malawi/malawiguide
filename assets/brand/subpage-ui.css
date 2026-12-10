@@ -64,3 +64,64 @@ body[data-fm-static="journal"] .card h3{font-family:var(--sp-display);font-weigh
 body[data-fm-static="legal"] main h1{color:var(--sp-dark);font-size:clamp(32px,5vw,55px)}
 /* Explicit reset: figure defaults must not expand the mobile collection grid. */
 #app[data-fm-subpage] .fm-sp-collection>.photo{margin:0;max-width:100%;min-width:0}
+
+/* FEEL MALAWI TRIBAL ART • candidate v1 • append to assets/brand/subpage-ui.css */
+/* No selectors match the unmarked SPA homepage. Existing geography, images and credits stay unchanged. */
+:is(#app[data-fm-subpage]:not([data-fm-subpage="home"]),body[data-fm-static]){--fm-tribal-art:url("tribal/pattern.svg");--fm-tribal-width:clamp(110px,22vw,220px);}
+:is(#app[data-fm-subpage]:not([data-fm-subpage="home"]),body[data-fm-static])[data-fm-ui-palette="lake"]{--fm-tribal-art:url("tribal/lake.svg");}
+:is(#app[data-fm-subpage]:not([data-fm-subpage="home"]),body[data-fm-static])[data-fm-ui-palette="safari"]{--fm-tribal-art:url("tribal/safari.svg");}
+:is(#app[data-fm-subpage]:not([data-fm-subpage="home"]),body[data-fm-static])[data-fm-ui-palette="mountains"]{--fm-tribal-art:url("tribal/mountains.svg");}
+:is(#app[data-fm-subpage]:not([data-fm-subpage="home"]),body[data-fm-static])[data-fm-ui-palette="culture"]{--fm-tribal-art:url("tribal/culture.svg");}
+:is(#app[data-fm-subpage]:not([data-fm-subpage="home"]),body[data-fm-static])[data-fm-ui-palette="food"]{--fm-tribal-art:url("tribal/food.svg");}
+:is(#app[data-fm-subpage]:not([data-fm-subpage="home"]),body[data-fm-static])[data-fm-ui-palette="stay"]{--fm-tribal-art:url("tribal/stay.svg");}
+:is(#app[data-fm-subpage]:not([data-fm-subpage="home"]),body[data-fm-static])[data-fm-ui-palette="history"]{--fm-tribal-art:url("tribal/history.svg");}
+:is(#app[data-fm-subpage]:not([data-fm-subpage="home"]),body[data-fm-static])[data-fm-ui-palette="music"]{--fm-tribal-art:url("tribal/music.svg");}
+:is(#app[data-fm-subpage]:not([data-fm-subpage="home"]),body[data-fm-static])[data-fm-ui-palette="journal"]{--fm-tribal-art:url("tribal/journal.svg");}
+:is(#app[data-fm-subpage]:not([data-fm-subpage="home"]),body[data-fm-static])[data-fm-ui-palette="plan"]{--fm-tribal-art:url("tribal/plan.svg");}
+:is(#app[data-fm-subpage]:not([data-fm-subpage="home"]),body[data-fm-static])[data-fm-ui-palette="map"]{--fm-tribal-art:url("tribal/plan.svg");}
+:is(#app[data-fm-subpage]:not([data-fm-subpage="home"]),body[data-fm-static])[data-fm-ui-palette="top10"]{--fm-tribal-art:url("tribal/pattern.svg");}
+:is(#app[data-fm-subpage]:not([data-fm-subpage="home"]),body[data-fm-static])[data-fm-ui-palette="news"]{--fm-tribal-art:url("tribal/pattern.svg");}
+:is(#app[data-fm-subpage]:not([data-fm-subpage="home"]),body[data-fm-static])[data-fm-ui-palette="film"]{--fm-tribal-art:url("tribal/film.svg");}
+:is(#app[data-fm-subpage]:not([data-fm-subpage="home"]),body[data-fm-static])[data-fm-ui-palette="giving"]{--fm-tribal-art:url("tribal/giving.svg");}
+:is(#app[data-fm-subpage]:not([data-fm-subpage="home"]),body[data-fm-static])[data-fm-ui-palette="live"]{--fm-tribal-art:url("tribal/live.svg");}
+/* Static flora catalogue uses the mountains palette; its actual page-specific override is below. */
+html:has(link[rel="canonical"][href$="/flora.html"]) body[data-fm-static][data-fm-ui-palette="mountains"]{--fm-tribal-art:url("tribal/flora.svg");}
+/* Chapter headings only, not repeated accommodation cards, gallery credits or navigation. */
+:is(#app[data-fm-subpage]:not([data-fm-subpage="home"]),body[data-fm-static]) :where(.wrap,.v5chapter,.mg7-article-text,.fm-m-wrap,.chapter,main,article) > h2:not(:where(.card *,figure *,nav *,[role="dialog"] *))::after {
+  content:"";display:block;width:var(--fm-tribal-width);max-width:100%;height:auto;aspect-ratio:320/144;
+  margin-block:12px 16px;background-image:var(--fm-tribal-art);background-position:left center;background-repeat:no-repeat;background-size:contain;
+  pointer-events:none;
+}
+/* Quiet visual markers on administrative/legal pages. */
+body[data-fm-static="legal"]{--fm-tribal-width:76px;--fm-tribal-art:url("tribal/pattern.svg");}
+/* Keep real diagrams readable; ornament only on their existing outer wrapper. No new data. */
+:is(#app[data-fm-subpage]:not([data-fm-subpage="home"]),body[data-fm-static]) :where(.s1-timeline,.heritage-timeline,.timeline){border-block-start:3px solid #ad4e30;}
+@media(max-width:680px){:is(#app[data-fm-subpage]:not([data-fm-subpage="home"]),body[data-fm-static]){--fm-tribal-width:clamp(110px,37vw,160px);}body[data-fm-static="legal"]{--fm-tribal-width:64px;}}
+@media print{:is(#app[data-fm-subpage]:not([data-fm-subpage="home"]),body[data-fm-static]) :where(h2)::after{display:none;}}
+
+
+/* Tribal Art coverage v2: real standalone section hierarchy and every non-home page heading. */
+#app[data-fm-subpage="operators"]{--fm-tribal-art:url("tribal/plan.svg");}
+#app[data-fm-subpage="conservation"]{--fm-tribal-art:url("tribal/giving.svg");}
+body[data-fm-static]:not([data-fm-static="legal"]) h1:not(:where(nav *,figure *,[role="dialog"] *))::after,
+#app[data-fm-subpage]:not([data-fm-subpage="home"]) h1:not(:where(nav *,figure *,[role="dialog"] *))::after,
+body[data-fm-static] :where(section,.head,.intro,.atlas-copy,.featurecopy,.forms-guide) > h2:not(:where(.card *,figure *,nav *,[role="dialog"] *))::after,
+#app[data-fm-subpage]:not([data-fm-subpage="home"]) section > h2:not(:where(.card *,figure *,nav *,[role="dialog"] *))::after{
+  content:"";display:block;width:var(--fm-tribal-width);max-width:100%;height:auto;aspect-ratio:320/144;
+  margin-block:12px 16px;background-image:var(--fm-tribal-art);background-position:left center;background-repeat:no-repeat;background-size:contain;pointer-events:none;
+}
+/* Art on dark hero panels has its own restrained paper ground, not a text overlay. */
+#app[data-fm-subpage]:not([data-fm-subpage="home"]) :is(.subhead,.mg7-article-intro,.article-head .copy,.fm-m-hero) h1::after,
+body[data-fm-static]:not([data-fm-static="legal"]) .hero h1::after{
+  background-color:#fffdf7;background-position:center;background-size:94% auto;
+}
+/* Existing dated diagrams are styled, not recreated or re-dated. */
+body[data-fm-static][data-fm-ui-palette="history"] .s1-event time::before,
+body[data-fm-static][data-fm-ui-palette="culture"] .heritage-timeline .years a b::before{
+  content:"";display:inline-block;width:.65em;height:.65em;margin-inline-end:.4em;vertical-align:.05em;
+  border:2px solid #ad4e30;background:#c78f37;transform:rotate(45deg);box-sizing:border-box;
+}
+@media print{
+  #app[data-fm-subpage]:not([data-fm-subpage="home"]) h1::after,
+  body[data-fm-static] h1::after{display:none!important;}
+}
