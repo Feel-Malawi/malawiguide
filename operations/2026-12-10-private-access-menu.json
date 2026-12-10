@@ -1,0 +1,41 @@
+{
+  "event_id": "africa-guide-private-access-menu-release-20261210",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-10T07:37:19Z",
+  "actor": "Project operator",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/91b2c47b8df46e975d2d1ca4838a963f639fca50"
+  },
+  "idempotency_key": "africa-guide-private-access-menu-release-20261210",
+  "state_after": "PARTIAL_PROVIDER_DEPLOYED_PUBLIC_ENTRANCES_AUTH_BLOCKED",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48497094885",
+    "https://github.com/Feel-Malawi/malawiguide/commit/91b2c47b8df46e975d2d1ca4838a963f639fca50"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing GitHub Pages main"
+  },
+  "detail": {
+    "decision_event_id": "africa-guide-private-access-menu-owner-20261210",
+    "release_commit": "91b2c47b8df46e975d2d1ca4838a963f639fca50",
+    "provider_deploy": "success",
+    "public_http": "NOT_VERIFIED: independent web fetch inaccessible",
+    "browser_qa": "NOT_VERIFIED",
+    "source_blobs": {
+      "index.html": "8951cd1c9a15ad68bc88d26235171d2dda07480d",
+      "design-v7.html": "630d0f8f12921f1bc7c94ac5f5c0f133ac850053",
+      "partner-access/index.html": "6812b008d4c83dda9017fcfcfc5201f0069c2760",
+      "editorial-resources/index.html": "f518d3c5445619689c823d3f109d0c8c7e9c26bb"
+    },
+    "scope": "Two public navigation entries and non-collecting disabled entrances only. No private content, working online authentication, new scheduler or paid resource. Existing local private Editorial Center is unchanged.",
+    "blocker": "Dedicated Cloudflare token DNS-only; Workers and Access API 403; private persistent runtime and authentication not verified. Local demo remains private.",
+    "budget_eur": 0
+  },
+  "next_action": "Verify live navigation and entrance pages on desktop/mobile, restore authorized private runtime access and durable storage, verify real authentication before enabling the entrances."
+}
