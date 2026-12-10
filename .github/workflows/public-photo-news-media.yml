@@ -1,0 +1,109 @@
+name: Malawi public photo news and media check
+on:
+  push:
+    branches: [qa/site-map-audit-20261210]
+    paths: [.github/workflows/public-photo-news-media.yml]
+permissions:
+  contents: read
+jobs:
+  map:
+    if: github.repository == 'Feel-Malawi/malawiguide' && github.ref == 'refs/heads/qa/site-map-audit-20261210'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Pinned map files and all route browser QA
+        run: |
+          echo 'ecca2b75fb82fdb3e676d8655945054a849c5dc889757e5501d2214b688b2943  assets/maps/malawi-basemap.svg' | sha256sum -c
+          echo '4b00623b72c7709d393c33d75b6d1312ed3689d3332f64d1f7d4b65a4d678aff  assets/maps/southeast-africa-basemap.svg' | sha256sum -c
+          echo 'ec7d7dc3f7a175da2bcfd23dbf243c7bf5589b9603b1a571429d341c03780250  culture/the-unseen/index.html' | sha256sum -c
+          echo 'e648c86419e10808336f87078109740457bbf19d77c524bb36f989c8aa5a43fc  design-v7.html' | sha256sum -c
+          echo '46e03d04346a65a726652ff48b0080c3a80f685ee901798dd5f931fe0bb57351  extraordinary-stories/index.html' | sha256sum -c
+          echo '6b1e117ee96f22e8d5189b9412f26addea8a733b2afeeb9216b7fc80c5dabd7b  flora.html' | sha256sum -c
+          echo '2ae10efd122831f884c8980e2b1da4433d9c69ba6651d1c0843a2a109a5a05e1  history.html' | sha256sum -c
+          echo '2fad34a6bb53ec092a751de8a09507a654fb7f490c989c497936f4f31840888d  index.html' | sha256sum -c
+          echo '1479f2d1fda4666a39255be24bb6fb93f8c5b68a5fc84a0768653afb1e28424e  live/live.js' | sha256sum -c
+          echo '25de20d0f26e92205247863055a05affe1a298cd5dba061c84bdceb6815c5328  wildlife.html' | sha256sum -c
+          npm install --prefix "$RUNNER_TEMP/map-qa" --no-audit --no-fund playwright@1.51.1
+          python -m http.server 8765 --directory . --bind 127.0.0.1 > "$RUNNER_TEMP/map-server.log" 2>&1 &
+          node - <<'JS'
+          const assert=require('node:assert/strict');
+          const {chromium}=require(process.env.RUNNER_TEMP+'/map-qa/node_modules/playwright');
+          const origin=process.env.MAP_QA_ORIGIN||'http://127.0.0.1:8765/';
+          const query=process.env.MAP_QA_QUERY||'';
+          const href=(file,hash='')=>origin+file+query+hash;
+          const cases=[
+           ['index.html','#/home','#mg-map-local-canvas',65],
+           ['index.html','#/attractions','#mg-map-local-canvas',65],
+           ['design-v7.html','#/home','#mg-map-local-canvas',65],
+           ['design-v7.html','#/attractions','#mg-map-local-canvas',65],
+           ...['index.html','design-v7.html'].flatMap(f=>['7','10','14','21'].map(n=>[f,'#/itineraries/'+n,'[data-fm-map="transport"]',15])),
+           ...['index.html','design-v7.html'].map(f=>[f,'#/getting-around','[data-fm-map="transport"]',15]),
+           ['wildlife.html','','[data-fm-map="wildlife"]',12],
+           ['flora.html','','[data-fm-map="flora"]',11],
+           ['culture/the-unseen/','','[data-fm-map="culture"]',3],
+           ['history.html','','[data-fm-map="history-trade"]',3],
+           ['extraordinary-stories/','','[data-fm-map="shire-hydrology"]',0]
+          ];
+          (async()=>{const browser=await chromium.launch({channel:'chrome',headless:true});let failures=[],pass=0;try{
+          for(const width of [390,1440]){
+           for(const [file,hash,selector,count] of cases){
+            const page=await browser.newPage({viewport:{width,height:900},isMobile:width===390,hasTouch:width===390});
+            page.setDefaultTimeout(12000);
+            const responses=new Set(),err=[],externalMaps=[];
+            page.on('response',r=>{if(r.status()===200&&r.url().includes('/assets/maps/'))responses.add(r.url())});
+            page.on('pageerror',e=>err.push(String(e)));
+            await page.route('**/*',r=>{const u=new URL(r.request().url());if(/openstreetmap|unpkg\.com/.test(u.hostname))externalMaps.push(u.hostname);return u.origin===new URL(origin).origin?r.continue():r.abort()});
+            try{
+             await page.goto(href(file,hash),{waitUntil:'domcontentloaded'});
+             const map=page.locator(selector);await map.waitFor({state:'visible'});await map.scrollIntoViewIfNeeded();
+             if(selector==='#mg-map-local-canvas'){
+              assert.equal(await map.locator('[data-map-local-id]').count(),65);
+              assert.equal(await map.locator('[data-map-country="Malawi"]').count(),1);
+              assert.equal(await map.locator('[data-map-lake="Lake Malawi"]').count(),1);
+              const filter=page.locator('[data-map-filter="zones"]');await filter.uncheck();assert.equal(await map.locator('[data-map-local-id]').count(),35);await filter.check();
+              const before=await map.getAttribute('viewBox');await page.locator('[data-map-zoom="in"]').click();assert.notEqual(await map.getAttribute('viewBox'),before);await page.locator('[data-map-zoom="reset"]').click();
+             }else{
+              assert.equal(await map.locator('image[data-fm-basemap="natural-earth"]').count(),1);
+              await page.waitForFunction(()=>Array.from(performance.getEntriesByType('resource')).some(e=>e.name.includes('/assets/maps/')&&e.name.endsWith('basemap.svg')),{},{timeout:10000});
+              assert(responses.size>0,'Local basemap HTTP response missing');
+              const asset=await map.locator('image').evaluate(n=>new URL(n.getAttribute('href'),document.baseURI).href);
+              const result=await page.request.get(asset);assert.equal(result.status(),200);
+              const svg=await result.text();assert(svg.includes('data-map-country="Malawi"')&&svg.includes('data-map-lake="Lake Malawi"')&&svg.includes('data-map-river="Shire"'));
+              const sel=selector.includes('culture')?'[data-fm-region-label]':'[data-fm-map-point]';
+              assert.equal(await map.locator(sel).count(),count,'marker count');
+             }
+             assert(await map.evaluate(s=>{const r=s.getBoundingClientRect();return r.width>95&&r.height>95&&r.left>=-2&&r.right<=innerWidth+2}),'map clipped or too small');
+             assert.equal(externalMaps.length,0,'unexpected external map requests');
+             assert.equal(err.length,0,err.join('\n'));
+             console.log('MAP_PASS',width,file,hash,selector,count);pass++;
+            }catch(e){const msg=[width,file,hash,selector,String(e)].join(' ');failures.push(msg);console.log('MAP_FAIL',msg)}
+            finally{await page.close()}
+           }
+           for(const file of ['index.html','design-v7.html']){
+            const page=await browser.newPage({viewport:{width,height:900},isMobile:width===390,hasTouch:width===390});page.setDefaultTimeout(15000);
+            const responses=new Set(),err=[];
+            page.on('response',r=>{if(r.status()===200&&r.url().includes('/assets/maps/'))responses.add(r.url())});
+            page.on('pageerror',e=>err.push(String(e)));
+            await page.route('**/*',r=>new URL(r.request().url()).origin===new URL(origin).origin?r.continue():r.abort());
+            try{
+             await page.goto(href(file,'#/home'),{waitUntil:'domcontentloaded'});
+             const toggle=page.locator('.ml-header-toggle');await toggle.click();
+             await page.locator('.ml-dropdown-full').click();
+             const map=page.locator('[data-fm-map="weather"]');await map.waitFor({state:'visible'});await map.scrollIntoViewIfNeeded();
+             assert.equal(await map.locator('[data-fm-map-point]').count(),16);
+             await page.waitForFunction(()=>performance.getEntriesByType('resource').some(e=>e.name.includes('/assets/maps/malawi-basemap.svg')));
+             assert(responses.size>0,'weather basemap not received');
+             await map.locator('[data-fm-map-point="likoma"]').focus();await page.keyboard.press('Enter');
+             await page.waitForFunction(()=>document.querySelector('#ml-detail')?.textContent?.includes('Likoma'));
+             assert.equal(err.length,0,err.join('\n'));
+             console.log('MAP_PASS',width,file,'weather',16);pass++;
+            }catch(e){const msg=[width,file,'weather',String(e)].join(' ');failures.push(msg);console.log('MAP_FAIL',msg)}finally{await page.close()}
+           }
+          }
+          }finally{await browser.close()}
+          console.log('MAP_SUMMARY',pass,failures.length);if(failures.length)throw Error(failures.join('\n'))
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
