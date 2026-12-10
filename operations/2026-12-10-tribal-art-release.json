@@ -1,0 +1,62 @@
+{
+  "event_id": "africa-guide-tribal-art-release-20261210",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-10T08:17:00Z",
+  "actor": "Project operator on owner-requested tribal visual harmonization",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/f503e31ddb8c97718f7a563d0b78582a6ae98ac8"
+  },
+  "idempotency_key": "africa-guide-tribal-art-release-20261210",
+  "state_after": "RELEASE_VERIFIED_SYNC_PENDING",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48502244282",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48502670313",
+    "https://api.github.com/repos/Feel-Malawi/malawiguide/pages/builds/1450523554",
+    "https://feelmalawi.com/assets/brand/subpage-ui.css"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing GitHub Pages main / https://feelmalawi.com"
+  },
+  "detail": {
+    "owner_decision": "africa-guide-v7-subpage-ui-harmonization-owner-20261209",
+    "baseline_commit": "6af2274ba058077a060edba87150a0b440e2aa67",
+    "release_commit": "f503e31ddb8c97718f7a563d0b78582a6ae98ac8",
+    "scope": "15 local decorative thematic SVG motifs, scoped shared subpage CSS, existing timeline markers; no homepage or HTML, JS, map, photographic or factual content edits; private login entrances preserved",
+    "initial_failure": "Giving Back heading selector absent on both widths; corrected scoped selector",
+    "qa": {
+      "run": 48502670313,
+      "job": 149000596578,
+      "checks": 330,
+      "failures": 0,
+      "overflow": 0,
+      "widths": [
+        390,
+        1440
+      ],
+      "standalone_pages": 19
+    },
+    "public_readback": {
+      "asset_http_200_sha256_exact": 16,
+      "html_http_200_sha256_exact": 5,
+      "revision_query": "f503e31ddb8c97718f7a563d0b78582a6ae98ac8",
+      "status": "PASS",
+      "pages_build_id": 1450523554,
+      "pages_build_status": "built",
+      "provider_reported_commit": "6af2274ba058077a060edba87150a0b440e2aa67",
+      "note": "Provider build metadata identifies previous commit; main ref and direct public bytes independently confirm new CSS and all assets."
+    },
+    "limitations": [
+      "Chromium candidate QA, not physical Safari/iPhone or full production browser replay",
+      "Thematic shared vector art, not bespoke information diagrams for every article; existing real geographic maps preserved"
+    ],
+    "cost": "EUR 0 incremental, organization net usage 0, public standard runners",
+    "new_scheduler": false
+  },
+  "next_action": "Create source-based bespoke explanatory diagrams where editorially relevant; check on physical Safari/iPhone; reconcile compact HQ receipt and mirror."
+}
