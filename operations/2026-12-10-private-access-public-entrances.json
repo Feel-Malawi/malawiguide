@@ -1,0 +1,43 @@
+{
+  "event_id": "africa-guide-private-access-public-entrances-20261210",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-10T07:38:54.048Z",
+  "actor": "Project operator reconciling concurrent owner-repository release",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/91b2c47b8df46e975d2d1ca4838a963f639fca50"
+  },
+  "idempotency_key": "africa-guide-private-access-public-entrances-20261210",
+  "state_after": "PROVIDER_DEPLOYED_PUBLIC_ENTRANCES_PRIVATE_AUTH_BLOCKED",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/commit/91b2c47b8df46e975d2d1ca4838a963f639fca50",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48497094885",
+    "https://github.com/mconforzi/HQ/commit/03dc89c454cee5d97875983cf66ec718dbbf5613"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing GitHub Pages main / https://feelmalawi.com"
+  },
+  "detail": {
+    "decision": "africa-guide-private-access-menu-owner-20261210",
+    "actual_release": "91b2c47b8df46e975d2d1ca4838a963f639fca50",
+    "concurrent_release_reconciled": true,
+    "unpublished_candidate_discarded": "637a3ce205e2d576403489b213e66fd64de19900",
+    "source_readback": "both menu entries appended once after existing links in index and design-v7; removing addition restores exact baseline text; both entrance pages have disabled username/password/sign-in, no form, no script, no preset credential, noindex",
+    "provider_deployment": "Pages run 48497094885 SUCCESS; deployment job 148982234511 reported success and environment https://feelmalawi.com/",
+    "public_independent_http": "NOT_VERIFIED web retrieval unavailable",
+    "physical_browser": "NOT_VERIFIED",
+    "private_runtime": "BLOCKED account-scope Workers/Access permissions HTTP 403, durable private storage and online login not verified",
+    "partner_status": "empty, authentication not enabled",
+    "editorial_status": "original private master and tested local backend retained; not connected to public page",
+    "privacy": "no private draft content or credentials in public release",
+    "new_scheduler": false,
+    "incremental_paid_resources": 0,
+    "ai_hq_sync": "source decision saved; compact receipt and mirror verification pending"
+  },
+  "next_action": "Recover authorized private runtime and durable storage under EUR 0; protect private Editorial Center and connect existing login pages; independently verify public rendering and authentication."
+}
