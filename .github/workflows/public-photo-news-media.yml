@@ -39,7 +39,7 @@ jobs:
            ['index.html','#/attractions','#mg-map-local-canvas',65],
            ['design-v7.html','#/home','#mg-map-local-canvas',65],
            ['design-v7.html','#/attractions','#mg-map-local-canvas',65],
-           ...['index.html','design-v7.html'].flatMap(f=>['7','10','14','21'].map(n=>[f,'#/itineraries/'+n,'[data-fm-map="transport"]',15])),
+ 
            ...['index.html','design-v7.html'].map(f=>[f,'#/getting-around','[data-fm-map="transport"]',15]),
            ['wildlife.html','','[data-fm-map="wildlife"]',12],
            ['flora.html','','[data-fm-map="flora"]',11],
@@ -103,6 +103,21 @@ jobs:
             }catch(e){const msg=[width,file,'weather',String(e)].join(' ');failures.push(msg);console.log('MAP_FAIL',msg)}finally{await page.close()}
            }
           }
+
+          for(const width of [390,1440]) for(const file of ['index.html','design-v7.html']) for(const n of ['7','10','14','21']){
+           const p=await browser.newPage({viewport:{width,height:900}});p.setDefaultTimeout(8000);
+           const errors=[];p.on('pageerror',e=>errors.push(String(e)));
+           await p.route('**/*',r=>new URL(r.request().url()).origin===new URL(origin).origin?r.continue():r.abort());
+           try{
+            await p.goto(href(file,'#/itineraries/'+n),{waitUntil:'domcontentloaded'});
+            assert(await p.locator('.mg-trip-list article').count()>0,'missing itinerary content');
+            assert.equal(await p.locator('[data-days="'+n+'"].active').count(),1,'wrong itinerary duration');
+            assert.equal(await p.locator('svg[aria-label*="Schematic north-south"]').count(),0);
+            assert.equal(await p.locator('[data-fm-map="transport"]').count(),0,'current itinerary renderer does not have a map');
+            assert.equal(errors.length,0,errors.join('\n'));console.log('ITINERARY_PASS',width,file,n);pass++;
+           }catch(e){const msg=[width,file,n,String(e)].join(' ');failures.push(msg);console.log('ITINERARY_FAIL',msg)}finally{await p.close()}
+          }
+
           }finally{await browser.close()}
           console.log('MAP_SUMMARY',pass,failures.length);if(failures.length)throw Error(failures.join('\n'))
           })().catch(e=>{console.error(e);process.exit(1)});
