@@ -125,3 +125,11 @@ body[data-fm-static][data-fm-ui-palette="culture"] .heritage-timeline .years a b
   #app[data-fm-subpage]:not([data-fm-subpage="home"]) h1::after,
   body[data-fm-static] h1::after{display:none!important;}
 }
+
+
+/* Giving Back renders a nested h2 rather than h1, and is shared with the home layout. */
+#app[data-fm-subpage="giving-back"] #fm-giving-title::after{
+  content:"";display:block;width:var(--fm-tribal-width);max-width:100%;height:auto;aspect-ratio:320/144;
+  margin-block:12px 16px;background-image:var(--fm-tribal-art);background-position:left center;background-repeat:no-repeat;background-size:contain;pointer-events:none;
+}
+@media print{#app[data-fm-subpage="giving-back"] #fm-giving-title::after{display:none!important;}}
