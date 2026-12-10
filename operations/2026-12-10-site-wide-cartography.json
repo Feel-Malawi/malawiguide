@@ -1,0 +1,151 @@
+{
+  "event_id": "africa-guide-site-wide-cartography-20261210",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-10T06:46:05.096258+00:00",
+  "actor": "Project operator on owner-requested site-wide real cartography correction",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/db67e1332359a015f73c62d6d33271dfb6c35975"
+  },
+  "idempotency_key": "africa-guide-site-wide-cartography-20261210",
+  "state_after": "STAGING_BROWSER_QA_PASS_RELEASE_CANDIDATE",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48489838695",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48489127725",
+    "https://www.naturalearthdata.com/about/terms-of-use/"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing GitHub Pages main / https://feelmalawi.com"
+  },
+  "detail": {
+    "baseline_commit": "8fd8c2378392f90bb57a8bdd041a7973df27c910",
+    "audit_files": [
+      "assets/brand/feel-malawi.js",
+      "assets/brand/subpage-ui.js",
+      "culture/masks-art/index.html",
+      "culture/the-unseen/index.html",
+      "deep-time/index.html",
+      "design-v5.html",
+      "design-v6.html",
+      "design-v7.html",
+      "editorial-policy/index.html",
+      "extraordinary-stories/index.html",
+      "flora.html",
+      "history.html",
+      "index.html",
+      "journal/index.html",
+      "journal/lake-malawi-living-world-2026-12-04/index.html",
+      "journal/mulanje-beyond-the-summit-2026-12-04/index.html",
+      "journal/music-a-country-in-rhythm/index.html",
+      "journal/music-dance-and-community/index.html",
+      "journal/music-festival-travel/index.html",
+      "journal/music-instruments/index.html",
+      "journal/music-new-voices/index.html",
+      "journal/music-peter-mawanga/index.html",
+      "journal/nyika-beyond-the-view-2026-12-01/index.html",
+      "live/live.js",
+      "taste.html",
+      "wildlife.html"
+    ],
+    "metadata_files": [
+      "assets/images/conforzi/manifest.json",
+      "assets/images/optimized-v1/manifest-destination-mobile.json",
+      "assets/images/optimized-v1/manifest-external-localized.json",
+      "assets/images/optimized-v1/manifest.json",
+      "assets/images/tribal/manifest.json",
+      "culture/masks-art/characters.json",
+      "culture/masks-art/photos.json",
+      "editorial.json",
+      "live/locations.json",
+      "photo-pack/image-rights-register.json",
+      "photo-pack/photo_manifest.json"
+    ],
+    "map_families": {
+      "main": "preserved 65 points; existing Natural Earth component",
+      "transport": "15 existing destination coordinates; 4 itineraries plus guide",
+      "weather": "16 existing forecast points and handlers",
+      "wildlife": "12 existing public destination coordinates",
+      "flora": "11 approximate locality centres",
+      "culture": "3 broad orientation labels, no ethnic boundaries",
+      "history-trade": "present-day geography, 3 named settlements, no inferred historical routes",
+      "shire-hydrology": "real Shire vector and lake shapes, no asserted barrier position"
+    },
+    "historical_maps_retained": [
+      {
+        "title": "Maravi Kingdom map c. 1650s",
+        "source": "https://commons.wikimedia.org/wiki/File:Maravi_Kingdom_map_c._1650s.svg",
+        "date": "2009-11-05",
+        "type": "historical reconstruction from cited source; not a contemporary historical map"
+      },
+      {
+        "title": "David Livingstone’s Map of Lake Malawi",
+        "source": "https://commons.wikimedia.org/wiki/File:David_Livingstone%27s_Map_of_Lake_Malawi,_Africa_(5372468299).jpg",
+        "type": "catalogued National Library of Scotland archival material"
+      }
+    ],
+    "data_sources": {
+      "countries": "9d99f26dc470fcdbd08b062c813005acbdf73ccb",
+      "lakes": "5ddced58279ea13ae5023929f135bb7ecfd12d95",
+      "rivers": "6f9d88ea3498448c7f29f458ce42a771a36bd6be"
+    },
+    "rule": "All geographic maps must use real, attributed geodata or authentic documented archival maps. Never use generative maps or hand-drawn approximations for geographic coastlines, borders, routes or location markers. Conceptual non-geographic diagrams may be clearly identified and retained. Preserve privacy-first local rendering and external detailed maps as opt-in.",
+    "new_coordinate_refs": [
+      "https://www.metmalawi.gov.mw/our-stations/47/",
+      "https://www.geonames.org/924572/",
+      "https://www.geonames.org/924705",
+      "https://www.geonames.org/search.html?country=MW&q=Mangochi",
+      "https://openadmindata.org/mw/districts/karonga-mw102/"
+    ],
+    "asset_sha256": {
+      "assets/maps/malawi-basemap.svg": "ecca2b75fb82fdb3e676d8655945054a849c5dc889757e5501d2214b688b2943",
+      "assets/maps/southeast-africa-basemap.svg": "4b00623b72c7709d393c33d75b6d1312ed3689d3332f64d1f7d4b65a4d678aff"
+    },
+    "stage_commit": "8533b9f39375af5d9d740b56a2f04609ea849a07",
+    "status": "STAGING_VERIFIED_RELEASE_CANDIDATE",
+    "qa_initial": {
+      "run": 48489127725,
+      "actual_map_cases_passed": 26,
+      "incorrect_itinerary_expectations": 16,
+      "root_cause": "Current mgItinerary renderer has no map; legacy map was dormant for itineraries. Test corrected without adding new UI."
+    },
+    "qa_corrected": {
+      "run": 48489838695,
+      "job": 148957753267,
+      "candidate": "db67e1332359a015f73c62d6d33271dfb6c35975",
+      "status": "SUCCESS",
+      "map_cases": 26,
+      "itinerary_regressions": 16,
+      "total": 42,
+      "failed": 0
+    },
+    "stage_readback": "10/10 exact bytes",
+    "public_verification": "PENDING",
+    "limitations": [
+      "Historical archive map source metadata verified; remote image decoding not included in local-only map browser test.",
+      "Chromium emulated mobile/desktop, not physical Safari.",
+      "No claim that unspecified raster images were visually inspected or AI authorship established.",
+      "Natural Earth generalised at 1:50m; not road navigation, detailed OpenStreetMap stays explicit opt-in."
+    ],
+    "rule_enforcement": "Recorded as project cartography policy; browser QA source retained on existing QA branch. No automatic global enforcement claimed.",
+    "release_hashes": {
+      "assets/maps/malawi-basemap.svg": "ecca2b75fb82fdb3e676d8655945054a849c5dc889757e5501d2214b688b2943",
+      "assets/maps/southeast-africa-basemap.svg": "4b00623b72c7709d393c33d75b6d1312ed3689d3332f64d1f7d4b65a4d678aff",
+      "culture/the-unseen/index.html": "ec7d7dc3f7a175da2bcfd23dbf243c7bf5589b9603b1a571429d341c03780250",
+      "design-v7.html": "e648c86419e10808336f87078109740457bbf19d77c524bb36f989c8aa5a43fc",
+      "extraordinary-stories/index.html": "46e03d04346a65a726652ff48b0080c3a80f685ee901798dd5f931fe0bb57351",
+      "flora.html": "6b1e117ee96f22e8d5189b9412f26addea8a733b2afeeb9216b7fc80c5dabd7b",
+      "history.html": "2ae10efd122831f884c8980e2b1da4433d9c69ba6651d1c0843a2a109a5a05e1",
+      "index.html": "2fad34a6bb53ec092a751de8a09507a654fb7f490c989c497936f4f31840888d",
+      "live/live.js": "1479f2d1fda4666a39255be24bb6fb93f8c5b68a5fc84a0768653afb1e28424e",
+      "wildlife.html": "25de20d0f26e92205247863055a05affe1a298cd5dba061c84bdceb6815c5328"
+    },
+    "new_scheduler": false,
+    "budget": "EUR 0; net GitHub usage zero at prerelease"
+  },
+  "next_action": "Verify exact provider deployment and actual public browser; keep the no-generated-geography rule; reconcile compact source-bound HQ receipt."
+}
