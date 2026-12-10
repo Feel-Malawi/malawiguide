@@ -1,0 +1,65 @@
+{
+  "event_id": "africa-guide-tribal-inline-release-20261210",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-10T19:13:15Z",
+  "actor": "Project operator on owner-requested interior artwork harmonization",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/1433535f97a0ef36a62d538fa0385159c180d814"
+  },
+  "idempotency_key": "africa-guide-tribal-inline-release-20261210",
+  "state_after": "RELEASE_VERIFIED_SYNC_PENDING",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48624803438",
+    "https://api.github.com/repos/Feel-Malawi/malawiguide/pages/builds/1452183905",
+    "https://feelmalawi.com/culture/the-unseen/"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing GitHub Pages main / https://feelmalawi.com"
+  },
+  "detail": {
+    "owner_decision": "africa-guide-v7-subpage-ui-harmonization-owner-20261209",
+    "baseline_commit": "60846edc42877fd26fd43ddc19afac772d26a567",
+    "release_commit": "1433535f97a0ef36a62d538fa0385159c180d814",
+    "scope": "21 interior SVG placements: 7 distinct symbolic or fallback illustrations redrawn, 11 factual diagrams framed with original geometric styling, 3 vocabulary cards with distinct abstract motifs. Six standalone pages and shared CSS. Homepage, text, photo references, source links, maps and flags unchanged.",
+    "placements": {
+      "culture/the-unseen/index.html": 10,
+      "flora.html": 4,
+      "wildlife.html": 2,
+      "deep-time/index.html": 2,
+      "extraordinary-stories/index.html": 2,
+      "history.html": 1
+    },
+    "qa": {
+      "run": 48624803438,
+      "job": 149432497992,
+      "checks": 330,
+      "failures": 0,
+      "widths": [
+        390,
+        1440
+      ],
+      "overflow": 0,
+      "targeted_inline_svg_checks": "passed"
+    },
+    "public_readback": {
+      "exact_files": 7,
+      "http": 200,
+      "build_id": 1452183905,
+      "build_status": "built",
+      "commit": "1433535f97a0ef36a62d538fa0385159c180d814"
+    },
+    "cost": "EUR 0; GitHub org net usage zero",
+    "limitations": [
+      "Chromium emulation rather than physical Safari/iPhone",
+      "Scientific diagrams retain original data geometry and colors; original graphic is framed rather than redrawn",
+      "No claim of new bespoke infographic for every article"
+    ],
+    "next_action": "Verify physical Safari if required and extend bespoke diagrams to articles with an identified informational need. No scheduler change."
+  }
+}
