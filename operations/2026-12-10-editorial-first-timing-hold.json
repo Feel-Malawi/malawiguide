@@ -1,0 +1,57 @@
+{
+  "event_id": "africa-guide-editorial-first-timing-hold-20261210",
+  "project_id": "africa-guide",
+  "event_type": "SYNC_OUT",
+  "occurred_at": "2026-12-10T19:04:00Z",
+  "actor": "Project operator executing OVERALL CONTROL TTT",
+  "source": {
+    "kind": "PROJECT_CHAT",
+    "ref": "Owner 10 Dec 2026: launch Timing OS at the end when the entire editorial page is ready; canonical HQ decision africa-guide-editorial-first-timing-launch-hold-owner-20261210"
+  },
+  "idempotency_key": "africa-guide-editorial-first-timing-hold-20261210",
+  "state_after": "EDITORIAL_FIRST_HOLD_CONFIG_VERIFIED_PRIVATE_RUNTIME_BLOCKED",
+  "evidence_refs": [
+    "https://github.com/mconforzi/HQ/commit/cf82513c5cc6e4c08b4d9b8e37e5edf9550f744e",
+    "https://feelmalawi.com/editorial-resources/",
+    "https://feelmalawi.com/partner-access/"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing Africa Timing OS and existing private Editorial Center"
+  },
+  "detail": {
+    "owner_decision": "africa-guide-editorial-first-timing-launch-hold-owner-20261210",
+    "scheduler_configuration": "existing task prompt updated and independently re-read; full original contract preserved as dormant for editorial/news/social; existing even-hour CAT weather cadence retained only for authorized maintenance; no new scheduler",
+    "public_entrances": "2/2 HTTP 200 and exact source-byte parity; disabled credentials, no form, no scripts, noindex",
+    "private_master": "Original canonical Library archive and latest code-only access patch recovered; master read only; no private data, credentials, or private file links included in this public metadata",
+    "test_results": {
+      "master_api": 63,
+      "approval_expansion_regressions": 4,
+      "access_routes": 21,
+      "all_pass": 88,
+      "js_syntax": "PASS",
+      "python_compile": "PASS",
+      "master_unchanged": true
+    },
+    "counts": {
+      "articles": 208,
+      "social": 520,
+      "carousels": 104,
+      "reels": 104,
+      "weeks": 104,
+      "task_requirements": 3027,
+      "available": 936,
+      "source_review": 208,
+      "missing_media": 1883,
+      "ready": 0,
+      "approved_destination_records": 0
+    },
+    "private_runtime": "BLOCKED existing scoped Cloudflare Workers/Access authorization 403 in prior verified checkpoint; durable remote storage and protected endpoint still not verified",
+    "autonomous_hold_execution": "NOT_VERIFIED scheduled run after new prompt not yet observed",
+    "paid_resources": 0
+  },
+  "next_action": "Recover authorized zero-cost private hosting with durable master custody and real authentication; integrate existing tested backend without copying private data into public repo; complete editorial production and approval before any full Timing OS launch."
+}
