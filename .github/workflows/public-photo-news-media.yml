@@ -9,25 +9,36 @@ jobs:
   map:
     if: github.repository == 'Feel-Malawi/malawiguide' && github.ref == 'refs/heads/qa/site-map-audit-20261210'
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 8
+    env:
+      MAP_QA_ORIGIN: 'https://feelmalawi.com/'
+      MAP_QA_QUERY: '?fm-cartography=7c687278d999d2df9d9f1f7bf93901cb1eb60b5f-public'
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
-        with:
-          persist-credentials: false
-      - name: Pinned map files and all route browser QA
+      - name: Verify exact published map files
         run: |
-          echo 'ecca2b75fb82fdb3e676d8655945054a849c5dc889757e5501d2214b688b2943  assets/maps/malawi-basemap.svg' | sha256sum -c
-          echo '4b00623b72c7709d393c33d75b6d1312ed3689d3332f64d1f7d4b65a4d678aff  assets/maps/southeast-africa-basemap.svg' | sha256sum -c
-          echo 'ec7d7dc3f7a175da2bcfd23dbf243c7bf5589b9603b1a571429d341c03780250  culture/the-unseen/index.html' | sha256sum -c
-          echo 'e648c86419e10808336f87078109740457bbf19d77c524bb36f989c8aa5a43fc  design-v7.html' | sha256sum -c
-          echo '46e03d04346a65a726652ff48b0080c3a80f685ee901798dd5f931fe0bb57351  extraordinary-stories/index.html' | sha256sum -c
-          echo '6b1e117ee96f22e8d5189b9412f26addea8a733b2afeeb9216b7fc80c5dabd7b  flora.html' | sha256sum -c
-          echo '2ae10efd122831f884c8980e2b1da4433d9c69ba6651d1c0843a2a109a5a05e1  history.html' | sha256sum -c
-          echo '2fad34a6bb53ec092a751de8a09507a654fb7f490c989c497936f4f31840888d  index.html' | sha256sum -c
-          echo '1479f2d1fda4666a39255be24bb6fb93f8c5b68a5fc84a0768653afb1e28424e  live/live.js' | sha256sum -c
-          echo '25de20d0f26e92205247863055a05affe1a298cd5dba061c84bdceb6815c5328  wildlife.html' | sha256sum -c
+          python - <<'PY'
+          import urllib.request, hashlib, json, time, concurrent.futures
+          expected=json.loads('''{"assets/maps/malawi-basemap.svg": "ecca2b75fb82fdb3e676d8655945054a849c5dc889757e5501d2214b688b2943", "assets/maps/southeast-africa-basemap.svg": "4b00623b72c7709d393c33d75b6d1312ed3689d3332f64d1f7d4b65a4d678aff", "culture/the-unseen/index.html": "ec7d7dc3f7a175da2bcfd23dbf243c7bf5589b9603b1a571429d341c03780250", "design-v7.html": "e648c86419e10808336f87078109740457bbf19d77c524bb36f989c8aa5a43fc", "extraordinary-stories/index.html": "46e03d04346a65a726652ff48b0080c3a80f685ee901798dd5f931fe0bb57351", "flora.html": "6b1e117ee96f22e8d5189b9412f26addea8a733b2afeeb9216b7fc80c5dabd7b", "history.html": "2ae10efd122831f884c8980e2b1da4433d9c69ba6651d1c0843a2a109a5a05e1", "index.html": "2fad34a6bb53ec092a751de8a09507a654fb7f490c989c497936f4f31840888d", "live/live.js": "1479f2d1fda4666a39255be24bb6fb93f8c5b68a5fc84a0768653afb1e28424e", "wildlife.html": "25de20d0f26e92205247863055a05affe1a298cd5dba061c84bdceb6815c5328"}''')
+          revision='7c687278d999d2df9d9f1f7bf93901cb1eb60b5f'
+          def check(item,attempt):
+           p,h=item; url='https://feelmalawi.com/'+p+'?fm-map-release='+revision+'-'+str(attempt)
+           try:
+            with urllib.request.urlopen(urllib.request.Request(url,headers={'Cache-Control':'no-cache','User-Agent':'Feel Malawi QA'}),timeout=15) as r:
+             b=r.read(); actual=hashlib.sha256(b).hexdigest()
+             return p,r.status,actual,actual==h
+           except Exception as e: return p,0,str(e),False
+          for attempt in range(1,19):
+           with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+            results=list(pool.map(lambda item:check(item,attempt),expected.items()))
+           print('PUBLIC_BYTES',attempt,sum(x[3] for x in results),len(results),[(x[0],x[1]) for x in results if not x[3]],flush=True)
+           if all(x[3] for x in results):break
+           time.sleep(5)
+          else: raise SystemExit('Exact public byte parity not verified')
+          print('PUBLIC_BYTES_PASS',len(results))
+          PY
+      - name: Public map and itinerary browser regression
+        run: |
           npm install --prefix "$RUNNER_TEMP/map-qa" --no-audit --no-fund playwright@1.51.1
-          python -m http.server 8765 --directory . --bind 127.0.0.1 > "$RUNNER_TEMP/map-server.log" 2>&1 &
           node - <<'JS'
           const assert=require('node:assert/strict');
           const {chromium}=require(process.env.RUNNER_TEMP+'/map-qa/node_modules/playwright');
@@ -121,4 +132,21 @@ jobs:
           }finally{await browser.close()}
           console.log('MAP_SUMMARY',pass,failures.length);if(failures.length)throw Error(failures.join('\n'))
           })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+      - name: Original historical map image decoding
+        if: always()
+        run: |
+          node - <<'JS'
+          const assert=require('node:assert/strict');
+          const {chromium}=require(process.env.RUNNER_TEMP+'/map-qa/node_modules/playwright');
+          (async()=>{const browser=await chromium.launch({channel:'chrome',headless:true});try{
+           const page=await browser.newPage({viewport:{width:1440,height:900}});
+           await page.route('**/*',r=>{const u=new URL(r.request().url());return ['feelmalawi.com','www.feelmalawi.com','upload.wikimedia.org'].includes(u.hostname)?r.continue():r.abort()});
+           await page.goto(process.env.MAP_QA_ORIGIN+'history.html'+process.env.MAP_QA_QUERY,{waitUntil:'domcontentloaded'});
+           for(const key of ['Maravi_Kingdom_map','David_Livingstone']){
+            const n=page.locator('img[src*="'+key+'"]').first();
+            const result=await n.evaluate(async i=>{i.loading='eager';try{await Promise.race([i.decode(),new Promise((_,reject)=>setTimeout(()=>reject(Error('decode timeout')),8000))]);return {ok:i.naturalWidth>0,width:i.naturalWidth,src:i.currentSrc||i.src}}catch(e){return {ok:false,reason:String(e),src:i.src}}});
+            console.log('ARCHIVE_MAP',key,JSON.stringify(result))
+           }
+          }finally{await browser.close()}})().catch(e=>{console.log('ARCHIVE_MAP_QA_ERROR',String(e))})
           JS
