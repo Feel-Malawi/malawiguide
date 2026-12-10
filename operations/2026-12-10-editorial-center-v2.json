@@ -1,0 +1,60 @@
+{
+  "event_id": "africa-guide-editorial-center-v2-20261210",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-10T22:51:12.250Z",
+  "actor": "Project operator on owner-approved editorial redesign",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/blob/26305498cf31a1053b530d53d88d0eeefc2a6126/editorial-resources/index.html"
+  },
+  "idempotency_key": "africa-guide-editorial-center-v2-20261210",
+  "state_after": "V2_PRIVATE_REVIEW_INSTALLED_ON_EXISTING_PAGE_LOCAL_API_VERIFIED_REMOTE_MASTER_WRITE_BLOCKED",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48631989841",
+    "https://github.com/mconforzi/HQ/blob/main/registry/project-events/ai-hq/africa-guide-editorial-first-timing-launch-hold-owner-20261210.json"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing private editorial workspace via existing Editorial Resources route"
+  },
+  "detail": {
+    "owner_decision": "africa-guide-editorial-first-timing-launch-hold-owner-20261210",
+    "release": "V2 visual studio",
+    "source_master_unchanged": true,
+    "master_sha256": "11419fc3da0f05e6fc96cd9baffac1da6883bd54be0fcc055f3575d9c8dd501d",
+    "ui_sha256": "01c220642e368d3a8169a4f53315b2f3c5c2ab30e149a1a90416f653b150ef86",
+    "private_page_revision": 3,
+    "owner_only_access_verified": true,
+    "source_counts": {
+      "articles": 208,
+      "social": 520,
+      "carousels": 104,
+      "reels": 104,
+      "weeks": 104,
+      "media_files": 21,
+      "approval_records": 2962,
+      "approved": 0
+    },
+    "checks": {
+      "chromium_ui": 25,
+      "existing_api": 63,
+      "existing_regressions": 4,
+      "master_integrity": "PASS",
+      "private_embed_readback": "EXACT_SHA256_MATCH",
+      "menu_source_link": "VERIFIED",
+      "pages_deployment": "48631989841 SUCCESS",
+      "physical_iphone": "NOT_VERIFIED",
+      "hosted_viewer_execution": "NOT_VERIFIED",
+      "local_browser_to_backend": "BLOCKED_BY_BROWSER_POLICY"
+    },
+    "private_artifacts": "V2 standalone HTML and code-only runtime package saved to private project Library; no private content in this repository",
+    "remote_master_mutation": "NOT_CONNECTED; online review generates explicit requests only",
+    "timing_os": "owner launch hold preserved; no automation mutation",
+    "budget": "EUR 0 incremental paid resources"
+  },
+  "next_action": "Verify physical device viewer and connect the existing canonical authenticated runtime for online Master approval writes under the owner hold and EUR 0."
+}
