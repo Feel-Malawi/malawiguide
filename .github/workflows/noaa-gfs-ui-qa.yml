@@ -1,0 +1,25 @@
+name: Malawi LIVE one-off public browser QA
+on:
+  push:
+    branches:
+      - qa/tribal-inline-20261210
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Validate deployed script
+        run: node --check live/live.js
+      - name: Install free browser test library
+        run: npm install --prefix "$RUNNER_TEMP/malawi-qa" --no-audit --no-fund playwright@1.51.1
+      - name: Verify interior art and subpage regressions
+        env:
+          FM_QA_SUBPAGE: "1"
+          FM_QA_SUBPAGE_ROOT: "."
+          FM_QA_SUBPAGE_SHA: 1433535f97a0ef36a62d538fa0385159c180d814
+        run: node tools/qa_public_live.cjs
