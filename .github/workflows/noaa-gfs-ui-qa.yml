@@ -1,0 +1,25 @@
+name: Malawi LIVE one-off public browser QA
+on:
+  push:
+    branches:
+      - qa/tribal-art-20261210
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Validate deployed script
+        run: node --check live/live.js
+      - name: Install free browser test library
+        run: npm install --prefix "$RUNNER_TEMP/malawi-qa" --no-audit --no-fund playwright@1.51.1
+      - name: Verify Tribal Art and existing subpage UI
+        env:
+          FM_QA_SUBPAGE: "1"
+          FM_QA_SUBPAGE_ROOT: "."
+          FM_QA_SUBPAGE_SHA: 395c13db23b0b23130b3a6bf4c73a2e559936c98
+        run: node tools/qa_public_live.cjs
