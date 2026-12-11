@@ -1,0 +1,122 @@
+{
+  "event_id": "africa-guide-prelaunch-aaa-ttt-20261212",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-11T23:15:00Z",
+  "actor": "ChatGPT / OVERALL CONTROL",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/tree/fff4b610a45ee4f45da064f169e70e9417aeeccb"
+  },
+  "idempotency_key": "africa-guide-prelaunch-aaa-ttt-20261212",
+  "state_after": "PARTIAL_RELEASE_HOLD",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "operations evidence only"
+  },
+  "evidence_refs": [
+    "https://feelmalawi.com/sitemap.xml",
+    "https://feelmalawi.com/robots.txt",
+    "https://feelmalawi.com/editorial-policy/",
+    "https://commons.wikimedia.org/wiki/File:Batis_dimorpha_-_William_Stephens_-_441329073.jpeg"
+  ],
+  "detail": {
+    "scope": [
+      "technical SEO/performance",
+      "GEO/schema",
+      "GSC/Bing/GA4",
+      "privacy/legal/copyright",
+      "prelaunch QA"
+    ],
+    "source_revision": "fff4b610a45ee4f45da064f169e70e9417aeeccb",
+    "decision_gate": "PASS scoped canonical project events; three existing subjects",
+    "constraints": {
+      "noindex": "25/25 verified; retained",
+      "timing_os": "HOLD; unchanged",
+      "editorial_center": "delegated; untouched",
+      "paid_resources": 0
+    },
+    "audit": {
+      "public_http_200_and_exact_source": 27,
+      "html_noindex": 25,
+      "sitemap_unique": 19,
+      "sitemap_targets": 19,
+      "self_canonical": 19,
+      "description": 19,
+      "jsonld": 19,
+      "jsonld_syntax_errors": 0,
+      "types": {
+        "WebPage": 9,
+        "Article": 9,
+        "CollectionPage": 1
+      },
+      "og_image": 0,
+      "static_images_alt_present": 298,
+      "static_images": 298,
+      "excluded_paths_http404": 3,
+      "scope": "static source and HTTP; browser interaction not verified"
+    },
+    "performance": {
+      "pagespeed_mobile": 429,
+      "pagespeed_desktop": 429,
+      "historical_dec08": {
+        "mobile": 90,
+        "desktop": 100,
+        "lcp_mobile_s": 3.10092,
+        "lcp_desktop_s": 0.75708
+      },
+      "raster_files": 324,
+      "raster_total_bytes": 173110884,
+      "raster_over_2MiB": 21,
+      "homepage_gzip": true
+    },
+    "integrations": {
+      "gsc": "dedicated account absent",
+      "bing": "no connection",
+      "ga4": "dedicated account connected; account summaries and accounts both empty",
+      "gsc_wizard": "payment_required; not subscribed",
+      "submission": "none",
+      "tracking_activation": "none"
+    },
+    "legal": {
+      "policy": "interim; controller, legal bases, retention, transfers, runtime consent pending",
+      "rights_register": {
+        "total": 533,
+        "review_required": 145,
+        "recorded_licence_recheck": 269,
+        "owner_archive_release_recorded": 75,
+        "acquisition_candidate_recheck": 43,
+        "restricted_review": 1
+      },
+      "restricted_reference": "wildlife.html:rows:67.photo",
+      "replacement_candidate": {
+        "source": "https://commons.wikimedia.org/wiki/File:Batis_dimorpha_-_William_Stephens_-_441329073.jpeg",
+        "author": "William Stephens",
+        "license": "CC BY 4.0",
+        "source_location": "Mulanje, Malawi",
+        "source_date": "2024-09-21",
+        "bytes": 481981,
+        "sha1": "3eb4e92e1348dfee970ae1c5e9fad6b889998b6f",
+        "download_decode": "PASS",
+        "deployment": "NOT DEPLOYED"
+      }
+    },
+    "security": {
+      "https_enforced": true,
+      "owner_2fa_notice": "unresolved verification",
+      "browser": "unavailable",
+      "headers": "HSTS, CSP, Referrer-Policy, Permissions-Policy, X-Content-Type-Options, X-Frame-Options absent on sampled home response; review compatibility"
+    },
+    "budget": {
+      "org_actions_minutes": 345,
+      "org_net_usd": 0,
+      "org_hard_caps_zero": 4,
+      "hq_personal_net_usd": 0
+    },
+    "status": "5/5 assessed; 0/5 fully closed; no production content mutation"
+  },
+  "next_action": "Close rights and privacy gate, stage validated replacement and metadata, free dedicated GSC/Bing/GA4 access, browser QA and current Lighthouse; keep noindex and HOLD; HQ source receipt only; Neon mirror not verified."
+}
