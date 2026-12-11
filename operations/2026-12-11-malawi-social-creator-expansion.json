@@ -1,0 +1,99 @@
+{
+  "event_id": "africa-guide-malawi-social-creator-expansion-20261211",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-11T07:23:56.986Z",
+  "actor": "Project operator / scoped TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/434bbf4ef8096a279290150186d4d8c559c2f98f"
+  },
+  "idempotency_key": "africa-guide-malawi-social-creator-expansion-20261211",
+  "state_after": "PARTIAL_PUBLIC_FEED_EXPANSION_BROWSER_VERIFIED",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48735608277",
+    "https://feelmalawi.com/?social=434bbf4#/social",
+    "https://www.youtube.com/feeds/videos.xml?channel_id=UC4brEIoZDtnH5TkfKq9ltmw",
+    "https://www.youtube.com/feeds/videos.xml?channel_id=UCzWi5c5YbQ_OfQyiC8han2A",
+    "https://www.youtube.com/feeds/videos.xml?channel_id=UCTmQNxHSrwxhUVYbRFXxL_Q",
+    "https://www.youtube.com/feeds/videos.xml?channel_id=UC6p7MaVDI1JBOaROhBLS5Mw"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "Existing public #social route"
+  },
+  "hierarchy": {
+    "portfolio": "personal",
+    "project": "africa-guide",
+    "macro_phase": "Website",
+    "workstream": "The Malawi Social",
+    "task": "Populate mixed creator feed",
+    "action": "Expand verified creator posts and test public route"
+  },
+  "detail": {
+    "release": {
+      "sha": "434bbf4ef8096a279290150186d4d8c559c2f98f",
+      "blob": "2ca8a86148007ea371090b544906ba362df2dd79",
+      "deploymentId": 48735608277,
+      "http": 200,
+      "exactBlobParity": true
+    },
+    "content": {
+      "before": 34,
+      "after": 54,
+      "added": 20,
+      "creators": 32,
+      "creatorsWithPosts": 13,
+      "recent30Days": 13,
+      "verifiedNewVideoOembedAndThumbnails": 20,
+      "addedSources": [
+        "Nakali Manjolo",
+        "Explore with Bertin",
+        "Blue Zebra Island Lodge, Lake Malawi",
+        "Green Safaris"
+      ]
+    },
+    "browser": {
+      "viewports": [
+        1440,
+        390
+      ],
+      "columns": [
+        4,
+        2
+      ],
+      "overflow": false,
+      "errors": 0,
+      "checkboxes": 32,
+      "clear": 0,
+      "nakaliRecent": 5,
+      "nakaliAll": 13,
+      "popup": true,
+      "actualPlayback": "NOT_VERIFIED",
+      "realSafari": "NOT_VERIFIED"
+    },
+    "reader": {
+      "unitTestsPassed": 7,
+      "configuredOfficialFeeds": 9,
+      "retrievedLastRun": 6,
+      "httpErrors": 3,
+      "unpublishedCandidates": 49,
+      "mode": "review_only_no_writes",
+      "scheduler": "not enabled"
+    },
+    "access": {
+      "metaProjectAccount": "NOT_CONNECTED",
+      "authorizedManagedFacebookPageMatch": false,
+      "instagramThirdPartyAccess": "NOT_VERIFIED"
+    },
+    "budget": {
+      "incremental": "EUR 0; four organization hard caps verified",
+      "newPaidServices": 0
+    },
+    "timing": "HOLD preserved"
+  },
+  "next_action": "Connect authorized Feel Malawi professional Meta identity and required third-party read permissions; verify remaining feed HTTP errors without excessive retries; expand reviewed native posts. Recurring refresh remains pending existing Timing OS authority; no new scheduler."
+}
