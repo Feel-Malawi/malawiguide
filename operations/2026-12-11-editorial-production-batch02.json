@@ -1,0 +1,68 @@
+{
+  "event_id": "africa-guide-editorial-ttt-production-batch02-20261211",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-11T06:01:26.360813Z",
+  "actor": "Project operator recording owner-approved scoped TTT production",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/blob/f154333ad38c1feb16d6e8fd033a592e7cedd485/operations/2026-12-11-editorial-website-ttt.json"
+  },
+  "idempotency_key": "africa-guide-editorial-ttt-production-batch02-20261211",
+  "state_after": "PARTIAL_PRIVATE_MEDIA_AND_ARTICLE_DRAFTS_SAVED_CANONICAL_MERGE_BLOCKED",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/commit/f154333ad38c1feb16d6e8fd033a592e7cedd485",
+    "https://github.com/mconforzi/HQ/blob/main/registry/project-events/ai-hq/africa-guide-editorial-first-timing-launch-hold-owner-20261210.json"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing private editorial Master and Gallery V5"
+  },
+  "detail": {
+    "decision_gate": "PASS aihq-ttt-lll-owner-decision-20261128",
+    "base_master_sha256": "11419fc3da0f05e6fc96cd9baffac1da6883bd54be0fcc055f3575d9c8dd501d",
+    "previous_candidate_sha256": "72033ab100880da1d448b1b2391a594ede401a002f314d6218cad94064dc9555",
+    "private_production": {
+      "panels": {
+        "sha256": "3fd84059a413b9bc7f9e2aaf3ea81005d90790e5de9c140653c7648003d37be6",
+        "manifest_sha256": "6524dc4dbd866b2988a47d389871e7ff67cbeedddc63be3780b845446879d0e2",
+        "count": 68,
+        "distinct_carousels": 68,
+        "dimensions": "1080x1350",
+        "co_owned": 44,
+        "exclusive": 24,
+        "prior_evidence_skipped": 2,
+        "unique_exact_open_requirement_matches": 68,
+        "verified_jpeg_and_zip_integrity": true,
+        "visual_sample_reviewed": 6,
+        "approval": "NOT_APPROVED",
+        "browser": "BLOCKED_BY_ADMINISTRATOR; not certified"
+      },
+      "articles": {
+        "sha256": "7e31191cb3a01c7c6965108a9af3a6798bf71778dcada44252a7a6cd2e701d5a",
+        "count": 4,
+        "original_words": 510,
+        "expanded_words": 1359,
+        "full_source_pages_reviewed": 9,
+        "source_conflicts_excluded": true,
+        "local_review_pending": true
+      },
+      "library_readback": "both artifacts exact SHA-256 match",
+      "canonical_master_write": "BLOCKED current_version_number not exposed; no overwrite",
+      "approval_changes": 0,
+      "reels_without_video": "not produced or queued",
+      "existing_gallery": "V5 verified page blocks; no edit to current review surface; private full reference exceeds available read limit"
+    },
+    "constraints": {
+      "timing_os": "HOLD preserved",
+      "noindex": "not changed",
+      "public_release": "none",
+      "incremental_paid_resources": 0,
+      "github_billing_preflight": "net zero, four hard caps zero"
+    }
+  },
+  "next_action": "Reconcile private draft assets and four body patches against exact current Master once supported version-checked write is available; complete remaining full carousels, verify source claims and obtain owner destination approvals. Keep Gallery V5 and Timing OS hold. Complete existing mirror reconciliation."
+}
