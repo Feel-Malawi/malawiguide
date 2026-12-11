@@ -1,0 +1,53 @@
+{
+  "event_id": "africa-guide-malawi-social-v5-source-recovery-20261211",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-11T06:15:20.759Z",
+  "actor": "Project operator executing owner-approved TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/ceb609484f88bc3d3ce0eb5b6e8bce5c4e0ae85f"
+  },
+  "idempotency_key": "africa-guide-malawi-social-v5-source-recovery-20261211",
+  "state_after": "PARTIAL_SOURCE_RECOVERY_AND_LEGACY_ROUTE_FIX_CANDIDATE",
+  "evidence_refs": [
+    "https://feelmalawi.com/?v=5#social",
+    "https://feelmalawi.com/design-v7.html#social",
+    "https://www.youtube.com/feeds/videos.xml?channel_id=UCPNJ9AjoHqgl8DxDiyV_Jyg",
+    "https://www.youtube.com/feeds/videos.xml?channel_id=UCpz3WpwvkZ7s3jHy62yr3TA",
+    "https://www.youtube.com/feeds/videos.xml?channel_id=UC3pji1ymYDFT_Q0Hc9bx1dQ"
+  ],
+  "detail": {
+    "baseline": {
+      "main": "ceb609484f88bc3d3ce0eb5b6e8bce5c4e0ae85f",
+      "indexBlob": "3e0c941459910980d42a34e8c430d0725bed834b",
+      "legacyBlob": "630d0f8f12921f1bc7c94ac5f5c0f133ac850053",
+      "liveHTTP": 200,
+      "liveIndexBlob": "3e0c941459910980d42a34e8c430d0725bed834b",
+      "legacyRouteWasOld": true
+    },
+    "candidate": {
+      "posts": 34,
+      "additionalPosts": 21,
+      "accounts": 28,
+      "sourceCoverage": 9,
+      "recent": 5,
+      "officialFeedsRetrieved": 5,
+      "rawEntries": 75,
+      "thumbnailOembedChecksPassed": 21,
+      "syntaxBlocks": 11,
+      "routeTests": 7,
+      "adapterTests": 7,
+      "expectedIndexBlob": "e0b5d9b58c6eae58d01d615cb99dab32ec440e8f",
+      "expectedLegacyBlob": "615a71865e0c9ca3cd2a59116ef25d7520525c98"
+    },
+    "constraints": {
+      "budget": "EUR 0; four organization hard caps verified; no paid services or scheduler",
+      "timing": "HOLD preserved",
+      "privateContent": "none",
+      "productionCandidateNotYetVerified": true
+    },
+    "remaining": "Instagram/Facebook automatic acquisition, full browser verification, scheduled refresh after hold removal, mirror/projection readback"
+  },
+  "next_action": "Verify exact deployed source, legacy route and fresh content; retain existing scheduler hold. Later connect authorized social source accounts; use read-only candidate importer."
+}
