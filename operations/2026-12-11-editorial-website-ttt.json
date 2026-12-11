@@ -1,0 +1,107 @@
+{
+  "event_id": "africa-guide-editorial-website-ttt-20261211",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-11T00:47:44Z",
+  "actor": "Project operator recording owner-approved scoped TTT execution",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/8198fef8568c6e015aa8662d255be1e1e33d8cb3"
+  },
+  "idempotency_key": "africa-guide-editorial-website-ttt-20261211",
+  "state_after": "PARTIAL_PRIVATE_EDITORIAL_DELTA_VERIFIED_PUBLIC_AUDIT_NO_RELEASE",
+  "evidence_refs": [
+    "https://feelmalawi.com/sitemap.xml",
+    "https://github.com/Feel-Malawi/malawiguide/blob/8198fef8568c6e015aa8662d255be1e1e33d8cb3/photo-pack/image-rights-register.json",
+    "https://commons.wikimedia.org/wiki/File:Batis_dimorpha_-_William_Stephens_-_441329073.jpeg"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing public site and private editorial owner storage"
+  },
+  "detail": {
+    "selected_tasks": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      19,
+      20,
+      21,
+      22,
+      33,
+      34,
+      35,
+      36,
+      37
+    ],
+    "decision_gate": "PASS aihq-ttt-lll-owner-decision-20261128",
+    "private_delta": {
+      "base_master_sha256": "11419fc3da0f05e6fc96cd9baffac1da6883bd54be0fcc055f3575d9c8dd501d",
+      "delta_sha256": "fb54b68d0418d44202663d05631a06525ea27f2a6b5082139a4b80be539a5619",
+      "packet_sha256": "efd1eb882d5722863f556f64079e459f76245e1024e12806b4e4e47ef0986524",
+      "candidate_sha256": "72033ab100880da1d448b1b2391a594ede401a002f314d6218cad94064dc9555",
+      "private_library_readback": "PASS exact SHA-256 both artifacts",
+      "canonical_merge": "BLOCKED_VERSION_PRECONDITION_NOT_AVAILABLE",
+      "articles": 208,
+      "social": 520,
+      "expanded_drafts": 6,
+      "new_source_associations": 11,
+      "visual_briefs_reconciled": 601,
+      "requirement_associations": 673,
+      "remaining_reconcile": 1439,
+      "orphans": 192,
+      "missing_media_requirements": 1883,
+      "source_reviews_pending": 208,
+      "carousels": 104,
+      "slides": 530,
+      "reels": 104,
+      "scenes": 521,
+      "supplementary_draft_graphics": 2,
+      "approval_records": 2962,
+      "approvals_changed": 0,
+      "tests": "4/4 original approval and expansion regression tests pass on candidate"
+    },
+    "public_audit": {
+      "revision": "8198fef8568c6e015aa8662d255be1e1e33d8cb3",
+      "pages_build_id": 1452893590,
+      "http_ok": 22,
+      "byte_parity": 22,
+      "sitemap_routes": 19,
+      "structured_data_syntax_errors": 0,
+      "noindex": 22,
+      "real_playback": "NOT_VERIFIED",
+      "safari": "NOT_VERIFIED",
+      "concierge_current_browser": "NOT_VERIFIED",
+      "analytics_property": "NOT_VERIFIED empty dedicated list",
+      "search_console": "dedicated property access not verified",
+      "bing": "NOT_VERIFIED"
+    },
+    "rights": {
+      "registry_records": 533,
+      "review_required": 145,
+      "restricted_review": 1,
+      "recorded_licence_recheck": 269,
+      "owner_archive_release_recorded": 75,
+      "acquisition_candidates": 43,
+      "batis_candidate": "source and original JPEG decoded, local script syntax 2/2; not deployed; registry unchanged",
+      "missing_exact_accommodation_photos": 4
+    },
+    "constraints": {
+      "timing_os": "HOLD preserved; no change",
+      "noindex": "retained",
+      "publication": "none",
+      "budget": "EUR 0; preflight GitHub net zero, four hard caps zero",
+      "privacy": "controller identity, tracking and consent review, security headers, MFA/DNSSEC and final browser QA unresolved"
+    }
+  },
+  "next_action": "Merge private editorial delta only with verified canonical version precondition; complete remaining sources and media, obtain destination reviews, stage and verify authentic photo replacement, complete real browser and indexing gates. No scheduling or release of noindex."
+}
