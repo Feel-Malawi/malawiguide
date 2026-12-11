@@ -1,0 +1,87 @@
+{
+  "event_id": "africa-guide-malawi-social-native-instagram-20261211",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-11T08:09:48.133Z",
+  "actor": "Project operator / scoped TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/f237c57c0e1a8da51cbccf005f789f8711d9580d"
+  },
+  "idempotency_key": "africa-guide-malawi-social-native-instagram-20261211",
+  "state_before": "PARTIAL_PUBLIC_RELEASE_BROWSER_VERIFIED_META_REFRESH_PENDING",
+  "state_after": "PARTIAL_NATIVE_INSTAGRAM_RENDERING_VERIFIED_DISCOVERY_PENDING",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48741822756",
+    "https://feelmalawi.com/?social=f237c57#/social",
+    "https://developers.facebook.com/docs/graph-api/reference/oembed-post/",
+    "https://bluezebra.mw/",
+    "https://www.instagram.com/reel/Ct10NHcg8EW/"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "Existing public #social route"
+  },
+  "hierarchy": {
+    "portfolio": "personal",
+    "project": "africa-guide",
+    "macro_phase": "Website",
+    "workstream": "The Malawi Social",
+    "task": "Restore native social media",
+    "action": "Verified official Instagram rendering and five original posts"
+  },
+  "detail": {
+    "release": {
+      "sha": "f237c57c0e1a8da51cbccf005f789f8711d9580d",
+      "blob": "8b965cee5427b0a91a29d824748f5723658cf0b9",
+      "deploymentId": 48741822756,
+      "conclusion": "success",
+      "publicHttp": 200,
+      "exactBlobParity": true
+    },
+    "content": {
+      "before": 54,
+      "after": 59,
+      "instagramBefore": 2,
+      "instagramAfter": 7,
+      "newUndatedArchivePosts": 5,
+      "accounts": 32,
+      "creatorsWithPosts": 13,
+      "recent30Days": 13
+    },
+    "browser": {
+      "viewports": [
+        1440,
+        390
+      ],
+      "instagramCards": 7,
+      "hostCount": 7,
+      "firstOriginalAccountVisible": true,
+      "firstOriginalImages": 5,
+      "originalFallbacks": 7,
+      "consentOffIframes": 0,
+      "dialogNativeEmbed": true,
+      "overflow": false,
+      "errors": 0,
+      "allFiveNewPostsIndividuallyRenderedInPreflight": true,
+      "actualReelPlayback": "NOT_VERIFIED",
+      "actualSafari": "NOT_VERIFIED"
+    },
+    "access": {
+      "metaOembed": "Tokenless official API HTTP 200; no app review required for individual eligible public posts",
+      "managedFacebookPagesChecked": 9,
+      "projectPageMatch": false,
+      "instagramDiscovery": "NOT_AUTHORIZED",
+      "tiktokPublicCreatorOembed": "4 HTTP 200; browser did not expose rendered videos; no imports"
+    },
+    "budget": {
+      "incremental": "EUR 0; four organization hard caps verified; HQ current net usage 0",
+      "paidServicesAdded": 0
+    },
+    "timing": "HOLD preserved"
+  },
+  "next_action": "Connect project-owned Meta identity and obtain required third-party discovery permissions; retain official native post embeds and existing review-only importer. No new scheduler or automatic publishing. Reconcile HQ mirror/projections through existing authorized checkpoint."
+}
