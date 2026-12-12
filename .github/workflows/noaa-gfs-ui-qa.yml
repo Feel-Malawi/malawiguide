@@ -1,0 +1,33 @@
+name: Malawi LIVE one-off public browser QA
+on:
+  push:
+    branches: [qa/prelaunch-quality-20261212]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Install existing free browser QA tooling and local Lighthouse
+        run: npm install --prefix "$RUNNER_TEMP/malawi-qa" --no-audit --no-fund playwright@1.51.1 lighthouse@12.8.2
+      - name: Install WebKit for Safari-engine emulation
+        continue-on-error: true
+        run: "$RUNNER_TEMP/malawi-qa/node_modules/.bin/playwright" install --with-deps webkit
+      - name: Verify live public site, optimized photos and local consent in Chromium and WebKit
+        run: node tools/qa_public_live.cjs
+      - name: Run Lighthouse locally on the existing runner (no PageSpeed API key)
+        if: always()
+        run: |
+          set +e
+          LH="$RUNNER_TEMP/malawi-qa/node_modules/.bin/lighthouse"
+          for mode in mobile desktop; do
+            if [ "$mode" = desktop ]; then preset="--preset=desktop"; else preset=""; fi
+            "$LH" https://feelmalawi.com/ $preset --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" --only-categories=performance,accessibility,best-practices,seo --output=json --output-path="$RUNNER_TEMP/lh-$mode.json" --quiet
+            if [ -f "$RUNNER_TEMP/lh-$mode.json" ]; then
+              node -e 'const x=require(process.argv[1]);console.log("LH_RESULT",JSON.stringify({mode:process.argv[2],runtimeError:x.runtimeError||null,scores:Object.fromEntries(Object.entries(x.categories||{}).map(([k,v])=>[k,v.score==null?null:Math.round(v.score*100)])),lcp:x.audits?.["largest-contentful-paint"]?.numericValue,cls:x.audits?.["cumulative-layout-shift"]?.numericValue,tbt:x.audits?.["total-blocking-time"]?.numericValue,finalUrl:x.finalDisplayedUrl||x.finalUrl}))' "$RUNNER_TEMP/lh-$mode.json" "$mode"
+            else echo "LH_NOT_VERIFIED $mode"; fi
+          done
