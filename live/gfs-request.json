@@ -1,4 +1,4 @@
 {
-  "request_id": "gfs-20261210-08CAT",
-  "purpose": "Scheduled read-only NOAA GFS export"
+  "request_id": "gfs-20261212-23CAT-manual-recovery",
+  "purpose": "Read-only recovery of missed weather maintenance; no editorial distribution"
 }
