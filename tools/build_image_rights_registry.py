@@ -81,7 +81,7 @@ def build():
         parser=FigureScan();parser.feed((ROOT/p).read_text())
         for i,f in enumerate(parser.items):
             credit=' '.join(x for x in f['text'] if x);links=f['links'];licence_url=next((x for x in links if 'creativecommons.org/' in x),'')
-            licence=next(iter(re.findall(r'CC BY(?:-SA|-NC|-ND)*(?:\s+[0-9.]+)?|CC0(?:\s+[0-9.]+)?|Public domain|Pexels License|Unsplash License',credit,re.I)),'')
+            licence=next(iter(re.findall(r'CC BY(?:-SA|-NC|-ND)*(?:\s+[0-9.]+)?(?:\s+(?:IGO|DE))?|CC0(?:\s+[0-9.]+)?|Public domain|Pexels License|Unsplash License',credit,re.I)),'')
             for j,im in enumerate(f['images']):
                 src=im.get('src','')
                 if not src or src.endswith('.svg'):continue

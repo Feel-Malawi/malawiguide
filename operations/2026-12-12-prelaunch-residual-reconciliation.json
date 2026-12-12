@@ -1,0 +1,3225 @@
+{
+  "event_id": "africa-guide-prelaunch-residual-reconciliation-20261212",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-12T17:09:44.508645+00:00",
+  "actor": "ChatGPT / OVERALL CONTROL",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/tree/916f68dd2396b6c8876d2dfd0bacfd6cf47f9610"
+  },
+  "idempotency_key": "africa-guide-prelaunch-residual-reconciliation-20261212",
+  "parent_event_id": "africa-guide-prelaunch-quality-copyright-20261212",
+  "state_after": "SOURCE_CANDIDATE_TESTED_RELEASE_READBACK_PENDING",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/blob/916f68dd2396b6c8876d2dfd0bacfd6cf47f9610/operations/2026-12-12-prelaunch-quality-copyright.json",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/48968494088"
+  ],
+  "detail": {
+    "scope_tasks": [
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "decision_gates": {
+      "feel-malawi-domain-launch": "africa-guide-feel-malawi-domain-launch-owner-20261208",
+      "editorial-first-timing-launch": "africa-guide-editorial-first-timing-launch-hold-owner-20261210",
+      "v7-photo-location-integrity": "africa-guide-v7-photo-legal-protection-owner-20261209",
+      "website-media-autoplay": "africa-guide-website-media-autoplay-owner-20261208"
+    },
+    "two_factor_authentication": {
+      "feelmalawi-hue": true,
+      "mconforzi": true
+    },
+    "commons": {
+      "reconciled": 113,
+      "outcomes": {
+        "DERIVATIVE_PROVENANCE_REVIEW": 6,
+        "ATTRIBUTION_PATCH_TESTED": 52,
+        "PUBLIC_DOMAIN_JURISDICTION_REVIEW": 7,
+        "NORMALIZED_MATCH": 19,
+        "AUTHOR_EVIDENCE_REVIEW": 29
+      },
+      "records": [
+        {
+          "reference": "culture/masks-art/index.html:figure:15:image:1",
+          "identity": "local_derivative_provenance_needs_review",
+          "source": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_2010.41_Elvis_Mask_for_Nyau_Society.jpg",
+          "asset": "../../assets/images/masks-art/atlas/nyau-elvis-480.jpg",
+          "existing_credit": "Face mask Elvis mask for Nyau society Chewa / Nyau Malawi Photo credit & source Brooklyn Museum · CC BY 3.0 . Resized for display. Open photograph ↗",
+          "existing_licence": "CC BY 3.0",
+          "source_artist": "Unknown author Unknown author",
+          "source_licence": "CC BY 3.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by/3.0",
+          "status": "DERIVATIVE_PROVENANCE_REVIEW",
+          "source_page_id": 22510412,
+          "source_sha1": "5e1a66a992814168027b202781d8541ea6742112",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "culture/masks-art/index.html:figure:26:image:1",
+          "identity": "local_derivative_provenance_needs_review",
+          "source": "https://commons.wikimedia.org/wiki/File:Samson_Kambalu.jpg",
+          "asset": "../../assets/images/masks-art/samson-kambalu-800.jpg",
+          "existing_credit": "Samson Kambalu, still from a Scotland Malawi Partnership video. Scotland Malawi Partnership (individual photographer unrecorded) · CC BY-SA 4.0 . Resized and JPEG-compressed; no cropping, filters or enlargement.",
+          "existing_licence": "CC BY-SA 4.0",
+          "source_artist": "Unknown author Unknown author",
+          "source_licence": "CC BY-SA 4.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "status": "DERIVATIVE_PROVENANCE_REVIEW",
+          "source_page_id": 163177120,
+          "source_sha1": "11ca127bb958dd775327677f4600506da8dc9755",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "culture/the-unseen/index.html:figure:11:image:1",
+          "identity": "local_derivative_provenance_needs_review",
+          "source": "https://commons.wikimedia.org/wiki/File:Gule_Wamkulu_mask.jpg",
+          "asset": "../../assets/images/masks-art/gule-mask-1600.jpg",
+          "existing_credit": "Chewa mask exhibited at Michigan State University Museum Rachael Zylstra · CC BY 2.0 · Original photograph ↗ · View source",
+          "existing_licence": "CC BY 2.0",
+          "source_artist": "Rachael Zylstra from East Lansing, USA",
+          "source_licence": "CC BY 2.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by/2.0",
+          "status": "DERIVATIVE_PROVENANCE_REVIEW",
+          "source_page_id": 15409996,
+          "source_sha1": "79a1af403ee468ffe2be5214af894a7a004646bb",
+          "credit_alias_match": true,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "culture/the-unseen/index.html:figure:17:image:1",
+          "identity": "local_derivative_provenance_needs_review",
+          "source": "https://commons.wikimedia.org/wiki/File:Mount_Mulanje.jpg",
+          "asset": "../../assets/images/tribal/heritage-photo-01.webp",
+          "existing_credit": "Mount Mulanje, southern Malawi · africankelli · CC BY 2.0 · Original image, displayed responsively. · View source · Resized and encoded as WebP; same photograph.",
+          "existing_licence": "CC BY 2.0",
+          "source_artist": "africankelli africankelli",
+          "source_licence": "CC BY 2.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by/2.0",
+          "status": "DERIVATIVE_PROVENANCE_REVIEW",
+          "source_page_id": 4371372,
+          "source_sha1": "112c208a4a113f8ceb58e12da8f5b5427986e733",
+          "credit_alias_match": true,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "culture/the-unseen/index.html:figure:2:image:1",
+          "identity": "local_derivative_provenance_needs_review",
+          "source": "https://commons.wikimedia.org/wiki/File:Mount_Mulanje.jpg",
+          "asset": "../../assets/images/tribal/heritage-photo-01.webp",
+          "existing_credit": "Mount Mulanje, southern Malawi · africankelli · CC BY 2.0 · Original image, displayed responsively. · View source · Resized and encoded as WebP; same photograph.",
+          "existing_licence": "CC BY 2.0",
+          "source_artist": "africankelli africankelli",
+          "source_licence": "CC BY 2.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by/2.0",
+          "status": "DERIVATIVE_PROVENANCE_REVIEW",
+          "source_page_id": 4371372,
+          "source_sha1": "112c208a4a113f8ceb58e12da8f5b5427986e733",
+          "credit_alias_match": true,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "culture/the-unseen/index.html:figure:32:image:1",
+          "identity": "local_derivative_provenance_needs_review",
+          "source": "https://commons.wikimedia.org/wiki/File:Malawi_Village.jpg",
+          "asset": "../../assets/images/tribal/heritage-photo-11.webp",
+          "existing_credit": "Village landscape in Malawi, 2006 Dr. Ondřej Havelka · CC BY-SA 4.0 · Original photograph ↗ · View source · Resized and encoded as WebP; same photograph.",
+          "existing_licence": "CC BY-SA 4.0",
+          "source_artist": "Dr. Ondřej Havelka (cestovatel)",
+          "source_licence": "CC BY-SA 4.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "status": "DERIVATIVE_PROVENANCE_REVIEW",
+          "source_page_id": 130531080,
+          "source_sha1": "3629622841aa490e1c8c62ae0dd9d2c010b41443",
+          "credit_alias_match": true,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "deep-time/index.html:figure:19:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Chongoni_Rock-Art_Area-110124.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Chongoni_Rock-Art_Area-110124.jpg",
+          "existing_credit": "White-painted animal figures at Chongoni Photograph · Lazare Eloundou Assomo / UNESCO / Wikimedia Commons · Original source ↗ See license on source page",
+          "existing_licence": "",
+          "source_artist": "Lazare Eloundou Assomo",
+          "source_licence": "CC BY-SA 3.0 igo",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 58155424,
+          "source_sha1": "de1b15c7527a3adb34669e8b7200e85c796bba03",
+          "credit_alias_match": true,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "deep-time/index.html:figure:2:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Nyika_typical.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/d/de/Nyika_typical.jpg",
+          "existing_credit": "Grasslands and forest patches of Nyika Plateau · Dr. Thomas Wagner · CC BY-SA 3.0 · original image, displayed responsively",
+          "existing_licence": "CC BY-SA 3.0",
+          "source_artist": "Dr. Thomas Wagner, Environmental and Agricultural Consulting and Research",
+          "source_licence": "CC BY-SA 3.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 3280409,
+          "source_sha1": "b56975e9d3f588eabd754049f41d11703cc166d5",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "deep-time/index.html:figure:3:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Lake_Malawi_seen_from_orbit.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/0/05/Lake_Malawi_seen_from_orbit.jpg",
+          "existing_credit": "Lake Malawi photographed from orbit · NASA / Johnson Space Center · Public domain (US) · original image, displayed responsively",
+          "existing_licence": "Public domain",
+          "source_artist": "National Aeronautics and Space Administration (NASA)",
+          "source_licence": "Public domain",
+          "source_licence_url": null,
+          "status": "PUBLIC_DOMAIN_JURISDICTION_REVIEW",
+          "source_page_id": 400284,
+          "source_sha1": "dc61dc651021746298b1c3c027209e6235bcfd51",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "deep-time/index.html:figure:7:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Mount_Mulanje.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/6/60/Mount_Mulanje.jpg",
+          "existing_credit": "Mount Mulanje, Malawi · africankelli · CC BY 2.0 · original image, displayed responsively",
+          "existing_licence": "CC BY 2.0",
+          "source_artist": "africankelli africankelli",
+          "source_licence": "CC BY 2.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by/2.0",
+          "status": "NORMALIZED_MATCH",
+          "source_page_id": 4371372,
+          "source_sha1": "112c208a4a113f8ceb58e12da8f5b5427986e733",
+          "credit_alias_match": true,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "extraordinary-stories/index.html:figure:11:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Malawisaurus_01.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Malawisaurus_01.jpg",
+          "existing_credit": "Photographic reference · Malawisaurus display at Karonga Museum. Credit: Alexander Bernardi (Alexander Leisser) ↗ · BY-SA 4.0 .",
+          "existing_licence": "",
+          "source_artist": "Alexander Leisser",
+          "source_licence": "CC BY-SA 4.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 48046244,
+          "source_sha1": "a7ca2677ca62cf88e203c9cab497773601cab1b0",
+          "credit_alias_match": true,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "extraordinary-stories/index.html:figure:12:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Likoma_Island_Cathedral_-_Malawi.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Likoma_Island_Cathedral_-_Malawi.jpg",
+          "existing_credit": "Photographic reference · St Peter’s Cathedral, Likoma Island, 2012. Credit: TravelingOtter ↗ · BY-SA 2.0 .",
+          "existing_licence": "",
+          "source_artist": "TravelingOtter",
+          "source_licence": "CC BY-SA 2.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 160864060,
+          "source_sha1": "40a716fd93fb24ecc90b2ca5cd8cff5c82ab6929",
+          "credit_alias_match": true,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "extraordinary-stories/index.html:figure:15:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Liwonde_NP_crocodiles.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Liwonde_NP_crocodiles.jpg",
+          "existing_credit": "Contextual photograph · Nile crocodiles at Liwonde, 2007; not the animal involved in the incident. Credit: Moongateclimber (attributed by Commons) ↗ · CC BY-SA 2.5 .",
+          "existing_licence": "CC BY-SA 2.5",
+          "source_artist": "No machine-readable author provided. Moongateclimber assumed (based on copyright claims).",
+          "source_licence": "CC BY-SA 3.0",
+          "source_licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "status": "AUTHOR_EVIDENCE_REVIEW",
+          "source_page_id": 1838968,
+          "source_sha1": "ad5e7ba1849f8cc2df5ded59d35faf180a6c6df5",
+          "credit_alias_match": false,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "extraordinary-stories/index.html:figure:17:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Gule_Wamkulu.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/0/08/Gule_Wamkulu.jpg",
+          "existing_credit": "Photographic reference · Gule Wamkulu performance, 2016; contextual photograph. Credit: Twiggalite ↗ · BY-SA 4.0 .",
+          "existing_licence": "",
+          "source_artist": "Twiggalite",
+          "source_licence": "CC BY-SA 4.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 55008313,
+          "source_sha1": "a190cda71e4ed0ada59cce82f47082e2053512b8",
+          "credit_alias_match": true,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "extraordinary-stories/index.html:figure:18:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Mount_Mulanje.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/6/60/Mount_Mulanje.jpg",
+          "existing_credit": "Photographic reference · Mount Mulanje, photographed in 2008. Not an image of the disappearance. Credit: africankelli ↗ · BY 2.0 .",
+          "existing_licence": "",
+          "source_artist": "africankelli africankelli",
+          "source_licence": "CC BY 2.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by/2.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 4371372,
+          "source_sha1": "112c208a4a113f8ceb58e12da8f5b5427986e733",
+          "credit_alias_match": true,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "extraordinary-stories/index.html:figure:19:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Mount_Mulanje.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/6/60/Mount_Mulanje.jpg",
+          "existing_credit": "Photographic reference · Mount Mulanje, photographed in 2008. Not an image of the disappearance. Credit: africankelli ↗ · BY 2.0 .",
+          "existing_licence": "",
+          "source_artist": "africankelli africankelli",
+          "source_licence": "CC BY 2.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by/2.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 4371372,
+          "source_sha1": "112c208a4a113f8ceb58e12da8f5b5427986e733",
+          "credit_alias_match": true,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "extraordinary-stories/index.html:figure:21:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Mount_Mulanje.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/6/60/Mount_Mulanje.jpg",
+          "existing_credit": "Photographic reference · Mount Mulanje, photographed in 2008. Not an image of the disappearance. Credit: africankelli ↗ · BY 2.0 .",
+          "existing_licence": "",
+          "source_artist": "africankelli africankelli",
+          "source_licence": "CC BY 2.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by/2.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 4371372,
+          "source_sha1": "112c208a4a113f8ceb58e12da8f5b5427986e733",
+          "credit_alias_match": true,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "extraordinary-stories/index.html:figure:25:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Hastings_Banda_%28cropped%29.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Hastings_Banda_%28cropped%29.jpg",
+          "existing_credit": "Photographic reference · Archival portrait of Malawi’s first president; cropped version. Credit: National Archives of Malawi ↗ · BY-SA 4.0 .",
+          "existing_licence": "",
+          "source_artist": "National Archives of Malawi",
+          "source_licence": "CC BY-SA 4.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 56581481,
+          "source_sha1": "88403ecffbdbc70e21e897b67d35c4fced7d3ad5",
+          "credit_alias_match": true,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "extraordinary-stories/index.html:figure:2:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:HMS-Gwendolen.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/9/96/HMS-Gwendolen.jpg",
+          "existing_credit": "Archival reference · HMS Gwendolen on Lake Nyasa, circa 1910. US public-domain status recorded; source-country rights require confirmation. Credit: Unknown photographer ↗ · Public domain (US) .",
+          "existing_licence": "Public domain",
+          "source_artist": "Unknown author Unknown author",
+          "source_licence": "Public domain",
+          "source_licence_url": null,
+          "status": "AUTHOR_EVIDENCE_REVIEW",
+          "source_page_id": 127589972,
+          "source_sha1": "9e83226780bb69fecb229e64434871739866545e",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "extraordinary-stories/index.html:figure:30:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Lake_flies%2C_Lake_Malawi_%282499202894%29.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Lake_flies%2C_Lake_Malawi_%282499202894%29.jpg",
+          "existing_credit": "Subject photograph · A lake-fly swarm photographed on Lake Malawi. Credit: Joachim Huber ↗ · CC BY-SA 2.0 .",
+          "existing_licence": "CC BY-SA 2.0",
+          "source_artist": "Joachim Huber from Switzerland",
+          "source_licence": "CC BY-SA 2.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "status": "NORMALIZED_MATCH",
+          "source_page_id": 22488463,
+          "source_sha1": "368d2e89f1a7d06b6578e2d4ab80f14bd531d46a",
+          "credit_alias_match": true,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "extraordinary-stories/index.html:figure:31:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Sun_setting_over_Lake_Malawi.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Sun_setting_over_Lake_Malawi.jpg",
+          "existing_credit": "Photographic reference · Lake Malawi at sunset, 2010; contextual landscape. Credit: Martin Lopatka ↗ · BY-SA 2.0 .",
+          "existing_licence": "",
+          "source_artist": "Martin Lopatka",
+          "source_licence": "CC BY-SA 2.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 100182251,
+          "source_sha1": "bb9c33dab18dccda204df13248d16d039d92842b",
+          "credit_alias_match": true,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "extraordinary-stories/index.html:figure:32:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Shire_fluss_liwonde.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Shire_fluss_liwonde.jpg",
+          "existing_credit": "Photographic reference · The Shire River near Liwonde, 2004; contemporary landscape. Credit: Alex Antener ↗ · BY-SA 3.0 .",
+          "existing_licence": "",
+          "source_artist": "Alex Antener",
+          "source_licence": "CC BY-SA 3.0",
+          "source_licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 641598,
+          "source_sha1": "11aeffa5716c80f1db598f22995bebd16756bfb9",
+          "credit_alias_match": true,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "extraordinary-stories/index.html:figure:33:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Elephant_at_Majete_wildlife_reserve.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Elephant_at_Majete_wildlife_reserve.jpg",
+          "existing_credit": "Photographic reference · Elephant at Majete, 2014; not a photograph of the translocation. Credit: David Davies ↗ · BY-SA 2.0 .",
+          "existing_licence": "",
+          "source_artist": "David Davies",
+          "source_licence": "CC BY-SA 2.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 91523323,
+          "source_sha1": "b617b7cf535d14dae1f0f1c82b7fae9a83dfc058",
+          "credit_alias_match": true,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "extraordinary-stories/index.html:figure:35:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Malawi_Village.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/7/77/Malawi_Village.jpg",
+          "existing_credit": "Contextual photograph · A Malawian village in 2006; not Nkosi’s village. Credit: Dr. Ondřej Havelka (HistoriaSalutis) ↗ · CC BY-SA 4.0 .",
+          "existing_licence": "CC BY-SA 4.0",
+          "source_artist": "Dr. Ondřej Havelka (cestovatel)",
+          "source_licence": "CC BY-SA 4.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "status": "NORMALIZED_MATCH",
+          "source_page_id": 130531080,
+          "source_sha1": "3629622841aa490e1c8c62ae0dd9d2c010b41443",
+          "credit_alias_match": true,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "extraordinary-stories/index.html:figure:36:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:John_Chilembwe.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/9/93/John_Chilembwe.jpg",
+          "existing_credit": "Photographic reference · Archival photograph of John Chilembwe (left), 1914. Credit: Unknown photographer / UK government source ↗ · Public domain .",
+          "existing_licence": "Public domain",
+          "source_artist": "Unknown, government source",
+          "source_licence": "Public domain",
+          "source_licence_url": null,
+          "status": "AUTHOR_EVIDENCE_REVIEW",
+          "source_page_id": 31278456,
+          "source_sha1": "1ccb3a91d22aecad88214686f174e442e58dc64c",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "extraordinary-stories/index.html:figure:38:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Ilala_on_malawi_lake.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/9/90/Ilala_on_malawi_lake.jpg",
+          "existing_credit": "Photographic reference · Small boats alongside the Ilala, 2018. Credit: Davidktorza ↗ · BY-SA 4.0 .",
+          "existing_licence": "",
+          "source_artist": "Davidktorza",
+          "source_licence": "CC BY-SA 4.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 87453283,
+          "source_sha1": "69edb3c44d4587a87895b043092e2a023b00a85a",
+          "credit_alias_match": true,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "extraordinary-stories/index.html:figure:3:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Sun_setting_over_Lake_Malawi.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Sun_setting_over_Lake_Malawi.jpg",
+          "existing_credit": "Photographic reference · Lake Malawi at sunset, 2010; contextual landscape. Credit: Martin Lopatka ↗ · BY-SA 2.0 .",
+          "existing_licence": "",
+          "source_artist": "Martin Lopatka",
+          "source_licence": "CC BY-SA 2.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 100182251,
+          "source_sha1": "bb9c33dab18dccda204df13248d16d039d92842b",
+          "credit_alias_match": true,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "extraordinary-stories/index.html:figure:6:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:William_Kamkwambas_old_windmill.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/f/f0/William_Kamkwambas_old_windmill.jpg",
+          "existing_credit": "Photographic reference · An early windmill attributed to William Kamkwamba. Credit: Erik (HASH) Hersman ↗ · BY 2.0 .",
+          "existing_licence": "",
+          "source_artist": "Erik (HASH) Hersman from Orlando",
+          "source_licence": "CC BY 2.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by/2.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 9424456,
+          "source_sha1": "463631ae0c7051ddbc9f8559a8e8bfe4ca5a5f36",
+          "credit_alias_match": true,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "extraordinary-stories/index.html:figure:8:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Elephant_at_Majete_wildlife_reserve.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Elephant_at_Majete_wildlife_reserve.jpg",
+          "existing_credit": "Photographic reference · Elephant at Majete, 2014; not a photograph of the translocation. Credit: David Davies ↗ · BY-SA 2.0 .",
+          "existing_licence": "",
+          "source_artist": "David Davies",
+          "source_licence": "CC BY-SA 2.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 91523323,
+          "source_sha1": "b617b7cf535d14dae1f0f1c82b7fae9a83dfc058",
+          "credit_alias_match": true,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "flora.html:figure:16:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Drosera_madagascariensis.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/0/03/Drosera_madagascariensis.jpg",
+          "existing_credit": "Species reference · Denis Barthel · CC BY-SA 3.0 · Original",
+          "existing_licence": "CC BY-SA 3.0",
+          "source_artist": "",
+          "source_licence": "CC BY-SA 3.0",
+          "source_licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "status": "AUTHOR_EVIDENCE_REVIEW",
+          "source_page_id": 31690,
+          "source_sha1": "2e3ffb50a1f07a086dda3969b855a9400ae3a6bf",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "flora.html:figure:18:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Tacca_leontopetaloides_24675344.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Tacca_leontopetaloides_24675344.jpg",
+          "existing_credit": "Tacca leontopetaloides · Mattia Menchetti · Rights not individually verified · Wikimedia Commons / original",
+          "existing_licence": "",
+          "source_artist": "Mattia Menchetti",
+          "source_licence": "CC BY 4.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by/4.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 109238427,
+          "source_sha1": "00167f6953fad83d37d48f5df260726e441d75c6",
+          "credit_alias_match": true,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "flora.html:figure:19:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Tacca_leontopetaloides_-_umbel.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Tacca_leontopetaloides_-_umbel.jpg",
+          "existing_credit": "Tacca inflorescence · structural detail · Rights not individually verified · Wikimedia Commons / original",
+          "existing_licence": "",
+          "source_artist": "Ton Rulkens",
+          "source_licence": "CC BY-SA 2.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 20744569,
+          "source_sha1": "5f4d04e32a89ea9aae271a42bcbb78135bbd2e4d",
+          "credit_alias_match": false,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "flora.html:figure:22:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Aloe_chabaudii_var._mlanjeana_-_Ribaue_%289562984882%29.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/0/04/Aloe_chabaudii_var._mlanjeana_-_Ribaue_%289562984882%29.jpg",
+          "existing_credit": "Comparative image only — Aloe chabaudii var. mlanjeana, not Aloe canis · Ribaue, Mozambique · Ton Rulkens · CC BY-SA 2.0 · Original source ↗",
+          "existing_licence": "CC BY-SA 2.0",
+          "source_artist": "Ton Rulkens from Mozambique",
+          "source_licence": "CC BY-SA 2.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "status": "NORMALIZED_MATCH",
+          "source_page_id": 30115780,
+          "source_sha1": "83f217525656f29b2247671829a41bad89393da4",
+          "credit_alias_match": true,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "flora.html:figure:23:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Nyika_National_Park%2C_Malawi_%282489515199%29.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Nyika_National_Park%2C_Malawi_%282489515199%29.jpg",
+          "existing_credit": "Nyika National Park, Malawi · Joachim Huber · CC BY-SA 2.0 · Original",
+          "existing_licence": "CC BY-SA 2.0",
+          "source_artist": "Joachim Huber from Switzerland",
+          "source_licence": "CC BY-SA 2.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "status": "NORMALIZED_MATCH",
+          "source_page_id": 22488450,
+          "source_sha1": "8bd958044133963d5fd425e4d192b2ee7467355b",
+          "credit_alias_match": true,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "flora.html:figure:25:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Polystachya_microbambusa_Kraenzl._%28Orchidaceae%29_%2824335561832%29.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/5/58/Polystachya_microbambusa_Kraenzl._%28Orchidaceae%29_%2824335561832%29.jpg",
+          "existing_credit": "Comparative image only — Polystachya microbambusa, not the endemic orchids profiled · Côte d’Ivoire · yakovlev.alexey · CC BY-SA 2.0 · Original source ↗",
+          "existing_licence": "CC BY-SA 2.0",
+          "source_artist": "yakovlev.alexey from Moscow, Russia",
+          "source_licence": "CC BY-SA 2.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "status": "NORMALIZED_MATCH",
+          "source_page_id": 63995230,
+          "source_sha1": "68319445b24e41b78f8728bec4394134a7783c8c",
+          "credit_alias_match": true,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "flora.html:figure:27:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Kniphofia_uvaria_hogsback.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/d/de/Kniphofia_uvaria_hogsback.jpg",
+          "existing_credit": "Comparative image only — Kniphofia uvaria, not K. mulanjeana · South Africa · Lysippos · CC BY-SA 2.0 DE · Original source ↗",
+          "existing_licence": "CC BY-SA 2.0",
+          "source_artist": "Lysippos",
+          "source_licence": "CC BY-SA 2.0 de",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 20917013,
+          "source_sha1": "b545f56430776d4672e8fde92445dd70f2a7dec8",
+          "credit_alias_match": true,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "flora.html:figure:28:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Helichrysum_flower_Kilimanjaro_Tanzania.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Helichrysum_flower_Kilimanjaro_Tanzania.jpg",
+          "existing_credit": "Helichrysum · Kilimanjaro, Tanzania; genus reference · Rights not individually verified · Wikimedia Commons / original",
+          "existing_licence": "",
+          "source_artist": "Altezzatravel",
+          "source_licence": "CC BY-SA 4.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 172473955,
+          "source_sha1": "499bbc86de994a24ad276f290bc34c01b44908b0",
+          "credit_alias_match": false,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "flora.html:figure:2:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Mount_Mulanje.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/6/60/Mount_Mulanje.jpg",
+          "existing_credit": "Mulanje massif · Malawi · africankelli · CC BY 2.0 · Original",
+          "existing_licence": "CC BY 2.0",
+          "source_artist": "africankelli africankelli",
+          "source_licence": "CC BY 2.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by/2.0",
+          "status": "NORMALIZED_MATCH",
+          "source_page_id": 4371372,
+          "source_sha1": "112c208a4a113f8ceb58e12da8f5b5427986e733",
+          "credit_alias_match": true,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "flora.html:figure:31:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Uapaca_kirkiana_%284732308006%29.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Uapaca_kirkiana_%284732308006%29.jpg",
+          "existing_credit": "Species reference · Ton Rulkens · CC BY-SA 2.0 · Original",
+          "existing_licence": "CC BY-SA 2.0",
+          "source_artist": "Ton Rulkens from Mozambique",
+          "source_licence": "CC BY-SA 2.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "status": "NORMALIZED_MATCH",
+          "source_page_id": 21956745,
+          "source_sha1": "6131c3136241b857f5ef30060f02991be23630a7",
+          "credit_alias_match": true,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "flora.html:figure:33:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Sclerocarya_birrea_-_fruits_%288626399417%29.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Sclerocarya_birrea_-_fruits_%288626399417%29.jpg",
+          "existing_credit": "Species reference · Mozambique · Ton Rulkens · CC BY-SA 2.0 · Original",
+          "existing_licence": "CC BY-SA 2.0",
+          "source_artist": "Ton Rulkens from Mozambique",
+          "source_licence": "CC BY-SA 2.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "status": "NORMALIZED_MATCH",
+          "source_page_id": 30115936,
+          "source_sha1": "03ed47b48cf3a0bc0c5879bf51e06ab92d466cac",
+          "credit_alias_match": true,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "flora.html:figure:35:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Ziziphus_mauritiana_fruit.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/8/88/Ziziphus_mauritiana_fruit.jpg",
+          "existing_credit": "Ziziphus mauritiana · fruit · NoahElhardt · Rights not individually verified · Wikimedia Commons / original",
+          "existing_licence": "",
+          "source_artist": "NoahElhardt",
+          "source_licence": "CC BY-SA 4.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 36942038,
+          "source_sha1": "d4c01a5bdb2245657c5c53e83626b4a94884cf21",
+          "credit_alias_match": true,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "flora.html:figure:36:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Vangueria_infausta_subsp._infausta_S-3407.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/3/36/Vangueria_infausta_subsp._infausta_S-3407.jpg",
+          "existing_credit": "Developing fruit · Pretoria, South Africa · SAplants · Rights not individually verified · Wikimedia Commons / original",
+          "existing_licence": "",
+          "source_artist": "SAplants",
+          "source_licence": "CC BY-SA 4.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 133748298,
+          "source_sha1": "01dd8b2d7c7c182fed605cc27522a5c600fee2d0",
+          "credit_alias_match": true,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "flora.html:figure:37:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Landolphia_kirkii_5Dsr_1-1978.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Landolphia_kirkii_5Dsr_1-1978.jpg",
+          "existing_credit": "Landolphia kirkii · species reference · Rights not individually verified · Wikimedia Commons / original",
+          "existing_licence": "",
+          "source_artist": "SAplants",
+          "source_licence": "CC BY-SA 4.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 155399126,
+          "source_sha1": "d969a0c33331763da4d60bc78b88cbc1b22bf5a9",
+          "credit_alias_match": false,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "flora.html:figure:39:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Annona_senegalensis_%284337693176%29.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/5/52/Annona_senegalensis_%284337693176%29.jpg",
+          "existing_credit": "Annona senegalensis · species reference · Rights not individually verified · Wikimedia Commons / original",
+          "existing_licence": "",
+          "source_artist": "Ton Rulkens from Mozambique",
+          "source_licence": "CC BY-SA 2.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 21958226,
+          "source_sha1": "da52bf2783cf3cc40791073f5069afb1fd407bf5",
+          "credit_alias_match": false,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "flora.html:figure:40:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Nymphaea_caerulea_flower.JPG",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Nymphaea_caerulea_flower.JPG",
+          "existing_credit": "Nymphaea caerulea · species reference · CC BY-SA 2.5 · Wikimedia Commons / original",
+          "existing_licence": "CC BY-SA 2.5",
+          "source_artist": "Peripitus",
+          "source_licence": "CC BY-SA 3.0",
+          "source_licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 3753954,
+          "source_sha1": "8d37ab4ff6f93aa66013c2b6bf0fbbf6027969f0",
+          "credit_alias_match": false,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "flora.html:figure:41:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Nymphaea_Lotus.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/7/73/Nymphaea_Lotus.jpg",
+          "existing_credit": "Species reference · India · Midhun Subhash · CC0 1.0 · Original",
+          "existing_licence": "CC0 1.0",
+          "source_artist": "Midhun Subhash",
+          "source_licence": "CC0",
+          "source_licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "status": "NORMALIZED_MATCH",
+          "source_page_id": 62027735,
+          "source_sha1": "a1293873597bb9d6749b92567731296864eba460",
+          "credit_alias_match": true,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "flora.html:figure:42:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Cyperus_papyrus.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/5/58/Cyperus_papyrus.jpg",
+          "existing_credit": "Cultivated specimen · Palermo · tato grasso (Esculapio) · CC BY-SA 2.5 · Original",
+          "existing_licence": "CC BY-SA 2.5",
+          "source_artist": "",
+          "source_licence": "CC BY-SA 2.5",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+          "status": "AUTHOR_EVIDENCE_REVIEW",
+          "source_page_id": 508414,
+          "source_sha1": "04bf6d0728c91f8f44fce8122aa7435397c44627",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "flora.html:figure:43:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Phragmites_mauritianus_107747958.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Phragmites_mauritianus_107747958.jpg",
+          "existing_credit": "Phragmites mauritianus · example of the genus · Rights not individually verified · Wikimedia Commons / original",
+          "existing_licence": "",
+          "source_artist": "bat (Maria Vorontsova)",
+          "source_licence": "CC0",
+          "source_licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 106028159,
+          "source_sha1": "57914d1a728418b73e87bff925268588742c4d83",
+          "credit_alias_match": false,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "flora.html:figure:44:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Borassus_aethiopum.African_palmyra_palm..jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/4/46/Borassus_aethiopum.African_palmyra_palm..jpg",
+          "existing_credit": "Borassus aethiopum · species reference · Piki-photow · Rights not individually verified · Wikimedia Commons / original",
+          "existing_licence": "",
+          "source_artist": "T.K. Naliaka",
+          "source_licence": "CC BY-SA 4.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 37610376,
+          "source_sha1": "24921a479e9d575ad4bc40bcdbbf40e7fbcf72a9",
+          "credit_alias_match": false,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "flora.html:figure:45:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Borassus_Palm_%28Borassus_aethiopum%29_fruits_..._%2853021917520%29.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/0/03/Borassus_Palm_%28Borassus_aethiopum%29_fruits_..._%2853021917520%29.jpg",
+          "existing_credit": "Borassus fruit · species reference · CC BY-SA 2.0 · Wikimedia Commons / original",
+          "existing_licence": "CC BY-SA 2.0",
+          "source_artist": "Bernard DUPONT from FRANCE",
+          "source_licence": "CC BY-SA 2.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 134007367,
+          "source_sha1": "25c5f80bdd384172c3038632fd553ca2d9787f99",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "flora.html:figure:46:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Hyphaene_petersiana00.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Hyphaene_petersiana00.jpg",
+          "existing_credit": "Gorongosa Reserve, Mozambique · Bart Wursten · Rights not individually verified · Wikimedia Commons / original",
+          "existing_licence": "",
+          "source_artist": "Bart Wursten",
+          "source_licence": "CC BY-SA 3.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 48265751,
+          "source_sha1": "86fdddffe3a47067006e71b814f6e91982ecc4f6",
+          "credit_alias_match": true,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "flora.html:figure:47:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Hyphaene_petersiana_MHNT.BOT.2015.2.3.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/0/00/Hyphaene_petersiana_MHNT.BOT.2015.2.3.jpg",
+          "existing_credit": "Fruit specimens · museum collection · Ercé · Rights not individually verified · Wikimedia Commons / original",
+          "existing_licence": "",
+          "source_artist": "Roger Culos",
+          "source_licence": "CC BY-SA 3.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 51207645,
+          "source_sha1": "c927dd42b68a2447a1b4d412d470b7c95d5825a7",
+          "credit_alias_match": false,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "flora.html:figure:48:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:ILRI%2C_Stevie_Mann_-_Farm_landscape_in_central_Malawi.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/8/8e/ILRI%2C_Stevie_Mann_-_Farm_landscape_in_central_Malawi.jpg",
+          "existing_credit": "Agricultural landscape · central Malawi · ILRI / Stevie Mann · Rights not individually verified · Wikimedia Commons / original",
+          "existing_licence": "",
+          "source_artist": "Photo: ILRI /Stevie Mann",
+          "source_licence": "CC BY 2.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by/2.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 12194932,
+          "source_sha1": "fcec7e48f178006a8d94552a7c741a7bd8f63737",
+          "credit_alias_match": false,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "flora.html:figure:49:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Malawi_Tea_Estate.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Malawi_Tea_Estate.jpg",
+          "existing_credit": "Photographed in Malawi · 2005 · Steve Evans · CC BY 2.0 · Original",
+          "existing_licence": "CC BY 2.0",
+          "source_artist": "Steve Evans from Bangalore, India",
+          "source_licence": "CC BY 2.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by/2.0",
+          "status": "NORMALIZED_MATCH",
+          "source_page_id": 631232,
+          "source_sha1": "3a7141459cc7635b0b62a1bd4f22e394dc10f277",
+          "credit_alias_match": true,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "flora.html:figure:50:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Coffea_Arabica.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Coffea_Arabica.jpg",
+          "existing_credit": "Coffee cherries · India · Aldrina A Manashe · CC0 1.0 · Original",
+          "existing_licence": "CC0 1.0",
+          "source_artist": "Aldrina A Manashe",
+          "source_licence": "CC0",
+          "source_licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "status": "NORMALIZED_MATCH",
+          "source_page_id": 178937501,
+          "source_sha1": "961be1eddb06652121b7af3f38c33ce37f71b5a7",
+          "credit_alias_match": true,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "flora.html:figure:51:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Tobacco_farm_Malawi_%2854578766077%29.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Tobacco_farm_Malawi_%2854578766077%29.jpg",
+          "existing_credit": "Tobacco farm · Malawi · CC BY 2.0 · Wikimedia Commons / original",
+          "existing_licence": "CC BY 2.0",
+          "source_artist": "Global State of Tobacco Harm Reduction",
+          "source_licence": "CC BY 2.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by/2.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 199513746,
+          "source_sha1": "f7f66d5c5b8b3fd4c77e2c013a5699e10b166346",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "flora.html:figure:52:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Tobacco_flowers_Malawi_%2854579809894%29.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Tobacco_flowers_Malawi_%2854579809894%29.jpg",
+          "existing_credit": "Tobacco flowers · Malawi · CC BY 2.0 · Wikimedia Commons / original",
+          "existing_licence": "CC BY 2.0",
+          "source_artist": "Global State of Tobacco Harm Reduction",
+          "source_licence": "CC BY 2.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by/2.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 199575771,
+          "source_sha1": "54d3710663f6d6549448c3c7e7a3e592fd87753a",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "flora.html:figure:53:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Maize_Fields.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Maize_Fields.jpg",
+          "existing_credit": "Maize field · crop reference; location not verified · Rights not individually verified · Wikimedia Commons / original",
+          "existing_licence": "",
+          "source_artist": "Vickileigh1981",
+          "source_licence": "CC BY-SA 4.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 44386434,
+          "source_sha1": "57234ae7e0839de936a2b261890470153cc0a097",
+          "credit_alias_match": false,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "flora.html:figure:54:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Starr_081111-0452_Macadamia_integrifolia.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/1/19/Starr_081111-0452_Macadamia_integrifolia.jpg",
+          "existing_credit": "Macadamia integrifolia · crop reference · Forest & Kim Starr · Rights not individually verified · Wikimedia Commons / original",
+          "existing_licence": "",
+          "source_artist": "Forest & Kim Starr",
+          "source_licence": "CC BY 3.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by/3.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 6163223,
+          "source_sha1": "b4a3b895a22e2527f3c592a3eb419635091020a4",
+          "credit_alias_match": true,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "flora.html:figure:55:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Macadamia_nuts.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/0/00/Macadamia_nuts.jpg",
+          "existing_credit": "Macadamia nuts · product detail · CC0 1.0 · Wikimedia Commons / original",
+          "existing_licence": "CC0 1.0",
+          "source_artist": "စာကလေး SarKaLay",
+          "source_licence": "CC0",
+          "source_licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 181386994,
+          "source_sha1": "515e6bf274ae24b3c4a5380c3392ef55f5d32f5d",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "flora.html:figure:56:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Cassava_field.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/2/25/Cassava_field.jpg",
+          "existing_credit": "Cassava field · crop reference · Asikironalio · Rights not individually verified · Wikimedia Commons / original",
+          "existing_licence": "",
+          "source_artist": "Asikironalio",
+          "source_licence": "CC BY-SA 4.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 152363587,
+          "source_sha1": "e22bacaf4a0bfb8df167f8e057bc1b3dcbc29a49",
+          "credit_alias_match": true,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "flora.html:figure:57:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Groundnut_harvesting_in_Malawi.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Groundnut_harvesting_in_Malawi.jpg",
+          "existing_credit": "Groundnut harvesting · Malawi · CC BY-SA 2.0 · Wikimedia Commons / original",
+          "existing_licence": "CC BY-SA 2.0",
+          "source_artist": "Swathi Sridharan",
+          "source_licence": "CC BY-SA 2.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 12183669,
+          "source_sha1": "da70b1facf098e9de9ab7a1aafac6c1c634667ec",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "flora.html:figure:58:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Sugar_cane_farming.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Sugar_cane_farming.jpg",
+          "existing_credit": "Sugar cane farm · Kenya · Stive254 · Rights not individually verified · Wikimedia Commons / original",
+          "existing_licence": "",
+          "source_artist": "Stive254",
+          "source_licence": "CC BY-SA 4.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 164322468,
+          "source_sha1": "6db295c08b8f664f0ee2684194beffce777be1b1",
+          "credit_alias_match": true,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "flora.html:figure:59:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Mango_tree_Mangifera_indica.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/d/da/Mango_tree_Mangifera_indica.jpg",
+          "existing_credit": "Fruiting mango · Sint Maarten · CC BY-SA 4.0 · Wikimedia Commons / original",
+          "existing_licence": "CC BY-SA 4.0",
+          "source_artist": "Paul Harrison",
+          "source_licence": "CC BY-SA 4.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 134419899,
+          "source_sha1": "ab71db357045da6c88e77b432dcbe75d67575b46",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "flora.html:figure:60:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Banana_Farm_for_Bee_Keeping.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Banana_Farm_for_Bee_Keeping.jpg",
+          "existing_credit": "Banana farm · Malawi photo collection · CC BY-SA 4.0 · Wikimedia Commons / original",
+          "existing_licence": "CC BY-SA 4.0",
+          "source_artist": "Lmsiska",
+          "source_licence": "CC BY-SA 4.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 146810949,
+          "source_sha1": "f7628a8a56e49e63d25264608b0e7d84621d9caf",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "flora.html:figure:61:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:CapsicumFrutescens.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/a/a9/CapsicumFrutescens.jpg",
+          "existing_credit": "Capsicum frutescens · species reference, cultivar not verified · CC BY-SA 3.0 · Wikimedia Commons / original",
+          "existing_licence": "CC BY-SA 3.0",
+          "source_artist": "Taken by Fanghong",
+          "source_licence": "CC BY-SA 3.0",
+          "source_licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 229086,
+          "source_sha1": "9319f54c1bec552d94e823c6a53ccab56376b141",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "flora.html:figure:62:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Sweet_potatoes_for_sale%2C_Blantyre_market%2C_Malawi.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/5/51/Sweet_potatoes_for_sale%2C_Blantyre_market%2C_Malawi.jpg",
+          "existing_credit": "Blantyre market · Malawi · Michaelphoya · Rights not individually verified · Wikimedia Commons / original",
+          "existing_licence": "",
+          "source_artist": "Michaelphoya",
+          "source_licence": "CC BY-SA 4.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 36694120,
+          "source_sha1": "34fc47fc761341d65f2a4a01ee0363fb82f92315",
+          "credit_alias_match": true,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "flora.html:figure:63:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Cotton_boll_nearly_ready_for_harvest.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Cotton_boll_nearly_ready_for_harvest.jpg",
+          "existing_credit": "Cotton boll · Commons featured image · Rights not individually verified · Wikimedia Commons / original",
+          "existing_licence": "",
+          "source_artist": "Michael Bass-Deschenes (Commons User Mike Bass-Deschênes )",
+          "source_licence": "CC BY 2.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by/2.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 37045493,
+          "source_sha1": "370556a16be8b79afcc975ddbdcc25a6f8d716d2",
+          "credit_alias_match": false,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "flora.html:figure:64:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Faidherbia_albida.JPG",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Faidherbia_albida.JPG",
+          "existing_credit": "Agroforestry reference, Burkina Faso · Marco Schmidt · CC BY-SA 2.5 · Original",
+          "existing_licence": "CC BY-SA 2.5",
+          "source_artist": "Marco Schmidt [1]",
+          "source_licence": "CC BY-SA 2.5",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+          "status": "NORMALIZED_MATCH",
+          "source_page_id": 788009,
+          "source_sha1": "cd15c963663da694a2c40c856515c73cd3c54101",
+          "credit_alias_match": true,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "flora.html:figure:67:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Plumeria_rubra_%28flowers%29.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Plumeria_rubra_%28flowers%29.jpg",
+          "existing_credit": "Plumeria rubra · Florida, USA · Rights not individually verified · Wikimedia Commons / original",
+          "existing_licence": "",
+          "source_artist": "Hans Hillewaert",
+          "source_licence": "CC BY-SA 3.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 15466838,
+          "source_sha1": "b2e395a359dc4dca5e2e3efcee1b5e7207556c5c",
+          "credit_alias_match": false,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "flora.html:figure:68:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:BOUGAINVILLEA_SPECTABILIS.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/9/9e/BOUGAINVILLEA_SPECTABILIS.jpg",
+          "existing_credit": "Bougainvillea spectabilis · species reference · CC BY-SA 4.0 · Wikimedia Commons / original",
+          "existing_licence": "CC BY-SA 4.0",
+          "source_artist": "Kaviyadharshini Selvakumar",
+          "source_licence": "CC BY-SA 4.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 113193042,
+          "source_sha1": "8b0d5d2c9f12acf92c4ec875afe9447fcc0c9faa",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "flora.html:figure:6:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Widdringtonia_whytei_Mulanje_Malawi.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/9/92/Widdringtonia_whytei_Mulanje_Malawi.jpg",
+          "existing_credit": "Living Mulanje cedar · Malawi · archival photograph · Rights not individually verified · Wikimedia Commons / original",
+          "existing_licence": "",
+          "source_artist": "The original uploader was Amanita Phalloides at German Wikipedia .",
+          "source_licence": "CC BY-SA 3.0",
+          "source_licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "status": "AUTHOR_EVIDENCE_REVIEW",
+          "source_page_id": 7928565,
+          "source_sha1": "5f565d0260d7396ef48d60e206ff2d9d6971ab07",
+          "credit_alias_match": false,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "history.html:figure:10:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:%22Taking_Loads_up_from_the_Lake%22%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-038%29.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/5/57/%22Taking_Loads_up_from_the_Lake%22%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-038%29.jpg",
+          "existing_credit": "Workers carrying materials uphill from the lake, c. 1894–1904. Unknown photographer / University of Edinburgh, CSWC / USC Libraries · Public domain · Original archive record",
+          "existing_licence": "Public domain",
+          "source_artist": "Unknown author Unknown author",
+          "source_licence": "Public domain",
+          "source_licence_url": null,
+          "status": "AUTHOR_EVIDENCE_REVIEW",
+          "source_page_id": 30899586,
+          "source_sha1": "e98bce7523ad02b39266ed1c5f48ab94385b3a37",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "history.html:figure:11:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:%22Old_Mission_Station%2C_Bandawe%2C_Livingstonia%22%2C_Malawi%2C_ca.1910_%28imp-cswc-GB-237-CSWC47-LS4-1-003%29.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/c/c6/%22Old_Mission_Station%2C_Bandawe%2C_Livingstonia%22%2C_Malawi%2C_ca.1910_%28imp-cswc-GB-237-CSWC47-LS4-1-003%29.jpg",
+          "existing_credit": "The former mission at Bandawe, c. 1910 Historic lantern slide showing buildings at the former Livingstonia mission station. Unknown photographer / University of Edinburgh, CSWC / USC Libraries · Public Domain Mark · Archive record",
+          "existing_licence": "Public Domain",
+          "source_artist": "Unknown author Unknown author",
+          "source_licence": "Public domain",
+          "source_licence_url": null,
+          "status": "AUTHOR_EVIDENCE_REVIEW",
+          "source_page_id": 30903395,
+          "source_sha1": "0174cc5384f000545750764d3ab36426cffe16f9",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "history.html:figure:16:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:The_National_Archives_UK_-_Tobacco_Plantation_in_Nyasaland.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/e/e4/The_National_Archives_UK_-_Tobacco_Plantation_in_Nyasaland.jpg",
+          "existing_credit": "Tobacco Plantation in Nyasaland, 1928. Empire Marketing Board promotional artwork, not a photograph. Frank C. Papé / The National Archives UK · CC BY-SA 3.0 · Unaltered · Original archive record",
+          "existing_licence": "CC BY-SA 3.0",
+          "source_artist": "Frank C. Papé",
+          "source_licence": "CC BY 3.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by/3.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 141152482,
+          "source_sha1": "3fffc2315b12b6401eeb837e0197024ccdf05900",
+          "credit_alias_match": true,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "history.html:figure:1:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Lake_Nyasa%2C_Malawi%2C_Africa%2C_ca.1860-ca.1900_%28imp-cswc-GB-237-CSWC47-LS16-042%29.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/6/64/Lake_Nyasa%2C_Malawi%2C_Africa%2C_ca.1860-ca.1900_%28imp-cswc-GB-237-CSWC47-LS16-042%29.jpg",
+          "existing_credit": "Lake Nyasa, historic lantern slide; collection date range c. 1875–1940. Unknown photographer / University of Edinburgh, CSWC / USC Libraries · Public domain · Original archive record",
+          "existing_licence": "Public domain",
+          "source_artist": "Unknown author Unknown author",
+          "source_licence": "Public domain",
+          "source_licence_url": null,
+          "status": "AUTHOR_EVIDENCE_REVIEW",
+          "source_page_id": 30910513,
+          "source_sha1": "673838f14dc013d0aca16aa5e6c268855da0dc03",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "history.html:figure:20:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:John_Chilembwe.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/9/93/John_Chilembwe.jpg",
+          "existing_credit": "John Chilembwe (left), 1914. Unknown photographer, government source; reproduced in Shepperson & Price · Public domain · Original archive record",
+          "existing_licence": "Public domain",
+          "source_artist": "Unknown, government source",
+          "source_licence": "Public domain",
+          "source_licence_url": null,
+          "status": "AUTHOR_EVIDENCE_REVIEW",
+          "source_page_id": 31278456,
+          "source_sha1": "1ccb3a91d22aecad88214686f174e442e58dc64c",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "history.html:figure:29:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Vice_President_Dan_Quayle_visits_with_Life_President_Dr._H._Kamuzu_Banda_of_Malawi%2C_Africa.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Vice_President_Dan_Quayle_visits_with_Life_President_Dr._H._Kamuzu_Banda_of_Malawi%2C_Africa.jpg",
+          "existing_credit": "Banda and US Vice President Dan Quayle, 11 September 1991 A diplomatic encounter in the final years of Banda’s presidency. George H. W. Bush Presidential Library and Museum · Public Domain Mark · Archive record",
+          "existing_licence": "Public Domain",
+          "source_artist": "Credit: George H.W. Bush Presidential Library and Museum",
+          "source_licence": "Public domain",
+          "source_licence_url": null,
+          "status": "PUBLIC_DOMAIN_JURISDICTION_REVIEW",
+          "source_page_id": 93037503,
+          "source_sha1": "66a342aadcde5f3acb36b5a4722abb0e1896562c",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "history.html:figure:31:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Lake_Nyasa%2C_Malawi%2C_Africa%2C_ca.1860-ca.1900_%28imp-cswc-GB-237-CSWC47-LS16-042%29.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/6/64/Lake_Nyasa%2C_Malawi%2C_Africa%2C_ca.1860-ca.1900_%28imp-cswc-GB-237-CSWC47-LS16-042%29.jpg",
+          "existing_credit": "Lake Nyasa, historic lantern slide; collection date range c. 1875–1940. Unknown photographer / University of Edinburgh, CSWC / USC Libraries · Public domain · Original archive record",
+          "existing_licence": "Public domain",
+          "source_artist": "Unknown author Unknown author",
+          "source_licence": "Public domain",
+          "source_licence_url": null,
+          "status": "AUTHOR_EVIDENCE_REVIEW",
+          "source_page_id": 30910513,
+          "source_sha1": "673838f14dc013d0aca16aa5e6c268855da0dc03",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "history.html:figure:33:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Slave_Dhow_or_sailing_ship%2C_Malawi%2C_%28s.d.%29_%28imp-cswc-GB-237-CSWC47-LS5-1-012%29.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/7/73/Slave_Dhow_or_sailing_ship%2C_Malawi%2C_%28s.d.%29_%28imp-cswc-GB-237-CSWC47-LS5-1-012%29.jpg",
+          "existing_credit": "Historic lantern slide catalogued as a slave dhow; exact date unknown. Unknown photographer / University of Edinburgh, CSWC / USC Libraries · Public domain · Original archive record",
+          "existing_licence": "Public domain",
+          "source_artist": "Unknown author Unknown author",
+          "source_licence": "Public domain",
+          "source_licence_url": null,
+          "status": "AUTHOR_EVIDENCE_REVIEW",
+          "source_page_id": 30907544,
+          "source_sha1": "b517459d03fd187e6c3f64fdb3b655d91a5ee804",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "history.html:figure:35:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Plan_of_Livingstonia_Institiution%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-037%29.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Plan_of_Livingstonia_Institiution%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-037%29.jpg",
+          "existing_credit": "Plan of Livingstonia Institution, c. 1894–1904. Unknown author / University of Edinburgh, CSWC / USC Libraries · Public domain · Original archive record",
+          "existing_licence": "Public domain",
+          "source_artist": "Unknown author Unknown author",
+          "source_licence": "Public domain",
+          "source_licence_url": null,
+          "status": "AUTHOR_EVIDENCE_REVIEW",
+          "source_page_id": 30896421,
+          "source_sha1": "680889e360b12e4b8e579bc4c2cd0809fe9a3366",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "history.html:figure:36:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:%22Taking_Loads_up_from_the_Lake%22%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-038%29.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/5/57/%22Taking_Loads_up_from_the_Lake%22%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-038%29.jpg",
+          "existing_credit": "Workers carrying materials uphill from the lake, c. 1894–1904. Unknown photographer / University of Edinburgh, CSWC / USC Libraries · Public domain · Original archive record",
+          "existing_licence": "Public domain",
+          "source_artist": "Unknown author Unknown author",
+          "source_licence": "Public domain",
+          "source_licence_url": null,
+          "status": "AUTHOR_EVIDENCE_REVIEW",
+          "source_page_id": 30899586,
+          "source_sha1": "e98bce7523ad02b39266ed1c5f48ab94385b3a37",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "history.html:figure:39:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:John_Chilembwe.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/9/93/John_Chilembwe.jpg",
+          "existing_credit": "John Chilembwe (left), 1914. Unknown photographer, government source; reproduced in Shepperson & Price · Public domain · Original archive record",
+          "existing_licence": "Public domain",
+          "source_artist": "Unknown, government source",
+          "source_licence": "Public domain",
+          "source_licence_url": null,
+          "status": "AUTHOR_EVIDENCE_REVIEW",
+          "source_page_id": 31278456,
+          "source_sha1": "1ccb3a91d22aecad88214686f174e442e58dc64c",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "history.html:figure:43:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Royal_Society_of_Tropical_Medicine_Wellcome_L0032523.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Royal_Society_of_Tropical_Medicine_Wellcome_L0032523.jpg",
+          "existing_credit": "A market on the water, Nyasaland, 1911 The archive identifies people arriving with dried bananas and clay pots. This later photograph illustrates everyday lake commerce, not the slave trade. Wellcome Library, London, L0032523 · CC BY 4.0 · Archive record",
+          "existing_licence": "CC BY 4.0",
+          "source_artist": "",
+          "source_licence": "CC BY 4.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by/4.0",
+          "status": "AUTHOR_EVIDENCE_REVIEW",
+          "source_page_id": 36053792,
+          "source_sha1": "f540ed5eb688cbec05f880cbb789f9f10d31e360",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "history.html:figure:44:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:David_Livingstone_by_Thomas_Annan.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/f/f2/David_Livingstone_by_Thomas_Annan.jpg",
+          "existing_credit": "David Livingstone, 1864 A studio portrait by Scottish photographer Thomas Annan. Thomas Annan · Public Domain Mark · Archive record",
+          "existing_licence": "Public Domain",
+          "source_artist": "Thomas Annan / Adam Cuerden",
+          "source_licence": "Public domain",
+          "source_licence_url": null,
+          "status": "PUBLIC_DOMAIN_JURISDICTION_REVIEW",
+          "source_page_id": 6887585,
+          "source_sha1": "d44e4b00666d30faefae38e8c57ce3c692ed40fc",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "history.html:figure:45:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:%22Old_Mission_Station%2C_Bandawe%2C_Livingstonia%22%2C_Malawi%2C_ca.1910_%28imp-cswc-GB-237-CSWC47-LS4-1-003%29.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/c/c6/%22Old_Mission_Station%2C_Bandawe%2C_Livingstonia%22%2C_Malawi%2C_ca.1910_%28imp-cswc-GB-237-CSWC47-LS4-1-003%29.jpg",
+          "existing_credit": "The former mission at Bandawe, c. 1910 Historic lantern slide showing buildings at the former Livingstonia mission station. Unknown photographer / University of Edinburgh, CSWC / USC Libraries · Public Domain Mark · Archive record",
+          "existing_licence": "Public Domain",
+          "source_artist": "Unknown author Unknown author",
+          "source_licence": "Public domain",
+          "source_licence_url": null,
+          "status": "AUTHOR_EVIDENCE_REVIEW",
+          "source_page_id": 30903395,
+          "source_sha1": "0174cc5384f000545750764d3ab36426cffe16f9",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "history.html:figure:49:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Vice_President_Dan_Quayle_visits_with_Life_President_Dr._H._Kamuzu_Banda_of_Malawi%2C_Africa.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Vice_President_Dan_Quayle_visits_with_Life_President_Dr._H._Kamuzu_Banda_of_Malawi%2C_Africa.jpg",
+          "existing_credit": "Banda and US Vice President Dan Quayle, 11 September 1991 A diplomatic encounter in the final years of Banda’s presidency. George H. W. Bush Presidential Library and Museum · Public Domain Mark · Archive record",
+          "existing_licence": "Public Domain",
+          "source_artist": "Credit: George H.W. Bush Presidential Library and Museum",
+          "source_licence": "Public domain",
+          "source_licence_url": null,
+          "status": "PUBLIC_DOMAIN_JURISDICTION_REVIEW",
+          "source_page_id": 93037503,
+          "source_sha1": "66a342aadcde5f3acb36b5a4722abb0e1896562c",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "history.html:figure:54:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:The_National_Archives_UK_-_Tobacco_Plantation_in_Nyasaland.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/e/e4/The_National_Archives_UK_-_Tobacco_Plantation_in_Nyasaland.jpg",
+          "existing_credit": "Tobacco Plantation in Nyasaland, 1928. Empire Marketing Board promotional artwork, not a photograph. Frank C. Papé / The National Archives UK · CC BY-SA 3.0 · Unaltered · Original archive record",
+          "existing_licence": "CC BY-SA 3.0",
+          "source_artist": "Frank C. Papé",
+          "source_licence": "CC BY 3.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by/3.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 141152482,
+          "source_sha1": "3fffc2315b12b6401eeb837e0197024ccdf05900",
+          "credit_alias_match": true,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "history.html:figure:5:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Slave_Dhow_or_sailing_ship%2C_Malawi%2C_%28s.d.%29_%28imp-cswc-GB-237-CSWC47-LS5-1-012%29.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/7/73/Slave_Dhow_or_sailing_ship%2C_Malawi%2C_%28s.d.%29_%28imp-cswc-GB-237-CSWC47-LS5-1-012%29.jpg",
+          "existing_credit": "Historic lantern slide catalogued as a slave dhow; exact date unknown. Unknown photographer / University of Edinburgh, CSWC / USC Libraries · Public domain · Original archive record",
+          "existing_licence": "Public domain",
+          "source_artist": "Unknown author Unknown author",
+          "source_licence": "Public domain",
+          "source_licence_url": null,
+          "status": "AUTHOR_EVIDENCE_REVIEW",
+          "source_page_id": 30907544,
+          "source_sha1": "b517459d03fd187e6c3f64fdb3b655d91a5ee804",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "history.html:figure:6:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Royal_Society_of_Tropical_Medicine_Wellcome_L0032523.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Royal_Society_of_Tropical_Medicine_Wellcome_L0032523.jpg",
+          "existing_credit": "A market on the water, Nyasaland, 1911 The archive identifies people arriving with dried bananas and clay pots. This later photograph illustrates everyday lake commerce, not the slave trade. Wellcome Library, London, L0032523 · CC BY 4.0 · Archive record",
+          "existing_licence": "CC BY 4.0",
+          "source_artist": "",
+          "source_licence": "CC BY 4.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by/4.0",
+          "status": "AUTHOR_EVIDENCE_REVIEW",
+          "source_page_id": 36053792,
+          "source_sha1": "f540ed5eb688cbec05f880cbb789f9f10d31e360",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "history.html:figure:8:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:David_Livingstone_by_Thomas_Annan.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/f/f2/David_Livingstone_by_Thomas_Annan.jpg",
+          "existing_credit": "David Livingstone, 1864 A studio portrait by Scottish photographer Thomas Annan. Thomas Annan · Public Domain Mark · Archive record",
+          "existing_licence": "Public Domain",
+          "source_artist": "Thomas Annan / Adam Cuerden",
+          "source_licence": "Public domain",
+          "source_licence_url": null,
+          "status": "PUBLIC_DOMAIN_JURISDICTION_REVIEW",
+          "source_page_id": 6887585,
+          "source_sha1": "d44e4b00666d30faefae38e8c57ce3c692ed40fc",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "history.html:figure:9:image:1",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Plan_of_Livingstonia_Institiution%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-037%29.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Plan_of_Livingstonia_Institiution%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-037%29.jpg",
+          "existing_credit": "Plan of Livingstonia Institution, c. 1894–1904. Unknown author / University of Edinburgh, CSWC / USC Libraries · Public domain · Original archive record",
+          "existing_licence": "Public domain",
+          "source_artist": "Unknown author Unknown author",
+          "source_licence": "Public domain",
+          "source_licence_url": null,
+          "status": "AUTHOR_EVIDENCE_REVIEW",
+          "source_page_id": 30896421,
+          "source_sha1": "680889e360b12e4b8e579bc4c2cd0809fe9a3366",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "index.html:mgCoverageExactV7:bandawe-mission",
+          "identity": "verified_prior_original_checksum",
+          "source": "https://commons.wikimedia.org/wiki/File:%22Old_Mission_Station%2C_Bandawe%2C_Livingstonia%22%2C_Malawi%2C_ca.1910_%28imp-cswc-GB-237-CSWC47-LS4-1-003%29.jpg",
+          "asset": "assets/images/optimized-v1/4df47850cf61113677d311be48304461608376f6e923f85b1d55c7bfcddd60e9-2400.webp",
+          "existing_credit": "Unknown photographer / Centre for the Study of World Christianity, University of Edinburgh",
+          "existing_licence": "Public domain",
+          "source_artist": "Unknown author Unknown author",
+          "source_licence": "Public domain",
+          "source_licence_url": null,
+          "status": "AUTHOR_EVIDENCE_REVIEW",
+          "source_page_id": 30903395,
+          "source_sha1": "0174cc5384f000545750764d3ab36426cffe16f9",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "index.html:mgCoverageExactV7:chizumulu-island",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:ISS023-E-35151_-_View_of_Earth_-_Lake_Malawi_-_Likoma_-_Ilha_Chizumulu_%28cropped%29.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/0/00/ISS023-E-35151_-_View_of_Earth_-_Lake_Malawi_-_Likoma_-_Ilha_Chizumulu_%28cropped%29.jpg",
+          "existing_credit": "NASA / Johnson Space Center",
+          "existing_licence": "NASA public domain",
+          "source_artist": "Earth Science and Remote Sensing Unit , Lyndon B. Johnson Space Center",
+          "source_licence": "Public domain",
+          "source_licence_url": null,
+          "status": "PUBLIC_DOMAIN_JURISDICTION_REVIEW",
+          "source_page_id": 170232754,
+          "source_sha1": "73107f1f4ca074ae1239022fd5d533d5f06395ef",
+          "credit_alias_match": false,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "taste.html:figure:1:image:1",
+          "identity": "exact_named_commons_file",
+          "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_ggallice_-_Nsima_%5E_chambo.jpg",
+          "asset": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr_-_ggallice_-_Nsima_%5E_chambo.jpg?width=1280",
+          "existing_credit": "Photo: Geoff Gallice / Wikimedia Commons · CC BY 2.0 · Original photo, displayed within layout. · Original photo · License",
+          "existing_licence": "CC BY 2.0",
+          "source_artist": "Geoff Gallice from Gainesville, FL, USA",
+          "source_licence": "CC BY 2.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by/2.0",
+          "status": "NORMALIZED_MATCH",
+          "source_page_id": 22448833,
+          "source_sha1": "2b81602c589dca8d46615b1fb1055ea629051755",
+          "credit_alias_match": true,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "taste.html:figure:7:image:1",
+          "identity": "exact_named_commons_file",
+          "source": "https://commons.wikimedia.org/wiki/File:Malawi_Roasted_Mice%21_%285687987%29.jpg",
+          "asset": "https://commons.wikimedia.org/wiki/Special:FilePath/Malawi_Roasted_Mice%21_%285687987%29.jpg?width=1280",
+          "existing_credit": "Photo: Steve Evans / Wikimedia Commons · CC BY 2.0 · Original photo, displayed within layout. · Original photo · License",
+          "existing_licence": "CC BY 2.0",
+          "source_artist": "Steve Evans from Citizen of the World",
+          "source_licence": "CC BY 2.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by/2.0",
+          "status": "NORMALIZED_MATCH",
+          "source_page_id": 25841305,
+          "source_sha1": "d3d0355f68cd9e3eceb4307047c7676091ac9444",
+          "credit_alias_match": true,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "taste.html:figure:9:image:1",
+          "identity": "exact_named_commons_file",
+          "source": "https://commons.wikimedia.org/wiki/File:Malawi_Tea_Estate.jpg",
+          "asset": "https://commons.wikimedia.org/wiki/Special:FilePath/Malawi_Tea_Estate.jpg?width=1280",
+          "existing_credit": "Photo: Steve Evans / Wikimedia Commons · CC BY 2.0 · Original photo, displayed within layout. · Original photo · License",
+          "existing_licence": "CC BY 2.0",
+          "source_artist": "Steve Evans from Bangalore, India",
+          "source_licence": "CC BY 2.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by/2.0",
+          "status": "NORMALIZED_MATCH",
+          "source_page_id": 631232,
+          "source_sha1": "3a7141459cc7635b0b62a1bd4f22e394dc10f277",
+          "credit_alias_match": true,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "wildlife.html:photos:alternative-23",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Orycteropus_afer.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Orycteropus_afer.jpg",
+          "existing_credit": "OpenCage",
+          "existing_licence": "CC BY-SA 2.5",
+          "source_artist": "",
+          "source_licence": "CC BY-SA 2.5",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+          "status": "AUTHOR_EVIDENCE_REVIEW",
+          "source_page_id": 1289911,
+          "source_sha1": "382d747c23c3cbf723277c69a823b22e998f5261",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "wildlife.html:photos:croc",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Liwonde_NP_crocodiles.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Liwonde_NP_crocodiles.jpg",
+          "existing_credit": "Moongateclimber",
+          "existing_licence": "CC BY-SA 2.5",
+          "source_artist": "No machine-readable author provided. Moongateclimber assumed (based on copyright claims).",
+          "source_licence": "CC BY-SA 3.0",
+          "source_licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "status": "AUTHOR_EVIDENCE_REVIEW",
+          "source_page_id": 1838968,
+          "source_sha1": "ad5e7ba1849f8cc2df5ded59d35faf180a6c6df5",
+          "credit_alias_match": true,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "wildlife.html:photos:profile-24",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Mellivora_capensis.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Mellivora_capensis.jpg",
+          "existing_credit": "Nuevocaledonio",
+          "existing_licence": "CC0 1.0",
+          "source_artist": "Nuevocaledonio",
+          "source_licence": "CC0",
+          "source_licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "status": "NORMALIZED_MATCH",
+          "source_page_id": 142008269,
+          "source_sha1": "342c5ee614f3dc112d2d01327707c1fd1bf388fe",
+          "credit_alias_match": true,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "wildlife.html:photos:profile-27",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Hyrax_on_the_Rocks.JPG",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Hyrax_on_the_Rocks.JPG",
+          "existing_credit": "Wikimedia Commons contributor (name and licence to verify)",
+          "existing_licence": "Rights not cleared",
+          "source_artist": "Prosthetic Head",
+          "source_licence": "CC BY-SA 4.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 47036228,
+          "source_sha1": "ce04cec1ca38746d12bbc79f0b541e1c8550d27f",
+          "credit_alias_match": false,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "wildlife.html:photos:profile-41",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Labidochromis_caeruleus_from_Lake_Malawi.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/8/83/Labidochromis_caeruleus_from_Lake_Malawi.jpg",
+          "existing_credit": "Gerard Delany (Ged 02)",
+          "existing_licence": "CC BY-SA 2.5",
+          "source_artist": "The original uploader was Ged 02 at English Wikipedia .",
+          "source_licence": "CC BY-SA 2.5",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+          "status": "AUTHOR_EVIDENCE_REVIEW",
+          "source_page_id": 1884817,
+          "source_sha1": "e3238bd52af5cd9d80e8cc30a687f69744df674e",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "wildlife.html:photos:profile-45",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Cyrtocara_moorii.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/2/29/Cyrtocara_moorii.jpg",
+          "existing_credit": "Riftreef",
+          "existing_licence": "CC BY-SA 3.0",
+          "source_artist": "Photographer: Riftreef at en.wikipedia / [1]",
+          "source_licence": "CC BY 2.5",
+          "source_licence_url": "https://creativecommons.org/licenses/by/2.5",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 4148695,
+          "source_sha1": "7aaa9d95b9d68f0386547e85c51ef6e76db46cf9",
+          "credit_alias_match": true,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "wildlife.html:photos:profile-72",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Liwonde_NP_crocodiles.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Liwonde_NP_crocodiles.jpg",
+          "existing_credit": "Moongateclimber",
+          "existing_licence": "CC BY-SA 2.5",
+          "source_artist": "No machine-readable author provided. Moongateclimber assumed (based on copyright claims).",
+          "source_licence": "CC BY-SA 3.0",
+          "source_licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "status": "AUTHOR_EVIDENCE_REVIEW",
+          "source_page_id": 1838968,
+          "source_sha1": "ad5e7ba1849f8cc2df5ded59d35faf180a6c6df5",
+          "credit_alias_match": true,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "wildlife.html:photos:species-41",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Labidochromis_caeruleus_from_Lake_Malawi.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/8/83/Labidochromis_caeruleus_from_Lake_Malawi.jpg",
+          "existing_credit": "Gerard Delany (Ged 02)",
+          "existing_licence": "CC BY-SA 2.5",
+          "source_artist": "The original uploader was Ged 02 at English Wikipedia .",
+          "source_licence": "CC BY-SA 2.5",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+          "status": "AUTHOR_EVIDENCE_REVIEW",
+          "source_page_id": 1884817,
+          "source_sha1": "e3238bd52af5cd9d80e8cc30a687f69744df674e",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "wildlife.html:rows:22.alternatePhoto",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Orycteropus_afer.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Orycteropus_afer.jpg",
+          "existing_credit": "OpenCage",
+          "existing_licence": "CC BY-SA 2.5",
+          "source_artist": "",
+          "source_licence": "CC BY-SA 2.5",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+          "status": "AUTHOR_EVIDENCE_REVIEW",
+          "source_page_id": 1289911,
+          "source_sha1": "382d747c23c3cbf723277c69a823b22e998f5261",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "wildlife.html:rows:23.photo",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Mellivora_capensis.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Mellivora_capensis.jpg",
+          "existing_credit": "Nuevocaledonio",
+          "existing_licence": "CC0 1.0",
+          "source_artist": "Nuevocaledonio",
+          "source_licence": "CC0",
+          "source_licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "status": "NORMALIZED_MATCH",
+          "source_page_id": 142008269,
+          "source_sha1": "342c5ee614f3dc112d2d01327707c1fd1bf388fe",
+          "credit_alias_match": true,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "wildlife.html:rows:26.photo",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Hyrax_on_the_Rocks.JPG",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Hyrax_on_the_Rocks.JPG",
+          "existing_credit": "Wikimedia Commons contributor (name and licence to verify)",
+          "existing_licence": "Rights not cleared",
+          "source_artist": "Prosthetic Head",
+          "source_licence": "CC BY-SA 4.0",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 47036228,
+          "source_sha1": "ce04cec1ca38746d12bbc79f0b541e1c8550d27f",
+          "credit_alias_match": false,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "wildlife.html:rows:40.photo",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Labidochromis_caeruleus_from_Lake_Malawi.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/8/83/Labidochromis_caeruleus_from_Lake_Malawi.jpg",
+          "existing_credit": "Gerard Delany (Ged 02)",
+          "existing_licence": "CC BY-SA 2.5",
+          "source_artist": "The original uploader was Ged 02 at English Wikipedia .",
+          "source_licence": "CC BY-SA 2.5",
+          "source_licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+          "status": "AUTHOR_EVIDENCE_REVIEW",
+          "source_page_id": 1884817,
+          "source_sha1": "e3238bd52af5cd9d80e8cc30a687f69744df674e",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "wildlife.html:rows:44.photo",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Cyrtocara_moorii.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/2/29/Cyrtocara_moorii.jpg",
+          "existing_credit": "Riftreef",
+          "existing_licence": "CC BY-SA 3.0",
+          "source_artist": "Photographer: Riftreef at en.wikipedia / [1]",
+          "source_licence": "CC BY 2.5",
+          "source_licence_url": "https://creativecommons.org/licenses/by/2.5",
+          "status": "ATTRIBUTION_PATCH_TESTED",
+          "source_page_id": 4148695,
+          "source_sha1": "7aaa9d95b9d68f0386547e85c51ef6e76db46cf9",
+          "credit_alias_match": true,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "wildlife.html:rows:71.photo",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Liwonde_NP_crocodiles.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Liwonde_NP_crocodiles.jpg",
+          "existing_credit": "Moongateclimber",
+          "existing_licence": "CC BY-SA 2.5",
+          "source_artist": "No machine-readable author provided. Moongateclimber assumed (based on copyright claims).",
+          "source_licence": "CC BY-SA 3.0",
+          "source_licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "status": "AUTHOR_EVIDENCE_REVIEW",
+          "source_page_id": 1838968,
+          "source_sha1": "ad5e7ba1849f8cc2df5ded59d35faf180a6c6df5",
+          "credit_alias_match": true,
+          "license_normalized_match": false
+        },
+        {
+          "reference": "wildlife.html:rows:76.photo",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Python_natalensis_G._J._Alexander.JPG",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Python_natalensis_G._J._Alexander.JPG",
+          "existing_credit": "Graham J. Alexander / USGS",
+          "existing_licence": "Public domain",
+          "source_artist": "Graham J. Alexander, University of the Witwatersrand",
+          "source_licence": "Public domain",
+          "source_licence_url": null,
+          "status": "PUBLIC_DOMAIN_JURISDICTION_REVIEW",
+          "source_page_id": 9045496,
+          "source_sha1": "99e2bc110a8bcae0ea4d143fb6111e3422bda101",
+          "credit_alias_match": false,
+          "license_normalized_match": true
+        },
+        {
+          "reference": "wildlife.html:rows:88.photo",
+          "identity": "exact_original_url",
+          "source": "https://commons.wikimedia.org/wiki/File:Macrotermes_michaelseni.jpg",
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/2/21/Macrotermes_michaelseni.jpg",
+          "existing_credit": "Andrew Deacon",
+          "existing_licence": "CC0 1.0",
+          "source_artist": "Andrew Deacon",
+          "source_licence": "CC0",
+          "source_licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "status": "NORMALIZED_MATCH",
+          "source_page_id": 104283578,
+          "source_sha1": "5bb6bfcc65a43778af5913941c22d572b0fad5c4",
+          "credit_alias_match": true,
+          "license_normalized_match": true
+        }
+      ],
+      "scope": "source metadata, no blanket clearance; all asset+reference identities retained"
+    },
+    "noncommons": {
+      "record_count": 146,
+      "source_page_count": 78,
+      "http_outcomes": {
+        "200": 118,
+        "403": 13,
+        "None": 13,
+        "202": 1,
+        "401": 1
+      },
+      "records": [
+        {
+          "reference": "culture/masks-art/index.html:figure:10:image:1",
+          "source": "https://www.kungoni.org/kasiyamaliro/credits-and-contacts.html",
+          "http_status": 200,
+          "asset": "../../assets/images/masks-art/kungoni/bola_akufawa_01.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "culture/masks-art/index.html:figure:11:image:1",
+          "source": "https://www.kungoni.org/kasiyamaliro/credits-and-contacts.html",
+          "http_status": 200,
+          "asset": "../../assets/images/masks-art/kungoni/bonya_01.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "culture/masks-art/index.html:figure:2:image:1",
+          "source": "https://www.kungoni.org/kasiyamaliro/credits-and-contacts.html",
+          "http_status": 200,
+          "asset": "../../assets/images/masks-art/kungoni/achisale_nyrenda_01.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "culture/masks-art/index.html:figure:3:image:1",
+          "source": "https://www.kungoni.org/kasiyamaliro/credits-and-contacts.html",
+          "http_status": 200,
+          "asset": "../../assets/images/masks-art/kungoni/adametameta_adasiya_mchonjo_01.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "culture/masks-art/index.html:figure:4:image:1",
+          "source": "https://www.kungoni.org/kasiyamaliro/credits-and-contacts.html",
+          "http_status": 200,
+          "asset": "../../assets/images/masks-art/kungoni/adasiya_mwana_mmbande_01.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "culture/masks-art/index.html:figure:5:image:1",
+          "source": "https://www.kungoni.org/kasiyamaliro/credits-and-contacts.html",
+          "http_status": 200,
+          "asset": "../../assets/images/masks-art/kungoni/afuma_aitana_01.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "culture/masks-art/index.html:figure:6:image:1",
+          "source": "https://www.kungoni.org/kasiyamaliro/credits-and-contacts.html",
+          "http_status": 200,
+          "asset": "../../assets/images/masks-art/kungoni/akupha_aononga_01.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "culture/masks-art/index.html:figure:7:image:1",
+          "source": "https://www.kungoni.org/kasiyamaliro/credits-and-contacts.html",
+          "http_status": 200,
+          "asset": "../../assets/images/masks-art/kungoni/alimbanane_01.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "culture/masks-art/index.html:figure:8:image:1",
+          "source": "https://www.kungoni.org/kasiyamaliro/credits-and-contacts.html",
+          "http_status": 200,
+          "asset": "../../assets/images/masks-art/kungoni/aroma_01.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "culture/masks-art/index.html:figure:9:image:1",
+          "source": "https://www.kungoni.org/kasiyamaliro/credits-and-contacts.html",
+          "http_status": 200,
+          "asset": "../../assets/images/masks-art/kungoni/atsikana_amkono_01.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "culture/the-unseen/index.html:figure:10:image:1",
+          "source": "https://exploremalawi.blogspot.com/2012/03/kungoni-centre-mua-dedza.html",
+          "http_status": 200,
+          "asset": "https://malawianexplorer.wordpress.com/wp-content/uploads/2012/01/dscf0335.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "culture/the-unseen/index.html:figure:13:image:1",
+          "source": "https://icat.vt.edu/projects/supported-research/sead-grants/2025-2026/mini/vimbuza-healing-systems.html",
+          "http_status": 200,
+          "asset": "https://icat.vt.edu/content/icat_vt_edu/en/projects/supported-research/sead-grants/2025-2026/mini/vimbuza-healing-systems/jcr%3Acontent/article-image.transform/xl-medium/image.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "culture/the-unseen/index.html:figure:15:image:1",
+          "source": "https://ich.unesco.org/en/RL/tchopa-sacrificial-dance-of-the-lhomwe-people-of-southern-malawi-00999",
+          "http_status": 200,
+          "asset": "https://ich.unesco.org/img/photo/thumb/09269-HUG.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "culture/the-unseen/index.html:figure:16:image:1",
+          "source": "https://ich.unesco.org/en/10b-representative-list-01013?call=slideshow&id=01293&include=slideshow_inc.php&mode=scroll",
+          "http_status": 200,
+          "asset": "https://ich.unesco.org/img/photo/thumb/11849-HUG.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "culture/the-unseen/index.html:figure:1:image:1",
+          "source": "https://publications.americanalpineclub.org/articles/13201216513",
+          "http_status": 200,
+          "asset": "https://aac-publications.s3.amazonaws.com/articles/aaj-13201216513-1693226195.jpeg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "culture/the-unseen/index.html:figure:22:image:1",
+          "source": "https://www.mustseespots.com/es/malaui/liwonde-national-park/",
+          "http_status": 200,
+          "asset": "https://www.mustseespots.com/img/malawi/liwonde-national-park.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "culture/the-unseen/index.html:figure:23:image:1",
+          "source": "https://whc.unesco.org/en/documents/110124",
+          "http_status": 200,
+          "asset": "https://whc.unesco.org/uploads/thumbs/site_0476_0001-1000-750-20151105122005.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "culture/the-unseen/index.html:figure:27:image:1",
+          "source": "https://www.zodiakmalawi.com/national-news/news-in-the-northern-region/nyasa-lights-up-umthetho-cultural-festival-with-k20-million",
+          "http_status": 200,
+          "asset": "https://www.zodiakmalawi.com/images/National%20News/DANCE-08-08-2025.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "culture/the-unseen/index.html:figure:29:image:1",
+          "source": "https://www.faceofmalawi.com/2014/10/27/pictorial-some-of-the-scenes-captured-at-mulhako-wa-alhomwe/",
+          "http_status": 200,
+          "asset": "https://www.faceofmalawi.com/wp-content/uploads/2014/10/mulakho11.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "culture/the-unseen/index.html:figure:33:image:1",
+          "source": "https://ich.unesco.org/en/10b-representative-list-01013?call=slideshow&id=01408&include=slideshow_inc.php&mode=scroll",
+          "http_status": 200,
+          "asset": "https://ich.unesco.org/img/photo/thumb/12077-HUG.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "culture/the-unseen/index.html:figure:35:image:1",
+          "source": "https://www.adamliss.com/blog/2016/5/5/cape-maclear-and-malawis-biggest-festival",
+          "http_status": 200,
+          "asset": "https://images.squarespace-cdn.com/content/v1/52ac07b8e4b00790051bc61c/1462453459548-OU914QR664A1YU20K912/_MG_9092.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "culture/the-unseen/index.html:figure:3:image:1",
+          "source": "https://www.wildlifeactiongroupmalawi.org/human-wildlife-coexistance",
+          "http_status": 200,
+          "asset": "https://images.squarespace-cdn.com/content/v1/5e99568f8e004658a2456ae0/1587724116903-5M3PL5S34MJQYAA0E21Z/Screen%2BShot%2B2020-04-24%2Bat%2B12.27.57.png",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "deep-time/index.html:figure:11:image:1",
+          "source": "https://www.skeletaldrawing.com/home/sauropod-gallery-overhauled",
+          "http_status": 200,
+          "asset": "https://images.squarespace-cdn.com/content/v1/51bf1cd3e4b0a897bf54112b/1643761279730-II5YRKO4PUFXKLYY4YDO/Malawisaurus.JPG?format=1000w",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "deep-time/index.html:figure:12:image:1",
+          "source": "https://communities.springernature.com/posts/hominin-adaptation-in-diverse-savanna-ecosystems",
+          "http_status": 200,
+          "asset": "https://images.zapnito.com/uploads/7a52c7187191dcf404e937fa40abc831/fcda33d6-14c7-47f7-8f96-aa0f8a1d0a87.jpeg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "deep-time/index.html:figure:13:image:1",
+          "source": "https://phys.org/news/2021-05-earliest-evidence-humans-ecosystems.html",
+          "http_status": 403,
+          "asset": "https://scx2.b-cdn.net/gfx/news/2021/study-offers-earliest.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "deep-time/index.html:figure:15:image:1",
+          "source": "https://phys.org/news/2021-05-earliest-evidence-humans-ecosystems.html",
+          "http_status": 403,
+          "asset": "https://scx2.b-cdn.net/gfx/news/hires/2021/study-offers-earliest-1.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "deep-time/index.html:figure:16:image:1",
+          "source": "https://www.thebrighterside.news/post/scientists-discover-africas-oldest-cremation-pyre-revealing-complex-rituals-from-9500-years-ago/",
+          "http_status": 200,
+          "asset": "https://www.thebrighterside.news/uploads/2026/01/Screenshot-2026-01-03-220057.png?format=auto&optimize=high&width=1440",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "deep-time/index.html:figure:17:image:1",
+          "source": "https://scitechdaily.com/ancient-african-dna-reveals-surprises-about-how-early-humans-lived-traveled-and-interacted/",
+          "http_status": 200,
+          "asset": "https://scitechdaily.com/images/Mt-Hora-in-Malawi-2048x1536.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "deep-time/index.html:figure:1:image:1",
+          "source": "https://akwaba-afrika.de/reiseziele/malawi/mulanje-massiv/",
+          "http_status": 200,
+          "asset": "https://akwaba-afrika.de/site/assets/files/24766/bunter_berg_crafted_afrika.1180x0.jpeg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "deep-time/index.html:figure:20:image:1",
+          "source": "https://www.tandfonline.com/doi/full/10.1080/0067270X.2010.491947",
+          "http_status": 403,
+          "asset": "https://www.tandfonline.com/cms/asset/95e17144-7e9a-4fdf-b362-b772c774fdeb/raza_a_491947_o_f0005g.gif",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "deep-time/index.html:figure:21:image:1",
+          "source": "https://awe-inspiringplaces.com/karonga-museum/",
+          "http_status": 200,
+          "asset": "https://awe-inspiringplaces.com/wp-content/uploads/2024/01/Karonga-Museum.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "deep-time/index.html:figure:4:image:1",
+          "source": "https://www.audleytravel.com/malawi/places-to-go/lake-malawi/the-southern-lakeshore-and-cape-maclear",
+          "http_status": 403,
+          "asset": "https://cdn.audleytravel.com/1060/757/60/484918-snorkelling-at-cape-maclear-malawi.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "deep-time/index.html:figure:5:image:1",
+          "source": "https://phys.org/news/2015-12-sediment-african-lake-huge-fish.html",
+          "http_status": 403,
+          "asset": "https://scx2.b-cdn.net/gfx/news/hires/2015/5666d525a04a4.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "deep-time/index.html:figure:6:image:1",
+          "source": "https://www.adamliss.com/blog/2016/5/5/cape-maclear-and-malawis-biggest-festival",
+          "http_status": 200,
+          "asset": "https://images.squarespace-cdn.com/content/v1/52ac07b8e4b00790051bc61c/1462453459548-OU914QR664A1YU20K912/_MG_9092.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "deep-time/index.html:figure:9:image:1",
+          "source": "https://lindianresources.com.au/projects/kangankunde/",
+          "http_status": 200,
+          "asset": "https://images.squarespace-cdn.com/content/v1/58a516a859cc689ad6303dc4/19d7fdcf-e32e-4782-9a53-5017085a6318/carbonatite%2Bbreccia%2Bzone.JPG",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "extraordinary-stories/index.html:figure:10:image:1",
+          "source": "https://www.africanparks.org/500-elephants-extraordinary-journey",
+          "http_status": 200,
+          "asset": "https://www.africanparks.org/sites/default/files/styles/inline_image_style/public/teaser_image/2023-10/NWRWC044.jpg?itok=2z9t91Nb",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "extraordinary-stories/index.html:figure:13:image:1",
+          "source": "https://www.nyasatimes.com/malawian-who-built-scrap-metal-helicopter-becomes-first-chichewa-speaker-at-tedx-i-believe-i-can-fly/",
+          "http_status": null,
+          "asset": "https://www.nyasatimes.com/wp-content/uploads/Felix-Kambwiri-sits-in-the-cockpit-of-the-helicopter-600x400.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "extraordinary-stories/index.html:figure:14:image:1",
+          "source": "https://www.voanews.com/a/malawi-homemade-helicopter/3240365.html",
+          "http_status": 200,
+          "asset": "https://gdb.voanews.com/E44E2154-1187-488D-981D-5E3575375A4B_w250_r0_s.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "extraordinary-stories/index.html:figure:16:image:1",
+          "source": "https://mafrsouthernafrica.wordpress.com/tag/claude-boucher/",
+          "http_status": 200,
+          "asset": "https://mafrsouthernafrica.wordpress.com/wp-content/uploads/2016/06/father-chisale.jpg?w=728",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "extraordinary-stories/index.html:figure:23:image:1",
+          "source": "https://www.theguardian.com/world/2017/oct/09/un-moves-malawi-staff-vampire-scare",
+          "http_status": 200,
+          "asset": "https://i.guim.co.uk/img/media/e28ab281b6c30404a896fe3ce94b20c0ca2691ef/0_65_5548_3329/master/5548.jpg?crop=none&dpr=1&s=none&width=465",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "extraordinary-stories/index.html:figure:24:image:1",
+          "source": "https://www.colonialrelic.com/biographies/dunduza-chisiza/",
+          "http_status": 200,
+          "asset": "https://www.colonialrelic.com/ww/wp-content/uploads/2009/01/dunduzachisiza-245x300.png",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "extraordinary-stories/index.html:figure:27:image:1",
+          "source": "https://flagline.com/flags/malawi-3x5-nylon-flag-2010-2012",
+          "http_status": 200,
+          "asset": "https://flagline.com/sites/default/files/styles/large/public/images/products/flags/malawi_%282010-2012%29_3x5_nylo.jpg.webp?itok=ltfoa5OL",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "extraordinary-stories/index.html:figure:29:image:1",
+          "source": "https://www.ifes.org/tools-resources/faqs/elections-malawi-2020-fresh-presidential-election",
+          "http_status": 403,
+          "asset": "https://www.ifes.org/sites/default/files/styles/publication_1440x420/public/migrate/malawi_eday10_795.png?itok=y44IV0hh",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "extraordinary-stories/index.html:figure:34:image:1",
+          "source": "https://www.modernghana.com/news/1101499/old-bike-and-farm-motor-bring-light-to-malawi-vill.html",
+          "http_status": 200,
+          "asset": "https://cdn.modernghana.com/story_/926/499/afp_green_power_colrerd_nkosi_uses_a_pipe_from_a_stream_to_drive.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "extraordinary-stories/index.html:figure:39:image:1",
+          "source": "https://malawi24.com/2021/04/22/young-man-who-built-windmill-seeks-support/",
+          "http_status": 200,
+          "asset": "https://malawi24.com/wp-content/uploads/2021/04/Windmill-169x300.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "extraordinary-stories/index.html:figure:41:image:1",
+          "source": "https://malawi24.com/2021/04/22/young-man-who-built-windmill-seeks-support/",
+          "http_status": 200,
+          "asset": "https://malawi24.com/wp-content/uploads/2021/04/George-Kalichelo-Windmill-300x169.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "extraordinary-stories/index.html:figure:5:image:1",
+          "source": "https://www.marinelink.com/news/support-africas-checks349760",
+          "http_status": 200,
+          "asset": "https://images.marinelink.com/images/maritime/chancy-maples-11414.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "extraordinary-stories/index.html:figure:7:image:1",
+          "source": "https://www.africanparks.org/500-elephants-extraordinary-journey",
+          "http_status": 200,
+          "asset": "https://www.africanparks.org/sites/default/files/styles/inline_image_style/public/teaser_image/2023-10/An%20elephant%20in%20the%20wake%20up%20crate%20%20before%20being%20moved%20to%20its%20new%20home%20in%20Nkhotakota%20Wildlife%20Reserve%20in%20Malawi_African%20Parks_Frank%20Weitzer-medium.jpg?itok=bBqdhsYi",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "extraordinary-stories/index.html:figure:9:image:1",
+          "source": "https://www.africanparks.org/500-elephants-extraordinary-journey",
+          "http_status": 200,
+          "asset": "https://www.africanparks.org/sites/default/files/styles/inline_image_style/public/teaser_image/2023-10/LNPWC019-medium%20%281%29.jpg?itok=gn2CXX5K",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "flora.html:figure:24:image:1",
+          "source": "https://www.plantsnap.com/plant-care/disa-perplexa",
+          "http_status": 202,
+          "asset": "https://media.plantsnap.com/images/2018/11/15/49996389322761225/disa-perplexa.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "flora.html:figure:30:image:1",
+          "source": "https://www.markhorrell.com/blog/2014/climbing-sapitwa-peak-mulanje-the-highest-peak-in-malawi/",
+          "http_status": 200,
+          "asset": "https://i0.wp.com/www.markhorrell.com/wp-content/uploads/DSC02481-1024x768.jpg?resize=720%2C540",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "history.html:figure:34:image:1",
+          "source": "https://www.flickr.com/commons/usage/",
+          "http_status": 200,
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/b/bc/David_Livingstone%27s_Map_of_Lake_Malawi%2C_Africa_%285372468299%29.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "history.html:figure:7:image:1",
+          "source": "https://www.flickr.com/commons/usage/",
+          "http_status": 200,
+          "asset": "https://upload.wikimedia.org/wikipedia/commons/b/bc/David_Livingstone%27s_Map_of_Lake_Malawi%2C_Africa_%285372468299%29.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "index.html:mgDestinationHeroV7:likoma",
+          "source": "",
+          "http_status": null,
+          "asset": "assets/images/destinations/likoma-hero-01-owner.jpeg",
+          "rights_status": "HOLD_MISSING_SOURCE"
+        },
+        {
+          "reference": "index.html:mgDestinationHeroV7:likomaSecondary",
+          "source": "",
+          "http_status": null,
+          "asset": "assets/images/destinations/likoma-hero-02-owner.jpeg",
+          "rights_status": "HOLD_MISSING_SOURCE"
+        },
+        {
+          "reference": "index.html:mgDestinationHeroV7:liwonde",
+          "source": "",
+          "http_status": null,
+          "asset": "assets/images/destinations/liwonde-hero-8709.jpeg",
+          "rights_status": "HOLD_MISSING_SOURCE"
+        },
+        {
+          "reference": "index.html:mgDestinationHeroV7:liwondeCard",
+          "source": "",
+          "http_status": null,
+          "asset": "assets/images/destinations/liwonde-lion-8903.jpeg",
+          "rights_status": "HOLD_MISSING_SOURCE"
+        },
+        {
+          "reference": "index.html:mgDestinationHeroV7:mangochi",
+          "source": "",
+          "http_status": null,
+          "asset": "assets/images/destinations/mangochi-hero-8028.jpeg",
+          "rights_status": "HOLD_MISSING_SOURCE"
+        },
+        {
+          "reference": "index.html:mgDestinationHeroV7:mangochiSecondary",
+          "source": "",
+          "http_status": null,
+          "asset": "assets/images/destinations/mangochi-lakeshore-8004.jpeg",
+          "rights_status": "HOLD_MISSING_SOURCE"
+        },
+        {
+          "reference": "index.html:mgDestinationHeroV7:safari",
+          "source": "",
+          "http_status": null,
+          "asset": "assets/images/destinations/safari-hero-8708.jpeg",
+          "rights_status": "HOLD_MISSING_SOURCE"
+        },
+        {
+          "reference": "index.html:mgDestinationHeroV7:tea",
+          "source": "",
+          "http_status": null,
+          "asset": "assets/images/destinations/thyolo-tea-hero-8716.jpeg",
+          "rights_status": "HOLD_MISSING_SOURCE"
+        },
+        {
+          "reference": "index.html:mgDestinationHeroV7:underwater",
+          "source": "",
+          "http_status": null,
+          "asset": "assets/images/destinations/lake-malawi-cichlids-hero-8696.jpeg",
+          "rights_status": "HOLD_MISSING_SOURCE"
+        },
+        {
+          "reference": "index.html:mgDestinationHeroV7:worldOfBlue",
+          "source": "",
+          "http_status": null,
+          "asset": "assets/images/destinations/world-of-blue-8679.jpeg",
+          "rights_status": "HOLD_MISSING_SOURCE"
+        },
+        {
+          "reference": "index.html:mgPhotoIntegrityExtraV7:nkwichi-lodge",
+          "source": "https://www.flickr.com/photos/travelingotter/8467035818/",
+          "http_status": 200,
+          "asset": "assets/images/commons-originals/nkwichi-lodge-travelingotter-13c5122ffc8e.webp",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "index.html:photos:lake-fisherman",
+          "source": "https://www.pexels.com/photo/traditional-fishing-boat-on-lake-malawi-36018010/",
+          "http_status": 403,
+          "asset": "https://images.pexels.com/photos/36018010/pexels-photo-36018010.jpeg?cs=srgb&dl=pexels-joy-chisambo-2159385352-36018010.jpg&fm=jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "index.html:photos:lake-sails",
+          "source": "https://www.pexels.com/photo/colorful-sailboats-on-lake-malawi-beach-34504509/",
+          "http_status": 403,
+          "asset": "assets/images/optimized-v1/lake-sails-1920-4d49c53709bb.webp",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "index.html:photos:lake-sunset",
+          "source": "https://unsplash.com/photos/a-person-fishing-on-a-beach-LgenIJXh4JQ",
+          "http_status": 401,
+          "asset": "https://images.unsplash.com/photo-1658221744192-00e3770b8625?auto=format&fit=crop&fm=jpg&q=85&w=2400",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:editorial-1",
+          "source": "https://www.africanbudgetsafaris.com/blog/best-places-affordable-winter-vacations-africa-getaways/",
+          "http_status": 200,
+          "asset": "https://d2g6byanrj0o4m.cloudfront.net/images/66156/liwonde_safari_elephants.jpeg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:editorial-11",
+          "source": "https://www.skr.de/malawi-reisen/",
+          "http_status": 200,
+          "asset": "https://www.skr.de/fileadmin/_processed_/0/2/zebra_im_nyika_nationalpark_malawi_reisen_f185013dbb.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:editorial-14",
+          "source": "https://fstoppers.com/media/252328",
+          "http_status": 200,
+          "asset": "https://cdn.fstoppers.com/styles/xlarge/s3/photos/124581/08/30/0bf6b639823372b10b7b59e4fde9a871.jpg?itok=p0Z3a1GL",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:editorial-22",
+          "source": "https://pangolinsg.org/portfolio/temmincks-pangolin/",
+          "http_status": 200,
+          "asset": "https://www.pangolinsg.org/wp-content/uploads/sites/35/2016/02/KeithConnelly-1.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:editorial-23",
+          "source": "https://www.natgeotv.com/de/serien/natgeowild/wildtiere-vor-der-kamera",
+          "http_status": 200,
+          "asset": "https://sire-media-natgeo.techops.disn.io/generic/photogallery-photo/1/3412.custom.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:editorial-25",
+          "source": "https://www.tripsavvy.com/nocturnal-animals-on-african-safari-4123833",
+          "http_status": 403,
+          "asset": "https://fthmb.tqn.com/RN_XBGtgqn6wKEXPahvFSrLLcsc%3D/1200x769/filters%3Afill%28auto%2C1%29/DSC_5956-581853ea3df78cc2e89334bb.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:editorial-48",
+          "source": "https://malawi.si/MalawiByLocations/Lundo%20Island/slides/Genyochromis%20mento%20%27Lundo%20Island%27.html",
+          "http_status": 200,
+          "asset": "https://www.malawi.si/ImagesCichlids/Genyochromis/Genyochromis%20mento%20%27Lundo%27%20%28Michel%20Raab%29%2001.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:editorial-56",
+          "source": "https://afbid.africanbirdclub.org/search/birddetails/species/925/35378",
+          "http_status": 200,
+          "asset": "https://afbid.africanbirdclub.org/public/imgdata/photos/1567/15671547188631.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:editorial-66",
+          "source": "https://www.africanbirdclub.org/afbid/search/birddetails/species/2645/35656",
+          "http_status": 200,
+          "asset": "https://www.africanbirdclub.org/afbid/public/imgdata/photos/451/4511552600214.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:editorial-8",
+          "source": "https://www.prnewswire.com/news-releases/african-parks-announces-malawi-s-giraffe-population-grows-with-majete-introduction-857322655.html",
+          "http_status": 200,
+          "asset": "https://mma.prnewswire.com/media/786917/African_Parks.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:editorial-80",
+          "source": "https://scitechdaily.com/one-of-worlds-rarest-chameleons-found-clinging-to-survival-in-patches-of-rainforest-in-malawi/",
+          "http_status": 200,
+          "asset": "https://scitechdaily.com/images/Rare-Chapmans-Pygmy-Chameleon-2048x1365.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:editorial-86",
+          "source": "https://scienceillustrated.com/nature/the-world-is-teeming-with-bizarre-flies",
+          "http_status": 200,
+          "asset": "https://images-bonnier.imgix.net/files/ill/production/bizarre-fluer-malawifluer.jpg?ar=1.5%3A1&auto=format%2Ccompress&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&q=80&w=922",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:profile-1",
+          "source": "https://www.africanbudgetsafaris.com/blog/best-places-affordable-winter-vacations-africa-getaways/",
+          "http_status": 200,
+          "asset": "https://d2g6byanrj0o4m.cloudfront.net/images/66156/liwonde_safari_elephants.jpeg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:profile-11",
+          "source": "https://www.skr.de/malawi-reisen/",
+          "http_status": 200,
+          "asset": "https://www.skr.de/fileadmin/_processed_/0/2/zebra_im_nyika_nationalpark_malawi_reisen_f185013dbb.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:profile-14",
+          "source": "https://fstoppers.com/media/252328",
+          "http_status": 200,
+          "asset": "https://cdn.fstoppers.com/styles/xlarge/s3/photos/124581/08/30/0bf6b639823372b10b7b59e4fde9a871.jpg?itok=p0Z3a1GL",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:profile-15",
+          "source": "https://www.zootier-lexikon.org/saeugetiere-mammalia/paarzeher/horntraeger-bovidae/rinder-und-waldboecke/grosser-kudu-tragelaphus-strepsiceros",
+          "http_status": 200,
+          "asset": "https://www.zootier-lexikon.org/images/119-09_bovid/119-009-008-007_tragelaphus_strepsiceros_BER_KR1.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:profile-17",
+          "source": "https://www.inaturalist.org/photos/72428489",
+          "http_status": 403,
+          "asset": "https://inaturalist-open-data.s3.amazonaws.com/photos/72428489/large.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:profile-20",
+          "source": "https://www.zoochat.com/community/media/suni-neotragus-moschatus.487687/",
+          "http_status": 200,
+          "asset": "https://www.zoochat.com/community/media/suni-neotragus-moschatus.487687/full?d=1592071883",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:profile-22",
+          "source": "https://pangolinsg.org/portfolio/temmincks-pangolin/",
+          "http_status": 200,
+          "asset": "https://www.pangolinsg.org/wp-content/uploads/sites/35/2016/02/KeithConnelly-1.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:profile-23",
+          "source": "https://www.natgeotv.com/de/serien/natgeowild/wildtiere-vor-der-kamera",
+          "http_status": 200,
+          "asset": "https://sire-media-natgeo.techops.disn.io/generic/photogallery-photo/1/3412.custom.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:profile-25",
+          "source": "https://www.tripsavvy.com/nocturnal-animals-on-african-safari-4123833",
+          "http_status": 403,
+          "asset": "https://fthmb.tqn.com/RN_XBGtgqn6wKEXPahvFSrLLcsc%3D/1200x769/filters%3Afill%28auto%2C1%29/DSC_5956-581853ea3df78cc2e89334bb.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:profile-28",
+          "source": "https://lifecatalog.ru/cont/p/pet/Petrodromus.html",
+          "http_status": 200,
+          "asset": "https://lifecatalog.ru/images/p/pet/Petrodromus-tetradactylus.png",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:profile-29",
+          "source": "https://snl.no/civet",
+          "http_status": 200,
+          "asset": "https://media.snl.no/media/23856/standard_compressed_afrikasivetten.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:profile-38",
+          "source": "https://africanotternetwork.org/otter-species/african-clawless-otter/",
+          "http_status": 200,
+          "asset": "https://i0.wp.com/africanotternetwork.org/wp-content/uploads/2018/03/capeclawless_robtarr.jpg?ssl=1",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:profile-39",
+          "source": "https://africanotternetwork.org/otter-species/spotted-necked-otter/",
+          "http_status": 200,
+          "asset": "https://africanotternetwork.org/wp-content/uploads/2018/03/banner_seanbraine1.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:profile-40",
+          "source": "https://welcometozambia.com/wildlife/wild-dogs/side-striped-jackal/",
+          "http_status": 200,
+          "asset": "https://welcometozambia.com/wp-content/uploads/2022/08/side-striped-jackal-2.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:profile-43",
+          "source": "https://www.aquarium-dietzenbach.de/descriptions_aulonocara_spec",
+          "http_status": 200,
+          "asset": "https://www.aquarium-dietzenbach.de/img/aulonocara_spec_4.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:profile-44",
+          "source": "https://www.malawi.si/Malawi/Chindongo/Chindongo%20saulosi/slides/Chindongo%20saulosi%20%27Taiwanee%20Reef%27.html",
+          "http_status": 200,
+          "asset": "https://www.malawi.si/ImagesCichlids/Chindongo/Chindongo%20saulosi%20%27Taiwanee%20Reef%27%20%28Serge%20Ricart%29%2005.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:profile-46",
+          "source": "https://www.zoopet.com/fiskar/fisk.php?NR=75",
+          "http_status": 200,
+          "asset": "https://zoopet.com/bilder/data/511/1149.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:profile-48",
+          "source": "https://malawi.si/MalawiByLocations/Lundo%20Island/slides/Genyochromis%20mento%20%27Lundo%20Island%27.html",
+          "http_status": 200,
+          "asset": "https://www.malawi.si/ImagesCichlids/Genyochromis/Genyochromis%20mento%20%27Lundo%27%20%28Michel%20Raab%29%2001.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:profile-51",
+          "source": "https://www.garnelio.de/kapango-malawi-catfish-bagrus-meridionalis-20-25cm-raritaet",
+          "http_status": 200,
+          "asset": "https://www.garnelio.de/media/image/cc/e1/6b/bagrus-meridionalis_600x600%402x.png",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:profile-53",
+          "source": "https://www.biotopfish.com/species/engraulicypris-sardella-sardinka-sardella",
+          "http_status": null,
+          "asset": "https://www.biotopfish.com/sites/default/files/styles/fullscreen/public/image/cards/e.sardella.jpg?itok=DNxpAQ9y",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:profile-56",
+          "source": "https://afbid.africanbirdclub.org/search/birddetails/species/925/35378",
+          "http_status": 200,
+          "asset": "https://afbid.africanbirdclub.org/public/imgdata/photos/1567/15671547188631.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:profile-57",
+          "source": "https://indianbirds.thedynamicnature.com/2017/05/pied-kingfisher-photos.html",
+          "http_status": 200,
+          "asset": "https://2.bp.blogspot.com/-VEp-zB67UF8/WTUyyPboKlI/AAAAAAAARAQ/lBySx5obyyg2zEPYpyjrZsz6xuoqnSGYACLcB/s1600/Pied%2Bkingfisher%2B-%2BCeryle%2Brudis8.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:profile-60",
+          "source": "https://warwicktarboton.co.za/birdpgs/710PaFly.html",
+          "http_status": 200,
+          "asset": "https://warwicktarboton.co.za/images/BIRD%20jpgs/resized/710-African-Paradise-Flycatcher-Kokanje-K14204.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:profile-64",
+          "source": "https://birdsoftheworld.org/bow/species/pefowl1/cur/introduction",
+          "http_status": 200,
+          "asset": "https://cdn.download.ams.birds.cornell.edu/api/v2/asset/637033679/1200",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:profile-66",
+          "source": "https://www.africanbirdclub.org/afbid/search/birddetails/species/2645/35656",
+          "http_status": 200,
+          "asset": "https://www.africanbirdclub.org/afbid/public/imgdata/photos/451/4511552600214.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:profile-73",
+          "source": "https://welcometozambia.com/reptiles_amphibians/monitor-lizards/nile-monitor/",
+          "http_status": 200,
+          "asset": "https://welcometozambia.com/wp-content/uploads/2022/08/nile-monitor-1.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:profile-74",
+          "source": "https://www.ecoticias.com/naturaleza/176026_mamba-negra-todo-sobre-la-ultima-locura-de-frank-cuesta",
+          "http_status": 200,
+          "asset": "https://www.ecoticias.com/userfiles/2017/Oct_20/eco62_32_original.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:profile-75",
+          "source": "https://www.idntimes.com/science/discovery/fakta-mamba-hijau-timur-c1c2-01-z6myt-mdpsh9",
+          "http_status": 200,
+          "asset": "https://image.idntimes.com/post/20240314/mamba-dendroaspis-angusticeps-5be77dd23a73aaf9d3374da589f75fbe-9f1ff995cb8e485c4babcf3922964c5b.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:profile-8",
+          "source": "https://www.prnewswire.com/news-releases/african-parks-announces-malawi-s-giraffe-population-grows-with-majete-introduction-857322655.html",
+          "http_status": 200,
+          "asset": "https://mma.prnewswire.com/media/786917/African_Parks.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:profile-80",
+          "source": "https://scitechdaily.com/one-of-worlds-rarest-chameleons-found-clinging-to-survival-in-patches-of-rainforest-in-malawi/",
+          "http_status": 200,
+          "asset": "https://scitechdaily.com/images/Rare-Chapmans-Pygmy-Chameleon-2048x1365.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:photos:profile-86",
+          "source": "https://scienceillustrated.com/nature/the-world-is-teeming-with-bizarre-flies",
+          "http_status": 200,
+          "asset": "https://images-bonnier.imgix.net/files/ill/production/bizarre-fluer-malawifluer.jpg?ar=1.5%3A1&auto=format%2Ccompress&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&q=80&w=922",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:0.photo",
+          "source": "https://www.africanbudgetsafaris.com/blog/best-places-affordable-winter-vacations-africa-getaways/",
+          "http_status": 200,
+          "asset": "https://d2g6byanrj0o4m.cloudfront.net/images/66156/liwonde_safari_elephants.jpeg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:10.photo",
+          "source": "https://www.skr.de/malawi-reisen/",
+          "http_status": 200,
+          "asset": "https://www.skr.de/fileadmin/_processed_/0/2/zebra_im_nyika_nationalpark_malawi_reisen_f185013dbb.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:13.photo",
+          "source": "https://fstoppers.com/media/252328",
+          "http_status": 200,
+          "asset": "https://cdn.fstoppers.com/styles/xlarge/s3/photos/124581/08/30/0bf6b639823372b10b7b59e4fde9a871.jpg?itok=p0Z3a1GL",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:14.photo",
+          "source": "https://www.zootier-lexikon.org/saeugetiere-mammalia/paarzeher/horntraeger-bovidae/rinder-und-waldboecke/grosser-kudu-tragelaphus-strepsiceros",
+          "http_status": 200,
+          "asset": "https://www.zootier-lexikon.org/images/119-09_bovid/119-009-008-007_tragelaphus_strepsiceros_BER_KR1.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:16.photo",
+          "source": "https://www.inaturalist.org/photos/72428489",
+          "http_status": 403,
+          "asset": "https://inaturalist-open-data.s3.amazonaws.com/photos/72428489/large.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:19.photo",
+          "source": "https://www.zoochat.com/community/media/suni-neotragus-moschatus.487687/",
+          "http_status": 200,
+          "asset": "https://www.zoochat.com/community/media/suni-neotragus-moschatus.487687/full?d=1592071883",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:21.photo",
+          "source": "https://pangolinsg.org/portfolio/temmincks-pangolin/",
+          "http_status": 200,
+          "asset": "https://www.pangolinsg.org/wp-content/uploads/sites/35/2016/02/KeithConnelly-1.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:22.photo",
+          "source": "https://www.natgeotv.com/de/serien/natgeowild/wildtiere-vor-der-kamera",
+          "http_status": 200,
+          "asset": "https://sire-media-natgeo.techops.disn.io/generic/photogallery-photo/1/3412.custom.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:24.photo",
+          "source": "https://www.tripsavvy.com/nocturnal-animals-on-african-safari-4123833",
+          "http_status": 403,
+          "asset": "https://fthmb.tqn.com/RN_XBGtgqn6wKEXPahvFSrLLcsc%3D/1200x769/filters%3Afill%28auto%2C1%29/DSC_5956-581853ea3df78cc2e89334bb.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:27.photo",
+          "source": "https://lifecatalog.ru/cont/p/pet/Petrodromus.html",
+          "http_status": 200,
+          "asset": "https://lifecatalog.ru/images/p/pet/Petrodromus-tetradactylus.png",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:28.photo",
+          "source": "https://snl.no/civet",
+          "http_status": 200,
+          "asset": "https://media.snl.no/media/23856/standard_compressed_afrikasivetten.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:37.photo",
+          "source": "https://africanotternetwork.org/otter-species/african-clawless-otter/",
+          "http_status": 200,
+          "asset": "https://i0.wp.com/africanotternetwork.org/wp-content/uploads/2018/03/capeclawless_robtarr.jpg?ssl=1",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:38.photo",
+          "source": "https://africanotternetwork.org/otter-species/spotted-necked-otter/",
+          "http_status": 200,
+          "asset": "https://africanotternetwork.org/wp-content/uploads/2018/03/banner_seanbraine1.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:39.photo",
+          "source": "https://welcometozambia.com/wildlife/wild-dogs/side-striped-jackal/",
+          "http_status": 200,
+          "asset": "https://welcometozambia.com/wp-content/uploads/2022/08/side-striped-jackal-2.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:42.photo",
+          "source": "https://www.aquarium-dietzenbach.de/descriptions_aulonocara_spec",
+          "http_status": 200,
+          "asset": "https://www.aquarium-dietzenbach.de/img/aulonocara_spec_4.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:43.photo",
+          "source": "https://www.malawi.si/Malawi/Chindongo/Chindongo%20saulosi/slides/Chindongo%20saulosi%20%27Taiwanee%20Reef%27.html",
+          "http_status": 200,
+          "asset": "https://www.malawi.si/ImagesCichlids/Chindongo/Chindongo%20saulosi%20%27Taiwanee%20Reef%27%20%28Serge%20Ricart%29%2005.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:45.photo",
+          "source": "https://www.zoopet.com/fiskar/fisk.php?NR=75",
+          "http_status": 200,
+          "asset": "https://zoopet.com/bilder/data/511/1149.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:47.photo",
+          "source": "https://malawi.si/MalawiByLocations/Lundo%20Island/slides/Genyochromis%20mento%20%27Lundo%20Island%27.html",
+          "http_status": 200,
+          "asset": "https://www.malawi.si/ImagesCichlids/Genyochromis/Genyochromis%20mento%20%27Lundo%27%20%28Michel%20Raab%29%2001.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:48.photo",
+          "source": "https://www.malawi.si/malawibylocations/meponda/slides/Docimodus%20evelynae%20%27Meponda%27.html",
+          "http_status": 200,
+          "asset": "https://www.malawi.si/ImagesCichlids/Docimodus/Docimodus%20evelynae%20%27Meponda%27%20%28Ad%20Konings%29.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:49.photo",
+          "source": "https://biotopfish.com/species/oreochromis-karongae-tilyapiya-karonga",
+          "http_status": 200,
+          "asset": "https://biotopfish.com/sites/default/files/styles/fullscreen/public/image/cards/o.karongae.jpg?itok=-0A_uK2t",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:50.photo",
+          "source": "https://www.garnelio.de/kapango-malawi-catfish-bagrus-meridionalis-20-25cm-raritaet",
+          "http_status": 200,
+          "asset": "https://www.garnelio.de/media/image/cc/e1/6b/bagrus-meridionalis_600x600%402x.png",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:52.photo",
+          "source": "https://www.biotopfish.com/species/engraulicypris-sardella-sardinka-sardella",
+          "http_status": null,
+          "asset": "https://www.biotopfish.com/sites/default/files/styles/fullscreen/public/image/cards/e.sardella.jpg?itok=DNxpAQ9y",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:53.photo",
+          "source": "https://akvaforum.no/lex/animal.cfm/1145/Potamonautes-orbitospinus-Blaa-Malawikrabbe",
+          "http_status": 200,
+          "asset": "https://akvaforum.no/images/animal/potamonautes_orbitospinus_01.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:55.photo",
+          "source": "https://afbid.africanbirdclub.org/search/birddetails/species/925/35378",
+          "http_status": 200,
+          "asset": "https://afbid.africanbirdclub.org/public/imgdata/photos/1567/15671547188631.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:56.photo",
+          "source": "https://indianbirds.thedynamicnature.com/2017/05/pied-kingfisher-photos.html",
+          "http_status": 200,
+          "asset": "https://2.bp.blogspot.com/-VEp-zB67UF8/WTUyyPboKlI/AAAAAAAARAQ/lBySx5obyyg2zEPYpyjrZsz6xuoqnSGYACLcB/s1600/Pied%2Bkingfisher%2B-%2BCeryle%2Brudis8.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:59.photo",
+          "source": "https://warwicktarboton.co.za/birdpgs/710PaFly.html",
+          "http_status": 200,
+          "asset": "https://warwicktarboton.co.za/images/BIRD%20jpgs/resized/710-African-Paradise-Flycatcher-Kokanje-K14204.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:63.photo",
+          "source": "https://birdsoftheworld.org/bow/species/pefowl1/cur/introduction",
+          "http_status": 200,
+          "asset": "https://cdn.download.ams.birds.cornell.edu/api/v2/asset/637033679/1200",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:65.photo",
+          "source": "https://www.africanbirdclub.org/afbid/search/birddetails/species/2645/35656",
+          "http_status": 200,
+          "asset": "https://www.africanbirdclub.org/afbid/public/imgdata/photos/451/4511552600214.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:66.photo",
+          "source": "https://birdsoftheworld.org/bow/species/choale1/cur/introduction",
+          "http_status": 200,
+          "asset": "https://cdn.download.ams.birds.cornell.edu/api/v2/asset/254743511/1200",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:7.photo",
+          "source": "https://www.prnewswire.com/news-releases/african-parks-announces-malawi-s-giraffe-population-grows-with-majete-introduction-857322655.html",
+          "http_status": 200,
+          "asset": "https://mma.prnewswire.com/media/786917/African_Parks.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:70.photo",
+          "source": "https://tanzaniabirds.net/African_birds/swallow_montane_blue/blue.htm",
+          "http_status": 200,
+          "asset": "https://www.tanzaniabirds.net/African_birds/swallow_blue/swallow_blue_Malawi_PHolmen_2025.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:72.photo",
+          "source": "https://welcometozambia.com/reptiles_amphibians/monitor-lizards/nile-monitor/",
+          "http_status": 200,
+          "asset": "https://welcometozambia.com/wp-content/uploads/2022/08/nile-monitor-1.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:73.photo",
+          "source": "https://www.ecoticias.com/naturaleza/176026_mamba-negra-todo-sobre-la-ultima-locura-de-frank-cuesta",
+          "http_status": 200,
+          "asset": "https://www.ecoticias.com/userfiles/2017/Oct_20/eco62_32_original.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:74.photo",
+          "source": "https://www.idntimes.com/science/discovery/fakta-mamba-hijau-timur-c1c2-01-z6myt-mdpsh9",
+          "http_status": 200,
+          "asset": "https://image.idntimes.com/post/20240314/mamba-dendroaspis-angusticeps-5be77dd23a73aaf9d3374da589f75fbe-9f1ff995cb8e485c4babcf3922964c5b.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:79.photo",
+          "source": "https://scitechdaily.com/one-of-worlds-rarest-chameleons-found-clinging-to-survival-in-patches-of-rainforest-in-malawi/",
+          "http_status": 200,
+          "asset": "https://scitechdaily.com/images/Rare-Chapmans-Pygmy-Chameleon-2048x1365.jpg",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        },
+        {
+          "reference": "wildlife.html:rows:85.photo",
+          "source": "https://scienceillustrated.com/nature/the-world-is-teeming-with-bizarre-flies",
+          "http_status": 200,
+          "asset": "https://images-bonnier.imgix.net/files/ill/production/bizarre-fluer-malawifluer.jpg?ar=1.5%3A1&auto=format%2Ccompress&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&q=80&w=922",
+          "rights_status": "HOLD_NO_SPECIFIC_REUSE_EVIDENCE"
+        }
+      ],
+      "scope": "HTTP and page-level pointers only; specific photo reuse not inferred"
+    },
+    "candidates": {
+      "record_count": 43,
+      "records": [
+        {
+          "asset_id": "MG-8673",
+          "source": null,
+          "source_http_status": null,
+          "status": "HOLD_UNMATCHED"
+        },
+        {
+          "asset_id": "MG-8674",
+          "source": "https://www.matoketours.nl/malawi/hoogtepunten/lake-malawi/",
+          "source_http_status": 200,
+          "status": "HOLD_EXACT_IMAGE_AND_RIGHTS"
+        },
+        {
+          "asset_id": "MG-8675",
+          "source": null,
+          "source_http_status": null,
+          "status": "HOLD_UNMATCHED"
+        },
+        {
+          "asset_id": "MG-8676",
+          "source": "https://wallpapercat.com/lake-malawi-wallpapers",
+          "source_http_status": 200,
+          "status": "HOLD_EXACT_IMAGE_AND_RIGHTS"
+        },
+        {
+          "asset_id": "MG-8677",
+          "source": null,
+          "source_http_status": null,
+          "status": "HOLD_UNMATCHED"
+        },
+        {
+          "asset_id": "MG-8680",
+          "source": null,
+          "source_http_status": null,
+          "status": "HOLD_UNMATCHED"
+        },
+        {
+          "asset_id": "MG-8683",
+          "source": "https://greensafaris.com/galleries/kayamawa-lodge/kaya-mawa-favourites",
+          "source_http_status": 200,
+          "status": "HOLD_EXACT_IMAGE_AND_RIGHTS"
+        },
+        {
+          "asset_id": "MG-8684",
+          "source": "https://commons.wikimedia.org/wiki/File:Gule_Wamkulu_2.jpg",
+          "source_http_status": null,
+          "status": "PRIOR_PUBLISHED_NOT_NEW"
+        },
+        {
+          "asset_id": "MG-8685",
+          "source": "https://onedio.com/haber/afrika-kulturunun-icten-gelen-insani-duygulari-dans-ile-yansitis-sekli-gule-wamkulu-904050",
+          "source_http_status": 200,
+          "status": "HOLD_EXACT_IMAGE_AND_RIGHTS"
+        },
+        {
+          "asset_id": "MG-8686",
+          "source": null,
+          "source_http_status": null,
+          "status": "HOLD_UNMATCHED"
+        },
+        {
+          "asset_id": "MG-8687",
+          "source": "https://www.likizotravelblog.com/blogs/malawi-travel-guide",
+          "source_http_status": 200,
+          "status": "HOLD_EXACT_IMAGE_AND_RIGHTS"
+        },
+        {
+          "asset_id": "MG-8688",
+          "source": null,
+          "source_http_status": null,
+          "status": "HOLD_UNMATCHED"
+        },
+        {
+          "asset_id": "MG-8689",
+          "source": "https://www.wildlifeworldwide.com/accommodation/mvuu-wilderness-lodge-camp",
+          "source_http_status": 200,
+          "status": "HOLD_EXACT_IMAGE_AND_RIGHTS"
+        },
+        {
+          "asset_id": "MG-8691",
+          "source": "https://www.nkwichi.com/the-lodge/the-lodge-main",
+          "source_http_status": 200,
+          "status": "HOLD_EXACT_IMAGE_AND_RIGHTS"
+        },
+        {
+          "asset_id": "MG-8693",
+          "source": null,
+          "source_http_status": null,
+          "status": "HOLD_UNMATCHED"
+        },
+        {
+          "asset_id": "MG-8694",
+          "source": null,
+          "source_http_status": null,
+          "status": "HOLD_UNMATCHED"
+        },
+        {
+          "asset_id": "MG-8695",
+          "source": null,
+          "source_http_status": null,
+          "status": "HOLD_UNMATCHED"
+        },
+        {
+          "asset_id": "MG-8696",
+          "source": "https://www.afar.com/magazine/beyond-the-safari-in-africas-other-national-parks",
+          "source_http_status": 200,
+          "status": "HOLD_EXACT_IMAGE_AND_RIGHTS"
+        },
+        {
+          "asset_id": "MG-8697",
+          "source": "https://www.padi.com/es/centro-buceo/malaui/aqua-africa/",
+          "source_http_status": 403,
+          "status": "HOLD_EXACT_IMAGE_AND_RIGHTS"
+        },
+        {
+          "asset_id": "MG-8698",
+          "source": "https://akwaba-afrika.de/reiseziele/malawi/mulanje-massiv/",
+          "source_http_status": 200,
+          "status": "HOLD_EXACT_IMAGE_AND_RIGHTS"
+        },
+        {
+          "asset_id": "MG-8699",
+          "source": "https://africabrief.substack.com/p/how-mount-mulanjes-unesco-status",
+          "source_http_status": 200,
+          "status": "HOLD_EXACT_IMAGE_AND_RIGHTS"
+        },
+        {
+          "asset_id": "MG-8700",
+          "source": null,
+          "source_http_status": null,
+          "status": "HOLD_UNMATCHED"
+        },
+        {
+          "asset_id": "MG-8701",
+          "source": "https://www.tourismepourtous.ch/voyager/afrique/malawi/c-88937",
+          "source_http_status": 200,
+          "status": "HOLD_EXACT_IMAGE_AND_RIGHTS"
+        },
+        {
+          "asset_id": "MG-8702",
+          "source": "https://www.timeout.pt/lisboa/pt/noticias/a-unesco-acaba-de-anunciar-26-novos-sitios-que-sao-patrimonio-mundial-071825",
+          "source_http_status": 200,
+          "status": "HOLD_EXACT_IMAGE_AND_RIGHTS"
+        },
+        {
+          "asset_id": "MG-8703",
+          "source": null,
+          "source_http_status": null,
+          "status": "HOLD_UNMATCHED"
+        },
+        {
+          "asset_id": "MG-8704",
+          "source": null,
+          "source_http_status": null,
+          "status": "HOLD_UNMATCHED"
+        },
+        {
+          "asset_id": "MG-8705",
+          "source": "https://malawitravel.org/our-news/general/entry/mount-mulanje-grand-traverse.html",
+          "source_http_status": 200,
+          "status": "HOLD_EXACT_IMAGE_AND_RIGHTS"
+        },
+        {
+          "asset_id": "MG-8706",
+          "source": "https://ukuri.travel/places/liwonde-national-park",
+          "source_http_status": 200,
+          "status": "HOLD_EXACT_IMAGE_AND_RIGHTS"
+        },
+        {
+          "asset_id": "MG-8707",
+          "source": "https://davsafaris.com/safari-updates/languages/best-guide-to-liwonde-national-park-for-safari-malawi-afarica",
+          "source_http_status": 200,
+          "status": "HOLD_EXACT_IMAGE_AND_RIGHTS"
+        },
+        {
+          "asset_id": "MG-8708",
+          "source": "https://tomato-mayflower-bewj.squarespace.com/",
+          "source_http_status": 200,
+          "status": "HOLD_EXACT_IMAGE_AND_RIGHTS"
+        },
+        {
+          "asset_id": "MG-8709",
+          "source": "https://thyolohouse.com/blog/liwonde-national-park-safari-tea-country-guide/",
+          "source_http_status": 200,
+          "status": "HOLD_EXACT_IMAGE_AND_RIGHTS"
+        },
+        {
+          "asset_id": "MG-8710",
+          "source": "https://www.go2africa.com/accommodation/kuthengo-camp",
+          "source_http_status": 200,
+          "status": "HOLD_EXACT_IMAGE_AND_RIGHTS"
+        },
+        {
+          "asset_id": "MG-8711",
+          "source": "https://www.africanparks.org/the-parks/majete/news",
+          "source_http_status": 200,
+          "status": "HOLD_EXACT_IMAGE_AND_RIGHTS"
+        },
+        {
+          "asset_id": "MG-8712",
+          "source": null,
+          "source_http_status": null,
+          "status": "HOLD_UNMATCHED"
+        },
+        {
+          "asset_id": "MG-8713",
+          "source": "https://www.africanparks.org/press-release/giraffe-majete",
+          "source_http_status": 200,
+          "status": "HOLD_EXACT_IMAGE_AND_RIGHTS"
+        },
+        {
+          "asset_id": "MG-8714",
+          "source": "https://davsafaris.com/safari-updates/languages/best-reasons-why-majete-and-liwonde-are-must-visit-on-malawi-safaris",
+          "source_http_status": 200,
+          "status": "HOLD_EXACT_IMAGE_AND_RIGHTS"
+        },
+        {
+          "asset_id": "MG-8715",
+          "source": "https://thyolohouse.com/blog/tea-estates-malawi-visitor-guide/",
+          "source_http_status": 200,
+          "status": "HOLD_EXACT_IMAGE_AND_RIGHTS"
+        },
+        {
+          "asset_id": "MG-8716",
+          "source": "https://thyolohouse.com/blog/birdwatching-thyolo-malawi-forests-tea-estates-guide/",
+          "source_http_status": 200,
+          "status": "HOLD_EXACT_IMAGE_AND_RIGHTS"
+        },
+        {
+          "asset_id": "MG-8717",
+          "source": null,
+          "source_http_status": null,
+          "status": "HOLD_UNMATCHED"
+        },
+        {
+          "asset_id": "MG-8718",
+          "source": "https://craftedafrica.com/malawi/key-destinations/satemwa-tea-estate/",
+          "source_http_status": 200,
+          "status": "HOLD_EXACT_IMAGE_AND_RIGHTS"
+        },
+        {
+          "asset_id": "MG-8719",
+          "source": null,
+          "source_http_status": null,
+          "status": "HOLD_UNMATCHED"
+        },
+        {
+          "asset_id": "MG-8720",
+          "source": "https://www.robinpopesafaris.net/regions/thyolo-district/",
+          "source_http_status": 200,
+          "status": "HOLD_EXACT_IMAGE_AND_RIGHTS"
+        },
+        {
+          "asset_id": "MG-8721",
+          "source": "https://www.satemwalodges.com/chawani-bungalow",
+          "source_http_status": 200,
+          "status": "HOLD_EXACT_IMAGE_AND_RIGHTS"
+        }
+      ],
+      "scope": "1 prior published, 27 matched rights pending, 15 unmatched; no new publication"
+    },
+    "source_checks": {
+      "registry_records": 630,
+      "registry_before": {
+        "REVIEW_REQUIRED": 187,
+        "RECORDED_LICENCE_RECHECK_TERMS": 322,
+        "OWNER_ARCHIVE_RELEASE_RECORDED": 75,
+        "ACQUISITION_CANDIDATE_RECHECK": 43,
+        "RESTRICTED_REVIEW": 3
+      },
+      "registry_after": {
+        "REVIEW_REQUIRED": 153,
+        "RECORDED_LICENCE_RECHECK_TERMS": 356,
+        "OWNER_ARCHIVE_RELEASE_RECORDED": 75,
+        "ACQUISITION_CANDIDATE_RECHECK": 43,
+        "RESTRICTED_REVIEW": 3
+      },
+      "caption_only_changes": 48,
+      "wildlife_metadata_changes": 4,
+      "syntax_checks_passed": 21,
+      "journal_projection": "11/11 pass",
+      "automatic_player_gate_unit": "5 scenarios both players passed",
+      "asset_reference_parity": "630/630 identical"
+    },
+    "privacy": {
+      "implemented": "external-media explicit opt-in, revocation, same player source and loop after consent; first-load hero fallback; default off; local-only preference",
+      "limitations": "controller identity and international transfers unverified; other manually activated external content and external image requests require full assessment; no GA installed"
+    },
+    "geo": {
+      "featured_entities": 6,
+      "existing_hash_routes": true,
+      "new_sitemap_urls": 0,
+      "catalogue_preview": "not published"
+    },
+    "performance": {
+      "prior_release_qa_run": 48968494088,
+      "prior_mobile": 81,
+      "prior_desktop": 99,
+      "prior_mobile_lcp_ms": 4473.901907348632,
+      "change": "responsive existing fallback 1200px mobile/1920px desktop and preload, defer automatic video until consent",
+      "fresh_lighthouse": "not yet run"
+    },
+    "integrations": {
+      "gsc": "dedicated OAuth active, registered URL siteUnverifiedUser; prior token request scope denied",
+      "bing": "auth pending",
+      "ga4": "dedicated OAuth active, account list empty; no tracker",
+      "cloudflare": "dedicated connection not available; previous tokens invalid; no HTTP header claim"
+    },
+    "constraints": {
+      "budget": "EUR 0; net 0 and four hard zero caps verified preflight",
+      "timing_os": "HOLD unchanged",
+      "editorial_center": "delegated untouched",
+      "noindex": true
+    }
+  },
+  "next_action": "Deploy and verify exact changed public files; browser/WebKit and Lighthouse on exact release; verify provider ownership, controller and outstanding rights; noindex/HOLD preserved."
+}
