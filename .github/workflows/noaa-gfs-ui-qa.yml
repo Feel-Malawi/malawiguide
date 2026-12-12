@@ -16,7 +16,8 @@ jobs:
         run: npm install --prefix "$RUNNER_TEMP/malawi-qa" --no-audit --no-fund playwright@1.51.1 lighthouse@12.8.2
       - name: Install WebKit for Safari-engine emulation
         continue-on-error: true
-        run: "$RUNNER_TEMP/malawi-qa/node_modules/.bin/playwright" install --with-deps webkit
+        run: |
+          "$RUNNER_TEMP/malawi-qa/node_modules/.bin/playwright" install --with-deps webkit
       - name: Verify live public site, optimized photos and local consent in Chromium and WebKit
         run: node tools/qa_public_live.cjs
       - name: Run Lighthouse locally on the existing runner (no PageSpeed API key)
