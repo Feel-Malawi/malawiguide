@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-12T21:42:29.608410Z",
+  "generated_at": "2026-12-12T23:34:31.578675Z",
   "timezone": "Africa/Blantyre",
   "schedule_cat": [
     "00:00",
@@ -19525,9 +19525,15 @@
   ],
   "alerts": {
     "status": "active",
-    "checked_at": "2026-12-09T06:46:12.706083Z",
-    "source": "https://www.metmalawi.gov.mw/documents/1691/WEATHER_FORECAST_FOR_TONIGHT_AND_TOMORROW_09TH_DECEMBER__2026..pdf",
+    "checked_at": "2026-12-12T23:34:31.578675Z",
+    "source": "https://www.metmalawi.gov.mw/documents/1694/WEATHER_FORECAST_FOR_TONIGHT_AND_TOMORROW_13TH_DECEMBER__2026..pdf",
     "items": [
+      {
+        "title": "DCCMS 13 December daily forecast: thunderstorms and locally heavy rain; seek safe indoor shelter during thunderstorms",
+        "url": "https://www.metmalawi.gov.mw/documents/1694/WEATHER_FORECAST_FOR_TONIGHT_AND_TOMORROW_13TH_DECEMBER__2026..pdf",
+        "expires_at": "2026-12-13T22:00:00Z",
+        "expires_at_basis": "End of forecast day CAT, not a separately issued CAP alert"
+      },
       {
         "title": "DCCMS daily bulletin (9 December): moderate Mwera winds; lake users advised to stay ashore until conditions improve",
         "url": "https://www.metmalawi.gov.mw/documents/1691/WEATHER_FORECAST_FOR_TONIGHT_AND_TOMORROW_09TH_DECEMBER__2026..pdf",
@@ -19552,11 +19558,11 @@
         "expires_at": "2026-12-07T21:00:00Z"
       }
     ],
-    "verification": "Daily and five-day DCCMS bulletin cautions verified in original PDFs; official warning-list page displayed no active CAP alerts at check. This is not an all-clear.",
+    "verification": "13 December original daily bulletin PDF checked; official public warning list showed no active alerts, CAP machine feed not independently queried. Not an all-clear.",
     "cap_listing": {
       "status": "no_active_listed",
       "source": "https://www.metmalawi.gov.mw/weather-warnings/",
-      "checked_at": "2026-12-09T06:46:12.706083Z",
+      "checked_at": "2026-12-12T23:34:31.578675Z",
       "verification": "Official public listing read; CAP machine feed not independently queried"
     }
   },
@@ -19588,42 +19594,42 @@
   ],
   "official_forecast": {
     "source": "DCCMS Malawi",
-    "url": "https://www.metmalawi.gov.mw/products/daily-forecast/weather-forecast-09th-december-2026/",
-    "published_date": "2026-12-08",
-    "forecast_date": "2026-12-09",
-    "checked_at": "2026-12-09T06:46:12.706083Z",
-    "valid_until": "2026-12-09T22:00:00Z",
-    "summary": "The 9 December DCCMS bulletin anticipates some cloud and local thunderstorms, chiefly in the centre and north. The department advises lake users to stay ashore during moderate Mwera winds.",
+    "url": "https://www.metmalawi.gov.mw/products/daily-forecast/weather-forecast-13th-december-2026/",
+    "published_date": "2026-12-12",
+    "forecast_date": "2026-12-13",
+    "checked_at": "2026-12-12T23:34:31.578675Z",
+    "valid_until": "2026-12-13T22:00:00Z",
+    "summary": "DCCMS expects isolated thunderstorms and locally heavy rainfall particularly in northern and lakeshore areas. Stay indoors during thunderstorms and away from trees and power lines.",
     "regions": [
       {
         "id": "shire",
         "name": "Shire Valley",
         "reference": "Ngabu",
-        "min_c": 22,
-        "max_c": 32,
-        "summary": "Mild and partly cloudy early; hotter and mostly sunny later."
+        "min_c": 25,
+        "max_c": 40,
+        "summary": "Partly cloudy and warm overnight and morning; very hot afternoon with few clouds."
       },
       {
         "id": "southern",
         "name": "Southern Highlands",
         "reference": "Blantyre",
         "location_id": "blantyre",
-        "min_c": 17,
-        "max_c": 28,
-        "sunrise": "05:01",
-        "sunset": "18:02",
-        "summary": "Cool, partly cloudy morning; possible isolated afternoon showers."
+        "min_c": 18,
+        "max_c": 32,
+        "sunrise": "05:02",
+        "sunset": "18:05",
+        "summary": "Mild and partly cloudy early; isolated afternoon storms and rain possible."
       },
       {
         "id": "central",
         "name": "Central Areas",
         "reference": "Lilongwe",
         "location_id": "lilongwe",
-        "min_c": 18,
-        "max_c": 26,
-        "sunrise": "05:09",
-        "sunset": "18:05",
-        "summary": "Intermittent wind, cloud and thunderstorms; rain during the afternoon."
+        "min_c": 20,
+        "max_c": 30,
+        "sunrise": "05:10",
+        "sunset": "18:06",
+        "summary": "Mostly cloudy; isolated storms and rain in the hot afternoon."
       },
       {
         "id": "lake",
@@ -19631,18 +19637,18 @@
         "reference": "Mangochi",
         "location_id": "mangochi",
         "min_c": 23,
-        "max_c": 31,
-        "summary": "Windy with scattered storms early; cloud and thunderstorms later."
+        "max_c": 32,
+        "summary": "Local heavy rainfall and storms overnight and morning; isolated afternoon storms."
       },
       {
         "id": "north",
         "name": "Northern Areas (inland)",
         "reference": "Mzuzu",
-        "min_c": 17,
-        "max_c": 23,
-        "sunrise": "05:12",
-        "sunset": "17:59",
-        "summary": "Cloudy, at times windy, with local storms and rain."
+        "min_c": 19,
+        "max_c": 24,
+        "sunrise": "05:13",
+        "sunset": "18:01",
+        "summary": "Cloudy and sometimes windy, with local heavy rainfall and thunderstorms."
       }
     ],
     "regional_context": {
@@ -19669,9 +19675,9 @@
       "document_url": "https://www.metmalawi.gov.mw/documents/1690/FIVE_DAY_WEATHER_FORECAST_-Issued_on_07th_December_2026.pdf",
       "end_date": "2026-12-11"
     },
-    "verification": "PRIMARY_DAILY_PDF_PAGE_1_AND_FIVE_DAY_PDF_PAGES_1_2_VISUALLY_VERIFIED",
+    "verification": "PRIMARY_DAILY_PDF_PAGE_1_VISUALLY_VERIFIED; five-day listing checked, latest prior bulletin expired",
     "valid_until_basis": "End of forecast day in CAT; not an exact warning expiration",
-    "document_url": "https://www.metmalawi.gov.mw/documents/1691/WEATHER_FORECAST_FOR_TONIGHT_AND_TOMORROW_09TH_DECEMBER__2026..pdf"
+    "document_url": "https://www.metmalawi.gov.mw/documents/1694/WEATHER_FORECAST_FOR_TONIGHT_AND_TOMORROW_13TH_DECEMBER__2026..pdf"
   },
   "weather_acquisition": {
     "provider": "NOAA GFS via dynamical.org",
