@@ -1,0 +1,59 @@
+{
+  "event_id": "africa-guide-prelaunch-lcp-recovery-20261212",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-12T17:18:17.773646+00:00",
+  "actor": "ChatGPT / OVERALL CONTROL",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/actions/runs/49002257499"
+  },
+  "idempotency_key": "africa-guide-prelaunch-lcp-recovery-20261212",
+  "parent_event_id": "africa-guide-prelaunch-residual-reconciliation-20261212",
+  "state_after": "LCP_RESOURCE_CORRECTION_CANDIDATE_TESTED",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/commit/94221584db0e696c349cc0b3cb7e09951a3492a2",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49002257499",
+    "https://github.com/mconforzi/HQ/actions/runs/49002486006",
+    "https://github.com/mconforzi/HQ/actions/runs/49002485698"
+  ],
+  "detail": {
+    "prior_release_verified": {
+      "source": "94221584db0e696c349cc0b3cb7e09951a3492a2",
+      "qa_pass": 52,
+      "qa_fail": 0,
+      "chromium_webkit_emulation": "4 modes PASS",
+      "mobile_lighthouse": 67,
+      "mobile_lcp_ms": 6097.600907348633,
+      "desktop_lighthouse": 99,
+      "desktop_lcp_ms": 826.9269073486328,
+      "best_practices": 100
+    },
+    "diagnosis": "Final #fm-local-hero-optimization CSS !important rules override earlier lake-sails background on canonical homepage, making prior responsive preload incorrect. Mobile extra unused resource 75208 bytes; actual portrait 343774 bytes and desktop actual landscape 43538 bytes. V7 mirror has different approved effective lake-sails images and is not changed.",
+    "fix": "Preload exact approved intro portrait/landscape files with matching media queries on index.html; remove redundant overridden CSS; preserve approved photo/video and consent implementation.",
+    "verified": "index.html byte-equivalent outside exact preload changes; existing photo bytes unchanged; noindex retained",
+    "current_hq_sync": {
+      "receipt_commit": "2718682f35183884e5200c52fe2532c9dde25e29",
+      "neon_run": 49002486006,
+      "events_inserted": 2,
+      "repeat_inserted": 0,
+      "source_events": 1537,
+      "exact_parity": true,
+      "entanglement_run": 49002485698,
+      "tests": "10/10"
+    },
+    "constraints": {
+      "budget": "EUR0",
+      "timing_os": "HOLD",
+      "editorial_center": "delegated untouched",
+      "noindex": true
+    }
+  },
+  "next_action": "Verify exact new Pages release and browser computed background / preload match; rerun Lighthouse on the same approved free runner, do not claim score target until measured."
+}
