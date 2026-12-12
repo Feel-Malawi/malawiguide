@@ -1,0 +1,57 @@
+{
+  "event_id": "africa-guide-live-weather-camera-recovery-20261212",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-12T21:45:01.266204+00:00",
+  "actor": "ChatGPT / OVERALL CONTROL",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/actions/runs/49029893249"
+  },
+  "idempotency_key": "africa-guide-live-weather-camera-recovery-20261212",
+  "parent_event_id": "africa-guide-prelaunch-lcp-recovery-20261212",
+  "state_after": "CONTROLLED_LIVE_RECOVERY_SOURCE_VALIDATED_PUBLIC_READBACK_PENDING",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49029893249",
+    "https://github.com/Feel-Malawi/malawiguide/commit/54f0bbd30b76d7539869b746a89a6460b844efcf"
+  ],
+  "detail": {
+    "weather": {
+      "previous_generated_at": "2026-12-10T07:21:42.485688Z",
+      "new_generated_at": "2026-12-12T21:42:29.608410Z",
+      "model_init_at": "2026-12-12T12:00:00Z",
+      "locations": 16,
+      "records": 1152,
+      "run": 49029893249,
+      "job": 150811113199,
+      "freshness_gate_unchanged": true,
+      "official_forecast_and_alerts_preserved": true,
+      "scheduler_runtime": "NOT_VERIFIED; no new scheduler"
+    },
+    "webcam": {
+      "root_cause": "consent default-off with no clear in-context action",
+      "fix": "per-screen visible enable button, original muted autoplay on consent, withdrawal and original stream links, no new provider",
+      "syntax": "PASS",
+      "provider_playback": "not yet verified"
+    },
+    "decision_gates": {
+      "feel-malawi-domain-launch": "africa-guide-feel-malawi-domain-launch-owner-20261208",
+      "editorial-first-timing-launch": "africa-guide-editorial-first-timing-launch-hold-owner-20261210",
+      "website-media-autoplay": "africa-guide-website-media-autoplay-owner-20261208",
+      "malawi-live-deterministic-executor": "africa-guide-live-deterministic-weather-owner-20261208"
+    },
+    "constraints": {
+      "timing_os": "HOLD except existing weather maintenance",
+      "noindex": true,
+      "editorial_center": "untouched",
+      "budget_eur": 0
+    }
+  },
+  "next_action": "Verify exact published bytes, browser consent controls and fresh 16-point weather; diagnose existing scheduler runtime separately."
+}
