@@ -1,0 +1,63 @@
+{
+  "event_id": "africa-guide-prelaunch-remediation-20261212",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-12T10:10:42.758481+00:00",
+  "actor": "ChatGPT / OVERALL CONTROL",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/tree/d6bd69721b043dd7467bcf4c0d6b0dfc833d24a4"
+  },
+  "idempotency_key": "africa-guide-prelaunch-remediation-20261212",
+  "state_after": "SOURCE_CANDIDATE_TESTED_RELEASE_READBACK_PENDING",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing GitHub Pages main"
+  },
+  "evidence_refs": [
+    "https://commons.wikimedia.org/wiki/File:Batis_dimorpha_-_William_Stephens_-_441329073.jpeg",
+    "https://github.com/Feel-Malawi/malawiguide/blob/main/operations/2026-12-12-prelaunch-aaa-ttt.json"
+  ],
+  "detail": {
+    "changes": {
+      "social_metadata": "19 sitemap pages plus design-v7; branded 1200x630 JPEG from approved logo; existing public journal generator updated; no editorial data changes",
+      "schema": "home and V7 WebSite/Organization/WebPage graph with country subject",
+      "batis": "exact verified CC BY 4.0 original; author William Stephens; source Mulanje Malawi 2024-09-21; SHA1 3eb4e92e1348dfee970ae1c5e9fad6b889998b6f; existing UI",
+      "rights_inventory": "existing generator now also parses 97 wildlife photos-map references; NC/ND recognized even if metadata uncertain",
+      "counts_before": {
+        "REVIEW_REQUIRED": 145,
+        "RECORDED_LICENCE_RECHECK_TERMS": 269,
+        "OWNER_ARCHIVE_RELEASE_RECORDED": 75,
+        "ACQUISITION_CANDIDATE_RECHECK": 43,
+        "RESTRICTED_REVIEW": 1
+      },
+      "counts_after": {
+        "REVIEW_REQUIRED": 187,
+        "RECORDED_LICENCE_RECHECK_TERMS": 322,
+        "OWNER_ARCHIVE_RELEASE_RECORDED": 75,
+        "ACQUISITION_CANDIDATE_RECHECK": 43,
+        "RESTRICTED_REVIEW": 3
+      },
+      "record_count_before": 533,
+      "record_count_after": 630
+    },
+    "tests": {
+      "inline_js_syntax": "21/21",
+      "journal_projection": "11/11 exact, including sitemap",
+      "rights_registry": "deterministic --check pass; 97 newly covered references; unique reference IDs; no unparsed maps",
+      "noindex": "all 25 source HTML retained",
+      "content_and_design": "exact source equality after removing scoped metadata and photo changes"
+    },
+    "limits": {
+      "browser": "not run; no local browser available",
+      "rights": "3 restricted references, including two references to same chameleon photo; no global rights certification",
+      "2fa": "provider authenticated profile returns false for both project and AI.HQ accounts",
+      "launch": "HOLD, noindex retained, Editorial Center and Timing OS unchanged; no tracker activation",
+      "cost": "four org budgets capped at zero; net zero before release"
+    }
+  },
+  "next_action": "Verify provider release and live HTTP byte parity; browser QA and unresolved rights, privacy, free GSC/Bing/GA4, performance and mirror gates remain open."
+}

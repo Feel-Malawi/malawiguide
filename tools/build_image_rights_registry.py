@@ -26,6 +26,7 @@ def records(v,path=()):
         for i,x in enumerate(v):yield from records(x,path+(str(i),))
 def status(credit,licence,source):
     c=(credit+' '+licence).lower()
+    if re.search(r'\bCC\s*BY\b',licence,re.I) and re.search(r'\b(?:NC|ND)\b',licence,re.I):return 'RESTRICTED_REVIEW'
     if any(w in c for w in ('not verified','unverified','not independently verified','not confirmed','permission pending','rights unclear','permission not','not established')):return 'REVIEW_REQUIRED'
     if licence and source and re.search(r'cc\s*(by|0)|public domain|pexels|unsplash',licence,re.I):
         if re.search(r'\bNC\b|\bND\b',licence,re.I):return 'RESTRICTED_REVIEW'
@@ -67,6 +68,15 @@ def build():
         for keys,v in records(d):
             if not (v.get('url') or v.get('path')):continue
             add('wildlife.html:rows:'+ '.'.join(keys),v.get('url') or v.get('path'),v.get('title') or v.get('caption') or '',v.get('author') or v.get('credit') or '',v.get('source') or v.get('sourceUrl') or '',v.get('license') or '',v.get('licenseUrl') or '',v.get('modification') or '')
+    # Wildlife also contains a separate literal photos map, used by hero, categories and ecosystem cards.
+    m=re.search(r',photos\s*=\s*',w)
+    try: photo_map=json.JSONDecoder().raw_decode(w[m.end():])[0] if m else None
+    except ValueError: photo_map=None
+    if not isinstance(photo_map,dict):unparsed.append('wildlife.html:photos')
+    else:
+        for keys,v in records(photo_map):
+            if not (v.get('url') or v.get('path')):continue
+            add('wildlife.html:photos:'+ '.'.join(keys),v.get('url') or v.get('path'),v.get('title') or v.get('caption') or '',v.get('author') or v.get('credit') or '',v.get('source') or v.get('sourceUrl') or '',v.get('license') or '',v.get('licenseUrl') or '',v.get('modification') or '')
     for p in STATIC:
         parser=FigureScan();parser.feed((ROOT/p).read_text())
         for i,f in enumerate(parser.items):
@@ -85,7 +95,7 @@ def build():
     out.sort(key=lambda x:x['reference'])
     counts={}
     for x in out:counts[x['rights_state']]=counts.get(x['rights_state'],0)+1
-    return {'schema_version':1,'kind':'DERIVED_SOURCE_INVENTORY','policy':'photo-pack/RIGHTS_POLICY.md','canonical_inputs':['index.html','wildlife.html',*STATIC,'photo-pack/photo_manifest.json'],'scope_limits':['index.html is canonical; design-v7 mirrors its photo metadata','Static figure markup and enumerated JS tables only, not exhaustive browser occurrences or raw repository history','No external rights, authorship, current asset availability or provider permission independently confirmed by this inventory','Rights requests and personal contact data must never be written to this public repository'],'unparsed_maps':unparsed,'record_count':len(out),'counts_by_state':counts,'records':out}
+    return {'schema_version':1,'kind':'DERIVED_SOURCE_INVENTORY','policy':'photo-pack/RIGHTS_POLICY.md','canonical_inputs':['index.html','wildlife.html',*STATIC,'photo-pack/photo_manifest.json'],'scope_limits':['index.html is canonical; design-v7 mirrors its photo metadata','Static figure markup and enumerated JS tables (including wildlife rows and photos map) only, not exhaustive browser occurrences or raw repository history','No external rights, authorship, current asset availability or provider permission independently confirmed by this inventory','Rights requests and personal contact data must never be written to this public repository'],'unparsed_maps':unparsed,'record_count':len(out),'counts_by_state':counts,'records':out}
 def main():
     parser=argparse.ArgumentParser();g=parser.add_mutually_exclusive_group(required=True);g.add_argument('--write',action='store_true');g.add_argument('--check',action='store_true');g.add_argument('--find')
     a=parser.parse_args();d=build()
