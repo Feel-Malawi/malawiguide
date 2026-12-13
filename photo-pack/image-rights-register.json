@@ -1635,12 +1635,12 @@
     "Rights requests and personal contact data must never be written to this public repository"
   ],
   "unparsed_maps": [],
-  "record_count": 1261,
+  "record_count": 1265,
   "counts_by_state": {
     "RECORDED_LICENCE_RECHECK_TERMS": 392,
     "REVIEW_REQUIRED": 167,
     "OWNER_ARCHIVE_RELEASE_RECORDED": 75,
-    "ACQUISITION_CANDIDATE_RECHECK": 624,
+    "ACQUISITION_CANDIDATE_RECHECK": 628,
     "RESTRICTED_REVIEW": 3
   },
   "records": [
@@ -10055,12 +10055,12 @@
       "reference": "photo-pack/photo_manifest.json:quality-first:blue-zebra-island-lodge:f7a87a0b37922917",
       "asset": "https://bluezebra.mw/wp-content/uploads/2020/06/blue-zebra-island-lodge-malawi-lodges-accommodation-nankoma-island-marelli-peninsula-location-travel-booking.jpg",
       "title": "Blue Zebra | Island Lodge on Nankoma Island, Malawi",
-      "credit": "",
+      "credit": "Source publisher: bluezebra.mw; photographer not confirmed",
       "source": "https://bluezebra.mw/",
       "licence": "",
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
-      "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -10571,12 +10571,12 @@
       "reference": "photo-pack/photo_manifest.json:quality-first:chelinda-lodge:f1dc3078875d4d57",
       "asset": "https://cawsmw.com/media/october/lodgeAerial-53490319-2200.jpg",
       "title": "Chelinda Lodge with the Nyika Plateau stretching behind it.",
-      "credit": "",
+      "credit": "Source publisher: cawsmw.com; photographer not confirmed",
       "source": "https://cawsmw.com/places/nyika-national-park/chelinda-lodge/",
       "licence": "",
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
-      "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -11351,12 +11351,12 @@
       "reference": "photo-pack/photo_manifest.json:quality-first:huntingdon-house:faf0bc4c9315ffda",
       "asset": "https://craftedafrica.com/wp-content/uploads/2022/11/huntingdon-exterior.jpg",
       "title": "huntingdon-exterior",
-      "credit": "",
+      "credit": "Source publisher: craftedafrica.com; photographer not confirmed",
       "source": "https://craftedafrica.com/lodges/huntingdon-house/",
       "licence": "",
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
-      "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -12107,12 +12107,12 @@
       "reference": "photo-pack/photo_manifest.json:quality-first:kaya-mawa:fdcac897e756691e",
       "asset": "https://greensafaris.com/img/processed/kaya-new/kaya-mawa-lodge-madimba-pool.jpg",
       "title": "Kaya Mawa Madimba pool",
-      "credit": "",
+      "credit": "Source publisher: greensafaris.com; photographer not confirmed",
       "source": "https://greensafaris.com/kaya-mawa/",
       "licence": "",
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
-      "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -12286,13 +12286,13 @@
     {
       "reference": "photo-pack/photo_manifest.json:quality-first:kuthengo-camp:9a82eee67ada1fde",
       "asset": "https://www.robinpopesafaris.net/wp-content/uploads/RPS-Kuthengo-118e-1000x563.jpg",
-      "title": "Kuthengo Camp",
-      "credit": "",
+      "title": "Safari tent overlooking the river at blue hour",
+      "credit": "Source publisher: www.robinpopesafaris.net; photographer not confirmed",
       "source": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/",
       "licence": "",
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
-      "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -13235,12 +13235,12 @@
       "reference": "photo-pack/photo_manifest.json:quality-first:mkulumadzi-lodge:804d055fc104f56b",
       "asset": "https://www.robinpopesafaris.net/wp-content/uploads/mkulumadzi-lodge-mkulumadzi-lodge-robin-pope-safaris-1-1000x563.jpg",
       "title": "Chalet at Mkulumadzi Lodge, Robin Pope Safaris",
-      "credit": "",
+      "credit": "Source publisher: www.robinpopesafaris.net; photographer not confirmed",
       "source": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/",
       "licence": "",
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
-      "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -13727,12 +13727,12 @@
       "reference": "photo-pack/photo_manifest.json:quality-first:mvuu-lodge:1875b973508a5a6e",
       "asset": "https://cawsmw.com/responsive/mvuu-retreat-deck-afbb86293f-2400.jpg",
       "title": "Kuwala's private deck and pool beside the Namagogodo Lagoon at Mvuu Lodge.",
-      "credit": "",
+      "credit": "Source publisher: cawsmw.com; photographer not confirmed",
       "source": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/",
       "licence": "",
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
-      "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -14038,13 +14038,13 @@
     {
       "reference": "photo-pack/photo_manifest.json:quality-first:ndomo-private-house:aa3f5fb85ffd3c1f",
       "asset": "https://craftedafrica.com/wp-content/uploads/2022/02/Ndomo-Point-House_max1500x1000-1.jpg",
-      "title": "Ndomo Private House",
-      "credit": "",
+      "title": "Aerial view of Ndomo private house beside the lake",
+      "credit": "Source publisher: craftedafrica.com; photographer not confirmed",
       "source": "https://craftedafrica.com/lodges/ndomo-private-house/",
       "licence": "",
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
-      "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -14398,13 +14398,13 @@
     {
       "reference": "photo-pack/photo_manifest.json:quality-first:ntchisi-forest-lodge:f098ae97d3e6ea97",
       "asset": "https://images.squarespace-cdn.com/content/v1/5f3674ac68b4b825728fcde2/1626952569974-BM69YA0ZZVDIL0W85P8Q/FC+Outside.jpg?format=2500w",
-      "title": "Ntchisi Forest Lodge",
-      "credit": "",
+      "title": "Forest cabin exterior with timber and glazing",
+      "credit": "Source publisher: www.thecommonage.mw; photographer not confirmed",
       "source": "https://www.thecommonage.mw/lodge",
       "licence": "",
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
-      "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -14720,6 +14720,18 @@
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:pumulani-lodge:4bea9f457e27008c",
+      "asset": "https://www.robinpopesafaris.net/wp-content/uploads/camporlodge-pumulani-lodge-10.jpg",
+      "title": "Terrace overlooking Lake Malawi",
+      "credit": "Source publisher: www.robinpopesafaris.net; photographer not confirmed",
+      "source": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:pumulani-lodge:5d9af6a649f30512",
       "asset": "https://www.robinpopesafaris.net/wp-content/uploads/camporlodge-pumulani-lodge-68-1000x563.jpg",
       "title": "Pumulani Lodge",
@@ -14837,6 +14849,18 @@
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
       "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:pure-likoma:2d075f26a01acae1",
+      "asset": "https://craftedafrica.com/wp-content/uploads/2021/11/pure-likoma-island-lake-malawi-beach-scaled.jpeg",
+      "title": "Rustic timber beach-house exterior under trees",
+      "credit": "Source publisher: craftedafrica.com; photographer not confirmed",
+      "source": "https://craftedafrica.com/lodges/pure-likoma/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -16244,6 +16268,18 @@
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:the-thyolo-house:b0d2d44b71651195",
+      "asset": "https://thyolohouse.com/images/estate/main-house.jpg",
+      "title": "Main house exterior with brick walls, vines, and colonial architecture",
+      "credit": "Source publisher: thyolohouse.com; photographer not confirmed",
+      "source": "https://thyolohouse.com/gallery/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:the-thyolo-house:ef0f35408cf386f8",
       "asset": "https://thyolohouse.com/images/rooms/greenhouse.jpg",
       "title": "The Pool Cottage at The Thyolo House",
@@ -16409,6 +16445,18 @@
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
       "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:tongole-wilderness-lodge:3b6b91721fd63908",
+      "asset": "https://craftedafrica.com/wp-content/uploads/2021/02/tongole-wilderness-lodge-malawi-lodges-malawian-style-nkhotakota-rooms-bedroom-exterior-view.jpg",
+      "title": "tongole wilderness lodge - malawi-lodges-malawian-style-nkhotakota-rooms-bedroom-exterior-view",
+      "credit": "Source publisher: craftedafrica.com; photographer not confirmed",
+      "source": "https://craftedafrica.com/lodges/tongole-wilderness-retreat/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -16667,12 +16715,12 @@
       "reference": "photo-pack/photo_manifest.json:quality-first:zomba-forest-lodge:066f104d1913a735",
       "asset": "https://static.wixstatic.com/media/4a59e7_cb20959fb1954f9898a5112779cdee9e.jpg/v1/fit/w_2500,h_1330,al_c/4a59e7_cb20959fb1954f9898a5112779cdee9e.jpg",
       "title": "www.zombaforestlodge.com",
-      "credit": "",
+      "credit": "Source publisher: www.zombaforestlodge.com; photographer not confirmed",
       "source": "https://www.zombaforestlodge.com/",
       "licence": "",
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
-      "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {

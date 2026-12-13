@@ -1591,8 +1591,8 @@
       "area_routes": 41,
       "entity_with_candidates": 79,
       "stays_with_candidates": 61,
-      "unique_candidate_urls": 581,
-      "preferred_reviewed": 17,
+      "unique_candidate_urls": 585,
+      "preferred_reviewed": 31,
       "existing_stay_photos": 7,
       "licensed_gallery_photos": 3,
       "rejected_non_subject_references": 5,
@@ -3021,13 +3021,18 @@
               2400,
               7958
             ],
-            "visual_review": "PENDING",
-            "editorial_selection": "CANDIDATE_REVIEW",
-            "resolution_verified": null,
-            "placement_note": null,
+            "visual_review": "VERIFIED_VISIBLE",
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "resolution_verified": [
+              2400,
+              2051
+            ],
+            "placement_note": "Homepage Signature Stays private review; Private deck above the lagoon; no public reproduction approved",
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "sha256_reviewed_original": "d030c155cf1f27af4cc1ac8f7c58ac5bda6b072293197962a784ce6010b90826",
+            "source_credit": "Source publisher: cawsmw.com; photographer not confirmed"
           },
           {
             "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/",
@@ -3177,18 +3182,23 @@
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/",
             "image_url": "https://www.robinpopesafaris.net/wp-content/uploads/RPS-Kuthengo-118e-1000x563.jpg",
-            "caption": "",
+            "caption": "Safari tent overlooking the river at blue hour",
             "declared_dimensions": [
               null,
               null
             ],
-            "visual_review": "PENDING",
-            "editorial_selection": "CANDIDATE_REVIEW",
-            "resolution_verified": null,
-            "placement_note": null,
+            "visual_review": "VERIFIED_VISIBLE",
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "resolution_verified": [
+              1000,
+              563
+            ],
+            "placement_note": "Homepage Signature Stays private review; Safari tent overlooking the river at blue hour; no public reproduction approved",
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "sha256_reviewed_original": "2545a51eaaa08e7805d4ed33a20d8add20c17f994654d4fa4eac18f9f58f2d1c",
+            "source_credit": "Source publisher: www.robinpopesafaris.net; photographer not confirmed"
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/",
@@ -3391,13 +3401,18 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
-            "editorial_selection": "CANDIDATE_REVIEW",
-            "resolution_verified": null,
-            "placement_note": null,
+            "visual_review": "VERIFIED_VISIBLE",
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "resolution_verified": [
+              1000,
+              563
+            ],
+            "placement_note": "Homepage Signature Stays private review; Open chalet and warm evening light; no public reproduction approved",
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "sha256_reviewed_original": "8f3a1d9180567d61eafefc4e755fc394721b4424d02fb1c34495fbb048058aef",
+            "source_credit": "Source publisher: www.robinpopesafaris.net; photographer not confirmed"
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/",
@@ -3603,16 +3618,18 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
-            "editorial_selection": "CANDIDATE_REVIEW",
+            "visual_review": "VERIFIED_VISIBLE",
+            "editorial_selection": "PREFERRED_REFERENCE",
             "resolution_verified": [
               1600,
               690
             ],
-            "placement_note": "Source-linked reference; subject and visual quality still require editorial review",
+            "placement_note": "Homepage Signature Stays private review; Historic house illuminated at dusk; no public reproduction approved",
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "sha256_reviewed_original": "a2482de67ca9d568e3ad322608c2b4d9ec5979e9252547f54749c19ef45a7dab",
+            "source_credit": "Source publisher: craftedafrica.com; photographer not confirmed"
           }
         ],
         "existing_image": false
@@ -3639,13 +3656,18 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
-            "editorial_selection": "CANDIDATE_REVIEW",
-            "resolution_verified": null,
-            "placement_note": null,
+            "visual_review": "VERIFIED_VISIBLE",
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "resolution_verified": [
+              1986,
+              1330
+            ],
+            "placement_note": "Homepage Signature Stays private review; Forest lodge exterior in evening light; no public reproduction approved",
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "sha256_reviewed_original": "66c05cb36f4473161640cff33a368d454fa56414af44553148573281fdc6b907",
+            "source_credit": "Source publisher: www.zombaforestlodge.com; photographer not confirmed"
           },
           {
             "source_page": "https://www.zombaforestlodge.com/",
@@ -3953,13 +3975,18 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
-            "editorial_selection": "CANDIDATE_REVIEW",
-            "resolution_verified": null,
-            "placement_note": null,
+            "visual_review": "VERIFIED_VISIBLE",
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "resolution_verified": [
+              2000,
+              1125
+            ],
+            "placement_note": "Homepage Signature Stays private review; Madimba pool and lakeside suite at sunset; no public reproduction approved",
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "sha256_reviewed_original": "aebf64018f1da6993ebaa34f8b9342d24cbd9a8c1ccc84aa7e0163bb18f008ab",
+            "source_credit": "Source publisher: greensafaris.com; photographer not confirmed"
           },
           {
             "source_page": "https://greensafaris.com/kaya-mawa/",
@@ -4214,13 +4241,18 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
-            "editorial_selection": "CANDIDATE_REVIEW",
-            "resolution_verified": null,
-            "placement_note": null,
+            "visual_review": "VERIFIED_VISIBLE",
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "resolution_verified": [
+              1200,
+              628
+            ],
+            "placement_note": "Homepage Signature Stays private review; Nankoma island and the lodge setting; no public reproduction approved",
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "sha256_reviewed_original": "4f1fc812f1f9176e142b2e73d297e623fb6ee1b28fb430f85ec2fb87aceeaf95",
+            "source_credit": "Source publisher: bluezebra.mw; photographer not confirmed"
           },
           {
             "source_page": "https://bluezebra.mw/",
@@ -4542,6 +4574,27 @@
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
             "author": null
+          },
+          {
+            "source_page": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/",
+            "image_url": "https://www.robinpopesafaris.net/wp-content/uploads/camporlodge-pumulani-lodge-10.jpg",
+            "caption": "Terrace overlooking Lake Malawi",
+            "declared_dimensions": [
+              1000,
+              230
+            ],
+            "visual_review": "VERIFIED_VISIBLE",
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "resolution_verified": [
+              1200,
+              799
+            ],
+            "placement_note": "Homepage Signature Stays private review; Terrace overlooking Lake Malawi; no public reproduction approved",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "sha256_reviewed_original": "68dbc8680f9ab383175f8c0b36aab30c88029d2e015837dda3c5102b292e1de6",
+            "source_credit": "Source publisher: www.robinpopesafaris.net; photographer not confirmed"
           }
         ],
         "existing_image": false
@@ -4950,6 +5003,23 @@
               1707
             ],
             "placement_note": "Likoma V4 private reference / stay-pure-likoma; not a public release; exact subject reviewed"
+          },
+          {
+            "source_page": "https://craftedafrica.com/lodges/pure-likoma/",
+            "image_url": "https://craftedafrica.com/wp-content/uploads/2021/11/pure-likoma-island-lake-malawi-beach-scaled.jpeg",
+            "caption": "Rustic timber beach-house exterior under trees",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "visual_review": "VERIFIED_VISIBLE",
+            "author": null,
+            "resolution_verified": [
+              2560,
+              1707
+            ],
+            "sha256_reviewed_original": "6543d23aa11c4217e78ea9b762fea900fedaf381c297cbd3f1b33a9b17cc05ea",
+            "placement_note": "Homepage Signature Stays private review; Rustic timber beach-house exterior under trees; no public reproduction approved",
+            "source_credit": "Source publisher: craftedafrica.com; photographer not confirmed"
           }
         ],
         "existing_image": false
@@ -5137,18 +5207,23 @@
           {
             "source_page": "https://www.thecommonage.mw/lodge",
             "image_url": "https://images.squarespace-cdn.com/content/v1/5f3674ac68b4b825728fcde2/1626952569974-BM69YA0ZZVDIL0W85P8Q/FC+Outside.jpg?format=2500w",
-            "caption": "",
+            "caption": "Forest cabin exterior with timber and glazing",
             "declared_dimensions": [
               2500,
               4000
             ],
-            "visual_review": "PENDING",
-            "editorial_selection": "CANDIDATE_REVIEW",
-            "resolution_verified": null,
-            "placement_note": null,
+            "visual_review": "VERIFIED_VISIBLE",
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "resolution_verified": [
+              2500,
+              1667
+            ],
+            "placement_note": "Homepage Signature Stays private review; Forest cabin exterior with timber and glazing; no public reproduction approved",
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "sha256_reviewed_original": "53836d50d0dfba113bead91883900f02df151abbe8e7c29ba8313c5f32183853",
+            "source_credit": "Source publisher: www.thecommonage.mw; photographer not confirmed"
           },
           {
             "source_page": "https://www.thecommonage.mw/lodge",
@@ -5487,6 +5562,23 @@
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
             "author": null
+          },
+          {
+            "source_page": "https://craftedafrica.com/lodges/tongole-wilderness-retreat/",
+            "image_url": "https://craftedafrica.com/wp-content/uploads/2021/02/tongole-wilderness-lodge-malawi-lodges-malawian-style-nkhotakota-rooms-bedroom-exterior-view.jpg",
+            "caption": "tongole wilderness lodge - malawi-lodges-malawian-style-nkhotakota-rooms-bedroom-exterior-view",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "visual_review": "VERIFIED_VISIBLE",
+            "author": null,
+            "resolution_verified": [
+              1500,
+              1000
+            ],
+            "sha256_reviewed_original": "acfd04f122cbc0e147fabf2eb8d5d3460426d2e011f955acf0f5b3b0b43c366a",
+            "placement_note": "Homepage Signature Stays private review; Open-front suite set into riverside forest; no public reproduction approved",
+            "source_credit": "Source publisher: craftedafrica.com; photographer not confirmed"
           }
         ],
         "existing_image": false
@@ -8360,13 +8452,18 @@
               2200,
               3040
             ],
-            "visual_review": "PENDING",
-            "editorial_selection": "CANDIDATE_REVIEW",
-            "resolution_verified": null,
-            "placement_note": null,
+            "visual_review": "VERIFIED_VISIBLE",
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "resolution_verified": [
+              2200,
+              1649
+            ],
+            "placement_note": "Homepage Signature Stays private review; Chelinda cabins with the Nyika Plateau beyond; no public reproduction approved",
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "sha256_reviewed_original": "bf77954b6138c738ee35c39e8d0d713efbfe80a3945078ed1e309cb51129f1f5",
+            "source_credit": "Source publisher: cawsmw.com; photographer not confirmed"
           },
           {
             "source_page": "https://cawsmw.com/places/nyika-national-park/chelinda-lodge/",
@@ -8720,6 +8817,23 @@
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
             "author": null
+          },
+          {
+            "source_page": "https://thyolohouse.com/gallery/",
+            "image_url": "https://thyolohouse.com/images/estate/main-house.jpg",
+            "caption": "Main house exterior with brick walls, vines, and colonial architecture",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "visual_review": "VERIFIED_VISIBLE",
+            "author": null,
+            "resolution_verified": [
+              1400,
+              933
+            ],
+            "sha256_reviewed_original": "683d9f27f50e15553811f07c81d3b721a638af72b475e07604992838894f12d6",
+            "placement_note": "Homepage Signature Stays private review; Historic main-house veranda and tropical garden; no public reproduction approved",
+            "source_credit": "Source publisher: thyolohouse.com; photographer not confirmed"
           }
         ],
         "existing_image": false
@@ -10256,18 +10370,23 @@
           {
             "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/",
             "image_url": "https://craftedafrica.com/wp-content/uploads/2022/02/Ndomo-Point-House_max1500x1000-1.jpg",
-            "caption": "",
+            "caption": "Aerial view of Ndomo private house beside the lake",
             "declared_dimensions": [
               1500,
               998
             ],
-            "visual_review": "PENDING",
-            "editorial_selection": "CANDIDATE_REVIEW",
-            "resolution_verified": null,
-            "placement_note": null,
+            "visual_review": "VERIFIED_VISIBLE",
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "resolution_verified": [
+              1500,
+              998
+            ],
+            "placement_note": "Homepage Signature Stays private review; Aerial view of Ndomo private house beside the lake; no public reproduction approved",
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "sha256_reviewed_original": "0ffac5b2024215c634648cf861374639b3b7d0fdbcf09c8fca244bc86018b637",
+            "source_credit": "Source publisher: craftedafrica.com; photographer not confirmed"
           },
           {
             "source_page": "https://greensafaris.com/kaya-mawa/ndomo-private-house.php",
@@ -13537,6 +13656,210 @@
           }
         ],
         "selected_count": 2
+      },
+      "homepage-signature-stays": {
+        "status": "PRIVATE_REVIEW_NOT_RELEASED",
+        "editorial_center": "https://chatgpt.com/space/page_d56b7f0af7f48191819713a9ba31a21c",
+        "placements": {
+          "home/stays/kaya-mawa": {
+            "entity_id": "kaya-mawa",
+            "candidate_url": "https://greensafaris.com/img/processed/kaya-new/kaya-mawa-lodge-madimba-pool.jpg",
+            "source_page": "https://greensafaris.com/kaya-mawa/",
+            "dimensions": [
+              2000,
+              1125
+            ],
+            "sha256_reviewed_original": "aebf64018f1da6993ebaa34f8b9342d24cbd9a8c1ccc84aa7e0163bb18f008ab",
+            "subject": "Madimba pool and lakeside suite at sunset",
+            "source_credit": "Source publisher: greensafaris.com; photographer not confirmed",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "home/stays/ndomo-private-house": {
+            "entity_id": "ndomo-private-house",
+            "candidate_url": "https://craftedafrica.com/wp-content/uploads/2022/02/Ndomo-Point-House_max1500x1000-1.jpg",
+            "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/",
+            "dimensions": [
+              1500,
+              998
+            ],
+            "sha256_reviewed_original": "0ffac5b2024215c634648cf861374639b3b7d0fdbcf09c8fca244bc86018b637",
+            "subject": "Aerial view of Ndomo private house beside the lake",
+            "source_credit": "Source publisher: craftedafrica.com; photographer not confirmed",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "home/stays/blue-zebra-island-lodge": {
+            "entity_id": "blue-zebra-island-lodge",
+            "candidate_url": "https://bluezebra.mw/wp-content/uploads/2020/06/blue-zebra-island-lodge-malawi-lodges-accommodation-nankoma-island-marelli-peninsula-location-travel-booking.jpg",
+            "source_page": "https://bluezebra.mw/",
+            "dimensions": [
+              1200,
+              628
+            ],
+            "sha256_reviewed_original": "4f1fc812f1f9176e142b2e73d297e623fb6ee1b28fb430f85ec2fb87aceeaf95",
+            "subject": "Nankoma island and the lodge setting",
+            "source_credit": "Source publisher: bluezebra.mw; photographer not confirmed",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "home/stays/pumulani-lodge": {
+            "entity_id": "pumulani-lodge",
+            "candidate_url": "https://www.robinpopesafaris.net/wp-content/uploads/camporlodge-pumulani-lodge-10.jpg",
+            "source_page": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/",
+            "dimensions": [
+              1200,
+              799
+            ],
+            "sha256_reviewed_original": "68dbc8680f9ab383175f8c0b36aab30c88029d2e015837dda3c5102b292e1de6",
+            "subject": "Terrace overlooking Lake Malawi",
+            "source_credit": "Source publisher: www.robinpopesafaris.net; photographer not confirmed",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "home/stays/pure-likoma": {
+            "entity_id": "pure-likoma",
+            "candidate_url": "https://craftedafrica.com/wp-content/uploads/2021/11/pure-likoma-island-lake-malawi-beach-scaled.jpeg",
+            "source_page": "https://craftedafrica.com/lodges/pure-likoma/",
+            "dimensions": [
+              2560,
+              1707
+            ],
+            "sha256_reviewed_original": "6543d23aa11c4217e78ea9b762fea900fedaf381c297cbd3f1b33a9b17cc05ea",
+            "subject": "Rustic timber beach-house exterior under trees",
+            "source_credit": "Source publisher: craftedafrica.com; photographer not confirmed",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "home/stays/mkulumadzi-lodge": {
+            "entity_id": "mkulumadzi-lodge",
+            "candidate_url": "https://www.robinpopesafaris.net/wp-content/uploads/mkulumadzi-lodge-mkulumadzi-lodge-robin-pope-safaris-1-1000x563.jpg",
+            "source_page": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/",
+            "dimensions": [
+              1000,
+              563
+            ],
+            "sha256_reviewed_original": "8f3a1d9180567d61eafefc4e755fc394721b4424d02fb1c34495fbb048058aef",
+            "subject": "Open chalet and warm evening light",
+            "source_credit": "Source publisher: www.robinpopesafaris.net; photographer not confirmed",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "home/stays/kuthengo-camp": {
+            "entity_id": "kuthengo-camp",
+            "candidate_url": "https://www.robinpopesafaris.net/wp-content/uploads/RPS-Kuthengo-118e-1000x563.jpg",
+            "source_page": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/",
+            "dimensions": [
+              1000,
+              563
+            ],
+            "sha256_reviewed_original": "2545a51eaaa08e7805d4ed33a20d8add20c17f994654d4fa4eac18f9f58f2d1c",
+            "subject": "Safari tent overlooking the river at blue hour",
+            "source_credit": "Source publisher: www.robinpopesafaris.net; photographer not confirmed",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "home/stays/mvuu-lodge": {
+            "entity_id": "mvuu-lodge",
+            "candidate_url": "https://cawsmw.com/responsive/mvuu-retreat-deck-afbb86293f-2400.jpg",
+            "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/",
+            "dimensions": [
+              2400,
+              2051
+            ],
+            "sha256_reviewed_original": "d030c155cf1f27af4cc1ac8f7c58ac5bda6b072293197962a784ce6010b90826",
+            "subject": "Private deck above the lagoon",
+            "source_credit": "Source publisher: cawsmw.com; photographer not confirmed",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "home/stays/tongole-wilderness-lodge": {
+            "entity_id": "tongole-wilderness-lodge",
+            "candidate_url": "https://craftedafrica.com/wp-content/uploads/2021/02/tongole-wilderness-lodge-malawi-lodges-malawian-style-nkhotakota-rooms-bedroom-exterior-view.jpg",
+            "source_page": "https://craftedafrica.com/lodges/tongole-wilderness-retreat/",
+            "dimensions": [
+              1500,
+              1000
+            ],
+            "sha256_reviewed_original": "acfd04f122cbc0e147fabf2eb8d5d3460426d2e011f955acf0f5b3b0b43c366a",
+            "subject": "Open-front suite set into riverside forest",
+            "source_credit": "Source publisher: craftedafrica.com; photographer not confirmed",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "home/stays/chelinda-lodge": {
+            "entity_id": "chelinda-lodge",
+            "candidate_url": "https://cawsmw.com/media/october/lodgeAerial-53490319-2200.jpg",
+            "source_page": "https://cawsmw.com/places/nyika-national-park/chelinda-lodge/",
+            "dimensions": [
+              2200,
+              1649
+            ],
+            "sha256_reviewed_original": "bf77954b6138c738ee35c39e8d0d713efbfe80a3945078ed1e309cb51129f1f5",
+            "subject": "Chelinda cabins with the Nyika Plateau beyond",
+            "source_credit": "Source publisher: cawsmw.com; photographer not confirmed",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "home/stays/the-thyolo-house": {
+            "entity_id": "the-thyolo-house",
+            "candidate_url": "https://thyolohouse.com/images/estate/main-house.jpg",
+            "source_page": "https://thyolohouse.com/gallery/",
+            "dimensions": [
+              1400,
+              933
+            ],
+            "sha256_reviewed_original": "683d9f27f50e15553811f07c81d3b721a638af72b475e07604992838894f12d6",
+            "subject": "Historic main-house veranda and tropical garden",
+            "source_credit": "Source publisher: thyolohouse.com; photographer not confirmed",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "home/stays/huntingdon-house": {
+            "entity_id": "huntingdon-house",
+            "candidate_url": "https://craftedafrica.com/wp-content/uploads/2022/11/huntingdon-exterior.jpg",
+            "source_page": "https://craftedafrica.com/lodges/huntingdon-house/",
+            "dimensions": [
+              1600,
+              690
+            ],
+            "sha256_reviewed_original": "a2482de67ca9d568e3ad322608c2b4d9ec5979e9252547f54749c19ef45a7dab",
+            "subject": "Historic house illuminated at dusk",
+            "source_credit": "Source publisher: craftedafrica.com; photographer not confirmed",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "home/stays/zomba-forest-lodge": {
+            "entity_id": "zomba-forest-lodge",
+            "candidate_url": "https://static.wixstatic.com/media/4a59e7_cb20959fb1954f9898a5112779cdee9e.jpg/v1/fit/w_2500,h_1330,al_c/4a59e7_cb20959fb1954f9898a5112779cdee9e.jpg",
+            "source_page": "https://www.zombaforestlodge.com/",
+            "dimensions": [
+              1986,
+              1330
+            ],
+            "sha256_reviewed_original": "66c05cb36f4473161640cff33a368d454fa56414af44553148573281fdc6b907",
+            "subject": "Forest lodge exterior in evening light",
+            "source_credit": "Source publisher: www.zombaforestlodge.com; photographer not confirmed",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "home/stays/ntchisi-forest-lodge": {
+            "entity_id": "ntchisi-forest-lodge",
+            "candidate_url": "https://images.squarespace-cdn.com/content/v1/5f3674ac68b4b825728fcde2/1626952569974-BM69YA0ZZVDIL0W85P8Q/FC+Outside.jpg?format=2500w",
+            "source_page": "https://www.thecommonage.mw/lodge",
+            "dimensions": [
+              2500,
+              1667
+            ],
+            "sha256_reviewed_original": "53836d50d0dfba113bead91883900f02df151abbe8e7c29ba8313c5f32183853",
+            "subject": "Forest cabin exterior with timber and glazing",
+            "source_credit": "Source publisher: www.thecommonage.mw; photographer not confirmed",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          }
+        },
+        "scope": "14 missing signature-stay homepage placements only; preserve existing photographs and earlier assignments",
+        "verification": "Thumbnails visually inspected; all 14 fetched and decoded; native fetched dimensions and SHA256 verified; distinct source URLs and byte hashes; no exact URL overlap with prior editorial assignments or live homepage source. Global perceptual duplicate audit not certified. No publication rights inferred."
       }
     }
   }
