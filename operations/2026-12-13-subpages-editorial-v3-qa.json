@@ -1,0 +1,75 @@
+{
+  "event_id": "africa-guide-subpages-editorial-v3-qa-20261213",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-13T11:17:18.288Z",
+  "actor": "ChatGPT / Subpages V3 TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/d4578915af107549fc43cb60c93920b42b1cdfa5"
+  },
+  "idempotency_key": "africa-guide-subpages-editorial-v3-qa-20261213",
+  "state_after": "STAGED_COMPONENT_REGRESSION_VERIFIED_FULL_BROWSER_QA_PENDING",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "qa/subpages-editorial-v3-20261213"
+  },
+  "hierarchy": {
+    "portfolio": "Feel Africa",
+    "project": "Feel Malawi",
+    "workstream": "Website UI",
+    "task": "Global non-area subpages and article redesign"
+  },
+  "evidence_refs": [
+    "https://github.com/mconforzi/HQ/blob/main/registry/project-events/ai-hq/africa-guide-v7-subpage-ui-harmonization-owner-20261209.json",
+    "https://github.com/Feel-Malawi/malawiguide/commit/5c951a8a5159e323a255834a1ffd538b098ef0d0",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49102530949",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49102654726"
+  ],
+  "detail": {
+    "scope": "All existing non-geographic public subpage templates and articles; homepage and Area Pages explicitly excluded; private access and editorial approval unchanged.",
+    "decision": "Scoped canonical decision evaluator PASS for existing owner event, using matching discovered decision record; full production gates still required.",
+    "source_blobs": {
+      "js": "b393ad81878404ae7364e9bb6fb2f59a4c1fda34",
+      "css": "4fc6b7fce265186eb1e11e7ddd950ce0967b099a"
+    },
+    "local_tests": "Exact original JS blob matched remote. Chromium desktop/mobile component fixtures 70/70 passed, repeat application originally produced 2 nested wrappers in each viewport; fixed exact JS blob read back; 2/2 idempotence checks now one wrapper; zero observed fixture page errors.",
+    "static_source_checks": "19/19 static entrypoints have correct shared stylesheet path, marker and noindex; includes nine generated journal articles.",
+    "browser_qa": {
+      "first_run": {
+        "id": 49102530949,
+        "total": 296,
+        "passed": 64,
+        "failed": 232,
+        "classification": {
+          "HTTP undefined test defect": 212,
+          "heading missing": 4,
+          "shared stylesheet not loaded at observation": 16
+        }
+      },
+      "second_run": {
+        "id": 49102654726,
+        "commit": "d4578915af107549fc43cb60c93920b42b1cdfa5",
+        "last_observed": "in_progress",
+        "scope": "two browsers, two widths, both entrypoints and public static pages; external assets blocked to isolate local renderer"
+      }
+    },
+    "provider": {
+      "latest_built_main": "b2f2af3bb0924be9b7cf576183f5312ca225dc6a",
+      "pages_build": 1460673553,
+      "december_actions_minutes": 494,
+      "net_billed": 0,
+      "public_standard_runner": true
+    },
+    "release": "No merge or production deployment of V3. Main advanced independently. Remote imagery, native Safari/iPhone, full browser result, exact photos and unique placement approval still required. No new media, paid service or scheduler. Timing OS HOLD and noindex retained.",
+    "remaining": [
+      "Reconcile corrected QA result and any genuine failures; compare latest main before integrating only shared UI assets.",
+      "Complete unique exact-subject hero and nine support photos for narrative pages using existing register and Editorial Center; current inventory not rights clearance.",
+      "Verify live deployment and scoped HQ mirror/projections after release."
+    ]
+  },
+  "next_action": "Read exact corrected browser run 49102654726 and logs; fix genuine regressions, reconcile current main, preserve exclusions and release gates; then verify public page and source-bound sync."
+}
