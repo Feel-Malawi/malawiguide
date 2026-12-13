@@ -211,3 +211,25 @@ body[data-fm-static="legal"] .hero{min-height:0}
  #app[data-fm-editorial-v3] .fm-v3-cinematic>.fm-v3-hero-visual{display:none}
  #app[data-fm-editorial-v3] .fm-v3-cinematic>.fm-v3-hero-copy{color:black;background:white;padding:16px}
 }
+
+/* Editorial V3 compatibility: live Editorial Center markup and standalone atlases. */
+#app[data-fm-editorial-v3] .fm-v3-cinematic:not(:has(>.fm-v3-hero-visual)){min-height:0}
+#app[data-fm-editorial-v3] .fm-v3-cinematic:not(:has(>.fm-v3-hero-visual))>.fm-v3-hero-copy{background:var(--sp-dark)}
+#app[data-fm-editorial-v3] .fm-v3-cinematic .fm-v3-hero-copy{z-index:2}
+#app[data-fm-editorial-v3="edition"] .edition-full>.edition-photo:not([data-pending-editorial-media]){width:100%;margin:clamp(20px,4vw,48px) 0}
+#app[data-fm-editorial-v3="edition"] .edition-full>.edition-photo .photo{width:100%;max-height:740px;aspect-ratio:16/8;margin:0}
+#app[data-fm-editorial-v3="edition"] .edition-full>.edition-photo .photo img{width:100%;height:100%;object-fit:cover}
+#app[data-fm-editorial-v3] .edition-card{border-radius:0;box-shadow:none;background:#fff}
+#app[data-fm-editorial-v3] .edition-card h3{font-family:var(--sp-serif);font-weight:400;line-height:1.13}
+#app[data-fm-editorial-v3] .edition-full .edition-photo[data-pending-editorial-media]{min-height:0}
+body[data-fm-static="editorial"] .hero:has(>figure):not(.fm-food .hero){display:grid;grid-template-columns:minmax(0,1fr);gap:0;max-width:none;padding:0;min-height:0}
+body[data-fm-static="editorial"] .hero:has(>figure):not(.fm-food .hero)>figure{order:-1;width:100%;max-width:none;margin:0;min-height:0}
+body[data-fm-static="editorial"] .hero:has(>figure):not(.fm-food .hero)>figure :is(img,.photo-frame){width:100%;max-width:none;min-height:0;max-height:clamp(300px,68vh,750px);object-fit:contain}
+body[data-fm-static="editorial"] .hero:has(>figure):not(.fm-food .hero)>div:has(>h1){padding:clamp(28px,5.5vw,76px) var(--sp-gutter);max-width:none;background:var(--sp-dark);color:#fff}
+body[data-fm-static="editorial"] .hero:has(>figure):not(.fm-food .hero)>figure figcaption{padding:8px var(--sp-gutter);text-align:right;background:#fff;color:#333}
+body[data-fm-static="editorial"] .hero:has(>figure):not(.fm-food .hero)>figure figcaption a{color:inherit}
+body[data-fm-static="editorial"] .hero:has(>figure):not(.fm-food .hero)>div:has(>h1) h1::after{display:none}
+@media(max-width:680px){
+ #app[data-fm-editorial-v3="edition"] .edition-full>.edition-photo .photo{aspect-ratio:4/3}
+ body[data-fm-static="editorial"] .hero:has(>figure):not(.fm-food .hero)>figure :is(img,.photo-frame){max-height:55svh}
+}
