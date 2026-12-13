@@ -1,0 +1,72 @@
+{
+  "event_id": "africa-guide-area-pages-v4-likoma-review-20261213",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-13T10:55:15.832958+00:00",
+  "actor": "ChatGPT / Area Pages V4",
+  "source": {
+    "kind": "PROJECT_CHAT",
+    "ref": "https://chatgpt.com/space/page_d56b7f0af7f48191819713a9ba31a21c"
+  },
+  "idempotency_key": "africa-guide-area-pages-v4-likoma-review-20261213",
+  "state_after": "LIKOMA_V4_PRIVATE_EDITORIAL_REFERENCE_RENDERED_PHOTO_SELECTION_REGISTERED_RELEASE_PENDING",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing Editorial Center and photo-pack"
+  },
+  "hierarchy": {
+    "portfolio": "Feel Africa",
+    "project": "Feel Malawi",
+    "workstream": "Area Pages and photography",
+    "task": "Likoma V4 reference"
+  },
+  "evidence_refs": [
+    "https://chatgpt.com/space/page_d56b7f0af7f48191819713a9ba31a21c",
+    "https://github.com/mconforzi/HQ/blob/main/registry/project-events/ai-hq/africa-guide-photography-editorial-selection-owner-20261213.json",
+    "https://github.com/Feel-Malawi/malawiguide/blob/main/photo-pack/photo_manifest.json"
+  ],
+  "detail": {
+    "private_preview_reference": "fde1_bGliZmlsZV9JVWQ0YUkzTi05bk1XWVdvR1pGWk5R_FileDrive_a360c2358da48191b85402f4635dd4ed",
+    "editorial_review": {
+      "words": 3429,
+      "chapters": 11,
+      "experiences": 8,
+      "faq": 15,
+      "itineraries": 3,
+      "sources": 28,
+      "photos": 15,
+      "reviewed": 30,
+      "publishable_new": 0
+    },
+    "photo_registry": {
+      "entities": 101,
+      "stays": 60,
+      "area_routes": 41,
+      "entity_with_candidates": 73,
+      "stays_with_candidates": 55,
+      "unique_candidate_urls": 571,
+      "preferred_reviewed": 17,
+      "existing_stay_photos": 7,
+      "licensed_gallery_photos": 3,
+      "rejected_non_subject_references": 5,
+      "source_caption_credits_recorded": 24
+    },
+    "derived_records": 1251,
+    "new_public_images": 0,
+    "preview_source": "existing V3 renderer with private review overlay; 15 unique source image references; static DOM verification only",
+    "remaining": [
+      "Canonical Master safe merge/approval; photo rights and high-resolution replacements for low-res activity photographs",
+      "Current Ulisa property operation/photographic evidence; actual native and desktop visual acceptance",
+      "Reference release and replication to remaining 40 destinations"
+    ],
+    "public_site": "No UI or public pixel changes; no private text in public source",
+    "budget_eur": 0,
+    "outreach": "NONE",
+    "noindex": true,
+    "timing_os": "HOLD unchanged"
+  },
+  "next_action": "Preserve private reference, qualify high-res original activity media and current property details, complete Master safe merge/approval and actual visual QA before release/propagation."
+}

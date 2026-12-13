@@ -1635,12 +1635,12 @@
     "Rights requests and personal contact data must never be written to this public repository"
   ],
   "unparsed_maps": [],
-  "record_count": 1243,
+  "record_count": 1251,
   "counts_by_state": {
     "RECORDED_LICENCE_RECHECK_TERMS": 392,
     "REVIEW_REQUIRED": 167,
     "OWNER_ARCHIVE_RELEASE_RECORDED": 75,
-    "ACQUISITION_CANDIDATE_RECHECK": 606,
+    "ACQUISITION_CANDIDATE_RECHECK": 614,
     "RESTRICTED_REVIEW": 3
   },
   "records": [
@@ -11975,7 +11975,7 @@
       "reference": "photo-pack/photo_manifest.json:quality-first:kaya-mawa:a295db6e1711e583",
       "asset": "https://greensafaris.com/img/processed/kaya-new/kaya-mawa-lodge-aerial.jpg",
       "title": "Kaya Mawa aerial",
-      "credit": "",
+      "credit": "Green Safaris (source publisher; photographer not confirmed)",
       "source": "https://greensafaris.com/kaya-mawa/",
       "licence": "",
       "licence_url": "",
@@ -12010,13 +12010,13 @@
     {
       "reference": "photo-pack/photo_manifest.json:quality-first:kaya-mawa:d958458aafd64b12",
       "asset": "https://greensafaris.com/img/processed/kaya-new/kaya-mawa-lodge-aerial-view.jpg",
-      "title": "Kaya Mawa aerial view",
-      "credit": "",
+      "title": "Aerial view of Likoma Island, from the Kaya Mawa official gallery",
+      "credit": "Green Safaris (source publisher; photographer not confirmed)",
       "source": "https://greensafaris.com/kaya-mawa/",
       "licence": "",
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
-      "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -12479,24 +12479,48 @@
       "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:1322d613a16931c0",
       "asset": "https://wetu.com/ImageHandler/1344x756/9967/st._peters_cathedral_likoma.jpg",
       "title": "St Peter’s Cathedral, Likoma",
-      "credit": "",
+      "credit": "Geen Safaris",
       "source": "https://wetu.com/iBrochure/en/Photos/10176-9967/kaya_mawa",
       "licence": "",
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
-      "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
       "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:43b8113161cc1b64",
       "asset": "https://wetu.com/ImageHandler/1344x756/9967/1788861371139kayaact3.jpg",
-      "title": "Lookout on Likoma",
+      "title": "Snorkelling off Likoma Island (publisher caption: Snorkle)",
       "credit": "Andrew Macdonald",
       "source": "https://wetu.com/iBrochure/en/Photos/10176-9967/kaya_mawa",
       "licence": "",
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
-      "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:54bdb214f294f2d7",
+      "asset": "https://greensafaris.com/img/processed/kaya-activities/kaya-mawa-scuba-diving.jpg",
+      "title": "Diving Padi Diving",
+      "credit": "Green Safaris (source publisher; photographer not confirmed)",
+      "source": "https://greensafaris.com/kaya-mawa/activities",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:605fc3fc31d8fc15",
+      "asset": "https://greensafaris.com/img/kaya-mawa/activities/inclusive-activities-sailing.webp",
+      "title": "Sailing Sailing",
+      "credit": "Green Safaris (source publisher; photographer not confirmed)",
+      "source": "https://greensafaris.com/kaya-mawa/activities",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -12508,7 +12532,55 @@
       "licence": "",
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
-      "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:9bda5a89c0514183",
+      "asset": "https://greensafaris.com/img/kaya-mawa/activities/activities-secret-lookout.webp",
+      "title": "Secret Lookout Spot Secret Lookout Spot",
+      "credit": "Green Safaris (source publisher; photographer not confirmed)",
+      "source": "https://greensafaris.com/kaya-mawa/activities",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:b8f87b5868e6470d",
+      "asset": "https://greensafaris.com/img/processed/kaya-activities/kaya-mawa-kayaking.jpg",
+      "title": "Kayaking Kayaking",
+      "credit": "Green Safaris (source publisher; photographer not confirmed)",
+      "source": "https://greensafaris.com/kaya-mawa/activities",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:de052528e77c65a6",
+      "asset": "https://greensafaris.com/img/processed/kaya-activities/kaya-mawa-katunda-workshop.webp",
+      "title": "Katundu Workshop Katundu Workshop",
+      "credit": "Green Safaris (source publisher; photographer not confirmed)",
+      "source": "https://greensafaris.com/kaya-mawa/activities",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:f4ddad29447fedd5",
+      "asset": "https://greensafaris.com/img/processed/final-sprint/kaya/story/kaya-mawa-boats.jpg",
+      "title": "Kaya Mawa boats",
+      "credit": "Green Safaris (source publisher; photographer not confirmed)",
+      "source": "https://greensafaris.com/kaya-mawa/our-story",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -12725,6 +12797,18 @@
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
       "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:mango-drift:2e1a122e5c62ecdb",
+      "asset": "https://craftedafrica.com/wp-content/uploads/2021/11/mango-drift-likoma-island-lake-malawi-view-scaled.jpg",
+      "title": "Mango Drift original property gallery",
+      "credit": "Crafted Africa (source publisher; photographer not confirmed)",
+      "source": "https://craftedafrica.com/lodges/mango-drift/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -13883,12 +13967,12 @@
       "reference": "photo-pack/photo_manifest.json:quality-first:ndomo-private-house:d766daee1f08f152",
       "asset": "https://craftedafrica.com/wp-content/uploads/2022/11/Kaya-Mawa-2022-Ndomo-House-pool-2.jpg",
       "title": "Kaya Mawa 2022 – Ndomo House pool 2",
-      "credit": "",
+      "credit": "Crafted Africa (source publisher; photographer not confirmed)",
       "source": "https://craftedafrica.com/lodges/ndomo-private-house/",
       "licence": "",
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
-      "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -14705,6 +14789,18 @@
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
       "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:pure-likoma:84efddb05f5165d3",
+      "asset": "https://craftedafrica.com/wp-content/uploads/2021/11/pure-likoma-island-lake-malawi-beach-view-scaled.jpeg",
+      "title": "stay-pure-likoma",
+      "credit": "Crafted Africa (source publisher; photographer not confirmed)",
+      "source": "https://craftedafrica.com/lodges/pure-likoma/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -16390,13 +16486,13 @@
     {
       "reference": "photo-pack/photo_manifest.json:quality-first:ulisa-bay-lodge:96ca851b000c61cd",
       "asset": "https://images.squarespace-cdn.com/content/v1/568e752369a91a35062058e1/1454084276049-IMBEMNR3VUD1PRM5MS9M/DSC00219.JPG?format=2500w",
-      "title": "Slide 1",
-      "credit": "",
+      "title": "Historic Ulisa Bay Lodge property; current facilities unverified",
+      "credit": "Former Ulisa Bay Lodge operator (source publisher; photographer not confirmed)",
       "source": "https://www.ulisabaylodge.com/",
       "licence": "",
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
-      "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
