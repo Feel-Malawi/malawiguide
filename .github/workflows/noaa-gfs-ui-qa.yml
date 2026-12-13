@@ -20,4 +20,4 @@ jobs:
         run: |
           python3 -m http.server 8765 --bind 127.0.0.1 > "$RUNNER_TEMP/subpages-v3-server.log" 2>&1 &
           sleep 2
-          node tools/qa_subpages_v3.cjs
+          node tools/qa_subpages_v3.cjs --live
