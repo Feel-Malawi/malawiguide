@@ -14166,6 +14166,164 @@
         },
         "scope": "14 missing signature-stay homepage placements only; preserve existing photographs and earlier assignments",
         "verification": "Thumbnails visually inspected; all 14 fetched and decoded; native fetched dimensions and SHA256 verified; distinct source URLs and byte hashes; no exact URL overlap with prior editorial assignments or live homepage source. Global perceptual duplicate audit not certified. No publication rights inferred."
+      },
+      "macroarea-owner-heroes-20261213": {
+        "status": "OWNER_APPROVED_SCOPED_WEBSITE_USE",
+        "scope": "Eight supplied attachments; homepage and corresponding area hero; no third-party candidate release",
+        "placements": {
+          "home/v7/destination/cape-maclear": {
+            "entity_id": "cape-maclear",
+            "asset_url": "assets/images/destinations/cape-maclear-owner-9073.jpeg",
+            "original_filename": "IMG_9073.jpeg",
+            "sha256": "2659b0a7cff6522ef8ffa56127cba4a656e3160cb9d895d25a6c975f1a46f36e",
+            "git_blob_sha": "6da15c4b834ed5d6eabbfce288adaa80b917a316",
+            "dimensions": [
+              864,
+              1536
+            ],
+            "subject": "Cape Maclear",
+            "caption": "Mumbo Island beach and wooden footbridge",
+            "source_credit": "Project owner supplied this exact file and expressly instructed use on this website",
+            "editorial_selection": "OWNER_VISUAL_APPROVED",
+            "rights_status": "OWNER_SUPPLIED_USE_REQUEST; underlying author and copyright not independently verified",
+            "publication_state": "RELEASE_CANDIDATE",
+            "object_position": "50% 56%",
+            "responsive_companion": "place/cape-maclear/article-hero"
+          },
+          "home/v7/destination/nyika-national-park": {
+            "entity_id": "nyika-national-park",
+            "asset_url": "assets/images/destinations/nyika-national-park-owner-9075.jpeg",
+            "original_filename": "IMG_9075.jpeg",
+            "sha256": "9c7e265c451fef40d00a297d8b8701e661235ef8cf4d24bdcc5573ab8661b7fc",
+            "git_blob_sha": "f6b20e3975f3b55a7d608b6704b4753a19a26342",
+            "dimensions": [
+              1512,
+              2688
+            ],
+            "subject": "Nyika & Vwaza Marsh",
+            "caption": "Four zebras on rolling upland grasslands",
+            "source_credit": "Project owner supplied this exact file and expressly instructed use on this website",
+            "editorial_selection": "OWNER_VISUAL_APPROVED",
+            "rights_status": "OWNER_SUPPLIED_USE_REQUEST; underlying author and copyright not independently verified",
+            "publication_state": "RELEASE_CANDIDATE",
+            "object_position": "50% 78%",
+            "responsive_companion": "place/nyika-national-park/article-hero"
+          },
+          "home/v7/destination/livingstonia": {
+            "entity_id": "livingstonia",
+            "asset_url": "assets/images/destinations/livingstonia-owner-9076.jpeg",
+            "original_filename": "IMG_9076.jpeg",
+            "sha256": "0dc7f5d12b2f0110fea2b4310b2153e985203ef6d22df59109d17566319277d6",
+            "git_blob_sha": "651a7101974dcd3fc2820cf21cb3a1c06abca7ba",
+            "dimensions": [
+              1440,
+              1920
+            ],
+            "subject": "Livingstonia & Chitimba",
+            "caption": "Waterfall below a forested escarpment",
+            "source_credit": "Project owner supplied this exact file and expressly instructed use on this website",
+            "editorial_selection": "OWNER_VISUAL_APPROVED",
+            "rights_status": "OWNER_SUPPLIED_USE_REQUEST; underlying author and copyright not independently verified",
+            "publication_state": "RELEASE_CANDIDATE",
+            "object_position": "30% 64%",
+            "responsive_companion": "place/livingstonia/article-hero"
+          },
+          "home/v7/destination/zomba-plateau": {
+            "entity_id": "zomba-plateau",
+            "asset_url": "assets/images/destinations/zomba-plateau-owner-9079.jpeg",
+            "original_filename": "IMG_9079.jpeg",
+            "sha256": "8018900903a305cfc10f46aab98c339863ef2d5ed7c94eff4b517df456159d69",
+            "git_blob_sha": "67943dd590570776de14b1759b6dc05c519b77db",
+            "dimensions": [
+              1052,
+              1536
+            ],
+            "subject": "Zomba Plateau",
+            "caption": "Green plateau above dramatic rock faces",
+            "source_credit": "Project owner supplied this exact file and expressly instructed use on this website",
+            "editorial_selection": "OWNER_VISUAL_APPROVED",
+            "rights_status": "OWNER_SUPPLIED_USE_REQUEST; underlying author and copyright not independently verified",
+            "publication_state": "RELEASE_CANDIDATE",
+            "object_position": "50% 55%",
+            "responsive_companion": "place/zomba-plateau/article-hero"
+          },
+          "home/v7/destination/nkhata-bay": {
+            "entity_id": "nkhata-bay",
+            "asset_url": "assets/images/destinations/nkhata-bay-owner-9077.jpeg",
+            "original_filename": "IMG_9077.jpeg",
+            "sha256": "82371b61b67090d3e4364c8b39baed4635a87c6954bbbc9764174ddd5ac9bc73",
+            "git_blob_sha": "de41465c8620e99e1437c2309d69ad047d9fe758",
+            "dimensions": [
+              576,
+              768
+            ],
+            "subject": "Nkhata Bay & Chintheche",
+            "caption": "Lakeshore bay, beach and palm trees",
+            "source_credit": "Project owner supplied this exact file and expressly instructed use on this website",
+            "editorial_selection": "OWNER_VISUAL_APPROVED",
+            "rights_status": "OWNER_SUPPLIED_USE_REQUEST; underlying author and copyright not independently verified",
+            "publication_state": "RELEASE_CANDIDATE",
+            "object_position": "50% 62%",
+            "responsive_companion": "place/nkhata-bay/article-hero"
+          },
+          "home/v7/destination/dedza-mountain": {
+            "entity_id": "dedza-mountain",
+            "asset_url": "assets/images/destinations/dedza-mountain-owner-9087.jpeg",
+            "original_filename": "IMG_9087.jpeg",
+            "sha256": "24da2104e2ac0d8347d64ae8b87c995bd49b2ae9586a87e33e0893924c5a04c9",
+            "git_blob_sha": "c423ae5fe3196f6e9b893bbc3a175e2ee16017bb",
+            "dimensions": [
+              1408,
+              2850
+            ],
+            "subject": "Dedza & Chongoni Highlands",
+            "caption": "Winding road among layered mountain ridges",
+            "source_credit": "Project owner supplied this exact file and expressly instructed use on this website",
+            "editorial_selection": "OWNER_VISUAL_APPROVED",
+            "rights_status": "OWNER_SUPPLIED_USE_REQUEST; underlying author and copyright not independently verified",
+            "publication_state": "RELEASE_CANDIDATE",
+            "object_position": "50% 63%",
+            "responsive_companion": "place/dedza-mountain/article-hero"
+          },
+          "home/v7/destination/nkhotakota-wildlife-reserve": {
+            "entity_id": "nkhotakota-wildlife-reserve",
+            "asset_url": "assets/images/destinations/nkhotakota-wildlife-reserve-owner-9085.jpeg",
+            "original_filename": "IMG_9085.jpeg",
+            "sha256": "390756c532dde565098143de202520423c35fdafa95c41bea8357a0f33f20c31",
+            "git_blob_sha": "450519983501453968013689f5299c1fa372bb09",
+            "dimensions": [
+              1512,
+              2688
+            ],
+            "subject": "Nkhotakota & Ntchisi",
+            "caption": "Rocky river winding through woodland",
+            "source_credit": "Project owner supplied this exact file and expressly instructed use on this website",
+            "editorial_selection": "OWNER_VISUAL_APPROVED",
+            "rights_status": "OWNER_SUPPLIED_USE_REQUEST; underlying author and copyright not independently verified",
+            "publication_state": "RELEASE_CANDIDATE",
+            "object_position": "50% 57%",
+            "responsive_companion": "place/nkhotakota-wildlife-reserve/article-hero"
+          },
+          "home/v7/destination/senga-bay": {
+            "entity_id": "senga-bay",
+            "asset_url": "assets/images/destinations/senga-bay-owner-9081.jpeg",
+            "original_filename": "IMG_9081.jpeg",
+            "sha256": "23e23e7a45e8b940374d2ace0b674ba196bca50f6240fd61dee28c9c41e54008",
+            "git_blob_sha": "cb30703b486413da98a5591d00aed62ea285e07c",
+            "dimensions": [
+              864,
+              1536
+            ],
+            "subject": "Senga Bay & Marelli Islands",
+            "caption": "Rocky lakeshore with waves and sandy beach",
+            "source_credit": "Project owner supplied this exact file and expressly instructed use on this website",
+            "editorial_selection": "OWNER_VISUAL_APPROVED",
+            "rights_status": "OWNER_SUPPLIED_USE_REQUEST; underlying author and copyright not independently verified",
+            "publication_state": "RELEASE_CANDIDATE",
+            "object_position": "50% 58%",
+            "responsive_companion": "place/senga-bay/article-hero"
+          }
+        }
       }
     }
   }
