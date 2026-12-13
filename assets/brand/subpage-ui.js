@@ -33,6 +33,7 @@ function usable(node){
 }
 function pairHero(root,photo,copy){
   if(!photo||!copy||photo.parentElement!==copy.parentElement||!usable(photo))return;
+  if(photo.parentElement.classList.contains('fm-v3-cinematic'))return;
   if(photo.nextElementSibling!==copy&&copy.nextElementSibling!==photo)return;
   const wrap=document.createElement('div');
   wrap.className='fm-v3-cinematic';
