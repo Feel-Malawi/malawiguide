@@ -1581,17 +1581,17 @@
   ],
   "quality_first_research": {
     "project_id": "africa-guide",
-    "source_revision": "5dae4759279eacb993e4241092755a4538c8f1d",
+    "source_revision": "a19d1d9879a8f973e02df1769361c4d773484c8d",
     "scope": "Photo research extension to existing photo-pack and Editorial Center; source references only, not public pixel reproduction",
     "status": "RESEARCH_REVIEW",
     "outreach": "NONE; batch deferred until site completion",
     "summary": {
-      "entities": 101,
-      "stays": 60,
+      "entities": 111,
+      "stays": 70,
       "area_routes": 41,
-      "entity_with_candidates": 73,
-      "stays_with_candidates": 55,
-      "unique_candidate_urls": 571,
+      "entity_with_candidates": 79,
+      "stays_with_candidates": 61,
+      "unique_candidate_urls": 581,
       "preferred_reviewed": 17,
       "existing_stay_photos": 7,
       "licensed_gallery_photos": 3,
@@ -3575,7 +3575,46 @@
             "error": null
           }
         ],
-        "candidates": [],
+        "candidates": [
+          {
+            "source_page": "https://craftedafrica.com/lodges/huntingdon-house/",
+            "image_url": "https://craftedafrica.com/wp-content/uploads/2026/04/Copy-of-IMG_3843.jpg",
+            "caption": "Room views, Huntingdon House, Satemwa Tea Estate",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": [
+              2847,
+              4031
+            ],
+            "placement_note": "Source-linked reference; subject and visual quality still require editorial review",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null
+          },
+          {
+            "source_page": "https://craftedafrica.com/lodges/huntingdon-house/",
+            "image_url": "https://craftedafrica.com/wp-content/uploads/2022/11/huntingdon-exterior.jpg",
+            "caption": "huntingdon-exterior",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": [
+              1600,
+              690
+            ],
+            "placement_note": "Source-linked reference; subject and visual quality still require editorial review",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null
+          }
+        ],
         "existing_image": false
       },
       {
@@ -12573,6 +12612,348 @@
         "gallery_source": "https://conforzilakehouse.com/",
         "candidates": [],
         "existing_image": true
+      },
+      {
+        "id": "kachere-kastle",
+        "name": "Kachere Kastle",
+        "category": "Stays",
+        "canonical_source": "https://www.kacherekastle.com/",
+        "gallery_source": "https://www.kacherekastle.com/galler",
+        "source_fetch_status": [
+          {
+            "url": "https://www.kacherekastle.com/",
+            "http": 200,
+            "error": null
+          },
+          {
+            "url": "https://www.kacherekastle.com/galler",
+            "http": 200,
+            "error": null
+          }
+        ],
+        "candidates": [],
+        "existing_image": false
+      },
+      {
+        "id": "africa-house-malawi",
+        "name": "Africa House Malawi",
+        "category": "Stays",
+        "canonical_source": "https://africahousemalawi.com/",
+        "gallery_source": "https://africahousemalawi.com/",
+        "source_fetch_status": [
+          {
+            "url": "https://africahousemalawi.com/",
+            "http": 200,
+            "error": null
+          }
+        ],
+        "candidates": [
+          {
+            "source_page": "https://africahousemalawi.com/",
+            "image_url": "https://africahousemalawi.com/storage/home/BgwQOGs8ZXdQTytQCqg7YyvsGwaRH0HIb2ltuUyH.jpg",
+            "caption": "Africa House Malawi",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": [
+              4032,
+              3024
+            ],
+            "placement_note": "Source-linked reference; subject and visual quality still require editorial review",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null
+          },
+          {
+            "source_page": "https://africahousemalawi.com/",
+            "image_url": "https://africahousemalawi.com/storage/rooms/fq7JMk48cfuyZnYgl3HJ3AEDAbYft56fmiNmfMnf.jpg",
+            "caption": "Standard Room at Africa House Malawi",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": [
+              4520,
+              3012
+            ],
+            "placement_note": "Source-linked reference; subject and visual quality still require editorial review",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null
+          },
+          {
+            "source_page": "https://africahousemalawi.com/",
+            "image_url": "https://africahousemalawi.com/storage/rooms/9GrrizAYWLu3VIxbKY7I2H4Z2gAYPaxCMT6RVE4u.jpg",
+            "caption": "Suite at Africa House Malawi",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": [
+              4608,
+              3072
+            ],
+            "placement_note": "Source-linked reference; subject and visual quality still require editorial review",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null
+          }
+        ],
+        "existing_image": false
+      },
+      {
+        "id": "dzalanyama-forest-lodge",
+        "name": "Dzalanyama Forest Lodge",
+        "category": "Stays",
+        "canonical_source": "https://www.dzalanyama.net/",
+        "gallery_source": "https://www.dzalanyama.net/",
+        "source_fetch_status": [
+          {
+            "url": "https://www.dzalanyama.net/",
+            "http": 200,
+            "error": null
+          }
+        ],
+        "candidates": [
+          {
+            "source_page": "https://www.dzalanyama.net/",
+            "image_url": "https://static.wixstatic.com/media/d8e1f1_7ad5e90e6c504cf985bcaf684e371aef~mv2.jpg",
+            "caption": "DZA Chalet 3.jpg",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": [
+              5064,
+              3648
+            ],
+            "placement_note": "Source-linked reference; subject and visual quality still require editorial review",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null
+          }
+        ],
+        "existing_image": false
+      },
+      {
+        "id": "game-haven-lodge",
+        "name": "Game Haven Lodge",
+        "category": "Stays",
+        "canonical_source": "https://gamehavenmw.com/the-lodge/",
+        "gallery_source": "https://gamehavenmw.com/gallery/",
+        "source_fetch_status": [
+          {
+            "url": "https://gamehavenmw.com/the-lodge/",
+            "http": 406,
+            "error": null
+          },
+          {
+            "url": "https://gamehavenmw.com/gallery/",
+            "http": 406,
+            "error": null
+          }
+        ],
+        "candidates": [],
+        "existing_image": false
+      },
+      {
+        "id": "zua-safari-lodge",
+        "name": "Zua Safari Lodge",
+        "category": "Stays",
+        "canonical_source": "https://www.zuasafari.com/accommodation",
+        "gallery_source": "https://www.zuasafari.com/accommodation",
+        "source_fetch_status": [
+          {
+            "url": "https://www.zuasafari.com/accommodation",
+            "http": 200,
+            "error": null
+          }
+        ],
+        "candidates": [
+          {
+            "source_page": "https://www.zuasafari.com/accommodation",
+            "image_url": "https://static.wixstatic.com/media/0f359d_b03b72ff14924757b5f89ae974037dc2~mv2.jpeg",
+            "caption": "Private Chalet 1",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": [
+              1280,
+              960
+            ],
+            "placement_note": "Source-linked reference; subject and visual quality still require editorial review",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null
+          },
+          {
+            "source_page": "https://www.zuasafari.com/accommodation",
+            "image_url": "https://static.wixstatic.com/media/0f359d_31be641f22a24537a26c244f30b6b29c~mv2.jpg",
+            "caption": "Family Chalet",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": [
+              2000,
+              2074
+            ],
+            "placement_note": "Source-linked reference; subject and visual quality still require editorial review",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null
+          }
+        ],
+        "existing_image": false
+      },
+      {
+        "id": "thangadzi-lodge",
+        "name": "Thangadzi Lodge",
+        "category": "Stays",
+        "canonical_source": "https://www.shirevalleyconservation.com/thangadzi-lodge",
+        "gallery_source": "https://www.shirevalleyconservation.com/thangadzi-lodge",
+        "source_fetch_status": [
+          {
+            "url": "https://www.shirevalleyconservation.com/thangadzi-lodge",
+            "http": 200,
+            "error": null
+          }
+        ],
+        "candidates": [
+          {
+            "source_page": "https://www.shirevalleyconservation.com/thangadzi-lodge",
+            "image_url": "https://static.wixstatic.com/media/316df1_b9582565ebf841c69c77dc3eae70f145~mv2.jpg",
+            "caption": "",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": [
+              1446,
+              917
+            ],
+            "placement_note": "Source-linked reference; subject and visual quality still require editorial review",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null
+          }
+        ],
+        "existing_image": false
+      },
+      {
+        "id": "kuwona-cottage",
+        "name": "Kuwona Cottage",
+        "category": "Stays",
+        "canonical_source": "https://www.kiboko-safaris.com/lodges/lodges/kuwona-cottage",
+        "gallery_source": "https://www.kiboko-safaris.com/lodges/lodges/kuwona-cottage",
+        "source_fetch_status": [
+          {
+            "url": "https://www.kiboko-safaris.com/lodges/lodges/kuwona-cottage",
+            "http": null,
+            "error": "HTTPSConnectionPool(host='www.kiboko-safaris.com', port=443): Max retries exceeded with url: /lodges/lodges/kuwona-cottage (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAI"
+          },
+          {
+            "url": "https://www.malawitourism.com/news-blogs/kuwona-cottage-the-perfect-social-distancing-escape/",
+            "http": 202,
+            "error": null
+          }
+        ],
+        "candidates": [],
+        "existing_image": false
+      },
+      {
+        "id": "warm-heart-adventure-lodge",
+        "name": "Warm Heart Adventure Lodge",
+        "category": "Stays",
+        "canonical_source": "https://www.malawitourism.com/regions/south-malawi/lake-malawi-national-park/the-warm-heart-adventure-lodge/",
+        "gallery_source": "https://www.malawitourism.com/regions/south-malawi/lake-malawi-national-park/the-warm-heart-adventure-lodge/",
+        "source_fetch_status": [
+          {
+            "url": "https://www.malawitourism.com/regions/south-malawi/lake-malawi-national-park/the-warm-heart-adventure-lodge/",
+            "http": 202,
+            "error": null
+          },
+          {
+            "url": "https://www.malawitourism.com/regions/south-malawi/lake-malawi-national-park/the-warm-heart-adventure-lodge/",
+            "http": 202,
+            "error": null
+          }
+        ],
+        "candidates": [],
+        "existing_image": false
+      },
+      {
+        "id": "hill-springs-lodge",
+        "name": "Hill Springs Lodge",
+        "category": "Stays",
+        "canonical_source": "https://www.hill-springs.com/accommodation/",
+        "gallery_source": "https://www.hill-springs.com/accommodation/",
+        "source_fetch_status": [
+          {
+            "url": "https://www.hill-springs.com/accommodation/",
+            "http": 200,
+            "error": null
+          }
+        ],
+        "candidates": [
+          {
+            "source_page": "https://www.hill-springs.com/accommodation/",
+            "image_url": "https://www.hill-springs.com/wp-content/uploads/2021/06/DJI_0123-sneak-peek-scaled.jpg",
+            "caption": "",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": [
+              2560,
+              1484
+            ],
+            "placement_note": "Source-linked reference; subject and visual quality still require editorial review",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null
+          }
+        ],
+        "existing_image": false
+      },
+      {
+        "id": "fisherman-s-rest",
+        "name": "Fisherman's Rest",
+        "category": "Stays",
+        "canonical_source": "https://fishermansrest.net/accommodation/the-lodge/",
+        "gallery_source": "https://farandwild.travel/africa/malawi/blantyre/fishermans-rest",
+        "source_fetch_status": [
+          {
+            "url": "https://fishermansrest.net/accommodation/the-lodge/",
+            "http": 200,
+            "error": null
+          },
+          {
+            "url": "https://farandwild.travel/africa/malawi/blantyre/fishermans-rest",
+            "http": 200,
+            "error": null
+          }
+        ],
+        "candidates": [],
+        "existing_image": false
       }
     ],
     "licensed_gallery_assets": {

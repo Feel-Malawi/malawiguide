@@ -1635,12 +1635,12 @@
     "Rights requests and personal contact data must never be written to this public repository"
   ],
   "unparsed_maps": [],
-  "record_count": 1251,
+  "record_count": 1261,
   "counts_by_state": {
     "RECORDED_LICENCE_RECHECK_TERMS": 392,
     "REVIEW_REQUIRED": 167,
     "OWNER_ARCHIVE_RELEASE_RECORDED": 75,
-    "ACQUISITION_CANDIDATE_RECHECK": 614,
+    "ACQUISITION_CANDIDATE_RECHECK": 624,
     "RESTRICTED_REVIEW": 3
   },
   "records": [
@@ -9776,6 +9776,42 @@
       "evidence_scope": "Prior candidate record; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:africa-house-malawi:1c3437ad7699b2b3",
+      "asset": "https://africahousemalawi.com/storage/rooms/fq7JMk48cfuyZnYgl3HJ3AEDAbYft56fmiNmfMnf.jpg",
+      "title": "Standard Room at Africa House Malawi",
+      "credit": "",
+      "source": "https://africahousemalawi.com/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:africa-house-malawi:367ae3b81b5bdd37",
+      "asset": "https://africahousemalawi.com/storage/rooms/9GrrizAYWLu3VIxbKY7I2H4Z2gAYPaxCMT6RVE4u.jpg",
+      "title": "Suite at Africa House Malawi",
+      "credit": "",
+      "source": "https://africahousemalawi.com/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:africa-house-malawi:f3bc53aa94493539",
+      "asset": "https://africahousemalawi.com/storage/home/BgwQOGs8ZXdQTytQCqg7YyvsGwaRH0HIb2ltuUyH.jpg",
+      "title": "Africa House Malawi",
+      "credit": "",
+      "source": "https://africahousemalawi.com/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:africawildtruck-camp-lodge:1b6491de53df7ebb",
       "asset": "https://www.africawildtruck.com/wp-content/uploads/2025/11/awt-istituz-ospitalita-alloggi-piscina.jpg",
       "title": "AfricaWildTruck Camp & Lodge",
@@ -11120,6 +11156,18 @@
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:dzalanyama-forest-lodge:253cc0513f91f64b",
+      "asset": "https://static.wixstatic.com/media/d8e1f1_7ad5e90e6c504cf985bcaf684e371aef~mv2.jpg",
+      "title": "DZA Chalet 3.jpg",
+      "credit": "",
+      "source": "https://www.dzalanyama.net/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:elephant-marsh:21a254743e847ec7",
       "asset": "https://static.wixstatic.com/media/4111cf_e7d7ee05bebd4221ab31f089cd046938~mv2.jpg/v1/fit/w_480,h_480,q_90,enc_avif,quality_auto/4111cf_e7d7ee05bebd4221ab31f089cd046938~mv2.jpg",
       "title": "Pink-Backed Pelican bird landing in the water in the Malawian Elephant Marsh",
@@ -11269,6 +11317,42 @@
       "title": "Escapes-Stunning 3 bedroom serviced villa & pool in Monkey Bay, Southern Region, Malawi - Airbnb",
       "credit": "",
       "source": "https://www.airbnb.com/rooms/617365996808377403",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:hill-springs-lodge:d68f52e24352d14e",
+      "asset": "https://www.hill-springs.com/wp-content/uploads/2021/06/DJI_0123-sneak-peek-scaled.jpg",
+      "title": "Hill Springs Lodge",
+      "credit": "",
+      "source": "https://www.hill-springs.com/accommodation/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:huntingdon-house:9771a10834e00018",
+      "asset": "https://craftedafrica.com/wp-content/uploads/2026/04/Copy-of-IMG_3843.jpg",
+      "title": "Room views, Huntingdon House, Satemwa Tea Estate",
+      "credit": "",
+      "source": "https://craftedafrica.com/lodges/huntingdon-house/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:huntingdon-house:faf0bc4c9315ffda",
+      "asset": "https://craftedafrica.com/wp-content/uploads/2022/11/huntingdon-exterior.jpg",
+      "title": "huntingdon-exterior",
+      "credit": "",
+      "source": "https://craftedafrica.com/lodges/huntingdon-house/",
       "licence": "",
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
@@ -15776,6 +15860,18 @@
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:thangadzi-lodge:0006926066ec3f9c",
+      "asset": "https://static.wixstatic.com/media/316df1_b9582565ebf841c69c77dc3eae70f145~mv2.jpg",
+      "title": "Thangadzi Lodge",
+      "credit": "",
+      "source": "https://www.shirevalleyconservation.com/thangadzi-lodge",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:thawale-lodge:1f37df531e91ccd5",
       "asset": "https://visitmajete.org/sites/default/files/styles/content_1200/public/2026-11/thawale_community_guides-768x433.jpg.webp?itok=24E3ASOW",
       "title": "self drive",
@@ -16621,6 +16717,30 @@
       "title": "southern-Region_large",
       "credit": "",
       "source": "https://visitmalawi.mw/southern-region/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:zua-safari-lodge:84c16466a099847f",
+      "asset": "https://static.wixstatic.com/media/0f359d_b03b72ff14924757b5f89ae974037dc2~mv2.jpeg",
+      "title": "Private Chalet 1",
+      "credit": "",
+      "source": "https://www.zuasafari.com/accommodation",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:zua-safari-lodge:d490c719cc17f950",
+      "asset": "https://static.wixstatic.com/media/0f359d_31be641f22a24537a26c244f30b6b29c~mv2.jpg",
+      "title": "Family Chalet",
+      "credit": "",
+      "source": "https://www.zuasafari.com/accommodation",
       "licence": "",
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
