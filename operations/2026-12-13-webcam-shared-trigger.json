@@ -1,0 +1,47 @@
+{
+  "event_id": "africa-guide-webcam-shared-trigger-20261213",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-13T11:02:54Z",
+  "actor": "ChatGPT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/ab129d770019d99f7ecd5c06a023dd96a516d07c"
+  },
+  "idempotency_key": "africa-guide-webcam-shared-trigger-20261213",
+  "state_after": "SHARED_TRIGGER_DEPLOYED_ACTUAL_PLAYBACK_NOT_VERIFIED",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "GitHub Pages main / feelmalawi.com"
+  },
+  "hierarchy": {
+    "portfolio": "Feel Africa",
+    "project": "Feel Malawi",
+    "workstream": "Malawi LIVE",
+    "task": "One shared trigger for all eight webcams"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/commit/ab129d770019d99f7ecd5c06a023dd96a516d07c",
+    "https://api.github.com/repos/Feel-Malawi/malawiguide/pages/builds/1460652406",
+    "https://feelmalawi.com/live/live.js?v=20261213-autoplay-all"
+  ],
+  "detail": {
+    "owner_instruction": "autoplay all videos when the first becomes visible on screen",
+    "production_commit": "ab129d770019d99f7ecd5c06a023dd96a516d07c",
+    "public_git_blob": "c0fff1b80752d5cfb2de8affb5267d2f24450cda",
+    "http_status": 200,
+    "pages_status": "built",
+    "behavior": "The first camera entering the viewport latches the group and requests muted inline autoplay for all eight native embeds. No individual switching or pausing during scroll. Existing consent, hidden-tab and dialog lifecycle retained.",
+    "tests": "Node syntax check and 8/8 simulated lifecycle assertions; actual live video not tested",
+    "activation_button_absent": true,
+    "green_message_absent": true,
+    "privacy_guard": "unchanged",
+    "provider_playback": "NOT_VERIFIED; browser/provider may reject simultaneous autoplay requests",
+    "timing_os": "unchanged",
+    "github_org_month_net_amount": 0
+  },
+  "next_action": "Verify real playback on user's device without additional unsolicited behavior changes."
+}
