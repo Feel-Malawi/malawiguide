@@ -106,7 +106,8 @@ function mlCameraVisible(screen){
 }
 function mlCameraRefresh(){
  mlCameraQueued=false;document.documentElement.style.setProperty('--ml-camera-viewport',document.documentElement.clientWidth+'px');
- const allowed=mlCameraConsent(),motion=mlCameraMotion(),all=[];let chosen=null,best=.5,playing=null;
+ const allowed=mlCameraConsent(),motion=mlCameraMotion(),all=[];let chosen=null,bestDistance=Infinity,fullscreen=null;
+ const vp=window.visualViewport,center=(vp?.offsetTop||0)+(vp?.height||document.documentElement.clientHeight)/2;
  for(const group of [...mlCameraViews]){
   if(!group.host.isConnected){mlCameraViews.delete(group);continue}
   if(group.controls){group.controls.hidden=true;group.host.dataset.mediaEnabled=String(allowed)}
@@ -118,11 +119,12 @@ function mlCameraRefresh(){
    const frame=view.screen.querySelector('iframe');
    const full=frame&&document.fullscreenElement&&(document.fullscreenElement===frame||document.fullscreenElement.contains(frame));
    const ratio=full?1:mlCameraVisible(view.screen);
-   if(ratio>.5&&frame)playing=view;
-   if(ratio>best){best=ratio;chosen=view}
+   if(full)fullscreen=view;
+   const rect=view.screen.getBoundingClientRect(),distance=Math.abs((rect.top+rect.bottom)/2-center);
+   if(ratio>.5&&distance<bestDistance){bestDistance=distance;chosen=view}
   }
  }
- chosen=playing||chosen;
+ chosen=fullscreen||chosen;
  for(const view of all)if(view!==chosen&&(view.screen.querySelector('iframe')||view.screen.dataset.state!==(allowed?'paused':'disabled')))mlCameraStop(view);
  if(chosen)mlCameraStart(chosen);
 }
