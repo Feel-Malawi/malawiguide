@@ -1589,9 +1589,9 @@
       "entities": 111,
       "stays": 70,
       "area_routes": 41,
-      "entity_with_candidates": 79,
-      "stays_with_candidates": 61,
-      "unique_candidate_urls": 585,
+      "entity_with_candidates": 88,
+      "stays_with_candidates": 70,
+      "unique_candidate_urls": 602,
       "preferred_reviewed": 31,
       "existing_stay_photos": 7,
       "licensed_gallery_photos": 3,
@@ -5354,7 +5354,42 @@
             "error": null
           }
         ],
-        "candidates": [],
+        "candidates": [
+          {
+            "source_page": "https://novovibe.com/en/malawi/salima/bars/wheelhouse-marina",
+            "image_url": "https://cdn.novovibe.com/photos/places/malawi/salima/wheelhouse-marina-google-1.jpg",
+            "caption": "Lakeside stilt pavilion",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PREVIOUS_PRIVATE_REVIEW_RECORDED",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Accommodation research candidate from Editorial Center revision 32; original photographer and native resolution unverified; no public reproduction approved; secondary source, original attribution unresolved",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_credit": "Nova Vibe / Google listing (secondary source; photographer not confirmed)"
+          },
+          {
+            "source_page": "https://novovibe.com/en/malawi/salima/bars/wheelhouse-marina",
+            "image_url": "https://cdn.novovibe.com/photos/places/malawi/salima/wheelhouse-marina-google-4.jpg",
+            "caption": "Lakeside swimming pool",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PREVIOUS_PRIVATE_REVIEW_RECORDED",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Accommodation research candidate from Editorial Center revision 32; original photographer and native resolution unverified; no public reproduction approved; secondary source, original attribution unresolved",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_credit": "Nova Vibe / Google listing (secondary source; photographer not confirmed)"
+          }
+        ],
         "existing_image": false
       },
       {
@@ -7654,7 +7689,42 @@
             "error": null
           }
         ],
-        "candidates": [],
+        "candidates": [
+          {
+            "source_page": "https://www.malawitourism.com/regions/north-malawi/viphya-plateau/luwawa-forest-lodge/",
+            "image_url": "https://www.malawitourism.com/wp-content/uploads/2020/08/Luwawa1.jpg",
+            "caption": "Lodge building",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PREVIOUS_PRIVATE_REVIEW_RECORDED",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Accommodation research candidate from Editorial Center revision 32; original photographer and native resolution unverified; no public reproduction approved",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_credit": "Malawi Tourism (source publisher; photographer not confirmed)"
+          },
+          {
+            "source_page": "https://www.malawitourism.com/regions/north-malawi/viphya-plateau/luwawa-forest-lodge/",
+            "image_url": "https://www.malawitourism.com/wp-content/uploads/2020/08/Luwawa2.jpg",
+            "caption": "Cottage and garden",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PREVIOUS_PRIVATE_REVIEW_RECORDED",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Accommodation research candidate from Editorial Center revision 32; original photographer and native resolution unverified; no public reproduction approved",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_credit": "Malawi Tourism (source publisher; photographer not confirmed)"
+          }
+        ],
         "existing_image": false
       },
       {
@@ -7879,7 +7949,42 @@
             "error": null
           }
         ],
-        "candidates": [],
+        "candidates": [
+          {
+            "source_page": "https://www.malawitourism.com/regions/south-malawi/thyolo-tea-estates/chawani-bungalow/",
+            "image_url": "https://www.malawitourism.com/wp-content/uploads/2019/02/Satemwa-Chawani-Bungalow-1220x800.jpg",
+            "caption": "Veranda and garden",
+            "declared_dimensions": [
+              1220,
+              800
+            ],
+            "visual_review": "PREVIOUS_PRIVATE_REVIEW_RECORDED",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Accommodation research candidate from Editorial Center revision 32; original photographer and native resolution unverified; no public reproduction approved",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_credit": "Malawi Tourism (source publisher; photographer not confirmed)"
+          },
+          {
+            "source_page": "https://www.malawitourism.com/regions/south-malawi/thyolo-tea-estates/chawani-bungalow/",
+            "image_url": "https://www.malawitourism.com/wp-content/uploads/2019/02/chawani1-1220x800.png",
+            "caption": "Bungalow exterior and grounds",
+            "declared_dimensions": [
+              1220,
+              800
+            ],
+            "visual_review": "PREVIOUS_PRIVATE_REVIEW_RECORDED",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Accommodation research candidate from Editorial Center revision 32; original photographer and native resolution unverified; no public reproduction approved",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_credit": "Malawi Tourism (source publisher; photographer not confirmed)"
+          }
+        ],
         "existing_image": false
       },
       {
@@ -12285,7 +12390,25 @@
             "error": null
           }
         ],
-        "candidates": [],
+        "candidates": [
+          {
+            "source_page": "https://www.agoda.com/en-gb/president-walmont-at-umodzi-park/hotel/lilongwe-mw.html",
+            "image_url": "https://pix10.agoda.net/hotelImages/926477/0/dc9a16757e2b084cdac15ab7657f14f1.jpeg?ce=0&s=1024x768",
+            "caption": "Hotel tower and entrance",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PREVIOUS_PRIVATE_REVIEW_RECORDED",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Accommodation research candidate from Editorial Center revision 32; original photographer and native resolution unverified; no public reproduction approved; prefer operator original",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_credit": "Agoda listing (source aggregator; photographer not confirmed)"
+          }
+        ],
         "existing_image": false
       },
       {
@@ -12750,7 +12873,42 @@
             "error": null
           }
         ],
-        "candidates": [],
+        "candidates": [
+          {
+            "source_page": "https://www.malawitourism.com/regions/north-malawi/chintheche/kachere-kastle/",
+            "image_url": "https://www.malawitourism.com/wp-content/uploads/2020/03/KK-Arial-Johan-DJI_0139-cropped-1220x800.jpg",
+            "caption": "Aerial castle and Lake Malawi",
+            "declared_dimensions": [
+              1220,
+              800
+            ],
+            "visual_review": "PREVIOUS_PRIVATE_REVIEW_RECORDED",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Accommodation research candidate from Editorial Center revision 32; original photographer and native resolution unverified; no public reproduction approved",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_credit": "Malawi Tourism (source publisher; photographer not confirmed)"
+          },
+          {
+            "source_page": "https://www.malawitourism.com/regions/north-malawi/chintheche/kachere-kastle/",
+            "image_url": "https://www.malawitourism.com/wp-content/uploads/2019/12/KKstandard-accross-bed-to-view12-1220x800.jpg",
+            "caption": "Room overlooking Lake Malawi",
+            "declared_dimensions": [
+              1220,
+              800
+            ],
+            "visual_review": "PREVIOUS_PRIVATE_REVIEW_RECORDED",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Accommodation research candidate from Editorial Center revision 32; original photographer and native resolution unverified; no public reproduction approved",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_credit": "Malawi Tourism (source publisher; photographer not confirmed)"
+          }
+        ],
         "existing_image": false
       },
       {
@@ -12881,7 +13039,42 @@
             "error": null
           }
         ],
-        "candidates": [],
+        "candidates": [
+          {
+            "source_page": "https://www.malawitourism.com/regions/south-malawi/chimwenya-game-park/game-haven-lodge/",
+            "image_url": "https://www.malawitourism.com/wp-content/uploads/2021/01/GH-lodge-poolside-1220x800.jpg",
+            "caption": "Aerial poolside view",
+            "declared_dimensions": [
+              1220,
+              800
+            ],
+            "visual_review": "PREVIOUS_PRIVATE_REVIEW_RECORDED",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Accommodation research candidate from Editorial Center revision 32; original photographer and native resolution unverified; no public reproduction approved",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_credit": "Malawi Tourism (source publisher; photographer not confirmed)"
+          },
+          {
+            "source_page": "https://www.malawitourism.com/regions/south-malawi/chimwenya-game-park/game-haven-lodge/",
+            "image_url": "https://www.malawitourism.com/wp-content/uploads/2019/02/IMG_4176-1220x800.jpg",
+            "caption": "Lodge facade",
+            "declared_dimensions": [
+              1220,
+              800
+            ],
+            "visual_review": "PREVIOUS_PRIVATE_REVIEW_RECORDED",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Accommodation research candidate from Editorial Center revision 32; original photographer and native resolution unverified; no public reproduction approved",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_credit": "Malawi Tourism (source publisher; photographer not confirmed)"
+          }
+        ],
         "existing_image": false
       },
       {
@@ -12993,7 +13186,42 @@
             "error": null
           }
         ],
-        "candidates": [],
+        "candidates": [
+          {
+            "source_page": "https://www.malawitourism.com/news-blogs/lakeside-kuwona-cottage-now-open-for-bookings/",
+            "image_url": "https://www.malawitourism.com/wp-content/uploads/2019/01/Listing_image-IMAG0047-1220x689.jpg",
+            "caption": "Historic beach, kayak and part of cottage",
+            "declared_dimensions": [
+              1220,
+              689
+            ],
+            "visual_review": "PREVIOUS_PRIVATE_REVIEW_RECORDED",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Accommodation research candidate from Editorial Center revision 32; original photographer and native resolution unverified; no public reproduction approved; historic photograph, present condition unverified",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_credit": "Malawi Tourism (source publisher; photographer not confirmed)"
+          },
+          {
+            "source_page": "https://www.malawitourism.com/news-blogs/kuwona-cottage-the-perfect-social-distancing-escape/",
+            "image_url": "https://www.malawitourism.com/wp-content/uploads/2020/06/Beach-Senga-Bay--1220x690.jpg",
+            "caption": "Historic beach and kayaks",
+            "declared_dimensions": [
+              1220,
+              690
+            ],
+            "visual_review": "PREVIOUS_PRIVATE_REVIEW_RECORDED",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Accommodation research candidate from Editorial Center revision 32; original photographer and native resolution unverified; no public reproduction approved; historic photograph, present condition unverified",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_credit": "Malawi Tourism (source publisher; photographer not confirmed)"
+          }
+        ],
         "existing_image": false
       },
       {
@@ -13014,7 +13242,42 @@
             "error": null
           }
         ],
-        "candidates": [],
+        "candidates": [
+          {
+            "source_page": "https://www.malawitourism.com/regions/south-malawi/lake-malawi-national-park/the-warm-heart-adventure-lodge/",
+            "image_url": "https://www.malawitourism.com/wp-content/uploads/2019/02/Warm-Heart-Adventure-Lodge-Beach-Front-1220x800.jpg",
+            "caption": "Beachfront chalet",
+            "declared_dimensions": [
+              1220,
+              800
+            ],
+            "visual_review": "PREVIOUS_PRIVATE_REVIEW_RECORDED",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Accommodation research candidate from Editorial Center revision 32; original photographer and native resolution unverified; no public reproduction approved",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_credit": "Malawi Tourism (source publisher; photographer not confirmed)"
+          },
+          {
+            "source_page": "https://www.malawitourism.com/regions/south-malawi/lake-malawi-national-park/the-warm-heart-adventure-lodge/",
+            "image_url": "https://www.malawitourism.com/wp-content/uploads/2019/02/warmheart2-1220x800.png",
+            "caption": "Chalet interior",
+            "declared_dimensions": [
+              1220,
+              800
+            ],
+            "visual_review": "PREVIOUS_PRIVATE_REVIEW_RECORDED",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Accommodation research candidate from Editorial Center revision 32; original photographer and native resolution unverified; no public reproduction approved",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_credit": "Malawi Tourism (source publisher; photographer not confirmed)"
+          }
+        ],
         "existing_image": false
       },
       {
@@ -13071,7 +13334,42 @@
             "error": null
           }
         ],
-        "candidates": [],
+        "candidates": [
+          {
+            "source_page": "https://www.malawitourism.com/regions/south-malawi/blantyre-limbe/fishermans-rest/",
+            "image_url": "https://www.malawitourism.com/wp-content/uploads/2019/02/FR-lodge3-1220x800.jpg",
+            "caption": "Historic lodge interior",
+            "declared_dimensions": [
+              1220,
+              800
+            ],
+            "visual_review": "PREVIOUS_PRIVATE_REVIEW_RECORDED",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Accommodation research candidate from Editorial Center revision 32; original photographer and native resolution unverified; no public reproduction approved; historic photograph, present condition unverified",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_credit": "Malawi Tourism (source publisher; photographer not confirmed)"
+          },
+          {
+            "source_page": "https://www.malawitourism.com/regions/south-malawi/blantyre-limbe/fishermans-rest/",
+            "image_url": "https://www.malawitourism.com/wp-content/uploads/2019/02/FR-lodge6-1220x800.jpg",
+            "caption": "Historic bedroom",
+            "declared_dimensions": [
+              1220,
+              800
+            ],
+            "visual_review": "PREVIOUS_PRIVATE_REVIEW_RECORDED",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Accommodation research candidate from Editorial Center revision 32; original photographer and native resolution unverified; no public reproduction approved; historic photograph, present condition unverified",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_credit": "Malawi Tourism (source publisher; photographer not confirmed)"
+          }
+        ],
         "existing_image": false
       }
     ],
@@ -13170,7 +13468,15 @@
     "reconciliation": {
       "policy": "photo-pack/RIGHTS_POLICY.md",
       "parent_manifest_blob": "88fc3d377f2380504aba2141823b77a077ab2ba0",
-      "scope": "Eight previously researched source-linked candidates reconciled into the existing quality-first manifest; five generic references rejected; source-caption credits do not constitute permission. No new public photo."
+      "scope": "Eight previously researched source-linked candidates reconciled into the existing quality-first manifest; five generic references rejected; source-caption credits do not constitute permission. No new public photo.",
+      "accommodation_review_20261213": {
+        "parent_manifest_blob": "70d975f5a3ef2975665a7203a43f18bb6481178d",
+        "source_checkpoint": "Private Editorial Center revision 32",
+        "properties": 9,
+        "candidate_references": 17,
+        "review_state": "CANDIDATE_REVIEW; previous visual review recorded, native resolution and rights unverified",
+        "published_assets_added": 0
+      }
     },
     "editorial_assignments": {
       "likoma-v4": {
