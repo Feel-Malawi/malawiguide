@@ -1,0 +1,112 @@
+{
+  "event_id": "africa-guide-photo-quality-first-research-20261213",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-13T09:23:17.456519+00:00",
+  "actor": "ChatGPT / Photography Quality First",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/d18f762706268ba9834d778512b023a28f121950"
+  },
+  "idempotency_key": "africa-guide-photo-quality-first-research-20261213",
+  "state_after": "PHOTO_RESEARCH_101_ENTITIES_AND_3_LICENSED_GALLERY_PHOTOS_LIVE_ACCOMMODATION_PHOTOS_PARTIAL",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing GitHub Pages / feelmalawi.com"
+  },
+  "hierarchy": {
+    "portfolio": "Feel Africa",
+    "project": "Feel Malawi",
+    "workstream": "Editorial Center and photography",
+    "task": "Quality-first photographic upgrade"
+  },
+  "evidence_refs": [
+    "https://github.com/mconforzi/HQ/blob/main/registry/project-events/ai-hq/africa-guide-photography-editorial-selection-owner-20261213.json",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49091922902",
+    "https://api.github.com/repos/Feel-Malawi/malawiguide/pages/builds/1460433471",
+    "https://chatgpt.com/space/page_d56b7f0af7f48191819713a9ba31a21c"
+  ],
+  "detail": {
+    "production_commit": "d18f762706268ba9834d778512b023a28f121950",
+    "qa_commit": "ba67c3c3a264150c87859f82f0667279a1de2a8c",
+    "summary": {
+      "entities": 101,
+      "stays": 60,
+      "area_routes": 41,
+      "entity_with_candidates": 71,
+      "stays_with_candidates": 54,
+      "unique_candidate_urls": 555,
+      "preferred_reviewed": 3,
+      "existing_stay_photos": 7,
+      "licensed_gallery_photos": 3
+    },
+    "browser_cases_passed": 336,
+    "browser_cases_failed": 0,
+    "registry_records": 1188,
+    "source_comparison": "41 area routes and 60 stay routes on each entrypoint; home, stay pages and pins unchanged",
+    "public_files": [
+      {
+        "path": "assets/images/quality-first/liwonde-elephants-manners-900.webp",
+        "status": 200,
+        "exact": true,
+        "sha256": "98b9639089f1e582681a69c79394a969ac456520a2e93be08d264bea0f4f5d29"
+      },
+      {
+        "path": "assets/images/quality-first/liwonde-elephants-manners.webp",
+        "status": 200,
+        "exact": true,
+        "sha256": "0d9c497fb8be710630740f23eaa5d6ec69a71ed8f124c4d93ae49a3f67b129c7"
+      },
+      {
+        "path": "assets/images/quality-first/majete-elephant-ismail-900.webp",
+        "status": 200,
+        "exact": true,
+        "sha256": "abb19f38a9e82275b2342c92a297c93f6a823d6caac9f9a510091a1377b0ff73"
+      },
+      {
+        "path": "assets/images/quality-first/majete-elephant-ismail.webp",
+        "status": 200,
+        "exact": true,
+        "sha256": "9a6997fb8a1f547a6d9bac758c540fe842bf33443debcce62d8212dff6952b66"
+      },
+      {
+        "path": "assets/images/quality-first/mangochi-fishing-mugala-900.webp",
+        "status": 200,
+        "exact": true,
+        "sha256": "e830e163555361d707eb015eeb233f02739187ebbc7ae23f0a0d83d347c265a5"
+      },
+      {
+        "path": "assets/images/quality-first/mangochi-fishing-mugala.webp",
+        "status": 200,
+        "exact": true,
+        "sha256": "26e9b1657fb8c6f730118765b52fd99460e737bf6f2de1e4367600e150301aac"
+      },
+      {
+        "path": "index.html",
+        "status": 200,
+        "exact": true,
+        "sha256": "98b2445615898f9a462f6bb2185a0c9e055694e3b8a23612c0306bb26335d203"
+      },
+      {
+        "path": "design-v7.html",
+        "status": 200,
+        "exact": true,
+        "sha256": "8c7041df29e53b5c5b63f8dcfe2c79631f7c1522b59660e4a631bf26e8037773"
+      }
+    ],
+    "noindex": true,
+    "timing_os": "HOLD unchanged",
+    "permission_outreach": "NONE; deferred until website completed",
+    "budget_eur": 0,
+    "remaining": [
+      "Visual review of candidate references; original native files and rights for property photographs",
+      "53 of 60 accommodation entities still without exact inline photo markup; 5 Likoma properties not illustrated",
+      "Four hero gaps and broader professional photographic selection remain",
+      "No private editorial publication"
+    ]
+  },
+  "next_action": "Continue exact-subject, quality-first photo selection and rights-compatible integration; batch outreach only after site completion."
+}
