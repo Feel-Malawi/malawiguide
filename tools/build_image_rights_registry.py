@@ -9,7 +9,7 @@ from html.parser import HTMLParser
 from urllib.parse import urlsplit
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'photo-pack/image-rights-register.json'
-MAPS=('photos','mgAllocation','mgCoverageExactV7','mgPhotoIntegrityExtraV7','mgOwnerPhotoV7','mgDestinationHeroV7','mgOwnerSlotsV7','mgOwnerCoverV7','mgOwnerMobileV7')
+MAPS=('photos','mgAllocation','mgCoverageExactV7','mgPhotoIntegrityExtraV7','mgOwnerPhotoV7','mgDestinationHeroV7','mgOwnerSlotsV7','mgOwnerCoverV7','mgOwnerMobileV7','fmAreaQualityPhotosV3')
 STATIC=('culture/masks-art/index.html','culture/the-unseen/index.html','deep-time/index.html','extraordinary-stories/index.html','flora.html','history.html','taste.html')
 def load_js_json(s,name):
     m=re.search(r'\bconst '+re.escape(name)+r'\s*=\s*(?:/\*.*?\*/)?',s)
@@ -92,6 +92,11 @@ def build():
     for v in prior.get('assets',[]):
         rights=v.get('rights',{})
         out.append({'reference':'photo-pack/photo_manifest.json:'+v['asset_id'],'asset':v.get('candidate_image_url') or '', 'title':v.get('description',''),'credit':rights.get('author') or '', 'source':v.get('source_page') or rights.get('evidence_url') or '', 'licence':rights.get('license') or '', 'licence_url':rights.get('evidence_url') or '', 'rights_state':'ACQUISITION_CANDIDATE_RECHECK','recorded_candidate_status':v.get('status'),'evidence_scope':'Prior candidate record; no permission inferred'})
+    for entity in prior.get('quality_first_research',{}).get('entities',[]):
+        for c in entity.get('candidates',[]):
+            u=c.get('image_url','')
+            ref='photo-pack/photo_manifest.json:quality-first:'+entity['id']+':'+hashlib.sha256(u.encode()).hexdigest()[:16]
+            out.append({'reference':ref,'asset':u,'title':c.get('caption') or entity['name'],'credit':c.get('author') or '', 'source':c.get('source_page') or '', 'licence':'','licence_url':'','rights_state':'ACQUISITION_CANDIDATE_RECHECK','recorded_candidate_status':c.get('editorial_selection'),'evidence_scope':'Public source reference only; no permission inferred'})
     out.sort(key=lambda x:x['reference'])
     counts={}
     for x in out:counts[x['rights_state']]=counts.get(x['rights_state'],0)+1
