@@ -96,15 +96,13 @@ function mlCameraChoose(on){try{localStorage.setItem('mg4-external-media-consent
 function mlCameraPlaceholder(view){view.screen.dataset.state=mlCameraConsent()?'paused':'disabled';view.screen.replaceChildren();}
 function mlCameraTitle(h){if(!h||h.querySelector('.ml-camera-live-indicator'))return;h.classList.add('ml-camera-live-title');const badge=el('span','LIVE CAMS','ml-camera-live-indicator');badge.title='Live camera feeds; availability depends on the provider';h.append(badge);}
 function mlCameraStop(view){if(!view)return;mlCameraPlaceholder(view);}
-function mlCameraStart(view,autoplay=true){
- if(!mlCameraMotion())return;
- const mode=autoplay?'player':'preview';
- if(view.screen.dataset.state===mode&&view.screen.querySelector('iframe'))return;
+function mlCameraStart(view){
+ if(!mlCameraMotion()||view.screen.querySelector('iframe'))return;
  const frame=el('iframe');frame.title=view.cam[0]+' — official Pix African Cams live stream';frame.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';frame.allowFullscreen=true;frame.loading='eager';frame.referrerPolicy='strict-origin-when-cross-origin';
- view.screen.dataset.state=mode;frame.src='https://www.youtube-nocookie.com/embed/'+view.cam[1]+'?autoplay='+(autoplay?'1':'0')+'&mute=1&playsinline=1&controls=1&fs=1&rel=0';view.screen.replaceChildren(frame);
+ view.screen.dataset.state='player';frame.src='https://www.youtube-nocookie.com/embed/'+view.cam[1]+'?autoplay=1&mute=1&playsinline=1&controls=1&fs=1&rel=0';view.screen.replaceChildren(frame);
 }
 const mlCameraRatios=new WeakMap();
-const mlCameraObserver=typeof IntersectionObserver==='function'?new IntersectionObserver(entries=>{for(const entry of entries)mlCameraRatios.set(entry.target,entry.intersectionRatio);mlCameraQueue()},{threshold:[0,.001,.25,.5,.501,.75,1]}):null;
+const mlCameraObserver=typeof IntersectionObserver==='function'?new IntersectionObserver(entries=>{for(const entry of entries)mlCameraRatios.set(entry.target,entry.intersectionRatio);mlCameraQueue()},{threshold:[0,.001,1]}):null;
 const mlCameraResize=typeof ResizeObserver==='function'?new ResizeObserver(mlCameraQueue):null;
 function mlCameraVisible(screen){
  const r=screen.getBoundingClientRect(),area=r.width*r.height;if(!area)return 0;
@@ -114,32 +112,26 @@ function mlCameraVisible(screen){
 }
 function mlCameraRefresh(){
  mlCameraQueued=false;document.documentElement.style.setProperty('--ml-camera-viewport',document.documentElement.clientWidth+'px');
- const allowed=mlCameraConsent(),motion=mlCameraMotion(),all=[];let chosen=null,bestDistance=Infinity,fullscreen=null;
- const vp=window.visualViewport,center=(vp?.offsetTop||0)+(vp?.height||document.documentElement.clientHeight)/2;
+ const allowed=mlCameraConsent(),motion=mlCameraMotion();
  for(const group of [...mlCameraViews]){
   if(!group.host.isConnected){for(const view of group.views){mlCameraObserver?.unobserve(view.screen);mlCameraResize?.unobserve(view.screen)}mlCameraViews.delete(group);continue}
   if(group.controls){group.controls.hidden=true;group.host.dataset.mediaEnabled=String(allowed)}
   const dialog=group.host.closest('dialog'),active=dialog?dialog.open:!modal.open;
+  if(!allowed)group.started=false;
+  for(const view of group.views)if(allowed&&view.screen.dataset.state==='disabled')mlCameraPlaceholder(view);
+  if(active&&motion&&!group.started&&group.views.length&&mlCameraVisible(group.views[0].screen)>0)group.started=true;
+  // One latched trigger: first camera enters the viewport -> request autoplay for all eight.
+  // Scrolling does not demote, replace or pause individual cameras.
   for(const view of group.views){
-   if(allowed&&view.screen.dataset.state==='disabled')mlCameraPlaceholder(view);
-   const frame=view.screen.querySelector('iframe'),full=!!(frame&&document.fullscreenElement&&(document.fullscreenElement===frame||document.fullscreenElement.contains(frame)));
-   const ratio=active&&motion?(full?1:mlCameraVisible(view.screen)):0;
-   all.push({view,ratio});
-   if(full&&active&&motion)fullscreen=view;
-   const rect=view.screen.getBoundingClientRect(),distance=Math.abs((rect.top+rect.bottom)/2-center);
-   if(ratio>.5&&distance<bestDistance){bestDistance=distance;chosen=view}
+   if(active&&motion&&group.started)mlCameraStart(view);
+   else if(view.screen.querySelector('iframe')||view.screen.dataset.state!==(allowed?'paused':'disabled'))mlCameraStop(view);
   }
  }
- chosen=fullscreen||chosen;
- // Every visible camera has a real native player, not a blocking text panel.
- // Demote other automatic players before starting the selected one.
- for(const {view,ratio} of all){if(view===chosen)continue;if(ratio>0)mlCameraStart(view,false);else if(view.screen.querySelector('iframe')||view.screen.dataset.state!==(allowed?'paused':'disabled'))mlCameraStop(view)}
- if(chosen)mlCameraStart(chosen,true);
 }
 function mlCameraQueue(){if(!mlCameraQueued){mlCameraQueued=true;requestAnimationFrame(mlCameraRefresh)}}
-function mlCameraAdd(group,cam,extra=false){if(group.views.some(v=>v.cam[1]===cam[1]))return;const item=el('article',null,'ml-camera-item'),screen=el('div',null,'ml-camera-screen'),meta=el('div',null,'ml-camera-meta');const view={screen,cam,extra};append(meta,el('h3',cam[0]),link('Original live stream ↗',cam[2]));append(item,screen,meta);(extra?group.extraList:group.list).append(item);group.views.push(view);mlCameraObserver?.observe(screen);mlCameraResize?.observe(screen);}
+function mlCameraAdd(group,cam,extra=false){if(group.views.some(v=>v.cam[1]===cam[1]))return;const item=el('article',null,'ml-camera-item'),screen=el('div',null,'ml-camera-screen'),meta=el('div',null,'ml-camera-meta');const view={screen,cam,extra};append(meta,el('h3',cam[0]),link('Original live stream ↗',cam[2]));append(item,screen,meta);(extra?group.extraList:group.list).append(item);group.views.push(view);if(group.views.length===1){mlCameraObserver?.observe(screen);mlCameraResize?.observe(screen);}}
 
-function mlCameraMount(host){if(host.dataset.mlCameraMounted)return;host.dataset.mlCameraMounted='1';const wrapper=el('div',null,'ml-camera-feed'),list=el('div'),footer=el('div',null,'ml-camera-footer'),controls=el('div',null,'ml-camera-controls');const group={host,list,extraList:list,controls,views:[]};mlCameraViews.add(group);for(const cam of [...mlCameras,...mlCameraExtras])mlCameraAdd(group,cam);controls.hidden=true;append(footer,el('span','Live streams by Pix African Cams / PixCams · Availability may vary.'),link('Media preferences ↗','https://feelmalawi.com/editorial-policy/#external-media'));append(wrapper,controls,list,footer);host.replaceChildren(wrapper);mlCameraRefresh();mlCameraQueue();}
+function mlCameraMount(host){if(host.dataset.mlCameraMounted)return;host.dataset.mlCameraMounted='1';const wrapper=el('div',null,'ml-camera-feed'),list=el('div'),footer=el('div',null,'ml-camera-footer'),controls=el('div',null,'ml-camera-controls');const group={host,list,extraList:list,controls,views:[],started:false};mlCameraViews.add(group);for(const cam of [...mlCameras,...mlCameraExtras])mlCameraAdd(group,cam);controls.hidden=true;append(footer,el('span','Live streams by Pix African Cams / PixCams · Availability may vary.'),link('Media preferences ↗','https://feelmalawi.com/editorial-policy/#external-media'));append(wrapper,controls,list,footer);host.replaceChildren(wrapper);mlCameraRefresh();mlCameraQueue();}
 function mlCameraMountFeed(){for(const section of document.querySelectorAll('#app .mg6-live-watch')){const watch=section.closest('.mg7-watch');if(watch){section.classList.add('mg7-live-camera-section');watch.after(section)}if(!section.querySelector('[data-ml-camera-feed]')){const host=el('div');host.dataset.mlCameraFeed='';const heading=el('h2','Malawi, as it happens.');mlCameraTitle(heading);section.replaceChildren(el('span','MALAWI LIVE · Wildlife','mg7-overline'),heading,host);mlCameraMount(host)}}const nav=document.querySelector('#app .editor-nav');if(location.hash.startsWith('#/social')&&nav&&!document.querySelector('#app .ml-camera-social')){const section=el('section',null,'ml-camera-social'),host=el('div'),heading=el('h2','Malawi LIVE');host.dataset.mlCameraFeed='';mlCameraTitle(heading);append(section,heading,host);nav.after(section);mlCameraMount(host)}for(const host of document.querySelectorAll('[data-ml-camera-feed]'))mlCameraMount(host);mlCameraQueue();}
 document.addEventListener('visibilitychange',mlCameraQueue);document.addEventListener('scroll',mlCameraQueue,{capture:true,passive:true});document.addEventListener('fullscreenchange',mlCameraQueue);window.visualViewport?.addEventListener('resize',mlCameraQueue);window.visualViewport?.addEventListener('scroll',mlCameraQueue);window.addEventListener('storage',e=>{if(e.key==='mg4-external-media-consent'||e.key===null){delete window.fmExternalMediaPreference;mlCameraRefresh();mlCameraQueue()}});window.addEventListener('fm-external-media-change',mlCameraRefresh);window.addEventListener('resize',mlCameraQueue);modal.addEventListener('close',()=>{render();mlCameraQueue()});window.matchMedia('(prefers-reduced-motion: reduce)').addEventListener?.('change',mlCameraQueue);
 const mlCameraMountObserver=new MutationObserver(records=>{if(records.some(r=>[...r.addedNodes,...r.removedNodes].some(n=>n.nodeType===1&&(n.matches?.('[data-ml-camera-feed],.mg6-live-watch,.editor-nav')||n.querySelector?.('[data-ml-camera-feed],.mg6-live-watch,.editor-nav')))))mlCameraMountFeed()});mlCameraMountObserver.observe(document.querySelector('#app'),{childList:true,subtree:true});mlCameraMountFeed();
