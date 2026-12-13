@@ -1,0 +1,57 @@
+{
+  "event_id": "africa-guide-accommodation-upgrade-live-20261213",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-13T14:14:46.386266+00:00",
+  "actor": "Project operator",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/a19d1d9879a8f973e02df1769361c4d773484c8d"
+  },
+  "idempotency_key": "africa-guide-accommodation-upgrade-live-20261213",
+  "state_after": "ACCOMMODATION_LIVE_VERIFIED_PHOTOGRAPHY_PARTIAL",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49118750699",
+    "https://api.github.com/repos/Feel-Malawi/malawiguide/pages/builds/1461089350",
+    "https://feelmalawi.com/#/stay/all",
+    "https://chatgpt.com/space/page_d56b7f0af7f48191819713a9ba31a21c"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing GitHub Pages"
+  },
+  "detail": {
+    "source_revision": "a19d1d9879a8f973e02df1769361c4d773484c8d",
+    "catalog_records": 70,
+    "signature_stays": 20,
+    "source_tests_passed": 92,
+    "browser_structural_cases_passed": 8,
+    "public_http_and_blob_parity": "3/3",
+    "pages_built_utc": "2026-12-13T14:10:20Z",
+    "photo_manifest_summary": {
+      "entities": 111,
+      "stays": 70,
+      "area_routes": 41,
+      "entity_with_candidates": 79,
+      "stays_with_candidates": 61,
+      "unique_candidate_urls": 581,
+      "preferred_reviewed": 17,
+      "existing_stay_photos": 7,
+      "licensed_gallery_photos": 3,
+      "rejected_non_subject_references": 5,
+      "source_caption_credits_recorded": 24
+    },
+    "new_high_resolution_candidates": 10,
+    "candidate_status": "Not visually approved or cleared; no new public photo files",
+    "derived_registry_check": "PASS 1261 references",
+    "editorial_center_page_checkpoint": 27,
+    "master_and_approval_bridge": "NOT_VERIFIED",
+    "noindex": "preserved",
+    "timing_os": "HOLD unchanged",
+    "budget": "EUR 0; net GitHub org cost checked"
+  },
+  "next_action": "Qualify missing property photos, clear publication rights, preserve approved hero placements, reconcile private original Master and Approval Bridge; verify HQ mirror separately."
+}

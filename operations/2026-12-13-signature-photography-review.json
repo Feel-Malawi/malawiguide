@@ -1,0 +1,50 @@
+{
+  "event_id": "africa-guide-signature-photography-review-20261213",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-13T14:44:43.261489+00:00",
+  "actor": "Project operator",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/blob/0c5e7b1c20dcce7bf82ca8bfac7cfd83882d4cef/photo-pack/photo_manifest.json"
+  },
+  "idempotency_key": "africa-guide-signature-photography-review-20261213",
+  "state_after": "PRIVATE_SIGNATURE_SELECTION_14_OF_14_NOT_RELEASED",
+  "detail": {
+    "selected_placements": 14,
+    "existing_live_signature_photos": 6,
+    "visual_review": "14 candidate thumbnails inspected; 14 decoded source dimensions and byte digests verified; exact source URL and SHA256 unique within selection; no existing assignment or homepage exact URL overlap",
+    "rights_status": "UNVERIFIED; no new public photo files",
+    "manifest_summary": {
+      "entities": 111,
+      "stays": 70,
+      "area_routes": 41,
+      "entity_with_candidates": 79,
+      "stays_with_candidates": 61,
+      "unique_candidate_urls": 585,
+      "preferred_reviewed": 31,
+      "existing_stay_photos": 7,
+      "licensed_gallery_photos": 3,
+      "rejected_non_subject_references": 5,
+      "source_caption_credits_recorded": 24
+    },
+    "derived_registry_check": "PASS; 1265 references",
+    "neon_prior_checkpoint": {
+      "run_id": 49122255188,
+      "source_events": 1585,
+      "source_ids_all_present": true,
+      "replay_inserted": 0,
+      "database_only_events": 2,
+      "historical_untouched": true
+    },
+    "master": "original canonical ZIP recovered in Library; current_version_number unavailable, no overwrite",
+    "timing_os": "HOLD",
+    "noindex": "unchanged",
+    "budget_eur": 0
+  },
+  "evidence_refs": [
+    "https://github.com/mconforzi/HQ/actions/runs/49122255188",
+    "https://chatgpt.com/space/page_d56b7f0af7f48191819713a9ba31a21c"
+  ],
+  "next_action": "Review lawful release basis for 14 exact photographs, complete 9 uncovered property research entries, recover canonical Master version and Approval Bridge live persistence."
+}
