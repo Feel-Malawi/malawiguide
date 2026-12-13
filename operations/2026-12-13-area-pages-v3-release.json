@@ -1,0 +1,159 @@
+{
+  "event_id": "africa-guide-area-pages-v3-release-20261213",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-13T08:57:10.497673+00:00",
+  "actor": "ChatGPT / Area Pages V3 publication",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/eaa0d9fd8f9087b8e888c041c0fb8bbf20711152"
+  },
+  "idempotency_key": "africa-guide-area-pages-v3-release-20261213",
+  "state_after": "AREA_V3_ALL_41_ROUTES_PUBLIC_VERIFIED_EDITORIAL_MEDIA_PENDING",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing GitHub Pages / feelmalawi.com"
+  },
+  "hierarchy": {
+    "portfolio": "Feel Africa",
+    "project": "Feel Malawi",
+    "workstream": "Website UI",
+    "task": "Area Pages V3"
+  },
+  "evidence_refs": [
+    "https://github.com/mconforzi/HQ/blob/main/registry/project-events/ai-hq/africa-guide-area-pages-v3-publication-owner-20261213.json",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49089542233",
+    "https://api.github.com/repos/Feel-Malawi/malawiguide/pages/builds/1460375298",
+    "https://feelmalawi.com/#/place/likoma-island"
+  ],
+  "detail": {
+    "production_commit": "eaa0d9fd8f9087b8e888c041c0fb8bbf20711152",
+    "rollback_parent": "03ee49fb7f36bbcdfa65887d901897ecb1446a2c",
+    "qa_commit": "f51229081028e9d8522d17f87b29f1525b72179d",
+    "browser_cases_passed": 336,
+    "browser_cases_failed": 0,
+    "entrypoints": 2,
+    "area_routes": 41,
+    "accommodation_regression": 120,
+    "hero_coverage": 37,
+    "gallery_coverage": 6,
+    "licensed_new_photos": 6,
+    "public_files": [
+      {
+        "path": "/",
+        "status": 200,
+        "exact": true,
+        "sha256": "fd2abcc7b891f9998fd33a8992fdf7545fd9f218efb58dde1ebd478475a62849"
+      },
+      {
+        "path": "/design-v7.html",
+        "status": 200,
+        "exact": true,
+        "sha256": "3cf008e342496d173f933d217597769d70b349c550b0d72faff961ec5276e79b"
+      },
+      {
+        "path": "/assets/brand/area-v3.css?v=3",
+        "status": 200,
+        "exact": true,
+        "sha256": "e1dd15ab9d38937df10147c7bfab24a30452d37223c2190521e5bcbb32bcac1a"
+      },
+      {
+        "path": "/assets/images/likoma-v3/media-manifest.json",
+        "status": 200,
+        "exact": true,
+        "sha256": "91831b77a52486a5c4970dcd974c2c2e5dde0047da6f6ef5b4dade67430cdfe9"
+      },
+      {
+        "path": "/assets/maps/likoma-v3-coastline.json",
+        "status": 200,
+        "exact": true,
+        "sha256": "64cbc35e95ecf25d7ffd9d0cc4bcf88d90a7073e1782da4e23ac4de7496a8442"
+      },
+      {
+        "path": "/assets/images/likoma-v3/baobab-trees-likoma-island-900.webp",
+        "status": 200,
+        "exact": true,
+        "sha256": "29dc480efd7ae047323936b7127d289dc3bc0b0aa1b8cdf65cc7b703170799a3"
+      },
+      {
+        "path": "/assets/images/likoma-v3/baobab-trees-likoma-island.webp",
+        "status": 200,
+        "exact": true,
+        "sha256": "f2c2a6edffd6c4d9d1acece3aacfa54ad1c0d2b4c6e616de95f03ddd018c301c"
+      },
+      {
+        "path": "/assets/images/likoma-v3/beach-on-likoma-island-malawi-900.webp",
+        "status": 200,
+        "exact": true,
+        "sha256": "a316f8d43e9cb49bf43e35f3187f989f3e2cc830d6528b93a6ecbc64f7f57b6a"
+      },
+      {
+        "path": "/assets/images/likoma-v3/beach-on-likoma-island-malawi.webp",
+        "status": 200,
+        "exact": true,
+        "sha256": "fa3e82b2154b238da6da5c8df5b4c93921ff0586d3511a911486cf80719836d8"
+      },
+      {
+        "path": "/assets/images/likoma-v3/likoma-island-boats-900.webp",
+        "status": 200,
+        "exact": true,
+        "sha256": "c11836a5847c88b8b1023717291541a1d03bc28091be64d98bac1e31d75ab68c"
+      },
+      {
+        "path": "/assets/images/likoma-v3/likoma-island-boats.webp",
+        "status": 200,
+        "exact": true,
+        "sha256": "6d0d738feb19a74223168357e170b5e6c6dff323fdf2ac45648b269ca3205892"
+      },
+      {
+        "path": "/assets/images/likoma-v3/likoma-island-cathedral-malawi-900.webp",
+        "status": 200,
+        "exact": true,
+        "sha256": "abbe7ef06124f799877d44caaf62e06ab3487a22983f80c03f7cdd1a1556e049"
+      },
+      {
+        "path": "/assets/images/likoma-v3/likoma-island-cathedral-malawi.webp",
+        "status": 200,
+        "exact": true,
+        "sha256": "858985becec19e0cfa3462a1d26a36d380590ef77de3fe2ce8585589850d9639"
+      },
+      {
+        "path": "/assets/images/likoma-v3/likoma-island-malawi-900.webp",
+        "status": 200,
+        "exact": true,
+        "sha256": "176a7453ae894b292c2d256f4da8cd26aae769aecc2933f304724c2fed0da7b1"
+      },
+      {
+        "path": "/assets/images/likoma-v3/likoma-island-malawi.webp",
+        "status": 200,
+        "exact": true,
+        "sha256": "633db42eb7e5f38be5a67d1c0aee7a08e5145beb9fe0509485510e177c59484a"
+      },
+      {
+        "path": "/assets/images/likoma-v3/likoma-island-trees-in-2026-900.webp",
+        "status": 200,
+        "exact": true,
+        "sha256": "541cb32f97222a3c6ceb4cc3d6787e4b28d114057eeabe5632a3eba0b263e47d"
+      },
+      {
+        "path": "/assets/images/likoma-v3/likoma-island-trees-in-2026.webp",
+        "status": 200,
+        "exact": true,
+        "sha256": "c8a314bf9a23286f47c385b0a176bf8360a65cadd8b82fe8b6495f6aaa5ea308"
+      }
+    ],
+    "noindex": true,
+    "timing_os": "HOLD unchanged",
+    "private_editorial_publication": false,
+    "remaining": [
+      "Canonical Editorial Center safe merge and editorial approval for expanded guides",
+      "Missing hero imagery: Dedza Pottery, Misuku Hills, Elephant Marsh, Mwabvi Wildlife Reserve",
+      "Property-specific photo rights, additional galleries and experiences",
+      "Physical iPhone/Safari and live performance acceptance"
+    ]
+  },
+  "next_action": "Continue approved content and photographic completion through canonical Editorial Center; preserve verified live V3 design."
+}
