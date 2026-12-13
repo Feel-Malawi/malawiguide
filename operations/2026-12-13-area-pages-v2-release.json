@@ -1,0 +1,105 @@
+{
+  "event_id": "africa-guide-area-pages-v2-release-20261213",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-13T07:54:14.552Z",
+  "actor": "ChatGPT / Area Pages V2",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/5925e5385eeb91343ccede4d7b51487634becf41"
+  },
+  "idempotency_key": "africa-guide-area-pages-v2-release-20261213",
+  "state_after": "AREA_V2_UI_PUBLIC_EXACT_VERIFIED_EDITORIAL_MEDIA_PENDING",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing GitHub Pages / feelmalawi.com"
+  },
+  "hierarchy": {
+    "portfolio": "Feel Africa",
+    "project": "Feel Malawi",
+    "workstream": "Website UI",
+    "task": "Area Pages V2"
+  },
+  "evidence_refs": [
+    "https://github.com/mconforzi/HQ/blob/main/registry/project-events/ai-hq/africa-guide-area-pages-v2-owner-20261213.json",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49083640006",
+    "https://api.github.com/repos/Feel-Malawi/malawiguide/pages/builds/1460243085",
+    "https://feelmalawi.com/",
+    "https://feelmalawi.com/design-v7.html",
+    "https://feelmalawi.com/assets/brand/area-v2.css"
+  ],
+  "detail": {
+    "scope": "UI and existing public catalogue only; no new private Editorial Center publication or new photography",
+    "production_commit": "5925e5385eeb91343ccede4d7b51487634becf41",
+    "rollback_parent": "b0c7205cc4da97f7c5a9a4937d4225c1732be949",
+    "candidate_commit": "5091037720e3e0fdc11ca8fc57074f97e1dcebb2",
+    "browser": {
+      "run": 49083640006,
+      "job": 150984022428,
+      "passed": 192,
+      "failed": 0,
+      "engines": [
+        "Chromium",
+        "WebKit"
+      ],
+      "physical_iphone": "NOT_VERIFIED",
+      "environment": "staged checkout on loopback; public content independently exact"
+    },
+    "source_tests": {
+      "area_routes": 82,
+      "accommodation_regressions": 120,
+      "homepage_journal_national_map": "unchanged in source comparison"
+    },
+    "pages": {
+      "id": 1460243085,
+      "status": "built",
+      "public_files": [
+        {
+          "path": "/",
+          "status": 200,
+          "exact": true,
+          "sha256": "22387245b51cfa7846e3fe2a5cf7261e56e9fb67ac8d2c067ff9b138563c160e"
+        },
+        {
+          "path": "/design-v7.html",
+          "status": 200,
+          "exact": true,
+          "sha256": "bbf8f9065283c54e87c4debf4c61f6b1746c39e0671314c7907d75b1ce8a05cc"
+        },
+        {
+          "path": "/assets/brand/area-v2.css",
+          "status": 200,
+          "exact": true,
+          "sha256": "400dd355565c123badf44df7cd9a20013691ab6ef20b1b52650bf4726a5fd8d7"
+        }
+      ]
+    },
+    "constraints": {
+      "noindex": true,
+      "timing_os": "unchanged / HOLD except authorized weather",
+      "net_github_usd": 0,
+      "temporary_qa_workflow_excluded": true
+    },
+    "content_coverage": {
+      "area_routes": 41,
+      "hero": 37,
+      "gallery": 6,
+      "accommodation": 27,
+      "restaurants": 15,
+      "journal": 15,
+      "local_map_sections": 41,
+      "expanded_likoma": "3032-word review draft outside public source"
+    },
+    "remaining": [
+      "Expanded content approval via original Editorial Center",
+      "Photography clearance and acquisition",
+      "Native iPhone/Safari and live performance acceptance",
+      "Overall Control and AI.HQ mirror/projection reconciliation"
+    ],
+    "qa_scope_note": "Existing unrelated camera/provider and weather autonomy failures not resolved by Area Pages V2."
+  },
+  "next_action": "Complete the canonical editorial and image review pipeline for Likoma and remaining destinations, preserve existing UI and noindex; then complete remaining release acceptance."
+}
