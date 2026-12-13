@@ -1,0 +1,61 @@
+{
+  "event_id": "africa-guide-journal-v3-live-photo-review-20261213",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "state_after": "JOURNAL_LAYOUT_LIVE_VERIFIED_MEDIA_PARTIAL",
+  "parent_event_id": "africa-guide-subpages-editorial-v3-live-verified-20261213",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/b5a07445d797292e7700b8d883bfbd1fdd56bb84"
+  },
+  "scope": "Global non-area subpages and article redesign; this delta static Journal and edition chapter CSS",
+  "release": {
+    "sha": "b5a07445d797292e7700b8d883bfbd1fdd56bb84",
+    "pages_build": 1460806285,
+    "status": "built",
+    "changed_files": 12,
+    "journal_pages": 10
+  },
+  "verification": {
+    "staged": {
+      "run": 49107703999,
+      "job": 151060040543,
+      "passed": 40,
+      "total": 40
+    },
+    "live": {
+      "run": 49107945184,
+      "job": 151060806479,
+      "passed": 40,
+      "total": 40,
+      "exact_public_files": 11,
+      "generated_projection_files": 11,
+      "overflow": 0,
+      "scope": "Chromium/WebKit desktop 1440 and mobile 390; same-origin requests only; no physical Safari/iPhone, no photo decode or aesthetic screenshot signoff"
+    },
+    "generator_fixture": "one valid media record rendered, duplicate and pending excluded in synthetic metadata fixture"
+  },
+  "editorial_review": {
+    "page": "https://chatgpt.com/space/page_d56b7f0af7f48191819713a9ba31a21c",
+    "sequence": 23,
+    "readback": true,
+    "articles": 9,
+    "observed_source_candidates": 10,
+    "new_photographs_published": 0,
+    "approved_journal_allocations": 0,
+    "master": "unchanged; CAS not available",
+    "manifest": "unchanged; consolidation pending",
+    "video": "original links only, where present; documentary embed not completed"
+  },
+  "remaining": [
+    "approved unique hero and support sets",
+    "hotel/lodge/restaurant exact media",
+    "global image deduplication and loading/performance/credits",
+    "individual all-subpage visual review",
+    "native iPhone Safari",
+    "Master CAS and manifest/derived registry consolidation",
+    "Overall Control chat not directly writable; use canonical owner source receipt"
+  ],
+  "constraints": "Homepage and Area Pages excluded, noindex retained, Timing OS HOLD, no new engine or paid resource, budget EUR0",
+  "next_action": "Consolidate exact candidates through existing Editorial Center; acquire and optimize rights-cleared distinct media; regenerate through approved allocation map; inspect real media and native iPhone; verify subsequent release."
+}
