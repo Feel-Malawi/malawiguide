@@ -6,7 +6,7 @@ permissions:
   contents: read
 jobs:
   browser:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
@@ -14,4 +14,5 @@ jobs:
       - run: '"$RUNNER_TEMP/malawi-qa/node_modules/.bin/playwright" install --with-deps chromium webkit'
       - run: |
           python -m http.server 8765 > /tmp/malawi-server.log 2>&1 &
+          sleep 2
           node tools/qa_accommodation_upgrade.cjs

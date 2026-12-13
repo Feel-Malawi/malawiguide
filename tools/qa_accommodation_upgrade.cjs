@@ -8,7 +8,7 @@ const page=await browser.newPage({viewport:{width,height:900},isMobile:width===3
 await page.route('**/*',r=>r.request().url().startsWith(origin+'/')?r.continue():r.abort());
 await page.goto(origin+'/'+entry+'#/home',{waitUntil:'domcontentloaded'});
 await page.locator('.fm-stay-all-card').first().waitFor({timeout:20000});
-const counts=await page.evaluate(()=>({all:mgStaySelection.length,signature:mgStayHomeV7.length,robots:document.querySelector('meta[name=robots]')?.content,tiles:document.querySelectorAll('.mg7-stay-tile').length,link:document.querySelector('.fm-stay-all-card a')?.getAttribute('href')}));
+const counts=await page.evaluate(()=>({all:Object.keys(mgStaySelection).length,signature:mgStayHomeV7.length,robots:document.querySelector('meta[name=robots]')?.content,tiles:document.querySelectorAll('.mg7-stay-tile').length,link:document.querySelector('.fm-stay-all-card a')?.getAttribute('href')}));
 assert.equal(counts.all,70);assert.equal(counts.signature,20);assert.equal(counts.tiles,20);assert.match(counts.robots,/noindex/);assert.match(counts.link,/stay\/all/);
 await page.locator('.fm-stay-all-card a').first().click();
 await page.waitForFunction(()=>location.hash.includes('stay/all'));
