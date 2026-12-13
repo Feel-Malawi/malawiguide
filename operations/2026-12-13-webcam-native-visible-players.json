@@ -1,0 +1,62 @@
+{
+  "event_id": "africa-guide-webcam-native-visible-players-20261213",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-13T10:48:15Z",
+  "actor": "ChatGPT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/c435403e24a5ca4fbc1437ec0fb71b9a99b697ed"
+  },
+  "idempotency_key": "africa-guide-webcam-native-visible-players-20261213",
+  "state_after": "VISIBLE_NATIVE_PLAYERS_DEPLOYED_NATIVE_PLAYBACK_PENDING",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "GitHub Pages main / feelmalawi.com"
+  },
+  "hierarchy": {
+    "portfolio": "Feel Africa",
+    "project": "Feel Malawi",
+    "workstream": "Malawi LIVE",
+    "task": "Webcam autoplay and visible players"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/commit/c435403e24a5ca4fbc1437ec0fb71b9a99b697ed",
+    "https://api.github.com/repos/Feel-Malawi/malawiguide/pages/builds/1460620771",
+    "https://feelmalawi.com/live/live.js?v=20261213-autoplay-all",
+    "https://developers.google.com/youtube/terms/required-minimum-functionality"
+  ],
+  "detail": {
+    "production_commit": "c435403e24a5ca4fbc1437ec0fb71b9a99b697ed",
+    "public_git_blob": "19f5aa1ed2061a7865682ba8ce6e642aca8270b6",
+    "http_status": 200,
+    "pages_status": "built",
+    "green_placeholder_removed": true,
+    "activation_button_absent": true,
+    "source_block_sha256": "5476d1c0292d7031bba12fa0bf89959c723fd972e92b119fe1b3aacadf7c7274",
+    "tests": {
+      "isolated_chromium_viewports": [
+        "390x844",
+        "956x440",
+        "1440x768",
+        "1920x600"
+      ],
+      "camera_positions_passed": 32,
+      "all_visible_frames": true,
+      "single_automatic_player": true,
+      "consent_revocation": true,
+      "source_syntax": "PASS",
+      "provider_oembed": "8/8 HTTP 200; not playback proof"
+    },
+    "behavior": "Native iframe for each partially visible camera; autoplay nearest center when over 50% visible, one automatic player at a time; observer-based visibility and height cap.",
+    "privacy_guard": "preserved",
+    "native_provider_playback": "NOT_VERIFIED",
+    "noindex": true,
+    "timing_os": "unchanged",
+    "github_org_month_net_amount": 0
+  },
+  "next_action": "Verify actual YouTube playback on native Safari; investigate approved direct feed if simultaneous automatic playback is required."
+}
