@@ -1594,7 +1594,7 @@
       "unique_candidate_urls": 602,
       "preferred_reviewed": 31,
       "existing_stay_photos": 7,
-      "licensed_gallery_photos": 3,
+      "licensed_gallery_photos": 24,
       "rejected_non_subject_references": 5,
       "source_caption_credits_recorded": 24
     },
@@ -13402,6 +13402,34 @@
           "modification": "Resized and re-encoded WebP",
           "sourceDescription": "Location identified on original photographer source page; visual review performed",
           "publication_state": "APPROVED_FOR_RELEASE"
+        },
+        {
+          "id": "area-8-63dc0e81268a",
+          "entity": "majete-wildlife-reserve",
+          "author": "David Davies",
+          "title": "Flowering tree in Majete Wildlife Reserve (2014)",
+          "source": "https://www.flickr.com/photos/davies/15669085066/",
+          "download": "https://live.staticflickr.com/7562/15669085066_3bf2dc9ce1_b.jpg",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/deed.en",
+          "deliveredDimensions": [
+            1024,
+            683
+          ],
+          "sourceOriginalDimensions": [
+            5445,
+            3630
+          ],
+          "download_sha256": "68541254c551755b95cd316ca628edcc52231a98b4a7dbdacfb77f36c825beb6",
+          "file": "area-8-63dc0e81268a.webp",
+          "width": 1024,
+          "height": 683,
+          "sha256": "63dc0e81268a38998a60f471bdd1251c426a933d36c17bca0f2b755662ecd57e",
+          "bytes": 230852,
+          "url": "assets/images/quality-first/area-8-63dc0e81268a.webp",
+          "modification": "Converted to WebP; licensed source preview, original full resolution unavailable",
+          "sourceDescription": "Exact subject and licence checked on original Flickr source; visually reviewed; delivered preview resolution disclosed",
+          "publication_state": "APPROVED_FOR_RELEASE"
         }
       ],
       "liwonde-national-park": [
@@ -13432,6 +13460,34 @@
           "modification": "Resized and re-encoded WebP",
           "sourceDescription": "Location identified on original photographer source page; visual review performed",
           "publication_state": "APPROVED_FOR_RELEASE"
+        },
+        {
+          "id": "area-v4-liwonde-national-park-88522701cf",
+          "entity": "liwonde-national-park",
+          "author": "Timon Zingg",
+          "title": "The river at Liwonde National Park",
+          "source": "https://commons.wikimedia.org/wiki/File:Liwonde_NP_-_panoramio.jpg",
+          "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Liwonde_NP_-_panoramio.jpg/1920px-Liwonde_NP_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "deliveredDimensions": [
+            1920,
+            1440
+          ],
+          "sourceOriginalDimensions": [
+            3648,
+            2736
+          ],
+          "download_sha256": "08c9c9a05fc71b65811c9df0c272cae19045a610fb9e193e28c08848cef1319e",
+          "file": "area-v4-liwonde-national-park-88522701cf.webp",
+          "width": 1920,
+          "height": 1440,
+          "sha256": "88522701cffc3255cb9cc5bfae24f513f63fc3710e5ef05b2b44cddfcbf26217",
+          "bytes": 202464,
+          "url": "assets/images/quality-first/area-v4-liwonde-national-park-88522701cf.webp",
+          "modification": "Standard source derivative; converted to WebP; no generated content",
+          "sourceDescription": "Exact subject and original-source license checked; visual review of delivered image",
+          "publication_state": "APPROVED_FOR_RELEASE"
         }
       ],
       "mangochi-boadzulu-island": [
@@ -13461,6 +13517,560 @@
           "mobilePath": "assets/images/quality-first/mangochi-fishing-mugala-900.webp",
           "modification": "Resized and re-encoded WebP",
           "sourceDescription": "Location identified on original photographer source page; visual review performed",
+          "publication_state": "APPROVED_FOR_RELEASE"
+        },
+        {
+          "id": "area-v4-mangochi-boadzulu-island-be8400a433",
+          "entity": "mangochi-boadzulu-island",
+          "author": "Nkolokosa",
+          "title": "Cultivated gardens and floating vegetation in Mangochi",
+          "source": "https://commons.wikimedia.org/wiki/File:Drone_image_of_tilled_gardens_and_floating_vegetation_in_Mangochi_Malawi.jpg",
+          "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Drone_image_of_tilled_gardens_and_floating_vegetation_in_Mangochi_Malawi.jpg/1920px-Drone_image_of_tilled_gardens_and_floating_vegetation_in_Mangochi_Malawi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "deliveredDimensions": [
+            1920,
+            1439
+          ],
+          "sourceOriginalDimensions": [
+            5280,
+            3956
+          ],
+          "download_sha256": "ca695b7371bd8d58bbd54f4a22f7a7281f78f235f837a4536fcc10a691c5d423",
+          "file": "area-v4-mangochi-boadzulu-island-be8400a433.webp",
+          "width": 1920,
+          "height": 1439,
+          "sha256": "be8400a433ac1b15a2acaa5e82d431457090f658d6f11a330e404e82c6d3ee80",
+          "bytes": 1079602,
+          "url": "assets/images/quality-first/area-v4-mangochi-boadzulu-island-be8400a433.webp",
+          "modification": "Standard source derivative; converted to WebP; no generated content",
+          "sourceDescription": "Exact subject and original-source license checked; visual review of delivered image",
+          "publication_state": "APPROVED_FOR_RELEASE"
+        }
+      ],
+      "likoma-island": [
+        {
+          "id": "area-0-d6916f6e4444",
+          "entity": "likoma-island",
+          "author": "GJU_Malawi",
+          "title": "Fishing boats on Likoma Island (2026)",
+          "source": "https://www.flickr.com/photos/204672354@N07/55482421133/",
+          "download": "https://live.staticflickr.com/65535/55482421133_3c28e63445_b.jpg",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.en",
+          "deliveredDimensions": [
+            1024,
+            491
+          ],
+          "sourceOriginalDimensions": [
+            6000,
+            2877
+          ],
+          "download_sha256": "03c2f1af266145e4f3c418a670492f554c6490f7047d13232b4cbfa054f11932",
+          "file": "area-0-d6916f6e4444.webp",
+          "width": 1024,
+          "height": 491,
+          "sha256": "d6916f6e4444c31b47954885c530c8e49af1a8e9e00e2006992f7935be9f3483",
+          "bytes": 117802,
+          "url": "assets/images/quality-first/area-0-d6916f6e4444.webp",
+          "modification": "Converted to WebP; licensed source preview, original full resolution unavailable",
+          "sourceDescription": "Exact subject and licence checked on original Flickr source; visually reviewed; delivered preview resolution disclosed",
+          "publication_state": "APPROVED_FOR_RELEASE"
+        }
+      ],
+      "mount-mulanje": [
+        {
+          "id": "area-1-50fa2ea77f12",
+          "entity": "mount-mulanje",
+          "author": "David Davies from Birmingham, UK",
+          "title": "Forest at Mount Mulanje (2014)",
+          "source": "https://www.flickr.com/photos/davies/15073630254/",
+          "download": "https://live.staticflickr.com/5609/15073630254_5a3b20694b_b.jpg",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/deed.en",
+          "deliveredDimensions": [
+            1024,
+            683
+          ],
+          "sourceOriginalDimensions": [
+            4743,
+            3162
+          ],
+          "download_sha256": "c92595c933b5c58e25e436dac0c46d0efd6dc1ceeb01f7ff8e5889ce2a77d765",
+          "file": "area-1-50fa2ea77f12.webp",
+          "width": 1024,
+          "height": 683,
+          "sha256": "50fa2ea77f12e6a9d9c4d60bcb79aad636875786a18aee805c9db088cc7ea32d",
+          "bytes": 366360,
+          "url": "assets/images/quality-first/area-1-50fa2ea77f12.webp",
+          "modification": "Converted to WebP; licensed source preview, original full resolution unavailable",
+          "sourceDescription": "Exact subject and licence checked on original Flickr source; visually reviewed; delivered preview resolution disclosed",
+          "publication_state": "APPROVED_FOR_RELEASE"
+        },
+        {
+          "id": "area-3-fe892c9b6e8c",
+          "entity": "mount-mulanje",
+          "author": "David Davies from Birmingham, UK",
+          "title": "Granite massif of Mount Mulanje (2014)",
+          "source": "https://www.flickr.com/photos/davies/15073634244/",
+          "download": "https://live.staticflickr.com/5605/15073634244_a674f0cc2b_b.jpg",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/deed.en",
+          "deliveredDimensions": [
+            1024,
+            683
+          ],
+          "sourceOriginalDimensions": [
+            6000,
+            4000
+          ],
+          "download_sha256": "d4d0c4b476cf3699c658d820f9b42bdfa7852cea7ef82843036a639b35069427",
+          "file": "area-3-fe892c9b6e8c.webp",
+          "width": 1024,
+          "height": 683,
+          "sha256": "fe892c9b6e8ccb96d31a26980db0fd27bfe832264ec42690219ae3275b4a33fd",
+          "bytes": 220626,
+          "url": "assets/images/quality-first/area-3-fe892c9b6e8c.webp",
+          "modification": "Converted to WebP; licensed source preview, original full resolution unavailable",
+          "sourceDescription": "Exact subject and licence checked on original Flickr source; visually reviewed; delivered preview resolution disclosed",
+          "publication_state": "APPROVED_FOR_RELEASE"
+        }
+      ],
+      "nyika-national-park": [
+        {
+          "id": "area-6-02490574c3dd",
+          "entity": "nyika-national-park",
+          "author": "Ludger Heide",
+          "title": "Nyika Plateau hills (2014)",
+          "source": "https://www.flickr.com/photos/ludgerheide/14874700438/",
+          "download": "https://live.staticflickr.com/5560/14874700438_3461182bcf_b.jpg",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/deed.en",
+          "deliveredDimensions": [
+            1024,
+            680
+          ],
+          "sourceOriginalDimensions": [
+            4288,
+            2848
+          ],
+          "download_sha256": "2a410a111b1e36739cb519833700d56aa5a24a0e2dbd0d7d271a5ac66f65046f",
+          "file": "area-6-02490574c3dd.webp",
+          "width": 1024,
+          "height": 680,
+          "sha256": "02490574c3dd838728dfc0582d6478700baf1592b58f41c6ac297ea99beddb1b",
+          "bytes": 69678,
+          "url": "assets/images/quality-first/area-6-02490574c3dd.webp",
+          "modification": "Converted to WebP; licensed source preview, original full resolution unavailable",
+          "sourceDescription": "Exact subject and licence checked on original Flickr source; visually reviewed; delivered preview resolution disclosed",
+          "publication_state": "APPROVED_FOR_RELEASE"
+        },
+        {
+          "id": "area-7-559b02442496",
+          "entity": "nyika-national-park",
+          "author": "Ludger Heide",
+          "title": "Nyika Plateau in mist (2014)",
+          "source": "https://www.flickr.com/photos/ludgerheide/15061275595/",
+          "download": "https://live.staticflickr.com/3863/15061275595_85a9d48a13_b.jpg",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/deed.en",
+          "deliveredDimensions": [
+            1024,
+            680
+          ],
+          "sourceOriginalDimensions": [
+            4288,
+            2848
+          ],
+          "download_sha256": "d8928924cd0c5f20b0bb668348934514293e29d2bd36d2cb60bc7020a9004bcc",
+          "file": "area-7-559b02442496.webp",
+          "width": 1024,
+          "height": 680,
+          "sha256": "559b02442496cfe30533f2ddd5ed6c88bf624a822f38d25600949c358382cea1",
+          "bytes": 77694,
+          "url": "assets/images/quality-first/area-7-559b02442496.webp",
+          "modification": "Converted to WebP; licensed source preview, original full resolution unavailable",
+          "sourceDescription": "Exact subject and licence checked on original Flickr source; visually reviewed; delivered preview resolution disclosed",
+          "publication_state": "APPROVED_FOR_RELEASE"
+        }
+      ],
+      "dedza-mountain": [
+        {
+          "id": "area-9-db684ee16dce",
+          "entity": "dedza-mountain",
+          "author": "Ludger Heide",
+          "title": "Rock paintings at Dedza (2014)",
+          "source": "https://www.flickr.com/photos/ludgerheide/15038262436/",
+          "download": "https://live.staticflickr.com/3894/15038262436_6a95a74266_b.jpg",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/deed.en",
+          "deliveredDimensions": [
+            1024,
+            680
+          ],
+          "sourceOriginalDimensions": [
+            4288,
+            2848
+          ],
+          "download_sha256": "ccb7b5f5402ea3b6724f5381b882a565ba999de6684b7922b84d300b6fd7da8d",
+          "file": "area-9-db684ee16dce.webp",
+          "width": 1024,
+          "height": 680,
+          "sha256": "db684ee16dceb4619abcdfac6fdeaeb0a62805ceee7737e6b9cae0a3f69018d7",
+          "bytes": 245480,
+          "url": "assets/images/quality-first/area-9-db684ee16dce.webp",
+          "modification": "Converted to WebP; licensed source preview, original full resolution unavailable",
+          "sourceDescription": "Exact subject and licence checked on original Flickr source; visually reviewed; delivered preview resolution disclosed",
+          "publication_state": "APPROVED_FOR_RELEASE"
+        }
+      ],
+      "cape-maclear": [
+        {
+          "id": "area-v4-cape-maclear-708452f2a0",
+          "entity": "cape-maclear",
+          "author": "Joachim Huber from Switzerland",
+          "title": "Blue water and wooded shoreline at Cape Maclear",
+          "source": "https://commons.wikimedia.org/wiki/File:Cape_McLear,_Malawi_(2498443819).jpg",
+          "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Cape_McLear%2C_Malawi_%282498443819%29.jpg/1920px-Cape_McLear%2C_Malawi_%282498443819%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "deliveredDimensions": [
+            1920,
+            1277
+          ],
+          "sourceOriginalDimensions": [
+            3008,
+            2000
+          ],
+          "download_sha256": "db2c462c3f48ff27fa908b3a30c60757d5f056605cd2d5fde9dc967edda226b0",
+          "file": "area-v4-cape-maclear-708452f2a0.webp",
+          "width": 1920,
+          "height": 1277,
+          "sha256": "708452f2a07fc68bd80799f13656674b78c83ecfe296548469345b61cbfd16b8",
+          "bytes": 598820,
+          "url": "assets/images/quality-first/area-v4-cape-maclear-708452f2a0.webp",
+          "modification": "Standard source derivative; converted to WebP; no generated content",
+          "sourceDescription": "Exact subject and original-source license checked; visual review of delivered image",
+          "publication_state": "APPROVED_FOR_RELEASE"
+        },
+        {
+          "id": "area-v4-cape-maclear-68bc7068a8",
+          "entity": "cape-maclear",
+          "author": "Joachim Huber from Switzerland",
+          "title": "Sunset at Cape Maclear",
+          "source": "https://commons.wikimedia.org/wiki/File:Sunset_at_Cape_McLear,_Malawi_(2498458083).jpg",
+          "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Sunset_at_Cape_McLear%2C_Malawi_%282498458083%29.jpg/1920px-Sunset_at_Cape_McLear%2C_Malawi_%282498458083%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "deliveredDimensions": [
+            1920,
+            1277
+          ],
+          "sourceOriginalDimensions": [
+            3008,
+            2000
+          ],
+          "download_sha256": "df9a7fd5d8a99631cc16da5fedc5ce19d9f5a71802032a650a8639c9c0fc91fd",
+          "file": "area-v4-cape-maclear-68bc7068a8.webp",
+          "width": 1920,
+          "height": 1277,
+          "sha256": "68bc7068a8054ff217076366c1de57c80393ab7623f0bed31fc60e43471811b7",
+          "bytes": 397006,
+          "url": "assets/images/quality-first/area-v4-cape-maclear-68bc7068a8.webp",
+          "modification": "Standard source derivative; converted to WebP; no generated content",
+          "sourceDescription": "Exact subject and original-source license checked; visual review of delivered image",
+          "publication_state": "APPROVED_FOR_RELEASE"
+        }
+      ],
+      "zomba-plateau": [
+        {
+          "id": "area-v4-zomba-plateau-72c20708df",
+          "entity": "zomba-plateau",
+          "author": "Hussein Twabi",
+          "title": "The view from Emperor’s View on Zomba Plateau",
+          "source": "https://commons.wikimedia.org/wiki/File:Emperors_View-_Zomba.jpg",
+          "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Emperors_View-_Zomba.jpg/1920px-Emperors_View-_Zomba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "deliveredDimensions": [
+            1920,
+            1357
+          ],
+          "sourceOriginalDimensions": [
+            3508,
+            2480
+          ],
+          "download_sha256": "c51905f2a910e41490eff50a89873581c008fcbe97bcb60d708a410b65df7ba7",
+          "file": "area-v4-zomba-plateau-72c20708df.webp",
+          "width": 1920,
+          "height": 1357,
+          "sha256": "72c20708dfeebf9192506fbd454b2d62a58876595ff01fa2f0355dec1a3bc281",
+          "bytes": 448430,
+          "url": "assets/images/quality-first/area-v4-zomba-plateau-72c20708df.webp",
+          "modification": "Standard source derivative; converted to WebP; no generated content",
+          "sourceDescription": "Exact subject and original-source license checked; visual review of delivered image",
+          "publication_state": "APPROVED_FOR_RELEASE"
+        },
+        {
+          "id": "area-v4-zomba-plateau-6fd6242eee",
+          "entity": "zomba-plateau",
+          "author": "Felefuchs",
+          "title": "Mulunguzi Dam and Williams Falls, Zomba Plateau",
+          "source": "https://commons.wikimedia.org/wiki/File:Mulunguzi_dam_and_Williams_Falls.jpg",
+          "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Mulunguzi_dam_and_Williams_Falls.jpg/1920px-Mulunguzi_dam_and_Williams_Falls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "deliveredDimensions": [
+            1920,
+            1440
+          ],
+          "sourceOriginalDimensions": [
+            3264,
+            2448
+          ],
+          "download_sha256": "9b7cc8a2ba8331c4233c770e4577d492a2ba84ee8d2e32ca7dd1165299c7e20a",
+          "file": "area-v4-zomba-plateau-6fd6242eee.webp",
+          "width": 1920,
+          "height": 1440,
+          "sha256": "6fd6242eeeda16ee77ec92f7e5c7b299aa7559e8f540801b63d1fccec1f600fe",
+          "bytes": 521028,
+          "url": "assets/images/quality-first/area-v4-zomba-plateau-6fd6242eee.webp",
+          "modification": "Standard source derivative; converted to WebP; no generated content",
+          "sourceDescription": "Exact subject and original-source license checked; visual review of delivered image",
+          "publication_state": "APPROVED_FOR_RELEASE"
+        }
+      ],
+      "nkhata-bay": [
+        {
+          "id": "area-v4-nkhata-bay-7fb3665648",
+          "entity": "nkhata-bay",
+          "author": "Geoff Gallice from Gainesville, FL, USA",
+          "title": "Fishermen returning to Nkhata Bay",
+          "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_ggallice_-_Fishermen%27s_roost.jpg",
+          "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Flickr_-_ggallice_-_Fishermen%27s_roost.jpg/1920px-Flickr_-_ggallice_-_Fishermen%27s_roost.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "deliveredDimensions": [
+            1920,
+            960
+          ],
+          "sourceOriginalDimensions": [
+            3480,
+            1740
+          ],
+          "download_sha256": "9dd97fbbabbe1ed594bda5c3f9cfa47564bb955b44022f77422f7cf071f449d3",
+          "file": "area-v4-nkhata-bay-7fb3665648.webp",
+          "width": 1920,
+          "height": 960,
+          "sha256": "7fb3665648767262ddf64e7e83f6ba288b05c76abc9c644b71440c0148f7721a",
+          "bytes": 306770,
+          "url": "assets/images/quality-first/area-v4-nkhata-bay-7fb3665648.webp",
+          "modification": "Standard source derivative; converted to WebP; no generated content",
+          "sourceDescription": "Exact subject and original-source license checked; visual review of delivered image",
+          "publication_state": "APPROVED_FOR_RELEASE"
+        },
+        {
+          "id": "area-v4-nkhata-bay-6f104e5004",
+          "entity": "nkhata-bay",
+          "author": "Geoff Gallice from Gainesville, FL, USA",
+          "title": "Sunset on Lake Malawi at Nkhata Bay",
+          "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_ggallice_-_Lake_Malawi_sunset_(1).jpg",
+          "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Flickr_-_ggallice_-_Lake_Malawi_sunset_%281%29.jpg/1920px-Flickr_-_ggallice_-_Lake_Malawi_sunset_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "deliveredDimensions": [
+            1920,
+            1280
+          ],
+          "sourceOriginalDimensions": [
+            3666,
+            2444
+          ],
+          "download_sha256": "edc8cf03067be485b572602ab969cd2619975326d7429ad8f66e9c280e784fb9",
+          "file": "area-v4-nkhata-bay-6f104e5004.webp",
+          "width": 1920,
+          "height": 1280,
+          "sha256": "6f104e5004a04d0dda0a61ac7ff0306c7aaa35a2386076532226bfac760c95f2",
+          "bytes": 528696,
+          "url": "assets/images/quality-first/area-v4-nkhata-bay-6f104e5004.webp",
+          "modification": "Standard source derivative; converted to WebP; no generated content",
+          "sourceDescription": "Exact subject and original-source license checked; visual review of delivered image",
+          "publication_state": "APPROVED_FOR_RELEASE"
+        },
+        {
+          "id": "area-v4-nkhata-bay-27d0d26539",
+          "entity": "nkhata-bay",
+          "author": "Geoff Gallice from Gainesville, FL, USA",
+          "title": "Market day in Nkhata Bay",
+          "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_ggallice_-_Market_Day.jpg",
+          "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Flickr_-_ggallice_-_Market_Day.jpg/1920px-Flickr_-_ggallice_-_Market_Day.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "deliveredDimensions": [
+            1920,
+            1280
+          ],
+          "sourceOriginalDimensions": [
+            3649,
+            2433
+          ],
+          "download_sha256": "9cf260d0ed9816ca025645e7db1d43327afc45e7a31550589ed4e1895f65cd5e",
+          "file": "area-v4-nkhata-bay-27d0d26539.webp",
+          "width": 1920,
+          "height": 1280,
+          "sha256": "27d0d26539eb5b8226202b69c09b1c9b9080fe5d17c6799f19fc488f3fcb1c6f",
+          "bytes": 826254,
+          "url": "assets/images/quality-first/area-v4-nkhata-bay-27d0d26539.webp",
+          "modification": "Standard source derivative; converted to WebP; no generated content",
+          "sourceDescription": "Exact subject and original-source license checked; visual review of delivered image",
+          "publication_state": "APPROVED_FOR_RELEASE"
+        }
+      ],
+      "nkhotakota-wildlife-reserve": [
+        {
+          "id": "area-v4-nkhotakota-wildlife-reserve-c31f95c1c6",
+          "entity": "nkhotakota-wildlife-reserve",
+          "author": "Geoff Gallice from Gainesville, FL, USA",
+          "title": "Miombo woodland in Nkhotakota Wildlife Reserve",
+          "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_ggallice_-_Miombo_woodland_(1).jpg",
+          "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Flickr_-_ggallice_-_Miombo_woodland_%281%29.jpg/1920px-Flickr_-_ggallice_-_Miombo_woodland_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "deliveredDimensions": [
+            1920,
+            1280
+          ],
+          "sourceOriginalDimensions": [
+            4662,
+            3108
+          ],
+          "download_sha256": "e8623c9a10f9199b475e2e7b750c25c65e6b4ba288a376b22ad301389a7afac8",
+          "file": "area-v4-nkhotakota-wildlife-reserve-c31f95c1c6.webp",
+          "width": 1920,
+          "height": 1280,
+          "sha256": "c31f95c1c65371254e0fa3604a63bc8a68e90acdbd1955396294788639e928ae",
+          "bytes": 924442,
+          "url": "assets/images/quality-first/area-v4-nkhotakota-wildlife-reserve-c31f95c1c6.webp",
+          "modification": "Standard source derivative; converted to WebP; no generated content",
+          "sourceDescription": "Exact subject and original-source license checked; visual review of delivered image",
+          "publication_state": "APPROVED_FOR_RELEASE"
+        },
+        {
+          "id": "area-v4-nkhotakota-wildlife-reserve-fc64c6107b",
+          "entity": "nkhotakota-wildlife-reserve",
+          "author": "Geoff Gallice from Gainesville, FL, USA",
+          "title": "A landscape in Nkhotakota Wildlife Reserve",
+          "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_ggallice_-_Nkhotakota_Game_Reserve_(1).jpg",
+          "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Flickr_-_ggallice_-_Nkhotakota_Game_Reserve_%281%29.jpg/1920px-Flickr_-_ggallice_-_Nkhotakota_Game_Reserve_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "deliveredDimensions": [
+            1920,
+            1280
+          ],
+          "sourceOriginalDimensions": [
+            4896,
+            3264
+          ],
+          "download_sha256": "5fb6a6bd8415ec5c2bfdf272730a65f5d541cb110e36a9d3243af040505266aa",
+          "file": "area-v4-nkhotakota-wildlife-reserve-fc64c6107b.webp",
+          "width": 1920,
+          "height": 1280,
+          "sha256": "fc64c6107b9c2788c62622e187a4c4c29b2f06271131b280209d4e32b5d0441a",
+          "bytes": 1150330,
+          "url": "assets/images/quality-first/area-v4-nkhotakota-wildlife-reserve-fc64c6107b.webp",
+          "modification": "Standard source derivative; converted to WebP; no generated content",
+          "sourceDescription": "Exact subject and original-source license checked; visual review of delivered image",
+          "publication_state": "APPROVED_FOR_RELEASE"
+        }
+      ],
+      "livingstonia": [
+        {
+          "id": "area-v4-livingstonia-7f15ef7334",
+          "entity": "livingstonia",
+          "author": "Felefuchs",
+          "title": "Clouds over the mountains at Livingstonia",
+          "source": "https://commons.wikimedia.org/wiki/File:Livingstoniamountainsmalawi.jpg",
+          "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Livingstoniamountainsmalawi.jpg/1920px-Livingstoniamountainsmalawi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "deliveredDimensions": [
+            1920,
+            1440
+          ],
+          "sourceOriginalDimensions": [
+            3264,
+            2448
+          ],
+          "download_sha256": "db0600449e36737ec1b6d4bd85d8362cb9863860e89cfd5f644007b582154814",
+          "file": "area-v4-livingstonia-7f15ef7334.webp",
+          "width": 1920,
+          "height": 1440,
+          "sha256": "7f15ef7334f68a7fb6a3adb7dc27095e3bd4443c85259a6d3d5ed4fe1149bab7",
+          "bytes": 197110,
+          "url": "assets/images/quality-first/area-v4-livingstonia-7f15ef7334.webp",
+          "modification": "Standard source derivative; converted to WebP; no generated content",
+          "sourceDescription": "Exact subject and original-source license checked; visual review of delivered image",
+          "publication_state": "APPROVED_FOR_RELEASE"
+        }
+      ],
+      "senga-bay": [
+        {
+          "id": "area-v4-senga-bay-e07fb0aa5f",
+          "entity": "senga-bay",
+          "author": "Corenetic",
+          "title": "The fishing village at Senga Bay",
+          "source": "https://commons.wikimedia.org/wiki/File:Senga_Bay_Fischerdorf.jpg",
+          "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Senga_Bay_Fischerdorf.jpg/1920px-Senga_Bay_Fischerdorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "deliveredDimensions": [
+            1920,
+            1280
+          ],
+          "sourceOriginalDimensions": [
+            3764,
+            2509
+          ],
+          "download_sha256": "91f0faf8b9f7efdd14f1fa79ff4bb3075ac551839db2bf6b911acd851036a35c",
+          "file": "area-v4-senga-bay-e07fb0aa5f.webp",
+          "width": 1920,
+          "height": 1280,
+          "sha256": "e07fb0aa5f28308e3c41bf50160765b1abb732f9952cdd2b28f8ec2b0e886e07",
+          "bytes": 527146,
+          "url": "assets/images/quality-first/area-v4-senga-bay-e07fb0aa5f.webp",
+          "modification": "Standard source derivative; converted to WebP; no generated content",
+          "sourceDescription": "Exact subject and original-source license checked; visual review of delivered image",
+          "publication_state": "APPROVED_FOR_RELEASE"
+        }
+      ],
+      "satemwa-thyolo-tea-estates": [
+        {
+          "id": "area-v4-satemwa-thyolo-tea-estates-3794ca28ad",
+          "entity": "satemwa-thyolo-tea-estates",
+          "author": "National Archives of Malawi",
+          "title": "Chimtali dance in Thyolo — archival photograph",
+          "source": "https://commons.wikimedia.org/wiki/File:Chimtali,_Thyolo.jpg",
+          "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Chimtali%2C_Thyolo.jpg/1280px-Chimtali%2C_Thyolo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "deliveredDimensions": [
+            1280,
+            1008
+          ],
+          "sourceOriginalDimensions": [
+            1611,
+            1269
+          ],
+          "download_sha256": "beb0666c168a543f85f448f433ff5bc983c80dda4962658becf407a614686498",
+          "file": "area-v4-satemwa-thyolo-tea-estates-3794ca28ad.webp",
+          "width": 1280,
+          "height": 1008,
+          "sha256": "3794ca28ad2b54f98397d75f9e268169b11af9f84c0264143379cd41170f4479",
+          "bytes": 319468,
+          "url": "assets/images/quality-first/area-v4-satemwa-thyolo-tea-estates-3794ca28ad.webp",
+          "modification": "Standard source derivative; converted to WebP; no generated content",
+          "sourceDescription": "Exact subject and original-source license checked; visual review of delivered image",
           "publication_state": "APPROVED_FOR_RELEASE"
         }
       ]

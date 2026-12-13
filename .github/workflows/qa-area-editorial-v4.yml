@@ -1,0 +1,19 @@
+name: Area editorial V4 QA
+on:
+  push:
+    branches: [qa/area-editorial-v4-20261213]
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --ignore-scripts playwright@1.51.1
+      - run: npx playwright install --with-deps chromium
+      - run: python tools/build_image_rights_registry.py --check
+      - run: node .github/qa-area-editorial-v4.cjs
