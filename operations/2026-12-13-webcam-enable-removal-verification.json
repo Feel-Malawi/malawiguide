@@ -1,0 +1,57 @@
+{
+  "event_id": "africa-guide-webcam-enable-removal-verification-20261213",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-13T10:30:31Z",
+  "actor": "ChatGPT / TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/c08561914329e089933aa14ffa11260b6932d0e3"
+  },
+  "idempotency_key": "africa-guide-webcam-enable-removal-verification-20261213",
+  "state_after": "BUTTON_REMOVAL_LIVE_VERIFIED_AUTOPLAY_ACCEPTANCE_PARTIAL",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "GitHub Pages main / feelmalawi.com"
+  },
+  "hierarchy": {
+    "portfolio": "Feel Africa",
+    "project": "Feel Malawi",
+    "workstream": "Malawi LIVE",
+    "task": "Remove webcam enable controls"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/commit/c08561914329e089933aa14ffa11260b6932d0e3",
+    "https://api.github.com/repos/Feel-Malawi/malawiguide/pages/builds/1460578201",
+    "https://feelmalawi.com/live/live.js?v=20261213-autoplay-all",
+    "https://developers.google.com/youtube/terms/required-minimum-functionality",
+    "https://developers.google.com/youtube/player_parameters"
+  ],
+  "detail": {
+    "commit": "c08561914329e089933aa14ffa11260b6932d0e3",
+    "public_http": 200,
+    "public_git_blob": "0a9344a68bac33fab64437f29f8bf8587f9eec5e",
+    "public_sha256": "6e833a8ff40b402f14e06944ce31406aaab3020ce8275c2bb6369896f58c5672",
+    "pages_build_id": 1460578201,
+    "pages_status": "built",
+    "pages_updated_at": "2026-12-13T10:28:16Z",
+    "syntax_check": "node --check exit 0",
+    "button_present": false,
+    "all_eight_source_ids_present": true,
+    "muted_inline_autoplay_configured": true,
+    "existing_consent_guard_preserved": true,
+    "first_visit_unconditional_autoplay": "BLOCKED_PENDING_PRIVACY_REVIEW",
+    "simultaneous_autoplay": "PROVIDER_POLICY_CONFLICT: YouTube requires at most one automatically playing player and visibility over half",
+    "provider_playback_native_browser": "NOT_VERIFIED",
+    "noindex": true,
+    "timing_os": "unchanged",
+    "github_org_month_net_amount": 0,
+    "github_personal_month_net_amount": 0,
+    "technical_gmail": "checked; historical QA failures; no current matching failure seen",
+    "alternative_research": "Official PixCams describes existing YouTube delivery; no authorized non-YouTube direct stream verified."
+  },
+  "next_action": "Keep activation control absent; evaluate single visible-camera autoplay compatible with provider and visitor privacy constraints, and verify native Safari/desktop playback. No automatic consent, no duplicate scheduler."
+}
