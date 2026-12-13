@@ -1,0 +1,69 @@
+{
+  "event_id": "africa-guide-subpages-editorial-v3-qa-recovery-20261213",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-13T11:19:00.453Z",
+  "actor": "ChatGPT / Subpages V3 TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/b7636978b3c61a6779d8dff562fdcc62a7ae599f"
+  },
+  "idempotency_key": "africa-guide-subpages-editorial-v3-qa-recovery-20261213",
+  "state_after": "PARTIAL_STAGED_RESPONSIVE_REPAIR_QA_PENDING",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "qa/subpages-editorial-v3-20261213"
+  },
+  "hierarchy": {
+    "portfolio": "Feel Africa",
+    "project": "Feel Malawi",
+    "workstream": "Website UI",
+    "task": "Global non-area subpages and article redesign"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/blob/95100d82fde1b90f2839417443964ddc03cb83c5/operations/2026-12-13-subpages-editorial-v3-qa.json",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49102654726",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49103015330"
+  ],
+  "detail": {
+    "supersedes_status_of": "africa-guide-subpages-editorial-v3-qa-20261213",
+    "browser_second_run": {
+      "total": 296,
+      "passed": 275,
+      "failed": 21,
+      "heading_home": 8,
+      "stylesheet_readiness": 13,
+      "overflow": [
+        {
+          "route": "giving-back",
+          "engine": "webkit",
+          "width": 390,
+          "pixels": 590
+        },
+        {
+          "route": "restaurant/21-grill-on-hannover",
+          "engine": "webkit",
+          "width": 390,
+          "pixels": 16
+        }
+      ],
+      "external_media_not_tested": true
+    },
+    "root_cause": "Giving Back photo strip styles were scoped to .mg7-home only; intrinsic image width overflowed standalone route. Restaurant action group flex lacked wrapping. Existing Home does not require the new subpage H1; standalone source links verified 19/19, QA now waits for stylesheet readiness.",
+    "repair": "Scoped responsive CSS on giving-back and restaurant only; QA verifies explicit stylesheet readiness and Home exclusion; when-to-go added; existing route and content preserved.",
+    "blobs": {
+      "js": "b393ad81878404ae7364e9bb6fb2f59a4c1fda34",
+      "css": "91d79c5e3da5569c1a25dce2720c269d2e9322a4"
+    },
+    "third_run": {
+      "id": 49103015330,
+      "commit": "b7636978b3c61a6779d8dff562fdcc62a7ae599f",
+      "last_observed": "in_progress"
+    },
+    "status": "No live deployment or full final QA certified. Existing source-only photograph register has incomplete unique exact subject/rights coverage. Noindex and Timing OS HOLD retained. Budget check 494 minutes fully discounted, net zero; no paid runner or services. New QA workflow confined to staging branch."
+  },
+  "next_action": "Read third run exact result, re-evaluate genuine failures and compare current main; only integrate shared UI after full required checks. Complete photographic placements through existing Editorial Center and verify production and mirror."
+}
