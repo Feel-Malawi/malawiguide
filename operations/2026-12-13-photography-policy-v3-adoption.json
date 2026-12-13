@@ -1,0 +1,51 @@
+{
+  "event_id": "africa-guide-photography-policy-v3-adoption-20261213",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-13T11:17:00Z",
+  "actor": "Project operator / Photography V3 policy-only closure",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/blob/5dae4759279eacb993e4241092755a4538c8f1de/photo-pack/RIGHTS_POLICY.md"
+  },
+  "idempotency_key": "africa-guide-photography-policy-v3-adoption-20261213",
+  "state_after": "CANONICAL_POLICY_VERIFIED_TIMING_OS_AND_EDITORIAL_DOCUMENTATION_ALIGNED_PRIVATE_MASTER_PENDING",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing V3 policy and governance only"
+  },
+  "hierarchy": {
+    "portfolio": "Feel Africa",
+    "project": "Feel Malawi",
+    "workstream": "Photography governance",
+    "task": "Policy adoption only"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/blob/5dae4759279eacb993e4241092755a4538c8f1de/photo-pack/RIGHTS_POLICY.md",
+    "https://github.com/mconforzi/HQ/blob/main/registry/project-events/ai-hq/africa-guide-photography-editorial-selection-owner-20261213.json",
+    "https://feelmalawi.com/editorial-policy/"
+  ],
+  "detail": {
+    "canonical_policy_blob": "d0603bca1ab25a16866bccaf854792ee2c886464",
+    "owner_decision": "africa-guide-photography-editorial-selection-owner-20261213",
+    "policy_revision": "V3 unchanged",
+    "decision_integrity": "PASS native CLI on 14 relevant source inputs",
+    "overall_control": "Canonical project governance and precedence recorded; separate Overall Control chat not directly editable",
+    "editorial_center": "Existing private page readback revision 21; roles, policy precedence and status recorded",
+    "master": "Original verified SHA-256 unchanged; V3 backend not installed; numeric compare-and-swap precondition not exposed",
+    "gallery_approval_social": "Existing archive, bridge and social contract inspected; V3 interpretation recorded in existing editorial documentation; standalone/runtime adoption not verified",
+    "timing_os": "Existing task prompt amended with V3 reference; exact independent readback; original prompt preserved, schedule/title/enabled state unchanged, editorial/news/social HOLD, authorized weather only. Last autonomous weather run remained BLOCKED before this alignment.",
+    "takedown": "Public policy HTTP 200, noindex, published rights contact and suspension wording confirmed; exact asset reference found in current derived register; existing delta rerun 6/6 PASS including dispute propagation and blocked reuse; no real takedown executed; human-operated cross-channel removal not certified",
+    "legacy": "Earlier discovery-only restrictions superseded by V3; lawful release, channel permissions and approvals preserved; historical receipts not rewritten",
+    "no_photo_or_content_production": true,
+    "no_new_policy_or_engine": true,
+    "no_site_page_changes": true,
+    "budget_eur": 0,
+    "neon": "SYNC_PENDING; exact personal organization not verified on available connections",
+    "scope": "Policy closure only; no new photo acquisition, redesign, media, approvals or editorial distribution"
+  },
+  "next_action": "Apply existing tested delta only with safe canonical version guard and independently verify adoption in private Gallery/Approval/Social runtime; preserve existing policy and hold."
+}
