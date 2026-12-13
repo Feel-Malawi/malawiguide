@@ -15,3 +15,48 @@ if(r==='stay'&&(!id||id==='all')&&heading&&!root.querySelector('.fm-sp-collectio
 const items=[['private','Private homes & villas',['place/conforzi-lake-house/article-hero','mangochi']],['lake','Lake & island lodges',['place/mumbo-island-camp/article-hero','mumbo-island']],['safari','Safari lodges & camps',['home/v7/wild','elephant']],['highlands','Highlands & boutique hotels',['home/v7/high','mulanje-wide']]];const sec=document.createElement('section');sec.className='fm-sp-collections';const h=document.createElement('h2');h.textContent='Find your kind of escape.';sec.append(h);const grid=document.createElement('div');grid.className='fm-sp-collection-grid';for(const [slug,label,key] of items){const a=document.createElement('a');a.className='fm-sp-collection';a.href=routePath('stay/'+slug);const content=safePhoto('home/ui/stay/'+slug,key,label+' · regional illustration',photoSlot);if(content)a.append(content);const strong=document.createElement('strong');strong.textContent=label;a.append(strong);grid.append(a);}sec.append(grid);heading.after(sec);}
 };
 })();
+
+/* Editorial V3: preserve the canonical renderer, editorial refresh and existing sources.
+   Home, geographic Area Pages, and destination detail pages are never enhanced. */
+(function(){
+'use strict';
+const previous=window.fmApplySubpageUI;
+if(typeof previous!=='function')return;
+function isExcluded(route,places,root){
+  const [r,id]=String(route||'home').split('/');
+  if(r==='home'||r==='area'||root.querySelector('.fm-area-v2,.area-v3'))return true;
+  if(r==='place')return !(places||[]).some(p=>p.id===id&&p.cat==='Stays');
+  return false;
+}
+function usable(node){
+  return node&&node.querySelector('img')&&!node.querySelector('.no-photo,.mg7-provisional,.mg-exact-photo-pending,[data-photo-integrity="missing"]');
+}
+function pairHero(root,photo,copy){
+  if(!photo||!copy||photo.parentElement!==copy.parentElement||!usable(photo))return;
+  if(photo.nextElementSibling!==copy&&copy.nextElementSibling!==photo)return;
+  const wrap=document.createElement('div');
+  wrap.className='fm-v3-cinematic';
+  const first=photo.compareDocumentPosition(copy)&Node.DOCUMENT_POSITION_FOLLOWING?photo:copy;
+  first.before(wrap);
+  wrap.append(photo,copy);
+  photo.classList.add('fm-v3-hero-visual');
+  copy.classList.add('fm-v3-hero-copy');
+  function fail(){if(!photo.querySelector('img:not([style*="display: none"])')||photo.querySelector('.photo-error'))wrap.classList.add('fm-v3-hero-unavailable');}
+  photo.addEventListener('error',()=>{wrap.classList.add('fm-v3-hero-unavailable');},true);
+  fail();
+}
+window.fmApplySubpageUI=function(route,category,places,photoSlot,routePath,staySelection){
+  const root=document.getElementById('app');
+  if(!root)return previous.apply(this,arguments);
+  delete root.dataset.fmEditorialV3;
+  const excluded=isExcluded(route,places,root);
+  const result=previous.apply(this,arguments);
+  if(excluded)return result;
+  const [r]=String(route).split('/');
+  root.dataset.fmEditorialV3=r;
+  // Reuse existing photographic elements once, preserving credits, anchors and actions.
+  pairHero(root,root.querySelector('.mg7-article-photo'),root.querySelector('.mg7-article-intro'));
+  pairHero(root,root.querySelector('.fm-sp-cover'),root.querySelector('.subhead'));
+  return result;
+};
+})();
