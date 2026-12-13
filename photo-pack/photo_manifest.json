@@ -12846,6 +12846,316 @@
         "selected_count": 15,
         "reviewed_count": 30,
         "notes": "Nine supporting references plus one hero and five property images. Some activity sources are only 540x360. Ulisa historical property photo, current operation unconfirmed. No rights inferred."
+      },
+      "journal-v3": {
+        "status": "PRIVATE_REVIEW_NOT_RELEASED",
+        "editorial_center": "https://chatgpt.com/space/page_d56b7f0af7f48191819713a9ba31a21c",
+        "placements": {
+          "edition/nyika-beyond-the-view-2026-12-01/editorial/nyika-beyond-the-view-2026-12-01": {
+            "entity_id": "nyika-beyond-the-view-2026-12-01",
+            "role": "hero",
+            "candidate_url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Nyika_dambo.jpg",
+            "source_page": "https://commons.wikimedia.org/wiki/File:Nyika_dambo.jpg",
+            "dimensions": [
+              3072,
+              2048
+            ],
+            "author": "Dr. Thomas Wagner",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "caption": "Grassland and dambo; hero alternative",
+            "visual_review": "OBSERVED_ORIGINAL",
+            "rights_status": "SOURCE_LICENSE_DECLARED_PENDING_ACQUISITION_VALIDATION",
+            "publication_state": "NOT_RELEASED"
+          },
+          "edition/nyika-beyond-the-view-2026-12-01/editorial/nyika-beyond-the-view-2026-12-01/support-01": {
+            "entity_id": "nyika-beyond-the-view-2026-12-01",
+            "role": "support-01",
+            "candidate_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Nyika_National_Park,_Malawi_(2489516573).jpg",
+            "source_page": "https://commons.wikimedia.org/wiki/File:Nyika_National_Park,_Malawi_(2489516573).jpg",
+            "dimensions": [
+              3008,
+              2000
+            ],
+            "author": "Joachim Huber",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "caption": "Grassland and woodland",
+            "visual_review": "OBSERVED_ORIGINAL",
+            "rights_status": "SOURCE_LICENSE_DECLARED_PENDING_ACQUISITION_VALIDATION",
+            "publication_state": "NOT_RELEASED"
+          },
+          "edition/nyika-beyond-the-view-2026-12-01/editorial/nyika-beyond-the-view-2026-12-01/support-02": {
+            "entity_id": "nyika-beyond-the-view-2026-12-01",
+            "role": "support-02",
+            "candidate_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Nyika_miombo.jpg",
+            "source_page": "https://commons.wikimedia.org/wiki/File:Nyika_miombo.jpg",
+            "dimensions": [
+              3072,
+              2048
+            ],
+            "author": "Dr. Thomas Wagner",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "caption": "Miombo woodland",
+            "visual_review": "OBSERVED_ORIGINAL",
+            "rights_status": "SOURCE_LICENSE_DECLARED_PENDING_ACQUISITION_VALIDATION",
+            "publication_state": "NOT_RELEASED"
+          },
+          "edition/nyika-beyond-the-view-2026-12-01/editorial/nyika-beyond-the-view-2026-12-01/support-03": {
+            "entity_id": "nyika-beyond-the-view-2026-12-01",
+            "role": "support-03",
+            "candidate_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Nyika_National_Park,_Malawi_(2489520685).jpg",
+            "source_page": "https://commons.wikimedia.org/wiki/File:Nyika_National_Park,_Malawi_(2489520685).jpg",
+            "dimensions": [
+              3008,
+              2000
+            ],
+            "author": "Joachim Huber",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "caption": "Historic 2007 track, not current road conditions",
+            "visual_review": "OBSERVED_ORIGINAL",
+            "rights_status": "SOURCE_LICENSE_DECLARED_PENDING_ACQUISITION_VALIDATION",
+            "publication_state": "NOT_RELEASED"
+          },
+          "edition/mulanje-beyond-the-summit-2026-12-04/editorial/mulanje-beyond-the-summit-2026-12-04": {
+            "entity_id": "mulanje-beyond-the-summit-2026-12-04",
+            "role": "hero",
+            "candidate_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Mulanje_Mountain_from_Likhubula.jpg",
+            "source_page": "https://commons.wikimedia.org/wiki/File:Mulanje_Mountain_from_Likhubula.jpg",
+            "dimensions": [
+              2592,
+              1944
+            ],
+            "author": "Akerbeltz",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "caption": "Rock wall and canopy; retained earlier candidate",
+            "visual_review": "OBSERVED_ORIGINAL",
+            "rights_status": "SOURCE_LICENSE_DECLARED_PENDING_ACQUISITION_VALIDATION",
+            "publication_state": "NOT_RELEASED"
+          },
+          "edition/mulanje-beyond-the-summit-2026-12-04/editorial/mulanje-beyond-the-summit-2026-12-04/support-01": {
+            "entity_id": "mulanje-beyond-the-summit-2026-12-04",
+            "role": "support-01",
+            "candidate_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Mulanje_Massif.jpg",
+            "source_page": "https://commons.wikimedia.org/wiki/File:Mulanje_Massif.jpg",
+            "dimensions": [
+              2592,
+              1944
+            ],
+            "author": "Akerbeltz",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "caption": "Mountain and village",
+            "visual_review": "OBSERVED_ORIGINAL",
+            "rights_status": "SOURCE_LICENSE_DECLARED_PENDING_ACQUISITION_VALIDATION",
+            "publication_state": "NOT_RELEASED"
+          },
+          "edition/mulanje-beyond-the-summit-2026-12-04/editorial/mulanje-beyond-the-summit-2026-12-04/support-02": {
+            "entity_id": "mulanje-beyond-the-summit-2026-12-04",
+            "role": "support-02",
+            "candidate_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Mount_Mulanje_Mozambique.jpg",
+            "source_page": "https://commons.wikimedia.org/wiki/File:Mount_Mulanje_Mozambique.jpg",
+            "dimensions": [
+              2272,
+              1704
+            ],
+            "author": "mikeymckay",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "caption": "View of Mount Mulanje; camera position not certified",
+            "visual_review": "OBSERVED_ORIGINAL",
+            "rights_status": "SOURCE_LICENSE_DECLARED_PENDING_ACQUISITION_VALIDATION",
+            "publication_state": "NOT_RELEASED"
+          },
+          "edition/lake-malawi-living-world-2026-12-04/editorial/lake-malawi-living-world-2026-12-04/support-01": {
+            "entity_id": "lake-malawi-living-world-2026-12-04",
+            "role": "support-01",
+            "candidate_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Cichlids_in_the_wild_-_DSCN1965.jpg",
+            "source_page": "https://commons.wikimedia.org/wiki/File:Cichlids_in_the_wild_-_DSCN1965.jpg",
+            "dimensions": [
+              3072,
+              2304
+            ],
+            "author": "Lars Plougmann",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0/",
+            "caption": "Wild cichlids; retained earlier candidate",
+            "visual_review": "OBSERVED_ORIGINAL",
+            "rights_status": "SOURCE_LICENSE_DECLARED_PENDING_ACQUISITION_VALIDATION",
+            "publication_state": "NOT_RELEASED"
+          },
+          "edition/music-a-country-in-rhythm/editorial/music-a-country-in-rhythm/support-01": {
+            "entity_id": "music-a-country-in-rhythm",
+            "role": "support-01",
+            "candidate_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Mganda_dance.jpg",
+            "source_page": "https://commons.wikimedia.org/wiki/File:Mganda_dance.jpg",
+            "dimensions": [
+              1195,
+              1033
+            ],
+            "author": "National Archives of Malawi",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "caption": "Historical Mganda dance; actual capture date unknown",
+            "visual_review": "OBSERVED_ORIGINAL",
+            "rights_status": "SOURCE_LICENSE_DECLARED_PENDING_ACQUISITION_VALIDATION",
+            "publication_state": "NOT_RELEASED"
+          },
+          "edition/music-instruments/editorial/music-instruments/support-01": {
+            "entity_id": "music-instruments",
+            "role": "support-01",
+            "candidate_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Traditional_Yao_musical_instruments,_Lake_Malawi_Museum.jpg",
+            "source_page": "https://commons.wikimedia.org/wiki/File:Traditional_Yao_musical_instruments,_Lake_Malawi_Museum.jpg",
+            "dimensions": [
+              1440,
+              960
+            ],
+            "author": "TimCowley",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "caption": "Museum instruments; retained earlier candidate",
+            "visual_review": "OBSERVED_ORIGINAL",
+            "rights_status": "SOURCE_LICENSE_DECLARED_PENDING_ACQUISITION_VALIDATION",
+            "publication_state": "NOT_RELEASED"
+          },
+          "edition/music-dance-and-community/editorial/music-dance-and-community/support-01": {
+            "entity_id": "music-dance-and-community",
+            "role": "support-01",
+            "candidate_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Nkhwende_Traditional_Dance_from_Mwanza_District.jpg",
+            "source_page": "https://commons.wikimedia.org/wiki/File:Nkhwende_Traditional_Dance_from_Mwanza_District.jpg",
+            "dimensions": [
+              1910,
+              1592
+            ],
+            "author": "National Archives of Malawi",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "caption": "Historical Nkhwende; retained earlier candidate",
+            "visual_review": "OBSERVED_ORIGINAL",
+            "rights_status": "SOURCE_LICENSE_DECLARED_PENDING_ACQUISITION_VALIDATION",
+            "publication_state": "NOT_RELEASED"
+          },
+          "edition/music-festival-travel/editorial/music-festival-travel/support-01": {
+            "entity_id": "music-festival-travel",
+            "role": "support-01",
+            "candidate_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Ric_Hassani_at_LOS.jpg",
+            "source_page": "https://commons.wikimedia.org/wiki/File:Ric_Hassani_at_LOS.jpg",
+            "dimensions": [
+              1600,
+              1067
+            ],
+            "author": "Casperntilo",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "caption": "International performer, Lake of Stars, 26 September 2015",
+            "visual_review": "OBSERVED_ORIGINAL",
+            "rights_status": "SOURCE_LICENSE_DECLARED_PENDING_ACQUISITION_VALIDATION",
+            "publication_state": "NOT_RELEASED"
+          },
+          "edition/music-dance-and-community/editorial/music-dance-and-community": {
+            "entity_id": "music-dance-and-community",
+            "role": "hero",
+            "candidate_url": "https://www.reifoundation.com/media/pages/projects/malawi-folklore-database-project/cc496974ea-1730332409/2.jpeg",
+            "source_page": "https://www.reifoundation.com/projects/malawi-folklore-database-project",
+            "dimensions": null,
+            "author": null,
+            "caption": "Malawi folklore documentation; exact dance not established",
+            "visual_review": "OBSERVED_ORIGINAL",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "edition/music-peter-mawanga/editorial/music-peter-mawanga": {
+            "entity_id": "music-peter-mawanga",
+            "role": "hero",
+            "candidate_url": "https://musicinafrica.net/wp-content/uploads/2021/07/far9787small1000.jpg",
+            "source_page": "https://musicinafrica.net/directory/peter-mawanga/",
+            "dimensions": null,
+            "author": null,
+            "caption": "Peter Mawanga with instruments; retained previous candidate",
+            "visual_review": "OBSERVED_ORIGINAL",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "edition/music-new-voices/editorial/music-new-voices/support-01": {
+            "entity_id": "music-new-voices",
+            "role": "support-01",
+            "candidate_url": "https://malawitravel.org/images/k2/5712cafa73d3070fd3bcbae20b674ae5.jpg",
+            "source_page": "https://malawitravel.org/participants-malawi-travel/temwa-gondwe.html",
+            "dimensions": null,
+            "author": null,
+            "caption": "Temwah portrait; not representative of all artists",
+            "visual_review": "OBSERVED_ORIGINAL",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          }
+        },
+        "selected_count": 15,
+        "reviewed_article_count": 9,
+        "source_license_declared_count": 12,
+        "notes": "Editorial candidates only, not approved allocation or acquired files. Earlier Editorial Center alternatives remain valid as research; reused references are reconciled, not counted as new. URL-level non-reuse screening is not binary deduplication. No homepage or Area Page change."
+      },
+      "subpage-properties-v3": {
+        "status": "PRIVATE_REVIEW_NOT_RELEASED",
+        "editorial_center": "https://chatgpt.com/space/page_d56b7f0af7f48191819713a9ba31a21c",
+        "placements": {
+          "restaurant/21-grill-on-hannover/hero": {
+            "entity_id": "21-grill-on-hannover",
+            "role": "hero",
+            "candidate_url": "https://marriott.scene7.com/is/image/marriotts7prod/pr-blzry-ph-blzry-dining-area-2-25949:Classic-Hor?fit=constrain&wid=1336",
+            "source_page": "https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/photos/",
+            "dimensions": null,
+            "requested_width": 1336,
+            "author": null,
+            "caption": "Dining room",
+            "visual_review": "OBSERVED_ORIGINAL",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "restaurant/21-grill-on-hannover/support-01": {
+            "entity_id": "21-grill-on-hannover",
+            "role": "support-01",
+            "candidate_url": "https://marriott.scene7.com/is/image/marriotts7prod/pr-blzry-ph-blzry-21-grill-food-2-28854:Classic-Hor?fit=constrain&wid=1336",
+            "source_page": "https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/photos/",
+            "dimensions": null,
+            "requested_width": 1336,
+            "author": null,
+            "caption": "Rib eye dish",
+            "visual_review": "OBSERVED_ORIGINAL",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          }
+        },
+        "source_leads": [
+          {
+            "entity_id": "huntingdon-house",
+            "source_page": "https://www.satemwalodges.com/gallery",
+            "status": "SOURCE_LEAD_ONLY_NO_QUALIFIED_PHOTO"
+          },
+          {
+            "entity_id": "chawani-bungalow",
+            "source_page": "https://www.satemwalodges.com/chawani-bungalow",
+            "status": "SOURCE_LEAD_ONLY_NO_QUALIFIED_PHOTO"
+          },
+          {
+            "entity_id": "luwawa-forest-lodge",
+            "source_page": "https://luwawalodge.com/gallery/",
+            "status": "SOURCE_LEAD_ONLY_NO_QUALIFIED_PHOTO"
+          },
+          {
+            "entity_id": "president-hotel-at-umodzi-park",
+            "source_page": "https://umodzipark.co.mw/gallery/",
+            "status": "SOURCE_LEAD_ONLY_NO_QUALIFIED_PHOTO"
+          },
+          {
+            "entity_id": "wheelhouse-marina",
+            "source_page": "https://www.instagram.com/wheelhousemarinasengabay/",
+            "status": "SOURCE_LEAD_ONLY_NO_QUALIFIED_PHOTO"
+          }
+        ],
+        "selected_count": 2
       }
     }
   }
