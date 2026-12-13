@@ -1,0 +1,70 @@
+{
+  "event_id": "africa-guide-webcam-centered-autoplay-verification-20261213",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-13T10:39:59Z",
+  "actor": "ChatGPT / TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/8d9c49f6b1a0ddc70005393d53398db6f9596a9c"
+  },
+  "idempotency_key": "africa-guide-webcam-centered-autoplay-verification-20261213",
+  "state_after": "CENTERED_AUTOPLAY_DEPLOYED_NATIVE_PLAYBACK_AND_FIRST_VISIT_PENDING",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "GitHub Pages main / feelmalawi.com"
+  },
+  "hierarchy": {
+    "portfolio": "Feel Africa",
+    "project": "Feel Malawi",
+    "workstream": "Malawi LIVE",
+    "task": "Webcam activation removal and visible autoplay"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/commit/a26e691d6161fd2b52b3f214a5a90952f6bc243f",
+    "https://github.com/Feel-Malawi/malawiguide/commit/8d9c49f6b1a0ddc70005393d53398db6f9596a9c",
+    "https://api.github.com/repos/Feel-Malawi/malawiguide/pages/builds/1460603145",
+    "https://feelmalawi.com/live/live.js?v=20261213-autoplay-all",
+    "https://developers.google.com/youtube/terms/required-minimum-functionality"
+  ],
+  "detail": {
+    "production_commit": "8d9c49f6b1a0ddc70005393d53398db6f9596a9c",
+    "public_git_blob": "711e46ad823eedcb4cbd3721def16fd4810ba204",
+    "http_status": 200,
+    "pages_status": "built",
+    "button_present": false,
+    "source_block_sha256": "d4329f24dda0f79b61fe6aef2fba3dcc1fdefd65c6d655e6707164e41375e85a",
+    "tests": {
+      "initial_logic_simulation": "9/9 passed on a26e691; later mobile test identified tie-selection defect",
+      "centered_final_browser_fixture": [
+        {
+          "browser": "Chromium",
+          "viewport": "1440x900",
+          "camera_switches": 8,
+          "passed": true
+        },
+        {
+          "browser": "Chromium",
+          "viewport": "390x844",
+          "camera_switches": 8,
+          "passed": true
+        }
+      ],
+      "scope": "Local synthetic HTML fixture with exact hashed selection functions and mock iframe; checks all 8 camera positions, modal, consent revocation, single active iframe, no JS errors; not live-provider playback or native Safari.",
+      "final_full_js_syntax": "PASS"
+    },
+    "behavior": "Only one camera with more than half visible, nearest viewport center; stop offscreen players before new player; muted inline playback, fullscreen preserved.",
+    "privacy_guard": "unchanged; fresh visitor unconditional autoplay not released",
+    "native_provider_playback": "NOT_VERIFIED",
+    "noindex": true,
+    "timing_os": "unchanged",
+    "github_org_month_net_amount": 0,
+    "github_personal_preflight_month_net_amount": 0,
+    "technical_gmail": "pre/post code changes checked; historical QA failures, no matching new failure seen",
+    "alternative": "Official PixCams documentation confirms YouTube delivery; no direct authorized independent stream verified."
+  },
+  "next_action": "Verify native iPhone Safari and desktop actual YouTube playback; resolve first-visit privacy-compatible delivery via approved source or existing privacy mechanism, preserve removed activation controls."
+}
