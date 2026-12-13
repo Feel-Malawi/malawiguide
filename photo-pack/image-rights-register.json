@@ -268,10 +268,8 @@
     },
     {
       "map": "mgDestinationHeroV7",
-      "equal": false,
-      "missing_on_one_side": [
-        "liwondeCard"
-      ],
+      "equal": true,
+      "missing_on_one_side": [],
       "different_values": []
     },
     {
@@ -1635,10 +1633,10 @@
     "Rights requests and personal contact data must never be written to this public repository"
   ],
   "unparsed_maps": [],
-  "record_count": 1282,
+  "record_count": 1290,
   "counts_by_state": {
     "RECORDED_LICENCE_RECHECK_TERMS": 392,
-    "REVIEW_REQUIRED": 167,
+    "REVIEW_REQUIRED": 175,
     "OWNER_ARCHIVE_RELEASE_RECORDED": 75,
     "ACQUISITION_CANDIDATE_RECHECK": 645,
     "RESTRICTED_REVIEW": 3
@@ -6965,6 +6963,36 @@
       "declared_sha256": ""
     },
     {
+      "reference": "index.html:mgDestinationHeroV7:cape-maclear",
+      "asset": "assets/images/destinations/cape-maclear-owner-9073.jpeg",
+      "title": "Mumbo Island beach and wooden footbridge",
+      "credit": "Owner-supplied image · author and rights not independently verified",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "modifications": "",
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": "2659b0a7cff6522ef8ffa56127cba4a656e3160cb9d895d25a6c975f1a46f36e"
+    },
+    {
+      "reference": "index.html:mgDestinationHeroV7:dedza-mountain",
+      "asset": "assets/images/destinations/dedza-mountain-owner-9087.jpeg",
+      "title": "Winding road among layered mountain ridges",
+      "credit": "Owner-supplied image · author and rights not independently verified",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "modifications": "",
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": "24da2104e2ac0d8347d64ae8b87c995bd49b2ae9586a87e33e0893924c5a04c9"
+    },
+    {
       "reference": "index.html:mgDestinationHeroV7:likoma",
       "asset": "assets/images/destinations/likoma-hero-01-owner.jpeg",
       "title": "Turquoise bay, boat and snorkellers at Likoma Island",
@@ -6993,6 +7021,21 @@
       "mobile_variant": "",
       "original_asset": "",
       "declared_sha256": ""
+    },
+    {
+      "reference": "index.html:mgDestinationHeroV7:livingstonia",
+      "asset": "assets/images/destinations/livingstonia-owner-9076.jpeg",
+      "title": "Waterfall below a forested escarpment",
+      "credit": "Owner-supplied image · author and rights not independently verified",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "modifications": "",
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": "0dc7f5d12b2f0110fea2b4310b2153e985203ef6d22df59109d17566319277d6"
     },
     {
       "reference": "index.html:mgDestinationHeroV7:liwonde",
@@ -7055,6 +7098,51 @@
       "declared_sha256": ""
     },
     {
+      "reference": "index.html:mgDestinationHeroV7:nkhata-bay",
+      "asset": "assets/images/destinations/nkhata-bay-owner-9077.jpeg",
+      "title": "Lakeshore bay, beach and palm trees",
+      "credit": "Owner-supplied image · author and rights not independently verified",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "modifications": "",
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": "82371b61b67090d3e4364c8b39baed4635a87c6954bbbc9764174ddd5ac9bc73"
+    },
+    {
+      "reference": "index.html:mgDestinationHeroV7:nkhotakota-wildlife-reserve",
+      "asset": "assets/images/destinations/nkhotakota-wildlife-reserve-owner-9085.jpeg",
+      "title": "Rocky river winding through woodland",
+      "credit": "Owner-supplied image · author and rights not independently verified",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "modifications": "",
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": "390756c532dde565098143de202520423c35fdafa95c41bea8357a0f33f20c31"
+    },
+    {
+      "reference": "index.html:mgDestinationHeroV7:nyika-national-park",
+      "asset": "assets/images/destinations/nyika-national-park-owner-9075.jpeg",
+      "title": "Four zebras on rolling upland grasslands",
+      "credit": "Owner-supplied image · author and rights not independently verified",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "modifications": "",
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": "9c7e265c451fef40d00a297d8b8701e661235ef8cf4d24bdcc5573ab8661b7fc"
+    },
+    {
       "reference": "index.html:mgDestinationHeroV7:safari",
       "asset": "assets/images/destinations/safari-hero-8708.jpeg",
       "title": "Elephant and lion beside a wetland",
@@ -7068,6 +7156,21 @@
       "mobile_variant": "",
       "original_asset": "",
       "declared_sha256": ""
+    },
+    {
+      "reference": "index.html:mgDestinationHeroV7:senga-bay",
+      "asset": "assets/images/destinations/senga-bay-owner-9081.jpeg",
+      "title": "Rocky lakeshore with waves and sandy beach",
+      "credit": "Owner-supplied image · author and rights not independently verified",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "modifications": "",
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": "23e23e7a45e8b940374d2ace0b674ba196bca50f6240fd61dee28c9c41e54008"
     },
     {
       "reference": "index.html:mgDestinationHeroV7:tea",
@@ -7113,6 +7216,21 @@
       "mobile_variant": "",
       "original_asset": "",
       "declared_sha256": ""
+    },
+    {
+      "reference": "index.html:mgDestinationHeroV7:zomba-plateau",
+      "asset": "assets/images/destinations/zomba-plateau-owner-9079.jpeg",
+      "title": "Green plateau above dramatic rock faces",
+      "credit": "Owner-supplied image · author and rights not independently verified",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "modifications": "",
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": "8018900903a305cfc10f46aab98c339863ef2d5ed7c94eff4b517df456159d69"
     },
     {
       "reference": "index.html:mgOwnerCoverV7:beach",
