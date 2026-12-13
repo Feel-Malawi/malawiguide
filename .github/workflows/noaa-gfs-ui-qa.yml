@@ -21,4 +21,5 @@ jobs:
           python3 -m http.server 8765 --bind 127.0.0.1 > "$RUNNER_TEMP/subpages-v3-server.log" 2>&1 &
           sleep 2
           node tools/build_public_articles.mjs --check
-          node tools/qa_subpages_v3.cjs
+          node -e 'const fs=require("fs");(async()=>{for(let i=0;i<30;i++){try{const r=await fetch("https://feelmalawi.com/journal/index.html?verify=journal-v3-b5a0744-"+i);if(r.ok&&Buffer.from(await r.arrayBuffer()).equals(fs.readFileSync("journal/index.html"))){console.log("Public Journal revision ready");return}}catch{}await new Promise(r=>setTimeout(r,4000))}throw Error("Public revision not yet confirmed")})().catch(e=>{console.error(e);process.exit(1)})'
+          node tools/qa_subpages_v3.cjs --live
