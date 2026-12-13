@@ -1,0 +1,139 @@
+{
+  "event_id": "africa-guide-area-pages-v4-likoma-private-browser-qa-20261213",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-13T11:07:12.859429+00:00",
+  "actor": "ChatGPT / Area Pages V4",
+  "source": {
+    "kind": "PROJECT_CHAT",
+    "ref": "https://chatgpt.com/space/page_d56b7f0af7f48191819713a9ba31a21c"
+  },
+  "idempotency_key": "africa-guide-area-pages-v4-likoma-private-browser-qa-20261213",
+  "state_after": "LIKOMA_V4_PRIVATE_REFERENCE_CHROMIUM_VISUAL_QA_VERIFIED_RELEASE_PENDING",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing Editorial Center and photo-pack"
+  },
+  "hierarchy": {
+    "portfolio": "Feel Africa",
+    "project": "Feel Malawi",
+    "workstream": "Area Pages and photography",
+    "task": "Likoma V4 reference"
+  },
+  "evidence_refs": [
+    "https://chatgpt.com/space/page_d56b7f0af7f48191819713a9ba31a21c",
+    "https://github.com/mconforzi/HQ/blob/main/registry/project-events/ai-hq/africa-guide-photography-editorial-selection-owner-20261213.json",
+    "https://github.com/Feel-Malawi/malawiguide/blob/main/photo-pack/photo_manifest.json"
+  ],
+  "detail": {
+    "private_preview_reference": "fde1_bGliZmlsZV9TeGpOV1pFcEVsaVlsaE1BSUdOTHJR_FileDrive_a360c2358da48191b85402f4635dd4ed",
+    "editorial_center_sequence": 18,
+    "browser": [
+      {
+        "overflow": 0,
+        "nav": [
+          {
+            "label": "Discover",
+            "visible": true,
+            "target": true
+          },
+          {
+            "label": "Explore",
+            "visible": true,
+            "target": true
+          },
+          {
+            "label": "Gallery",
+            "visible": true,
+            "target": true
+          },
+          {
+            "label": "Stay",
+            "visible": true,
+            "target": true
+          },
+          {
+            "label": "Plan",
+            "visible": true,
+            "target": true
+          },
+          {
+            "label": "Map",
+            "visible": true,
+            "target": true
+          }
+        ],
+        "stays": 5,
+        "faq": 15,
+        "hero": 765,
+        "map_visible": true,
+        "width": 1440,
+        "errors": [],
+        "pass": true,
+        "photos_loaded": 15,
+        "photos_total": 15
+      },
+      {
+        "overflow": 0,
+        "nav": [
+          {
+            "label": "Discover",
+            "visible": true,
+            "target": true
+          },
+          {
+            "label": "Explore",
+            "visible": true,
+            "target": true
+          },
+          {
+            "label": "Gallery",
+            "visible": true,
+            "target": true
+          },
+          {
+            "label": "Stay",
+            "visible": true,
+            "target": true
+          },
+          {
+            "label": "Plan",
+            "visible": true,
+            "target": true
+          },
+          {
+            "label": "Map",
+            "visible": true,
+            "target": true
+          }
+        ],
+        "stays": 5,
+        "faq": 15,
+        "hero": 717.390625,
+        "map_visible": true,
+        "width": 390,
+        "errors": [],
+        "pass": true,
+        "photos_loaded": 15,
+        "photos_total": 15
+      }
+    ],
+    "visual_review": "Actual hero, card and map component captures examined after explicit image decoding; fixed hidden existing OSM fallback in private preview. Static map, live interaction remains on V3. Native iPhone and WebKit not verified.",
+    "registry_revision": "fc546cdadf4dc4da05867eb23aa28070d27c9840",
+    "public_site": "No public V4 UI or pixels; candidate references only; no private text published",
+    "remaining": [
+      "Canonical Master safe merge/approval; photo rights and high-resolution replacements for low-res activity photographs",
+      "Current Ulisa property operation/photographic evidence; actual native and desktop visual acceptance",
+      "Reference release and replication to remaining 40 destinations"
+    ],
+    "budget_eur": 0,
+    "outreach": "NONE",
+    "noindex": true,
+    "timing_os": "HOLD unchanged"
+  },
+  "next_action": "Finish high-resolution selection, current Ulisa imagery and remaining map point verification; merge approved editorial model in the original Master once safe version condition is available, then release Likoma before propagation.",
+  "parent_event_id": "africa-guide-area-pages-v4-likoma-review-20261213"
+}
