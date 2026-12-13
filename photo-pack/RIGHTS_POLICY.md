@@ -1,6 +1,21 @@
-# Feel Malawi — Photography and editorial rights policy v2
+# Feel Malawi — Photography and editorial rights policy v3
 
-Owner-approved 9 December 2026. Preserve current V7 UI, existing credit typography/placement, exact location, approved owner originals, no outreach before use, no new paid service. This does not confer any third-party rights.
+Owner photography direction reaffirmed 13 December 2026. Supersedes only earlier restrictions on candidate discovery, comparative selection and editorial development; retain prior 9 December attribution, location integrity, removal and lawful publication requirements. Scope: the entire Feel Malawi project, including Overall Control, the existing private Editorial Center and Gallery/Approval Bridge, photo-pack, every public route and existing distribution surfaces. Preserve V7/current approved design, existing credit typography/placement, exact location, owner originals, no permission-email prerequisite to research, and absolute incremental budget EUR 0. No new scheduler or parallel registry; noindex and Africa Timing OS editorial/social HOLD remain unchanged.
+
+**QUALITY FIRST — AUTHENTICITY ALWAYS — SOURCE ALWAYS — IMMEDIATE TAKEDOWN.**
+
+## Separate discovery, selection and release
+
+- Discovery is quality-led and source-neutral: research authentic photographs from official properties, photographers, tourism bodies, editorial/press libraries, archives, Wikimedia and other relevant original sources. Do not rank a photograph higher merely because it is freely licensed. Record the original page URL and identified creator/source, exact subject, native resolution and candidate fit. Do not substitute generic African images, different properties or undocumented synthetic illustrations for authentic documentary imagery.
+- Unknown or incomplete rights metadata is not a reason to halt discovery, candidate comparison, layout design, article writing or the wider project. Use source links and authorized preview material for private editorial review; continue independently with rights-compatible alternatives. No email outreach is a required discovery step. Never bypass source access restrictions, publish private references, or describe unknown rights as verified.
+- Editorial selection and publication status are independent. In the existing manifest/register retain the actual evidence state; a selected candidate with unknown rights is not automatically released. Before public reproduction or distribution confirm a lawful basis appropriate to the particular asset and channel, including licensed, owner-authorized or otherwise legally permitted use. Attribution and prompt takedown do not themselves create rights. The owner's stated risk preference is not a licence from a third party. Do not change production gates or mark an unverified asset cleared.
+- Choose one editorial placement per unique photograph, preserving approved layouts and existing intentional responsive variants of that placement. Prioritize exceptional authentic hero imagery and distinct supporting images; apply the approved destination-specific shot list rather than inventing generic substitutions.
+- Microcredits must remain small and discreet with a clickable original source, creator when identifiable, and applicable licence/modification information. Preserve the existing credit styling on desktop and mobile, including the verified 9px baseline where applicable.
+- Reconcile the existing image-rights register and use the same source record for website, Editorial Center and distribution; do not create a second asset inventory. Unknown rights, broken sources, mismatched subject, duplicates and disputed material are distinct states, not interchangeable.
+- Every page family inherits this policy: homepage, all area routes, accommodation, experiences, food, wildlife, flora, culture, history, deep time, Journal, stories, static/standalone pages and media-rich UI. Existing social post/story/carousel/reel and video assets follow channel-specific permissions. Editorial Center remains the sole approval authority and the existing Timing OS distribution HOLD is not lifted by this policy.
+- Remove or suspend sufficiently identified disputed material promptly from controlled surfaces using the existing removal procedure below. Do not claim unattended removal, monitoring or release verification without evidence.
+
+The acquisition order below governs rights-compatible **release options**, not the universe or ranking of editorial research candidates.
 
 ## Acquisition order
 
