@@ -80,3 +80,9 @@
 
 .area-v3 .area-nav{grid-template-columns:repeat(auto-fit,minmax(0,1fr))}
 .area-v3 .area-v3-film .credit{z-index:2}
+
+/* Editorial macroareas: open photo spreads, no secondary navigation. */
+.area-editorial-clean .area-gallery{gap:16px}
+.area-editorial-clean .area-gallery-item:nth-child(5n+1){grid-column:1/-1}
+.area-editorial-clean .area-gallery-item:nth-child(5n+1) .photo{aspect-ratio:16/9}
+@media(max-width:680px){.area-editorial-clean .area-gallery{grid-template-columns:1fr;gap:12px}.area-editorial-clean .area-gallery-item .photo{aspect-ratio:4/3}}
