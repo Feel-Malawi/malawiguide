@@ -1,0 +1,88 @@
+{
+  "event_id": "africa-guide-photography-register-v3-reconciliation-20261213",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-13T09:43:57.290368+00:00",
+  "actor": "ChatGPT / Photography Override V3",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/blob/main/tools/build_image_rights_registry.py"
+  },
+  "idempotency_key": "africa-guide-photography-register-v3-reconciliation-20261213",
+  "state_after": "REGISTRY_SOURCE_RECONCILED_AND_TESTED_PUBLICATION_PENDING",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing source registry on main"
+  },
+  "hierarchy": {
+    "portfolio": "Feel Africa",
+    "project": "Feel Malawi",
+    "workstream": "Photography and Editorial Center",
+    "task": "V3 registry provenance reconciliation"
+  },
+  "evidence_refs": [
+    "https://github.com/mconforzi/HQ/blob/main/registry/project-events/ai-hq/africa-guide-photography-editorial-selection-owner-20261213.json",
+    "https://github.com/Feel-Malawi/malawiguide/blob/38ec96f2dd6d1a424391d31af023c65120a9a351/operations/2026-12-13-photo-quality-first-research-release.json",
+    "https://github.com/Feel-Malawi/malawiguide/blob/38ec96f2dd6d1a424391d31af023c65120a9a351/assets/images/conforzi/manifest.json"
+  ],
+  "detail": {
+    "parent_revision": "38ec96f2dd6d1a424391d31af023c65120a9a351",
+    "metrics": {
+      "records": 1243,
+      "missing_source": 25,
+      "missing_credit": 594,
+      "missing_credit_non_candidate": 0,
+      "archive_refs": 75,
+      "archive_unique_originals": 56,
+      "loose_image_refs": 41,
+      "html_entrypoints": 25,
+      "repeated_reference_groups": 140,
+      "mirror_mismatches": [
+        {
+          "map": "mgDestinationHeroV7",
+          "equal": false,
+          "missing_on_one_side": [
+            "liwondeCard"
+          ],
+          "different_values": []
+        }
+      ],
+      "research": {
+        "entities": 101,
+        "stays": 60,
+        "area_routes": 41,
+        "entity_with_candidates": 73,
+        "stays_with_candidates": 55,
+        "unique_candidate_urls": 563,
+        "preferred_reviewed": 3,
+        "existing_stay_photos": 7,
+        "licensed_gallery_photos": 3,
+        "rejected_non_subject_references": 5,
+        "source_caption_credits_recorded": 9
+      }
+    },
+    "decision_gate": "PASS scoped native CLI; 14 relevant source files",
+    "validation": "regenerate and --check PASS; unique refs; 75 exact owner archive mappings; six Likoma assets and responsive variants; all loose image metadata present; candidate release unchanged; all HTML noindex preserved",
+    "file_blob_sha": {
+      "tools/build_image_rights_registry.py": "349d82b69159b02693ab5e2432b2a8c05e015ecf",
+      "photo-pack/image-rights-register.json": "040523ddaa8c382e39d6b02631b02bd2b14a6f04",
+      "photo-pack/photo_manifest.json": "18fe9f73de01d9707c12164ec8d572762352d754",
+      "history.html": "3e3874c7c57b98c9f4619646b9e0b0bd1ac5be14",
+      "extraordinary-stories/index.html": "3fbf68468e24cd8d9055f7933e49159afe10a34b"
+    },
+    "scope_limits": "Static/source inventory only; repeated references are not proven duplicate visible placements. Owner source is an archive derivative with original digest/evidence, not a public third-party original URL. Source metadata does not clear reuse rights. No public media or deployment requested by this source-only commit.",
+    "timing_os": "HOLD unchanged",
+    "budget_eur": 0,
+    "remaining": [
+      "Canonical private Master V20 version guard and persistence",
+      "10 previously supplied hero origins plus 15 unmatched source reference images",
+      "Candidate author/rights and actual visual review",
+      "Exact-property inline photos, hero and supporting gallery gaps",
+      "Native browser/live deploy and Neon independent readback"
+    ]
+  },
+  "next_action": "Continue exact-subject selection and review existing 563 candidate URLs; integrate private Master after verified version guard. Verify current public deployment separately."
+}

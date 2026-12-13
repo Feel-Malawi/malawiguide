@@ -3,7 +3,8 @@
 Run: python tools/build_image_rights_registry.py --write
      python tools/build_image_rights_registry.py --find <source, asset or title>
 """
-import argparse,json,re,hashlib
+import argparse,json,re,hashlib,posixpath
+from collections import defaultdict
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit
@@ -11,6 +12,25 @@ ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'photo-pack/image-rights-register.json'
 MAPS=('photos','mgAllocation','mgCoverageExactV7','mgPhotoIntegrityExtraV7','mgOwnerPhotoV7','mgDestinationHeroV7','mgOwnerSlotsV7','mgOwnerCoverV7','mgOwnerMobileV7','fmAreaQualityPhotosV3')
 STATIC=('culture/masks-art/index.html','culture/the-unseen/index.html','deep-time/index.html','extraordinary-stories/index.html','flora.html','history.html','taste.html')
+LIKOMA_MANIFEST='assets/images/likoma-v3/media-manifest.json'
+OWNER_MANIFEST='assets/images/conforzi/manifest.json'
+OWNER_RELEASE='operations/CONFORZI-PHOTO-RELEASE.md'
+LEGACY_ENTRYPOINTS={'design-v5.html','design-v6.html'}
+MIRROR_ENTRYPOINTS={'design-v7.html'}
+
+def html_inputs():
+    return sorted(str(p.relative_to(ROOT).as_posix()) for p in ROOT.rglob('*.html') if not any(x.startswith('.') or x in {'node_modules','operations','tools'} for x in p.relative_to(ROOT).parts[:-1]))
+
+def asset_key(ref,asset):
+    if not asset:return ''
+    if asset.startswith(('http://','https://','//','data:')):return asset
+    document=ref.split(':',1)[0]
+    if asset.startswith('/'):return posixpath.normpath(asset.lstrip('/'))
+    if document.endswith('.html'):return posixpath.normpath(posixpath.join(posixpath.dirname(document),asset))
+    return posixpath.normpath(asset)
+
+def photographic(src):
+    return bool(src and not src.startswith(('data:','${','{{')) and not re.search(r'\.svg(?:[?#]|$)',src,re.I))
 def load_js_json(s,name):
     m=re.search(r'\bconst '+re.escape(name)+r'\s*=\s*(?:/\*.*?\*/)?',s)
     if not m:return None
@@ -35,13 +55,18 @@ def status(credit,licence,source):
     return 'REVIEW_REQUIRED'
 class FigureScan(HTMLParser):
     def __init__(self):
-        super().__init__(convert_charrefs=True);self.stack=[];self.items=[]
+        super().__init__(convert_charrefs=True);self.stack=[];self.items=[];self.loose=[];self.image_count=0;self.illustration_count=0
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
         if tag=='figure':self.stack.append({'images':[],'text':[],'links':[],'caption':False})
+        if tag=='img' and a.get('src'):
+            self.image_count+=1
+            if not photographic(a.get('src')):self.illustration_count+=1
+            item={k:a[k] for k in ('src','alt','data-source','data-credit','data-license','data-license-url','data-alternate','id') if k in a}
+            if self.stack:self.stack[-1]['images'].append(item)
+            else:self.loose.append(item)
         if not self.stack:return
         f=self.stack[-1]
-        if tag=='img':f['images'].append({k:a[k] for k in ('src','alt','data-source','data-alternate','id') if k in a})
         if tag=='figcaption':f['caption']=True
         if tag=='a' and f['caption'] and a.get('href'):f['links'].append(a['href'])
     def handle_endtag(self,tag):
@@ -77,16 +102,36 @@ def build():
         for keys,v in records(photo_map):
             if not (v.get('url') or v.get('path')):continue
             add('wildlife.html:photos:'+ '.'.join(keys),v.get('url') or v.get('path'),v.get('title') or v.get('caption') or '',v.get('author') or v.get('credit') or '',v.get('source') or v.get('sourceUrl') or '',v.get('license') or '',v.get('licenseUrl') or '',v.get('modification') or '')
-    for p in STATIC:
+    mirror_text=(ROOT/'design-v7.html').read_text()
+    mirror_audit=[]
+    for name in (*MAPS,'fmAreaV3LikomaPhotos'):
+        left=load_js_json(s,name);right=load_js_json(mirror_text,name)
+        missing=[] if not isinstance(left,dict) or not isinstance(right,dict) else sorted(set(left)^set(right))
+        different=[] if not isinstance(left,dict) or not isinstance(right,dict) else sorted(k for k in set(left)&set(right) if left[k]!=right[k])
+        mirror_audit.append({'map':name,'equal':left==right,'missing_on_one_side':missing,'different_values':different})
+    page_audit=[]
+    for p in html_inputs():
         parser=FigureScan();parser.feed((ROOT/p).read_text())
+        role='legacy_entrypoint' if p in LEGACY_ENTRYPOINTS else 'mirror_entrypoint' if p in MIRROR_ENTRYPOINTS else 'canonical_dynamic_entrypoint' if p in {'index.html','wildlife.html'} else 'static_page'
+        page_audit.append({'page':p,'role':role,'literal_image_tags':parser.image_count,'excluded_nonphotographic_or_unresolved_literal':parser.illustration_count,'loose_image_tags':len(parser.loose),'dynamic_render_qa_required':role!='static_page'})
+        if role in {'legacy_entrypoint','mirror_entrypoint'}:continue
         for i,f in enumerate(parser.items):
             credit=' '.join(x for x in f['text'] if x);links=f['links'];licence_url=next((x for x in links if 'creativecommons.org/' in x),'')
             licence=next(iter(re.findall(r'CC BY(?:-SA|-NC|-ND)*(?:\s+[0-9.]+)?(?:\s+(?:IGO|DE))?|CC0(?:\s+[0-9.]+)?|Public domain|Pexels License|Unsplash License',credit,re.I)),'')
             for j,im in enumerate(f['images']):
                 src=im.get('src','')
-                if not src or src.endswith('.svg'):continue
+                if not photographic(src):continue
                 source=im.get('data-source') or next((x for x in links if x.startswith('http') and 'creativecommons.org/' not in x),'')
                 add(p+':figure:'+str(i+1)+':image:'+str(j+1),src,im.get('alt',''),credit,source,licence,licence_url,'',{'all_caption_links':links,'alternate_asset':im.get('data-alternate',''),'figure_id':im.get('id','')})
+        for j,im in enumerate(parser.loose):
+            src=im.get('src','')
+            if not photographic(src):continue
+            add(p+':loose-image:'+str(j+1),src,im.get('alt',''),im.get('data-credit',''),im.get('data-source',''),im.get('data-license',''),im.get('data-license-url',''),'',{'placement_scope':'literal img outside figure; actual visible occurrence not certified'})
+    # Explicit Likoma manifest includes both responsive renditions under one identity.
+    likoma=json.loads((ROOT/LIKOMA_MANIFEST).read_text())['photos']
+    if likoma!=load_js_json(s,'fmAreaV3LikomaPhotos'):raise ValueError('Likoma manifest and canonical inline table differ')
+    for k,v in sorted(likoma.items()):
+        add(LIKOMA_MANIFEST+':'+k,'assets/images/likoma-v3/'+v['file'],v['alt'],v['author'],v['source'],v['license'],v['licenseUrl'],v.get('modifications',''),{'mobile_variant':'assets/images/likoma-v3/'+v['small'],'declared_sha256':v.get('sha256',''),'mobile_sha256':v.get('mobile_sha256',''),'source_kind':'EXTERNAL_SOURCE_RECORDED','placement_scope':'one manifest identity; responsive variants not separate photos'})
     # Prior candidate archive remains the acquisition source, not a second editable registry.
     prior=json.loads((ROOT/'photo-pack/photo_manifest.json').read_text())
     for v in prior.get('assets',[]):
@@ -96,11 +141,38 @@ def build():
         for c in entity.get('candidates',[]):
             u=c.get('image_url','')
             ref='photo-pack/photo_manifest.json:quality-first:'+entity['id']+':'+hashlib.sha256(u.encode()).hexdigest()[:16]
-            out.append({'reference':ref,'asset':u,'title':c.get('caption') or entity['name'],'credit':c.get('author') or '', 'source':c.get('source_page') or '', 'licence':'','licence_url':'','rights_state':'ACQUISITION_CANDIDATE_RECHECK','recorded_candidate_status':c.get('editorial_selection'),'evidence_scope':'Public source reference only; no permission inferred'})
+            out.append({'reference':ref,'asset':u,'title':c.get('caption') or entity['name'],'credit':c.get('author') or c.get('source_credit') or '', 'source':c.get('source_page') or '', 'licence':'','licence_url':'','rights_state':'ACQUISITION_CANDIDATE_RECHECK','recorded_candidate_status':c.get('editorial_selection'),'evidence_scope':'Public source reference only; no permission inferred'})
+    # SOURCE_PROVENANCE_V3: resolve archive metadata by exact asset, not by subject similarity.
+    archive=json.loads((ROOT/OWNER_MANIFEST).read_text())
+    archive_by_asset={v['url']:v for v in archive['assets'].values()}
+    archive_originals={v['key']:v for group in archive.get('originals',{}).values() for v in group}
+    archive_key_by_asset={v['url']:k for k,v in archive['assets'].items()}
+    for x in out:
+        if x['rights_state']!='OWNER_ARCHIVE_RELEASE_RECORDED':continue
+        a=archive_by_asset.get(x['asset'])
+        if not a:continue
+        k=archive_key_by_asset[x['asset']];o=archive_originals.get(k,{})
+        if o.get('sha256')!=a.get('sha256_original'):raise ValueError('Archive original digest mismatch: '+k)
+        x.update({'source':a.get('source') or x['source'],'source_kind':'PUBLISHER_ARCHIVE_DERIVATIVE','source_evidence':OWNER_MANIFEST+'#'+k,'release_evidence':OWNER_RELEASE,'archive_original_sha256':a.get('sha256_original',''),'declared_sha256':a.get('sha256_webp',''),'archive_original_reference':o.get('file',''),'credit':a.get('author') or x['credit'],'licence':a.get('license') or x['licence'],'licence_url':a.get('licenseUrl') or x['licence_url'],'evidence_scope':'Exact manifest asset and recorded archive release; original author and current bytes not independently certified'})
+    groups=defaultdict(list)
+    for x in out:
+        k=asset_key(x['reference'],x['asset'])
+        if k:groups[k].append(x)
+    # Carry existing source metadata to literal occurrences only if all known sources agree.
+    for k,g in groups.items():
+        known=[x for x in g if x['source'] and x['credit'] and x['rights_state']!='ACQUISITION_CANDIDATE_RECHECK']
+        tuples={(x['source'],x['credit'],x['licence'],x['licence_url']) for x in known}
+        if len(tuples)!=1:continue
+        v=known[0]
+        for x in g:
+            if ':loose-image:' not in x['reference'] or x['source'] or x['credit']:continue
+            for field in ('source','credit','licence','licence_url'):x[field]=v[field]
+            x['rights_state']=status(x['credit'],x['licence'],x['source']);x['metadata_from_reference']=v['reference'];x['evidence_scope']='Same exact asset reference; metadata copied, not a fresh clearance'
+    repeated=[{'asset_key':k,'references':sorted(x['reference'] for x in g),'candidate_references':sum(x['rights_state']=='ACQUISITION_CANDIDATE_RECHECK' for x in g),'scope':'repeated reference, not confirmed duplicate editorial placement'} for k,g in sorted(groups.items()) if len(g)>1]
     out.sort(key=lambda x:x['reference'])
     counts={}
     for x in out:counts[x['rights_state']]=counts.get(x['rights_state'],0)+1
-    return {'schema_version':1,'kind':'DERIVED_SOURCE_INVENTORY','policy':'photo-pack/RIGHTS_POLICY.md','canonical_inputs':['index.html','wildlife.html',*STATIC,'photo-pack/photo_manifest.json'],'scope_limits':['index.html is canonical; design-v7 mirrors its photo metadata','Static figure markup and enumerated JS tables (including wildlife rows and photos map) only, not exhaustive browser occurrences or raw repository history','No external rights, authorship, current asset availability or provider permission independently confirmed by this inventory','Rights requests and personal contact data must never be written to this public repository'],'unparsed_maps':unparsed,'record_count':len(out),'counts_by_state':counts,'records':out}
+    return {'schema_version':1,'kind':'DERIVED_SOURCE_INVENTORY','policy':'photo-pack/RIGHTS_POLICY.md','canonical_inputs':[*html_inputs(),LIKOMA_MANIFEST,OWNER_MANIFEST,OWNER_RELEASE,'photo-pack/photo_manifest.json'],'page_audit':page_audit,'mirror_map_audit':mirror_audit,'repeated_asset_groups':repeated,'scope_limits':['index.html is canonical; design-v7 mirrors its photo metadata','All HTML entrypoints inspected for literal photo markup; canonical dynamic tables and explicit media manifests enumerated. Legacy and mirror pages are audited but not double-counted. CSS backgrounds, dynamic runtime placement and raw repository history require separate QA','No external rights, authorship, current asset availability or provider permission independently confirmed by this inventory','Rights requests and personal contact data must never be written to this public repository'],'unparsed_maps':unparsed,'record_count':len(out),'counts_by_state':counts,'records':out}
 def main():
     parser=argparse.ArgumentParser();g=parser.add_mutually_exclusive_group(required=True);g.add_argument('--write',action='store_true');g.add_argument('--check',action='store_true');g.add_argument('--find')
     a=parser.parse_args();d=build()

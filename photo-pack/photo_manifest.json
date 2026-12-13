@@ -1589,12 +1589,14 @@
       "entities": 101,
       "stays": 60,
       "area_routes": 41,
-      "entity_with_candidates": 71,
-      "stays_with_candidates": 54,
-      "unique_candidate_urls": 555,
+      "entity_with_candidates": 73,
+      "stays_with_candidates": 55,
+      "unique_candidate_urls": 563,
       "preferred_reviewed": 3,
       "existing_stay_photos": 7,
-      "licensed_gallery_photos": 3
+      "licensed_gallery_photos": 3,
+      "rejected_non_subject_references": 5,
+      "source_caption_credits_recorded": 9
     },
     "entities": [
       {
@@ -1635,10 +1637,10 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
-            "editorial_selection": "CANDIDATE_REVIEW",
+            "visual_review": "REJECTED_BY_SOURCE_CAPTION",
+            "editorial_selection": "REJECTED_NON_SUBJECT_METADATA",
             "resolution_verified": null,
-            "placement_note": null,
+            "placement_note": "Generic UNESCO navigation/organization graphic; not documentary Cape Maclear photography. Retained as rejected research evidence.",
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
             "author": null
@@ -1651,10 +1653,10 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
-            "editorial_selection": "CANDIDATE_REVIEW",
+            "visual_review": "REJECTED_BY_SOURCE_CAPTION",
+            "editorial_selection": "REJECTED_NON_SUBJECT_METADATA",
             "resolution_verified": null,
-            "placement_note": null,
+            "placement_note": "Generic UNESCO navigation/organization graphic; not documentary Cape Maclear photography. Retained as rejected research evidence.",
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
             "author": null
@@ -1667,10 +1669,10 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
-            "editorial_selection": "CANDIDATE_REVIEW",
+            "visual_review": "REJECTED_BY_SOURCE_CAPTION",
+            "editorial_selection": "REJECTED_NON_SUBJECT_METADATA",
             "resolution_verified": null,
-            "placement_note": null,
+            "placement_note": "Generic UNESCO navigation/organization graphic; not documentary Cape Maclear photography. Retained as rejected research evidence.",
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
             "author": null
@@ -1683,10 +1685,10 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
-            "editorial_selection": "CANDIDATE_REVIEW",
+            "visual_review": "REJECTED_BY_SOURCE_CAPTION",
+            "editorial_selection": "REJECTED_NON_SUBJECT_METADATA",
             "resolution_verified": null,
-            "placement_note": null,
+            "placement_note": "Generic UNESCO navigation/organization graphic; not documentary Cape Maclear photography. Retained as rejected research evidence.",
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
             "author": null
@@ -1699,10 +1701,10 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
-            "editorial_selection": "CANDIDATE_REVIEW",
+            "visual_review": "REJECTED_BY_SOURCE_CAPTION",
+            "editorial_selection": "REJECTED_NON_SUBJECT_METADATA",
             "resolution_verified": null,
-            "placement_note": null,
+            "placement_note": "Generic UNESCO navigation/organization graphic; not documentary Cape Maclear photography. Retained as rejected research evidence.",
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
             "author": null
@@ -2017,7 +2019,8 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_credit": "Peace Parks Foundation (source-caption credit; individual photographer unknown)"
           },
           {
             "source_page": "https://www.peaceparks.org/protected-areas/nyika-vwaza-management-complex/",
@@ -2097,7 +2100,8 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_credit": "Peace Parks Foundation (source-caption credit; individual photographer unknown)"
           },
           {
             "source_page": "https://www.peaceparks.org/protected-areas/nyika-vwaza-management-complex/",
@@ -2113,7 +2117,8 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_credit": "Peace Parks Foundation (source-caption credit; individual photographer unknown)"
           },
           {
             "source_page": "https://www.peaceparks.org/protected-areas/nyika-vwaza-management-complex/",
@@ -3488,7 +3493,8 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_credit": "Jonathan Ramael (source filename credit)"
           },
           {
             "source_page": "https://www.zombaforestlodge.com/",
@@ -3926,6 +3932,22 @@
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null
+          },
+          {
+            "source_page": "https://greensafaris.com/galleries/kayamawa-lodge/main-area-kaya-mawa",
+            "image_url": "https://greensafaris.com/img/cms/galleries/photos/2-2013-05-149_max1500x1000.jpg",
+            "caption": "Kaya Mawa beachfront dining; property gallery",
+            "declared_dimensions": [
+              1500,
+              1000
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Recovered existing private review source; candidate only, no duplicate allocation; exact subject and native resolution to confirm",
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
             "author": null
@@ -4720,6 +4742,22 @@
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
             "author": null
+          },
+          {
+            "source_page": "https://www.tripadvisor.in/Hotel_Review-g667246-d27180152-Reviews-Pure_Likoma-Likoma_Island_Northern_Region.html",
+            "image_url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/68/6f/6e/caption.jpg?h=-1&s=1&w=700",
+            "caption": "Pure Likoma property architecture; original photographer to confirm",
+            "declared_dimensions": [
+              700,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Recovered existing private review source; candidate only, no duplicate allocation; exact subject and native resolution to confirm",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null
           }
         ],
         "existing_image": false
@@ -4752,7 +4790,8 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_credit": "Wim Werrelmann (source-caption credit)"
           },
           {
             "source_page": "https://sblmalawi.com/",
@@ -4768,7 +4807,8 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_credit": "Wim Werrelmann (source-caption credit)"
           },
           {
             "source_page": "https://sblmalawi.com/",
@@ -4784,7 +4824,8 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_credit": "Wim Werrelmann (source-caption credit)"
           },
           {
             "source_page": "https://sblmalawi.com/",
@@ -4848,7 +4889,8 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_credit": "Wim Werrelmann (source-caption credit)"
           },
           {
             "source_page": "https://sblmalawi.com/",
@@ -4864,7 +4906,8 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_credit": "Wim Werrelmann (source-caption credit)"
           }
         ],
         "existing_image": false
@@ -5874,6 +5917,22 @@
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
             "author": null
+          },
+          {
+            "source_page": "https://www.dedza-pottery.com/pottery-factory-tour",
+            "image_url": "https://static.wixstatic.com/media/3d0ab4_7fcd7d2e626448bd970cb6a2be64fcb3~mv2.jpg/v1/fill/w_805%2Ch_533%2Cq_90%2Cenc_avif%2Cquality_auto/3d0ab4_7fcd7d2e626448bd970cb6a2be64fcb3~mv2.jpg",
+            "caption": "Dedza Pottery factory workshop",
+            "declared_dimensions": [
+              805,
+              533
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Recovered existing private review source; candidate only, no duplicate allocation; exact subject and native resolution to confirm",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null
           }
         ],
         "existing_image": false
@@ -5992,7 +6051,24 @@
             "error": null
           }
         ],
-        "candidates": [],
+        "candidates": [
+          {
+            "source_page": "https://www.shanilsamarakoon.com/blogposts/2019/1/23/misuku-hills",
+            "image_url": "https://images.squarespace-cdn.com/content/v1/594e46141b631bec82272373/1548435918549-Q8AL1XWCJR8NNDN7A0V7/50485441_10157165991089379_5313587037276733440_o.jpg?format=1000w",
+            "caption": "Misuku Hills landscape; location-specific blog, author of image to confirm",
+            "declared_dimensions": [
+              1000,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Recovered existing private review source; candidate only, no duplicate allocation; exact subject and native resolution to confirm",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null
+          }
+        ],
         "existing_image": false
       },
       {
@@ -6125,6 +6201,22 @@
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
             "author": null
+          },
+          {
+            "source_page": "https://www.shirevalleyconservation.com/our-story",
+            "image_url": "https://static.wixstatic.com/media/4111cf_fbed2da817a24785b42ef7760ceaa19f~mv2.jpg/v1/fill/w_980%2Ch_450%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/4111cf_fbed2da817a24785b42ef7760ceaa19f~mv2.jpg",
+            "caption": "Lower Shire wetland sunset; exact Elephant Marsh viewpoint NOT verified",
+            "declared_dimensions": [
+              980,
+              450
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Recovered existing private review source; candidate only, no duplicate allocation; exact subject and native resolution to confirm",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null
           }
         ],
         "existing_image": false
@@ -6240,6 +6332,22 @@
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null
+          },
+          {
+            "source_page": "https://rewildingafrica.org.uk/investments/mwabvi-national-park-southern-malawi/",
+            "image_url": "https://rewildingafrica.org.uk/wp-content/uploads/2024/03/Low-res-IMG_7472-scaled.jpg",
+            "caption": "Mwabvi rocky river landscape; original resolution to confirm",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Recovered existing private review source; candidate only, no duplicate allocation; exact subject and native resolution to confirm",
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
             "author": null
@@ -6915,7 +7023,24 @@
             "error": "HTTPSConnectionPool(host='www.mangodrift.com', port=443): Read timed out. (read timeout=5)"
           }
         ],
-        "candidates": [],
+        "candidates": [
+          {
+            "source_page": "https://www.tripadvisor.com/Hotel_Review-g667246-d1576952-Reviews-Mango_Drift_Lodge_Hostel-Likoma_Island_Northern_Region.html",
+            "image_url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/27/30/ed/96/mango-drift-lodge.jpg?h=-1&s=1&w=1200",
+            "caption": "Mango Drift Lodge; original photographer to confirm",
+            "declared_dimensions": [
+              1200,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Recovered existing private review source; candidate only, no duplicate allocation; exact subject and native resolution to confirm",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null
+          }
+        ],
         "existing_image": false
       },
       {
@@ -9928,6 +10053,22 @@
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
             "author": null
+          },
+          {
+            "source_page": "https://greensafaris.com/kaya-mawa/ndomo-private-house.php",
+            "image_url": "https://greensafaris.com/img/processed/kaya-new/lodges/ndomo.jpg",
+            "caption": "Ndomo Private House lounge; official property reference",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Recovered existing private review source; candidate only, no duplicate allocation; exact subject and native resolution to confirm",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null
           }
         ],
         "existing_image": false
@@ -12345,6 +12486,11 @@
           "publication_state": "APPROVED_FOR_RELEASE"
         }
       ]
+    },
+    "reconciliation": {
+      "policy": "photo-pack/RIGHTS_POLICY.md",
+      "parent_manifest_blob": "88fc3d377f2380504aba2141823b77a077ab2ba0",
+      "scope": "Eight previously researched source-linked candidates reconciled into the existing quality-first manifest; five generic references rejected; source-caption credits do not constitute permission. No new public photo."
     }
   }
 }
