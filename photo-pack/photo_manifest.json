@@ -14168,7 +14168,7 @@
         "verification": "Thumbnails visually inspected; all 14 fetched and decoded; native fetched dimensions and SHA256 verified; distinct source URLs and byte hashes; no exact URL overlap with prior editorial assignments or live homepage source. Global perceptual duplicate audit not certified. No publication rights inferred."
       },
       "macroarea-owner-heroes-20261213": {
-        "status": "OWNER_APPROVED_SCOPED_WEBSITE_USE",
+        "status": "LIVE_VERIFIED_OWNER_SUPPLIED_WEBSITE_USE",
         "scope": "Eight supplied attachments; homepage and corresponding area hero; no third-party candidate release",
         "placements": {
           "home/v7/destination/cape-maclear": {
@@ -14186,9 +14186,10 @@
             "source_credit": "Project owner supplied this exact file and expressly instructed use on this website",
             "editorial_selection": "OWNER_VISUAL_APPROVED",
             "rights_status": "OWNER_SUPPLIED_USE_REQUEST; underlying author and copyright not independently verified",
-            "publication_state": "RELEASE_CANDIDATE",
+            "publication_state": "LIVE_VERIFIED",
             "object_position": "50% 56%",
-            "responsive_companion": "place/cape-maclear/article-hero"
+            "responsive_companion": "place/cape-maclear/article-hero",
+            "source_and_public_blob_parity": "PASS"
           },
           "home/v7/destination/nyika-national-park": {
             "entity_id": "nyika-national-park",
@@ -14205,9 +14206,10 @@
             "source_credit": "Project owner supplied this exact file and expressly instructed use on this website",
             "editorial_selection": "OWNER_VISUAL_APPROVED",
             "rights_status": "OWNER_SUPPLIED_USE_REQUEST; underlying author and copyright not independently verified",
-            "publication_state": "RELEASE_CANDIDATE",
+            "publication_state": "LIVE_VERIFIED",
             "object_position": "50% 78%",
-            "responsive_companion": "place/nyika-national-park/article-hero"
+            "responsive_companion": "place/nyika-national-park/article-hero",
+            "source_and_public_blob_parity": "PASS"
           },
           "home/v7/destination/livingstonia": {
             "entity_id": "livingstonia",
@@ -14224,9 +14226,10 @@
             "source_credit": "Project owner supplied this exact file and expressly instructed use on this website",
             "editorial_selection": "OWNER_VISUAL_APPROVED",
             "rights_status": "OWNER_SUPPLIED_USE_REQUEST; underlying author and copyright not independently verified",
-            "publication_state": "RELEASE_CANDIDATE",
+            "publication_state": "LIVE_VERIFIED",
             "object_position": "30% 64%",
-            "responsive_companion": "place/livingstonia/article-hero"
+            "responsive_companion": "place/livingstonia/article-hero",
+            "source_and_public_blob_parity": "PASS"
           },
           "home/v7/destination/zomba-plateau": {
             "entity_id": "zomba-plateau",
@@ -14243,9 +14246,10 @@
             "source_credit": "Project owner supplied this exact file and expressly instructed use on this website",
             "editorial_selection": "OWNER_VISUAL_APPROVED",
             "rights_status": "OWNER_SUPPLIED_USE_REQUEST; underlying author and copyright not independently verified",
-            "publication_state": "RELEASE_CANDIDATE",
+            "publication_state": "LIVE_VERIFIED",
             "object_position": "50% 55%",
-            "responsive_companion": "place/zomba-plateau/article-hero"
+            "responsive_companion": "place/zomba-plateau/article-hero",
+            "source_and_public_blob_parity": "PASS"
           },
           "home/v7/destination/nkhata-bay": {
             "entity_id": "nkhata-bay",
@@ -14262,9 +14266,10 @@
             "source_credit": "Project owner supplied this exact file and expressly instructed use on this website",
             "editorial_selection": "OWNER_VISUAL_APPROVED",
             "rights_status": "OWNER_SUPPLIED_USE_REQUEST; underlying author and copyright not independently verified",
-            "publication_state": "RELEASE_CANDIDATE",
+            "publication_state": "LIVE_VERIFIED",
             "object_position": "50% 62%",
-            "responsive_companion": "place/nkhata-bay/article-hero"
+            "responsive_companion": "place/nkhata-bay/article-hero",
+            "source_and_public_blob_parity": "PASS"
           },
           "home/v7/destination/dedza-mountain": {
             "entity_id": "dedza-mountain",
@@ -14281,9 +14286,10 @@
             "source_credit": "Project owner supplied this exact file and expressly instructed use on this website",
             "editorial_selection": "OWNER_VISUAL_APPROVED",
             "rights_status": "OWNER_SUPPLIED_USE_REQUEST; underlying author and copyright not independently verified",
-            "publication_state": "RELEASE_CANDIDATE",
+            "publication_state": "LIVE_VERIFIED",
             "object_position": "50% 63%",
-            "responsive_companion": "place/dedza-mountain/article-hero"
+            "responsive_companion": "place/dedza-mountain/article-hero",
+            "source_and_public_blob_parity": "PASS"
           },
           "home/v7/destination/nkhotakota-wildlife-reserve": {
             "entity_id": "nkhotakota-wildlife-reserve",
@@ -14300,9 +14306,10 @@
             "source_credit": "Project owner supplied this exact file and expressly instructed use on this website",
             "editorial_selection": "OWNER_VISUAL_APPROVED",
             "rights_status": "OWNER_SUPPLIED_USE_REQUEST; underlying author and copyright not independently verified",
-            "publication_state": "RELEASE_CANDIDATE",
+            "publication_state": "LIVE_VERIFIED",
             "object_position": "50% 57%",
-            "responsive_companion": "place/nkhotakota-wildlife-reserve/article-hero"
+            "responsive_companion": "place/nkhotakota-wildlife-reserve/article-hero",
+            "source_and_public_blob_parity": "PASS"
           },
           "home/v7/destination/senga-bay": {
             "entity_id": "senga-bay",
@@ -14319,11 +14326,15 @@
             "source_credit": "Project owner supplied this exact file and expressly instructed use on this website",
             "editorial_selection": "OWNER_VISUAL_APPROVED",
             "rights_status": "OWNER_SUPPLIED_USE_REQUEST; underlying author and copyright not independently verified",
-            "publication_state": "RELEASE_CANDIDATE",
+            "publication_state": "LIVE_VERIFIED",
             "object_position": "50% 58%",
-            "responsive_companion": "place/senga-bay/article-hero"
+            "responsive_companion": "place/senga-bay/article-hero",
+            "source_and_public_blob_parity": "PASS"
           }
-        }
+        },
+        "release_revision": "6304dd8a098fb32a1d62d7fbf9099500b389edf0",
+        "qa_run": "https://github.com/Feel-Malawi/malawiguide/actions/runs/49131122193",
+        "pages_build": "https://api.github.com/repos/Feel-Malawi/malawiguide/pages/builds/1461364175"
       }
     }
   }

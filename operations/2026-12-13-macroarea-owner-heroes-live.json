@@ -1,0 +1,41 @@
+{
+  "event_id": "africa-guide-macroarea-owner-heroes-live-20261213",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-13T16:03:54.316393+00:00",
+  "actor": "Project operator on explicit owner image-use instructions",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/6304dd8a098fb32a1d62d7fbf9099500b389edf0"
+  },
+  "idempotency_key": "africa-guide-macroarea-owner-heroes-live-20261213",
+  "state_after": "LIVE_VERIFIED",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49131122193",
+    "https://api.github.com/repos/Feel-Malawi/malawiguide/pages/builds/1461364175",
+    "https://feelmalawi.com/?v=6304dd8#/home"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing GitHub Pages"
+  },
+  "detail": {
+    "release_commit": "6304dd8a098fb32a1d62d7fbf9099500b389edf0",
+    "original_images": 8,
+    "original_hash_parity": "8/8",
+    "public_blob_parity": "12/12",
+    "browser_cases": "8/8",
+    "macroareas_each_entrypoint": 14,
+    "other_hero_changes": 0,
+    "registry_references": 1290,
+    "rights": "Exact files contributed by project owner with explicit instructions for website use; photographer and underlying copyright not independently verified; no third-party candidate release",
+    "noindex": "retained",
+    "timing_os": "HOLD unchanged",
+    "budget_eur": 0,
+    "temporary_private_drive_copies": "8 transfer-only copies moved to Trash; originals retained"
+  },
+  "next_action": "Read back production and sync existing Editorial Center and AI.HQ receipt."
+}
