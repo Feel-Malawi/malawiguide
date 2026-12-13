@@ -1,5 +1,5 @@
 
-/* V3 reference: inherits the existing Feel Malawi display face, palette and photographic card proportions. Scope is Likoma until owner visual acceptance. */
+/* V3 reference: inherits the existing Feel Malawi display face, palette and photographic card proportions. Applies to approved destination routes. */
 .fm-area-v2.area-v3{--area-gutter:clamp(20px,5vw,76px);overflow:clip;line-height:1.6}
 .area-v3 .area-hero h1{max-width:12ch;letter-spacing:-.06em}
 .area-v3 .area-hero-copy{padding-bottom:clamp(38px,8vh,105px)}
@@ -77,3 +77,6 @@
  .area-v3 .area-gallery-item:nth-child(3n+1) .photo{aspect-ratio:4/3}
 }
 @media print{.area-v3 .area-nav{display:none!important}.area-v3 .area-v3-journal{display:grid}}
+
+.area-v3 .area-nav{grid-template-columns:repeat(auto-fit,minmax(0,1fr))}
+.area-v3 .area-v3-film .credit{z-index:2}

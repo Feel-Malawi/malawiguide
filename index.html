@@ -680,11 +680,11 @@ function renderArea(m,d){
  if(dft.itineraries?.length)add('itineraries','Itineraries',wrap('itineraries','MAKE IT YOUR JOURNEY','A few days, at your own pace.',dft.itineraries.map(i=>`<article class="area-itinerary"><h3>${E(i.title)}</h3><ol>${i.days.map(([h,t])=>`<li><strong>${E(h)}</strong> — ${E(t)}</li>`).join('')}</ol></article>`).join('')+'<p class="area-note">Suggested independent itineraries, not confirmed transport or bookings.</p>'));
  const map=d.map?.(); if(map)add('map','Map',wrap('map','EXPLORE BY GEOGRAPHY','Find your way.',map));
  const gallery=uniqueFigures(m.gallery);if(gallery.length){add('gallery','Gallery',wrap('gallery','THROUGH THE LENS','The destination in photographs.',`<div class="area-gallery">${gallery.map((f,i)=>`<div class="area-gallery-item">${f}<button type="button" class="area-gallery-open" data-area-open="${i}" aria-label="Open photograph ${i+1}">Expand ↗</button></div>`).join('')}</div>${m.v3?'':'<p class="area-note">Photographic credits remain attached to each image. '+gallery.length+' distinct catalogue images in this gallery; more may be added after rights and subject checks.</p>'}<dialog class="area-dialog" aria-label="Destination photo gallery"><div class="area-lightbox-top"><span data-area-count></span><button type="button" data-area-close>Close</button></div><img data-area-full alt=""><p data-area-image-status class="area-note" role="status" hidden>Photograph temporarily unavailable.</p><div class="area-lightbox-bottom"><button type="button" data-area-prev aria-label="Previous photograph">←</button><div data-area-caption></div><button type="button" data-area-next aria-label="Next photograph">→</button></div></dialog>`));}
- if(m.v3&&m.film?.id&&/^\d+$/.test(m.film.id)){add('films','Films',wrap('films','ORIGINAL FILMS','See the island in motion.',d.filmCard(m.film)));}else if(m.film?.id&&/^\d+$/.test(m.film.id))add('films','Films',wrap('films','ORIGINAL FILMS','See the destination in motion.',`<p>${E(m.film.title)} — ${E(m.film.author)}</p><p>${X('https://vimeo.com/'+m.film.id,'Watch original film')}</p><p class="area-note">Original publisher link. No automatic third-party player load.</p>`));
+ if(m.v3&&m.film?.id&&/^\d+$/.test(m.film.id)){add('films','Films',wrap('films','ORIGINAL FILMS',(m.id==='likoma-island'?'See the island in motion.':'See the destination in motion.'),d.filmCard(m.film)));}else if(m.film?.id&&/^\d+$/.test(m.film.id))add('films','Films',wrap('films','ORIGINAL FILMS','See the destination in motion.',`<p>${E(m.film.title)} — ${E(m.film.author)}</p><p>${X('https://vimeo.com/'+m.film.id,'Watch original film')}</p><p class="area-note">Original publisher link. No automatic third-party player load.</p>`));
  if(dft.faq?.length)add('faq','FAQ',wrap('faq','BEFORE YOU GO','Frequently asked questions.',`<div class="area-faq">${dft.faq.map(([q,a])=>`<details><summary>${E(q)}</summary><p>${E(a)}</p></details>`).join('')}</div>`));
  const contact=d.contact?.();if(contact)add('contact','Contact',wrap('contact','LOCAL INFORMATION',m.v3?'Useful information.':'Useful contacts.',contact));
  if(m.related?.length)add('related','Explore further',wrap('related','CONTINUE EXPLORING','Beyond this destination.',`<div class="area-related area-tiles">${d.related(m.related)}</div>`));
- if(m.v3&&m.journal?.length){add('journal','Journal',wrap('journal','THE MALAWI EDIT','Stories from the island.',d.journalCards(m.journal)));}else if(m.journal?.length)add('journal','Journal',wrap('journal','THE MALAWI EDIT','Stories from the destination.',`<div class="area-list">${m.journal.map(j=>`<article><h3>${localLink(j.route,j.title)}</h3><p>${E(j.intro)}</p></article>`).join('')}</div>`));
+ if(m.v3&&m.journal?.length){add('journal','Journal',wrap('journal','THE MALAWI EDIT',(m.id==='likoma-island'?'Stories from the island.':'Stories from the destination.'),d.journalCards(m.journal)));}else if(m.journal?.length)add('journal','Journal',wrap('journal','THE MALAWI EDIT','Stories from the destination.',`<div class="area-list">${m.journal.map(j=>`<article><h3>${localLink(j.route,j.title)}</h3><p>${E(j.intro)}</p></article>`).join('')}</div>`));
  if(m.v3){add('ask','Ask Thandi','<section id="area-ask" class="area-cta">'+H('ASK THANDI','Make it your Malawi.')+'<p>Plan your journey to '+E(m.title)+'. Ask our team about transfers, accommodation or local experiences.</p><div class="area-actions"><a data-area-ask="'+E(m.id)+'" href="'+E(d.path('operators'))+'">Ask Thandi →</a>'+localLink('itineraries','Explore national itineraries →')+'</div></section>');}else add('ask','Ask Thandi',`<section id="area-ask" class="area-cta">${H('ASK THANDI','Make it your Malawi.')}<p>Need help with transfers, accommodation or local experiences? Include ${E(m.title)} and your travel dates in your enquiry.</p><div class="area-actions">${localLink('operators','Ask Thandi →')}${localLink('itineraries','Explore national itineraries →')}</div></section>`);
  const urls=[...new Set([...(m.sources||[]),...Object.values(sourceMap)].filter(U))];
  add('sources','Sources',wrap('sources','TRANSPARENCY','Sources & further reading.',`<p class="area-note">${dft.checked?'Research checkpoint '+E(dft.checked)+'. ':''}${m.review?'Editorial review required. ':''}Verify current travel, transfer and health information before departure.</p><ul class="area-sources">${urls.map(s=>`<li>${X(s,m.sourceLabels?.[s]||new URL(s).hostname.replace(/^www\./,''))}</li>`).join('')}</ul><div class="area-actions"><button type="button" data-area-print>Print / save guide</button></div>`));
@@ -731,9 +731,21 @@ function fmAreaV3Configure(m,d,x,t,res){
  d.stays=fmAreaV3StayCards;
  d.contact=()=>fmAreaV3UsefulLinks(m.title);
  d.foodCards=fmAreaV3FoodCards;
- d.journalCards=fmAreaV3JournalCards;
- d.filmCard=fmAreaV3FilmCard;
+ d.journalCards=js=>fmAreaV3JournalCards(js,m.id);
+ d.filmCard=f=>fmAreaV3FilmCard(f,fmAreaV3Photo('boats'));
 }
+function fmAreaV3Shared(m,d){
+ m.v3=true;
+ d.stays=fmAreaV3StayCards;
+ d.foodCards=fmAreaV3FoodCards;
+ d.journalCards=js=>fmAreaV3JournalCards(js,m.id);
+ d.filmCard=f=>fmAreaV3FilmCard(f,m.hero);
+ d.contact=()=>{
+ const links=[['Destination information','Original tourism and local information',m.sources?.[0]],['Travel health','Current official guidance before travel','https://wwwnc.cdc.gov/travel/destinations/traveler/none/malawi'],['Plan your trip','Transport and suggested journeys',path('itineraries')],['Local advice','Contact our destination concierge',path('operators')]];
+ return '<div class="area-v3-useful">'+links.filter(([h,p,u])=>typeof u==='string'&&u).map(([h,p,u])=>'<a '+(h==='Local advice'?'data-area-ask="'+esc(m.id)+'" ':'')+'href="'+esc(u)+'" '+(u.startsWith('https://')?'target="_blank" rel="noopener noreferrer"':'')+'><strong>'+esc(h)+'</strong><span>'+esc(p)+'</span><b aria-hidden="true">↗</b></a>').join('')+'</div>';
+ };
+}
+
 function fmAreaV3StayCards(ns){
  return '<div class="area-v3-stays">'+ns.map(n=>{
   const x=names[n],s=mgStaySelection[n];if(!x||!s)return '';
@@ -742,21 +754,21 @@ function fmAreaV3StayCards(ns){
  }).join('')+'</div>';
 }
 function fmAreaV3FoodCards(fs){
- return '<div class="area-v3-stays">'+fs.map(f=>'<article class="area-v3-stay"><div class="area-v3-stay-copy"><span class="area-v3-small">'+esc(f.location||f.address||'Likoma Island')+'</span><h3>'+(f.id?link('restaurant/'+f.id,esc(f.name),''):esc(f.name))+'</h3><p>'+esc(f.description)+'</p><div class="area-v3-card-links">'+ext(f.url,'Operator information','')+'</div></div></article>').join('')+'</div>';
+ return '<div class="area-v3-stays">'+fs.map(f=>'<article class="area-v3-stay"><div class="area-v3-stay-copy"><span class="area-v3-small">'+esc((f.nearby?'Wider area · ':'')+(f.location||f.address||'Local listing'))+'</span><h3>'+(f.id?link('restaurant/'+f.id,esc(f.name),''):esc(f.name))+'</h3><p>'+esc(f.description)+'</p><div class="area-v3-card-links">'+ext(f.url,'Operator information','')+'</div></div></article>').join('')+'</div>';
 }
 function fmAreaV3UsefulLinks(title){
  const l=[['Likoma Express','Current sailings, landing points and passenger enquiries','https://www.likomaexpress.com/schedules'],['Ilala ferry','Operator information and current arrangements','https://www.malawitourism.com/transport/ilala-malawi-shipping-company/'],['Visitor information','Tourism information for Likoma and Chizumulu','https://visitmalawi.mw/likoma-and-chizumulu-islands/'],['Travel health','Official guidance before travel','https://wwwnc.cdc.gov/travel/destinations/traveler/none/malawi']];
  return '<div class="area-v3-useful">'+l.map(([h,p,u])=>'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer"><strong>'+esc(h)+'</strong><span>'+esc(p)+'</span><b aria-hidden="true">↗</b></a>').join('')+'</div><p class="area-note">For ferry assistance, Likoma Express lists <a href="tel:+265995135099">+265 995 135 099</a>. Confirm the actual sailing and landing point before departure.</p>';
 }
-function fmAreaV3JournalCards(js){
+function fmAreaV3JournalCards(js,areaId){
  return '<div class="area-tiles area-v3-journal">'+js.map(j=>{
-  let f=j.id==='island'?fmAreaV3Photo('shore'):j.id==='ilala-journey'?mgSlot('place/likoma-island/detail/likoma-ferry','likoma-ferry','Likoma Island'):j.id==='lake-islands'?fmAreaV3Photo('boats'):mgSlot(j.route+'/hero',j.photo);
+  let f=areaId==='likoma-island'&&j.id==='island'?fmAreaV3Photo('shore'):areaId==='likoma-island'&&j.id==='ilala-journey'?mgSlot('place/likoma-island/detail/likoma-ferry','likoma-ferry','Likoma Island'):areaId==='likoma-island'&&j.id==='lake-islands'?fmAreaV3Photo('boats'):mgSlot(j.route+'/hero',j.photo);
   const has=window.FMAreaV2.usable(f);
   return '<article class="area-tile'+(has?'':' no-visual')+'"><div class="area-tile-visual">'+(has?f:'')+'<h3><a href="'+esc(path(j.route))+'">'+esc(j.title)+'</a></h3></div><p>'+esc(j.intro)+'</p></article>';
  }).join('')+'</div>';
 }
-function fmAreaV3FilmCard(f){
- return '<div class="area-v3-film">'+fmAreaV3Photo('boats')+'<div class="area-v3-film-copy"><span class="area-kicker">ORIGINAL FILM</span><h3>'+esc(f.title)+'</h3><p>'+esc(f.author)+'</p><a class="area-v3-film-play" href="https://vimeo.com/'+esc(f.id)+'" target="_blank" rel="noopener noreferrer">Watch original film ↗</a></div></div>';
+function fmAreaV3FilmCard(f,photo){
+ return '<div class="area-v3-film">'+(window.FMAreaV2.usable(photo)?photo:'')+'<div class="area-v3-film-copy"><span class="area-kicker">ORIGINAL FILM</span><h3>'+esc(f.title)+'</h3><p>'+esc(f.author)+'</p><a class="area-v3-film-play" href="https://vimeo.com/'+esc(f.id)+'" target="_blank" rel="noopener noreferrer">Watch original film ↗</a></div></div>';
 }
 function fmAreaV3LocalPins(rows){
  if(!fmAreaV3LikomaActive())return rows;
@@ -776,7 +788,7 @@ document.addEventListener('click',function(e){
  try{sessionStorage.setItem('fm-area-enquiry',a.dataset.areaAsk)}catch{}
 });
 function fmAreaV3EnquiryContext(){
- try{const id=sessionStorage.getItem('fm-area-enquiry');sessionStorage.removeItem('fm-area-enquiry');const x=seed.find(p=>p.id===id&&p.cat!=='Stays');return x?'Destination: '+x.name:''}catch{return ''}
+ try{const id=sessionStorage.getItem('fm-area-enquiry');sessionStorage.removeItem('fm-area-enquiry');const x=seed.find(p=>p.id===id&&p.cat!=='Stays');return x?'Destination: '+x.name:id==='cape-maclear-mangochi'?'Destination: Cape Maclear & Mangochi':''}catch{return ''}
 }
 
 function fmAreaV2Group(x){
@@ -820,7 +832,7 @@ function fmAreaV2Page(x){
  const journal=[...features.filter(j=>j.related?.includes(x.name)).map(j=>({...j,route:'story/'+j.id})),...thandiArticles.filter(j=>j.related?.includes(x.name)).map(j=>({...j,route:'thandi-article/'+j.id}))];
  const model={id:x.id,title:x.name,region:x.region,category:x.cat,description:x.desc,intro:[t[0]||x.desc],stayFeature:x.name==='Mangochi & Boadzulu Island'?mgConforziFeature():'',facts:[['Region',x.region],['Destination type',x.cat]],chapters:sections,hero,panorama:x.id==='likoma-island'?photo('likoma-secondary'):'',gallery:detail,stays,food,journal,film:mg76DestinationFilms[x.name],related:related.filter(n=>names[n].cat!=='Stays'),sources:[x.url,...(res.sources||[])],draft,review:false};
  const dependencies={path,photo,save:()=>saveBtn(x.id),stays:ns=>mgStayRailV7(ns,false,'Accommodation'),related:ns=>ns.map(fmAreaV2RelatedCard).join(''),contact:()=>mgContactBlockV7(x.id)+preservedActions,map:()=>{const mapped=mgMapData();return mapped.length?mgAttractionMap():ext('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(x.name+' Malawi'),'Find by name in Google Maps','btn');}};
- if(x.id==='likoma-island')fmAreaV3Configure(model,dependencies,x,t,res);
+ fmAreaV3Shared(model,dependencies);if(x.id==='likoma-island')fmAreaV3Configure(model,dependencies,x,t,res);
  return window.FMAreaV2.renderArea(model,dependencies);
 }
 
@@ -830,7 +842,7 @@ function fmAreaV2Region(){
  const food=Object.entries(mgFoodDetailsV7).filter(([id,f])=>['Cape Maclear','Mangochi','Monkey Bay'].includes(f.location)).map(([id,f])=>({...f,id}));
  const hero=mgPhotoIntegrityEntityV7(names['Mangochi & Boadzulu Island'],'region/cape-maclear-mangochi/hero',true);
  const m={id:'cape-maclear-mangochi',title,category:'Lake & islands',region:'South',description:'From the granite headlands of Cape Maclear to the sandy beaches of the Mangochi lakeshore.',intro:['Cape Maclear is the gateway to Lake Malawi National Park and its islands. Monkey Bay is a working port; the Mangochi lakeshore offers a contrasting stretch of beaches, private homes and resorts.'],chapters:[{id:'planning',title:'One region, distinct places.',kicker:'TRAVEL PLANNING',paragraphs:['Allow time for travel between the lakeshore and Cape Maclear. Check current road and boat arrangements, and local freshwater health guidance.']}],hero,stays,stayFeature:mgSouthLakeConforzi()+mgSouthLakeIndependentFeature(),food,related:places.map(x=>x.name),gallery:[],sources:['https://www.malawitourism.com/regions/south-malawi/mangochi-lakeshore/','https://whc.unesco.org/en/list/289/'],review:false};
- return window.FMAreaV2.renderArea(m,{path,photo:()=>'',stays:ns=>mgStayRailV7(ns,false,'Accommodation'),related:ns=>ns.map(fmAreaV2RelatedCard).join(''),map:()=>mgMapData().length?mgAttractionMap():link('attractions','See national map','btn')});
+ const d={path,photo:()=>'',stays:ns=>mgStayRailV7(ns,false,'Accommodation'),related:ns=>ns.map(fmAreaV2RelatedCard).join(''),map:()=>mgMapData().length?mgAttractionMap():link('attractions','See national map','btn')};fmAreaV3Shared(m,d);return window.FMAreaV2.renderArea(m,d);
 }
 
 function place(id){const areaEntity=seed.find(p=>p.id===id&&p.cat!=="Stays");if(areaEntity&&window.FMAreaV2)return fmAreaV2Page(areaEntity);if(id==='mvuu-lodge-camp')id='mvuu-lodge';let x=seed.find(p=>p.id===id);if(!x)return notFound();let t=editorial[x.name],isStay=x.cat==='Stays';const researched=mgResearch[x.name];let nearby=researched?researched.related.map(n=>names[n]).filter(Boolean).slice(0,5):seed.filter(y=>y.id!==id&&y.region===x.region&&(isStay?y.cat!=='Stays':y.cat==='Stays')).slice(0,3);let p=photoFor[x.name],gallery=x.name==='Liwonde National Park'?mgSlot(mgPage()+'/detail/elephant','elephant'):x.name==='Likoma Island'?mgSlot(mgPage()+'/detail/cathedral','cathedral')+mgSlot(mgPage()+'/detail/likoma-ferry','likoma-ferry'):x.name==='Nkhata Bay'?mgSlot(mgPage()+'/detail/ferry-harbour','ferry-harbour'):'';let u=new URL(x.url);let exactProvider=isStay&&x.url!==stay&&!/malawitourism\.com|africaguide\.com/i.test(x.url);return article({title:x.name,intro:x.desc,photo:p,eyebrow:x.cat+' / '+(x.country==='Mozambique'?'Mozambique':x.region+' Malawi'),sections:[[isStay?'The setting':'The story',t[0]],[isStay?'The experience':'What to see & do',t[1]],['Plan your visit',t[2]],...(researched?.sections||[])],sourceList:[...new Set([x.url,...(researched?.sources||[])])],related:nearby.map(y=>y.name),back:isStay?'stay':'discover',after:mgConforziMedia[id]?mgConforziGallery(id):x.name==='Mangochi & Boadzulu Island'?mgConforziFeature():'',extra:`${isStay&&mgStaySelection[x.name]?.airbnb?mgReferralLink(mgStaySelection[x.name].airbnb,'View Airbnb listing & photos','btn',x.id,'airbnb'):''}${x.name==='Mvuu Lodge'?`<div class="notice">Looking for the separate camp? ${link('place/mvuu-camp','Compare Mvuu Camp →','link')}</div>`:x.name==='Mvuu Camp'?`<div class="notice">Compare the separate lodge: ${link('place/mvuu-lodge','Mvuu Lodge →','link')}</div>`:''}${gallery}${mgContactBlockV7(id)}${isStay?mgStayPracticalV7(x)+`<div class="mg-property-source">${mgLodgeGalleryLink(x)}</div>`:''}<div class="notice">${x.own?'Publisher affiliation: this property belongs to the guide’s promoters. ':''}${isStay?'Check the operator for actual rooms, rates and availability. ':''}This is an editorial listing, not a verified personal review. ${isStay&&!mgConforziMedia[id]?'Regional images are labelled and are not photographs of the accommodation. Open the operator’s original gallery for property-specific images.':''}</div><div class="tools" style="flex-wrap:wrap">${saveBtn(x.id)}${mgReferralLink(u.href,exactProvider?'Visit provider & gallery':'Visit source / directory','btn solid',id,exactProvider?'provider':'source')}${ext('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(x.name+' Malawi'),'View map','btn')}</div>`})}

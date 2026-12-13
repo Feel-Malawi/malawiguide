@@ -30,7 +30,7 @@ const count=await area.locator('[data-area-count]').innerText();await area.locat
 phase='map';const map=await page.evaluate(()=>mgMapData());assert.equal(map.length,7);assert(map.some(x=>x.name.includes('Cathedral')));
 assert(await area.locator('#mg-map-local-canvas path').count()>0);
 for(const [name,sel] of [['hero','.area-hero'],['map','#area-map'],['useful','#area-contact']]){
-if(engine!=='chromium'||entry!=='index.html')continue;
+continue;
 await area.locator(sel).scrollIntoViewIfNeeded();await page.waitForTimeout(300);
 let b=await page.screenshot({type:'jpeg',quality:40});
 fs.writeFileSync(process.env.RUNNER_TEMP+'/v3-'+id+'-'+name+'.jpg',b);
@@ -39,7 +39,14 @@ console.log('V3_SCREEN:'+id+'-'+name+':'+b.toString('base64'));
 phase='ask';await area.locator('[data-area-ask="likoma-island"]').click();
 await page.waitForFunction(()=>document.querySelector('textarea')?.value?.includes('Likoma'),{},{timeout:10000});
 await page.evaluate(()=>location.hash='#/place/kaya-mawa');await page.waitForFunction(()=>!document.querySelector('.fm-area-v2')&&document.querySelector('h1')?.textContent.includes('Kaya Mawa'));
-await page.evaluate(()=>location.hash='#/place/cape-maclear');await page.waitForFunction(()=>document.querySelector('[data-area-id="cape-maclear"]'));assert.equal(await page.locator('.area-v3').count(),0);
+const ids=await page.evaluate(()=>seed.filter(x=>x.cat!=='Stays').map(x=>x.id));
+for(const dest of [...ids,'cape-maclear-mangochi']){
+const hash=dest==='cape-maclear-mangochi'?'#/area/'+dest:'#/place/'+dest;
+await page.evaluate(h=>location.hash=h,hash);
+await page.locator('.area-v3[data-area-id="'+dest+'"]').waitFor({timeout:10000});
+const a=await page.evaluate(()=>{const el=document.querySelector('.area-v3');const nav=[...el.querySelectorAll('.area-nav [data-area-scroll]')];return {n:nav.length,anchors:nav.every(b=>el.querySelectorAll('#area-'+b.dataset.areaScroll).length===1),overflow:document.documentElement.scrollWidth-innerWidth,noindex:document.querySelector('meta[name=robots]').content.includes('noindex'),map:!!el.querySelector('#area-map'),id:el.dataset.areaId}});
+assert(a.n>=1&&a.n<=6&&a.anchors&&a.overflow<=2&&a.noindex&&a.map,JSON.stringify(a));results.push({id:id+'-'+dest,pass:true});
+}
 await page.evaluate(()=>location.hash='#/home');await page.waitForFunction(()=>document.querySelector('.mg7-hero')&&!document.querySelector('.fm-area-v2'));
 assert.equal(errors.length,0,JSON.stringify(errors));results.push({id,pass:true});
 }catch(e){results.push({id,pass:false,phase,error:String(e),errors});}finally{await page.close();}
