@@ -1,0 +1,80 @@
+{
+  "event_id": "africa-guide-live-ttt-recovery-20261213",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-13T01:13:02.890134+00:00",
+  "actor": "ChatGPT / OVERALL CONTROL",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/a2971ac011f39f849a2c201ca3e55b099d1ca09f"
+  },
+  "idempotency_key": "africa-guide-live-ttt-recovery-20261213",
+  "parent_event_id": "africa-guide-live-weather-camera-recovery-20261212",
+  "state_after": "WEATHER_LIVE_VERIFIED_CAMERA_CONTROL_CANDIDATE_TESTED_AUTONOMY_BLOCKED",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49049526947",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49049546550",
+    "https://github.com/mconforzi/HQ/actions/runs/49047070523",
+    "https://www.metmalawi.gov.mw/products/daily-forecast/"
+  ],
+  "detail": {
+    "weather": {
+      "commit": "a2971ac011f39f849a2c201ca3e55b099d1ca09f",
+      "snapshot_blob": "40d3adf879047f0c2318ef03167aaa5aafceb39b",
+      "pages_build": 1459446361,
+      "public_exact": true,
+      "locations": 16,
+      "records": 1168,
+      "model_init_at": "2026-12-12T18:00:00Z",
+      "fetched_at": "2026-12-13T01:09:24.822099Z",
+      "request_id": "gfs-20261213-02CAT",
+      "run_id": 49049526947,
+      "job_id": 150874962841,
+      "official_forecast": "13 December bulletin latest on public DCCMS daily listing; previous verified data unchanged",
+      "cap_status": "current warning listing inaccessible, previous alert timestamps preserved; not all-clear"
+    },
+    "camera": {
+      "qa_run": 49049546550,
+      "activation_modes_passed": 4,
+      "revocation_pointer_passed": 3,
+      "keyboard_fallback_passed": 1,
+      "observed_failure": "Chromium mobile trusted pointer event not delivered to footer button; no click event recorded, storage remains enabled, keyboard revokes",
+      "change": "Move existing disable and privacy controls before the video list, 44px target with touch-action manipulation, same player code and consent gates. JS syntax checked; final real browser run pending",
+      "provider_playback": "NOT_VERIFIED"
+    },
+    "automation": {
+      "id": "Automation_19b7375babec8191acfc5bdc09cc03f2",
+      "schedule": "every two hours CAT unchanged",
+      "last_unattended_run": "6e0f334a-eb44-8328-abbc-c6c63f54a434",
+      "last_unattended_result": "BLOCKED at discovery, no actual provider calls",
+      "deterministic_cutover": "BLOCKED, existing workflow has no authorized Gmail/private HQ runtime credentials; standard GITHUB_TOKEN repository scope; no new secret added or cadence duplicated"
+    },
+    "prior_sync": {
+      "neon_run": 49047070523,
+      "source_events": 1541,
+      "mirror_id_parity": true,
+      "replay_inserted": 0,
+      "entanglement_run": 49047073167,
+      "state": "success"
+    },
+    "decision_gates": {
+      "feel-malawi-domain-launch": "africa-guide-feel-malawi-domain-launch-owner-20261208",
+      "editorial-first-timing-launch": "africa-guide-editorial-first-timing-launch-hold-owner-20261210",
+      "malawi-live-deterministic-executor": "africa-guide-live-deterministic-weather-owner-20261208",
+      "website-media-autoplay": "africa-guide-website-media-autoplay-owner-20261208"
+    },
+    "constraints": {
+      "noindex": true,
+      "timing_os": "HOLD except weather",
+      "editorial_center": "untouched",
+      "net_github_usd": 0
+    }
+  },
+  "next_action": "Verify public camera control and real pointer/tap in four browser modes; restore existing unattended runtime or authorize least-privilege deterministic runtime gate access, no parallel scheduler."
+}
