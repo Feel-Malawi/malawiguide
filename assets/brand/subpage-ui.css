@@ -233,3 +233,18 @@ body[data-fm-static="editorial"] .hero:has(>figure):not(.fm-food .hero)>div:has(
  #app[data-fm-editorial-v3="edition"] .edition-full>.edition-photo .photo{aspect-ratio:4/3}
  body[data-fm-static="editorial"] .hero:has(>figure):not(.fm-food .hero)>figure :is(img,.photo-frame){max-height:55svh}
 }
+
+/* Scoped WebKit mobile regression repair: Giving Back photo strip previously styled only on Home. */
+#app[data-fm-editorial-v3="giving-back"] .fm-give-inner,
+#app[data-fm-editorial-v3="giving-back"] .fm-give-head>*{min-width:0;max-width:100%}
+#app[data-fm-editorial-v3="giving-back"] .fm-give-photo-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:0 0 28px}
+#app[data-fm-editorial-v3="giving-back"] .fm-give-photo-strip figure{min-width:0;margin:0}
+#app[data-fm-editorial-v3="giving-back"] .fm-give-photo-strip img{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+#app[data-fm-editorial-v3="giving-back"] .fm-give-photo-strip figcaption{font-size:10px;line-height:1.45;overflow-wrap:anywhere;margin-top:8px}
+#app[data-fm-editorial-v3="giving-back"] .fm-give-photo-strip figcaption strong{display:block;font-size:13px}
+#app[data-fm-editorial-v3="restaurant"] .mg7-article-text .tools{flex-wrap:wrap;min-width:0;max-width:100%}
+#app[data-fm-editorial-v3="restaurant"] .mg7-article-text :is(.tools a,.mg-contact-action){white-space:normal;max-width:100%;overflow-wrap:anywhere}
+@media(max-width:680px){
+ #app[data-fm-editorial-v3="giving-back"] .fm-give-photo-strip{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ #app[data-fm-editorial-v3="giving-back"] .fm-give-head,#app[data-fm-editorial-v3="giving-back"] .fm-give-grid{grid-template-columns:minmax(0,1fr)}
+}
