@@ -1,0 +1,89 @@
+{
+  "event_id": "africa-guide-subpages-editorial-v3-live-verified-20261213",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-13T11:44:26.598Z",
+  "actor": "ChatGPT / Subpages V3 TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/03be1879dabd134046ce8e8cfe7091b92af96235"
+  },
+  "idempotency_key": "africa-guide-subpages-editorial-v3-live-verified-20261213",
+  "parent_event_id": "africa-guide-subpages-editorial-v3-qa-recovery-20261213",
+  "state_after": "UI_LIVE_VERIFIED_EDITORIAL_MEDIA_INCOMPLETE",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing GitHub Pages main / https://feelmalawi.com"
+  },
+  "hierarchy": {
+    "portfolio": "Feel Africa",
+    "project": "Feel Malawi",
+    "workstream": "Website UI",
+    "task": "Global non-area subpages and article redesign"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49103015330",
+    "https://github.com/Feel-Malawi/malawiguide/commit/8315087b4d905ee6b6d34a1470e29341082eae20",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49104892950",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49105113746"
+  ],
+  "detail": {
+    "scope": "Only two shared UI blobs integrated via non-force atomic update; no photo/content, homepage, Area Pages or scheduler modifications. No staging workflow merged into main.",
+    "blobs": {
+      "css": "91d79c5e3da5569c1a25dce2720c269d2e9322a4",
+      "js": "b393ad81878404ae7364e9bb6fb2f59a4c1fda34"
+    },
+    "base": "0f826528def0b9bf0b246cd13e8097dffbf0e78a",
+    "release": "03be1879dabd134046ce8e8cfe7091b92af96235",
+    "provider": {
+      "initial_build": 1460730786,
+      "initial_workflow": 49104829819,
+      "initial_result": "Jekyll build passed; deployment cancelled by concurrent main update",
+      "superseding_commit": "8315087b4d905ee6b6d34a1470e29341082eae20",
+      "build": 1460732168,
+      "result": "built",
+      "built_at": "2026-12-13T11:39:40Z"
+    },
+    "qa": {
+      "staged": {
+        "run": 49103015330,
+        "total": 300,
+        "passed": 300,
+        "overflow": 0
+      },
+      "live": {
+        "run": 49105113746,
+        "job": 151051836162,
+        "total": 196,
+        "passed": 196,
+        "overflow": 0,
+        "public_asset_http_200_exact_blob": 2,
+        "scope": "Chromium/WebKit desktop/mobile; external requests blocked; no physical Safari/iPhone or full visual signoff"
+      }
+    },
+    "photo_audit": {
+      "register_blob": "d534d72647e31f9f96089de06ccdb71731176b7c",
+      "records": 1251,
+      "missing_source": 25,
+      "missing_credit": 589,
+      "published_journal_articles": 9,
+      "journal_articles_without_photo_key": 8,
+      "static_journal_articles_without_visible_figures": 9,
+      "representative_dynamic_gaps": {
+        "story_lake": 1,
+        "thandi_lake_islands": 0,
+        "restaurant_21_grill": 0,
+        "kaya_mawa": 0,
+        "nyika_edition": 1,
+        "giving_back": 4
+      },
+      "limit": "DOM audit not proof of actual remote photo failures or rights. No unrelated substitute or duplicate allocation; existing canonical Editorial Center owns approvals."
+    },
+    "budget": "EUR 0 net observed; public standard QA runner, no new paid service. Timing OS HOLD and noindex retained.",
+    "neon_identity": "Verified personal free org/project/branch using authorized Composio account; import/readback pending."
+  },
+  "next_action": "Complete exact-subject unique photograph assignments and generated static article media using existing Editorial Center and register; visually review real images and native iPhone; finish canonical mirror reconciliation."
+}
