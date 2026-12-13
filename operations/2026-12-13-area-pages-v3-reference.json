@@ -1,0 +1,136 @@
+{
+  "event_id": "africa-guide-area-pages-v3-reference-20261213",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-13T08:45:08.103832+00:00",
+  "actor": "ChatGPT / Area Pages V3",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/fd18f6182b4c7f23ad4bdb9100ba63eef9aedae0"
+  },
+  "idempotency_key": "africa-guide-area-pages-v3-reference-20261213",
+  "state_after": "LIKOMA_V3_REFERENCE_STAGED_BROWSER_VERIFIED_EDITORIAL_AND_OWNER_ACCEPTANCE_PENDING",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing GitHub Pages / feelmalawi.com"
+  },
+  "hierarchy": {
+    "portfolio": "Feel Africa",
+    "project": "Feel Malawi",
+    "workstream": "Website UI",
+    "task": "Area Pages V3"
+  },
+  "evidence_refs": [
+    "https://github.com/mconforzi/HQ/blob/main/registry/project-events/ai-hq/africa-guide-area-pages-v3-owner-20261213.json",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49088061333",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49088485912",
+    "https://github.com/Feel-Malawi/malawiguide/tree/qa/area-pages-v3-likoma-20261213"
+  ],
+  "detail": {
+    "scope": "Likoma only; actual browser verification of catalogue-based code, full private editorial draft rendered in existing Editorial Center; not released",
+    "staging_commit": "fd18f6182b4c7f23ad4bdb9100ba63eef9aedae0",
+    "production_before_checkpoint": "3edea4d9dfc64348c8f69775ead008cc138a0c1d",
+    "source_regression": {
+      "index.html": {
+        "home": true,
+        "60_stays": true,
+        "39_area_routes": true,
+        "regional_route": true,
+        "national_map": true,
+        "likoma_7_pins": true
+      },
+      "design-v7.html": {
+        "home": true,
+        "60_stays": true,
+        "39_area_routes": true,
+        "regional_route": true,
+        "national_map": true,
+        "likoma_7_pins": true
+      }
+    },
+    "browser": {
+      "first_run": 49088061333,
+      "failure": "QA selector counted hidden inactive lightbox placeholder as photograph",
+      "corrected_run": 49088485912,
+      "job": 150999370502,
+      "report": {
+        "results": [
+          {
+            "id": "chromium-index-1440",
+            "pass": true
+          },
+          {
+            "id": "chromium-index-390",
+            "pass": true
+          },
+          {
+            "id": "chromium-design-v7-1440",
+            "pass": true
+          },
+          {
+            "id": "chromium-design-v7-390",
+            "pass": true
+          },
+          {
+            "id": "webkit-index-1440",
+            "pass": true
+          },
+          {
+            "id": "webkit-index-390",
+            "pass": true
+          },
+          {
+            "id": "webkit-design-v7-1440",
+            "pass": true
+          },
+          {
+            "id": "webkit-design-v7-390",
+            "pass": true
+          }
+        ],
+        "passed": 8,
+        "failed": 0
+      },
+      "visual": "6 captured actual Chromium desktop/mobile screenshots inspected; physical device and owner visual acceptance pending"
+    },
+    "reference": {
+      "tabs": 6,
+      "gallery": 8,
+      "new_open_license_photos": 6,
+      "webp_derivatives": 12,
+      "map_pins": 7,
+      "journal_cards": 4,
+      "dining_listings": 2,
+      "legacy_contact_removed": true,
+      "property_photo_rights_pending": 5
+    },
+    "editorial": {
+      "master_version_id": "19",
+      "merge_status": "BLOCKED_LIBRARY_EXPECTED_CURRENT_VERSION_NOT_EXPOSED",
+      "private_review_saved": true,
+      "chapters": 10,
+      "itineraries": 3,
+      "faq": 15,
+      "season_periods": 3,
+      "approval": "PENDING",
+      "no_private_content_in_public_repo": true
+    },
+    "constraints": {
+      "noindex": true,
+      "timing_os": "HOLD except previously authorized weather unchanged",
+      "budget_caps_zero": 4,
+      "org_december_net_usd_observed": 0,
+      "remaining_40_routes_unchanged": true
+    },
+    "remaining": [
+      "Owner visual approval of reference",
+      "Canonical Editorial Master safe merge and editorial approval",
+      "Property-specific photographic permissions and remaining media; directory/source review",
+      "Physical device and live performance acceptance after authorized release"
+    ]
+  },
+  "next_action": "Obtain owner reference acceptance and safe canonical editorial version/approval, complete missing property assets, then propagate approved scoped design; do not merge staged reference before required gates."
+}
