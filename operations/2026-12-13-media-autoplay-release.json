@@ -1,0 +1,160 @@
+{
+  "event_id": "africa-guide-media-autoplay-shared-state-release-20261213",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-13T09:39:27.404889+00:00",
+  "actor": "ChatGPT / Malawi LIVE",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/9467395e387cfe7671493e31fc6a00dd75425286"
+  },
+  "idempotency_key": "africa-guide-media-autoplay-shared-state-release-20261213",
+  "state_after": "SHARED_AUTOPLAY_RELEASE_LIVE_PROVIDER_PLAYBACK_AND_DEFAULT_ON_PRIVACY_GATE_PENDING",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing GitHub Pages"
+  },
+  "hierarchy": {
+    "portfolio": "Feel Africa",
+    "project": "Feel Malawi",
+    "workstream": "Malawi LIVE",
+    "task": "Shared media autoplay"
+  },
+  "evidence_refs": [
+    "https://github.com/mconforzi/HQ/blob/main/registry/project-events/ai-hq/africa-guide-website-media-autoplay-owner-20261208.json",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49093561474",
+    "https://api.github.com/repos/Feel-Malawi/malawiguide/pages/builds/1460469305"
+  ],
+  "detail": {
+    "production_commit": "9467395e387cfe7671493e31fc6a00dd75425286",
+    "rollback_parent": "abceb5aa2554295d9a4bd5e434fc4b46083546ad",
+    "qa_commit": "f9bf969ff9c4280297cd44bd8a3b8319fe24dafa",
+    "browser": [
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "pass": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "pass": true
+      },
+      {
+        "engine": "webkit",
+        "width": 1440,
+        "pass": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "pass": true
+      }
+    ],
+    "browser_network": "External iframe requests intercepted with test HTML; confirms load lifecycle, not video playback",
+    "provider_oembed": [
+      {
+        "name": "Majete · Camera 1",
+        "id": "6qaePuLvLQU",
+        "status": 200,
+        "title": "Majete Wildlife Reserve Cam 1 - LIVE from Malawi, Africa!",
+        "author": "Pix African Cams",
+        "playback": "NOT_VERIFIED"
+      },
+      {
+        "name": "Majete · Camera 2",
+        "id": "s4HYejcrzm4",
+        "status": 200,
+        "title": "Majete Wildlife Reserve Cam 2  - LIVE from Malawi, Africa!",
+        "author": "Pix African Cams",
+        "playback": "NOT_VERIFIED"
+      },
+      {
+        "name": "Thawale Lodge · Waterhole",
+        "id": "l4BNvBiSWWM",
+        "status": 200,
+        "title": "Majete Thawale Lodge - LIVE from Malawi, Africa",
+        "author": "Pix African Cams",
+        "playback": "NOT_VERIFIED"
+      },
+      {
+        "name": "Majete · Camera 3",
+        "id": "0haKdA9WqWk",
+        "status": 200,
+        "title": "Majete Wildlife Reserve Cam 3  - LIVE from Malawi, Africa!",
+        "author": "Pix African Cams",
+        "playback": "NOT_VERIFIED"
+      },
+      {
+        "name": "Majete · Camera 4",
+        "id": "k8wjEq3SPwI",
+        "status": 200,
+        "title": "Majete Wildlife Reserve Cam 4  - LIVE from Malawi, Africa!",
+        "author": "Pix African Cams",
+        "playback": "NOT_VERIFIED"
+      },
+      {
+        "name": "Majete · Camera 5",
+        "id": "05YGfCCZQ6A",
+        "status": 200,
+        "title": "Majete Wildlife Reserve Cam 5  - LIVE from Malawi, Africa!",
+        "author": "Pix African Cams",
+        "playback": "NOT_VERIFIED"
+      },
+      {
+        "name": "Majete · Camera 6",
+        "id": "BF_avKDJd-k",
+        "status": 200,
+        "title": "Majete Wildlife Camera 6",
+        "author": "Pix African Cams",
+        "playback": "NOT_VERIFIED"
+      },
+      {
+        "name": "Majete Watch · AI Auto-Switch",
+        "id": "mNxI6aPshXk",
+        "status": 200,
+        "title": "Majete Wildlife Reserve LIVE - Auto-Switches to the Action",
+        "author": "Pix African Cams",
+        "playback": "NOT_VERIFIED"
+      }
+    ],
+    "public_files": [
+      {
+        "path": "index.html",
+        "status": 200,
+        "exact": true,
+        "sha256": "6d4f6ea405e67e37e8d4be868011d4ea0a8c6899b10da5d55025a6300fc6db35"
+      },
+      {
+        "path": "design-v7.html",
+        "status": 200,
+        "exact": true,
+        "sha256": "481d158093f4710447739ffe60b3812ee8f30531b8abd844438af7f669d3a174"
+      },
+      {
+        "path": "live/live.js",
+        "status": 200,
+        "exact": true,
+        "sha256": "06429b21b78055c80ebebe0211ec135c76096da11175beb01ecc1ed9a3538e09"
+      },
+      {
+        "path": "editorial-policy/index.html",
+        "status": 200,
+        "exact": true,
+        "sha256": "f43f371edf3a1078270fd36a285a2bb14d45fe2a29dcad23f747073498b8d84f"
+      }
+    ],
+    "noindex": true,
+    "timing_os": "HOLD unchanged",
+    "budget_eur": 0,
+    "design": "All 8 cameras in a single list, shared media preference, no repeated consent placeholder, no erroneous disable control; auto load muted inline on existing preference; new visitor one-time choice retained; actual unconditional default on not released because privacy gate unresolved",
+    "remaining": [
+      "Actual provider playback on native physical Safari and desktop",
+      "Establish lawful default-on external-media implementation without assuming visitor consent"
+    ]
+  },
+  "next_action": "Retain shared autoplay repair; verify actual provider playback and privacy-compatible unconditional autoplay path before claiming full default-on acceptance."
+}
