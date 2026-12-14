@@ -1,0 +1,65 @@
+{
+  "event_id": "africa-guide-weather-live-recovery-20261215-64a2f45",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-14T23:52:36.895855Z",
+  "actor": "Project operator / AAA + TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/64a2f45d1d37246a13aed5a4234ef389f196fdd2"
+  },
+  "idempotency_key": "africa-guide-weather-live-recovery-20261215-64a2f45",
+  "parent_event_id": "africa-guide-live-ttt-recovery-20261213",
+  "state_before": "WEATHER_STALE_AUTONOMY_BLOCKED",
+  "state_after": "WEATHER_LIVE_VERIFIED_AUTONOMY_NOT_VERIFIED",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "Existing GitHub Pages main / https://feelmalawi.com"
+  },
+  "hierarchy": {
+    "portfolio": "SIDE. Africa Guide",
+    "project": "Feel Malawi",
+    "workstream": "Malawi LIVE",
+    "task": "00.03 — restore weather freshness",
+    "action": "Controlled NOAA recovery and public byte readback"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49422894078",
+    "https://github.com/Feel-Malawi/malawiguide/commit/64a2f45d1d37246a13aed5a4234ef389f196fdd2",
+    "https://api.github.com/repos/Feel-Malawi/malawiguide/pages/builds/1466039263",
+    "https://feelmalawi.com/live/snapshot.json"
+  ],
+  "detail": {
+    "source_commit": "64a2f45d1d37246a13aed5a4234ef389f196fdd2",
+    "previous_commit": "e982329ae7fec68890666b1ab51da14567e2618d",
+    "snapshot_blob": "d089b69acbedbf14d5523d25e1ff7c9bfb91b960",
+    "snapshot_sha256": "88ca1b3f2915f39f83df64a18f82f307acfb8d1f8c4d54cbc3f88105e5f46c5e",
+    "request_id": "gfs-20261215-02CAT",
+    "acquisition_commit": "6d8076078a54c6eb709e9a2ebd7f38b0aa347f76",
+    "run_id": 49422894078,
+    "job_id": 152127636761,
+    "model_init_at": "2026-12-14T18:00:00Z",
+    "fetched_at": "2026-12-14T23:48:01.258947Z",
+    "locations": 16,
+    "hourly_records": 1152,
+    "hours_per_location": 72,
+    "validation": "Existing Python candidate validator PASS; only live/snapshot.json changed; exact source and public HTTP SHA-256 parity; homepage HTTP 200 noindex present",
+    "pages_build_id": 1466039263,
+    "pages_status": "built",
+    "public_checked_at": "2026-12-14T23:52:36.895855Z",
+    "decision_gate": "PASS scoped original CLI from HQ 2a45044565798cdf1290c8092cc9ef3c24894fe2 for weather executor, editorial HOLD, LIVE release",
+    "recovery": "Remote publication interrupted before main changed; readback confirmed unchanged. Reused verified tree and direct non-forced expected-head Git ref update.",
+    "gmail": "Both technical accounts checked; previous Likoma failure deduplicated against later successful QA; no weather-related new failure observed at last search",
+    "budget_net_usd": 0,
+    "actions_minutes_observed": 589,
+    "non_weather": "Original alerts, official forecasts, news, experiences, events unchanged; official bulletin/active-warning freshness NOT_VERIFIED; no all-clear",
+    "autonomy": "NOT_VERIFIED; existing Timing OS unchanged, no duplicated cadence or credentials",
+    "noindex": true,
+    "editorial_hold": true,
+    "partner_outreach": "NONE"
+  },
+  "next_action": "Verify next unattended cycle and runtime access gates; do not activate competing scheduler or relax P0. Continue website-first photography and staged Likoma QA. Synchronize compact source receipt to HQ and verify mirror separately."
+}
