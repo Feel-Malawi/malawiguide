@@ -23,6 +23,14 @@ assert.ok(imgs.every(x=>x[1]>0),JSON.stringify(imgs.filter(x=>!x[1])));assert.eq
 assert.match(await a.locator('.area-hero img').first().getAttribute('src'),/likoma-island-boats/);
 assert.match(await page.locator('meta[name=robots]').getAttribute('content'),/noindex/);
 assert.equal(await a.locator('.area-original-link').count(),30);
+assert.equal(await a.locator(ids.map(id=>'#area-'+id+' .area-tile img').join(',')).count(),10);
+const uniqueVisible=await a.locator('figure.photo img:not(dialog img)').evaluateAll(arr=>arr.map(im=>im.getAttribute('src')).filter(Boolean));
+assert.equal(new Set(uniqueVisible).size,uniqueVisible.length,'duplicate visible photo in Likoma');
+for(const id of ['likoma-cichlid-alexandra-tyers.webp','likoma-aerodrome-gju.webp']){
+ const img=a.locator('img[src$="'+id+'"]');assert.equal(await img.count(),1);
+ assert.ok(await img.locator('..').locator('figcaption a').count()>0,'source credit missing');
+}
+
 assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'horizontal overflow');
 const gallery=a.locator('#area-gallery .area-gallery-open').first();
 await gallery.click();

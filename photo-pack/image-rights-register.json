@@ -1642,12 +1642,12 @@
     "Rights requests and personal contact data must never be written to this public repository"
   ],
   "unparsed_maps": [],
-  "record_count": 1373,
+  "record_count": 1387,
   "counts_by_state": {
-    "RECORDED_LICENCE_RECHECK_TERMS": 413,
+    "RECORDED_LICENCE_RECHECK_TERMS": 415,
     "REVIEW_REQUIRED": 175,
     "OWNER_ARCHIVE_RELEASE_RECORDED": 75,
-    "ACQUISITION_CANDIDATE_RECHECK": 707,
+    "ACQUISITION_CANDIDATE_RECHECK": 719,
     "RESTRICTED_REVIEW": 3
   },
   "records": [
@@ -6685,6 +6685,36 @@
       "mobile_variant": "",
       "original_asset": "",
       "declared_sha256": "d6916f6e4444c31b47954885c530c8e49af1a8e9e00e2006992f7935be9f3483"
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.1",
+      "asset": "assets/images/quality-first/likoma-cichlid-alexandra-tyers.webp",
+      "title": "Melanochromis parallelus photographed at Likoma Island",
+      "credit": "Alexandra Tyers",
+      "source": "https://commons.wikimedia.org/wiki/File:Melanochromis_parallelus.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "Converted source preview to WebP; no generated content or upscaling. Same compatible licence retained.",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": "783e67e1e01a15e0a7ade65f29c114942c6f3cd50baf20c76d1254fffbe5361f"
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.2",
+      "asset": "assets/images/quality-first/likoma-aerodrome-gju.webp",
+      "title": "Likoma Island aerodrome",
+      "credit": "GJU_Malawi",
+      "source": "https://commons.wikimedia.org/wiki/File:Likoma_Island_aerodrome.jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "Converted source preview to WebP; no generated content or upscaling. Same compatible licence retained.",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": "5baebc0a758ad950358cabe9be4c538fc86694ce784ba0bc900ace8d66fd300b"
     },
     {
       "reference": "index.html:fmAreaQualityPhotosV3:livingstonia.0",
@@ -13230,6 +13260,30 @@
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:03bff0817aa28cf6",
+      "asset": "https://www.malawicichlidimports.ca/wp/wp-content/uploads/2014/12/DSC_0001.jpg",
+      "title": "Protomelas at Chizumulu Island (underwater alternate only)",
+      "credit": "",
+      "source": "https://www.malawicichlidimports.ca/lake-malawi-safaris/2014-lake-malawi-safaris/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:125d86a2c4e009ee",
+      "asset": "https://malawiplus.com/wp-content/uploads/2021/08/likoma9.jpg",
+      "title": "Ulisa Bay pottery, archival source, current operation unverified",
+      "credit": "",
+      "source": "https://malawiplus.com/boat-likoma/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:1322d613a16931c0",
       "asset": "https://wetu.com/ImageHandler/1344x756/9967/st._peters_cathedral_likoma.jpg",
       "title": "St Peter’s Cathedral, Likoma",
@@ -13254,11 +13308,35 @@
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:33968e8ac7cfafde",
+      "asset": "https://malawiplus.com/wp-content/uploads/2021/08/likoma4.jpg",
+      "title": "Bell Stone, source heading",
+      "credit": "",
+      "source": "https://malawiplus.com/boat-likoma/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:43b8113161cc1b64",
       "asset": "https://wetu.com/ImageHandler/1344x756/9967/1788861371139kayaact3.jpg",
       "title": "Snorkelling off Likoma Island (publisher caption: Snorkle)",
       "credit": "Andrew Macdonald",
       "source": "https://wetu.com/iBrochure/en/Photos/10176-9967/kaya_mawa",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:512601531c0a418f",
+      "asset": "https://greensafaris.com/img/processed/kaya-activities/kaya-mawa-live-music.webp",
+      "title": "Live sundowner music",
+      "credit": "",
+      "source": "https://greensafaris.com/kaya-mawa/activities",
       "licence": "",
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
@@ -13290,6 +13368,30 @@
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:64fbc1386291ec3b",
+      "asset": "https://www.malawicichlidimports.ca/wp/wp-content/uploads/2014/12/DSC_0025.jpg",
+      "title": "Copadichromis trewavasae, Yofu Bay, Likoma Island",
+      "credit": "",
+      "source": "https://www.malawicichlidimports.ca/lake-malawi-safaris/2014-lake-malawi-safaris/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:7ef8891fd1ac665b",
+      "asset": "https://greensafaris.com/img/kaya-mawa/activities/activities-ebike-safari.webp",
+      "title": "E-bike tour",
+      "credit": "",
+      "source": "https://greensafaris.com/kaya-mawa/activities",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:85e7d931c00617b4",
       "asset": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Shore_Lake_Malawi.jpg",
       "title": "Shore Lake Malawi",
@@ -13299,6 +13401,18 @@
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
       "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:8bba6292e4dd189c",
+      "asset": "https://greensafaris.com/img/kaya-mawa/activities/activities-chefs-tour.webp",
+      "title": "Community garden chef tour",
+      "credit": "",
+      "source": "https://greensafaris.com/kaya-mawa/activities",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -13326,6 +13440,30 @@
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:9ebddd8200d3f3a8",
+      "asset": "https://malawiplus.com/wp-content/uploads/2021/08/likoma14.jpg",
+      "title": "Footprint Rock, source heading",
+      "credit": "",
+      "source": "https://malawiplus.com/boat-likoma/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:aad82ad01b5eb596",
+      "asset": "https://www.katundu.com/cdn/shop/products/70cmtglassaqua.jpg?v=1598607824",
+      "title": "Katundu tumbled glass chandelier",
+      "credit": "",
+      "source": "https://www.katundu.com/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:b8f87b5868e6470d",
       "asset": "https://greensafaris.com/img/processed/kaya-activities/kaya-mawa-kayaking.jpg",
       "title": "Kayaking Kayaking",
@@ -13338,11 +13476,47 @@
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:ce9f0d2282582f54",
+      "asset": "https://live.staticflickr.com/65535/55482700830_4cd540c0c8_b.jpg",
+      "title": "Likoma Island aerodrome",
+      "credit": "GJU_Malawi",
+      "source": "https://commons.wikimedia.org/wiki/File:Likoma_Island_aerodrome.jpg",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:de052528e77c65a6",
       "asset": "https://greensafaris.com/img/processed/kaya-activities/kaya-mawa-katunda-workshop.webp",
       "title": "Katundu Workshop Katundu Workshop",
       "credit": "Green Safaris (source publisher; photographer not confirmed)",
       "source": "https://greensafaris.com/kaya-mawa/activities",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:e3b6aa100318f109",
+      "asset": "https://www.malawicichlidimports.ca/wp/wp-content/uploads/2014/12/DSC_00811.jpg",
+      "title": "Metriaclima zebra, Maingano Island",
+      "credit": "",
+      "source": "https://www.malawicichlidimports.ca/lake-malawi-safaris/2014-lake-malawi-safaris/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:ef47d91e47de81cf",
+      "asset": "https://live.staticflickr.com/5009/5274234377_a863f75964_b.jpg",
+      "title": "Melanochromis parallelus photographed at Likoma Island",
+      "credit": "Alexandra Tyers",
+      "source": "https://commons.wikimedia.org/wiki/File:Melanochromis_parallelus.jpg",
       "licence": "",
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",

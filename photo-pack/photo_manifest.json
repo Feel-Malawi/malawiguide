@@ -1591,8 +1591,8 @@
       "area_routes": 41,
       "entity_with_candidates": 94,
       "stays_with_candidates": 70,
-      "unique_candidate_urls": 664,
-      "preferred_reviewed": 31,
+      "unique_candidate_urls": 676,
+      "preferred_reviewed": 41,
       "existing_stay_photos": 7,
       "licensed_gallery_photos": 24,
       "rejected_non_subject_references": 5,
@@ -2058,7 +2058,9 @@
               540,
               360
             ],
-            "placement_note": "Likoma V4 private reference / sailing; not a public release; exact subject reviewed"
+            "placement_note": "Likoma attraction-first / sailing; exact source subject reviewed; source reference only; rights unverified; resolution upgrade needed",
+            "download_sha256": "59a3298d2c4480a3bd81fb1d41946e42cf532ad6a4d1ff828be16b3adea0f2a0",
+            "source_http_checked": 200
           },
           {
             "source_page": "https://greensafaris.com/kaya-mawa/activities",
@@ -2077,7 +2079,9 @@
               540,
               360
             ],
-            "placement_note": "Likoma V4 private reference / kayaking; not a public release; exact subject reviewed"
+            "placement_note": "Likoma attraction-first / kayaking; exact source subject reviewed; source reference only; rights unverified; resolution upgrade needed",
+            "download_sha256": "e7355a0d1d616fb2db654b86331dc9fc0d97437bbe3bc94dd8f0397e16e87005",
+            "source_http_checked": 200
           },
           {
             "source_page": "https://greensafaris.com/kaya-mawa/activities",
@@ -2096,7 +2100,9 @@
               540,
               360
             ],
-            "placement_note": "Likoma V4 private reference / lookout; not a public release; exact subject reviewed"
+            "placement_note": "Likoma attraction-first / lookout; exact source subject reviewed; source reference only; rights unverified; resolution upgrade needed",
+            "download_sha256": "7778744512f7f8dd4d24ffab2c547156867ff695eb50299b1bf686e8af2950af",
+            "source_http_checked": 200
           },
           {
             "source_page": "https://greensafaris.com/kaya-mawa/activities",
@@ -2115,7 +2121,9 @@
               540,
               360
             ],
-            "placement_note": "Likoma V4 private reference / diving; not a public release; exact subject reviewed"
+            "placement_note": "Likoma attraction-first / diving; exact source subject reviewed; source reference only; rights unverified; resolution upgrade needed",
+            "download_sha256": "b79ed74482dd98d8c9788076019caa0f577dec8724c5736d578bd8e9521814ba",
+            "source_http_checked": 200
           },
           {
             "source_page": "https://greensafaris.com/kaya-mawa/activities",
@@ -2134,7 +2142,9 @@
               540,
               360
             ],
-            "placement_note": "Likoma V4 private reference / katundu; not a public release; exact subject reviewed"
+            "placement_note": "Likoma attraction-first / makers; exact source subject reviewed; source reference only; rights unverified; resolution upgrade needed",
+            "download_sha256": "a5b9c80f19b1ef0dc2f282f13db907bd25be5b458dfc671bda3ee7bb34ff182d",
+            "source_http_checked": 200
           },
           {
             "source_page": "https://greensafaris.com/kaya-mawa/our-story",
@@ -2229,6 +2239,250 @@
               "checked_at": "2026-12-14",
               "native_file_decoded": false
             }
+          },
+          {
+            "source_page": "https://malawiplus.com/boat-likoma/",
+            "image_url": "https://malawiplus.com/wp-content/uploads/2021/08/likoma4.jpg",
+            "caption": "Bell Stone, source heading",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "visual_review": "VERIFIED_VISIBLE",
+            "resolution_verified": [
+              1280,
+              720
+            ],
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "placement_note": "Likoma attraction-first / ringing-rock; exact source subject reviewed; source reference only; rights unverified",
+            "download_sha256": "67d588a02c24ef56ed69d9bd2129d6a68ff5dec1c79d5e7942826c770c658dd6",
+            "source_http_checked": 200
+          },
+          {
+            "source_page": "https://malawiplus.com/boat-likoma/",
+            "image_url": "https://malawiplus.com/wp-content/uploads/2021/08/likoma14.jpg",
+            "caption": "Footprint Rock, source heading",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "visual_review": "VERIFIED_VISIBLE",
+            "resolution_verified": [
+              1280,
+              720
+            ],
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "placement_note": "Likoma attraction-first / footprint-rock; exact source subject reviewed; source reference only; rights unverified",
+            "download_sha256": "e11b6e41471cd58c74cdb848f683fb9c429f31dd1b29607d8d5dd0f45c7e2173",
+            "source_http_checked": 200
+          },
+          {
+            "source_page": "https://malawiplus.com/boat-likoma/",
+            "image_url": "https://malawiplus.com/wp-content/uploads/2021/08/likoma9.jpg",
+            "caption": "Ulisa Bay pottery, archival source, current operation unverified",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "visual_review": "VERIFIED_VISIBLE",
+            "resolution_verified": [
+              1280,
+              720
+            ],
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "placement_note": "Likoma attraction-first / pottery; exact source subject reviewed; source reference only; rights unverified",
+            "download_sha256": "4e29dcf20c6ad51e48f8445e4555a33a4cb2fe695c458b4dbf5aad41ddb2e87a",
+            "source_http_checked": 200
+          },
+          {
+            "source_page": "https://www.malawicichlidimports.ca/lake-malawi-safaris/2014-lake-malawi-safaris/",
+            "image_url": "https://www.malawicichlidimports.ca/wp/wp-content/uploads/2014/12/DSC_0025.jpg",
+            "caption": "Copadichromis trewavasae, Yofu Bay, Likoma Island",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "visual_review": "VERIFIED_VISIBLE",
+            "resolution_verified": [
+              800,
+              548
+            ],
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "placement_note": "Likoma attraction-first / underwater; exact source subject reviewed; source reference only; rights unverified; resolution upgrade needed",
+            "download_sha256": "4d6fedf9f19b4f25b0b0191257c1b9305d79aa5a029e0df0e8d44ba6eb29cc3e",
+            "source_http_checked": 200
+          },
+          {
+            "source_page": "https://www.malawicichlidimports.ca/lake-malawi-safaris/2014-lake-malawi-safaris/",
+            "image_url": "https://www.malawicichlidimports.ca/wp/wp-content/uploads/2014/12/DSC_00811.jpg",
+            "caption": "Metriaclima zebra, Maingano Island",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "visual_review": "VERIFIED_VISIBLE",
+            "resolution_verified": [
+              800,
+              536
+            ],
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "placement_note": "Likoma attraction-first / maingano; exact source subject reviewed; source reference only; rights unverified; resolution upgrade needed",
+            "download_sha256": "8e2a77728adf19abf3fc3ee6155bae932c4f5ca96a29506155c60db45934115a",
+            "source_http_checked": 200
+          },
+          {
+            "source_page": "https://greensafaris.com/kaya-mawa/activities",
+            "image_url": "https://greensafaris.com/img/kaya-mawa/activities/activities-ebike-safari.webp",
+            "caption": "E-bike tour",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "visual_review": "VERIFIED_VISIBLE",
+            "resolution_verified": [
+              540,
+              360
+            ],
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "placement_note": "Likoma attraction-first / cycling; exact source subject reviewed; source reference only; rights unverified; resolution upgrade needed",
+            "download_sha256": "326c6bc6b671b861de95f7684293ec2637457bd8891ba291137671956c311dbc",
+            "source_http_checked": 200
+          },
+          {
+            "source_page": "https://greensafaris.com/kaya-mawa/activities",
+            "image_url": "https://greensafaris.com/img/processed/kaya-activities/kaya-mawa-live-music.webp",
+            "caption": "Live sundowner music",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "visual_review": "VERIFIED_VISIBLE",
+            "resolution_verified": [
+              540,
+              360
+            ],
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "placement_note": "Likoma attraction-first / sundowners; exact source subject reviewed; source reference only; rights unverified; resolution upgrade needed",
+            "download_sha256": "01087863a9ee5360800b7e94473632d4f80fd1744f96f5e7acf2fa8a41c7c14e",
+            "source_http_checked": 200
+          },
+          {
+            "source_page": "https://greensafaris.com/kaya-mawa/activities",
+            "image_url": "https://greensafaris.com/img/kaya-mawa/activities/activities-chefs-tour.webp",
+            "caption": "Community garden chef tour",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "visual_review": "VERIFIED_VISIBLE",
+            "resolution_verified": [
+              540,
+              360
+            ],
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "placement_note": "Likoma attraction-first / garden; exact source subject reviewed; source reference only; rights unverified; resolution upgrade needed",
+            "download_sha256": "8da9a72b26705db4f3cea020c734541f55276acce3e4601a8a6bd50f09967245",
+            "source_http_checked": 200
+          },
+          {
+            "source_page": "https://www.katundu.com/",
+            "image_url": "https://www.katundu.com/cdn/shop/products/70cmtglassaqua.jpg?v=1598607824",
+            "caption": "Katundu tumbled glass chandelier",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "visual_review": "VERIFIED_VISIBLE",
+            "resolution_verified": [
+              2000,
+              2000
+            ],
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "placement_note": "Likoma attraction-first / katundu; exact source subject reviewed; source reference only; rights unverified",
+            "download_sha256": "dbf786868760e0b6a5d366d4b417b3075ef2ac464b156acba64de7445c6f06e6",
+            "source_http_checked": 200
+          },
+          {
+            "source_page": "https://www.malawicichlidimports.ca/lake-malawi-safaris/2014-lake-malawi-safaris/",
+            "image_url": "https://www.malawicichlidimports.ca/wp/wp-content/uploads/2014/12/DSC_0001.jpg",
+            "caption": "Protomelas at Chizumulu Island (underwater alternate only)",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "visual_review": "VERIFIED_VISIBLE",
+            "resolution_verified": [
+              800,
+              536
+            ],
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "placement_note": "Likoma attraction-first / chizumulu; exact source subject reviewed; source reference only; rights unverified; resolution upgrade needed",
+            "download_sha256": "03936ae39899b6c3e28f31c099e3aa687ed0e7a90ae83b3ce270780734cdbc19",
+            "source_http_checked": 200
+          },
+          {
+            "image_url": "https://live.staticflickr.com/5009/5274234377_a863f75964_b.jpg",
+            "source_page": "https://commons.wikimedia.org/wiki/File:Melanochromis_parallelus.jpg",
+            "caption": "Melanochromis parallelus photographed at Likoma Island",
+            "author": "Alexandra Tyers",
+            "declared_dimensions": [
+              3648,
+              2736
+            ],
+            "resolution_verified": [
+              1024,
+              768
+            ],
+            "visual_review": "VERIFIED_VISIBLE",
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "declared_license": "CC BY-SA 2.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "rights_status": "SOURCE_LICENSE_CONFIRMED",
+            "publication_state": "STAGED_NOT_LIVE",
+            "download_sha256": "43e333241e1ecb9e8a1255422c47c4e1705df79c2709b829a78eb53c523fdb32",
+            "placement_note": "Likoma attraction-first / likoma-editorial-underwater; local staged asset assets/images/quality-first/likoma-cichlid-alexandra-tyers.webp"
+          },
+          {
+            "image_url": "https://live.staticflickr.com/65535/55482700830_4cd540c0c8_b.jpg",
+            "source_page": "https://commons.wikimedia.org/wiki/File:Likoma_Island_aerodrome.jpg",
+            "caption": "Likoma Island aerodrome",
+            "author": "GJU_Malawi",
+            "declared_dimensions": [
+              6000,
+              2601
+            ],
+            "resolution_verified": [
+              1024,
+              444
+            ],
+            "visual_review": "VERIFIED_VISIBLE",
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "declared_license": "CC BY 4.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by/4.0/",
+            "rights_status": "SOURCE_LICENSE_CONFIRMED",
+            "publication_state": "STAGED_NOT_LIVE",
+            "download_sha256": "f9b407e06ef487c4b5110279a3f80da741e8f61b656a8dcec764dab85c544883",
+            "placement_note": "Likoma attraction-first / likoma-editorial-transfer; local staged asset assets/images/quality-first/likoma-aerodrome-gju.webp"
           }
         ],
         "existing_image": true
@@ -5301,11 +5555,13 @@
               2000,
               1125
             ],
-            "placement_note": "Likoma V4 private reference / stay-kaya-mawa; not a public release; exact subject reviewed",
+            "placement_note": "Likoma attraction-first / barefoot-luxury; exact source subject reviewed; source reference only; rights unverified",
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
             "author": null,
-            "source_credit": "Green Safaris (source publisher; photographer not confirmed)"
+            "source_credit": "Green Safaris (source publisher; photographer not confirmed)",
+            "download_sha256": "f41c9961d3120b7d8f4cbc0e9194fad8b70a588c3d92e76f713fcb3db621079a",
+            "source_http_checked": 200
           },
           {
             "source_page": "https://greensafaris.com/kaya-mawa/",
@@ -5318,13 +5574,15 @@
             "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "PREFERRED_REFERENCE",
             "resolution_verified": [
-              1000,
-              563
+              2000,
+              1125
             ],
-            "placement_note": "Beach dining; supporting photograph",
+            "placement_note": "Likoma attraction-first / dining; exact source subject reviewed; source reference only; rights unverified",
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "download_sha256": "cddddd3850ddb15148b2b62192520a59bf3f64b111adcfd633d593585e08cb07",
+            "source_http_checked": 200
           },
           {
             "source_page": "https://greensafaris.com/kaya-mawa/",
