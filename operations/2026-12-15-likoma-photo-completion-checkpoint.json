@@ -1,0 +1,58 @@
+{
+  "event_id": "africa-guide-likoma-photo-completion-checkpoint-20261215-bd425f9",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-14T23:39:21Z",
+  "actor": "Project operator / TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/bd425f9e016dc1337250f5cfd46089cde3eeaaf5"
+  },
+  "idempotency_key": "africa-guide-likoma-photo-completion-checkpoint-20261215-bd425f9",
+  "state_before": "LIKOMA_V5_STAGED_7_OF_30",
+  "state_after": "LIKOMA_STAGED_10_OF_30_PARTIAL",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "Existing QA branch; documentation-only owner checkpoint on main"
+  },
+  "hierarchy": {
+    "portfolio": "Feel Africa",
+    "project": "Feel Malawi",
+    "workstream": "Area pages and photography",
+    "task": "Likoma attraction-first master",
+    "action": "Acquire, review and stage exact-subject imagery"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49418328840",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49421393542",
+    "https://github.com/Feel-Malawi/malawiguide/blob/bd425f9e016dc1337250f5cfd46089cde3eeaaf5/photo-pack/photo_manifest.json"
+  ],
+  "detail": {
+    "candidate_commit": "bd425f9e016dc1337250f5cfd46089cde3eeaaf5",
+    "cards": 30,
+    "illustrated_cards": 10,
+    "prior_illustrated_cards": 7,
+    "remaining": 20,
+    "visually_reviewed_source_candidates": 17,
+    "manifest_unique_candidate_urls": 676,
+    "derived_records": 1387,
+    "local_browser_cases": "4/4 PASS after strengthened checks",
+    "duplicate_visible_photo_check": "PASS on Likoma",
+    "source_links": 30,
+    "ci_previous": "SUCCESS",
+    "ci_new": "IN_PROGRESS at last readback",
+    "full_area_regression": "NOT_VERIFIED: environment timeout; no production release",
+    "new_licensed_assets": 2,
+    "existing_photo_reassigned": 1,
+    "quality_limits": "Licensed underwater and airport previews 1024px native delivered width; replace with stronger high resolution sources if available. Candidate refs remain source-only when rights unverified.",
+    "production": "UNCHANGED",
+    "noindex": "retained",
+    "timing_os": "HOLD",
+    "budget": "EUR 0 observed preflight; final recheck required",
+    "editorial_center": "No approval change; private Master promotion pending"
+  },
+  "next_action": "Verify new CI and full route regression; qualify 20 remaining photo placements, promote source-bound candidate data via existing Editorial Center and release only after existing gates. Preserve noindex and HOLD."
+}
