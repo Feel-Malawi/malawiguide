@@ -1589,9 +1589,9 @@
       "entities": 111,
       "stays": 70,
       "area_routes": 41,
-      "entity_with_candidates": 88,
+      "entity_with_candidates": 94,
       "stays_with_candidates": 70,
-      "unique_candidate_urls": 602,
+      "unique_candidate_urls": 664,
       "preferred_reviewed": 31,
       "existing_stay_photos": 7,
       "licensed_gallery_photos": 24,
@@ -1724,6 +1724,106 @@
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
             "author": null
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:Dugouts_on_Lake_Malawi.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Dugouts_on_Lake_Malawi.jpg",
+            "caption": "Dugouts on Lake Malawi",
+            "declared_dimensions": [
+              4353,
+              3264
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "Hans Hillewaert",
+            "declared_license": "CC BY-SA 4.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "Dugouts on Lake Malawi. Cape Maclear, Malawi.",
+              "provider_sha1": "a104f55fac184b816da18700c6661cc9be881608",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:Fish_Eagle,_Cape_McLear,_Malawi_(2499267744).jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Fish_Eagle%2C_Cape_McLear%2C_Malawi_%282499267744%29.jpg",
+            "caption": "Fish Eagle, Cape McLear, Malawi (2499267744)",
+            "declared_dimensions": [
+              3008,
+              2000
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "Joachim Huber  from Switzerland",
+            "declared_license": "CC BY-SA 2.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "Fish Eagle, Cape McLear, Malawi",
+              "provider_sha1": "b35fa145b389d73f94601d8a016dc1aa7b50934f",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:Mumbo_Island_01.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Mumbo_Island_01.jpg",
+            "caption": "Mumbo Island 01",
+            "declared_dimensions": [
+              2592,
+              1944
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "Akerbeltz",
+            "declared_license": "CC BY-SA 4.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "View of Mumbo Island, Lake Malawi",
+              "provider_sha1": "45d153366be01fa89174759ad916abc3b2176466",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:Sunset_at_Cape_Macclear_(Malawi).jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Sunset_at_Cape_Macclear_%28Malawi%29.jpg",
+            "caption": "Sunset at Cape Macclear (Malawi)",
+            "declared_dimensions": [
+              1365,
+              1024
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "Hans Hillewaert",
+            "declared_license": "CC BY-SA 4.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "Sun setting over Lake Malawi at Cape Macclear, Malawi.",
+              "provider_sha1": "81e96d637bf38968c0e919fcf6048212073ff666",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
           }
         ],
         "existing_image": true
@@ -1741,7 +1841,125 @@
             "error": null
           }
         ],
-        "candidates": [],
+        "candidates": [
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:Bakili_Muluzi_Bridge,_Mangochi,_southern_Malawi.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Bakili_Muluzi_Bridge%2C_Mangochi%2C_southern_Malawi.jpg",
+            "caption": "Bakili Muluzi Bridge, Mangochi, southern Malawi",
+            "declared_dimensions": [
+              2560,
+              1920
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "Michaelphoya",
+            "declared_license": "CC BY-SA 4.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "Bakili Muluzi Bridge,  Mangochi , southern  Malawi . It crosses Shire River.",
+              "provider_sha1": "5773a9c888317b5304f0133c01d016796272a6bb",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:Boat_exhibit,_Lake_Malawi_Museum.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Boat_exhibit%2C_Lake_Malawi_Museum.jpg",
+            "caption": "Boat exhibit, Lake Malawi Museum",
+            "declared_dimensions": [
+              1440,
+              960
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "TimCowley",
+            "declared_license": "CC BY-SA 4.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "Boat exhibit, Lake Malawi Museum",
+              "provider_sha1": "d7194abda1558055bb7c79e203f111b4cce535d3",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:The_Viphya_Memorial_tower,_Mangochi,_southern_Malawi.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/The_Viphya_Memorial_tower%2C_Mangochi%2C_southern_Malawi.jpg",
+            "caption": "The Viphya Memorial tower, Mangochi, southern Malawi",
+            "declared_dimensions": [
+              1812,
+              2219
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "Michaelphoya",
+            "declared_license": "CC BY-SA 4.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "The Viphya Memorial tower, Mangochi, southern Malawi. In memory of those who lost their lives in the sinking of the MV Viphya on 30 July 1946",
+              "provider_sha1": "63552b0347910768ba9e519c336f38705ef22652",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://www.malawi.si/Locations/slides/Boadzulu%20Island.html",
+            "image_url": "https://www.malawi.si/ImagesLocations/Boadzulu Island (Pete Barnes) 01.jpg",
+            "caption": "Boadzulu Island, Pete Barnes source",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_metadata": {
+              "provider": "original gallery page previously observed",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://www.malawi.si/Locations/slides/Boadzulu%20Island.html",
+            "image_url": "https://www.malawi.si/ImagesLocations/Boadzulu Island (Pam Chin) 02.jpg",
+            "caption": "Boadzulu Island, Pam Chin source",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_metadata": {
+              "provider": "original gallery page previously observed",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          }
+        ],
         "existing_image": true
       },
       {
@@ -1936,6 +2154,81 @@
               800
             ],
             "placement_note": "Likoma V4 private reference / boats; not a public release; exact subject reviewed"
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:Lake_Malawi_from_Likoma.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Lake_Malawi_from_Likoma.jpg",
+            "caption": "Lake Malawi from Likoma",
+            "declared_dimensions": [
+              1280,
+              960
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "fffriendly",
+            "declared_license": "CC BY 2.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by/2.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "Lake Malawi, taken from Likoma Island lake",
+              "provider_sha1": "4f733dfec6cfb1d1fb9f2c5bc28a55e24d3f7649",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:Likoma_Island_fishermen_in_2026.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Likoma_Island_fishermen_in_2026.jpg",
+            "caption": "Likoma Island fishermen in 2026",
+            "declared_dimensions": [
+              6000,
+              2877
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "GJU_Malawi",
+            "declared_license": "CC BY 4.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by/4.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "Likoma Island fishermen in 2026. Scenes from Likoma Island Likoma District, images captured by GJU Malawi in August 2026",
+              "provider_sha1": "1df966daefa235826df6dec367ecce15bb60beef",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:Shore_Lake_Malawi.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Shore_Lake_Malawi.jpg",
+            "caption": "Shore Lake Malawi",
+            "declared_dimensions": [
+              1200,
+              798
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "fffriendly",
+            "declared_license": "CC BY 2.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by/2.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "Shore of Lake Malawi, on Likoma Island dsc_0540.jpg",
+              "provider_sha1": "51340a43961d60a4f1b018511643dee1464ef4a5",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
           }
         ],
         "existing_image": true
@@ -1953,7 +2246,146 @@
             "error": null
           }
         ],
-        "candidates": [],
+        "candidates": [
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_ggallice_-_Lake_Malawi_fishermen.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Flickr_-_ggallice_-_Lake_Malawi_fishermen.jpg",
+            "caption": "Flickr - ggallice - Lake Malawi fishermen",
+            "declared_dimensions": [
+              3696,
+              1584
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "Geoff Gallice  from Gainesville, FL, USA",
+            "declared_license": "CC BY 2.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by/2.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "Nkhata Bay, Malawi",
+              "provider_sha1": "03e69612af89475b0649b7553be0b8379d88c003",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_ggallice_-_Lake_Malawi_sunset.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Flickr_-_ggallice_-_Lake_Malawi_sunset.jpg",
+            "caption": "Flickr - ggallice - Lake Malawi sunset",
+            "declared_dimensions": [
+              3648,
+              1824
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "Geoff Gallice  from Gainesville, FL, USA",
+            "declared_license": "CC BY 2.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by/2.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "Nkhata Bay, Malawi",
+              "provider_sha1": "f0aa727fd7d4b38232cc83fbcf8ec80f04eb9365",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:The_ilala.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/The_ilala.jpg",
+            "caption": "The ilala",
+            "declared_dimensions": [
+              2360,
+              1568
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "Lukecf  ( talk )",
+            "declared_license": "CC BY-SA 3.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "The MV Ilala leaving Nkhata Bay",
+              "provider_sha1": "578d758eab6f17eab2b0b007f9fc986ca4eed2f3",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://www.austinmadinga.com/lake-malawi-chintheche-beach/",
+            "image_url": "https://austinmadinga.com/wp-content/uploads/2019/01/01-Lake-Malawi-Chintheche-Beach.jpg",
+            "caption": "Chintheche Beach",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_metadata": {
+              "provider": "original gallery page previously observed",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://www.austinmadinga.com/lake-malawi-chintheche-beach/",
+            "image_url": "https://austinmadinga.com/wp-content/uploads/2024/05/11-canoes-at-Nkhata-Bay.jpg",
+            "caption": "Canoes at Nkhata Bay",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_metadata": {
+              "provider": "original gallery page previously observed",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://www.austinmadinga.com/lake-malawi-chintheche-beach/",
+            "image_url": "https://austinmadinga.com/wp-content/uploads/2024/05/3-Nkhata-Bay-Rolling-hills.jpg",
+            "caption": "Nkhata Bay hills",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_metadata": {
+              "provider": "original gallery page previously observed",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          }
+        ],
         "existing_image": true
       },
       {
@@ -1969,7 +2401,155 @@
             "error": null
           }
         ],
-        "candidates": [],
+        "candidates": [
+          {
+            "source_page": "https://bluezebra.mw/gallery/",
+            "image_url": "https://bluezebra.mw/wp-content/uploads/2020/06/gallery-blue-zebra-lodge-accomodation-bookings-malawi-lodges-location-travel-nankoma-island-marelli-peninsula-aerial-stunning-500x333.jpg",
+            "caption": "Nankoma aerial view",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_metadata": {
+              "provider": "original gallery page previously observed",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://bluezebra.mw/gallery/",
+            "image_url": "https://bluezebra.mw/wp-content/uploads/2020/06/gallery-blue-zebra-lodge-accomodation-bookings-malawi-lodges-location-travel-nankoma-island-marelli-peninsula-island-views-aerial-500x333.jpg",
+            "caption": "Nankoma island view",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_metadata": {
+              "provider": "original gallery page previously observed",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://bluezebra.mw/gallery/",
+            "image_url": "https://bluezebra.mw/wp-content/uploads/2020/06/gallery-blue-zebra-lodge-accomodation-bookings-malawi-lodges-location-travel-nankoma-island-marelli-peninsula-marelli-islands-500x333.jpeg",
+            "caption": "Marelli islands",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_metadata": {
+              "provider": "original gallery page previously observed",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://bluezebra.mw/gallery/",
+            "image_url": "https://bluezebra.mw/wp-content/uploads/2020/06/gallery-blue-zebra-lodge-accomodation-bookings-malawi-lodges-location-travel-nankoma-island-marelli-peninsula-kayaking-500x333.jpg",
+            "caption": "Kayaking at Nankoma",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_metadata": {
+              "provider": "original gallery page previously observed",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://bluezebra.mw/gallery/",
+            "image_url": "https://bluezebra.mw/wp-content/uploads/2020/06/gallery-blue-zebra-lodge-accomodation-bookings-malawi-lodges-location-travel-nankoma-island-marelli-peninsula-nature-trail-500x333.jpg",
+            "caption": "Nankoma nature trail",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_metadata": {
+              "provider": "original gallery page previously observed",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://bluezebra.mw/gallery/",
+            "image_url": "https://bluezebra.mw/wp-content/uploads/2020/06/gallery-blue-zebra-lodge-accomodation-bookings-malawi-lodges-location-travel-nankoma-island-marelli-peninsula-birding-500x333.jpg",
+            "caption": "Nankoma birding",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_metadata": {
+              "provider": "original gallery page previously observed",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://bluezebra.mw/gallery/",
+            "image_url": "https://bluezebra.mw/wp-content/uploads/2020/06/gallery-blue-zebra-lodge-accomodation-bookings-malawi-lodges-location-travel-nankoma-island-marelli-peninsula-dugouts-500x333.jpg",
+            "caption": "Nankoma dugouts",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_metadata": {
+              "provider": "original gallery page previously observed",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          }
+        ],
         "existing_image": true
       },
       {
@@ -2034,6 +2614,98 @@
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
             "author": null
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:Fish_eagle_over_the_river_shire_near_Liwonde_national_park.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Fish_eagle_over_the_river_shire_near_Liwonde_national_park.jpg",
+            "caption": "Fish eagle over the river shire near Liwonde national park",
+            "declared_dimensions": [
+              1692,
+              2937
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "Roger",
+            "declared_license": "CC BY-SA 4.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "FISG eagle over the river Shire near Liwonde national park 2026",
+              "provider_sha1": "eeeccc9741217c77e9ee0edfd0d2e1bf9c59ac1a",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:The_river_Shire_safari_by_Kutchire_lodge.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/The_river_Shire_safari_by_Kutchire_lodge.jpg",
+            "caption": "The river Shire safari by Kutchire lodge",
+            "declared_dimensions": [
+              3000,
+              4000
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "Roger",
+            "declared_license": "CC BY-SA 4.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "The river Shire safari by Kutchire lodge 2026",
+              "provider_sha1": "41fe3fa15756e3f65361bb3d172765c6dd35c62a",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://visitmalawi.mw/image-gallery-2/",
+            "image_url": "https://visitmalawi.mw/wp-content/uploads/2022/01/Liwonde-National-Park-elephants-2-scaled.jpg",
+            "caption": "Liwonde elephants",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_metadata": {
+              "provider": "original gallery page previously observed",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://visitmalawi.mw/image-gallery-2/",
+            "image_url": "https://visitmalawi.mw/wp-content/uploads/2022/01/Liwonde-National-Park-2-scaled.jpg",
+            "caption": "Liwonde National Park",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_metadata": {
+              "provider": "original gallery page previously observed",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
           }
         ],
         "existing_image": true
@@ -2067,6 +2739,131 @@
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
             "author": null
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:5_Water_buffalo_Wasserb%C3%BCffel_(36884594806).jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/5_Water_buffalo_Wasserb%C3%BCffel_%2836884594806%29.jpg",
+            "caption": "5 Water buffalo Wasserbüffel (36884594806)",
+            "declared_dimensions": [
+              4000,
+              3000
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "Cornelius Kibelka  from Berlin, Germany",
+            "declared_license": "CC BY-SA 2.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "African buffalo ( Syncerus caffer ) seen in Majete Wildlife Reserve, Malawi",
+              "provider_sha1": "52de088ac67e6b0c40beee99dd5f37898de69743",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:6_Impalas,_Impalas_everywhere_(36259143103).jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/6_Impalas%2C_Impalas_everywhere_%2836259143103%29.jpg",
+            "caption": "6 Impalas, Impalas everywhere (36259143103)",
+            "declared_dimensions": [
+              4000,
+              3000
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "Cornelius Kibelka  from Berlin, Germany",
+            "declared_license": "CC BY-SA 2.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "Aepyceros melampus drinking, seen in Majete wildlife reserve, Malawi",
+              "provider_sha1": "45d821cc808ea265fbf4045b918adea302a0377c",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:7_Warthog_Warzenschwein_(36259151973).jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/7_Warthog_Warzenschwein_%2836259151973%29.jpg",
+            "caption": "7 Warthog Warzenschwein (36259151973)",
+            "declared_dimensions": [
+              4000,
+              3000
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "Cornelius Kibelka  from Berlin, Germany",
+            "declared_license": "CC BY-SA 2.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "Warthogs (Phacochoerus africanus) seen in Majete wildlife reserve, Malawi",
+              "provider_sha1": "14a8de6ea8f6ad105784741661d7746f99864d6b",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:9_Beauty_shot_of_this_hippo_Das_Flusspferd_modellt_(36884620906).jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/9_Beauty_shot_of_this_hippo_Das_Flusspferd_modellt_%2836884620906%29.jpg",
+            "caption": "9 Beauty shot of this hippo Das Flusspferd modellt (36884620906)",
+            "declared_dimensions": [
+              4000,
+              3000
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "Cornelius Kibelka  from Berlin, Germany",
+            "declared_license": "CC BY-SA 2.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "Hippopotamus amphibius seen in Majete wildlife reserve, Malawi",
+              "provider_sha1": "aaf85a4f87d2a9e4ae1c4dc801de9431859f057f",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:Tree_in_bloom.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Tree_in_bloom.jpg",
+            "caption": "Tree in bloom",
+            "declared_dimensions": [
+              5445,
+              3630
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "David Davies",
+            "declared_license": "CC BY-SA 2.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "Tree in bloom - Majete wildlife reserve  - Malawi",
+              "provider_sha1": "a79f35273633d49297b029121f8dfc566f210898",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
           }
         ],
         "existing_image": true
@@ -2100,6 +2897,81 @@
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
             "author": null
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_ggallice_-_Miombo_woodland.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Flickr_-_ggallice_-_Miombo_woodland.jpg",
+            "caption": "Flickr - ggallice - Miombo woodland",
+            "declared_dimensions": [
+              3425,
+              2283
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "Geoff Gallice  from Gainesville, FL, USA",
+            "declared_license": "CC BY 2.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by/2.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "Nkhotakota Game Reserve, Malawi",
+              "provider_sha1": "fde516f148ffe64a456a2b63735ca0c9a65df658",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_ggallice_-_Nkhotakota_Game_Reserve.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Flickr_-_ggallice_-_Nkhotakota_Game_Reserve.jpg",
+            "caption": "Flickr - ggallice - Nkhotakota Game Reserve",
+            "declared_dimensions": [
+              4780,
+              3187
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "Geoff Gallice  from Gainesville, FL, USA",
+            "declared_license": "CC BY 2.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by/2.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "Nkhotakota, Malawi",
+              "provider_sha1": "57b0a7ae38011f820536d5d3d6f2a55ad3411f0d",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_ggallice_-_View_(1).jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Flickr_-_ggallice_-_View_%281%29.jpg",
+            "caption": "Flickr - ggallice - View (1)",
+            "declared_dimensions": [
+              4798,
+              3199
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "Geoff Gallice  from Gainesville, FL, USA",
+            "declared_license": "CC BY 2.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by/2.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "Nkhotakota Game Reserve, Malawi",
+              "provider_sha1": "803362bc22cc96df0014aeec544ebb8d05a47c77",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
           }
         ],
         "existing_image": true
@@ -2312,6 +3184,102 @@
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
             "author": null
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:Nyika_Plateau_II_(14874700438).jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Nyika_Plateau_II_%2814874700438%29.jpg",
+            "caption": "Nyika Plateau II (14874700438)",
+            "declared_dimensions": [
+              4288,
+              2848
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "Ludger Heide",
+            "declared_license": "CC BY-SA 2.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "Nyika Plateau II",
+              "provider_sha1": "9d287a4a2a0a3ee1a5be9ab06e792cf5f377475a",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:Nyika_Plateau_IV_(15061275595).jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Nyika_Plateau_IV_%2815061275595%29.jpg",
+            "caption": "Nyika Plateau IV (15061275595)",
+            "declared_dimensions": [
+              4288,
+              2848
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "Ludger Heide",
+            "declared_license": "CC BY-SA 2.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "Nyika Plateau IV",
+              "provider_sha1": "764a9fcf4eb597b5ced386a96657a9c7cbea129b",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:Nyika_afromontane_forest.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Nyika_afromontane_forest.jpg",
+            "caption": "Nyika afromontane forest",
+            "declared_dimensions": [
+              3072,
+              2048
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "Dr. Thomas Wagner, Environmental and Agricultural Consulting and Research",
+            "declared_license": "CC BY-SA 3.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "Patch of afromontane Forest on Nyika Plateau, Malawi",
+              "provider_sha1": "2ac2b84bd34722f5386cceb03aae6ba39f2f0b0c",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://visitmalawi.mw/image-gallery-2/",
+            "image_url": "https://visitmalawi.mw/wp-content/uploads/2022/01/Nyika-National-Park-scenery3-scaled.jpg",
+            "caption": "Nyika scenery",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_metadata": {
+              "provider": "original gallery page previously observed",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
           }
         ],
         "existing_image": true
@@ -2361,6 +3329,131 @@
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
             "author": null
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:Chambe.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Chambe.jpg",
+            "caption": "Chambe",
+            "declared_dimensions": [
+              1461,
+              978
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "Dr. Ferdinand Groeger",
+            "declared_license": "CC BY-SA 3.0",
+            "license_evidence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "Chambe-Gipfel -  Mulanje Massiv  -  Malawi  - Afrika",
+              "provider_sha1": "df425af55d70a8776bd787eb66d504a2be999039",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:Jungle_at_Mount_Mulanje_(15073630254).jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Jungle_at_Mount_Mulanje_%2815073630254%29.jpg",
+            "caption": "Jungle at Mount Mulanje (15073630254)",
+            "declared_dimensions": [
+              4743,
+              3162
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "David Davies  from Birmingham, UK",
+            "declared_license": "CC BY-SA 2.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "Jungle at Mount Mulanje",
+              "provider_sha1": "eaa2c4312fc6fc45af7de3a4609dc861c1cbb29f",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:Mount_Mulanje_(15073637804).jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Mount_Mulanje_%2815073637804%29.jpg",
+            "caption": "Mount Mulanje (15073637804)",
+            "declared_dimensions": [
+              8192,
+              1856
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "David Davies  from Birmingham, UK",
+            "declared_license": "CC BY-SA 2.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "Mount Mulanje",
+              "provider_sha1": "9b037b626e99fbc82fa8184f1e896d35fede3fe3",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:Mulanje_Mountain_02.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Mulanje_Mountain_02.jpg",
+            "caption": "Mulanje Mountain 02",
+            "declared_dimensions": [
+              2592,
+              1944
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "Akerbeltz",
+            "declared_license": "CC BY-SA 4.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "View south-east towards Mulanje Mountain from near Likhubula Falls",
+              "provider_sha1": "a84467b9e8c1e8f2f4cb33772161620136d6da54",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:Mulanje_Mountain_western_side.JPG",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Mulanje_Mountain_western_side.JPG",
+            "caption": "Mulanje Mountain western side",
+            "declared_dimensions": [
+              3264,
+              2448
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "Felefuchs",
+            "declared_license": "CC BY-SA 3.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "Western side of Mulanje Mountain in Sunset, seen from Likubula Falls",
+              "provider_sha1": "e21fb0b88637e9797ab4093bea38f563bd1a2b49",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
           }
         ],
         "existing_image": true
@@ -2399,6 +3492,81 @@
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
             "author": null
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:At_the_slopes_of_Zomba_Platea.JPG",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/At_the_slopes_of_Zomba_Platea.JPG",
+            "caption": "At the slopes of Zomba Platea",
+            "declared_dimensions": [
+              3264,
+              2448
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "Felefuchs",
+            "declared_license": "CC BY-SA 3.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "South-East view from the road going on Zomba Plateau",
+              "provider_sha1": "74079e159520fd19023d5feec257beec1491767b",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:Mulunguzi_dam_on_Zomba_Plateau.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Mulunguzi_dam_on_Zomba_Plateau.jpg",
+            "caption": "Mulunguzi dam on Zomba Plateau",
+            "declared_dimensions": [
+              1924,
+              2448
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "Felefuchs",
+            "declared_license": "CC BY-SA 3.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "Mulunguzi dam seen from the east, during rainy season",
+              "provider_sha1": "d7be5b718609c6d364de623511f84eab7eb0f278",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:Panorama_Blick_auf_das_Zomba_Plateau_vom_Ndangopuma_H%C3%BCgel.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Panorama_Blick_auf_das_Zomba_Plateau_vom_Ndangopuma_H%C3%BCgel.jpg",
+            "caption": "Panorama Blick auf das Zomba Plateau vom Ndangopuma Hügel",
+            "declared_dimensions": [
+              16925,
+              1758
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "Rockwurm",
+            "declared_license": "CC BY-SA 3.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "Panorama view of Zomba Plateau from Ndangopuma hill in Zomba",
+              "provider_sha1": "daa588adbab6cdab47508f0eec9ea77c2df48425",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
           }
         ],
         "existing_image": true
@@ -2416,7 +3584,92 @@
             "error": null
           }
         ],
-        "candidates": [],
+        "candidates": [
+          {
+            "source_page": "https://bighearttea.com/blogs/tea-news/partner-story-satemwa",
+            "image_url": "https://cdn.shopify.com/s/files/1/0003/5304/2493/files/satem1_grande.jpg?v=1589238431",
+            "caption": "Satemwa tea leaves",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_metadata": {
+              "provider": "original gallery page previously observed",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://bighearttea.com/blogs/tea-news/partner-story-satemwa",
+            "image_url": "https://cdn.shopify.com/s/files/1/0003/5304/2493/files/satem3_grande.jpg?v=1589243610",
+            "caption": "Satemwa tea pluckers",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_metadata": {
+              "provider": "original gallery page previously observed",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://bighearttea.com/blogs/tea-news/partner-story-satemwa",
+            "image_url": "https://cdn.shopify.com/s/files/1/0003/5304/2493/files/IMG_9913_grande.PNG?v=1589242408",
+            "caption": "Tea drying stoves",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_metadata": {
+              "provider": "original gallery page previously observed",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://bighearttea.com/blogs/tea-news/partner-story-satemwa",
+            "image_url": "https://cdn.shopify.com/s/files/1/0003/5304/2493/files/malawi_roasted_green_raw_grande.jpg?v=1599688880",
+            "caption": "Satemwa loose-leaf green tea",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_metadata": {
+              "provider": "original gallery page previously observed",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          }
+        ],
         "existing_image": true
       },
       {
@@ -2432,7 +3685,113 @@
             "error": null
           }
         ],
-        "candidates": [],
+        "candidates": [
+          {
+            "source_page": "https://www.traveladventures.org/continents/africa/livingstonia12.html",
+            "image_url": "https://www.traveladventures.org/countries/malawi/images/livingstonia12.jpg",
+            "caption": "Manchewe Falls",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_metadata": {
+              "provider": "original gallery page previously observed",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://www.traveladventures.org/continents/africa/livingstonia12.html",
+            "image_url": "https://www.traveladventures.org/countries/malawi/images/livingstonia04.jpg",
+            "caption": "Stone House, Livingstonia",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_metadata": {
+              "provider": "original gallery page previously observed",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://www.traveladventures.org/continents/africa/livingstonia12.html",
+            "image_url": "https://www.traveladventures.org/countries/malawi/images/livingstonia06.jpg",
+            "caption": "Livingstonia clocktower",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_metadata": {
+              "provider": "original gallery page previously observed",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://www.traveladventures.org/continents/africa/livingstonia12.html",
+            "image_url": "https://www.traveladventures.org/countries/malawi/images/livingstonia13.jpg",
+            "caption": "Livingstonia stream",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_metadata": {
+              "provider": "original gallery page previously observed",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://www.traveladventures.org/continents/africa/livingstonia12.html",
+            "image_url": "https://www.traveladventures.org/countries/malawi/images/livingstonia14.jpg",
+            "caption": "Livingstonia tree-lined street",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_metadata": {
+              "provider": "original gallery page previously observed",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          }
+        ],
         "existing_image": true
       },
       {
@@ -6752,7 +8111,100 @@
             "error": null
           }
         ],
-        "candidates": [],
+        "candidates": [
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:Landscape_around_Dedza_II_(14874543659).jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Landscape_around_Dedza_II_%2814874543659%29.jpg",
+            "caption": "Landscape around Dedza II (14874543659)",
+            "declared_dimensions": [
+              4288,
+              2848
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "Ludger Heide",
+            "declared_license": "CC BY-SA 2.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "Landscape around Dedza II",
+              "provider_sha1": "ad4c35898ce87dc8386dd190e83b0412ab36e905",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:Landscape_around_Dedza_I_(15061259755).jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Landscape_around_Dedza_I_%2815061259755%29.jpg",
+            "caption": "Landscape around Dedza I (15061259755)",
+            "declared_dimensions": [
+              4288,
+              2848
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": "Ludger Heide",
+            "declared_license": "CC BY-SA 2.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+            "source_metadata": {
+              "provider": "Wikimedia Commons imageinfo",
+              "description": "Landscape around Dedza I",
+              "provider_sha1": "6116774c8a84308832c7a18fdd7dc84c9a3f782d",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://www.dedza-pottery.com/pottery",
+            "image_url": "https://static.wixstatic.com/media/3d0ab4_c29650090c9c41d38f22ff79c34e19e0~mv2.jpg",
+            "caption": "Dedza Pottery gallery candidate; subject to inspect",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_metadata": {
+              "provider": "original gallery page previously observed",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          },
+          {
+            "source_page": "https://www.dedza-pottery.com/pottery",
+            "image_url": "https://static.wixstatic.com/media/3d0ab4_d86bc8a4dc1e43c3814fcec0706a9f54~mv2.jpg",
+            "caption": "Dedza Pottery gallery candidate; subject to inspect",
+            "declared_dimensions": [
+              null,
+              null
+            ],
+            "visual_review": "PENDING",
+            "editorial_selection": "CANDIDATE_REVIEW",
+            "resolution_verified": null,
+            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED",
+            "author": null,
+            "source_metadata": {
+              "provider": "original gallery page previously observed",
+              "checked_at": "2026-12-14",
+              "native_file_decoded": false
+            }
+          }
+        ],
         "existing_image": true
       },
       {
