@@ -1,0 +1,92 @@
+{
+  "event_id": "africa-guide-live-experience-extension-20261215",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-14T23:44:02Z",
+  "actor": "ChatGPT / TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/32c2b69283734fb590341541ed16b2e2caac35bb"
+  },
+  "idempotency_key": "africa-guide-live-experience-extension-20261215",
+  "state_after": "PROVIDER_DEPLOYED_PUBLIC_BROWSER_NOT_VERIFIED",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "GitHub Pages main / https://feelmalawi.com"
+  },
+  "hierarchy": {
+    "portfolio": "SIDE",
+    "project": "africa-guide",
+    "workstream": "Malawi LIVE",
+    "task": "Malawi Right Now additive extension",
+    "action": "Recover existing candidate, validate, publish"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49422127021",
+    "https://github.com/Feel-Malawi/malawiguide/blob/32c2b69283734fb590341541ed16b2e2caac35bb/live/live.js",
+    "https://github.com/mconforzi/HQ/blob/8187c6ebdde53614b8831137967b353b70e933fa/registry/project-events/ai-hq/africa-guide-live-experience-extension-owner-20261215.json",
+    "https://nasa-gibs.github.io/gibs-api-docs/python-usage/"
+  ],
+  "detail": {
+    "release": {
+      "commit": "32c2b69283734fb590341541ed16b2e2caac35bb",
+      "blob": "1fffbeac5e0f2ab8b42ec16b3f5e43a5784e9358",
+      "sha256": "e53b7bcab292440dc8d4de1f15cf37b0499af71b5c7790bc74a89c1d6fc4f24b",
+      "pages_run": 49422127021,
+      "pages_conclusion": "success",
+      "pages_site": "built",
+      "source_readback": "exact",
+      "public_http": "NOT_VERIFIED",
+      "browser": "NOT_VERIFIED"
+    },
+    "camera": {
+      "block_sha256": "25fe86b7a303d309ec49f0819ea9d45c0506d9327f868d6b674edece7e99560c",
+      "existing_block": "byte-identical",
+      "providers_and_autoplay": "unchanged",
+      "native_playback": "NOT_VERIFIED"
+    },
+    "modules": [
+      "CAT clock",
+      "sunrise and sunset countdown",
+      "golden and blue hour approximate",
+      "estimated lunar phase and illumination",
+      "seasonal calendar",
+      "existing 16-location forecast",
+      "lake land-point wind forecast",
+      "today and weekend land-based comfort index with warning and freshness guards",
+      "NASA Worldview and GIBS dated direct links"
+    ],
+    "tests": {
+      "syntax": "PASS",
+      "algorithm_assertions": 19,
+      "dom_fixture": "PASS — additive placement, location select, clock, astronomy, stale-data guard, NASA links, no external image, modal, idempotency; not native browser",
+      "weekend_rollover": "fixed"
+    },
+    "weather": {
+      "snapshot_blob": "40d3adf879047f0c2318ef03167aaa5aafceb39b",
+      "generated_at": "2026-12-13T01:09:24.822099Z",
+      "status": "STALE",
+      "last_scheduled_run": "a7a460d4-9ccc-832c-b198-3c055c979de2",
+      "run_report": "P0 NOT VERIFIED; no acquisition performed",
+      "forecast_modules": "withheld until current model and warning conditions pass"
+    },
+    "satellite": {
+      "status": "DIRECT_SOURCE_LINKS_ONLY",
+      "reason": "NASA endpoint documented; actual imagery delivery and additional external-media consent not independently verified; no automatic external image requests"
+    },
+    "constraints": {
+      "budget_net_usd": 0,
+      "github_personal_net_usd": 0,
+      "existing_scheduler": "unchanged",
+      "timing_os": "HOLD editorial and social; existing weather maintenance unchanged",
+      "noindex": "unchanged",
+      "privacy": "unchanged"
+    },
+    "mail": "Post-release project and personal technical Gmail checked; prior Likoma QA failure superseded by subsequent successful Likoma QA; no matching new failure seen",
+    "alignment": "HQ decision receipt verified; compact operational sync and personal Neon mirror pending"
+  },
+  "next_action": "Verify public browser layout and unchanged native webcam playback, restore actual recurring NOAA/DCCMS acquisition using existing authorized cadence without duplicating scheduler, then enable verified forecast-driven panels and independently validate NASA image delivery before embedding."
+}
