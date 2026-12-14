@@ -1,0 +1,19 @@
+name: Likoma attraction-first master V5 QA
+on:
+  push:
+    branches: [qa/likoma-attraction-master-v5-20261214]
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --ignore-scripts playwright@1.51.1
+      - run: npx playwright install --with-deps chromium
+      - run: python tools/build_image_rights_registry.py --check
+      - run: node .github/qa-likoma-master-v5.cjs

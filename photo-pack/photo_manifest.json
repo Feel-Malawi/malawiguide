@@ -16397,6 +16397,313 @@
         "release_revision": "6304dd8a098fb32a1d62d7fbf9099500b389edf0",
         "qa_run": "https://github.com/Feel-Malawi/malawiguide/actions/runs/49131122193",
         "pages_build": "https://api.github.com/repos/Feel-Malawi/malawiguide/pages/builds/1461364175"
+      },
+      "likoma-attraction-first-v5": {
+        "status": "PRIVATE_EDITORIAL_RESEARCH_NOT_RELEASED",
+        "editorial_center": "https://chatgpt.com/space/page_d56b7f0af7f48191819713a9ba31a21c",
+        "placements": {
+          "island-paradise": {
+            "id": "island-paradise",
+            "section": "reasons",
+            "title": "An island paradise in the middle of Africa",
+            "source_page": "https://www.nelson.travel/reviews/kaya-mawa",
+            "candidate_url": "https://cdn.prod.website-files.com/607e99bffc9a6042b332722c/65b3a43ac43ae0daa2f12b68_Kaya-Mawa-.webp",
+            "existing_photo_key": "v3-shore",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "cathedral": {
+            "id": "cathedral",
+            "section": "reasons",
+            "title": "The cathedral that should not be here",
+            "source_page": "https://babatim.wordpress.com/2015/06/23/st-peters-cathedral-of-likoma-island/",
+            "candidate_url": "https://i0.wp.com/babatim.wordpress.com/wp-content/uploads/2015/06/06-likoma-15.jpg?fit=1200%2C800&ssl=1",
+            "existing_photo_key": "v3-cathedral",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "underwater": {
+            "id": "underwater",
+            "section": "reasons",
+            "title": "A freshwater aquarium",
+            "source_page": "https://www.getaway.co.za/photography/underwater-photography-lake-malawi/",
+            "candidate_url": "https://www.getaway.co.za/wp-content/uploads/2013/10/dive-likoma-Malawi-21-v2-AG-667x445.jpg",
+            "existing_photo_key": null,
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "barefoot-luxury": {
+            "id": "barefoot-luxury",
+            "section": "reasons",
+            "title": "Barefoot luxury",
+            "source_page": "https://greensafaris.com/kaya-mawa/",
+            "candidate_url": "https://greensafaris.com/img/processed/kaya-new/kaya-mawa-lodge-aerial.jpg",
+            "existing_photo_key": null,
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "island-life": {
+            "id": "island-life",
+            "section": "reasons",
+            "title": "An island that is still itself",
+            "source_page": "https://visitmalawi.mw/likoma-and-chizumulu-islands/",
+            "candidate_url": null,
+            "existing_photo_key": "likoma-editorial-fishing",
+            "rights_status": "SOURCE_ONLY_OR_EXISTING",
+            "publication_state": "REFERENCE"
+          },
+          "ringing-rock": {
+            "id": "ringing-rock",
+            "section": "hidden-gems",
+            "title": "The rock that rings like a bell",
+            "source_page": "https://malawiplus.com/boat-likoma/",
+            "candidate_url": "https://malawiplus.com/wp-content/uploads/2021/08/likoma4.jpg",
+            "existing_photo_key": null,
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "footprint-rock": {
+            "id": "footprint-rock",
+            "section": "hidden-gems",
+            "title": "A footprint carved in stone",
+            "source_page": "https://malawiplus.com/boat-likoma/",
+            "candidate_url": "https://malawiplus.com/wp-content/uploads/2021/08/likoma14.jpg",
+            "existing_photo_key": null,
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "katundu": {
+            "id": "katundu",
+            "section": "hidden-gems",
+            "title": "From discarded glass to extraordinary design",
+            "source_page": "https://www.katundu.com/",
+            "candidate_url": "https://greensafaris.com/img/processed/kaya-activities/kaya-mawa-katunda-workshop.webp",
+            "existing_photo_key": null,
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "pottery": {
+            "id": "pottery",
+            "section": "hidden-gems",
+            "title": "Make something with your hands",
+            "source_page": "https://www.ulisabaylodge.com/things-to-do",
+            "candidate_url": "https://malawiplus.com/wp-content/uploads/2021/08/likoma9.jpg",
+            "existing_photo_key": null,
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "baobabs": {
+            "id": "baobabs",
+            "section": "hidden-gems",
+            "title": "The valley of baobabs",
+            "source_page": "https://www.likomaexpress.com/destinations",
+            "candidate_url": "https://malawiplus.com/wp-content/uploads/2021/08/likoma7.jpg",
+            "existing_photo_key": "v3-baobabs",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "maingano": {
+            "id": "maingano",
+            "section": "hidden-gems",
+            "title": "Maingano, below the surface",
+            "source_page": "https://en.wikivoyage.org/wiki/Likoma_Island",
+            "candidate_url": null,
+            "existing_photo_key": null,
+            "rights_status": "SOURCE_ONLY_OR_EXISTING",
+            "publication_state": "REFERENCE"
+          },
+          "chizumulu": {
+            "id": "chizumulu",
+            "section": "hidden-gems",
+            "title": "Another island, another pace",
+            "source_page": "https://www.likomaexpress.com/destinations",
+            "candidate_url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/09/bf/c7/f2/wakwenda-retreat.jpg?h=1100&s=1&w=1100",
+            "existing_photo_key": null,
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "lookout": {
+            "id": "lookout",
+            "section": "hidden-gems",
+            "title": "The secret lookout",
+            "source_page": "https://greensafaris.com/kaya-mawa/activities",
+            "candidate_url": "https://greensafaris.com/img/kaya-mawa/activities/activities-secret-lookout.webp",
+            "existing_photo_key": null,
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "sailing": {
+            "id": "sailing",
+            "section": "extraordinary",
+            "title": "Let the wind take you",
+            "source_page": "https://greensafaris.com/kaya-mawa/activities",
+            "candidate_url": "https://greensafaris.com/img/kaya-mawa/activities/inclusive-activities-sailing.webp",
+            "existing_photo_key": null,
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "kayaking": {
+            "id": "kayaking",
+            "section": "extraordinary",
+            "title": "Paddle into a quiet cove",
+            "source_page": "https://greensafaris.com/kaya-mawa/activities",
+            "candidate_url": "https://greensafaris.com/img/processed/kaya-activities/kaya-mawa-kayaking.jpg",
+            "existing_photo_key": null,
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "diving": {
+            "id": "diving",
+            "section": "extraordinary",
+            "title": "Dive into another world",
+            "source_page": "https://www.malawitourism.com/news-blogs/blog-diving-in-lake-malawi-at-likoma-island/",
+            "candidate_url": "https://greensafaris.com/img/processed/kaya-activities/kaya-mawa-scuba-diving.jpg",
+            "existing_photo_key": null,
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "cycling": {
+            "id": "cycling",
+            "section": "extraordinary",
+            "title": "Explore the island by bicycle",
+            "source_page": "https://greensafaris.com/kaya-mawa/activities",
+            "candidate_url": "https://greensafaris.com/img/kaya-mawa/activities/activities-ebike-safari.webp",
+            "existing_photo_key": null,
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "sundowners": {
+            "id": "sundowners",
+            "section": "extraordinary",
+            "title": "Stay for the last light",
+            "source_page": "https://greensafaris.com/kaya-mawa/activities",
+            "candidate_url": "https://greensafaris.com/img/processed/kaya-activities/kaya-mawa-live-music.webp",
+            "existing_photo_key": null,
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "fish": {
+            "id": "fish",
+            "section": "taste",
+            "title": "The taste of the lake",
+            "source_page": "https://craftedafrica.com/malawi-from-south-to-north-safaris-highlands-and-lake-malawi/",
+            "candidate_url": null,
+            "existing_photo_key": "v3-fish",
+            "rights_status": "SOURCE_ONLY_OR_EXISTING",
+            "publication_state": "REFERENCE"
+          },
+          "dining": {
+            "id": "dining",
+            "section": "taste",
+            "title": "Dinner with the lake at your feet",
+            "source_page": "https://greensafaris.com/galleries/kayamawa-lodge/main-area-kaya-mawa",
+            "candidate_url": "https://greensafaris.com/img/cms/galleries/photos/2-2013-05-149_max1500x1000.jpg",
+            "existing_photo_key": null,
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "garden": {
+            "id": "garden",
+            "section": "taste",
+            "title": "From garden to table",
+            "source_page": "https://greensafaris.com/kaya-mawa/activities",
+            "candidate_url": "https://greensafaris.com/img/kaya-mawa/activities/activities-chefs-tour.webp",
+            "existing_photo_key": null,
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "malipenga": {
+            "id": "malipenga",
+            "section": "people",
+            "title": "The rhythm of Malipenga",
+            "source_page": "https://www.manaonline.gov.mw/index.php?Itemid=371&id=1147%3Alikoma-islanders-celebrate-culture-through-traditional-dances&option=com_k2&view=item",
+            "candidate_url": null,
+            "existing_photo_key": null,
+            "rights_status": "SOURCE_ONLY_OR_EXISTING",
+            "publication_state": "REFERENCE"
+          },
+          "makers": {
+            "id": "makers",
+            "section": "people",
+            "title": "The people behind the design",
+            "source_page": "https://www.latimes.com/environment/newsletter/2024-10-31/boiling-point-october-31-boiling-point",
+            "candidate_url": null,
+            "existing_photo_key": null,
+            "rights_status": "SOURCE_ONLY_OR_EXISTING",
+            "publication_state": "REFERENCE"
+          },
+          "village": {
+            "id": "village",
+            "section": "people",
+            "title": "Beyond the resort",
+            "source_page": "https://thattravel.co.uk/best-things-to-do-and-hotels-on-likoma-island/",
+            "candidate_url": null,
+            "existing_photo_key": "v3-trees",
+            "rights_status": "SOURCE_ONLY_OR_EXISTING",
+            "publication_state": "REFERENCE"
+          },
+          "dry": {
+            "id": "dry",
+            "section": "season",
+            "title": "Dry-season days",
+            "source_page": "https://www.malawianstyle.com/our-destinations/malawi-points-of-interest/likoma-island/",
+            "candidate_url": null,
+            "existing_photo_key": null,
+            "rights_status": "SOURCE_ONLY_OR_EXISTING",
+            "publication_state": "REFERENCE"
+          },
+          "warm": {
+            "id": "warm",
+            "section": "season",
+            "title": "Warm evenings before the rains",
+            "source_page": "https://www.malawianstyle.com/our-destinations/malawi-points-of-interest/likoma-island/",
+            "candidate_url": null,
+            "existing_photo_key": null,
+            "rights_status": "SOURCE_ONLY_OR_EXISTING",
+            "publication_state": "REFERENCE"
+          },
+          "green": {
+            "id": "green",
+            "section": "season",
+            "title": "The green season",
+            "source_page": "https://visitmalawi.mw/likoma-and-chizumulu-islands/",
+            "candidate_url": null,
+            "existing_photo_key": null,
+            "rights_status": "SOURCE_ONLY_OR_EXISTING",
+            "publication_state": "REFERENCE"
+          },
+          "ilala": {
+            "id": "ilala",
+            "section": "planning",
+            "title": "The journey is part of the story",
+            "source_page": "https://byntha.com/ilala/",
+            "candidate_url": "https://byntha.com/wp-content/uploads/2018/10/Ilala-Ferry-12.jpg",
+            "existing_photo_key": "likoma-ferry",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "NOT_RELEASED"
+          },
+          "transfer": {
+            "id": "transfer",
+            "section": "planning",
+            "title": "Arrive by boat or air",
+            "source_page": "https://www.likomaexpress.com/schedules",
+            "candidate_url": null,
+            "existing_photo_key": null,
+            "rights_status": "SOURCE_ONLY_OR_EXISTING",
+            "publication_state": "REFERENCE"
+          },
+          "health": {
+            "id": "health",
+            "section": "planning",
+            "title": "Before you enter the water",
+            "source_page": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/malawi",
+            "candidate_url": null,
+            "existing_photo_key": null,
+            "rights_status": "SOURCE_ONLY_OR_EXISTING",
+            "publication_state": "REFERENCE"
+          }
+        },
+        "scope": "Likoma master only; hero preserved; public reproduction not inferred from links; no duplicate assets released"
       }
     }
   }
