@@ -1642,12 +1642,12 @@
     "Rights requests and personal contact data must never be written to this public repository"
   ],
   "unparsed_maps": [],
-  "record_count": 1387,
+  "record_count": 1391,
   "counts_by_state": {
-    "RECORDED_LICENCE_RECHECK_TERMS": 415,
+    "RECORDED_LICENCE_RECHECK_TERMS": 418,
     "REVIEW_REQUIRED": 175,
     "OWNER_ARCHIVE_RELEASE_RECORDED": 75,
-    "ACQUISITION_CANDIDATE_RECHECK": 719,
+    "ACQUISITION_CANDIDATE_RECHECK": 720,
     "RESTRICTED_REVIEW": 3
   },
   "records": [
@@ -6715,6 +6715,51 @@
       "mobile_variant": "",
       "original_asset": "",
       "declared_sha256": "5baebc0a758ad950358cabe9be4c538fc86694ce784ba0bc900ace8d66fd300b"
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.3",
+      "asset": "assets/images/quality-first/likoma-boat-fffriendly.webp",
+      "title": "Sailing boat seen from Likoma, 20 June 2006",
+      "credit": "fffriendly",
+      "source": "https://commons.wikimedia.org/wiki/File:Malawi_boat.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "Official thumbnail, resized to native dimensions or smaller, WebP",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": "77f993f70124c95b3da241c7cd12a51c0354ac37cde3582677fb0b607d195c57"
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.4",
+      "asset": "assets/images/quality-first/likoma-lake-fffriendly.webp",
+      "title": "Lake Malawi seen from Likoma, 20 June 2006",
+      "credit": "fffriendly",
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_Malawi_from_Likoma.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "Official thumbnail, resized to native dimensions or smaller, WebP",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": "3a3c944b98d4258256cd5e7292d4f003c7aa855c4ed8f0366cd21913e603ff93"
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.5",
+      "asset": "assets/images/quality-first/likoma-shore-fffriendly.webp",
+      "title": "Likoma shoreline, 24 January 2006",
+      "credit": "fffriendly",
+      "source": "https://commons.wikimedia.org/wiki/File:Shore_Lake_Malawi.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "Official thumbnail, resized to native dimensions or smaller, WebP",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": "7b173d294e47037d2737644ca45974397324a87ad5fe45d1d2a951d7e5d1f487"
     },
     {
       "reference": "index.html:fmAreaQualityPhotosV3:livingstonia.0",
@@ -13250,13 +13295,13 @@
     {
       "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:0067901109c43956",
       "asset": "https://upload.wikimedia.org/wikipedia/commons/4/41/Lake_Malawi_from_Likoma.jpg",
-      "title": "Lake Malawi from Likoma",
+      "title": "Lake Malawi seen from Likoma, 20 June 2006",
       "credit": "fffriendly",
       "source": "https://commons.wikimedia.org/wiki/File:Lake_Malawi_from_Likoma.jpg",
       "licence": "",
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
-      "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -13332,6 +13377,18 @@
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:4cf320d3ae1839a1",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Malawi_boat.jpg/1280px-Malawi_boat.jpg",
+      "title": "Sailing boat seen from Likoma, 20 June 2006",
+      "credit": "fffriendly",
+      "source": "https://commons.wikimedia.org/wiki/File:Malawi_boat.jpg",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:512601531c0a418f",
       "asset": "https://greensafaris.com/img/processed/kaya-activities/kaya-mawa-live-music.webp",
       "title": "Live sundowner music",
@@ -13394,13 +13451,13 @@
     {
       "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:85e7d931c00617b4",
       "asset": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Shore_Lake_Malawi.jpg",
-      "title": "Shore Lake Malawi",
+      "title": "Likoma shoreline, 24 January 2006",
       "credit": "fffriendly",
       "source": "https://commons.wikimedia.org/wiki/File:Shore_Lake_Malawi.jpg",
       "licence": "",
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
-      "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {

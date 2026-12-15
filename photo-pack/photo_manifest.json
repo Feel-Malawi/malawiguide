@@ -1591,8 +1591,8 @@
       "area_routes": 41,
       "entity_with_candidates": 94,
       "stays_with_candidates": 70,
-      "unique_candidate_urls": 676,
-      "preferred_reviewed": 41,
+      "unique_candidate_urls": 677,
+      "preferred_reviewed": 44,
       "existing_stay_photos": 7,
       "licensed_gallery_photos": 24,
       "rejected_non_subject_references": 5,
@@ -2168,27 +2168,32 @@
           {
             "source_page": "https://commons.wikimedia.org/wiki/File:Lake_Malawi_from_Likoma.jpg",
             "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Lake_Malawi_from_Likoma.jpg",
-            "caption": "Lake Malawi from Likoma",
+            "caption": "Lake Malawi seen from Likoma, 20 June 2006",
             "declared_dimensions": [
               1280,
               960
             ],
-            "visual_review": "PENDING",
-            "editorial_selection": "CANDIDATE_REVIEW",
-            "resolution_verified": null,
-            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
-            "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "visual_review": "VERIFIED_VISIBLE",
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "resolution_verified": [
+              1280,
+              960
+            ],
+            "placement_note": "likoma-editorial-dry / Archival image of exact location; not proof of present conditions or current commercial activities.",
+            "rights_status": "SOURCE_LICENSE_CONFIRMED",
+            "publication_state": "STAGED_NOT_LIVE",
             "author": "fffriendly",
             "declared_license": "CC BY 2.0",
-            "license_evidence_url": "https://creativecommons.org/licenses/by/2.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by/2.0/",
             "source_metadata": {
               "provider": "Wikimedia Commons imageinfo",
               "description": "Lake Malawi, taken from Likoma Island lake",
               "provider_sha1": "4f733dfec6cfb1d1fb9f2c5bc28a55e24d3f7649",
               "checked_at": "2026-12-14",
               "native_file_decoded": false
-            }
+            },
+            "download_sha256": "c52e3a3d187639431a7d8481308f2f9831a7ca1f4e35ec52833e0ec9acd5419d",
+            "verified_delivery_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Lake_Malawi_from_Likoma.jpg/1280px-Lake_Malawi_from_Likoma.jpg"
           },
           {
             "source_page": "https://commons.wikimedia.org/wiki/File:Likoma_Island_fishermen_in_2026.jpg",
@@ -2218,27 +2223,32 @@
           {
             "source_page": "https://commons.wikimedia.org/wiki/File:Shore_Lake_Malawi.jpg",
             "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Shore_Lake_Malawi.jpg",
-            "caption": "Shore Lake Malawi",
+            "caption": "Likoma shoreline, 24 January 2006",
             "declared_dimensions": [
               1200,
               798
             ],
-            "visual_review": "PENDING",
-            "editorial_selection": "CANDIDATE_REVIEW",
-            "resolution_verified": null,
-            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
-            "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "visual_review": "VERIFIED_VISIBLE",
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "resolution_verified": [
+              1280,
+              851
+            ],
+            "placement_note": "likoma-editorial-shore-gallery / Archival image of exact location; not proof of present conditions or current commercial activities.",
+            "rights_status": "SOURCE_LICENSE_CONFIRMED",
+            "publication_state": "STAGED_NOT_LIVE",
             "author": "fffriendly",
             "declared_license": "CC BY 2.0",
-            "license_evidence_url": "https://creativecommons.org/licenses/by/2.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by/2.0/",
             "source_metadata": {
               "provider": "Wikimedia Commons imageinfo",
               "description": "Shore of Lake Malawi, on Likoma Island dsc_0540.jpg",
               "provider_sha1": "51340a43961d60a4f1b018511643dee1464ef4a5",
               "checked_at": "2026-12-14",
               "native_file_decoded": false
-            }
+            },
+            "download_sha256": "6bf0d74525c17803e04caa6a418ded4f6e938257fd59aa2e98c44ed2eaca782d",
+            "verified_delivery_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Shore_Lake_Malawi.jpg/1280px-Shore_Lake_Malawi.jpg"
           },
           {
             "source_page": "https://malawiplus.com/boat-likoma/",
@@ -2483,6 +2493,29 @@
             "publication_state": "STAGED_NOT_LIVE",
             "download_sha256": "f9b407e06ef487c4b5110279a3f80da741e8f61b656a8dcec764dab85c544883",
             "placement_note": "Likoma attraction-first / likoma-editorial-transfer; local staged asset assets/images/quality-first/likoma-aerodrome-gju.webp"
+          },
+          {
+            "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Malawi_boat.jpg/1280px-Malawi_boat.jpg",
+            "source_page": "https://commons.wikimedia.org/wiki/File:Malawi_boat.jpg",
+            "caption": "Sailing boat seen from Likoma, 20 June 2006",
+            "author": "fffriendly",
+            "declared_dimensions": [
+              1280,
+              960
+            ],
+            "resolution_verified": [
+              1280,
+              960
+            ],
+            "declared_license": "CC BY 2.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by/2.0/",
+            "rights_status": "SOURCE_LICENSE_CONFIRMED",
+            "visual_review": "VERIFIED_VISIBLE",
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "publication_state": "STAGED_NOT_LIVE",
+            "download_sha256": "81e66c96df0b9f99b3c9d57bfa82e54d800cdc296c35e6748dd8cd1ae07dd04a",
+            "placement_note": "likoma-editorial-sailing / Archival image of exact location; not proof of present conditions or current commercial activities.",
+            "verified_delivery_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Malawi_boat.jpg/1280px-Malawi_boat.jpg"
           }
         ],
         "existing_image": true
