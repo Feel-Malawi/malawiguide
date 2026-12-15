@@ -1,0 +1,56 @@
+{
+  "event_id": "africa-guide-dccms-advisory-refresh-20261215-0fbf556",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-15T06:09:49.911815Z",
+  "actor": "Project operator / TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/0fbf55656486a7b3ef9d353b27cc3e2c4a81914a"
+  },
+  "idempotency_key": "africa-guide-dccms-advisory-refresh-20261215-0fbf556",
+  "parent_event_id": "africa-guide-weather-live-recovery-20261215-64a2f45",
+  "state_after": "DCCMS_DAILY_ADVISORY_LIVE_VERIFIED_AUTONOMY_NOT_VERIFIED",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "Existing main live/snapshot.json"
+  },
+  "evidence_refs": [
+    "https://feelmalawi.com/live/snapshot.json",
+    "https://www.metmalawi.gov.mw/products/daily-forecast/weather-forecast-15th-december-2026/",
+    "https://github.com/Feel-Malawi/malawiguide/commit/0fbf55656486a7b3ef9d353b27cc3e2c4a81914a"
+  ],
+  "detail": {
+    "commit": "0fbf55656486a7b3ef9d353b27cc3e2c4a81914a",
+    "blob": "1818c3d3c3829a98e91543d63a1745530017ccf6",
+    "sha256": "f45ec882332ee5eda4e70a0de85a0d1278c405636ff1b638684a7d21efc37a54",
+    "pages_build": 1466873370,
+    "public_http": 200,
+    "public_exact_byte_parity": true,
+    "changed_paths": [
+      "live/snapshot.json"
+    ],
+    "changed_top_level_fields": [
+      "alerts"
+    ],
+    "daily_advisory_date": "2026-12-15",
+    "expiry_basis": "Conservative end of forecast day CAT, not a separately issued CAP alert",
+    "verification_boundary": "Official dated landing-page indexed text; origin TLS and full PDF inaccessible; CAP and regional data not refreshed",
+    "noaa_locations": 16,
+    "noaa_rows": 1152,
+    "noaa_acquisition_unchanged": true,
+    "regional_bulletin_unchanged": true,
+    "renderer_unchanged": true,
+    "webcams_unchanged": true,
+    "decision_gate": "PASS original CLI scoped live-release, editorial HOLD, visual redesign, additive extension; HQ delta 34828a3 only SYNC_OUT",
+    "automation": "08 CAT latest run partial; provider execution and original gate not completed",
+    "timing_os": "HOLD; existing scheduler unchanged",
+    "noindex": "retained",
+    "budget": "GitHub net zero; four zero caps; no paid Cloudflare subscriptions at preflight",
+    "mirror": "SYNC_PENDING"
+  },
+  "next_action": "Verify original DCCMS regional PDF and CAP when accessible, certify existing automatic weather runtime, complete remaining Likoma photos. No redundant NOAA acquisition while fresh."
+}
