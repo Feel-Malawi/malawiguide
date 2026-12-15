@@ -1601,11 +1601,12 @@
       "new_source_previews_reviewed_20261215": 36,
       "preliminary_native_review_shortlist_20261215": 9,
       "new_area_stay_previews_reviewed_20261215": 55,
-      "known_identity_upper_bound_after_visual_pairs": 655,
+      "known_identity_upper_bound_after_visual_pairs": 648,
       "new_lodge_previews_reviewed_20261215": 43,
       "new_priority_stay_previews_reviewed_20261215": 56,
       "new_final_signature_previews_reviewed_20261215": 78,
-      "new_thematic_previews_reviewed_20261215": 29
+      "new_thematic_previews_reviewed_20261215": 29,
+      "new_camp_previews_reviewed_20261215": 39
     },
     "entities": [
       {
@@ -9775,13 +9776,34 @@
               2500,
               854
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://visitmajete.org/thawale-lodge",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2500,
+                  1667
+                ],
+                "decoded": true,
+                "sha256": "117ba50c774f20bdae1d9ab4f9265ccd6d7f53ebf7c5a0c70327984abaecb5c6",
+                "sha1": "7eda0ea7d9389d710734df4b9badd88fd0bf14ba",
+                "bytes": 644238,
+                "dhash": "d3e7e2090b3a5add",
+                "ahash": "0831f3fdc3ff2e00",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://visitmajete.org/thawale-lodge",
@@ -9791,13 +9813,36 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_alias_of": "https://visitmajete.org/sites/default/files/styles/hero_2560/public/majete/images/Thawale.jpg.webp?itok=O5qDXj7p",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://visitmajete.org/thawale-lodge",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1280,
+                  854
+                ],
+                "decoded": true,
+                "sha256": "436e7ad5ff1f3172ba78dd2cade3c49f85cb3b72ce7614d9e68dd86aa5007e19",
+                "sha1": "959ddbf41d93d7289d3cf205b14055d3593611dc",
+                "bytes": 188394,
+                "dhash": "d3e7e2090b3a5add",
+                "ahash": "0931f3fdc3ff2e00",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "DUPLICATE_RENDITION_KEEP_SINGLE_IDENTITY",
+                "duplicate_evidence": "contact sheet confirms same photograph; matching or near-identical perceptual hashes and colour fingerprint, alternate rendition"
+              }
+            }
           },
           {
             "source_page": "https://visitmajete.org/thawale-lodge",
@@ -9807,13 +9852,35 @@
               1024,
               433
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://visitmajete.org/thawale-lodge",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1024,
+                  577
+                ],
+                "decoded": true,
+                "sha256": "aca630b674973e8ab6e570cfc40c44d9637380920e30cc6e2a79abc0cfafd6f2",
+                "sha1": "18b91bf210945bded8c651252cac14dbdb4dde7f",
+                "bytes": 135694,
+                "dhash": "0f26070f140999b1",
+                "ahash": "fffff3c3d7800058",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "editorial_subject_scope": "Destination or activity context, not independent evidence of accommodation interior or guest facilities; exact article binding and context review pending."
+              }
+            }
           },
           {
             "source_page": "https://visitmajete.org/thawale-lodge",
@@ -9823,13 +9890,36 @@
               768,
               433
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://visitmajete.org/thawale-lodge",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  768,
+                  433
+                ],
+                "decoded": true,
+                "sha256": "3deea347616bc27d0e5a4501bfa63ae818e20c18d690e8c823989a748b042f6e",
+                "sha1": "9c586a9395888ba29397af71673d2eb2403db5de",
+                "bytes": 60848,
+                "dhash": "0a0acf83dbc9c124",
+                "ahash": "81c3217b7d686080",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "HOLD_RESOLUTION_AND_PEOPLE_CONTEXT",
+                "editorial_subject_scope": "Destination or activity context, not independent evidence of accommodation interior or guest facilities; exact article binding and context review pending.",
+                "people_and_context_review": "Do not infer consent for publication or social reuse; check identity/context, applicable rights and any required consent before release."
+              }
+            }
           },
           {
             "source_page": "https://visitmajete.org/thawale-lodge",
@@ -9839,13 +9929,35 @@
               1920,
               720
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://visitmajete.org/thawale-lodge",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1920,
+                  1080
+                ],
+                "decoded": true,
+                "sha256": "282049f6aa4d6554122361611e3eb52e69433ec80eafd54fac79f90a2e903626",
+                "sha1": "364ed8268c085557e505c4f8dc6272b645756227",
+                "bytes": 205894,
+                "dhash": "8d8439ecc3010000",
+                "ahash": "00000000e0ffffff",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "editorial_subject_scope": "Destination or activity context, not independent evidence of accommodation interior or guest facilities; exact article binding and context review pending."
+              }
+            }
           },
           {
             "source_page": "https://visitmajete.org/thawale-lodge",
@@ -9855,13 +9967,35 @@
               1024,
               433
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://visitmajete.org/thawale-lodge",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1024,
+                  577
+                ],
+                "decoded": true,
+                "sha256": "b5225c7f8942bd4334020008a1dfab53855e2b7b547f80621ed8b48d4d9090ca",
+                "sha1": "d1442363049cf0979f26aa69854497815ae16b45",
+                "bytes": 155998,
+                "dhash": "0c3c1c24c9dc2448",
+                "ahash": "fe8684f3ff6f10ec",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "editorial_subject_scope": "Destination or activity context, not independent evidence of accommodation interior or guest facilities; exact article binding and context review pending."
+              }
+            }
           },
           {
             "source_page": "https://visitmajete.org/thawale-lodge",
@@ -9871,13 +10005,35 @@
               1024,
               433
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://visitmajete.org/thawale-lodge",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1024,
+                  577
+                ],
+                "decoded": true,
+                "sha256": "72263d0cd5bc54e8bcba73c3110c336c2c7d1d1547e2de304d5079d58a104350",
+                "sha1": "2bb722d4c7dd44a3d521cfba5c36ea45ab258685",
+                "bytes": 170996,
+                "dhash": "186ecc084c1b27cf",
+                "ahash": "ff3f6eec20801121",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "editorial_subject_scope": "Destination or activity context, not independent evidence of accommodation interior or guest facilities; exact article binding and context review pending."
+              }
+            }
           },
           {
             "source_page": "https://visitmajete.org/thawale-lodge",
@@ -9887,13 +10043,36 @@
               768,
               433
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://visitmajete.org/thawale-lodge",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  768,
+                  433
+                ],
+                "decoded": true,
+                "sha256": "8decc89187c0eeabfc264394b5043a9b2ceb4b2966b0205432c81f86fd4cd467",
+                "sha1": "2f6a5cf6c164c23b20aac161f579ddb08d834b3d",
+                "bytes": 44000,
+                "dhash": "cfc3c3a58ecac604",
+                "ahash": "2363717767632282",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "HOLD_RESOLUTION_AND_PEOPLE_CONTEXT",
+                "editorial_subject_scope": "Destination or activity context, not independent evidence of accommodation interior or guest facilities; exact article binding and context review pending.",
+                "people_and_context_review": "Do not infer consent for publication or social reuse; check identity/context, applicable rights and any required consent before release."
+              }
+            }
           },
           {
             "source_page": "https://visitmajete.org/thawale-lodge",
@@ -9903,13 +10082,34 @@
               1024,
               512
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://visitmajete.org/thawale-lodge",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1024,
+                  683
+                ],
+                "decoded": true,
+                "sha256": "e2267795d860813b95b14836d6f3758a719930a40dd373ef47e53a6c08202c4a",
+                "sha1": "2c95b9cb892875b98bbc665abc389f5a6cccd673",
+                "bytes": 121236,
+                "dhash": "0e37318ad3a788c8",
+                "ahash": "000000e8f900feee",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            }
           }
         ],
         "existing_image": false
@@ -12007,7 +12207,24 @@
                   "sizes": []
                 },
                 "native_original_not_certified": true,
-                "error": "SIZE_LIMIT; public source media API confirmed declared dimensions, no smaller exact rendition returned"
+                "error": "SIZE_LIMIT; public source media API confirmed declared dimensions, no smaller exact rendition returned",
+                "bounded_rescue_check": {
+                  "http": 200,
+                  "observed_content_length": "20286379",
+                  "limit_bytes": 16777216,
+                  "decoded": false,
+                  "status": "SIZE_LIMIT_16MB",
+                  "source_media_record": {
+                    "media_id": 8648,
+                    "original_url": "https://lilongwewildlife.org/wp-content/uploads/2025/07/BirdHide_2025_ThokoChikondi-8.jpg",
+                    "dimensions": [
+                      6500,
+                      4333
+                    ],
+                    "attachment_page": "https://lilongwewildlife.org/visit/lilongwe-wildlife-centre-2025-4/",
+                    "sizes": []
+                  }
+                }
               }
             }
           },
@@ -12156,7 +12373,24 @@
                   "sizes": []
                 },
                 "native_original_not_certified": true,
-                "error": "SIZE_LIMIT; public source media API confirmed declared dimensions, no smaller exact rendition returned"
+                "error": "SIZE_LIMIT; public source media API confirmed declared dimensions, no smaller exact rendition returned",
+                "bounded_rescue_check": {
+                  "http": 200,
+                  "observed_content_length": "22154739",
+                  "limit_bytes": 16777216,
+                  "decoded": false,
+                  "status": "SIZE_LIMIT_16MB",
+                  "source_media_record": {
+                    "media_id": 8647,
+                    "original_url": "https://lilongwewildlife.org/wp-content/uploads/2025/07/Conference_2025_ThokoChikondi-1.jpg",
+                    "dimensions": [
+                      6500,
+                      4333
+                    ],
+                    "attachment_page": "https://lilongwewildlife.org/visit/lilongwe-wildlife-centre-2025-3/",
+                    "sizes": []
+                  }
+                }
               }
             }
           },
@@ -12193,7 +12427,24 @@
                   "sizes": []
                 },
                 "native_original_not_certified": true,
-                "error": "SIZE_LIMIT; public source media API confirmed declared dimensions, no smaller exact rendition returned"
+                "error": "SIZE_LIMIT; public source media API confirmed declared dimensions, no smaller exact rendition returned",
+                "bounded_rescue_check": {
+                  "http": 200,
+                  "observed_content_length": "22169380",
+                  "limit_bytes": 16777216,
+                  "decoded": false,
+                  "status": "SIZE_LIMIT_16MB",
+                  "source_media_record": {
+                    "media_id": 8588,
+                    "original_url": "https://lilongwewildlife.org/wp-content/uploads/2025/06/EEC-Auditorium.png",
+                    "dimensions": [
+                      4419,
+                      3624
+                    ],
+                    "attachment_page": "https://lilongwewildlife.org/visit/eec-auditorium-2/",
+                    "sizes": []
+                  }
+                }
               }
             }
           },
@@ -12230,7 +12481,24 @@
                   "sizes": []
                 },
                 "native_original_not_certified": true,
-                "error": "SIZE_LIMIT; public source media API confirmed declared dimensions, no smaller exact rendition returned"
+                "error": "SIZE_LIMIT; public source media API confirmed declared dimensions, no smaller exact rendition returned",
+                "bounded_rescue_check": {
+                  "http": 200,
+                  "observed_content_length": "23524418",
+                  "limit_bytes": 16777216,
+                  "decoded": false,
+                  "status": "SIZE_LIMIT_16MB",
+                  "source_media_record": {
+                    "media_id": 8646,
+                    "original_url": "https://lilongwewildlife.org/wp-content/uploads/2025/07/BoardwalkFamily_2025_ThokoChikondi-9.jpg",
+                    "dimensions": [
+                      6500,
+                      4333
+                    ],
+                    "attachment_page": "https://lilongwewildlife.org/visit/lilongwe-wildlife-centre-2025-2/",
+                    "sizes": []
+                  }
+                }
               }
             }
           },
@@ -14068,13 +14336,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://kayakafrica.co.za/domwe-island/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1600,
+                  603
+                ],
+                "decoded": true,
+                "sha256": "fd2a76c2a4e07a32e7db0e90e42d0b7a1d9d81ce77001407c07a34afaf137082",
+                "sha1": "71fce799bde3c87373e13161487a5e5773ca3796",
+                "bytes": 354159,
+                "dhash": "86c63b30f0d0f0f0",
+                "ahash": "0000081c3c7fffff",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://kayakafrica.co.za/domwe-island/",
@@ -14084,13 +14373,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://kayakafrica.co.za/domwe-island/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1600,
+                  1067
+                ],
+                "decoded": true,
+                "sha256": "617714c8f131b0828678c6f51760b0e34293b925c3b0011a8824126849115a36",
+                "sha1": "f082ca60603867d7ec731c62d3fa3ad1e165c37b",
+                "bytes": 448181,
+                "dhash": "e6d2d8687c7cfcf2",
+                "ahash": "000000041f3fff7f",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://kayakafrica.co.za/domwe-island/",
@@ -14100,13 +14410,35 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://kayakafrica.co.za/domwe-island/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1600,
+                  1067
+                ],
+                "decoded": true,
+                "sha256": "085459b325f817a93cd76de66e9e9720087ff5da5fc8fccc06abc0981b172ba5",
+                "sha1": "bd17cc445994c5edd3264c86e57ab0307d3f0f08",
+                "bytes": 579942,
+                "dhash": "78f4f0381f8f86e6",
+                "ahash": "00107c1f87effb03",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "HOLD_RESOLUTION_AND_PEOPLE_CONTEXT",
+                "people_and_context_review": "Do not infer consent for publication or social reuse; check identity/context, applicable rights and any required consent before release."
+              }
+            }
           },
           {
             "source_page": "https://kayakafrica.co.za/domwe-island/",
@@ -14116,13 +14448,34 @@
               1200,
               795
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://kayakafrica.co.za/domwe-island/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1200,
+                  795
+                ],
+                "decoded": true,
+                "sha256": "864d046d1c1bed4a4a8eea8eb3fbca223e1dec5cac5ef582822503676484119f",
+                "sha1": "d2a9367c35d63e33c51c28c24fbf25dd6b2ecaa7",
+                "bytes": 742873,
+                "dhash": "90694b5cb3bebcf6",
+                "ahash": "00b000041b0f1f7f",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://kayakafrica.co.za/domwe-island/",
@@ -14132,13 +14485,34 @@
               1200,
               801
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://kayakafrica.co.za/domwe-island/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1200,
+                  801
+                ],
+                "decoded": true,
+                "sha256": "1c7feba55ef93f81ecb701d06d8ae839c5c3e9e0a740a48850db33dee03914c0",
+                "sha1": "9fd19fd48794fec0b6c2c975e580c5c36cc78cd5",
+                "bytes": 343494,
+                "dhash": "33a6c2c2c2b0b0d0",
+                "ahash": "105373fbfb180040",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://kayakafrica.co.za/domwe-island/",
@@ -14148,13 +14522,34 @@
               1200,
               800
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://kayakafrica.co.za/domwe-island/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1200,
+                  800
+                ],
+                "decoded": true,
+                "sha256": "ac48abc83aa6850da57f2542f7b90f3efc97c368bacab13579e5a5718d2f8814",
+                "sha1": "1219e3599fd31367d6a87e60f3ca80bcba9da5cb",
+                "bytes": 734012,
+                "dhash": "fc717076560e5c50",
+                "ahash": "043c1c030b070f3f",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://kayakafrica.co.za/domwe-island/",
@@ -14164,13 +14559,34 @@
               1200,
               800
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://kayakafrica.co.za/domwe-island/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1200,
+                  800
+                ],
+                "decoded": true,
+                "sha256": "551ab8ebc9017eaaf0accb2ebbf1436c4c61fc948dfaf0f64748141d1a4898dd",
+                "sha1": "84808466b82c7343b2d00535e42465de66cf95c2",
+                "bytes": 764597,
+                "dhash": "a44f5384ee686046",
+                "ahash": "ffe7f900000000ff",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://kayakafrica.co.za/domwe-island/",
@@ -14180,13 +14596,35 @@
               800,
               532
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://kayakafrica.co.za/domwe-island/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  800,
+                  532
+                ],
+                "decoded": true,
+                "sha256": "a112aa1f189d500d22bc4fb6bfedc228a0350d45bb56394dd9454810fda041b4",
+                "sha1": "1d743e013a760c88825c532cc8917fda8e0ca6dc",
+                "bytes": 141565,
+                "dhash": "995b9f939d1e0f07",
+                "ahash": "ffefc7e145cf0000",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "HOLD_RESOLUTION_AND_PEOPLE_CONTEXT",
+                "people_and_context_review": "Do not infer consent for publication or social reuse; check identity/context, applicable rights and any required consent before release."
+              }
+            }
           },
           {
             "source_page": "https://kayakafrica.co.za/domwe-island/",
@@ -14196,13 +14634,36 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_alias_of": "https://kayakafrica.co.za/wp-content/uploads/sites/3/2017/05/Domwe-Deck.jpg",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://kayakafrica.co.za/domwe-island/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1200,
+                  795
+                ],
+                "decoded": true,
+                "sha256": "864d046d1c1bed4a4a8eea8eb3fbca223e1dec5cac5ef582822503676484119f",
+                "sha1": "d2a9367c35d63e33c51c28c24fbf25dd6b2ecaa7",
+                "bytes": 742873,
+                "dhash": "90694b5cb3bebcf6",
+                "ahash": "00b000041b0f1f7f",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "DUPLICATE_RENDITION_KEEP_SINGLE_IDENTITY",
+                "duplicate_evidence": "identical SHA-256"
+              }
+            }
           },
           {
             "source_page": "https://kayakafrica.co.za/domwe-island/",
@@ -14212,13 +14673,36 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_alias_of": "https://kayakafrica.co.za/wp-content/uploads/sites/3/2017/05/Domwe-tent-interior_DSC2484.jpg",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://kayakafrica.co.za/domwe-island/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1200,
+                  801
+                ],
+                "decoded": true,
+                "sha256": "1c7feba55ef93f81ecb701d06d8ae839c5c3e9e0a740a48850db33dee03914c0",
+                "sha1": "9fd19fd48794fec0b6c2c975e580c5c36cc78cd5",
+                "bytes": 343494,
+                "dhash": "33a6c2c2c2b0b0d0",
+                "ahash": "105373fbfb180040",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "DUPLICATE_RENDITION_KEEP_SINGLE_IDENTITY",
+                "duplicate_evidence": "identical SHA-256"
+              }
+            }
           },
           {
             "source_page": "https://kayakafrica.co.za/domwe-island/",
@@ -14228,13 +14712,36 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_alias_of": "https://kayakafrica.co.za/wp-content/uploads/sites/3/2017/05/Domwe-Balcony.jpg",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://kayakafrica.co.za/domwe-island/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1200,
+                  800
+                ],
+                "decoded": true,
+                "sha256": "ac48abc83aa6850da57f2542f7b90f3efc97c368bacab13579e5a5718d2f8814",
+                "sha1": "1219e3599fd31367d6a87e60f3ca80bcba9da5cb",
+                "bytes": 734012,
+                "dhash": "fc717076560e5c50",
+                "ahash": "043c1c030b070f3f",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "DUPLICATE_RENDITION_KEEP_SINGLE_IDENTITY",
+                "duplicate_evidence": "identical SHA-256"
+              }
+            }
           },
           {
             "source_page": "https://kayakafrica.co.za/domwe-island/",
@@ -14244,13 +14751,36 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_alias_of": "https://kayakafrica.co.za/wp-content/uploads/sites/3/2017/05/Domwe-Kayaks.jpg",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://kayakafrica.co.za/domwe-island/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1200,
+                  800
+                ],
+                "decoded": true,
+                "sha256": "551ab8ebc9017eaaf0accb2ebbf1436c4c61fc948dfaf0f64748141d1a4898dd",
+                "sha1": "84808466b82c7343b2d00535e42465de66cf95c2",
+                "bytes": 764597,
+                "dhash": "a44f5384ee686046",
+                "ahash": "ffe7f900000000ff",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "DUPLICATE_RENDITION_KEEP_SINGLE_IDENTITY",
+                "duplicate_evidence": "identical SHA-256"
+              }
+            }
           }
         ],
         "existing_image": false
@@ -16695,13 +17225,34 @@
               2200,
               11634
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-camp/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2200,
+                  1623
+                ],
+                "decoded": true,
+                "sha256": "9964d4207c6c6abdea6648c4ca32a5c4f30f4b3d3cb4f85ae2eb43cffb377eb8",
+                "sha1": "f80d1fb103c49dd0cf08edd61b37d1ce646c4315",
+                "bytes": 1157216,
+                "dhash": "8cb2f17070693231",
+                "ahash": "efdb3c3c3c3c1800",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-camp/",
@@ -16711,13 +17262,34 @@
               2362,
               1575
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-camp/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2362,
+                  1575
+                ],
+                "decoded": true,
+                "sha256": "706e43fec47a5d5977e8c3eee40745341c9c705bf2ea03af6d9f98fcb7341680",
+                "sha1": "8780ee578a96578e989f301e180d8da613689015",
+                "bytes": 700069,
+                "dhash": "98c979194978b183",
+                "ahash": "400008fcfcfc18f8",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-camp/",
@@ -16727,13 +17299,34 @@
               2200,
               1467
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-camp/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2200,
+                  1467
+                ],
+                "decoded": true,
+                "sha256": "451afebe2ecb0c425557b4fd7cb72d2915028d9be5c3a01938c4b2513eb8c4e8",
+                "sha1": "69a7de612d57ba4c00d251ab40a55e63fb5d15eb",
+                "bytes": 561327,
+                "dhash": "a898b4bbb1a1a2a0",
+                "ahash": "7068d7ff5d787818",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-camp/",
@@ -16743,13 +17336,34 @@
               2200,
               1467
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-camp/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2200,
+                  1467
+                ],
+                "decoded": true,
+                "sha256": "c3435dee21a4d49c1384bf2fb07472325f540d314cd17d7f89daac57a90b24e4",
+                "sha1": "012236594faf3aea8686cc36e4cbcc0a463fd913",
+                "bytes": 341211,
+                "dhash": "2d0c2d2cb3e99898",
+                "ahash": "80c080871b3cfefe",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-camp/",
@@ -16759,13 +17373,34 @@
               2000,
               1333
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-camp/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2000,
+                  1333
+                ],
+                "decoded": true,
+                "sha256": "a561f2b999f7a4d5437c7cc5dae047391eec11e9d4f51d458ba20e72c183e23c",
+                "sha1": "c01cf377f8cc525545fa071a7ccf46272a3aa3de",
+                "bytes": 539696,
+                "dhash": "c1e5791bc6d29e9d",
+                "ahash": "7f7f0f01f700c2c5",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-camp/",
@@ -16775,13 +17410,36 @@
               2200,
               1468
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-camp/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2200,
+                  1468
+                ],
+                "decoded": true,
+                "sha256": "466b55df6bf2e67951ed56c9294d5f359182d1e6b298ea1bcfc1342a542357a8",
+                "sha1": "fa5999b183141c7c5119c0902b179f436c7176ac",
+                "bytes": 312769,
+                "dhash": "d461c9864132c2c0",
+                "ahash": "000000ffffffffff",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "editorial_subject_scope": "Destination or activity context, not independent evidence of accommodation interior or guest facilities; exact article binding and context review pending.",
+                "people_and_context_review": "Do not infer consent for publication or social reuse; check identity/context, applicable rights and any required consent before release."
+              }
+            }
           },
           {
             "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-camp/",
@@ -16791,13 +17449,34 @@
               1600,
               1067
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-camp/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1600,
+                  1067
+                ],
+                "decoded": true,
+                "sha256": "399ba6d192ac593ece2956d2128c384cb91cb76c563c1c155a9307fa74ee8a42",
+                "sha1": "ab98eccd6627cc485345d8c62d9975a79b24a2e0",
+                "bytes": 245804,
+                "dhash": "c48ecc692d060e02",
+                "ahash": "ff767c3c81f7e380",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-camp/",
@@ -16807,13 +17486,34 @@
               2400,
               3944
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-camp/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2400,
+                  1797
+                ],
+                "decoded": true,
+                "sha256": "928f3875c8f564c936a147ed9352c00ac19550c7ded7abc3e5c71ded35464487",
+                "sha1": "924745c344caba0edf85f3f018eff8d40dfd3770",
+                "bytes": 976563,
+                "dhash": "0f1347af16ffffff",
+                "ahash": "0000010303ffffff",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-camp/",
@@ -16823,13 +17523,36 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_alias_of": "https://cawsmw.com/responsive/mvuu-camp-river-cd8f8e34ab-2400.jpg",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-camp/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2400,
+                  1797
+                ],
+                "decoded": true,
+                "sha256": "de5c8dedee8401fc491385901be0e27be81183d404fab019ee27f733ed301bb1",
+                "sha1": "ba0b4cae3b7eac64f1a4f9dc1166e71accfa624b",
+                "bytes": 1177675,
+                "dhash": "0f1347af16ffffff",
+                "ahash": "0000010303ffffff",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "DUPLICATE_RENDITION_KEEP_SINGLE_IDENTITY",
+                "duplicate_evidence": "contact sheet confirms same photograph; matching or near-identical perceptual hashes and colour fingerprint, alternate rendition"
+              }
+            }
           },
           {
             "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-camp/",
@@ -16839,13 +17562,34 @@
               1600,
               1067
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-camp/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1600,
+                  1067
+                ],
+                "decoded": true,
+                "sha256": "e1feab644fe9d6a740ab0622d5e9a6b699efda604293bb4a1850f13c07fd5846",
+                "sha1": "f99a60a442fe4acbe8de2a7414b2c65892a89d3c",
+                "bytes": 375105,
+                "dhash": "e4b0d8e8ed65afa7",
+                "ahash": "14fc7e3e27070fd7",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           }
         ],
         "existing_image": true
@@ -19898,13 +20642,34 @@
               2400,
               2400
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://cawsmw.com/places/nyika-national-park/chelinda-camp/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2400,
+                  1600
+                ],
+                "decoded": true,
+                "sha256": "9487e9c86601a37fcc957c394dbd6d3c826322e1a6c2ddf31e1a031e8025c66e",
+                "sha1": "3b7d06102570fd67c4fef04e7c1d6178f95cae5e",
+                "bytes": 646670,
+                "dhash": "929699b7b8b8f090",
+                "ahash": "c00200dfdfcf3fff",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://cawsmw.com/places/nyika-national-park/chelinda-camp/",
@@ -19914,13 +20679,34 @@
               2400,
               2400
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://cawsmw.com/places/nyika-national-park/chelinda-camp/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2400,
+                  1600
+                ],
+                "decoded": true,
+                "sha256": "c6f53354bf62e82f33ac3c4da1c7686688099b3d40a3977f60a9d13be5deea48",
+                "sha1": "1674045e645203305248ebae27eedb3df5cdbf6e",
+                "bytes": 645460,
+                "dhash": "5e3231c5c5c9d8e8",
+                "ahash": "26889870f575ffff",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://cawsmw.com/places/nyika-national-park/chelinda-camp/",
@@ -19930,13 +20716,34 @@
               2200,
               3744
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://cawsmw.com/places/nyika-national-park/chelinda-camp/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2200,
+                  1467
+                ],
+                "decoded": true,
+                "sha256": "84aa3166d0448db46f19488a503825090cd5f79453f3515efde1d946176460f5",
+                "sha1": "0c062d5e2b9ccbd3f9714511a980e4e8e3725df5",
+                "bytes": 793155,
+                "dhash": "0c143c84f4d0cd1c",
+                "ahash": "c0c01ef83c7e7fce",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://cawsmw.com/places/nyika-national-park/chelinda-camp/",
@@ -19946,13 +20753,34 @@
               2200,
               3468
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://cawsmw.com/places/nyika-national-park/chelinda-camp/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2200,
+                  1464
+                ],
+                "decoded": true,
+                "sha256": "ebcdd108924e2436880a06469808f3a57a64996aec42e90419b9f7433e1f5dbc",
+                "sha1": "7c1ed05d3b9ca2ce674668730f4ba73d8d33483f",
+                "bytes": 851106,
+                "dhash": "12c4cccc5bdff0d2",
+                "ahash": "c0000000007f7f7f",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://cawsmw.com/places/nyika-national-park/chelinda-camp/",
@@ -19962,13 +20790,34 @@
               2400,
               2832
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://cawsmw.com/places/nyika-national-park/chelinda-camp/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2400,
+                  1597
+                ],
+                "decoded": true,
+                "sha256": "54115f790423b790fe892ea4a0b9bd14c6a313e30d0e15a76d4bb8c3a4648ec6",
+                "sha1": "e64686912c7bc2edc16bd5546e98c573eb7bd990",
+                "bytes": 725172,
+                "dhash": "1e5cf9f150707070",
+                "ahash": "00043c3898fcffff",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://cawsmw.com/places/nyika-national-park/chelinda-camp/",
@@ -19978,13 +20827,35 @@
               2400,
               2645
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://cawsmw.com/places/nyika-national-park/chelinda-camp/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2400,
+                  1492
+                ],
+                "decoded": true,
+                "sha256": "a70de44d608e1ba46ae6561cc04b7f862d4d01b5311924d22b2c283c19eabcf5",
+                "sha1": "7d21fded76259c761847ed77f6937ca85485ae1a",
+                "bytes": 543201,
+                "dhash": "c0e0e2e490f0f8f8",
+                "ahash": "3878783008181c08",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "editorial_subject_scope": "Destination or activity context, not independent evidence of accommodation interior or guest facilities; exact article binding and context review pending."
+              }
+            }
           },
           {
             "source_page": "https://cawsmw.com/places/nyika-national-park/chelinda-camp/",
@@ -19994,13 +20865,34 @@
               2200,
               1464
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://cawsmw.com/places/nyika-national-park/chelinda-camp/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2200,
+                  1464
+                ],
+                "decoded": true,
+                "sha256": "c2376a4be0d16ff500487c34a92858f1426e5358750bf447def140ef2bccbf95",
+                "sha1": "1a638c33bcf158cc474dec3b1e55cb6940e50799",
+                "bytes": 554559,
+                "dhash": "636c34123569c830",
+                "ahash": "000080809cffffff",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://cawsmw.com/places/nyika-national-park/chelinda-camp/",
@@ -20010,13 +20902,36 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native camera original and publication rights not certified",
+            "source_alias_of": "https://cawsmw.com/media/october/campSunny-f22db45b-2200.jpg",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://cawsmw.com/places/nyika-national-park/chelinda-camp/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2200,
+                  1467
+                ],
+                "decoded": true,
+                "sha256": "0dd3019e1a47d03e44fada13c855776191db32ef8e87b9e449fba4aa54806b8a",
+                "sha1": "8bd480d6ddf1a91dbf1ed78cbab73ebe503a2e72",
+                "bytes": 859322,
+                "dhash": "0c143c84f4d0cd1c",
+                "ahash": "c0c01ef83c7e7fce",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "DUPLICATE_RENDITION_KEEP_SINGLE_IDENTITY",
+                "duplicate_evidence": "contact sheet confirms same photograph; matching or near-identical perceptual hashes and colour fingerprint, alternate rendition"
+              }
+            }
           }
         ],
         "existing_image": false
@@ -22566,6 +23481,32 @@
           }
         },
         "signature_shortlist_gap_23_scope": "Planning gaps only; six earlier private assignments fill six shortlist shortages at exact URL/hash scope, not rights or global visual clearance. Two historical Makokola/Mushroom Farm licensed references could further reduce gap to 21 if exact relevant subjects, quality, chronology and distinctness pass.",
+        "native_aesthetic_rights_and_placement": "NOT_CERTIFIED",
+        "budget_eur": 0
+      },
+      "camp_sources_and_dedup_20261215": {
+        "status": "PARTIAL_SOURCE_REVIEW_NOT_RELEASED",
+        "source_checkpoint": "84dd85617e20f5678134dc6ccfd0bf44805160ce",
+        "new_visual_reviews": 39,
+        "new_distinct_sha256": 35,
+        "confirmed_aliases": 7,
+        "exact_binary_pairs": 4,
+        "visual_same_photo_pairs_nonidentical_bytes": 3,
+        "distinct_photo_identity_upper_bound_within_batch": 32,
+        "cross_previous_delivery_hash_scope": 261,
+        "cross_exact_or_conservative_near_pairs": 0,
+        "existing_declared_hash_matches": 0,
+        "new_delivered_bytes": 20427177,
+        "review_dispositions": {
+          "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW": 22,
+          "DUPLICATE_RENDITION_KEEP_SINGLE_IDENTITY": 7,
+          "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW": 6,
+          "HOLD_RESOLUTION_AND_PEOPLE_CONTEXT": 4
+        },
+        "oversize_rescue_http200_still_size_limited": 4,
+        "remaining_pending_visual_candidates": 272,
+        "known_identity_upper_bound_after_visual_pairs": 648,
+        "original_792_allocation_recovery": "Search of original conversation and related project context returned only total 792 and exact groups 140 macroareas, 120 stays, 90 wildlife; 442 not allocated from verified original; no new shot IDs or inferred allocation.",
         "native_aesthetic_rights_and_placement": "NOT_CERTIFIED",
         "budget_eur": 0
       }
