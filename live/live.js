@@ -87,11 +87,24 @@ const mlCameraStyle=el('style');mlCameraStyle.textContent=`
 
 .ml-camera-feed .ml-camera-footer{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:0 max(16px,5vw) 12px;font-size:12px}
 .ml-camera-controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:0 max(16px,5vw) 12px}.ml-camera-controls button{font:inherit;color:inherit;background:transparent;border:1px solid currentColor;border-radius:4px;padding:8px 12px;cursor:pointer;min-height:44px;touch-action:manipulation}.ml-camera-controls a{font-size:12px;color:inherit;text-decoration:underline}
-.ml-camera-controls[hidden],.ml-camera-screen[data-state=disabled]{display:none!important}.ml-camera-feed .ml-camera-item:has(.ml-camera-screen[data-state=disabled]){margin-bottom:0}.ml-camera-social{max-width:1420px;margin:20px auto;padding:0 5vw}
+.ml-camera-item[hidden],.ml-guard-list[hidden]{display:none!important}.ml-guard-actions{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap}.ml-guard-hide,.ml-guard-row button{font:500 11px/1.3 system-ui;color:inherit;background:transparent;border:1px solid currentColor;border-radius:4px;padding:8px;min-height:44px;cursor:pointer}.ml-guard-list{margin:0 max(16px,5vw) 16px;font:400 12px/1.5 system-ui}.ml-guard-list summary{cursor:pointer;min-height:44px;padding:10px 0}.ml-guard-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:8px 0}.ml-guard-row span{flex:1;min-width:120px}.ml-camera-controls[hidden],.ml-camera-screen[data-state=disabled]{display:none!important}.ml-camera-feed .ml-camera-item:has(.ml-camera-screen[data-state=disabled]){margin-bottom:0}.ml-camera-social{max-width:1420px;margin:20px auto;padding:0 5vw}
 @media(max-width:600px){#app .mg7-live-camera-section{padding:48px 20px 24px}#app .mg7-live-camera-section h2{font-size:51px}.ml-camera-item{margin-bottom:16px}.ml-camera-meta{padding:10px 16px}.ml-camera-feed .ml-camera-screen{min-height:200px}.ml-camera-meta a{font-size:11px}}
 `;document.head.append(mlCameraStyle);
 const mlCameraConsent=()=>{try{return typeof window.fmExternalMediaPreference==='boolean'?window.fmExternalMediaPreference:localStorage.getItem('mg4-external-media-consent')==='true'}catch{return window.fmExternalMediaPreference===true}};
 const mlCameraMotion=()=>!document.hidden&&mlCameraConsent();
+/* Session-only visibility guard; does not infer standby from YouTube player state. */
+const mlGuardHidden=new Set();
+function mlGuardSet(id,hide){if(hide)mlGuardHidden.add(id);else mlGuardHidden.delete(id);mlCameraQueue()}
+function mlGuardRender(group){
+ const hidden=group.views.filter(v=>mlGuardHidden.has(v.cam[1]));
+ const sig=hidden.map(v=>v.cam[1]).join('|');
+ if(group.guardList.dataset.signature===sig)return;
+ group.guardList.dataset.signature=sig;group.guardList.replaceChildren();group.guardList.hidden=!hidden.length;
+ if(!hidden.length)return;
+ group.guardList.append(el('summary',hidden.length+' hidden camera'+(hidden.length===1?'':'s')));
+ for(const v of hidden){const row=el('div',null,'ml-guard-row'),restore=el('button','Restore');restore.type='button';restore.setAttribute('aria-label','Restore '+v.cam[0]);restore.onclick=()=>mlGuardSet(v.cam[1],false);append(row,el('span',v.cam[0]),restore);group.guardList.append(row)}
+}
+
 function mlCameraChoose(on){try{localStorage.setItem('mg4-external-media-consent',on?'true':'false');delete window.fmExternalMediaPreference}catch{window.fmExternalMediaPreference=Boolean(on)};window.dispatchEvent(new Event('fm-external-media-change'));mlCameraRefresh();mlCameraQueue()}
 function mlCameraPlaceholder(view){view.screen.dataset.state=mlCameraConsent()?'paused':'disabled';view.screen.replaceChildren();}
 function mlCameraTitle(h){if(!h||h.querySelector('.ml-camera-live-indicator'))return;h.classList.add('ml-camera-live-title');const badge=el('span','LIVE CAMS','ml-camera-live-indicator');badge.title='Live camera feeds; availability depends on the provider';h.append(badge);}
@@ -118,20 +131,22 @@ function mlCameraRefresh(){
   if(group.controls){group.controls.hidden=true;group.host.dataset.mediaEnabled=String(allowed)}
   const dialog=group.host.closest('dialog'),active=dialog?dialog.open:!modal.open;
   if(!allowed)group.started=false;
+  for(const view of group.views){view.item.hidden=mlGuardHidden.has(view.cam[1]);if(view.item.hidden&&view.screen.querySelector('iframe'))mlCameraStop(view);}
   for(const view of group.views)if(allowed&&view.screen.dataset.state==='disabled')mlCameraPlaceholder(view);
-  if(active&&motion&&!group.started&&group.views.length&&mlCameraVisible(group.views[0].screen)>0)group.started=true;
+  if(active&&motion&&!group.started&&group.views.some(view=>!view.item.hidden&&mlCameraVisible(view.screen)>0))group.started=true;
   // One latched trigger: first camera enters the viewport -> request autoplay for all eight.
   // Scrolling does not demote, replace or pause individual cameras.
   for(const view of group.views){
-   if(active&&motion&&group.started)mlCameraStart(view);
+   if(active&&motion&&group.started&&!view.item.hidden)mlCameraStart(view);
    else if(view.screen.querySelector('iframe')||view.screen.dataset.state!==(allowed?'paused':'disabled'))mlCameraStop(view);
   }
+  mlGuardRender(group);
  }
 }
 function mlCameraQueue(){if(!mlCameraQueued){mlCameraQueued=true;requestAnimationFrame(mlCameraRefresh)}}
-function mlCameraAdd(group,cam,extra=false){if(group.views.some(v=>v.cam[1]===cam[1]))return;const item=el('article',null,'ml-camera-item'),screen=el('div',null,'ml-camera-screen'),meta=el('div',null,'ml-camera-meta');const view={screen,cam,extra};append(meta,el('h3',cam[0]),link('Original live stream ↗',cam[2]));append(item,screen,meta);(extra?group.extraList:group.list).append(item);group.views.push(view);if(group.views.length===1){mlCameraObserver?.observe(screen);mlCameraResize?.observe(screen);}}
+function mlCameraAdd(group,cam,extra=false){if(group.views.some(v=>v.cam[1]===cam[1]))return;const item=el('article',null,'ml-camera-item'),screen=el('div',null,'ml-camera-screen'),meta=el('div',null,'ml-camera-meta');const view={screen,cam,extra,item};const hide=el('button','Hide');hide.type='button';hide.className='ml-guard-hide';hide.setAttribute('aria-label','Hide '+cam[0]);hide.onclick=()=>mlGuardSet(cam[1],true);const actions=el('div',null,'ml-guard-actions');append(actions,link('Original live stream ↗',cam[2]),hide);append(meta,el('h3',cam[0]),actions);append(item,screen,meta);(extra?group.extraList:group.list).append(item);group.views.push(view);mlCameraObserver?.observe(screen);mlCameraResize?.observe(screen);}
 
-function mlCameraMount(host){if(host.dataset.mlCameraMounted)return;host.dataset.mlCameraMounted='1';const wrapper=el('div',null,'ml-camera-feed'),list=el('div'),footer=el('div',null,'ml-camera-footer'),controls=el('div',null,'ml-camera-controls');const group={host,list,extraList:list,controls,views:[],started:false};mlCameraViews.add(group);for(const cam of [...mlCameras,...mlCameraExtras])mlCameraAdd(group,cam);controls.hidden=true;append(footer,el('span','Live streams by Pix African Cams / PixCams · Availability may vary.'),link('Media preferences ↗','https://feelmalawi.com/editorial-policy/#external-media'));append(wrapper,controls,list,footer);host.replaceChildren(wrapper);mlCameraRefresh();mlCameraQueue();}
+function mlCameraMount(host){if(host.dataset.mlCameraMounted)return;host.dataset.mlCameraMounted='1';const wrapper=el('div',null,'ml-camera-feed'),list=el('div'),footer=el('div',null,'ml-camera-footer'),controls=el('div',null,'ml-camera-controls');const guardList=el('details',null,'ml-guard-list');guardList.hidden=true;const group={host,list,extraList:list,controls,guardList,views:[],started:false};mlCameraViews.add(group);for(const cam of [...mlCameras,...mlCameraExtras])mlCameraAdd(group,cam);controls.hidden=true;append(footer,el('span','Live streams by Pix African Cams / PixCams · Availability may vary.'),link('Media preferences ↗','https://feelmalawi.com/editorial-policy/#external-media'));append(wrapper,controls,list,guardList,footer);host.replaceChildren(wrapper);mlCameraRefresh();mlCameraQueue();}
 function mlCameraMountFeed(){for(const section of document.querySelectorAll('#app .mg6-live-watch')){const watch=section.closest('.mg7-watch');if(watch){section.classList.add('mg7-live-camera-section');watch.after(section)}if(!section.querySelector('[data-ml-camera-feed]')){const host=el('div');host.dataset.mlCameraFeed='';const heading=el('h2','Malawi, as it happens.');mlCameraTitle(heading);section.replaceChildren(el('span','MALAWI LIVE · Wildlife','mg7-overline'),heading,host);mlCameraMount(host)}}const nav=document.querySelector('#app .editor-nav');if(location.hash.startsWith('#/social')&&nav&&!document.querySelector('#app .ml-camera-social')){const section=el('section',null,'ml-camera-social'),host=el('div'),heading=el('h2','Malawi LIVE');host.dataset.mlCameraFeed='';mlCameraTitle(heading);append(section,heading,host);nav.after(section);mlCameraMount(host)}for(const host of document.querySelectorAll('[data-ml-camera-feed]'))mlCameraMount(host);mlCameraQueue();}
 document.addEventListener('visibilitychange',mlCameraQueue);document.addEventListener('scroll',mlCameraQueue,{capture:true,passive:true});document.addEventListener('fullscreenchange',mlCameraQueue);window.visualViewport?.addEventListener('resize',mlCameraQueue);window.visualViewport?.addEventListener('scroll',mlCameraQueue);window.addEventListener('storage',e=>{if(e.key==='mg4-external-media-consent'||e.key===null){delete window.fmExternalMediaPreference;mlCameraRefresh();mlCameraQueue()}});window.addEventListener('fm-external-media-change',mlCameraRefresh);window.addEventListener('resize',mlCameraQueue);modal.addEventListener('close',()=>{render();mlCameraQueue()});window.matchMedia('(prefers-reduced-motion: reduce)').addEventListener?.('change',mlCameraQueue);
 const mlCameraMountObserver=new MutationObserver(records=>{if(records.some(r=>[...r.addedNodes,...r.removedNodes].some(n=>n.nodeType===1&&(n.matches?.('[data-ml-camera-feed],.mg6-live-watch,.editor-nav')||n.querySelector?.('[data-ml-camera-feed],.mg6-live-watch,.editor-nav')))))mlCameraMountFeed()});mlCameraMountObserver.observe(document.querySelector('#app'),{childList:true,subtree:true});mlCameraMountFeed();
