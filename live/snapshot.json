@@ -19957,9 +19957,16 @@
   ],
   "alerts": {
     "status": "active",
-    "checked_at": "2026-12-15T06:07:42.585023+00:00",
-    "source": "https://www.metmalawi.gov.mw/products/daily-forecast/weather-forecast-15th-december-2026/",
+    "checked_at": "2026-12-15T22:25:04.215Z",
+    "source": "https://www.metmalawi.gov.mw/products/five-day-weather-forecast/five-day-weather-forecast-issued-on-14th-december-2026/",
     "items": [
+      {
+        "title": "DCCMS 15–19 December outlook: persistent thunderstorms and heavy rainfall in northern, central and lakeshore areas; local downpours and strong winds in the south.",
+        "url": "https://www.metmalawi.gov.mw/products/five-day-weather-forecast/five-day-weather-forecast-issued-on-14th-december-2026/",
+        "expires_at": "2026-12-19T22:00:00Z",
+        "expires_at_basis": "End of the listed five-day forecast period CAT; not an exact warning expiration or a separately issued CAP alert",
+        "verification": "Official dated forecast listing and indexed summary; underlying PDF not verified."
+      },
       {
         "title": "DCCMS 15 December daily outlook: thunderstorms and locally heavy rain; remain indoors during storms and avoid trees and power lines",
         "url": "https://www.metmalawi.gov.mw/products/daily-forecast/weather-forecast-15th-december-2026/",
@@ -19997,12 +20004,12 @@
         "expires_at": "2026-12-07T21:00:00Z"
       }
     ],
-    "verification": "15 December DCCMS daily advisory from dated official page indexed text; direct origin TLS unavailable, PDF not verified. Prior CAP listing readback retained at original timestamp. Not a current CAP check or all-clear.",
+    "verification": "DCCMS five-day forecast listing retrieved with dates 15–19 December. Public warning page showed no active alerts in retrieved text; not an independent machine CAP feed check or safety all-clear. Prior cautions retained.",
     "cap_listing": {
       "status": "no_active_listed",
       "source": "https://www.metmalawi.gov.mw/weather-warnings/",
-      "checked_at": "2026-12-12T23:34:31.578675Z",
-      "verification": "Official public listing read; CAP machine feed not independently queried"
+      "checked_at": "2026-12-15T22:25:04.215Z",
+      "verification": "Retrieved official public warning page text; direct live CAP feed not independently queried. Does not remove the five-day weather advisory."
     }
   },
   "news": [
@@ -20033,31 +20040,31 @@
   ],
   "official_forecast": {
     "source": "DCCMS Malawi",
-    "url": "https://www.metmalawi.gov.mw/products/daily-forecast/weather-forecast-13th-december-2026/",
-    "published_date": "2026-12-12",
-    "forecast_date": "2026-12-13",
-    "checked_at": "2026-12-12T23:34:31.578675Z",
-    "valid_until": "2026-12-13T22:00:00Z",
-    "summary": "DCCMS expects isolated thunderstorms and locally heavy rainfall particularly in northern and lakeshore areas. Stay indoors during thunderstorms and away from trees and power lines.",
+    "url": "https://www.metmalawi.gov.mw/products/daily-forecast/weather-forecast-15th-december-2026/",
+    "published_date": null,
+    "forecast_date": "2026-12-15",
+    "checked_at": "2026-12-15T22:25:04.215Z",
+    "valid_until": "2026-12-15T22:00:00Z",
+    "summary": "The 15 December bulletin describes thunderstorms and locally heavy rainfall. Its separate outlook for Wednesday 16 December also expects thunderstorms and local heavy rain. Follow official storm precautions.",
     "regions": [
       {
         "id": "shire",
         "name": "Shire Valley",
         "reference": "Ngabu",
         "min_c": 25,
-        "max_c": 40,
-        "summary": "Partly cloudy and warm overnight and morning; very hot afternoon with few clouds."
+        "max_c": 32,
+        "summary": "Scattered storms, rain and winds overnight and in the morning; local heavy rain possible in the afternoon."
       },
       {
         "id": "southern",
         "name": "Southern Highlands",
         "reference": "Blantyre",
         "location_id": "blantyre",
-        "min_c": 18,
-        "max_c": 32,
+        "min_c": 17,
+        "max_c": 26,
         "sunrise": "05:02",
         "sunset": "18:05",
-        "summary": "Mild and partly cloudy early; isolated afternoon storms and rain possible."
+        "summary": "Isolated early storms and rain; cloudy afternoon with storms and some heavy rain."
       },
       {
         "id": "central",
@@ -20065,10 +20072,10 @@
         "reference": "Lilongwe",
         "location_id": "lilongwe",
         "min_c": 20,
-        "max_c": 30,
+        "max_c": 26,
         "sunrise": "05:10",
         "sunset": "18:06",
-        "summary": "Mostly cloudy; isolated storms and rain in the hot afternoon."
+        "summary": "Cloudy and mild early, with storms and rain; hotter afternoon with local heavy rain."
       },
       {
         "id": "lake",
@@ -20076,8 +20083,8 @@
         "reference": "Mangochi",
         "location_id": "mangochi",
         "min_c": 23,
-        "max_c": 32,
-        "summary": "Local heavy rainfall and storms overnight and morning; isolated afternoon storms."
+        "max_c": 30,
+        "summary": "Windy and cloudy with storms and local heavy rainfall; warmer in the afternoon."
       },
       {
         "id": "north",
@@ -20087,7 +20094,7 @@
         "max_c": 24,
         "sunrise": "05:13",
         "sunset": "18:01",
-        "summary": "Cloudy and sometimes windy, with local heavy rainfall and thunderstorms."
+        "summary": "Cloudy with thunderstorms and locally heavy rainfall throughout the forecast day."
       }
     ],
     "regional_context": {
@@ -20108,15 +20115,17 @@
       "blantyre": "southern"
     },
     "five_day": {
-      "url": "https://www.metmalawi.gov.mw/products/five-day-weather-forecast/five-day-weather-forecast-issued-on-07th-december-2026/",
-      "issued_date": "2026-12-07",
-      "summary": "The 7–11 December outlook highlights heavy rain in central and northern areas, flash-flood risk and potentially strong Mwera winds. The next bulletin is scheduled for 10 December.",
-      "document_url": "https://www.metmalawi.gov.mw/documents/1690/FIVE_DAY_WEATHER_FORECAST_-Issued_on_07th_December_2026.pdf",
-      "end_date": "2026-12-11"
+      "url": "https://www.metmalawi.gov.mw/products/five-day-weather-forecast/five-day-weather-forecast-issued-on-14th-december-2026/",
+      "issued_date": "2026-12-14",
+      "start_date": "2026-12-15",
+      "end_date": "2026-12-19",
+      "summary": "Persistent thunderstorms and heavy rain are expected across northern, central and lakeshore areas; the southern region may see local downpours and strong winds.",
+      "listing_url": "https://www.metmalawi.gov.mw/products/five-day-weather-forecast/",
+      "verification": "Official indexed landing page and dated public listing retrieved; underlying five-day PDF not independently retrieved."
     },
-    "verification": "PRIMARY_DAILY_PDF_PAGE_1_VISUALLY_VERIFIED; five-day listing checked, latest prior bulletin expired",
-    "valid_until_basis": "End of forecast day in CAT; not an exact warning expiration",
-    "document_url": "https://www.metmalawi.gov.mw/documents/1694/WEATHER_FORECAST_FOR_TONIGHT_AND_TOMORROW_13TH_DECEMBER__2026..pdf"
+    "verification": "15 December daily PDF text and page image verified. Daily regional values are historical after the stated forecast-day limit. Five-day summary and dates sourced from official listing and indexed landing page; original five-day PDF not verified. No CAP feed verification.",
+    "valid_until_basis": "End of 15 December CAT, based on forecast date and sunrise table; Wednesday outlook is separate.",
+    "document_url": "https://www.metmalawi.gov.mw/documents/1696/WEATHER_FORECAST_FOR_TONIGHT_AND_TOMORROW_15TH_DECEMBER__2026..pdf"
   },
   "weather_acquisition": {
     "provider": "NOAA GFS via dynamical.org",
