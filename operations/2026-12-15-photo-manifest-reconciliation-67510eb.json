@@ -1,0 +1,73 @@
+{
+  "event_id": "africa-guide-photo-manifest-reconciliation-20261215-67510eb",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-15T05:56:33.292Z",
+  "actor": "Project operator / TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/67510ebdda4354f81a5e9cf3525df571606efa9a"
+  },
+  "idempotency_key": "africa-guide-photo-manifest-reconciliation-20261215-67510eb",
+  "parent_event_id": "africa-guide-likoma-photo-qualification-20261215-24d2f40",
+  "state_before": "LIKOMA_STAGED_14_OF_30_QA_PASS_PARTIAL",
+  "state_after": "LIKOMA_STAGED_14_OF_30_PHOTO_MANIFEST_RECONCILED_QA_PASS_PARTIAL",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "Existing QA branch; documentation-only owner checkpoint"
+  },
+  "hierarchy": {
+    "portfolio": "Feel Africa",
+    "project": "Feel Malawi",
+    "workstream": "Area pages and photography",
+    "task": "Likoma attraction-first master and photo sourcing",
+    "action": "Reconcile existing main metadata into QA candidate and verify original compiler"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49474927019",
+    "https://github.com/Feel-Malawi/malawiguide/blob/67510ebdda4354f81a5e9cf3525df571606efa9a/photo-pack/photo_manifest.json",
+    "https://github.com/Feel-Malawi/malawiguide/blob/67510ebdda4354f81a5e9cf3525df571606efa9a/photo-pack/image-rights-register.json"
+  ],
+  "detail": {
+    "candidate_commit": "67510ebdda4354f81a5e9cf3525df571606efa9a",
+    "base": "e73250d6b5ca99d418bd03f22fa52d3d043e27d9",
+    "main": "508db42d95d6e43f251b88822b01ee310e59da4f",
+    "parent": "24d2f40761e9324bb8069b120e8c039046e84416",
+    "manifest_blob": "123aeb372343db54530386b3e2fd90b149fed4be",
+    "derived_register_blob": "172237cfd72d8ed1f8313e3b5f6786bbc72c040b",
+    "candidate_urls": 687,
+    "branch_only_urls": 23,
+    "main_changed_candidate_rows": 139,
+    "field_updates": 327,
+    "field_conflicts": 0,
+    "derived_rows": 1402,
+    "compiler_baseline_exact_blob_match": true,
+    "compiler_check": "PASS",
+    "registry_delta": "One Majete buffalo title; original compiler verified",
+    "rights_or_assignment_changes": 0,
+    "changed_paths": [
+      "photo-pack/photo_manifest.json",
+      "photo-pack/image-rights-register.json"
+    ],
+    "ci_run": 49474927019,
+    "ci_job": 152304064448,
+    "ci": "SUCCESS",
+    "browser_cases": "4/4 PASS 390/1440 index/design-v7",
+    "illustrated_cards": 14,
+    "total_cards": 30,
+    "remaining": 16,
+    "decoded_images": 17,
+    "source_links": 30,
+    "decision_gate": "PASS scoped original CLI against HQ 9c29c2f; checked subsequent unrelated 79beadf editorial sync",
+    "editorial_center_revision": 95,
+    "production": "UNCHANGED; no renderer or photo publication",
+    "noindex": "retained",
+    "timing_os": "HOLD; weather public exact verified SHA, automated run blocked",
+    "budget": "Four zero caps, net zero usage at preflight, no paid Cloudflare subscriptions",
+    "mirror": "SYNC_PENDING"
+  },
+  "next_action": "Qualify remaining 16 card photos and 5 stays; full area QA and private Master release gates. Preserve current main and verified weather."
+}
