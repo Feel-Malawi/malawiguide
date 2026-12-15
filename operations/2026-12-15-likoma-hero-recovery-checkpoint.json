@@ -1,0 +1,60 @@
+{
+  "event_id": "africa-guide-likoma-hero-recovery-20261215-9479b48",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-15T00:01:31Z",
+  "actor": "Project operator / AAA + TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/9479b48b90adb00969a2142968a1051b3fdd03c6"
+  },
+  "idempotency_key": "africa-guide-likoma-hero-recovery-20261215-9479b48",
+  "parent_event_id": "africa-guide-likoma-photo-completion-checkpoint-20261215-bd425f9",
+  "state_before": "LIKOMA_STAGED_10_OF_30_PARTIAL",
+  "state_after": "LIKOMA_STAGED_12_OF_30_QA_PASS_PARTIAL",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "Existing QA branch; documentation-only owner checkpoint"
+  },
+  "hierarchy": {
+    "portfolio": "Feel Africa",
+    "project": "Feel Malawi",
+    "workstream": "Area pages and photography",
+    "task": "Likoma attraction-first master",
+    "action": "Restore approved hero images and stage archival photo assets"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49421393542",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49424948431",
+    "https://github.com/Feel-Malawi/malawiguide/blob/9479b48b90adb00969a2142968a1051b3fdd03c6/photo-pack/photo_manifest.json"
+  ],
+  "detail": {
+    "candidate_commit": "9479b48b90adb00969a2142968a1051b3fdd03c6",
+    "cards": 30,
+    "illustrated_cards": 12,
+    "remaining": 18,
+    "hero_1_blob": "624e1ee9c86d35904c44666180d9b454a0ec7a0c",
+    "hero_2_blob": "d5745bfc5cb1f45767d1a1908d4a0cd81c9adeb0",
+    "hero_secondary_placement": "gallery",
+    "new_licensed_archival_images": 3,
+    "manifest_unique_candidate_urls": 677,
+    "derived_register_records": 1391,
+    "decoded_card_and_gallery_images": 16,
+    "source_links": 30,
+    "local_browser_cases": "4/4 PASS",
+    "remote_ci": "SUCCESS",
+    "duplicate_visible_photo_check": "PASS on Likoma",
+    "full_area_regression": "NOT_VERIFIED",
+    "private_v4_model": "Recovered; 11 chapters, 15 FAQs, 3 itineraries, 28 source entries, 15 photo references; not merged or published",
+    "editorial_center": "Existing Page updated and read back; block 4d11e65e-db38-4f5c-bace-7c32f850db61; no approval mutation; runtime promotion pending",
+    "production": "UNCHANGED; retain current main LIVE/weather changes",
+    "noindex": "retained",
+    "timing_os": "HOLD",
+    "budget": "Four organization zero spending caps with prevention active; December net Actions cost zero at preflight",
+    "mirror": "SYNC_PENDING"
+  },
+  "next_action": "Qualify the remaining 18 card placements; resolve Master promotion and full regression; reconcile QA changes against current main without reverting live work. Maintain approved hero, noindex and HOLD."
+}
