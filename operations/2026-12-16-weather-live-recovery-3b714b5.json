@@ -1,0 +1,55 @@
+{
+  "event_id": "africa-guide-weather-live-recovery-20261216-00cat",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-15T23:00:40.963Z",
+  "actor": "Project operator / TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/3b714b5670db950e3c0fa0d5f9bad269c064ed87"
+  },
+  "idempotency_key": "africa-guide-weather-live-recovery-20261216-00cat",
+  "parent_event_id": "africa-guide-weather-live-recovery-20261215-64a2f45",
+  "state_after": "WEATHER_AND_DCCMS_PUBLIC_VERIFIED_AUTONOMY_BLOCKED",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "Existing GitHub Pages main"
+  },
+  "hierarchy": {
+    "portfolio": "SIDE. Africa Guide",
+    "project": "Feel Malawi",
+    "workstream": "Malawi LIVE",
+    "task": "00.03 — restore weather freshness"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49661922594",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49662940683",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49662836078",
+    "https://feelmalawi.com/live/snapshot.json"
+  ],
+  "detail": {
+    "snapshot_blob": "85710c829228941867f4fd64305fce9cb43ea906",
+    "source_revision": "3b714b5670db950e3c0fa0d5f9bad269c064ed87",
+    "public_sha256": "c446a407471f5c46bd8e640832cc15456660373be96d95b7c30042620656fa95",
+    "source_sha256": "c446a407471f5c46bd8e640832cc15456660373be96d95b7c30042620656fa95",
+    "public_verified_at": "2026-12-15T22:26:27.6502804Z",
+    "forecast_fetched_at": "2026-12-15T22:20:30.203142Z",
+    "model_init_at": "2026-12-15T12:00:00Z",
+    "locations": 16,
+    "records": 1168,
+    "official_daily": "2026-12-15",
+    "official_outlook": "2026-12-15 to 2026-12-19",
+    "cap": "Public warning listing text only; no verified CAP feed or safety all-clear",
+    "latest_pages": "2e1653392757cff68e032de27e0a5bc106628416 built; intervening photo manifest only; snapshot blob unchanged",
+    "weather_autonomy": "BLOCKED; latest scheduled run 057e3b43-5df0-8324-b834-2bde06e02d74 reports discovery without provider execution",
+    "webcam": "Existing manual guard and 8 stream configuration unchanged; automated standby/recovery requires authorised current image or status feed",
+    "budget_net_usd": 0,
+    "noindex": true,
+    "editorial_hold": true,
+    "mail": "Both technical accounts checked; older Likoma failure followed by successful QA; no new weather failures identified"
+  },
+  "next_action": "Resolve existing scheduled runtime access or verify authorised deterministic cutover gates; no second cadence, no unnecessary acquisition. Retain manual guard and offline detector pending reliable permitted frame/status input."
+}
