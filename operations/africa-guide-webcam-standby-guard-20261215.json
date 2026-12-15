@@ -1,0 +1,87 @@
+{
+  "event_id": "africa-guide-webcam-standby-guard-20261215",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-15T06:34:53Z",
+  "actor": "ChatGPT / TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/7ec71302b996afc0fe6ad2a8d899417b5b52d71c"
+  },
+  "idempotency_key": "africa-guide-webcam-standby-guard-20261215",
+  "state_after": "PARTIAL_MANUAL_GUARD_DEPLOYED_OFFLINE_DETECTOR_TESTED",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing GitHub Pages main / https://feelmalawi.com"
+  },
+  "hierarchy": {
+    "portfolio": "SIDE",
+    "project": "africa-guide",
+    "workstream": "Malawi LIVE",
+    "task": "Smart Webcam Guard"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49478770137",
+    "https://github.com/mconforzi/HQ/blob/0075d2049b11ea7bce12d7baec33f4da2a1527d6/registry/project-events/ai-hq/africa-guide-webcam-standby-guard-owner-20261215.json",
+    "https://ezstreamer.com/",
+    "https://pixcams.com/ezstreamer-pi/",
+    "https://developers.google.com/youtube/iframe_api_reference",
+    "https://developers.google.com/youtube/terms/required-minimum-functionality",
+    "https://developers.google.com/youtube/terms/developer-policies",
+    "https://majetewatch.com/about"
+  ],
+  "detail": {
+    "release": {
+      "commit": "7ec71302b996afc0fe6ad2a8d899417b5b52d71c",
+      "blob": "123e74c5de8f19acca2322280c0629c37fb67617",
+      "pages_run": 49478770137,
+      "pages_conclusion": "success",
+      "manual_hide_restore": "deployed via provider; original eight IDs and autoplay parameters preserved",
+      "local_browser_fixture": {
+        "widths": [
+          390,
+          1440
+        ],
+        "result": "PASS",
+        "checks": [
+          "eight players",
+          "hide two",
+          "restore two",
+          "original autoplay parameters",
+          "consent revocation",
+          "no JS errors"
+        ]
+      },
+      "public_browser": "NOT_VERIFIED; current remote executor 403, public web fetch inaccessible"
+    },
+    "detector": {
+      "path": "tools/qa_camera_standby.py",
+      "blob": "1222b22498744c002906333821dcabbd858806d5",
+      "sha256": "944ccd154d0a704b46c33949c4a7aced09e28b785f49d10ec68ce0aaf4b55e1f",
+      "status": "OFFLINE_QA_ONLY",
+      "cases": 14,
+      "passed": 14,
+      "standby_samples": 2,
+      "transformed_positive_cases": 6,
+      "synthetic_or_partial_negative_cases": 6,
+      "second_sample_correlation": 0.943,
+      "minimum_transformed_positive_correlation": 0.9279,
+      "threshold": 0.88,
+      "required_dark_surround": 0.92,
+      "limitations": "Two standby views are from one user screenshot; variations are derived, not independent streams. Negatives largely synthetic. No general accuracy, live detection or recovery claimed. Screenshot not uploaded; private local input required. UNKNOWN is not a camera-offline decision."
+    },
+    "blockers": {
+      "frame_feed": "No verified authorised continuously current camera snapshot or health endpoint. Cached YouTube thumbnail not a reliable signal; standby intentionally remains a live broadcast.",
+      "autoplay": "YouTube required minimum functionality permits only one automatically playing YouTube player at a time and requires >50% visible. Existing eight-player behavior is unchanged due owner instruction. Do not extend simultaneous autoplay or install error-monitoring SDK until reconciled with owner/provider requirements.",
+      "sdk": "Not deployed. Official error status cannot establish content standby."
+    },
+    "budget_net_usd": 0,
+    "decision_gate": "PASS (canonical guard and decision exact Git blob hashes)",
+    "constraints": "No new scheduler, paid service, partner contact, private dashboard access or live video extraction; no production JS change this turn; noindex and HOLD unchanged",
+    "mail": "Project Gmail checked; prior Likoma failure only; personal HQ query had no matching alerts"
+  },
+  "next_action": "Obtain authorised current image/health feed before activating guard; validate actual healthy daylight/night and standby frames from every camera; require repeated confirmed standby and positive recovery evidence with freshness checks; separately reconcile YouTube autoplay policy; do not hide on stale/unknown."
+}
