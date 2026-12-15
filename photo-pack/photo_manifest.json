@@ -1603,7 +1603,8 @@
       "new_area_stay_previews_reviewed_20261215": 55,
       "known_identity_upper_bound_after_visual_pairs": 655,
       "new_lodge_previews_reviewed_20261215": 43,
-      "new_priority_stay_previews_reviewed_20261215": 56
+      "new_priority_stay_previews_reviewed_20261215": 56,
+      "new_final_signature_previews_reviewed_20261215": 78
     },
     "entities": [
       {
@@ -6736,13 +6737,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1920,
+                  600
+                ],
+                "decoded": true,
+                "sha256": "52e30e280e3dfdaef559a80ce308a0c68bd368f7917bac95a6ee9111a6e80b25",
+                "sha1": "1d792b4b5c33358c226983a6b03c57e00c82599b",
+                "bytes": 380692,
+                "dhash": "d2e3939294ecd948",
+                "ahash": "fffbcb41400c0020",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/"
+              }
+            }
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/",
@@ -6773,13 +6795,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "decoded": true,
+                "sha256": "f5161b1c0f9fcc5ddbe1751ef156979f7e30477ed849d64b28bc59a3c239a75a",
+                "sha1": "d4560af4ff0afb34b3609ebbad9eed77b281e12b",
+                "bytes": 624055,
+                "dhash": "a935d4c0e0c0c0c0",
+                "ahash": "0000007f3f3f7fff",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/"
+              }
+            }
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/",
@@ -6789,13 +6832,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "decoded": true,
+                "sha256": "340d7fdac4a110325c1c8d5268fad2b8c1c4dac5238f588c5b0f67cd04fa2c4a",
+                "sha1": "37bf7c17df2c667f333d467622a6a5c5a9f2cc89",
+                "bytes": 956945,
+                "dhash": "b3b290929393ca46",
+                "ahash": "f8d840f8d0c0e0f0",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/"
+              }
+            }
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/",
@@ -6805,13 +6869,56 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "decoded": true,
+                "sha256": "7bcaa229327b2fd62ba7360ba209e95d70af256c3dd7d00061993653f0c61876",
+                "sha1": "b84e6567fff20a91a77bb9156e5bc41afa858d34",
+                "bytes": 951677,
+                "dhash": "d3d30fa77e76f4f0",
+                "ahash": "000101031fbf7fff",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/",
+                "larger_source_rendition": {
+                  "media_id": 10775,
+                  "original_url": "https://www.robinpopesafaris.net/wp-content/uploads/RPS-Kuthengo-162e-1.jpg",
+                  "attachment_page": "https://www.robinpopesafaris.net/rps-kuthengo-162e-2/",
+                  "source_page": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/",
+                  "dimensions": [
+                    1920,
+                    1280
+                  ],
+                  "delivered_dimensions": [
+                    1920,
+                    1280
+                  ],
+                  "sha256": "ebad225ac285222f8e2f112067eeeeff7bb7b1bff39867e1cdb7e2d0913ced44",
+                  "sha1": "0abf7ab241e2c0545dd8298c33c006b201055226",
+                  "bytes": 1891419,
+                  "http": 200,
+                  "decoded": true,
+                  "same_photo_confirmed_by_contact_sheet": true,
+                  "original_camera_file_not_certified": true,
+                  "source_link_evidence": "public WordPress media size exact URL"
+                }
+              }
+            }
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/",
@@ -6821,13 +6928,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "decoded": true,
+                "sha256": "278934545c0bb2e6b9c70a6a03c9106eff0de223df624aebadd0db26bd0f7d39",
+                "sha1": "62ed4a2276b8da529a0ca78b8842ad06fb625984",
+                "bytes": 874601,
+                "dhash": "4a8a9a8e8c3c7829",
+                "ahash": "a0c05efef6ce0c00",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/"
+              }
+            }
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/",
@@ -6837,13 +6965,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "decoded": true,
+                "sha256": "f609830fff50e3bddfb119dab0484c2a82264d70a235ac0c44d4c91846935d14",
+                "sha1": "58e4fe404c2db6681fe2041815d194b9d10f5b80",
+                "bytes": 991392,
+                "dhash": "2c0c2a2219281696",
+                "ahash": "d0c4e0d0fcc0c0e0",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/"
+              }
+            }
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/",
@@ -6853,13 +7002,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "decoded": true,
+                "sha256": "e55b95ee9ecd331d471f51de685afaf75604b7f3dbb60ffded74b3cd74dbfcd1",
+                "sha1": "e17c3d159f28c72e7eb968447e8ff561d19e4cf4",
+                "bytes": 1089202,
+                "dhash": "d6701c3a3a5c74e8",
+                "ahash": "003cff8a82af3e3e",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/"
+              }
+            }
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/",
@@ -6869,13 +7039,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "decoded": true,
+                "sha256": "8dbdeb2afe7b0f6db4823a8db935f4ff7f1d1a15a14d7433efdfa169b8c431b4",
+                "sha1": "8f60119b8a850bc56a5e1c092a3d9cdfa8c0f316",
+                "bytes": 898351,
+                "dhash": "b83cd3d09c94e6ca",
+                "ahash": "040e0000eefef0f7",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/"
+              }
+            }
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/",
@@ -6885,13 +7076,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "decoded": true,
+                "sha256": "84b09e46eb00da062b20bef49a37f64e0bb6962a5b9f42f21a40b7599c2ffd0d",
+                "sha1": "a7f4ffb2d08ce0d21a1c5a1f651bfb58249fc04e",
+                "bytes": 1010171,
+                "dhash": "fbebdb9b98f8bba9",
+                "ahash": "193b63cfcc3e1800",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/"
+              }
+            }
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/",
@@ -6901,13 +7113,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "decoded": true,
+                "sha256": "eefdcf0bcd315a8ac36315f63f6bdf7ce3c3155c091fb8f7669496704ad16cd4",
+                "sha1": "d519bfa008228045986552b46bd27e03a5331ff7",
+                "bytes": 485885,
+                "dhash": "e6b064652d8c1290",
+                "ahash": "f3ff000000ffffff",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/"
+              }
+            }
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/",
@@ -6917,13 +7150,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "decoded": true,
+                "sha256": "fba08ea4b787720322eaf5d1f2cc02931f6d5a9e0acbdb37f4d95ac392a86fff",
+                "sha1": "10a3398d40954ee3ec938e6a90ce0d78f3f8d8fd",
+                "bytes": 941153,
+                "dhash": "def6ccd988c67408",
+                "ahash": "0f02000000ffffff",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/"
+              }
+            }
           }
         ],
         "existing_image": false
@@ -6950,13 +7204,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "decoded": true,
+                "sha256": "f8e70ada933e9f4568ede349d96cfd7493edbfd2b2613028e81d60b7fedfa8eb",
+                "sha1": "f243dad847ab904aa13ef562c479928167f4a63a",
+                "bytes": 541047,
+                "dhash": "068690c8d898c949",
+                "ahash": "e0e0e8206c6c2ded",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/"
+              }
+            }
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/",
@@ -6987,13 +7262,36 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1920,
+                  600
+                ],
+                "decoded": true,
+                "sha256": "c8cf453406ab919751e039d03321b4dac07f5bb1e253f5cba4af9ed8b62978f4",
+                "sha1": "3c3f67173b2e85b5f648db4eb1c1e756d500ccd2",
+                "bytes": 403880,
+                "dhash": "4cd4d0c0c4d2c2c2",
+                "ahash": "feec78306040f0f8",
+                "digest_retained": true,
+                "visual_disposition": "HOLD_EDITORIAL_SIMILARITY_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/",
+                "similar_composition_reference": "https://www.robinpopesafaris.net/wp-content/uploads/RPS-Mkulumadzi-103e-e1699989696614-1000x563.jpg",
+                "similarity_note": "Manual paired preview indicates same river scene with panoramic crop; no exact duplicate certificate; select only one unless independently resolved"
+              }
+            }
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/",
@@ -7003,13 +7301,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "decoded": true,
+                "sha256": "a69ed31056bffdb06ea915a4ed4a60df3d3bd664d30b8f019fcc2e195783de81",
+                "sha1": "6fa053595c9dcd10529e157c9ee4caf646c9c35d",
+                "bytes": 1133674,
+                "dhash": "4e4e8627479635b0",
+                "ahash": "e7e2e2c0e0c2d7d8",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/"
+              }
+            }
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/",
@@ -7019,13 +7338,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "decoded": true,
+                "sha256": "c648d5b1d785325903cb65cf0bf51ba5d8c00b8af451fbb4b79cec641bc0be51",
+                "sha1": "c44f160034400c23ff95d29b0978dc00e22b4c4e",
+                "bytes": 1032931,
+                "dhash": "384b3cbcbaf45c16",
+                "ahash": "9f21070e1f7e06c2",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/"
+              }
+            }
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/",
@@ -7035,13 +7375,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "decoded": true,
+                "sha256": "478274470ab25970bbe906171549b0574a423e8ef2fb1c4ef9b00cb80b7bc0dd",
+                "sha1": "ffc63ca4916216c0d069657558dec27f34e979c0",
+                "bytes": 1012248,
+                "dhash": "cb5c46d0c1c6c2e3",
+                "ahash": "0104a6f87060f0fb",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/"
+              }
+            }
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/",
@@ -7051,13 +7412,56 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "decoded": true,
+                "sha256": "1d669316c725c7ed55f6c60d9d892781b3fcfce94213da338d41abf4b7208a47",
+                "sha1": "3db30d64c4ade134f2ebbd47f315aabb80518b0c",
+                "bytes": 1048189,
+                "dhash": "f0709cdbd1f0f0d8",
+                "ahash": "3ffe000f1f3c1c1c",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/",
+                "larger_source_rendition": {
+                  "media_id": 10831,
+                  "original_url": "https://www.robinpopesafaris.net/wp-content/uploads/RPS-Mkulumadzi-69e.jpg",
+                  "attachment_page": "https://www.robinpopesafaris.net/rps-mkulumadzi-69e/",
+                  "source_page": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/",
+                  "dimensions": [
+                    1920,
+                    1280
+                  ],
+                  "delivered_dimensions": [
+                    1920,
+                    1280
+                  ],
+                  "sha256": "1d62a0afa4871d8a286abd8aac65c3f8d85349d978712570b771cf60c1ce9326",
+                  "sha1": "a7b2ff69fa60ff3604c3a3e7fd8f23aaab8d1cfa",
+                  "bytes": 2158846,
+                  "http": 200,
+                  "decoded": true,
+                  "same_photo_confirmed_by_contact_sheet": true,
+                  "original_camera_file_not_certified": true,
+                  "source_link_evidence": "public WordPress media size exact URL"
+                }
+              }
+            }
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/",
@@ -7067,13 +7471,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "decoded": true,
+                "sha256": "45387c4038d7842fa113aeb38384efe768a48c3e010309a52a54d8a58637778d",
+                "sha1": "d5c32fab0b6250c89c308da63ecb97370c8a0ed4",
+                "bytes": 783294,
+                "dhash": "6963b10929382423",
+                "ahash": "003878fcfdfffe80",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/"
+              }
+            }
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/",
@@ -7083,13 +7508,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "decoded": true,
+                "sha256": "1716acbd5c00d996ff708b9fa2451884bdfbeeeb5dc665f171822280ab960739",
+                "sha1": "ea054338506c996657ddd8383cc937a2e74a18df",
+                "bytes": 926656,
+                "dhash": "20689685446682c6",
+                "ahash": "100060f4ffb6f0f2",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/"
+              }
+            }
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/",
@@ -7099,13 +7545,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "decoded": true,
+                "sha256": "c48c4b93f3db833383e058b98d132635c4c87f0d03e460e8a9ee402bb1874e48",
+                "sha1": "952be739eef2ad4068d22b348621983cb4d29d20",
+                "bytes": 1014913,
+                "dhash": "3636281d34254949",
+                "ahash": "869fc7c4fef08008",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/"
+              }
+            }
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/",
@@ -7115,13 +7582,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "decoded": true,
+                "sha256": "e5307c54391a6d7c7f10776df777607ec80d586e7ddd513a8caf346b2eb55915",
+                "sha1": "5e6de88a1e3d36a35a9a45632fb6786b8d888761",
+                "bytes": 960635,
+                "dhash": "5adcd07969e9f8e0",
+                "ahash": "00000e0c0000ffff",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/"
+              }
+            }
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/",
@@ -7131,13 +7619,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "decoded": true,
+                "sha256": "c142f27d9f9a85e61fb0c530638ebcdbde79dd9d55056a174730c372f4b7ab8d",
+                "sha1": "cf5c2167d3102d045cea780e1536db236037153e",
+                "bytes": 925697,
+                "dhash": "e4e8ecc8ccccc9cd",
+                "ahash": "307c766e6664e4e4",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/"
+              }
+            }
           }
         ],
         "existing_image": false
@@ -7164,7 +7673,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": [
               2847,
@@ -7173,7 +7682,28 @@
             "placement_note": "Source-linked reference; subject and visual quality still require editorial review",
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2847,
+                  4031
+                ],
+                "decoded": true,
+                "sha256": "0550885f93e499494db2c01335e5981752d8d021cbd60670ced598194010d73c",
+                "sha1": "8bd7348707e51a615ac0cfea42e62799b2bb8fdf",
+                "bytes": 2293136,
+                "dhash": "c97333694daacce8",
+                "ahash": "0d001099ffffffff",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://craftedafrica.com/lodges/huntingdon-house/"
+              }
+            }
           },
           {
             "source_page": "https://craftedafrica.com/lodges/huntingdon-house/",
@@ -7242,14 +7772,35 @@
               647,
               386
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
             "author": null,
-            "source_credit": "Jonathan Ramael (source filename credit)"
+            "source_credit": "Jonathan Ramael (source filename credit)",
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  647,
+                  386
+                ],
+                "decoded": true,
+                "sha256": "ba540c87ec2962d68efdfc45b0cfb701d82e9f34ba01d294cf86455dca39c702",
+                "sha1": "b1db9e835f5dfc0abd0b448c4d050ef1c11aa604",
+                "bytes": 121922,
+                "dhash": "36ee6e3e3c7c5078",
+                "ahash": "ff7f0f07071f1a0c",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.zombaforestlodge.com/"
+              }
+            }
           },
           {
             "source_page": "https://www.zombaforestlodge.com/",
@@ -7259,13 +7810,34 @@
               600,
               397
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  600,
+                  397
+                ],
+                "decoded": true,
+                "sha256": "016750f71e1a788109e5ac7bd633300afc5eb8621796d8d2d51fceab00601e98",
+                "sha1": "416effc19e2cb5e9adbe5ef9cbeb999ef905d772",
+                "bytes": 134581,
+                "dhash": "911b133e1c5850c6",
+                "ahash": "fdc080808eecfeff",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.zombaforestlodge.com/"
+              }
+            }
           },
           {
             "source_page": "https://www.zombaforestlodge.com/",
@@ -7275,13 +7847,35 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  49,
+                  48
+                ],
+                "decoded": true,
+                "sha256": "4a200176547680701c38afeca25e23420e0f3c5dab7ce7d87e86e0af427dd49a",
+                "sha1": "97d1130f477e049734fdf28b1b2c763b6ce67cb5",
+                "bytes": 9557,
+                "dhash": "0ba373308c4f0696",
+                "ahash": "e1fbb9df64a18343",
+                "digest_retained": true,
+                "visual_disposition": "REJECT_NON_PHOTOGRAPHIC_GRAPHIC",
+                "native_original_not_certified": true,
+                "source_page": "https://www.zombaforestlodge.com/",
+                "non_photo_reason": "award badge, text overlay, decorative separator, or tiny decorative image; exclude from photographic inventory"
+              }
+            }
           }
         ],
         "existing_image": false
@@ -8197,13 +8791,34 @@
               1920,
               1280
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1920,
+                  1280
+                ],
+                "decoded": true,
+                "sha256": "8b9bf79bf8a2a01aedad1898a6a01adca6534c5f341212f8ac346234b7dbc2b9",
+                "sha1": "1c30730d7ea442cd367d8548b3db41eb8861f896",
+                "bytes": 303367,
+                "dhash": "cfff1f1f3fffc84c",
+                "ahash": "000007070f7fffff",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://bluezebra.mw/"
+              }
+            }
           },
           {
             "source_page": "https://bluezebra.mw/",
@@ -8213,13 +8828,34 @@
               850,
               550
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  850,
+                  550
+                ],
+                "decoded": true,
+                "sha256": "48b54ebf9dec50cf532326ddb89a7c94c10ec9664ed06cd0796c01c6db41fcf3",
+                "sha1": "7caab06be6c9f6d890b5a53b8ed3aa1cafdee1d3",
+                "bytes": 112133,
+                "dhash": "2929c9c96b6d6b95",
+                "ahash": "80fde1218087ffff",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://bluezebra.mw/"
+              }
+            }
           },
           {
             "source_page": "https://bluezebra.mw/",
@@ -8229,13 +8865,35 @@
               1920,
               76
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1920,
+                  76
+                ],
+                "decoded": true,
+                "sha256": "cc2238263b2783693b0bfe0e239ecc6262eb01adf3064746883f8c58f6b5c9b8",
+                "sha1": "52e7dc4da251f3d8da40eab89d28abdf94317e50",
+                "bytes": 25553,
+                "dhash": "0000c2b4194d86d0",
+                "ahash": "ffff3e0cc4e500ff",
+                "digest_retained": true,
+                "visual_disposition": "REJECT_NON_PHOTOGRAPHIC_GRAPHIC",
+                "native_original_not_certified": true,
+                "source_page": "https://bluezebra.mw/",
+                "non_photo_reason": "award badge, text overlay, decorative separator, or tiny decorative image; exclude from photographic inventory"
+              }
+            }
           },
           {
             "source_page": "https://bluezebra.mw/",
@@ -8245,13 +8903,35 @@
               1920,
               76
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1920,
+                  76
+                ],
+                "decoded": true,
+                "sha256": "9180fd3370719122007b67e32b0466a2ae987925447850c1a4516b5ef1f95148",
+                "sha1": "c631e30d7f98ad5fdf8db934211916edce002dad",
+                "bytes": 22613,
+                "dhash": "59ad261309020000",
+                "ahash": "0f07f3f9fcfeffff",
+                "digest_retained": true,
+                "visual_disposition": "REJECT_NON_PHOTOGRAPHIC_GRAPHIC",
+                "native_original_not_certified": true,
+                "source_page": "https://bluezebra.mw/",
+                "non_photo_reason": "award badge, text overlay, decorative separator, or tiny decorative image; exclude from photographic inventory"
+              }
+            }
           },
           {
             "source_page": "https://bluezebra.mw/",
@@ -8282,13 +8962,34 @@
               850,
               550
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  850,
+                  550
+                ],
+                "decoded": true,
+                "sha256": "fa4f5e8d4293c7761cc30778e2ccac176a3c44fad792b7649eaa25a518dd451a",
+                "sha1": "45df9e92c0132f5d3cebebcb1d3d41ef0cb30325",
+                "bytes": 249028,
+                "dhash": "e0e4ece6f7acda59",
+                "ahash": "00003e7f3f1f2e00",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://bluezebra.mw/"
+              }
+            }
           },
           {
             "source_page": "https://bluezebra.mw/",
@@ -8298,13 +8999,35 @@
               800,
               800
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  800,
+                  800
+                ],
+                "decoded": true,
+                "sha256": "eae467c70c72b427a2f98897121d83c3c385a4cb47ec0320f04b532ab1146901",
+                "sha1": "8a45c4b9a11a7a5515ebdc153dc61c1c16686f1e",
+                "bytes": 18636,
+                "dhash": "002b0b2b2b032b00",
+                "ahash": "ff8181818181ffff",
+                "digest_retained": true,
+                "visual_disposition": "REJECT_NON_PHOTOGRAPHIC_GRAPHIC",
+                "native_original_not_certified": true,
+                "source_page": "https://bluezebra.mw/",
+                "non_photo_reason": "award badge, text overlay, decorative separator, or tiny decorative image; exclude from photographic inventory"
+              }
+            }
           },
           {
             "source_page": "https://bluezebra.mw/",
@@ -8314,13 +9037,34 @@
               850,
               550
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  850,
+                  550
+                ],
+                "decoded": true,
+                "sha256": "8aa5e18d853d5fa72c6572c5ae4192624e3696f588b62a670f7da207b11650ac",
+                "sha1": "445476b50142fb99f3efbf3306f0beeb87358053",
+                "bytes": 282803,
+                "dhash": "c6d83089c4e0f8fe",
+                "ahash": "2240f8fcf0f8fc1e",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://bluezebra.mw/"
+              }
+            }
           },
           {
             "source_page": "https://bluezebra.mw/",
@@ -8330,13 +9074,35 @@
               726,
               727
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  726,
+                  727
+                ],
+                "decoded": true,
+                "sha256": "1df26b5e0d7aee9b0d9aba4a2115a360e93d4a2fd1e9bf433fc536abbecb6e53",
+                "sha1": "fd66208082b35ddb1a0846e97d63985a30584d39",
+                "bytes": 22676,
+                "dhash": "002f032b23232b23",
+                "ahash": "ffc38181818181ff",
+                "digest_retained": true,
+                "visual_disposition": "REJECT_NON_PHOTOGRAPHIC_GRAPHIC",
+                "native_original_not_certified": true,
+                "source_page": "https://bluezebra.mw/",
+                "non_photo_reason": "award badge, text overlay, decorative separator, or tiny decorative image; exclude from photographic inventory"
+              }
+            }
           },
           {
             "source_page": "https://bluezebra.mw/",
@@ -8346,13 +9112,34 @@
               850,
               550
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  850,
+                  550
+                ],
+                "decoded": true,
+                "sha256": "c3e0e83e7ef92ceffa7a396cd24a00ef5b429414d3d095d838ea697a85082e7d",
+                "sha1": "cc9d6faf2a6a3f63b1d4d18f106656a5c4e43eb5",
+                "bytes": 152904,
+                "dhash": "622437d171525af0",
+                "ahash": "b89899081838e878",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://bluezebra.mw/"
+              }
+            }
           },
           {
             "source_page": "https://bluezebra.mw/",
@@ -8362,13 +9149,35 @@
               800,
               800
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  800,
+                  800
+                ],
+                "decoded": true,
+                "sha256": "d5615919e3ac42911257c0d13f09423aa7717bc231daba433a2c15dd6808c8f5",
+                "sha1": "4c73f4cbdac19fde62cd8c3f436c484f4d6fa612",
+                "bytes": 14097,
+                "dhash": "04004e4e4e4e0004",
+                "ahash": "ffffe3e3e3e3ffff",
+                "digest_retained": true,
+                "visual_disposition": "REJECT_NON_PHOTOGRAPHIC_GRAPHIC",
+                "native_original_not_certified": true,
+                "source_page": "https://bluezebra.mw/",
+                "non_photo_reason": "award badge, text overlay, decorative separator, or tiny decorative image; exclude from photographic inventory"
+              }
+            }
           },
           {
             "source_page": "https://bluezebra.mw/",
@@ -8378,13 +9187,35 @@
               800,
               800
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  800,
+                  800
+                ],
+                "decoded": true,
+                "sha256": "dfc366f5648918ede5110898f4081aa5d73f710deff8a66da932f9a140815b9e",
+                "sha1": "1b04777d6c3d20331cd4acb5b5c7e85609a732c7",
+                "bytes": 19016,
+                "dhash": "00112b2703170005",
+                "ahash": "ffff81818181ffff",
+                "digest_retained": true,
+                "visual_disposition": "REJECT_NON_PHOTOGRAPHIC_GRAPHIC",
+                "native_original_not_certified": true,
+                "source_page": "https://bluezebra.mw/",
+                "non_photo_reason": "award badge, text overlay, decorative separator, or tiny decorative image; exclude from photographic inventory"
+              }
+            }
           }
         ],
         "existing_image": false
@@ -9722,13 +10553,34 @@
               2500,
               683
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1024,
+                  683
+                ],
+                "decoded": true,
+                "sha256": "d4fd782974ade326b00ee0b5fddff63cfb7433d6e667bcd579b3d1f015cf149a",
+                "sha1": "f57b4183b2e1aaccfb18e03cd5d46057432fa236",
+                "bytes": 176406,
+                "dhash": "7614e1742724c8d0",
+                "ahash": "0000000000feffff",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.thecommonage.mw/lodge"
+              }
+            }
           },
           {
             "source_page": "https://www.thecommonage.mw/lodge",
@@ -9759,13 +10611,34 @@
               2500,
               683
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1024,
+                  683
+                ],
+                "decoded": true,
+                "sha256": "2b916f90d283f70329f84d08411639448c956a82ce0a6e2cb252c95f467bd44f",
+                "sha1": "1da3d62d3c3be51bbbfc1f204b21a07ae44d8507",
+                "bytes": 128616,
+                "dhash": "6d2daba634242426",
+                "ahash": "000000d6dfffffff",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.thecommonage.mw/lodge"
+              }
+            }
           },
           {
             "source_page": "https://www.thecommonage.mw/lodge",
@@ -9775,13 +10648,34 @@
               2500,
               3024
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2500,
+                  1875
+                ],
+                "decoded": true,
+                "sha256": "3a895a1ac6a80181edaf0d488624e6bff60663b465529ac7468dae86183711a0",
+                "sha1": "76646cf2ae6937f3954292eca23beb203350703c",
+                "bytes": 977572,
+                "dhash": "766c6a7b19b1f3e9",
+                "ahash": "000000000d5d3fff",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.thecommonage.mw/lodge"
+              }
+            }
           }
         ],
         "existing_image": false
@@ -9940,13 +10834,34 @@
               1710,
               1710
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1710,
+                  1710
+                ],
+                "decoded": true,
+                "sha256": "34dc22ca5cd653eb02da658b84e9ad53d0e71463cd8dab5682c8400c47a35897",
+                "sha1": "b38f843b939a78307ffa138e0af69f1343a2c240",
+                "bytes": 625591,
+                "dhash": "989c0c3b97d6d6e6",
+                "ahash": "dffce4000173273f",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://tongole.com/"
+              }
+            }
           },
           {
             "source_page": "https://tongole.com/",
@@ -9956,13 +10871,34 @@
               682,
               682
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  682,
+                  682
+                ],
+                "decoded": true,
+                "sha256": "67c08cd290986a6d54c618405235ca45add9c65990450304f6329e0ea6cc4d88",
+                "sha1": "b09e6e2ba336b60451f73c56f9421e760d3558b7",
+                "bytes": 102868,
+                "dhash": "e1e16d4eefeff7fe",
+                "ahash": "1038bf2f3f3f0300",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://tongole.com/"
+              }
+            }
           },
           {
             "source_page": "https://tongole.com/",
@@ -9972,13 +10908,34 @@
               716,
               716
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  716,
+                  716
+                ],
+                "decoded": true,
+                "sha256": "7c9217a5e9a1ca7fec4140f9eb1c38e339012d00481aa0c9e0edc9f0665cf4ce",
+                "sha1": "2637143497aa9ef78b4c418ad72b40e47d18c90b",
+                "bytes": 166218,
+                "dhash": "3ce6dc8eacccc2bc",
+                "ahash": "fe7f7fe3767c2000",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://tongole.com/"
+              }
+            }
           },
           {
             "source_page": "https://tongole.com/",
@@ -9988,13 +10945,34 @@
               1121,
               1121
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1121,
+                  1121
+                ],
+                "decoded": true,
+                "sha256": "9a53bb61cfea861b47e3787e8ef31eeee67fb4c4a47a5ae4af89d52da49d7822",
+                "sha1": "8fb6b0359d91ed6746e51e760104ba410975f4a7",
+                "bytes": 281660,
+                "dhash": "b8f8f933336cd22c",
+                "ahash": "1c1c081800ffff00",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://tongole.com/"
+              }
+            }
           },
           {
             "source_page": "https://tongole.com/",
@@ -10004,13 +10982,35 @@
               620,
               300
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  620,
+                  620
+                ],
+                "decoded": true,
+                "sha256": "db1bf285e7fba8537e53bc92ee6a4dd4f171750fe4d25275974e306965c6c187",
+                "sha1": "4d54332a06a06807a645f1c8f1f784b5adda6a06",
+                "bytes": 166961,
+                "dhash": "cc96b32b333396cc",
+                "ahash": "2466c38181c15a24",
+                "digest_retained": true,
+                "visual_disposition": "REJECT_NON_PHOTOGRAPHIC_GRAPHIC",
+                "native_original_not_certified": true,
+                "source_page": "https://tongole.com/",
+                "non_photo_reason": "award badge, text overlay, decorative separator, or tiny decorative image; exclude from photographic inventory"
+              }
+            }
           },
           {
             "source_page": "https://tongole.com/",
@@ -10020,13 +11020,35 @@
               620,
               300
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  620,
+                  620
+                ],
+                "decoded": true,
+                "sha256": "ad6350956e55efa4cfd4f476e41736f33d5ac743097c0d8085e9550f4342f1d7",
+                "sha1": "ef23048a3bbde00a55ee6935f66779d62fbd8e98",
+                "bytes": 166170,
+                "dhash": "cc96b303213396d4",
+                "ahash": "2462c38181895a3c",
+                "digest_retained": true,
+                "visual_disposition": "REJECT_NON_PHOTOGRAPHIC_GRAPHIC",
+                "native_original_not_certified": true,
+                "source_page": "https://tongole.com/",
+                "non_photo_reason": "award badge, text overlay, decorative separator, or tiny decorative image; exclude from photographic inventory"
+              }
+            }
           },
           {
             "source_page": "https://tongole.com/",
@@ -10036,13 +11058,35 @@
               620,
               300
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  620,
+                  620
+                ],
+                "decoded": true,
+                "sha256": "75589b55e42f005c053b90a04c958e648ef1c63a8a73141281af15f8ec1ae686",
+                "sha1": "7dc2e9bfb72c17cbaa87a7a726342cc4d611cf9c",
+                "bytes": 57166,
+                "dhash": "3369cce4e0cc6933",
+                "ahash": "d3bd3c7e7e66a5db",
+                "digest_retained": true,
+                "visual_disposition": "REJECT_NON_PHOTOGRAPHIC_GRAPHIC",
+                "native_original_not_certified": true,
+                "source_page": "https://tongole.com/",
+                "non_photo_reason": "award badge, text overlay, decorative separator, or tiny decorative image; exclude from photographic inventory"
+              }
+            }
           },
           {
             "source_page": "https://tongole.com/",
@@ -10052,13 +11096,35 @@
               620,
               300
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  620,
+                  620
+                ],
+                "decoded": true,
+                "sha256": "c06f4b216a4ea8bee56782ec0b59d779cecedd7bc9b88c8aef982ae75a3de3c7",
+                "sha1": "db9ba176ae9feacc21e20e8b77a0b95094d36ed2",
+                "bytes": 175230,
+                "dhash": "cc96b333213396cc",
+                "ahash": "2466c38181c15a34",
+                "digest_retained": true,
+                "visual_disposition": "REJECT_NON_PHOTOGRAPHIC_GRAPHIC",
+                "native_original_not_certified": true,
+                "source_page": "https://tongole.com/",
+                "non_photo_reason": "award badge, text overlay, decorative separator, or tiny decorative image; exclude from photographic inventory"
+              }
+            }
           },
           {
             "source_page": "https://tongole.com/",
@@ -10068,13 +11134,35 @@
               620,
               300
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  620,
+                  620
+                ],
+                "decoded": true,
+                "sha256": "cc8f78385e09d5a88726872b2df48326ef3615bdeef757472f360fc9f05ed073",
+                "sha1": "6f4482ded998d35ab4064ae1184927f83eb37d86",
+                "bytes": 168284,
+                "dhash": "cc96b32b0f3396cc",
+                "ahash": "2466c38181c15a34",
+                "digest_retained": true,
+                "visual_disposition": "REJECT_NON_PHOTOGRAPHIC_GRAPHIC",
+                "native_original_not_certified": true,
+                "source_page": "https://tongole.com/",
+                "non_photo_reason": "award badge, text overlay, decorative separator, or tiny decorative image; exclude from photographic inventory"
+              }
+            }
           },
           {
             "source_page": "https://tongole.com/",
@@ -10084,13 +11172,35 @@
               620,
               300
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  620,
+                  620
+                ],
+                "decoded": true,
+                "sha256": "adafb680acb942b443419969bbbd56cca463eb4ed238463bd742ee1292b11024",
+                "sha1": "0c171fe38c1e3074bc7b4f683fb02cd321d7e51c",
+                "bytes": 172156,
+                "dhash": "cc96b323213396cc",
+                "ahash": "2466c38181815a34",
+                "digest_retained": true,
+                "visual_disposition": "REJECT_NON_PHOTOGRAPHIC_GRAPHIC",
+                "native_original_not_certified": true,
+                "source_page": "https://tongole.com/",
+                "non_photo_reason": "award badge, text overlay, decorative separator, or tiny decorative image; exclude from photographic inventory"
+              }
+            }
           },
           {
             "source_page": "https://tongole.com/",
@@ -10100,13 +11210,35 @@
               620,
               300
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  620,
+                  620
+                ],
+                "decoded": true,
+                "sha256": "3ab122542f19e298505a65aabb0c6cfda6e811e28b84f43a392684347367469e",
+                "sha1": "59706160ccb9446f64e74bc4454d457b1f8bd19a",
+                "bytes": 172056,
+                "dhash": "cc96b32b253396cc",
+                "ahash": "2466c38181815a34",
+                "digest_retained": true,
+                "visual_disposition": "REJECT_NON_PHOTOGRAPHIC_GRAPHIC",
+                "native_original_not_certified": true,
+                "source_page": "https://tongole.com/",
+                "non_photo_reason": "award badge, text overlay, decorative separator, or tiny decorative image; exclude from photographic inventory"
+              }
+            }
           },
           {
             "source_page": "https://tongole.com/",
@@ -10116,13 +11248,35 @@
               620,
               150
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  620,
+                  620
+                ],
+                "decoded": true,
+                "sha256": "73588e455412414ef66714a21a43a5507ad68d4f43d13d2e3c3d90e6d82894eb",
+                "sha1": "692a843045988d22c2bd06058b51f70f6d66c2af",
+                "bytes": 160956,
+                "dhash": "cc96b32b0f3396cc",
+                "ahash": "2466c38181c15a24",
+                "digest_retained": true,
+                "visual_disposition": "REJECT_NON_PHOTOGRAPHIC_GRAPHIC",
+                "native_original_not_certified": true,
+                "source_page": "https://tongole.com/",
+                "non_photo_reason": "award badge, text overlay, decorative separator, or tiny decorative image; exclude from photographic inventory"
+              }
+            }
           },
           {
             "source_page": "https://craftedafrica.com/lodges/tongole-wilderness-retreat/",
@@ -11466,13 +12620,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1920,
+                  1080
+                ],
+                "decoded": true,
+                "sha256": "a636d31d9a065eac97f662a0e72ac60763e7e299c1373e670fa54b89d495b316",
+                "sha1": "61f5bd49719b87fff9fb22cbc09822a541ad8fbc",
+                "bytes": 467207,
+                "dhash": "7f17b23c15ebeef3",
+                "ahash": "0080ff0f0001ffff",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://makokola.com/"
+              }
+            }
           },
           {
             "source_page": "https://makokola.com/",
@@ -11482,13 +12657,35 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  200,
+                  262
+                ],
+                "decoded": true,
+                "sha256": "561d6df0a41ac8880ecd68ecd1032a99a62302d7935c310172e212967f9523e7",
+                "sha1": "2c704cdd66c38a83cd8ffbad2cd1ada2780b9c02",
+                "bytes": 9023,
+                "dhash": "000e130f8e8e4d00",
+                "ahash": "ffc381e3c3c3e7ff",
+                "digest_retained": true,
+                "visual_disposition": "REJECT_NON_PHOTOGRAPHIC_GRAPHIC",
+                "native_original_not_certified": true,
+                "source_page": "https://makokola.com/",
+                "non_photo_reason": "award badge, text overlay, decorative separator, or tiny decorative image; exclude from photographic inventory"
+              }
+            }
           }
         ],
         "existing_image": true
@@ -12438,13 +13635,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  800,
+                  664
+                ],
+                "decoded": true,
+                "sha256": "4052e17e01265adda82f9f989e5f4e75ca2afe28f501b5770ec9cdd1c11cab7f",
+                "sha1": "0b869966ffdd2e24849b6db366425b83e10c0df3",
+                "bytes": 204700,
+                "dhash": "4d4f0343432f0035",
+                "ahash": "ffe1e1a18100f0df",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.themushroomfarmmalawi.com/lodging.html"
+              }
+            }
           },
           {
             "source_page": "https://www.themushroomfarmmalawi.com/lodging.html",
@@ -12454,13 +13672,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  800,
+                  600
+                ],
+                "decoded": true,
+                "sha256": "0994ce704b1cd31a469f03dc9d846aec1dd6a99d24431ad02a61e62a7104d619",
+                "sha1": "1b407120f05a9011c061057b17944cb156c242b2",
+                "bytes": 124990,
+                "dhash": "9d86c6da8ac2d8dc",
+                "ahash": "4402033ffffe3c0e",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.themushroomfarmmalawi.com/lodging.html"
+              }
+            }
           },
           {
             "source_page": "https://www.themushroomfarmmalawi.com/lodging.html",
@@ -12470,13 +13709,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  800,
+                  600
+                ],
+                "decoded": true,
+                "sha256": "55dd79214f677c3352792edc55e9d190246270356db1fd38f48a2751bffef9e9",
+                "sha1": "caf4da961ffc70f5df481e93f09ee6a3cbe1e441",
+                "bytes": 153600,
+                "dhash": "938f93999b913538",
+                "ahash": "c0c1d9edc1d90000",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.themushroomfarmmalawi.com/lodging.html"
+              }
+            }
           },
           {
             "source_page": "https://www.themushroomfarmmalawi.com/lodging.html",
@@ -12486,13 +13746,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  800,
+                  600
+                ],
+                "decoded": true,
+                "sha256": "afce832612eb5ff5412c70bf408a8831129a2d5e14dfd691a7c7ce2037dbab29",
+                "sha1": "642551f517e5efbbcd5f390f5790be096523e094",
+                "bytes": 168588,
+                "dhash": "61a3112531e0e6e6",
+                "ahash": "f0f0c080f8fe7636",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.themushroomfarmmalawi.com/lodging.html"
+              }
+            }
           },
           {
             "source_page": "https://www.themushroomfarmmalawi.com/lodging.html",
@@ -12502,13 +13783,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  800,
+                  600
+                ],
+                "decoded": true,
+                "sha256": "397e4fedf809b4c54fc3e107f4235b6c9b0a98f0351fdca6c49e070282b026fa",
+                "sha1": "044fb1e6fc79b0266bbf2ed972c4876fa28117cb",
+                "bytes": 162322,
+                "dhash": "6d31191f6a6a0838",
+                "ahash": "3f1c008f3f3fe080",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.themushroomfarmmalawi.com/lodging.html"
+              }
+            }
           },
           {
             "source_page": "https://www.themushroomfarmmalawi.com/lodging.html",
@@ -12518,13 +13820,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1100,
+                  733
+                ],
+                "decoded": true,
+                "sha256": "a8c1bfd8cd9caf6f163fd55e845cb6f78037e0b072938a89864bd3dcfb7edb94",
+                "sha1": "6c943e5137236f1abc37f4b189b45beb5c6f269d",
+                "bytes": 413070,
+                "dhash": "a52727cfbf8dedec",
+                "ahash": "000000e3470f3f07",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.themushroomfarmmalawi.com/lodging.html"
+              }
+            }
           },
           {
             "source_page": "https://www.themushroomfarmmalawi.com/lodging.html",
@@ -12534,13 +13857,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  800,
+                  602
+                ],
+                "decoded": true,
+                "sha256": "2c4f7bbb1673bbc4b0c455f7282121247280084e53ecc26f1d08d5cf78636f60",
+                "sha1": "0fa78a6964a09532ac1b5e00a2b7962742173ef0",
+                "bytes": 242232,
+                "dhash": "ce9c7d4c59593c60",
+                "ahash": "070e1f2e0f0d0e3e",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.themushroomfarmmalawi.com/lodging.html"
+              }
+            }
           },
           {
             "source_page": "https://www.themushroomfarmmalawi.com/lodging.html",
@@ -12550,13 +13894,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  800,
+                  600
+                ],
+                "decoded": true,
+                "sha256": "f2aff309275a5b782c67f712db1ebe6db2699e270f1cf1ffa46b779ab36b7606",
+                "sha1": "fda750fa975e306919a590df7ff925b587383dd1",
+                "bytes": 247763,
+                "dhash": "8f8fe1c484c6a2e2",
+                "ahash": "e00178fce4f7f332",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.themushroomfarmmalawi.com/lodging.html"
+              }
+            }
           },
           {
             "source_page": "https://www.themushroomfarmmalawi.com/lodging.html",
@@ -12566,13 +13931,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  800,
+                  600
+                ],
+                "decoded": true,
+                "sha256": "d2c592e7ab3c4d9352b5210c7587a1fee9a240c4e0474c801f4219ba93eba4da",
+                "sha1": "f1b95737ac449e434c8c60574445a7857a941871",
+                "bytes": 227099,
+                "dhash": "4d4d6dce4c8e8e89",
+                "ahash": "e1a1e5678747e3e0",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.themushroomfarmmalawi.com/lodging.html"
+              }
+            }
           },
           {
             "source_page": "https://www.themushroomfarmmalawi.com/lodging.html",
@@ -12582,13 +13968,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  800,
+                  569
+                ],
+                "decoded": true,
+                "sha256": "2546265368880e3e7595a8dcb4c0c4eadee7d76ba0512643cad0db5d80aea0d4",
+                "sha1": "220863ff663ec87569efa06ab23232ddbe722377",
+                "bytes": 112113,
+                "dhash": "19197050e4ccdacc",
+                "ahash": "8c8c1c3c3e6e6e6e",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.themushroomfarmmalawi.com/lodging.html"
+              }
+            }
           },
           {
             "source_page": "https://www.themushroomfarmmalawi.com/lodging.html",
@@ -12598,13 +14005,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  800,
+                  600
+                ],
+                "decoded": true,
+                "sha256": "5f749bdcb6fd8a6ff916980632ba80710c18f73bf89469130418dc3f201cbef7",
+                "sha1": "5a5cb0033ea8ba3f9811d5ee60fc770f1cda49d3",
+                "bytes": 141170,
+                "dhash": "060fc3a6b4b0e388",
+                "ahash": "e3c3f17ede7c1000",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.themushroomfarmmalawi.com/lodging.html"
+              }
+            }
           },
           {
             "source_page": "https://www.themushroomfarmmalawi.com/lodging.html",
@@ -12614,13 +14042,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  800,
+                  570
+                ],
+                "decoded": true,
+                "sha256": "2637ce19cefba835e037fd8e9e6eb6d04d28302dc6924f310ab3c2fd1f338096",
+                "sha1": "1e387f4cea448725aa72ea3b7c6847879e398bd2",
+                "bytes": 170436,
+                "dhash": "a0cb6c787c980868",
+                "ahash": "00003fbe1ffccc00",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.themushroomfarmmalawi.com/lodging.html"
+              }
+            }
           }
         ],
         "existing_image": true
@@ -18080,13 +19529,35 @@
               2560,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2560,
+                  1704
+                ],
+                "decoded": true,
+                "sha256": "d9349d0343cacae89e15b89be2bf3e00d1239cdee50fc013a86d7c8cf415ddd7",
+                "sha1": "bbf258e5df3d6b3b1fe1d535e4c9f861c132960f",
+                "bytes": 202159,
+                "dhash": "98c2f2f8f0e4cedc",
+                "ahash": "0020187e38fe6e00",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.nkwichi.com/",
+                "geographic_scope": "Nkwichi Lodge, Mozambique; do not present as property in Malawi"
+              }
+            }
           },
           {
             "source_page": "https://www.nkwichi.com/",
@@ -18096,13 +19567,35 @@
               1538,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1538,
+                  1023
+                ],
+                "decoded": true,
+                "sha256": "2920e002dc974ce8dcb603d3a956819c0ef001408f06e69fa583b8d3cc610265",
+                "sha1": "0753a04a9d844657064d720421d8dbdaeef6d4c5",
+                "bytes": 233246,
+                "dhash": "a84d99ab332b070f",
+                "ahash": "ff81fdd599810000",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.nkwichi.com/",
+                "geographic_scope": "Nkwichi Lodge, Mozambique; do not present as property in Malawi"
+              }
+            }
           },
           {
             "source_page": "https://www.nkwichi.com/",
@@ -18112,13 +19605,35 @@
               1500,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1500,
+                  1033
+                ],
+                "decoded": true,
+                "sha256": "a851e10ecbca8fecbeae7ebb69050b8a113ea30307e7ec6c12e134fa9022fe61",
+                "sha1": "3ddf8afabc398b613ddb8b6cce4f50e1743602e5",
+                "bytes": 193590,
+                "dhash": "5a5661d2e2f4f8ec",
+                "ahash": "2ebfbf3f101c3c7e",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.nkwichi.com/",
+                "geographic_scope": "Nkwichi Lodge, Mozambique; do not present as property in Malawi"
+              }
+            }
           },
           {
             "source_page": "https://www.nkwichi.com/",
@@ -18128,13 +19643,35 @@
               1536,
               1024
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1536,
+                  1024
+                ],
+                "decoded": true,
+                "sha256": "414daa1651acd3b4b325ec49983fb9225d7394be5a9c10ddbb93eb3b9897c7d6",
+                "sha1": "6b1a919dd37b2f9e4ddd5e0106742d24f0d73457",
+                "bytes": 373826,
+                "dhash": "de786070f0f930ec",
+                "ahash": "021c3c1c1c0c1fff",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.nkwichi.com/",
+                "geographic_scope": "Nkwichi Lodge, Mozambique; do not present as property in Malawi"
+              }
+            }
           },
           {
             "source_page": "https://www.nkwichi.com/",
@@ -18144,13 +19681,35 @@
               1774,
               887
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1774,
+                  887
+                ],
+                "decoded": true,
+                "sha256": "563328101b2bada9ba505bd63265d3a14e38be79cf33e5d695028e468550197a",
+                "sha1": "9e37e2d908ca422e7bd3a4c1b5345983742139da",
+                "bytes": 312306,
+                "dhash": "d9daefd3d2e3c2ca",
+                "ahash": "6f6f3f3f7a702000",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.nkwichi.com/",
+                "geographic_scope": "Nkwichi Lodge, Mozambique; do not present as property in Malawi"
+              }
+            }
           },
           {
             "source_page": "https://www.nkwichi.com/",
@@ -18160,13 +19719,35 @@
               1000,
               672
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  672
+                ],
+                "decoded": true,
+                "sha256": "30e693ae90a8d53258dde5c1f65fa9d9624c688c0b4ebf097229132f33b137f6",
+                "sha1": "e1722905a97cad0648cb90c49d1091ec70eecd47",
+                "bytes": 140432,
+                "dhash": "65bcbd2e8efeebe0",
+                "ahash": "11060f0742ff3f7f",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.nkwichi.com/",
+                "geographic_scope": "Nkwichi Lodge, Mozambique; do not present as property in Malawi"
+              }
+            }
           },
           {
             "source_page": "https://www.nkwichi.com/",
@@ -18176,13 +19757,35 @@
               1584,
               993
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1584,
+                  993
+                ],
+                "decoded": true,
+                "sha256": "5057a76e3f7f3dc37006ec7a06e0e0b107ddec540925fbc73627709651770007",
+                "sha1": "4a17e0f6ecaa3d47d54a75f74d2bb4807a255cea",
+                "bytes": 371990,
+                "dhash": "90f4449980d46c2c",
+                "ahash": "fe7cfaec602c0000",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.nkwichi.com/",
+                "geographic_scope": "Nkwichi Lodge, Mozambique; do not present as property in Malawi"
+              }
+            }
           },
           {
             "source_page": "https://www.nkwichi.com/",
@@ -18192,13 +19795,35 @@
               1536,
               1024
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1536,
+                  1024
+                ],
+                "decoded": true,
+                "sha256": "ab5653a51fca70cfce896ec318d190a59f7cf141ca60da224d6f48ebd2239e56",
+                "sha1": "dc47358c94e6bb07dbf819af67be4fb96b2a0728",
+                "bytes": 467048,
+                "dhash": "7a74ae555ce8ea6a",
+                "ahash": "000007cffefe3f3e",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.nkwichi.com/",
+                "geographic_scope": "Nkwichi Lodge, Mozambique; do not present as property in Malawi"
+              }
+            }
           },
           {
             "source_page": "https://www.nkwichi.com/",
@@ -18208,13 +19833,35 @@
               1536,
               1024
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1536,
+                  1024
+                ],
+                "decoded": true,
+                "sha256": "50965b85720ec42169ccebf8864256f395cea16f166d2348ff4e086258765ff6",
+                "sha1": "54c9379add76c62f44e561fc3b0fca361f1e67fa",
+                "bytes": 396068,
+                "dhash": "f4ece8e4f8f8f4f4",
+                "ahash": "3c3e3e3e3e3e1e2e",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.nkwichi.com/",
+                "geographic_scope": "Nkwichi Lodge, Mozambique; do not present as property in Malawi"
+              }
+            }
           },
           {
             "source_page": "https://www.nkwichi.com/",
@@ -18224,13 +19871,35 @@
               1536,
               1024
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1536,
+                  1024
+                ],
+                "decoded": true,
+                "sha256": "b60f908f045e2f90ac52f6570097f0cd1eba2c399328921bce880564d7f2015a",
+                "sha1": "d5b58a05cd473c73ab3bacd5d97e311e1c92c347",
+                "bytes": 197538,
+                "dhash": "98caed99382a7a9c",
+                "ahash": "40607ffc9e9ebe7c",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.nkwichi.com/",
+                "geographic_scope": "Nkwichi Lodge, Mozambique; do not present as property in Malawi"
+              }
+            }
           },
           {
             "source_page": "https://www.nkwichi.com/",
@@ -18240,13 +19909,35 @@
               1536,
               1024
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1536,
+                  1024
+                ],
+                "decoded": true,
+                "sha256": "0eb52af6c746fb9143500ccd4522c579f7d62740b920f0181b88006e342741da",
+                "sha1": "44570682e496bde3d7a379a5886a6a549d14ff5d",
+                "bytes": 474746,
+                "dhash": "261a29212109758a",
+                "ahash": "d2e8fdfdfde00000",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.nkwichi.com/",
+                "geographic_scope": "Nkwichi Lodge, Mozambique; do not present as property in Malawi"
+              }
+            }
           },
           {
             "source_page": "https://www.nkwichi.com/",
@@ -18256,13 +19947,35 @@
               1353,
               1349
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1353,
+                  1349
+                ],
+                "decoded": true,
+                "sha256": "86e9bafac52982fde15cc8d30d5f93433dc3171166141904162fafb4de9d4371",
+                "sha1": "88b97059748446e25b4b3c5667da8d8d6ca652e6",
+                "bytes": 210880,
+                "dhash": "be7bf624888cccf1",
+                "ahash": "00011ff6ffff6000",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.nkwichi.com/",
+                "geographic_scope": "Nkwichi Lodge, Mozambique; do not present as property in Malawi"
+              }
+            }
           }
         ],
         "existing_image": true
@@ -19622,6 +21335,134 @@
         "native_wikimedia_status": "One original verified, next request HTTP429; stop without workaround",
         "known_identity_upper_bound_after_visual_pairs": 655,
         "remaining_pending_visual_candidates": 421,
+        "native_aesthetic_rights_and_placement": "NOT_CERTIFIED",
+        "budget_eur": 0
+      },
+      "signature_stays_complete_visual_review_20261215": {
+        "status": "PARTIAL_SOURCE_REVIEW_NOT_RELEASED",
+        "source_checkpoint": "b8b8008c8084bc1b79ea27c5ebded3cc19e4f716",
+        "new_visual_reviews": 78,
+        "new_delivered_bytes": 32885362,
+        "new_distinct_sha256": 78,
+        "nonphotographic_rejections": 16,
+        "photographic_reference_upper_bound": 62,
+        "similar_composition_holds": 1,
+        "perceptual_flags_all_nonphotographic_award_badges": 16,
+        "photographic_perceptual_matches_at_conservative_thresholds_within_batch_or_prior_154_retained_files": 0,
+        "exact_existing_declared_hash_matches": 0,
+        "new_larger_source_renditions_verified": 2,
+        "larger_source_bytes": 4050265,
+        "new_review_dispositions": {
+          "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW": 48,
+          "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW": 13,
+          "HOLD_EDITORIAL_SIMILARITY_REVIEW": 1,
+          "REJECT_NON_PHOTOGRAPHIC_GRAPHIC": 16
+        },
+        "signature_stays_review_coverage": {
+          "conforzi-lake-house": {
+            "references": 12,
+            "pending_visual": 0,
+            "delivery_shortlist": 7
+          },
+          "conforzi-beach-house": {
+            "references": 11,
+            "pending_visual": 0,
+            "delivery_shortlist": 6
+          },
+          "mvuu-lodge": {
+            "references": 12,
+            "pending_visual": 0,
+            "delivery_shortlist": 10
+          },
+          "kuthengo-camp": {
+            "references": 12,
+            "pending_visual": 0,
+            "delivery_shortlist": 10
+          },
+          "mkulumadzi-lodge": {
+            "references": 12,
+            "pending_visual": 0,
+            "delivery_shortlist": 9
+          },
+          "huntingdon-house": {
+            "references": 2,
+            "pending_visual": 0,
+            "delivery_shortlist": 1
+          },
+          "zomba-forest-lodge": {
+            "references": 4,
+            "pending_visual": 0,
+            "delivery_shortlist": 1
+          },
+          "mumbo-island-camp": {
+            "references": 11,
+            "pending_visual": 0,
+            "delivery_shortlist": 7
+          },
+          "kaya-mawa": {
+            "references": 13,
+            "pending_visual": 0,
+            "delivery_shortlist": 7
+          },
+          "blue-zebra-island-lodge": {
+            "references": 12,
+            "pending_visual": 0,
+            "delivery_shortlist": 4
+          },
+          "pumulani-lodge": {
+            "references": 13,
+            "pending_visual": 0,
+            "delivery_shortlist": 6
+          },
+          "pure-likoma": {
+            "references": 15,
+            "pending_visual": 0,
+            "delivery_shortlist": 6
+          },
+          "ntchisi-forest-lodge": {
+            "references": 4,
+            "pending_visual": 0,
+            "delivery_shortlist": 3
+          },
+          "tongole-wilderness-lodge": {
+            "references": 13,
+            "pending_visual": 0,
+            "delivery_shortlist": 3
+          },
+          "the-makokola-retreat": {
+            "references": 2,
+            "pending_visual": 0,
+            "delivery_shortlist": 1
+          },
+          "mushroom-farm-eco-lodge": {
+            "references": 12,
+            "pending_visual": 0,
+            "delivery_shortlist": 4
+          },
+          "chelinda-lodge": {
+            "references": 12,
+            "pending_visual": 0,
+            "delivery_shortlist": 8
+          },
+          "the-thyolo-house": {
+            "references": 11,
+            "pending_visual": 0,
+            "delivery_shortlist": 2
+          },
+          "ndomo-private-house": {
+            "references": 13,
+            "pending_visual": 0,
+            "delivery_shortlist": 9
+          },
+          "nkwichi-lodge": {
+            "references": 12,
+            "pending_visual": 0,
+            "delivery_shortlist": 12
+          }
+        },
+        "signature_stays_with_no_pending_candidate_visual_review": 20,
+        "remaining_pending_visual_candidates": 343,
+        "known_identity_upper_bound_after_visual_pairs": 655,
         "native_aesthetic_rights_and_placement": "NOT_CERTIFIED",
         "budget_eur": 0
       }
