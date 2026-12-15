@@ -1602,7 +1602,8 @@
       "preliminary_native_review_shortlist_20261215": 9,
       "new_area_stay_previews_reviewed_20261215": 55,
       "known_identity_upper_bound_after_visual_pairs": 655,
-      "new_lodge_previews_reviewed_20261215": 43
+      "new_lodge_previews_reviewed_20261215": 43,
+      "new_priority_stay_previews_reviewed_20261215": 56
     },
     "entities": [
       {
@@ -1643,12 +1644,19 @@
                   630
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "sha256": "f967a46d92206b27620c3bb2195875fbf5e7c45b7f120a6babd0a0f210bcba73",
+                "sha1": "e9145f6c5c83e023d8cb06f139bb421b5c0f66b3",
+                "bytes": 96278,
+                "dhash": "7638524c81e0fce2",
+                "ahash": "000020e0f0f8ffff",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           },
           {
             "source_page": "https://whc.unesco.org/en/list/289/",
@@ -2081,12 +2089,19 @@
                   533
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "sha256": "65778d34e1e33966525bc29db34160f8d1c68ec2d7a74195fe7b4950ae603c5a",
+                "sha1": "2c48a00c4058f7b27b5e69749ed8a93785934dfd",
+                "bytes": 142750,
+                "dhash": "4f2e0c0b0f000707",
+                "ahash": "00000081ffffffff",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           },
           {
             "source_page": "https://www.malawi.si/Locations/slides/Boadzulu%20Island.html",
@@ -2115,12 +2130,19 @@
                   600
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "sha256": "7d4cbe0e4d2fb95ed8f120f7f06e141d8aaefeb75ebbaacfbe3325d0d5957361",
+                "sha1": "2a524eeaa12f1c81ead3bbed8a34fa9d2f14a817",
+                "bytes": 152716,
+                "dhash": "631c04c0e0e0fcf2",
+                "ahash": "1300e0f0f0fcffff",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           }
         ],
         "existing_image": true
@@ -2517,7 +2539,7 @@
               "description": "Nkhata Bay, Malawi",
               "provider_sha1": "f0aa727fd7d4b38232cc83fbcf8ec80f04eb9365",
               "checked_at": "2026-12-15",
-              "native_file_decoded": false,
+              "native_file_decoded": true,
               "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Flickr_-_ggallice_-_Lake_Malawi_sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
               "native_bytes_declared": 362024,
               "thumbnail_sha256": "8907628103cfc078db47efba45f3d9f1603b61f6971ce8cc502c5db9ae353070",
@@ -2530,8 +2552,22 @@
               "review_scope": "source preview only",
               "preliminary_visual_disposition": "SHORTLIST_NATIVE_REVIEW",
               "review_index": 13,
-              "native_original_check": "PENDING_PROVIDER_RATE_LIMIT",
-              "publication_clearance": "NOT_INFERRED"
+              "native_original_check": "PROVIDER_SHA1_MATCH_FULL_DECODE",
+              "publication_clearance": "NOT_INFERRED",
+              "native_verification_20261215": {
+                "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Flickr_-_ggallice_-_Lake_Malawi_sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "sha256": "0fdacc8e05980c5fd1fa27c33fbfb4a47024e5137109af9574f210312b153176",
+                "sha1": "f0aa727fd7d4b38232cc83fbcf8ec80f04eb9365",
+                "bytes": 362024,
+                "dimensions": [
+                  3648,
+                  1824
+                ],
+                "provider_sha_match": true,
+                "native_decoded": true,
+                "http": 200,
+                "rights_and_exact_location_review": "PENDING; Lake Malawi sunset title alone does not establish exact Nkhata Bay placement"
+              }
             },
             "visual_review_scope": "320px source preview decoded and visually inspected; native-file review and final aesthetic scoring pending"
           },
@@ -2602,12 +2638,19 @@
                   345
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "sha256": "96604647d26a335ae3ef676059a0fe44789cf77617352bfc6742dce38153e91c",
+                "sha1": "f70dd233f3a4351dafce02257e693c44d98684ef",
+                "bytes": 97795,
+                "dhash": "beffff970337370f",
+                "ahash": "1f1f7f01c0ff8100",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           },
           {
             "source_page": "https://www.austinmadinga.com/lake-malawi-chintheche-beach/",
@@ -2636,12 +2679,19 @@
                   500
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "sha256": "1c9eec90bee21cdfadb87f55406d9ac7902fa4adebc2063f19522b523500ee89",
+                "sha1": "bdf90eb45be5ea53778024e2f80bcded45b24842",
+                "bytes": 137536,
+                "dhash": "be1c4c040208bc7f",
+                "ahash": "7ffffef00080ffff",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           },
           {
             "source_page": "https://www.austinmadinga.com/lake-malawi-chintheche-beach/",
@@ -2670,12 +2720,19 @@
                   500
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "sha256": "b317d549c3f398857e0fb7ab3666a718384aec4fc5abbd4f6ef1f240911c54b9",
+                "sha1": "f6e93581abedcf3f7c58771ef314b86594be43e2",
+                "bytes": 151074,
+                "dhash": "d369b8f0fad8b0c4",
+                "ahash": "00000000ffffffff",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           }
         ],
         "existing_image": true
@@ -2721,7 +2778,7 @@
                   333
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
                 "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
                 "larger_source_rendition": {
@@ -2734,10 +2791,17 @@
                   "same_photo_confirmed_by_contact_sheet": true,
                   "digest_retained": false,
                   "native_original_not_certified": true
-                }
+                },
+                "sha256": "375c19583ed067e291fc039a1a3dc1c368422732590d437d0c412100264748bd",
+                "sha1": "f9642fcccde137f47f2c00c69e69f6fd0c4b2f19",
+                "bytes": 67563,
+                "dhash": "b1d5db723f7df2e6",
+                "ahash": "0000271f070f1fff",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           },
           {
             "source_page": "https://bluezebra.mw/gallery/",
@@ -2766,7 +2830,7 @@
                   333
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "larger_source_rendition": {
@@ -2779,10 +2843,17 @@
                   "same_photo_confirmed_by_contact_sheet": true,
                   "digest_retained": false,
                   "native_original_not_certified": true
-                }
+                },
+                "sha256": "ea1717f603c385588820dace89c7fc212072ec13a3a808ce112157c1132f6f3a",
+                "sha1": "226247dfe0e73b7f290d370a43640dc962cbfc55",
+                "bytes": 54002,
+                "dhash": "2f8ee4d862601e43",
+                "ahash": "0002000c30f0ffff",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           },
           {
             "source_page": "https://bluezebra.mw/gallery/",
@@ -2811,7 +2882,7 @@
                   333
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "larger_source_rendition": {
@@ -2824,10 +2895,17 @@
                   "same_photo_confirmed_by_contact_sheet": true,
                   "digest_retained": false,
                   "native_original_not_certified": true
-                }
+                },
+                "sha256": "d54400f74d8a93229bf6a7b9883bf828fb27c78833a20ea1ed2eaa5279c9331a",
+                "sha1": "3094e67ef191e4f8cfc7bbaa1b8120be0b96e85b",
+                "bytes": 48086,
+                "dhash": "0e3ebedce2f29e8f",
+                "ahash": "00000000f0ffffff",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           },
           {
             "source_page": "https://bluezebra.mw/gallery/",
@@ -2856,7 +2934,7 @@
                   333
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "larger_source_rendition": {
@@ -2869,10 +2947,17 @@
                   "same_photo_confirmed_by_contact_sheet": true,
                   "digest_retained": false,
                   "native_original_not_certified": true
-                }
+                },
+                "sha256": "e42c7fc463d90b1161ea866eb3a9a5da9ceb516ec27f1a3680c5d4d2d396d54b",
+                "sha1": "175439cfde79e2a9434530f015ca29b72c83e1f2",
+                "bytes": 81308,
+                "dhash": "d2d6cee8e890e860",
+                "ahash": "0000003e3e7c3f3f",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           },
           {
             "source_page": "https://bluezebra.mw/gallery/",
@@ -2901,12 +2986,19 @@
                   333
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "sha256": "eb91d2a41f05f43df2a5752d9932b763572ab0f1d83c378420c7bbc5b541aceb",
+                "sha1": "44abdf12bb7b064f94f81bf1e953dda588ec9eb7",
+                "bytes": 89233,
+                "dhash": "c282c1c9cdc9c1c0",
+                "ahash": "e2e16060606074fc",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           },
           {
             "source_page": "https://bluezebra.mw/gallery/",
@@ -2935,12 +3027,19 @@
                   333
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "sha256": "88f4d33aab2d59b62c39f7b79fddfc176dd7a50f181750df905abb51e1c5da9f",
+                "sha1": "d42c626f96f8a5f064927ab00dc5201c9179ca91",
+                "bytes": 73736,
+                "dhash": "f1f2b2f0f1380c0c",
+                "ahash": "18181878181efefe",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           },
           {
             "source_page": "https://bluezebra.mw/gallery/",
@@ -2969,7 +3068,7 @@
                   333
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
                 "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
                 "larger_source_rendition": {
@@ -2982,10 +3081,17 @@
                   "same_photo_confirmed_by_contact_sheet": true,
                   "digest_retained": false,
                   "native_original_not_certified": true
-                }
+                },
+                "sha256": "7656bb3a9459019b54bca96ac531b348abe0d28c474c10cb3b7c295e010f6fc9",
+                "sha1": "21de10281621cadd9445a15bb784b1511f9b303e",
+                "bytes": 60274,
+                "dhash": "b8c0f1515080c0c0",
+                "ahash": "00001898f8fefefc",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           }
         ],
         "existing_image": true
@@ -3061,12 +3167,19 @@
                   1269
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "sha256": "2d0b4a1af710afdcb6c6809224e0e494b3cfb74850efe86ae8cd4cff4970692b",
+                "sha1": "a78563393cfe2133c2616054c7a477df4e31ca55",
+                "bytes": 535880,
+                "dhash": "b3b0d07464f8f8e0",
+                "ahash": "505c7f00007f3f78",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           },
           {
             "source_page": "https://commons.wikimedia.org/wiki/File:Fish_eagle_over_the_river_shire_near_Liwonde_national_park.jpg",
@@ -3175,12 +3288,19 @@
                   1707
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "sha256": "2f444e7f75e8e1dd6df21355fc0f9f5f32818a1bab2f7893402dfd4472cfa6e3",
+                "sha1": "e75f9f953418edb5b11e1eaa74045dd420f58132",
+                "bytes": 1102472,
+                "dhash": "ca022b135b7932b3",
+                "ahash": "feffc3818f0f0000",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           },
           {
             "source_page": "https://visitmalawi.mw/image-gallery-2/",
@@ -3209,12 +3329,19 @@
                   1707
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "sha256": "aa044f7aeba38e4aaee8898d7f12e3dfbedc8d912751183967677f1af8f65f54",
+                "sha1": "44566f9671949c4107bb9e19b7b439025effa663",
+                "bytes": 595909,
+                "dhash": "aca8dae2ece2b8e2",
+                "ahash": "b47e3e3f373f1c30",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           }
         ],
         "existing_image": true
@@ -3257,12 +3384,19 @@
                   1269
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "sha256": "b2a9e3a2cc854104d3ef535b8a52de2273efddd0164c79d84a6b2d797d88a14c",
+                "sha1": "562852a750809a7d5445d7f4a74b9972669a6de4",
+                "bytes": 266637,
+                "dhash": "d4cc4c0f19132723",
+                "ahash": "ffffffc38c008080",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           },
           {
             "source_page": "https://commons.wikimedia.org/wiki/File:5_Water_buffalo_Wasserb%C3%BCffel_(36884594806).jpg",
@@ -3505,12 +3639,19 @@
                   2665
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "sha256": "132c17ea69273b8470a3e1c4f6532e356e79a7f1502857a0baf26705c691095f",
+                "sha1": "f768413dbf117c9d7fe269e0fc50cf17f0cef577",
+                "bytes": 1688094,
+                "dhash": "f1c48993c3cbd97a",
+                "ahash": "3ff6c0c0e161090f",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           },
           {
             "source_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_ggallice_-_Miombo_woodland.jpg",
@@ -3673,13 +3814,20 @@
                   1438
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
                 "visual_disposition": "HOLD_EXACT_LOCALITY_UNVERIFIED",
-                "locality_note": "Filename ManapoolsDrone; actual locality not verified; do not claim Nyika."
+                "locality_note": "Filename ManapoolsDrone; actual locality not verified; do not claim Nyika.",
+                "sha256": "dd26446894c4292bc45df6edd40ffb3aed6264a9d9a162817ff2ffafdefa1d0d",
+                "sha1": "c02338c419814537913b91b1c644a97298a7bc1a",
+                "bytes": 147607,
+                "dhash": "398dc66526e00000",
+                "ahash": "00002030f0ffffff",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           },
           {
             "source_page": "https://www.peaceparks.org/protected-areas/nyika-vwaza-management-complex/",
@@ -3706,12 +3854,19 @@
                   2029
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "sha256": "52489372de65d3f46a35d32ed8ca47d6bada8c274039e7d75b9dd0fa566b170f",
+                "sha1": "5faeac9d5c27a0d3f65811176bc86c103221c9ea",
+                "bytes": 295278,
+                "dhash": "8c3d2dccac7df3c9",
+                "ahash": "fffffff706040000",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           },
           {
             "source_page": "https://www.peaceparks.org/protected-areas/nyika-vwaza-management-complex/",
@@ -3737,12 +3892,19 @@
                   1707
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "sha256": "a8989c0b8a85a50fd409c8f12e81f3219611ed4a5bb53cd12844cdcae19d9d2b",
+                "sha1": "f3cd5a8593c7c7d40c928a5c1e111a2827289e51",
+                "bytes": 283257,
+                "dhash": "e9c9c9a3f25019b9",
+                "ahash": "f1f1f1f93a18d804",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           },
           {
             "source_page": "https://www.peaceparks.org/protected-areas/nyika-vwaza-management-complex/",
@@ -3768,12 +3930,19 @@
                   1439
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "sha256": "c4fcddecd2f71210544652430a8e69c7d2ab255047b1a9a883a9ad5fd360874f",
+                "sha1": "339084af6077e865542be2741082b3f62357e243",
+                "bytes": 268965,
+                "dhash": "d0d1d5d5d95051d0",
+                "ahash": "2868f87cfcf800fc",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           },
           {
             "source_page": "https://www.peaceparks.org/protected-areas/nyika-vwaza-management-complex/",
@@ -3799,12 +3968,19 @@
                   668
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "sha256": "c8871fc4efdeb53056b755a63763549c1484c4f411e09c245e2e01ea58e9d84a",
+                "sha1": "7d13ba7cfa54e75bcf03cd96429abd4b8dd7521a",
+                "bytes": 32276,
+                "dhash": "96d37418c418f9e2",
+                "ahash": "000000dcf4fe3fff",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           },
           {
             "source_page": "https://www.peaceparks.org/protected-areas/nyika-vwaza-management-complex/",
@@ -3830,12 +4006,19 @@
                   240
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "REJECT_NON_PHOTOGRAPHIC_LOGO"
+                "visual_disposition": "REJECT_NON_PHOTOGRAPHIC_LOGO",
+                "sha256": "db292c801eb7700f88ff654954e3fbb97460db687fc9032e17b5f6ceb9954f17",
+                "sha1": "2842bfd449e1222000d3f4d04bc8f0b26db39db3",
+                "bytes": 23131,
+                "dhash": "2525252525252518",
+                "ahash": "f7f4d51013f1f7ff",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           },
           {
             "source_page": "https://www.peaceparks.org/protected-areas/nyika-vwaza-management-complex/",
@@ -3862,12 +4045,19 @@
                   400
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "sha256": "47653df23ba675125ce535f405216cfd2db73f6c0f5eadee7fc3742b0ff97ba0",
+                "sha1": "44c30d9296f3692549148720e2432b0ae493cc0d",
+                "bytes": 56478,
+                "dhash": "6978344e66cc4971",
+                "ahash": "008c9eb7bffe2d00",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           },
           {
             "source_page": "https://www.peaceparks.org/protected-areas/nyika-vwaza-management-complex/",
@@ -3894,12 +4084,19 @@
                   1015
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "DUPLICATE_RENDITION_KEEP_SINGLE_IDENTITY"
+                "visual_disposition": "DUPLICATE_RENDITION_KEEP_SINGLE_IDENTITY",
+                "sha256": "c1ddaabd22580c5bd1cd51859439bbd2b4dfd07a567e6398915520a2c4e11209",
+                "sha1": "3b49618cb46000c3add60886307a1a45200e84ce",
+                "bytes": 93447,
+                "dhash": "8c3d3dccac3df3c9",
+                "ahash": "fffffff706040000",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score",
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified",
             "source_alias_of": "https://www.peaceparks.org/wp-content/uploads/2026/10/01_Beekeeping-activities-in-Nyika-National-Park-©Peace-Parks-Foundation-2048x2029.jpg"
           },
           {
@@ -3926,12 +4123,19 @@
                   1024
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "DUPLICATE_RENDITION_KEEP_SINGLE_IDENTITY"
+                "visual_disposition": "DUPLICATE_RENDITION_KEEP_SINGLE_IDENTITY",
+                "sha256": "7250cf7b87d75a84e45e3ab4c1eb077a281480f7476096d26857af515dae4ecb",
+                "sha1": "949ed57c7bf767a4330c897c4874574ac9261535",
+                "bytes": 68556,
+                "dhash": "c85898d85ca68c98",
+                "ahash": "fcecec0e0400fefe",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score",
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified",
             "source_alias_of": "https://www.peaceparks.org/wp-content/uploads/2026/10/Page_Nyika_-Topic_building-the-trust-.jpg"
           },
           {
@@ -3958,12 +4162,19 @@
                   1280
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "sha256": "fbfe4fad88bb424a7efa5cfa8e2be069f456c417588c0a2e54bbde547e4f3ac0",
+                "sha1": "52917d0757ed05770eb4e0b545e4ee67a26c982e",
+                "bytes": 111457,
+                "dhash": "c85898d85ca68c98",
+                "ahash": "fcecec0e0400fefe",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           },
           {
             "source_page": "https://www.peaceparks.org/protected-areas/nyika-vwaza-management-complex/",
@@ -3989,12 +4200,19 @@
                   683
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "DUPLICATE_RENDITION_KEEP_SINGLE_IDENTITY"
+                "visual_disposition": "DUPLICATE_RENDITION_KEEP_SINGLE_IDENTITY",
+                "sha256": "68de6e6dafd3560c93cece62a28fa5547a4232eb19b72b6be12567d5a399bdfb",
+                "sha1": "839eaf292cf1cd948ab81ab03202fcd0a55b35b7",
+                "bytes": 61001,
+                "dhash": "e3a6e6c6a2c2f6f6",
+                "ahash": "00121272f1f3fbff",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score",
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified",
             "source_alias_of": "https://www.peaceparks.org/wp-content/uploads/2026/11/Malawi_PP_Batch_1_Vwaza_Wiki_West_Compressed_EST7953-1.jpg"
           },
           {
@@ -4021,12 +4239,19 @@
                   1001
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "sha256": "f8b50aef6033c7e873da999e54076b80a5d174926ec93f56491785cb28e8a42c",
+                "sha1": "9b9eb5a10491f3303f4e41117703ca052d644565",
+                "bytes": 93895,
+                "dhash": "e3a6e6c6a2c2f6f6",
+                "ahash": "00121272f1f3fbff",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           },
           {
             "source_page": "https://commons.wikimedia.org/wiki/File:Nyika_Plateau_II_(14874700438).jpg",
@@ -4175,12 +4400,19 @@
                   1709
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "sha256": "fa54ec82a6f007f7314b10283d7568c5ea0be531ab124d8191a02250224cd968",
+                "sha1": "84201a04dd4638b6d2b2d23ed7feae89881f1e64",
+                "bytes": 619090,
+                "dhash": "e4b0e1c070c4c8f0",
+                "ahash": "00000070ffffffff",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           }
         ],
         "existing_image": true
@@ -4239,12 +4471,19 @@
                   630
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "sha256": "cce546f41c331a30cb430e9508531372034c9158c46dfef7ed44716314b81247",
+                "sha1": "38fcaa74fbd4097e608f56da49fbe438b75d1653",
+                "bytes": 82532,
+                "dhash": "f0f1c3cb87ceccc8",
+                "ahash": "0000010343676fff",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           },
           {
             "source_page": "https://commons.wikimedia.org/wiki/File:Chambe.jpg",
@@ -4492,12 +4731,19 @@
                   892
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "HOLD_EXACT_LOCALITY_UNVERIFIED"
+                "visual_disposition": "HOLD_EXACT_LOCALITY_UNVERIFIED",
+                "sha256": "8dbff4488515115bca76e5f3f8caba9c2ace222cf146e4a49aae3dbca2be34e8",
+                "sha1": "f827aae5a1bad8cdc92cfb03bd65b511837af88b",
+                "bytes": 588231,
+                "dhash": "e0e5e4e0f2e1c381",
+                "ahash": "300000383f7f7fff",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           },
           {
             "source_page": "https://commons.wikimedia.org/wiki/File:At_the_slopes_of_Zomba_Platea.JPG",
@@ -4663,12 +4909,19 @@
                   372
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "sha256": "f0de5be821ca54c749ddc6bba1c04e5eb83c6c46eec15892cfc3ab3d6c37dd2b",
+                "sha1": "57440a041540f3d2fb96c83bab9d4a843d483bc3",
+                "bytes": 76004,
+                "dhash": "fc787068e9d8ca2a",
+                "ahash": "041c3c3f3c0c0000",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           },
           {
             "source_page": "https://bighearttea.com/blogs/tea-news/partner-story-satemwa",
@@ -4697,12 +4950,19 @@
                   372
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "sha256": "3f03375e4017fd86df9337fc46748ec56c5a45686e354c5c4c33bc8446743378",
+                "sha1": "e1f6f38bce81aa324b8071eac329af32d38cd347",
+                "bytes": 113127,
+                "dhash": "ced992d4e4515938",
+                "ahash": "007df8fe7ef888cc",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           },
           {
             "source_page": "https://bighearttea.com/blogs/tea-news/partner-story-satemwa",
@@ -4731,12 +4991,19 @@
                   600
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "sha256": "6f653b4e1e1d1461281dd67e6d1a24abe60f230c6ec67868c1d69efb1ba35acc",
+                "sha1": "376785dc4ad5bbb69ebd1ffa062f00c367cc91cc",
+                "bytes": 81691,
+                "dhash": "e7c7c66716564e6f",
+                "ahash": "7ff32323cb030023",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           },
           {
             "source_page": "https://bighearttea.com/blogs/tea-news/partner-story-satemwa",
@@ -4765,12 +5032,19 @@
                   600
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "sha256": "6321190599d220788db9c5eb5ccce3cdb341786118a73573e1f414af3a70ea8c",
+                "sha1": "7a1cc7f01bd71dd061fe6e511562fc597ef61bd6",
+                "bytes": 76956,
+                "dhash": "680f830514180125",
+                "ahash": "ffffe1c0c0c0e0ff",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           }
         ],
         "existing_image": true
@@ -4816,12 +5090,19 @@
                   600
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "sha256": "aa20fc2e9331971a63857b93594d374c953487a60f9a991b9eb4d7243ff833c5",
+                "sha1": "d876f68bc5cc442e9ca643460b00cf374422e851",
+                "bytes": 50441,
+                "dhash": "361f18b5e4b7b9b3",
+                "ahash": "f38300101010ff7f",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           },
           {
             "source_page": "https://www.traveladventures.org/continents/africa/livingstonia12.html",
@@ -4850,12 +5131,19 @@
                   400
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "sha256": "6647eba4cfaeec3c4c4c51afd2283de19fe55905f5719e8c96af9622b41b0af7",
+                "sha1": "79aedcd0387880dd17e9791e6ad966a038a260e3",
+                "bytes": 30749,
+                "dhash": "f03cae0c838378f2",
+                "ahash": "ffff0000e0fb3f08",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           },
           {
             "source_page": "https://www.traveladventures.org/continents/africa/livingstonia12.html",
@@ -4884,12 +5172,19 @@
                   400
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "sha256": "2a2b7da72abdff25b1c52eb92940e65deaf3b57f1f4b5b789fbf87b400343142",
+                "sha1": "71d1dd2624fb640ece0f1a631ec933b591b93cb5",
+                "bytes": 29943,
+                "dhash": "1aec49cccc4dccf0",
+                "ahash": "8f000067e7e7e7ff",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           },
           {
             "source_page": "https://www.traveladventures.org/continents/africa/livingstonia12.html",
@@ -4918,12 +5213,19 @@
                   600
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "sha256": "f604b58fa68c6b3339f835eeb82dc8d32147a9a3fd81ba404d1c60c0831fec13",
+                "sha1": "a6e5d92174d7a736fe379fa7580a2b77ada6c9ad",
+                "bytes": 49606,
+                "dhash": "110160240c030480",
+                "ahash": "fdc11094e4e0f0e0",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           },
           {
             "source_page": "https://www.traveladventures.org/continents/africa/livingstonia12.html",
@@ -4952,12 +5254,19 @@
                   600
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "sha256": "6302e01e67cf9f340b4ae0d671185f429cb2bf935b6403622b5042ffe38e3193",
+                "sha1": "5ab8bd9f7d2a309746822a6f43445b02885cb58c",
+                "bytes": 56674,
+                "dhash": "70e8f0ee6e5f3fe7",
+                "ahash": "ffff181600000301",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           }
         ],
         "existing_image": true
@@ -5082,13 +5391,34 @@
               960,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  960,
+                  1707
+                ],
+                "decoded": true,
+                "sha256": "db33622e0e0d10e739de3e04109e042b7849842a670b266fa838b6e38a686c6b",
+                "sha1": "46863aebf0c4a96ff4e8df2eafe5a3445be9e5d8",
+                "bytes": 176236,
+                "dhash": "cc20980db2b9bd3b",
+                "ahash": "000000ffffdc0701",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://conforzilakehouse.com/lake-house/"
+              }
+            }
           },
           {
             "source_page": "https://conforzilakehouse.com/lake-house/",
@@ -5098,13 +5428,34 @@
               960,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  960,
+                  1707
+                ],
+                "decoded": true,
+                "sha256": "2139ae90a9bda1c8d5d63e5bc9711ff3b433b36730da610d4b9dede3451b2d9d",
+                "sha1": "d387ac50a1f75064eab4e8d72522b2779acfc9f2",
+                "bytes": 268912,
+                "dhash": "e6c9d9ffe3d99d1b",
+                "ahash": "3f7dff003f3f0f0f",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://conforzilakehouse.com/lake-house/"
+              }
+            }
           },
           {
             "source_page": "https://conforzilakehouse.com/lake-house/",
@@ -5114,13 +5465,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1440,
+                  2560
+                ],
+                "decoded": true,
+                "sha256": "ab6f30e48174c1c1f76ac8a5cf9af36725e763b1556ebb7609986e1d37cff80a",
+                "sha1": "508bea0208f601fb76d22c1d7e22829dfbfc2a46",
+                "bytes": 638685,
+                "dhash": "ff38c114b0dae078",
+                "ahash": "1f0c7080ff7f3f0f",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://conforzilakehouse.com/lake-house/"
+              }
+            }
           },
           {
             "source_page": "https://conforzilakehouse.com/lake-house/",
@@ -5130,13 +5502,34 @@
               960,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  960,
+                  1707
+                ],
+                "decoded": true,
+                "sha256": "4d33607818a5b634e02944a2817e66421f6a232dc3cacc33c02024b4a0815fb7",
+                "sha1": "76c181d1ea9b773df6b64baaa4f40aad983e1eb0",
+                "bytes": 378168,
+                "dhash": "f8cdcf7bcb8bc380",
+                "ahash": "ffff070000407f7f",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://conforzilakehouse.com/lake-house/"
+              }
+            }
           },
           {
             "source_page": "https://conforzilakehouse.com/lake-house/",
@@ -5146,13 +5539,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1535,
+                  863
+                ],
+                "decoded": true,
+                "sha256": "fbbfb077d60784c366d0c508a3df0d38f0762b5d7087213f48dec099674cdaa3",
+                "sha1": "58a87fc4743b149cf1fd5553c9da37a0080b3012",
+                "bytes": 357738,
+                "dhash": "cac8411c38787978",
+                "ahash": "e0e8f88e8c1c3c3c",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://conforzilakehouse.com/lake-house/"
+              }
+            }
           },
           {
             "source_page": "https://conforzilakehouse.com/lake-house/",
@@ -5162,13 +5576,34 @@
               960,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  960,
+                  1707
+                ],
+                "decoded": true,
+                "sha256": "fae36b083f5dd678c63d10c60699791760d6d80472678c527539a833fe86f741",
+                "sha1": "f686aa196952d084c116814221f5f7102d659e2b",
+                "bytes": 424028,
+                "dhash": "749e6332753536b8",
+                "ahash": "bf5ff998109c8200",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://conforzilakehouse.com/lake-house/"
+              }
+            }
           },
           {
             "source_page": "https://conforzilakehouse.com/lake-house/",
@@ -5178,13 +5613,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1535,
+                  863
+                ],
+                "decoded": true,
+                "sha256": "37a45f24868423aa4e4dd805f52bf7e06578ae1fbc0f70cfd3745f1e59d1f0ff",
+                "sha1": "ac2e8043ed5c7358c07c9cec388fa1b29f4f5493",
+                "bytes": 105632,
+                "dhash": "fff4f0f8faffffff",
+                "ahash": "00000000ffffffff",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://conforzilakehouse.com/lake-house/"
+              }
+            }
           },
           {
             "source_page": "https://conforzilakehouse.com/lake-house/",
@@ -5194,13 +5650,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1535,
+                  863
+                ],
+                "decoded": true,
+                "sha256": "01471be09a310a2a392602e2c9d66cf97816c51f4b2b9ab881e7c210c3d40a7c",
+                "sha1": "1ee0e1e929827b9037970c84458c2dbcf00ffe29",
+                "bytes": 201750,
+                "dhash": "558d8e8c88644595",
+                "ahash": "000002e6fcffffe4",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://conforzilakehouse.com/lake-house/"
+              }
+            }
           },
           {
             "source_page": "https://conforzilakehouse.com/lake-house/",
@@ -5210,13 +5687,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  388,
+                  194
+                ],
+                "decoded": true,
+                "sha256": "dfcf7ddeb9ca45ac767a6eba12db6152c35c76bc5f09c98794ebbcf7f6fc6f66",
+                "sha1": "b0a40c2704cc209a79fcc0e13d539a9a1a5b1914",
+                "bytes": 46578,
+                "dhash": "da968f9ed2d2d2d3",
+                "ahash": "424241477f7f7b79",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://conforzilakehouse.com/lake-house/"
+              }
+            }
           },
           {
             "source_page": "https://conforzilakehouse.com/lake-house/",
@@ -5226,13 +5724,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  776,
+                  388
+                ],
+                "decoded": true,
+                "sha256": "e9dcb02ed07be379e0cea0e07bf8f431582eb4459cd4ff719339d1eba0940204",
+                "sha1": "e74a6dade60f08b8d72c41ef7c88a340a785c99d",
+                "bytes": 72825,
+                "dhash": "324391686878d004",
+                "ahash": "d1f9fffe108878f0",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://conforzilakehouse.com/lake-house/"
+              }
+            }
           },
           {
             "source_page": "https://conforzilakehouse.com/lake-house/",
@@ -5242,13 +5761,36 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  776,
+                  388
+                ],
+                "decoded": true,
+                "sha256": "43fca5e9e0f5cb5c75347c9b1b0a1203adbf5fcc8343ca3ceecb7c6edaf65e83",
+                "sha1": "db9768d7609d54f00805fa94e73c3aa0e010fe23",
+                "bytes": 59315,
+                "dhash": "d1e46c53425850b1",
+                "ahash": "00100020383cfcff",
+                "digest_retained": true,
+                "visual_disposition": "HOLD_EDITORIAL_SIMILARITY_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://conforzilakehouse.com/lake-house/",
+                "similar_composition_reference": "https://conforzilakehouse.com/media/originals/d8a37c7d8cb15f021085.jpg",
+                "similarity_note": "Manual paired preview check: same setting/very similar composition, possible crop or alternate camera; no exact duplicate certificate; avoid using both until resolved."
+              }
+            }
           },
           {
             "source_page": "https://conforzilakehouse.com/lake-house/",
@@ -5258,13 +5800,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  776,
+                  388
+                ],
+                "decoded": true,
+                "sha256": "499273372034c251ebc1c68c724b544d5514630688c9818216f76a10bd7fe6b9",
+                "sha1": "d745c6d0309025a34adeb1c2f033625bf4e77255",
+                "bytes": 31536,
+                "dhash": "969280e0f1e0da98",
+                "ahash": "ffff000000fefec4",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://conforzilakehouse.com/lake-house/"
+              }
+            }
           }
         ],
         "existing_image": true
@@ -5291,13 +5854,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1160,
+                  2062
+                ],
+                "decoded": true,
+                "sha256": "4ddb57d499543c17976c2822d0990db9cc966d13addda5f76f7067b43d26e71c",
+                "sha1": "cc0447725eb9d78fa7bd5b9a6d26ab466fe39e3b",
+                "bytes": 775615,
+                "dhash": "66bfc4e41471cb3d",
+                "ahash": "bf0ff67efc000100",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://conforzilakehouse.com/beach-house/"
+              }
+            }
           },
           {
             "source_page": "https://conforzilakehouse.com/beach-house/",
@@ -5307,13 +5891,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1535,
+                  863
+                ],
+                "decoded": true,
+                "sha256": "23a33b89b7b519ba823e7d22b64145eca6b9c4bb57ef54f2123aba45ecc566ff",
+                "sha1": "bcdbe27c7d537296c842b1a643de8b9c1d648a7e",
+                "bytes": 358626,
+                "dhash": "38fc84a5a333abae",
+                "ahash": "1f3fff3000000043",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://conforzilakehouse.com/beach-house/"
+              }
+            }
           },
           {
             "source_page": "https://conforzilakehouse.com/beach-house/",
@@ -5323,13 +5928,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1535,
+                  863
+                ],
+                "decoded": true,
+                "sha256": "5719b55f9479fb356f793c7f14919489ff20827e87c58429ac61abe4f5822087",
+                "sha1": "bf378cb174bb403767ce1145b6124509646ca650",
+                "bytes": 3246173,
+                "dhash": "f4f0b0e8e8f87862",
+                "ahash": "7ffe58003c1c1e1f",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://conforzilakehouse.com/beach-house/"
+              }
+            }
           },
           {
             "source_page": "https://conforzilakehouse.com/beach-house/",
@@ -5339,13 +5965,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1535,
+                  657
+                ],
+                "decoded": true,
+                "sha256": "2a815a5d8ab237d228dd9620a0b189edb59b41351cf7fd3acc4b4c7a81aa4ea3",
+                "sha1": "145fcee71b107247033704ac569d3a03ab907e8e",
+                "bytes": 158164,
+                "dhash": "cecfbd6dfad3c2dc",
+                "ahash": "020305051f3f3b7f",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://conforzilakehouse.com/beach-house/"
+              }
+            }
           },
           {
             "source_page": "https://conforzilakehouse.com/beach-house/",
@@ -5355,13 +6002,34 @@
               960,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  960,
+                  411
+                ],
+                "decoded": true,
+                "sha256": "d0bebe89957a8899bbfafc51254cc56c5c4c715af5373609e728b7b1823af493",
+                "sha1": "9a7c4f3abbd244e277852f57676362ec8370c95f",
+                "bytes": 57112,
+                "dhash": "f4e9c96a68b9b834",
+                "ahash": "1e7c7c3f3c1c1c1e",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://conforzilakehouse.com/beach-house/"
+              }
+            }
           },
           {
             "source_page": "https://conforzilakehouse.com/beach-house/",
@@ -5371,13 +6039,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1535,
+                  863
+                ],
+                "decoded": true,
+                "sha256": "da619d5540af35ccefc7e803be035c77b283f15c4a202d18952220e599920f75",
+                "sha1": "52b9a1d7c152bfad7ac9d935e62f741a774bf4d2",
+                "bytes": 246153,
+                "dhash": "3121c2f17774458d",
+                "ahash": "d8f8fc080000f0e0",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://conforzilakehouse.com/beach-house/"
+              }
+            }
           },
           {
             "source_page": "https://conforzilakehouse.com/beach-house/",
@@ -5387,13 +6076,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1535,
+                  863
+                ],
+                "decoded": true,
+                "sha256": "0eef3c8858367f5157b4cc5d82f6f7a38a419693c2e4524cd730d5f85cbba46b",
+                "sha1": "ca4a6d7a7a7a95dc79d37fa09ead73bfc16edee5",
+                "bytes": 288401,
+                "dhash": "93cdcbdedddb7fee",
+                "ahash": "0061610f0f0f0727",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://conforzilakehouse.com/beach-house/"
+              }
+            }
           },
           {
             "source_page": "https://conforzilakehouse.com/beach-house/",
@@ -5403,13 +6113,36 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  388,
+                  194
+                ],
+                "decoded": true,
+                "sha256": "af1be992d0387b586fff9c465d808aef5412f93d886cc78d8f2093e718ab63f7",
+                "sha1": "83403d20fc5ba7e176a1fe23a4ab8f531a2f41d4",
+                "bytes": 24805,
+                "dhash": "dc9c5a6223232b59",
+                "ahash": "040c0b3bfbf1dbaf",
+                "digest_retained": true,
+                "visual_disposition": "HOLD_EDITORIAL_SIMILARITY_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://conforzilakehouse.com/beach-house/",
+                "similar_composition_reference": "https://conforzilakehouse.com/media/originals/df800c60661ad81e70ed.jpg",
+                "similarity_note": "Manual paired preview check: same setting/very similar composition, possible crop or alternate camera; no exact duplicate certificate; avoid using both until resolved."
+              }
+            }
           },
           {
             "source_page": "https://conforzilakehouse.com/beach-house/",
@@ -5419,13 +6152,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  388,
+                  194
+                ],
+                "decoded": true,
+                "sha256": "a81d72917427aae379ab5ff821d4d1431ce7b75fed87488b74e1a45063320522",
+                "sha1": "9592f615ced70e3f9404f63ab06bef3de0cb40e4",
+                "bytes": 15581,
+                "dhash": "0c16dbc7c64f0b50",
+                "ahash": "8683293723e3e73f",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://conforzilakehouse.com/beach-house/"
+              }
+            }
           },
           {
             "source_page": "https://conforzilakehouse.com/beach-house/",
@@ -5435,13 +6189,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  400,
+                  933
+                ],
+                "decoded": true,
+                "sha256": "cd9d3fed1a0064119b52da48fc3ff545b6e2640850ab2b3b984c67b63c0a1c9e",
+                "sha1": "3bd8c615b8d5c6bc2e0b4bb606186dd4e310fb07",
+                "bytes": 99954,
+                "dhash": "8c74a5a50dc92d69",
+                "ahash": "7c9ef0f4e4040400",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://conforzilakehouse.com/beach-house/"
+              }
+            }
           },
           {
             "source_page": "https://conforzilakehouse.com/beach-house/",
@@ -5451,13 +6226,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  776,
+                  388
+                ],
+                "decoded": true,
+                "sha256": "03e57b808366ed5a13d0c95a705e52169f45bdfdff3de0b4416ed6173176c48e",
+                "sha1": "31b48b31182b80d595bdaeeb0daf9ec56c1f1938",
+                "bytes": 98909,
+                "dhash": "e3e40fc8cccdcd4d",
+                "ahash": "7f7fe3ef24240404",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://conforzilakehouse.com/beach-house/"
+              }
+            }
           }
         ],
         "existing_image": true
@@ -7033,13 +7829,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  540,
+                  360
+                ],
+                "decoded": true,
+                "sha256": "2a28ad2319a68ac6559a5151454732ba3031a1023f98214390cdb535c49b1b20",
+                "sha1": "827a16c6dfbd6fb6551b03f8ab7832e3910b4ac5",
+                "bytes": 44410,
+                "dhash": "d3d6d293b2312120",
+                "ahash": "09301878f8f8f8f8",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://greensafaris.com/kaya-mawa/"
+              }
+            }
           },
           {
             "source_page": "https://greensafaris.com/kaya-mawa/",
@@ -7049,13 +7866,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  600,
+                  400
+                ],
+                "decoded": true,
+                "sha256": "6c9d8e78a75705390994f07b50f395171bba022337d6d72ae56ec0e06a3e984b",
+                "sha1": "f8a13a693e6a3cff517304b593bb3ed25b1f7332",
+                "bytes": 92891,
+                "dhash": "2333734d9c9c11b1",
+                "ahash": "00010100fffffdff",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://greensafaris.com/kaya-mawa/"
+              }
+            }
           },
           {
             "source_page": "https://greensafaris.com/kaya-mawa/",
@@ -7065,13 +7903,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  731,
+                  1370
+                ],
+                "decoded": true,
+                "sha256": "c89d895206534d9bd53da07dafb1d82eeb89c1ba1abcc34597e936138a2139ff",
+                "sha1": "cde142bcf4fa004e5b9d0a163f6aae69e5956ee6",
+                "bytes": 22557,
+                "dhash": "708e5351a8c6781e",
+                "ahash": "7cfff9f8fc7f1f82",
+                "digest_retained": true,
+                "visual_disposition": "REJECT_NON_PHOTOGRAPHIC_GRAPHIC",
+                "native_original_not_certified": true,
+                "source_page": "https://greensafaris.com/kaya-mawa/"
+              }
+            }
           },
           {
             "source_page": "https://greensafaris.com/kaya-mawa/",
@@ -7081,13 +7940,34 @@
               800,
               500
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  800,
+                  500
+                ],
+                "decoded": true,
+                "sha256": "0176d7a76f0f29b0101344ceb742cfbf3c901130d6d1442aa9fb583449588e82",
+                "sha1": "ba76b7ef2b8e18e94a37f23264660a4da61544b7",
+                "bytes": 105015,
+                "dhash": "c9e8b43161f43000",
+                "ahash": "7c74fed000fcfe80",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://greensafaris.com/kaya-mawa/"
+              }
+            }
           },
           {
             "source_page": "https://greensafaris.com/kaya-mawa/",
@@ -7097,13 +7977,34 @@
               800,
               500
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  800,
+                  500
+                ],
+                "decoded": true,
+                "sha256": "b2e0788061e08754a9df2e4b1dd95ad714164b5e8cca64fecdf113659689e1fb",
+                "sha1": "33e46219dc6e227bd15c5c1119fb90dae5315f71",
+                "bytes": 134414,
+                "dhash": "1102845446c70c9c",
+                "ahash": "8080f0fc70f1e747",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://greensafaris.com/kaya-mawa/"
+              }
+            }
           },
           {
             "source_page": "https://greensafaris.com/kaya-mawa/",
@@ -7113,13 +8014,43 @@
               800,
               500
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  800,
+                  500
+                ],
+                "decoded": true,
+                "sha256": "95aa6a2d52790e03b41c0ee3663be7927ff7b064e80e456947360b4062854be7",
+                "sha1": "fde9125f93b9f33cc98b7dd0b35c5bef2aaef34e",
+                "bytes": 121093,
+                "dhash": "b93131f9f8b4b462",
+                "ahash": "1c181c1c1e1e1e30",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://greensafaris.com/kaya-mawa/",
+                "alternate_source_renditions_observed": [
+                  {
+                    "url": "https://greensafaris.com/img/processed/kaya-new/kaya-mawa-lodge-aerial.jpg",
+                    "source_attribute": "src",
+                    "size_descriptor": "",
+                    "verified_file": false
+                  }
+                ],
+                "rendition_note": "Alternate link present on property source; dimensions and identity not yet verified."
+              }
+            }
           },
           {
             "source_page": "https://greensafaris.com/kaya-mawa/",
@@ -7129,13 +8060,34 @@
               800,
               500
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  800,
+                  500
+                ],
+                "decoded": true,
+                "sha256": "24aa9a2c4baed458c5137a98c486e6ea810ca3f7aa72ead5cc6a19f4b4c15ffa",
+                "sha1": "59a1017477f4f3ecad37948a33f52fb17db185b0",
+                "bytes": 109590,
+                "dhash": "cbe0d2ca09010043",
+                "ahash": "00307afe80c0ffff",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://greensafaris.com/kaya-mawa/"
+              }
+            }
           },
           {
             "source_page": "https://greensafaris.com/kaya-mawa/",
@@ -7145,13 +8097,43 @@
               800,
               500
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  800,
+                  500
+                ],
+                "decoded": true,
+                "sha256": "251e01cfccc5646523ba5678d2d8f885de35ad26ad364722edd479a83abb0949",
+                "sha1": "ffbbae86b30b2f944b5fe5364634d9b30bc7f585",
+                "bytes": 78602,
+                "dhash": "41f3e8c4e69cc275",
+                "ahash": "00003c7400ffffff",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://greensafaris.com/kaya-mawa/",
+                "alternate_source_renditions_observed": [
+                  {
+                    "url": "https://greensafaris.com/img/processed/kaya-new/kaya-mawa-lodge-aerial-view.jpg",
+                    "source_attribute": "src",
+                    "size_descriptor": "",
+                    "verified_file": false
+                  }
+                ],
+                "rendition_note": "Alternate link present on property source; dimensions and identity not yet verified."
+              }
+            }
           },
           {
             "source_page": "https://greensafaris.com/galleries/kayamawa-lodge/main-area-kaya-mawa",
@@ -7161,13 +8143,34 @@
               1500,
               1000
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": "Recovered existing private review source; candidate only, no duplicate allocation; exact subject and native resolution to confirm",
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1500,
+                  999
+                ],
+                "decoded": true,
+                "sha256": "5dc2eb66df8246ddcdad5eeb2ddd60d1406f91a10d592d04297ffe6fd72ac448",
+                "sha1": "922d3d5d95ef86a03ee43967ef149408815ace0c",
+                "bytes": 380258,
+                "dhash": "08989ae5b969f931",
+                "ahash": "000040001cfd3dfc",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://greensafaris.com/galleries/kayamawa-lodge/main-area-kaya-mawa"
+              }
+            }
           }
         ],
         "existing_image": false
@@ -7408,13 +8411,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1920,
+                  600
+                ],
+                "decoded": true,
+                "sha256": "c7c67bab03d0c94d54f7f7da5378d3e27d96305f15a9a2f09034ea67e3f84818",
+                "sha1": "6400acc2b2b42d88afad0a1505820a3fa636f9d2",
+                "bytes": 182151,
+                "dhash": "adebc9cc68d898ca",
+                "ahash": "041c24040e2e7e4f",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/"
+              }
+            }
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/",
@@ -7424,13 +8448,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "decoded": true,
+                "sha256": "ac59e7177f099cdec30f528136652b809e0842c901b7031f58861a261d3325c1",
+                "sha1": "09204e23c3c12e9dd48688e7b9ec97802548b440",
+                "bytes": 632193,
+                "dhash": "66664ee6f4d6e6b8",
+                "ahash": "3333277270731200",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/"
+              }
+            }
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/",
@@ -7440,13 +8485,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "decoded": true,
+                "sha256": "44dfcf06d30923f613c73cab24ba46482a1c7399539056f3c734b9f264a2f4bc",
+                "sha1": "41dba982559f3808ec1222135353ca3b7ffe06e2",
+                "bytes": 972622,
+                "dhash": "d0c092d2d2a4e4e0",
+                "ahash": "68f8fafafa503030",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/"
+              }
+            }
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/",
@@ -7456,13 +8522,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "decoded": true,
+                "sha256": "e98f363a4db7456fe5ce337c9c656bce3805ac34c1944387848b084896f997a2",
+                "sha1": "2c4f2915ce627c1f5299f629a3ab11d99ba605a1",
+                "bytes": 776916,
+                "dhash": "facac1242a3af263",
+                "ahash": "1f2838f0fabf1f10",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/"
+              }
+            }
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/",
@@ -7472,13 +8559,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "decoded": true,
+                "sha256": "8103fb2823a7eac4510325880f2becc51ecaf8ed753996880e92e29812630e94",
+                "sha1": "b49b6ff51c3dc06be74cebd90ef96b84273025b4",
+                "bytes": 837482,
+                "dhash": "2734b327edcdcd4e",
+                "ahash": "8710101037677d07",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/"
+              }
+            }
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/",
@@ -7488,13 +8596,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "decoded": true,
+                "sha256": "2ddda26e63b21dba5ec7dbc6a70dcd92c59f8707aa859012726ca7a43839d77b",
+                "sha1": "dca45aa4dbc323ffc2f101bd89297ea40ea55c7a",
+                "bytes": 725955,
+                "dhash": "1ccdf91a2a1a366d",
+                "ahash": "ce640c088ecf9f3f",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/"
+              }
+            }
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/",
@@ -7504,13 +8633,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "decoded": true,
+                "sha256": "2e595dce48e026a5b4c29da5b97a955278abd9914ad0103680b9eb2dfd3639df",
+                "sha1": "cf291a92ee6c5400e2c887290dcea259ae77ffcd",
+                "bytes": 1052495,
+                "dhash": "a6a42c34fcdeecf9",
+                "ahash": "000006ff07073f7f",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/"
+              }
+            }
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/",
@@ -7520,13 +8670,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "decoded": true,
+                "sha256": "ec9afff9421cce08fbb3ee4590f1e7f88d33749188771f0a0b673d2a59d6e99a",
+                "sha1": "7c1c2afa16328b91b50265ed0538abb45aa34549",
+                "bytes": 608616,
+                "dhash": "eaa98a4cf4f782e0",
+                "ahash": "309000001affff00",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/"
+              }
+            }
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/",
@@ -7536,13 +8707,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "decoded": true,
+                "sha256": "a906e945864621f16e3095256add8d726b32bb6aca17a25215167fd5b49ff384",
+                "sha1": "a267ea64e46881d45bc872f4ceb5124a71098c16",
+                "bytes": 428887,
+                "dhash": "95d7e5f5f7bdfff7",
+                "ahash": "000100141f7f7f7f",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/"
+              }
+            }
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/",
@@ -7552,13 +8744,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "decoded": true,
+                "sha256": "a09805e4baab02a22b669e3749a8953513ee85711b896aab3f03780706788caf",
+                "sha1": "ef2e1c7b533e13c77d7894404bbae5c8330be897",
+                "bytes": 504941,
+                "dhash": "e8782926bbb95216",
+                "ahash": "1e1ca8930ddcffff",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/"
+              }
+            }
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/",
@@ -7568,13 +8781,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "decoded": true,
+                "sha256": "096a2a7c7e4470c1442ec0a5a920bcf7cbf44294b64a4b9a6ce762dd4f8bf8e6",
+                "sha1": "9b7ce74f8967bb0701272b0f416751e2506ea310",
+                "bytes": 565460,
+                "dhash": "1c8a4af43676e898",
+                "ahash": "8ef82810931fffff",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/"
+              }
+            }
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/",
@@ -7584,13 +8818,34 @@
               1000,
               230
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "decoded": true,
+                "sha256": "58e778a7be6fd21a3ccf4c71f7773b2f892629117092f9c4c7846420ca0967db",
+                "sha1": "e5eb2192d47d7ece7a2abbc2d814b0f95124be14",
+                "bytes": 647928,
+                "dhash": "2b2bd34b11090949",
+                "ahash": "000000e0f8fdfdfd",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/"
+              }
+            }
           },
           {
             "source_page": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/",
@@ -7799,13 +9054,34 @@
               1591,
               2250
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1591,
+                  2250
+                ],
+                "decoded": true,
+                "sha256": "e31430b3cf05e8483a4b4bfe1607c14fe0cb805a56493d1a15f756ad896a9c4c",
+                "sha1": "4d710b6f9edab27f27d01f1d176c21743e85d313",
+                "bytes": 4031239,
+                "dhash": "73d7561f4f2be404",
+                "ahash": "3963e3e700003cff",
+                "digest_retained": true,
+                "visual_disposition": "REJECT_PROMOTIONAL_COMPOSITE",
+                "native_original_not_certified": true,
+                "source_page": "https://purelikoma.com/"
+              }
+            }
           },
           {
             "source_page": "https://purelikoma.com/",
@@ -7834,13 +9110,34 @@
               800,
               533
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  800,
+                  533
+                ],
+                "decoded": true,
+                "sha256": "9dd222b1016a3de995385010da3484e59056c51d3b0226c32879cf4f69a57173",
+                "sha1": "0c274c94bd49de9e42703de543494d458a6544bb",
+                "bytes": 96871,
+                "dhash": "c8dab9f3d3d351d0",
+                "ahash": "e0e81c1f3f696000",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://purelikoma.com/"
+              }
+            }
           },
           {
             "source_page": "https://purelikoma.com/",
@@ -7850,13 +9147,34 @@
               800,
               533
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  800,
+                  533
+                ],
+                "decoded": true,
+                "sha256": "06153f12953f17b7a1a8295c924368ea4b43d626934b6864c8e4ab9abed123f2",
+                "sha1": "39d528e1aef106f950b211189c076dcb0c91ad7e",
+                "bytes": 104885,
+                "dhash": "febcad4832323230",
+                "ahash": "03000578feffd880",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://purelikoma.com/"
+              }
+            }
           },
           {
             "source_page": "https://purelikoma.com/",
@@ -7866,13 +9184,34 @@
               1080,
               1350
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1080,
+                  1350
+                ],
+                "decoded": true,
+                "sha256": "577723e86ad1db68d56e27baabddc9aca791653b08c863878a6f1ed17d284609",
+                "sha1": "8076a15e94bfa7410009f364bb6b4511728a67da",
+                "bytes": 2374318,
+                "dhash": "9292f0dacaf3f76f",
+                "ahash": "ff7e7cffff180000",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://purelikoma.com/"
+              }
+            }
           },
           {
             "source_page": "https://purelikoma.com/",
@@ -7882,13 +9221,36 @@
               800,
               533
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  800,
+                  533
+                ],
+                "decoded": true,
+                "sha256": "98e6d8e74c088ffbf2db942e25cb4537ef3268ddf31012d22a5fdfdb4d042064",
+                "sha1": "a2762b7d1d38054fa6ae1f4d67c9d7155fec139d",
+                "bytes": 79932,
+                "dhash": "cc69716969713331",
+                "ahash": "66bdbfbdbd1d0000",
+                "digest_retained": true,
+                "visual_disposition": "HOLD_EDITORIAL_SIMILARITY_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://purelikoma.com/",
+                "similar_composition_reference": "https://purelikoma.com/wp-content/uploads/2024/02/20220118_104106-scaled.jpg",
+                "similarity_note": "Manual paired preview check: same setting/very similar composition, possible crop or alternate camera; no exact duplicate certificate; avoid using both until resolved."
+              }
+            }
           },
           {
             "source_page": "https://purelikoma.com/",
@@ -7898,13 +9260,34 @@
               800,
               533
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  800,
+                  533
+                ],
+                "decoded": true,
+                "sha256": "1ad3401863767b6ec33e8c7eb301215aaf0e765a6f6f7adb4f67a7fff3bebe48",
+                "sha1": "c935342fafab38bfd44c98bdf384d5752722426e",
+                "bytes": 68855,
+                "dhash": "1317571792163a33",
+                "ahash": "818180c0fbffdf80",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://purelikoma.com/"
+              }
+            }
           },
           {
             "source_page": "https://purelikoma.com/",
@@ -7914,13 +9297,34 @@
               800,
               533
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  800,
+                  533
+                ],
+                "decoded": true,
+                "sha256": "13a43787e800719c0d250c17845a6d479d4bb14cf0cb879078dcdb53f72d6446",
+                "sha1": "45a69e6727ac0d63058ca69a0997076ddb6537f5",
+                "bytes": 89395,
+                "dhash": "e0e9e9cda9f9d35b",
+                "ahash": "30343c7f7f7f3b00",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://purelikoma.com/"
+              }
+            }
           },
           {
             "source_page": "https://purelikoma.com/",
@@ -7930,13 +9334,34 @@
               800,
               533
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  800,
+                  533
+                ],
+                "decoded": true,
+                "sha256": "258914aad94a059fad07bf4c740c312fde2ec4ebdd2542216c72ba4391e38a2a",
+                "sha1": "4da722abcb0dc7e6e263bd663b766556a930407f",
+                "bytes": 83474,
+                "dhash": "fdf9dccccc6c7830",
+                "ahash": "2f1f0f47663ebe0c",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://purelikoma.com/"
+              }
+            }
           },
           {
             "source_page": "https://purelikoma.com/",
@@ -7946,13 +9371,34 @@
               800,
               533
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  800,
+                  533
+                ],
+                "decoded": true,
+                "sha256": "4e10570c7457108e9fe6bd49ba54405911a1b8ff613b564026f281bcdb5cc7b1",
+                "sha1": "e355c0608714d595b479acd8085b8c0e53f89fa4",
+                "bytes": 89468,
+                "dhash": "4be2ec5cd4d4c6c0",
+                "ahash": "213b160e1e7f7f70",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://purelikoma.com/"
+              }
+            }
           },
           {
             "source_page": "https://purelikoma.com/",
@@ -7962,13 +9408,34 @@
               2560,
               1440
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2560,
+                  1440
+                ],
+                "decoded": true,
+                "sha256": "a9a043b2870474643c8f4a1493521a83c31c67e5ee413aa5a11ceb6269f32669",
+                "sha1": "ab9f840bf0255ab7fd99f7aacca539bc029de7b8",
+                "bytes": 536918,
+                "dhash": "dcb0b2a9a9929333",
+                "ahash": "045cdffd7d59c101",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "source_page": "https://purelikoma.com/"
+              }
+            }
           },
           {
             "source_page": "https://purelikoma.com/",
@@ -7978,13 +9445,34 @@
               1414,
               2000
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1414,
+                  2000
+                ],
+                "decoded": true,
+                "sha256": "de95d7606b9c895ddbc2f234fa468b46d844526d4407982ac072ff057d2cbb27",
+                "sha1": "f64bde30fb77d1db6dd0f1037f48ce86a7716c99",
+                "bytes": 3172587,
+                "dhash": "8606940745f7ff7f",
+                "ahash": "e380e7f7e3000f0f",
+                "digest_retained": true,
+                "visual_disposition": "REJECT_PROMOTIONAL_COMPOSITE",
+                "native_original_not_certified": true,
+                "source_page": "https://purelikoma.com/"
+              }
+            }
           },
           {
             "source_page": "https://www.tripadvisor.in/Hotel_Review-g667246-d27180152-Reviews-Pure_Likoma-Likoma_Island_Northern_Region.html",
@@ -7994,13 +9482,34 @@
               700,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": "Recovered existing private review source; candidate only, no duplicate allocation; exact subject and native resolution to confirm",
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check and visual review",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  700,
+                  875
+                ],
+                "decoded": true,
+                "sha256": "2d9678afa15758ba1d258cd7c532a5358ae63b4fa6ef5b171b30e77245dbe8e1",
+                "sha1": "beec61a477ca6f16ac4ea269e77b5c295f93e2aa",
+                "bytes": 256494,
+                "dhash": "62c68dcdc9a1b333",
+                "ahash": "ff7f04257d10181f",
+                "digest_retained": true,
+                "visual_disposition": "HOLD_SOURCE_PAGE_UNAVAILABLE",
+                "native_original_not_certified": true,
+                "source_page": "https://www.tripadvisor.in/Hotel_Review-g667246-d27180152-Reviews-Pure_Likoma-Likoma_Island_Northern_Region.html"
+              }
+            }
           },
           {
             "source_page": "https://craftedafrica.com/lodges/pure-likoma/",
@@ -9877,12 +11386,19 @@
                   1688
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "REJECT_PREMIUM_PHOTO_TEXT_OVERLAY"
+                "visual_disposition": "REJECT_PREMIUM_PHOTO_TEXT_OVERLAY",
+                "sha256": "6fc50e54377f7425f16614f3ae3c3dbbca990125a1d8d4a89b9897c7a2206348",
+                "sha1": "05e1c1f5095929cc202b49439aaf7cdf793da7d0",
+                "bytes": 1328218,
+                "dhash": "1a5761632333b2b3",
+                "ahash": "efe3103010185818",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           },
           {
             "source_page": "https://www.dedza-pottery.com/pottery",
@@ -9911,12 +11427,19 @@
                   1688
                 ],
                 "decoded": true,
-                "digest_retained": false,
+                "digest_retained": true,
                 "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "visual_disposition": "REJECT_PREMIUM_PHOTO_TEXT_OVERLAY"
+                "visual_disposition": "REJECT_PREMIUM_PHOTO_TEXT_OVERLAY",
+                "sha256": "b2d4f9bcef67fa5160ef9b35d85c2918a6bc81a7c729b424073013c1d4ff1178",
+                "sha1": "aba1bd901d8cbbc46d936324eaaf15fcb5a90993",
+                "bytes": 1029391,
+                "dhash": "4c06b60ae6ea1014",
+                "ahash": "e4e000e03238fcff",
+                "hash_recovery_scope": "Fresh full rendition download and decode; observed dimensions identical to prior visual review; prior digest unavailable so exact byte equality across sessions not inferred.",
+                "hash_recovery_date": "2026-12-15"
               }
             },
-            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
+            "visual_review_scope": "Prior contact sheet manually inspected; current full delivered file decoded and SHA-256 retained, dimensions unchanged; native original and rights not certified"
           }
         ],
         "existing_image": true
@@ -18068,6 +19591,38 @@
           "REJECT_NON_PHOTOGRAPHIC_MAP": 1
         },
         "native_original_and_rights": "NOT_CERTIFIED",
+        "budget_eur": 0
+      },
+      "macroarea_hash_and_priority_stay_review_20261215": {
+        "status": "PARTIAL_SOURCE_REVIEW_NOT_RELEASED",
+        "source_checkpoint": "b0592ea2646074694104626f252e6093c8714b7f",
+        "recovered_macroarea_hashes": 44,
+        "recovered_area_bytes": 11189344,
+        "prior_dimensions_match": 44,
+        "area_sha256_distinct": 44,
+        "area_prior_near_pairs_reconfirmed": 3,
+        "area_lodge_chelinda_cross_matches": 0,
+        "new_priority_stay_visual_reviews": 56,
+        "new_priority_stay_delivered_bytes": 28139808,
+        "new_priority_stay_distinct_sha256": 56,
+        "new_conservative_perceptual_matches_within_batch_or_prior_98_retained_files": 0,
+        "new_possible_editorial_similarity_pairs": 3,
+        "exact_existing_declared_hash_matches": 0,
+        "new_review_dispositions": {
+          "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW": 32,
+          "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW": 17,
+          "HOLD_EDITORIAL_SIMILARITY_REVIEW": 3,
+          "REJECT_NON_PHOTOGRAPHIC_GRAPHIC": 1,
+          "REJECT_PROMOTIONAL_COMPOSITE": 2,
+          "HOLD_SOURCE_PAGE_UNAVAILABLE": 1
+        },
+        "new_source_renditions_observed_not_downloaded": 2,
+        "native_wikimedia_originals_decoded_with_provider_sha_match": 1,
+        "native_wikimedia_remaining": 8,
+        "native_wikimedia_status": "One original verified, next request HTTP429; stop without workaround",
+        "known_identity_upper_bound_after_visual_pairs": 655,
+        "remaining_pending_visual_candidates": 421,
+        "native_aesthetic_rights_and_placement": "NOT_CERTIFIED",
         "budget_eur": 0
       }
     },
