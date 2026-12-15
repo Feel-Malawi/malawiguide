@@ -1601,12 +1601,13 @@
       "new_source_previews_reviewed_20261215": 36,
       "preliminary_native_review_shortlist_20261215": 9,
       "new_area_stay_previews_reviewed_20261215": 55,
-      "known_identity_upper_bound_after_visual_pairs": 648,
+      "known_identity_upper_bound_after_visual_pairs": 646,
       "new_lodge_previews_reviewed_20261215": 43,
       "new_priority_stay_previews_reviewed_20261215": 56,
       "new_final_signature_previews_reviewed_20261215": 78,
       "new_thematic_previews_reviewed_20261215": 29,
-      "new_camp_previews_reviewed_20261215": 39
+      "new_camp_previews_reviewed_20261215": 39,
+      "new_lake_stay_previews_reviewed_20261216": 36
     },
     "entities": [
       {
@@ -13973,13 +13974,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://butterflyspacemalawi.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1080,
+                  1080
+                ],
+                "decoded": true,
+                "sha256": "476f3ed5ee73ae2bf38c5c28a92b243a4f96fc4825c28afb1249f6c0b28e1059",
+                "sha1": "744e9b51985c28ed2fff0475f3ba74802bd58197",
+                "bytes": 176493,
+                "dhash": "fc9e8ec6c2282008",
+                "ahash": "3fefe300f0fcf8e0",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://butterflyspacemalawi.com/",
@@ -13989,13 +14011,35 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://butterflyspacemalawi.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1080,
+                  1080
+                ],
+                "decoded": true,
+                "sha256": "414f2b216d4ddea362c9321fb5518014d0138010fe600ba69153c3b0dd24ec31",
+                "sha1": "732ecd9333c0c175f7a7bcd1eefb2c7fd3b3c66a",
+                "bytes": 154093,
+                "dhash": "0898977892d051da",
+                "ahash": "84ece0004860f97f",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "HOLD_RESOLUTION_AND_PEOPLE_CONTEXT",
+                "people_and_context_review": "Check context and applicable rights/consent before release."
+              }
+            }
           },
           {
             "source_page": "https://butterflyspacemalawi.com/",
@@ -14005,13 +14049,34 @@
               508,
               108
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://butterflyspacemalawi.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  508,
+                  183
+                ],
+                "decoded": true,
+                "sha256": "a8a2c176bde89f3f877b8a40b0e128e155aa18b13d3eb43756ca6e745fa94f7d",
+                "sha1": "0804671135e48e293ff71c41830ec3f3c37a785a",
+                "bytes": 68025,
+                "dhash": "b2aab2b6b2abb2b2",
+                "ahash": "003c18ffff3c3800",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "REJECT_NON_PHOTOGRAPHIC_GRAPHIC"
+              }
+            }
           },
           {
             "source_page": "https://butterflyspacemalawi.com/",
@@ -14021,13 +14086,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://butterflyspacemalawi.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1440,
+                  1440
+                ],
+                "decoded": true,
+                "sha256": "795e3f3fd47f81bfdcb174ba688e3275b269d4497b91e89d27757f9c3a3ca887",
+                "sha1": "87db4a93b553431539b07aedab453c9070bc94cd",
+                "bytes": 544546,
+                "dhash": "d3f163daba351d39",
+                "ahash": "183d39025f9ec41f",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://butterflyspacemalawi.com/",
@@ -14037,13 +14123,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://butterflyspacemalawi.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  750,
+                  750
+                ],
+                "decoded": true,
+                "sha256": "83344c1773c16addc1ca4dd01a9096d3b05b30e1a0f79c7ea013a918d3115711",
+                "sha1": "ef779c2e9de2ffa2ee5c0631e08607e2ad5f1377",
+                "bytes": 71921,
+                "dhash": "07c6f85809031308",
+                "ahash": "01001ffffff0f8f8",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://butterflyspacemalawi.com/",
@@ -14053,13 +14160,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://butterflyspacemalawi.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2560,
+                  1920
+                ],
+                "decoded": true,
+                "sha256": "6356e6c0a2a9ea82b9f6482eb8ea67103a0fde1723a62249e3434c4410cc1b2a",
+                "sha1": "288c230151b50a7d59ae97b78842182bd70c96b6",
+                "bytes": 1039668,
+                "dhash": "3f672b0dccc8e8f8",
+                "ahash": "000101877fff7f1f",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://butterflyspacemalawi.com/",
@@ -14069,13 +14197,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://butterflyspacemalawi.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1200,
+                  1200
+                ],
+                "decoded": true,
+                "sha256": "c653a5de43fb340d7804624553f2c3a40883a11bc685c2ef5ceeb375bd646906",
+                "sha1": "4b7e2ed6931df08cb2713c45d18a9e4a998dc288",
+                "bytes": 535543,
+                "dhash": "6735ccd8bdecb22b",
+                "ahash": "839d200e1f3e18c1",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://butterflyspacemalawi.com/",
@@ -14085,13 +14234,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://butterflyspacemalawi.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  851,
+                  608
+                ],
+                "decoded": true,
+                "sha256": "90f1736cc561aac6f05ab044fed0457357cf80fe9727683f3b2c16695529f91a",
+                "sha1": "bc65fd42796c8ccdef91998e9fe7f2df501eb247",
+                "bytes": 96345,
+                "dhash": "69210d081a090c4c",
+                "ahash": "f0f0f0e4c0e0e7e7",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://butterflyspacemalawi.com/",
@@ -14101,13 +14271,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://butterflyspacemalawi.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1440,
+                  1440
+                ],
+                "decoded": true,
+                "sha256": "32a6d7de17ce42aaae6c7c4c0f11dc47f0bb921f39af09296a7125142691c8cd",
+                "sha1": "8ceea59c13c2c070ab47047d7b037cfea9756f2d",
+                "bytes": 483596,
+                "dhash": "282c2c2c2c282828",
+                "ahash": "0c9e1e1e9e8c1e8f",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://butterflyspacemalawi.com/",
@@ -14117,13 +14308,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://butterflyspacemalawi.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2560,
+                  1707
+                ],
+                "decoded": true,
+                "sha256": "b3c71990a309d5d1c7a7de6b0a7a2e9efcc843775160ad3a4a9f5a609b793318",
+                "sha1": "37eb667a3e4761a56fa7265df736a497e34faf4f",
+                "bytes": 596671,
+                "dhash": "9a9260d2fae8a4a4",
+                "ahash": "00c0000002fefefe",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://butterflyspacemalawi.com/",
@@ -14133,13 +14345,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://butterflyspacemalawi.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1600,
+                  1200
+                ],
+                "decoded": true,
+                "sha256": "897952286b36512bf3b31b791f02a4ba9a92d8a06663221d5e39d4bc652a4aeb",
+                "sha1": "f305952a2532eec7aefb8923d40b855f6572da9c",
+                "bytes": 906770,
+                "dhash": "0b2361704e4b31ed",
+                "ahash": "e080bcbf80801c3c",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://butterflyspacemalawi.com/",
@@ -14149,13 +14382,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://butterflyspacemalawi.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1024,
+                  1024
+                ],
+                "decoded": true,
+                "sha256": "b28262fa32b2d45084e33f71ba1ad6f9663ea6ca8c9ef1aabad40b837e7fa710",
+                "sha1": "25f4d7a907bf1844078eb5728cc39ad366a3a247",
+                "bytes": 127085,
+                "dhash": "9c8eae9fc3ce9937",
+                "ahash": "4043dfc7f0e2ef00",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            }
           }
         ],
         "existing_image": false
@@ -18024,13 +18278,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://mgozalodge.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1400,
+                  916
+                ],
+                "decoded": true,
+                "sha256": "2c3dae097e1c2b6b965601e8091837725083758a1d4ee610d70ac1331183506d",
+                "sha1": "374fbaf3df25b6ba30dbc48c7a7bdef9b30d5756",
+                "bytes": 2353256,
+                "dhash": "65e42a4e98a2c3f3",
+                "ahash": "f3300000fefff918",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://mgozalodge.com/",
@@ -18040,13 +18315,36 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_alias_of": "https://mgozalodge.com/images/slider/cache/08bc13a013c0c666b21514561f37b102/Chalet1.jpg",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://mgozalodge.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1400,
+                  916
+                ],
+                "decoded": true,
+                "sha256": "7d1c3f93c8b51197bc1f2e2ca8f915078af2ab5a1a6191d1c933b94772d9bd9e",
+                "sha1": "33442f380457b3428c96a42097de65efd972e212",
+                "bytes": 960174,
+                "dhash": "67e42a4e98a2c3f3",
+                "ahash": "f3300000fefff918",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "DUPLICATE_RENDITION_KEEP_SINGLE_IDENTITY",
+                "duplicate_evidence": "contact sheet confirms same photograph; near-identical perceptual hashes and colour fingerprint, alternate rendition"
+              }
+            }
           },
           {
             "source_page": "https://mgozalodge.com/",
@@ -18056,13 +18354,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://mgozalodge.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1400,
+                  933
+                ],
+                "decoded": true,
+                "sha256": "8b6ba2711bb4b34cbaf14c6116473bef95cc4bdbf7d5a2665a2023e25edaaa16",
+                "sha1": "5c28813129ce6747ec5d12ce43386a64820ebae1",
+                "bytes": 131808,
+                "dhash": "f4f0bba988e4f9f3",
+                "ahash": "1e7c78f8f4f47c18",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://mgozalodge.com/",
@@ -18072,13 +18391,35 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://mgozalodge.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1071,
+                  540
+                ],
+                "decoded": true,
+                "sha256": "b5a556ab591b8f112cd42f7f5aa805d953a59347ecf2ac4611494c6cd4b45e4b",
+                "sha1": "d883c329ec8b781ea99828ef7c00a3ae7a59b26d",
+                "bytes": 106655,
+                "dhash": "18581907d7a68446",
+                "ahash": "0e8cc08107fff6f0",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "HOLD_RESOLUTION_AND_PEOPLE_CONTEXT",
+                "people_and_context_review": "Check context and applicable rights/consent before release."
+              }
+            }
           },
           {
             "source_page": "https://mgozalodge.com/",
@@ -18088,13 +18429,36 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_alias_of": "https://mgozalodge.com/images/slider/cache/016163391294c2fa7ad9d46536ba4010/mgozo3.jpg",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://mgozalodge.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  275,
+                  183
+                ],
+                "decoded": true,
+                "sha256": "a404c08fadf1cdd7a8f92cf9321f99fc175949c6d53e77a3b6e54a472002fd67",
+                "sha1": "70015d24d9bf8463bc39989584ce296e91f0fdc8",
+                "bytes": 16700,
+                "dhash": "cdccc9694c4dc9e1",
+                "ahash": "64ff2024e4e43c7c",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "DUPLICATE_RENDITION_KEEP_SINGLE_IDENTITY",
+                "duplicate_evidence": "contact sheet confirms same photograph; near-identical perceptual hashes and colour fingerprint, alternate rendition"
+              }
+            }
           },
           {
             "source_page": "https://mgozalodge.com/",
@@ -18104,13 +18468,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://mgozalodge.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1400,
+                  934
+                ],
+                "decoded": true,
+                "sha256": "405039a3df372938571af69d92cffee9d0a1e15add44d69dcf7e8acd69f70450",
+                "sha1": "cab64b4b0c7e3de322d1f5e598fc98988cce39a4",
+                "bytes": 1360995,
+                "dhash": "cdccc9694c4dc9e1",
+                "ahash": "64ff2024e4e43c7c",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://mgozalodge.com/",
@@ -18120,13 +18505,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://mgozalodge.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  960,
+                  638
+                ],
+                "decoded": true,
+                "sha256": "f1b633dc9802436762e1db18243b64fc50884cc1a8575931fa102819d127e5da",
+                "sha1": "2bc6b34410bea624e51c770c835f7ad8b9582957",
+                "bytes": 396485,
+                "dhash": "a83c2620d8f8fcf8",
+                "ahash": "000000c07e7fffff",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://mgozalodge.com/",
@@ -18136,13 +18542,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://mgozalodge.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1400,
+                  927
+                ],
+                "decoded": true,
+                "sha256": "fb6ec1135795da846c7605ebcdd120731a95656cf82d7661d491e15effbf5659",
+                "sha1": "68b498af0b7f49ea28f3118b98e3f4aa45a7be58",
+                "bytes": 945877,
+                "dhash": "38c8cce849c7bce8",
+                "ahash": "0004260f0403fffc",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://mgozalodge.com/",
@@ -18152,13 +18579,35 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://mgozalodge.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  960,
+                  720
+                ],
+                "decoded": true,
+                "sha256": "bec15d91f10ba8537e6a8494c6bbf3933f70c6f32f0e991f2c39b7d27d826935",
+                "sha1": "835c136d065ec81a9fa648129b5dd4c19c19432c",
+                "bytes": 864140,
+                "dhash": "a6eca8212d78f8f4",
+                "ahash": "00005c80151f0f3f",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "HOLD_RESOLUTION_AND_PEOPLE_CONTEXT",
+                "people_and_context_review": "Check context and applicable rights/consent before release."
+              }
+            }
           },
           {
             "source_page": "https://mgozalodge.com/",
@@ -18168,13 +18617,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://mgozalodge.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1400,
+                  1047
+                ],
+                "decoded": true,
+                "sha256": "68c4060538f1adc4838e5a7eb5a383a1834299c01953e43cb7fc7cdde24d232a",
+                "sha1": "08839faaaae9dd9ebba93defdf86e36e9f357ee4",
+                "bytes": 2012021,
+                "dhash": "eaf982d669617432",
+                "ahash": "7f7f600300b0befb",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://mgozalodge.com/",
@@ -18184,13 +18654,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://mgozalodge.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1400,
+                  941
+                ],
+                "decoded": true,
+                "sha256": "b7a105e7f69965cad2726a9a96c3fc79b2b353079285421a2dd360cf6e4cf667",
+                "sha1": "905e111d52f29d62ea4b3fe9f562540a7e89fef2",
+                "bytes": 579046,
+                "dhash": "990cccd898c8d835",
+                "ahash": "0000e66cfefc7e1f",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://mgozalodge.com/",
@@ -18200,13 +18691,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://mgozalodge.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  960,
+                  720
+                ],
+                "decoded": true,
+                "sha256": "a2c0aef500f4526f9a6c62b56239a43a8e57689b98c66c83f46a9fb47bab79cb",
+                "sha1": "3bd51251ddae4a432bd8c16ffd263cdd259f652f",
+                "bytes": 73730,
+                "dhash": "f77264a9ef7eb6fe",
+                "ahash": "1118be0f3f071f07",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            }
           }
         ],
         "existing_image": false
@@ -20400,13 +20912,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://www.kandebeach.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  240,
+                  240
+                ],
+                "decoded": true,
+                "sha256": "b6acfaa773f3ddb2294c4ebf5f16f6bff7f7a6d91132bf857a87137911fce509",
+                "sha1": "b82b9c71235cc46b48689c217bde0c826ab501b6",
+                "bytes": 31996,
+                "dhash": "66e6dc78faf070a0",
+                "ahash": "103f7e1e3e3c1800",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "REJECT_NON_PHOTOGRAPHIC_GRAPHIC"
+              }
+            }
           },
           {
             "source_page": "https://www.kandebeach.com/",
@@ -20416,13 +20949,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://www.kandebeach.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  850,
+                  153
+                ],
+                "decoded": true,
+                "sha256": "7135030c68d230adfd17482373678680b9bbffd94778e0a0f6df44c0e8636e6b",
+                "sha1": "20d6c99e0e55d1b46713113d1cd69cf6897d3233",
+                "bytes": 43303,
+                "dhash": "0111391c19696901",
+                "ahash": "fff880ccfd81f9ff",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "REJECT_NON_PHOTOGRAPHIC_GRAPHIC"
+              }
+            }
           },
           {
             "source_page": "https://www.kandebeach.com/",
@@ -20432,13 +20986,35 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://www.kandebeach.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  100,
+                  75
+                ],
+                "decoded": true,
+                "sha256": "6f611daf37357f35c9f5cebd8bf41cad9f2f407400df4eeafbed3810d9a08603",
+                "sha1": "3b1c96c5e7206f9e256da185c9582de92965eda4",
+                "bytes": 16169,
+                "dhash": "06634767e6649266",
+                "ahash": "fffff3b300f70000",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "REJECT_NON_PHOTOGRAPHIC_GRAPHIC",
+                "larger_source_check": "Official Kande homepage HTTP200; no matching larger image URL observed in inspected public HTML attributes; no original verified."
+              }
+            }
           },
           {
             "source_page": "https://www.kandebeach.com/",
@@ -20448,13 +21024,35 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://www.kandebeach.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  100,
+                  75
+                ],
+                "decoded": true,
+                "sha256": "157c5a5f79df3a221cb1a648a8b0da109c023cacb19196f6a07a0637192c4f02",
+                "sha1": "de47b8e5a272d61996cc82fd481c3d16513a0d08",
+                "bytes": 4254,
+                "dhash": "dfb3b0d15546fc7b",
+                "ahash": "01fbf8f8ffa00000",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "HOLD_LARGER_RENDITION_REQUIRED",
+                "larger_source_check": "Official Kande homepage HTTP200; no matching larger image URL observed in inspected public HTML attributes; no original verified."
+              }
+            }
           },
           {
             "source_page": "https://www.kandebeach.com/",
@@ -20464,13 +21062,35 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://www.kandebeach.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  100,
+                  75
+                ],
+                "decoded": true,
+                "sha256": "80b3f0d7b0d9cc45c1156a68835b2d9a52955ef4238248facc948ea79a323e94",
+                "sha1": "de7bd12e97946a4179c5a708c8457621f1e98619",
+                "bytes": 2638,
+                "dhash": "f1c09cdcdce9f8fc",
+                "ahash": "0078000f0fffff0f",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "HOLD_LARGER_RENDITION_REQUIRED",
+                "larger_source_check": "Official Kande homepage HTTP200; no matching larger image URL observed in inspected public HTML attributes; no original verified."
+              }
+            }
           },
           {
             "source_page": "https://www.kandebeach.com/",
@@ -20480,13 +21100,35 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://www.kandebeach.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  100,
+                  75
+                ],
+                "decoded": true,
+                "sha256": "6a6625e9e4d28d7c8b5347bb295de29e78ab2e6b3428bd68d43131ea67c93607",
+                "sha1": "3758d1167b4da6043d35def58e0ba470e60e0a9d",
+                "bytes": 4059,
+                "dhash": "f7e66a5a5adeaab2",
+                "ahash": "0003ffefbf0fff12",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "HOLD_LARGER_RENDITION_REQUIRED",
+                "larger_source_check": "Official Kande homepage HTTP200; no matching larger image URL observed in inspected public HTML attributes; no original verified."
+              }
+            }
           },
           {
             "source_page": "https://www.kandebeach.com/",
@@ -20496,13 +21138,35 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://www.kandebeach.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  100,
+                  75
+                ],
+                "decoded": true,
+                "sha256": "eef1f70a1d097336349298722d96183c61d9d6181a19b72609b2ea0c73dc0bfe",
+                "sha1": "9300184b20dbc1960264623d29d20fba545102d1",
+                "bytes": 4033,
+                "dhash": "d03390382db59a5e",
+                "ahash": "0000e09f97ffff02",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "HOLD_LARGER_RENDITION_REQUIRED",
+                "larger_source_check": "Official Kande homepage HTTP200; no matching larger image URL observed in inspected public HTML attributes; no original verified."
+              }
+            }
           },
           {
             "source_page": "https://www.kandebeach.com/",
@@ -20512,13 +21176,35 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://www.kandebeach.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  100,
+                  75
+                ],
+                "decoded": true,
+                "sha256": "f8863dff258e92d1f8ed4de0ab1db6d610a213c29be15b306f0daccd43fc2d37",
+                "sha1": "19ca8570f5075ea6bd0d9c2e4cd7d60495418426",
+                "bytes": 3591,
+                "dhash": "0b23264072632b28",
+                "ahash": "81fbfff0b8bf0000",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "HOLD_LARGER_RENDITION_REQUIRED",
+                "larger_source_check": "Official Kande homepage HTTP200; no matching larger image URL observed in inspected public HTML attributes; no original verified."
+              }
+            }
           },
           {
             "source_page": "https://www.kandebeach.com/",
@@ -20528,13 +21214,35 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://www.kandebeach.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  100,
+                  75
+                ],
+                "decoded": true,
+                "sha256": "fbed4f0dcff759d9ae47b8dc5ef8c6df493c303fadbfac4e56067381a74e7e51",
+                "sha1": "9ba4970be30b2ea6f5316958b7ee845a56499841",
+                "bytes": 2741,
+                "dhash": "f0c91392f8bde0d8",
+                "ahash": "fffd00f8ff1f0000",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "HOLD_LARGER_RENDITION_REQUIRED",
+                "larger_source_check": "Official Kande homepage HTTP200; no matching larger image URL observed in inspected public HTML attributes; no original verified."
+              }
+            }
           },
           {
             "source_page": "https://www.kandebeach.com/",
@@ -20544,13 +21252,36 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://www.kandebeach.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  100,
+                  75
+                ],
+                "decoded": true,
+                "sha256": "e41869054198ce1e684da7dfd0490561e9b37b7d88e169f267d51052496046a1",
+                "sha1": "408407cdad6fbd9614b833b6df093f0ad471cce9",
+                "bytes": 3617,
+                "dhash": "50119b4ba8daec26",
+                "ahash": "ffffcd0f040a0003",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "HOLD_LARGER_RENDITION_REQUIRED",
+                "larger_source_check": "Official Kande homepage HTTP200; no matching larger image URL observed in inspected public HTML attributes; no original verified.",
+                "people_and_context_review": "Check context and applicable rights/consent before release."
+              }
+            }
           },
           {
             "source_page": "https://www.kandebeach.com/",
@@ -20560,13 +21291,35 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://www.kandebeach.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  100,
+                  75
+                ],
+                "decoded": true,
+                "sha256": "d8f9bbdf83e537b5297ae68be868530ae3603e74ae30c3d4e68060bb43b317af",
+                "sha1": "69fb051374474a0c67060c7f611c9867611beea9",
+                "bytes": 4366,
+                "dhash": "7170cf8f3a7ae6cb",
+                "ahash": "fe00070180ff7f21",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "HOLD_LARGER_RENDITION_REQUIRED",
+                "larger_source_check": "Official Kande homepage HTTP200; no matching larger image URL observed in inspected public HTML attributes; no original verified."
+              }
+            }
           },
           {
             "source_page": "https://www.kandebeach.com/",
@@ -20576,13 +21329,35 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet inspected; native camera original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261216": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://www.kandebeach.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  100,
+                  75
+                ],
+                "decoded": true,
+                "sha256": "3c2049528689f14d14e25c9d09be7d660a7e7b6d196667acfb43fd5a8954b4a9",
+                "sha1": "21fee4fe117f6ec1b69cfc74a65590b64922f5db",
+                "bytes": 3509,
+                "dhash": "7cc73ca4860acd6c",
+                "ahash": "ffff8f00c3cf6000",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "HOLD_LARGER_RENDITION_REQUIRED",
+                "larger_source_check": "Official Kande homepage HTTP200; no matching larger image URL observed in inspected public HTML attributes; no original verified."
+              }
+            }
           }
         ],
         "existing_image": false
@@ -23509,6 +24284,54 @@
         "original_792_allocation_recovery": "Search of original conversation and related project context returned only total 792 and exact groups 140 macroareas, 120 stays, 90 wildlife; 442 not allocated from verified original; no new shot IDs or inferred allocation.",
         "native_aesthetic_rights_and_placement": "NOT_CERTIFIED",
         "budget_eur": 0
+      },
+      "lake_stays_review_20261216": {
+        "status": "PARTIAL_SOURCE_REVIEW_NOT_RELEASED",
+        "source_checkpoint": "356c554881d2edf044976fdf7051082d14964d34",
+        "new_visual_reviews": 36,
+        "new_distinct_sha256": 36,
+        "confirmed_aliases": 2,
+        "nonphotographic_exclusions": 4,
+        "photo_identity_upper_bound_after_graphics_and_aliases": 30,
+        "cross_previous_delivery_hash_scope": 300,
+        "cross_exact_or_conservative_near_pairs": 0,
+        "existing_declared_hash_matches": 0,
+        "new_delivered_bytes": 14725919,
+        "review_dispositions": {
+          "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW": 11,
+          "HOLD_RESOLUTION_AND_PEOPLE_CONTEXT": 3,
+          "REJECT_NON_PHOTOGRAPHIC_GRAPHIC": 4,
+          "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW": 7,
+          "DUPLICATE_RENDITION_KEEP_SINGLE_IDENTITY": 2,
+          "HOLD_LARGER_RENDITION_REQUIRED": 9
+        },
+        "remaining_pending_visual_candidates": 236,
+        "known_identity_upper_bound_after_visual_pairs": 646,
+        "native_aesthetic_rights_and_placement": "NOT_CERTIFIED",
+        "budget_eur": 0,
+        "original_planning_allocation_recovery": {
+          "source": "Prior assistant response to detailed photo requirements, 2026-12-14T23:18:44Z, retrieved conversation summary",
+          "confirmed_group_targets": {
+            "macroareas": 140,
+            "signature_stays": 120,
+            "wildlife_conservation": 90
+          },
+          "recovered_original_proposed_split_not_individually_approved": {
+            "flora": 80,
+            "underwater_world": 60,
+            "history_deep_time": 60,
+            "culture_masks_art": 54,
+            "music": 36,
+            "extraordinary_stories": 36,
+            "taste": 30,
+            "activities_experiences": 42,
+            "seasons_atmospheres": 24,
+            "other_calendar_lodgings": 20
+          },
+          "total": 792,
+          "exact_subject_rows": "NOT_RECOVERED; no new shot IDs or placement changes",
+          "authority": "Planning only; existing owner decisions and exact Calendar article assignments prevail"
+        }
       }
     },
     "editorial_assignments": {
