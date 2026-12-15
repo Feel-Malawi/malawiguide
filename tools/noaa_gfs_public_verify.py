@@ -164,3 +164,5 @@ def verify_current_snapshot():
 
 if __name__=="__main__":
     verify_current_snapshot()
+
+# Read-only verification request: 16 December 00 CAT recovery, production 64e3ba3.
