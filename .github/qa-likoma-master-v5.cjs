@@ -24,10 +24,10 @@ assert.match(await a.locator('.area-hero img').first().getAttribute('src'),/liko
 assert.equal(await a.locator('img[src$="likoma-hero-02-owner.jpeg"]').count(),1);
 assert.match(await page.locator('meta[name=robots]').getAttribute('content'),/noindex/);
 assert.equal(await a.locator('.area-original-link').count(),30);
-assert.equal(await a.locator(ids.map(id=>'#area-'+id+' .area-tile img').join(',')).count(),12);
+assert.equal(await a.locator(ids.map(id=>'#area-'+id+' .area-tile img').join(',')).count(),14);
 const uniqueVisible=await a.locator('figure.photo img:not(dialog img)').evaluateAll(arr=>arr.map(im=>im.getAttribute('src')).filter(Boolean));
 assert.equal(new Set(uniqueVisible).size,uniqueVisible.length,'duplicate visible photo in Likoma');
-for(const id of ['likoma-cichlid-alexandra-tyers.webp','likoma-aerodrome-gju.webp']){
+for(const id of ['likoma-cichlid-alexandra-tyers.webp','likoma-aerodrome-gju.webp','likoma-ambulance-gju.webp']){
  const img=a.locator('img[src$="'+id+'"]');assert.equal(await img.count(),1);
  assert.ok(await img.locator('..').locator('figcaption a').count()>0,'source credit missing');
 }

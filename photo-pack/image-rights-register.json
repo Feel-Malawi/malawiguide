@@ -1642,12 +1642,12 @@
     "Rights requests and personal contact data must never be written to this public repository"
   ],
   "unparsed_maps": [],
-  "record_count": 1391,
+  "record_count": 1402,
   "counts_by_state": {
-    "RECORDED_LICENCE_RECHECK_TERMS": 418,
+    "RECORDED_LICENCE_RECHECK_TERMS": 419,
     "REVIEW_REQUIRED": 175,
     "OWNER_ARCHIVE_RELEASE_RECORDED": 75,
-    "ACQUISITION_CANDIDATE_RECHECK": 720,
+    "ACQUISITION_CANDIDATE_RECHECK": 730,
     "RESTRICTED_REVIEW": 3
   },
   "records": [
@@ -6694,12 +6694,12 @@
       "source": "https://commons.wikimedia.org/wiki/File:Melanochromis_parallelus.jpg",
       "licence": "CC BY-SA 2.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "modifications": "Converted source preview to WebP; no generated content or upscaling. Same compatible licence retained.",
+      "modifications": "Official source thumbnail; converted to WebP; no generated content.",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "mobile_variant": "",
       "original_asset": "",
-      "declared_sha256": "783e67e1e01a15e0a7ade65f29c114942c6f3cd50baf20c76d1254fffbe5361f"
+      "declared_sha256": "1489cd831ff3e924d7f298126bb5d16ab50523b2307108c72ef6e284cf94181c"
     },
     {
       "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.2",
@@ -6709,12 +6709,12 @@
       "source": "https://commons.wikimedia.org/wiki/File:Likoma_Island_aerodrome.jpg",
       "licence": "CC BY 4.0",
       "licence_url": "https://creativecommons.org/licenses/by/4.0/",
-      "modifications": "Converted source preview to WebP; no generated content or upscaling. Same compatible licence retained.",
+      "modifications": "Official source thumbnail; converted to WebP; no generated content.",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "mobile_variant": "",
       "original_asset": "",
-      "declared_sha256": "5baebc0a758ad950358cabe9be4c538fc86694ce784ba0bc900ace8d66fd300b"
+      "declared_sha256": "615baf1479218d8907d0ac9d4119982848ebbfb5a0d142db8200e5c745c5002a"
     },
     {
       "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.3",
@@ -6760,6 +6760,21 @@
       "mobile_variant": "",
       "original_asset": "",
       "declared_sha256": "7b173d294e47037d2737644ca45974397324a87ad5fe45d1d2a951d7e5d1f487"
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.6",
+      "asset": "assets/images/quality-first/likoma-ambulance-gju.webp",
+      "title": "Ambulance on Likoma Island (archival documentary image)",
+      "credit": "GJU_Malawi",
+      "source": "https://commons.wikimedia.org/wiki/File:Likoma_Island_ambulance_in_2026.jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "Official source thumbnail; converted to WebP; no generated content.",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": "0a20ea53bb4ad1a372ef09f5d6cc9d341c79f3a3245fd299901be2418ba900e7"
     },
     {
       "reference": "index.html:fmAreaQualityPhotosV3:livingstonia.0",
@@ -13317,6 +13332,18 @@
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:06ff7cb4dbd17e31",
+      "asset": "https://africaboundadventures.com/wp-content/plugins/aba-modern-listings/assets/listings/kaya-mawa-likoma-island/09.jpg",
+      "title": "Pool and lake view, not an artisan or workshop",
+      "credit": "Green Safaris / Africa Bound Adventures media library",
+      "source": "https://africaboundadventures.com/adventures/kaya-mawa-likoma-island/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "REJECTED_NON_SUBJECT",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:125d86a2c4e009ee",
       "asset": "https://malawiplus.com/wp-content/uploads/2021/08/likoma9.jpg",
       "title": "Ulisa Bay pottery, archival source, current operation unverified",
@@ -13353,6 +13380,18 @@
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:28ee29effc637bf6",
+      "asset": "https://wetu.com/ImageHandler/1344x756/9967/1788861371140dining-03.jpg",
+      "title": "Two paddlers on lake; filename dining is misleading",
+      "credit": "Green Safaris",
+      "source": "https://wetu.com/iBrochure/en/Photos/1719-9967/kaya_mawa",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:33968e8ac7cfafde",
       "asset": "https://malawiplus.com/wp-content/uploads/2021/08/likoma4.jpg",
       "title": "Bell Stone, source heading",
@@ -13365,11 +13404,47 @@
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:3c18d6f78e300cd6",
+      "asset": "https://africaboundadventures.com/wp-content/plugins/aba-modern-listings/assets/listings/kaya-mawa-likoma-island/02.jpg",
+      "title": "Aerial image of lodge structures built into shoreline",
+      "credit": "Green Safaris / Africa Bound Adventures media library",
+      "source": "https://africaboundadventures.com/adventures/kaya-mawa-likoma-island/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:43b8113161cc1b64",
       "asset": "https://wetu.com/ImageHandler/1344x756/9967/1788861371139kayaact3.jpg",
       "title": "Snorkelling off Likoma Island (publisher caption: Snorkle)",
       "credit": "Andrew Macdonald",
       "source": "https://wetu.com/iBrochure/en/Photos/10176-9967/kaya_mawa",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:45c229842f3d8776",
+      "asset": "https://wetu.com/ImageHandler/1344x756/9967/1788762912160kaya-mawa-garden-12--1.jpg",
+      "title": "Garden portrait, publisher caption confirms garden; detail subject requires review",
+      "credit": "Andrew Macdonald",
+      "source": "https://wetu.com/iBrochure/en/Photos/1719-9967/kaya_mawa",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:4aa6374f890036ea",
+      "asset": "https://wetu.com/ImageHandler/1344x756/9967/1788861371139dji202409061710450008d-edit--1.jpg",
+      "title": "Elevated view of Likoma shoreline; publisher identifies lookout",
+      "credit": "Andrew Macdonald",
+      "source": "https://wetu.com/iBrochure/en/Photos/1719-9967/kaya_mawa",
       "licence": "",
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
@@ -13473,6 +13548,18 @@
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:8d3b0af9cb1dc5b2",
+      "asset": "https://wetu.com/ImageHandler/1344x756/9967/perfect_kaya_mawa_likoma_island_-__david_digregorio_copy.jpg",
+      "title": "Aerial view of Kaya Mawa beach and shore",
+      "credit": "Green Safaris",
+      "source": "https://wetu.com/iBrochure/en/Photos/1719-9967/kaya_mawa",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:9286a957ecca89a9",
       "asset": "https://wetu.com/ImageHandler/1344x756/9967/KayaMawa42.jpg",
       "title": "Likoma shoreline near Kaya Mawa",
@@ -13521,11 +13608,35 @@
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:ac35c404414a9a58",
+      "asset": "https://wetu.com/ImageHandler/1344x756/9967/1788861371136kayaact9.jpg",
+      "title": "Two people in diving gear at the lake edge",
+      "credit": "Andrew Macdonald",
+      "source": "https://wetu.com/iBrochure/en/Photos/1719-9967/kaya_mawa",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:b8f87b5868e6470d",
       "asset": "https://greensafaris.com/img/processed/kaya-activities/kaya-mawa-kayaking.jpg",
       "title": "Kayaking Kayaking",
       "credit": "Green Safaris (source publisher; photographer not confirmed)",
       "source": "https://greensafaris.com/kaya-mawa/activities",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:c08505f4f6070cbc",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Likoma_Island_ambulance_in_2026.jpg/1280px-Likoma_Island_ambulance_in_2026.jpg",
+      "title": "Ambulance on Likoma Island (archival documentary image)",
+      "credit": "GJU_Malawi",
+      "source": "https://commons.wikimedia.org/wiki/File:Likoma_Island_ambulance_in_2026.jpg",
       "licence": "",
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
@@ -13557,6 +13668,18 @@
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:e099a94d02984bd8",
+      "asset": "https://wetu.com/ImageHandler/1344x756/9967/1788861371140kayaact12.jpg",
+      "title": "Underwater diver over sand and rocks",
+      "credit": "Green Safaris",
+      "source": "https://wetu.com/iBrochure/en/Photos/1719-9967/kaya_mawa",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "PREFERRED_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:e3b6aa100318f109",
       "asset": "https://www.malawicichlidimports.ca/wp/wp-content/uploads/2014/12/DSC_00811.jpg",
       "title": "Metriaclima zebra, Maingano Island",
@@ -13566,6 +13689,18 @@
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
       "recorded_candidate_status": "PREFERRED_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:likoma-island:ed34e7ce2bdb2788",
+      "asset": "https://africaboundadventures.com/wp-content/plugins/aba-modern-listings/assets/listings/kaya-mawa-likoma-island/10.jpg",
+      "title": "Boardwalk to rocky islet; no sailboat visible",
+      "credit": "Green Safaris / Africa Bound Adventures media library",
+      "source": "https://africaboundadventures.com/adventures/kaya-mawa-likoma-island/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "REJECTED_NON_SUBJECT",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
