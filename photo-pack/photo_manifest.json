@@ -1601,7 +1601,8 @@
       "new_source_previews_reviewed_20261215": 36,
       "preliminary_native_review_shortlist_20261215": 9,
       "new_area_stay_previews_reviewed_20261215": 55,
-      "known_identity_upper_bound_after_visual_pairs": 659
+      "known_identity_upper_bound_after_visual_pairs": 655,
+      "new_lodge_previews_reviewed_20261215": 43
     },
     "entities": [
       {
@@ -5483,7 +5484,7 @@
               2200,
               4973
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -5492,17 +5493,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   2200,
                   2750
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "4775a4f1b13796eb20d05186a2de11638986a8e5ff984c8c28823f3dfa29feba",
+                "sha1": "ab674d20ce1363d80969c1b2c9e75f8804bc6f14",
+                "bytes": 820571,
+                "dhash": "c6c4a4a4bebcf890",
+                "ahash": "617634dece1e3c08",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/",
@@ -5512,7 +5522,7 @@
               2200,
               5324
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -5521,17 +5531,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   2200,
                   1056
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "a568aa6dfa93e298e1b992628f53c19754b431e4dda607d2a7afd89bea1c3de9",
+                "sha1": "274c331ba639ea07159c1c7cf8df9c8e16632eb4",
+                "bytes": 476240,
+                "dhash": "1e323216b33377de",
+                "ahash": "c0c0d8c0db9d3f2f",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/",
@@ -5541,7 +5560,7 @@
               2200,
               2912
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -5550,17 +5569,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   2200,
                   1467
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "6befe6a081f330a17bfd8d0bc06817a3d43bec71a7aab75a446575587b9650b9",
+                "sha1": "7ee6e154a33da29cf302e2c469a8057ff3e678f5",
+                "bytes": 1117123,
+                "dhash": "e1c3d25ada4e3b79",
+                "ahash": "007878002fe7fdfd",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/",
@@ -5570,7 +5598,7 @@
               2200,
               4954
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -5579,17 +5607,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   2200,
                   1436
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "5b401444076ab77af99dd1aaf5cbeda52ca0f8c74599b3d6bcd32524e30abeed",
+                "sha1": "d72f5147976ba509bd8dd55ee6bcdebd90cd03c1",
+                "bytes": 479960,
+                "dhash": "272726278f8e1b3b",
+                "ahash": "0193f3f3e7e3c389",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/",
@@ -5620,7 +5657,7 @@
               2200,
               4348
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -5629,17 +5666,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   2200,
                   2047
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "c292b56a5c4ac7e1bc19faaab80a33c957e65db10df9e1aa60284e2a6f36cc8c",
+                "sha1": "d7a1930bded63d3fef70807c5fad97bb88b7c64d",
+                "bytes": 1486904,
+                "dhash": "d651e9ecc6cf9ab8",
+                "ahash": "fff9000000000fff",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/",
@@ -5649,7 +5695,7 @@
               2200,
               7842
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -5658,17 +5704,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   2200,
                   1808
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "3e59852bda1a203d97c7696573dc19316f12fdd4e33eeadd2bf66f1472861df3",
+                "sha1": "fae9cbccfb8763dc6200c2c484401569b8d8ac4b",
+                "bytes": 976061,
+                "dhash": "e4d8d9bbdbc34272",
+                "ahash": "1008007f7f73321a",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/",
@@ -5678,7 +5733,7 @@
               2200,
               7672
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -5687,17 +5742,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   2200,
                   2195
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "f7d5f0eb41db38db2da48865851202c385b9dc812a159301967b522cf0ad0356",
+                "sha1": "bc9b34a9c9a5e78cb0e11e0b62cd5e7afde3f1c2",
+                "bytes": 1011762,
+                "dhash": "818b83a5a485c4fc",
+                "ahash": "0040c0f0f7777e7f",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/",
@@ -5707,7 +5771,7 @@
               2200,
               8217
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -5716,17 +5780,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   2200,
                   759
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "652f04265a8f393be840dbfa6fd28287a94e1cc11f92925184f0520e23f00e12",
+                "sha1": "fb97187e17f9e83886cc580e5d8f0ce4fba05067",
+                "bytes": 502204,
+                "dhash": "9b3bd696327670e8",
+                "ahash": "080840fafafefe7e",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/",
@@ -5736,7 +5809,7 @@
               2200,
               5712
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -5745,17 +5818,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   2200,
                   2933
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "048b9a8a13e9514688ebe3b988462646b48365d4ddd7a54e0809a71a416279f8",
+                "sha1": "be3619b4032a57240118c3c068ec94eaf44db14b",
+                "bytes": 858729,
+                "dhash": "a56519dbcfe7334e",
+                "ahash": "fff1c00327370b02",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/",
@@ -5765,7 +5847,7 @@
               2200,
               6960
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -5774,17 +5856,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   2200,
                   3300
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "19191b0954d56d9ca5b96ac84a3940fc210c91ff392581b8d8192eb9dabddfa9",
+                "sha1": "46d66466c4ee99a33cfed1c6d59ca5f2ab82b4ab",
+                "bytes": 903567,
+                "dhash": "5f9c3331c9e7e3c7",
+                "ahash": "0706d8806cf37f3f",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/",
@@ -5794,7 +5885,7 @@
               2200,
               7008
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -5803,17 +5894,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   2200,
                   3300
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "6153e86356f71d2e97330cf1149222799db6c74cd2e3c03976cb2385ade0967a",
+                "sha1": "582e31f15af2d580d96d8fc07f651cb5260fa218",
+                "bytes": 572623,
+                "dhash": "d8f0b4789ada3a7a",
+                "ahash": "0000161c7f6f1f0f",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           }
         ],
         "existing_image": false
@@ -6412,7 +6512,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -6421,17 +6521,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   1600,
                   1067
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "6eaba0e87fbf2907c2c786315b2b1a698ea8e87bda8ada108f9ac675eac09a7f",
+                "sha1": "89594f71dda48078523eaa7621be78333e43e7a8",
+                "bytes": 665165,
+                "dhash": "c7cd98b1c3c927b3",
+                "ahash": "f3e7ec78380000f8",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://kayakafrica.co.za/mumbo-island/"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://kayakafrica.co.za/mumbo-island/",
@@ -6441,7 +6550,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -6450,17 +6559,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   1600,
                   1068
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "034bf86174273444c704f65c705f638cd8a898836a92c92bbd2b48d86503c03d",
+                "sha1": "3c109fa2efc51945d9a5584fca6a8d7e8ef49fc7",
+                "bytes": 505068,
+                "dhash": "534929a981246647",
+                "ahash": "c9e8f0fdc0f0f2e3",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://kayakafrica.co.za/mumbo-island/"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://kayakafrica.co.za/mumbo-island/",
@@ -6470,7 +6588,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -6479,17 +6597,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   1600,
                   1068
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "010ab07919ae45c9ec1700f71e01d61a10b4cdb19f6f1cbbf1aa3f519e1b8657",
+                "sha1": "b3cc24a95161e5e8f6ee77993001c38989e3d1a2",
+                "bytes": 530557,
+                "dhash": "e4c493bb383c90e0",
+                "ahash": "fff7030000cedc00",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://kayakafrica.co.za/mumbo-island/"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://kayakafrica.co.za/mumbo-island/",
@@ -6499,7 +6626,7 @@
               1200,
               798
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -6508,17 +6635,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   1200,
                   798
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "e866609a38b99eae16c9c90e9e55fb5d6986b9d258584b3b4419b6339e14ed46",
+                "sha1": "1532c70cabfd0272f81e80f9b3e20dc05cea193f",
+                "bytes": 361983,
+                "dhash": "e4243c060ce9bae4",
+                "ahash": "3c9edec3ef0c0000",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://kayakafrica.co.za/mumbo-island/"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://kayakafrica.co.za/mumbo-island/",
@@ -6528,7 +6664,7 @@
               1600,
               1067
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -6537,17 +6673,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   1600,
                   1067
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "ff6a3fda8ca9eaa9ec1315d04e5195fb75acd43d31bf337c16f6b4dcc2a53853",
+                "sha1": "e00dcb93e2781ab61c0be04a98ad7178d916a861",
+                "bytes": 709336,
+                "dhash": "32149e0c24229a8e",
+                "ahash": "000000e4ffffff06",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://kayakafrica.co.za/mumbo-island/"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://kayakafrica.co.za/mumbo-island/",
@@ -6557,7 +6702,7 @@
               1200,
               800
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -6566,17 +6711,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   1200,
                   800
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "a2699969352984c3aa1d044d7167d161f7ed7a4b03f141a303c1e2862e45d9ae",
+                "sha1": "ccee53e4aff889e6da580f9224194b538b52bd14",
+                "bytes": 505905,
+                "dhash": "4e92b83cd8f6c2dc",
+                "ahash": "fefa7c1e0e3e2000",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://kayakafrica.co.za/mumbo-island/"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://kayakafrica.co.za/mumbo-island/",
@@ -6586,7 +6740,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -6595,17 +6749,28 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   1200,
                   798
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "e866609a38b99eae16c9c90e9e55fb5d6986b9d258584b3b4419b6339e14ed46",
+                "sha1": "1532c70cabfd0272f81e80f9b3e20dc05cea193f",
+                "bytes": 361983,
+                "dhash": "e4243c060ce9bae4",
+                "ahash": "3c9edec3ef0c0000",
+                "digest_retained": true,
+                "visual_disposition": "DUPLICATE_RENDITION_KEEP_SINGLE_IDENTITY",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://kayakafrica.co.za/mumbo-island/",
+                "duplicate_evidence": "identical SHA-256"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified",
+            "source_alias_of": "https://kayakafrica.co.za/wp-content/uploads/sites/3/2017/05/Mumbo-bridge-and-child-201104_CapeMaclear_010.jpg"
           },
           {
             "source_page": "https://kayakafrica.co.za/mumbo-island/",
@@ -6615,7 +6780,7 @@
               1200,
               800
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -6624,17 +6789,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   1200,
                   800
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "334f2da14ef89d8c520c96ea64d2687417d2a6523a023bf181673095b78323ea",
+                "sha1": "ebd8c9d18f9a1f198fe3e69e6172ffa25cfb536b",
+                "bytes": 455122,
+                "dhash": "6636766c6dedcd4c",
+                "ahash": "0303071f0f07e7ef",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://kayakafrica.co.za/mumbo-island/"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://kayakafrica.co.za/mumbo-island/",
@@ -6644,7 +6818,7 @@
               800,
               533
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -6653,17 +6827,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   800,
                   533
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "c388a18b7264aa9bf6c6e81873ace8a41d022d914639fb337c89a78228e22c2e",
+                "sha1": "729418edcc727bd85492b5b2e31bbff3fba2a61e",
+                "bytes": 195609,
+                "dhash": "c5858c8ca42c98d0",
+                "ahash": "00e0e6fff786c060",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://kayakafrica.co.za/mumbo-island/"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://kayakafrica.co.za/mumbo-island/",
@@ -6673,7 +6856,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -6682,17 +6865,28 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   1200,
                   800
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "334f2da14ef89d8c520c96ea64d2687417d2a6523a023bf181673095b78323ea",
+                "sha1": "ebd8c9d18f9a1f198fe3e69e6172ffa25cfb536b",
+                "bytes": 455122,
+                "dhash": "6636766c6dedcd4c",
+                "ahash": "0303071f0f07e7ef",
+                "digest_retained": true,
+                "visual_disposition": "DUPLICATE_RENDITION_KEEP_SINGLE_IDENTITY",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://kayakafrica.co.za/mumbo-island/",
+                "duplicate_evidence": "identical SHA-256"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified",
+            "source_alias_of": "https://kayakafrica.co.za/wp-content/uploads/sites/3/2017/05/MI_051_JLPT6673_high_res.jpg"
           },
           {
             "source_page": "https://kayakafrica.co.za/mumbo-island/",
@@ -6702,7 +6896,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -6711,17 +6905,28 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   800,
                   533
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "c388a18b7264aa9bf6c6e81873ace8a41d022d914639fb337c89a78228e22c2e",
+                "sha1": "729418edcc727bd85492b5b2e31bbff3fba2a61e",
+                "bytes": 195609,
+                "dhash": "c5858c8ca42c98d0",
+                "ahash": "00e0e6fff786c060",
+                "digest_retained": true,
+                "visual_disposition": "DUPLICATE_RENDITION_KEEP_SINGLE_IDENTITY",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://kayakafrica.co.za/mumbo-island/",
+                "duplicate_evidence": "identical SHA-256"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified",
+            "source_alias_of": "https://kayakafrica.co.za/wp-content/uploads/sites/3/2017/05/DBK_0894.jpg"
           }
         ],
         "existing_image": true
@@ -11941,7 +12146,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -11950,17 +12155,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   1080,
                   607
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "36c7de353fef69a03574b05f76c34eca8afd3a3586d7f96be9f840c0a1569a07",
+                "sha1": "2a84fbafd890bf9d3ef484cacfe813cac160defd",
+                "bytes": 83894,
+                "dhash": "b7777373f3b3a3d3",
+                "ahash": "0010113f7f7b7b7b",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://thyolohouse.com/"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://thyolohouse.com/",
@@ -11970,7 +12184,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -11979,17 +12193,27 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   1400,
                   1050
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "3b6bbe3277cc1b68e5292c75fca2f990f6bc9289ee352b0eb5b998a68161ffb3",
+                "sha1": "810406cccbf67009f293c1dcb3dd27db73f32f0a",
+                "bytes": 282478,
+                "dhash": "e4c1898989bbf1cc",
+                "ahash": "746040686c093fff",
+                "digest_retained": true,
+                "visual_disposition": "HOLD_EXACT_ROOM_IDENTITY_CONFLICT",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://thyolohouse.com/",
+                "room_identity_note": "Current property page alt text matches original caption but contradicts image filename; hold room-specific claim pending confirmation."
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://thyolohouse.com/",
@@ -11999,7 +12223,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -12008,17 +12232,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   1080,
                   607
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "f955b3d221aa171d40ef7766ddf04e34897239266992bc9b61a136b72efd8dee",
+                "sha1": "7d88bbddc6a3e8097881d2fbc04a7790cd9b2fe2",
+                "bytes": 154252,
+                "dhash": "8a3af26233446574",
+                "ahash": "f8defbbb80000010",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://thyolohouse.com/"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://thyolohouse.com/",
@@ -12028,7 +12261,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -12037,17 +12270,27 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   1080,
                   607
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "03a8bfcdf9e6c682ff12ceeb0932b5e7bba39bec730d72f8ce455b71acc5b438",
+                "sha1": "4f11d55d5761d9c2a050603beb14547e75c32780",
+                "bytes": 132946,
+                "dhash": "f8f9f8f1d1e02424",
+                "ahash": "1e1f7c3c18f8fe96",
+                "digest_retained": true,
+                "visual_disposition": "HOLD_EXACT_ROOM_IDENTITY_CONFLICT",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://thyolohouse.com/",
+                "room_identity_note": "Current property page alt text matches original caption but contradicts image filename; hold room-specific claim pending confirmation."
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://thyolohouse.com/",
@@ -12057,7 +12300,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -12066,17 +12309,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   1400,
                   1400
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "16aebdc248dcfdd21049880ba1e66a484f8b155430461373cb4bcb5df0cf1dd3",
+                "sha1": "8b7b6acb4804ed4bbedc4c9e903b49d38e588f51",
+                "bytes": 309252,
+                "dhash": "4ec64df83f1ec0b4",
+                "ahash": "00000000ffffffff",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://thyolohouse.com/"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://thyolohouse.com/",
@@ -12086,7 +12338,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -12095,17 +12347,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   1600,
                   1067
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "885e24cc870f5467db359d53eb97b5bb798ef8db88e1c0e3e6d1c744f8ca119b",
+                "sha1": "a855041a23ac2f3696ebaedd35e5529041829f8e",
+                "bytes": 414597,
+                "dhash": "302cccecf1f1d293",
+                "ahash": "00040034fcf878f8",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://thyolohouse.com/"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://thyolohouse.com/",
@@ -12115,7 +12376,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -12124,17 +12385,28 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   1200,
                   800
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "be2e3ebe1c2b33e822f317ce972217f562f61f808eeace48b22583ca627789f9",
+                "sha1": "42938071506e144094846bd43d65cc789ced69cf",
+                "bytes": 254865,
+                "dhash": "302cccecf1f1d293",
+                "ahash": "00040034fcf878f8",
+                "digest_retained": true,
+                "visual_disposition": "DUPLICATE_RENDITION_KEEP_SINGLE_IDENTITY",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://thyolohouse.com/",
+                "duplicate_evidence": "near-identical visual comparison, same subject and composition, resized rendition"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified",
+            "source_alias_of": "https://thyolohouse.com/images/estate/garden-view.jpg"
           },
           {
             "source_page": "https://thyolohouse.com/",
@@ -12144,7 +12416,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -12153,17 +12425,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   1400,
                   933
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "fc5e7dbf88dc4511911662f772f739eff1205d7ece97d2c8a0661ad65a2e7aae",
+                "sha1": "022313ea78b255c326279c874249aaac1bdc51ab",
+                "bytes": 199282,
+                "dhash": "1c366227374b7473",
+                "ahash": "041e3a91db0038fb",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://thyolohouse.com/"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://thyolohouse.com/",
@@ -12173,7 +12454,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -12182,17 +12463,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   1024,
                   1024
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "48065196d9633afc82be304233f737803d8b5088de8441eef53b159b2caa7b8a",
+                "sha1": "a6ee841d209091001c715be0e426dd5d2b5f4b81",
+                "bytes": 116848,
+                "dhash": "393929212b5565a8",
+                "ahash": "88c890b0e0fcbcf4",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_ARTWORK_CONTEXT_NOT_PREMIUM_PHOTO",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://thyolohouse.com/"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://thyolohouse.com/",
@@ -12202,7 +12492,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -12211,17 +12501,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   582,
                   678
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "306a576b04fbb768e75eb57ff4af3fe79a5ac77a08db4f40d94a9a17fccac624",
+                "sha1": "d7cb2b205e6eefcf92690add8c186fecb636cbac",
+                "bytes": 27252,
+                "dhash": "0b4a88ed6d061299",
+                "ahash": "c0e0fcf7f7f3fbff",
+                "digest_retained": true,
+                "visual_disposition": "REJECT_NON_PHOTOGRAPHIC_MAP",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://thyolohouse.com/"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://thyolohouse.com/gallery/",
@@ -13600,7 +13899,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -13609,17 +13908,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   1600,
                   690
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "14f9d1181643ce8f28c3e988cb2c05a8dfa991388a6cd25222885ecc04c25339",
+                "sha1": "b66d2638a8145becfea37c829a93326d87d9ea58",
+                "bytes": 108506,
+                "dhash": "89292b2eae8a3858",
+                "ahash": "cc8c99f7e2c00c0e",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/",
@@ -13629,7 +13937,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -13638,17 +13946,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   1600,
                   690
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "fd1eb37f729d9d53020195a0de030f13da4cf581686ebc443438510532a0e5e1",
+                "sha1": "20d33462d7bbf1e11a083f2061cfb88ad8980b6e",
+                "bytes": 281693,
+                "dhash": "8c999b60c9eff37b",
+                "ahash": "44c4edfc00031f1f",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/",
@@ -13678,7 +13995,7 @@
               1500,
               998
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -13687,17 +14004,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   1500,
                   998
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "43206fcfde5617e980d0b51600b03abd74440edaf3744d2bca04284cb93d72de",
+                "sha1": "001e600f04563801727f85b2c69d096c336949e6",
+                "bytes": 462927,
+                "dhash": "f9f9cbcd88808078",
+                "ahash": "7c7d717460f8e000",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/",
@@ -13707,7 +14033,7 @@
               1500,
               998
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -13716,17 +14042,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   1500,
                   998
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "9471e1c5c241c0718a265783bcdbe368dc49b91e827b0a38479ab6c9a4aaa7c5",
+                "sha1": "3cc13ebf6cb2ca0b347fd7121aee09015701e65f",
+                "bytes": 385814,
+                "dhash": "a7f7f7b7bbf87cce",
+                "ahash": "1113031f1f3f1f03",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/",
@@ -13736,7 +14071,7 @@
               500,
               333
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -13745,17 +14080,43 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   500,
                   333
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "4f6d75e0645139df9186c1b226b8e0444cca698e23a89a85969623252ac2087c",
+                "sha1": "d18698a2c48e0e5f22c83285c566f91e03c64b8c",
+                "bytes": 27241,
+                "dhash": "eee6f6f0fcf4e6e6",
+                "ahash": "00003f7f7f7f3f3f",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/",
+                "larger_source_rendition": {
+                  "observed_larger_url": "https://craftedafrica.com/wp-content/uploads/2022/02/Ndomo-pool-sunset_max1500x1000-1.jpg",
+                  "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/",
+                  "dimensions": [
+                    1333,
+                    1000
+                  ],
+                  "sha256": "5befb02758e3ad289d560dd1acd218a1b58ee832b0028c4f380ec213c077b86b",
+                  "sha1": "52c3444d09da5924fc77cc6ddb8389210d16df00",
+                  "bytes": 108115,
+                  "dhash": "eee6f6f0fcf4e6ee",
+                  "ahash": "00003f7fff7f3f3f",
+                  "http": 200,
+                  "decoded": true,
+                  "same_photo_confirmed_by_contact_sheet": true,
+                  "native_original_not_certified": true
+                }
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/",
@@ -13765,7 +14126,7 @@
               500,
               333
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -13774,17 +14135,43 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   500,
                   333
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "e74841153d5dbcf0cf981f9fea47436322fcbbfe0525fa560d5af8f317f466be",
+                "sha1": "5e9b1b2a2a94fe7fa17f5e1ae8d06b4e844d0f58",
+                "bytes": 63062,
+                "dhash": "ececf47493130000",
+                "ahash": "06061c1ed100fcfe",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/",
+                "larger_source_rendition": {
+                  "observed_larger_url": "https://craftedafrica.com/wp-content/uploads/2022/02/Ndomo-terrace_max1500x1000-1.jpg",
+                  "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/",
+                  "dimensions": [
+                    1500,
+                    628
+                  ],
+                  "sha256": "51d45cc8dd303a9f8610d9b93c564967d13623059269d27b27407f03fa33800b",
+                  "sha1": "2c32c2f9d9f88bfa0bde4c6b906124498f4c3fb8",
+                  "bytes": 227290,
+                  "dhash": "ede97131d7868100",
+                  "ahash": "040c1d9cf100f8fc",
+                  "http": 200,
+                  "decoded": true,
+                  "same_photo_confirmed_by_contact_sheet": true,
+                  "native_original_not_certified": true
+                }
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/",
@@ -13794,7 +14181,7 @@
               500,
               333
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -13803,17 +14190,43 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   500,
                   333
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "978cbfeb0c03c53c21f1d1bbcd3fc5b78ef461d4c4122c242e815b1fedd70a57",
+                "sha1": "39acca5672d38c46a837c10abae2a55a36d643d5",
+                "bytes": 58387,
+                "dhash": "8c87078760979f9b",
+                "ahash": "40c0e0f3f803074f",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/",
+                "larger_source_rendition": {
+                  "observed_larger_url": "https://craftedafrica.com/wp-content/uploads/2022/02/kev-ndomoexterior_max1500x1000-1.jpg",
+                  "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/",
+                  "dimensions": [
+                    1500,
+                    996
+                  ],
+                  "sha256": "d193a2fa651bc15b1a1d3b6a2158530d053f72f677c0004d5fe400377acebe6b",
+                  "sha1": "7185a05ae8bf16c5b2dce4b2b8d1af6be7caf342",
+                  "bytes": 349383,
+                  "dhash": "8c87078761979f9b",
+                  "ahash": "40c0e0f3f803074f",
+                  "http": 200,
+                  "decoded": true,
+                  "same_photo_confirmed_by_contact_sheet": true,
+                  "native_original_not_certified": true
+                }
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/",
@@ -13823,7 +14236,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -13832,17 +14245,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   1600,
                   690
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "1241e502f4caef35f2f738e05af1ba4a5f33e57dd7ee6bae1bc7cb576c844ad3",
+                "sha1": "8866b507923b9d2e60a5b085eb2b9511ce128eaf",
+                "bytes": 331996,
+                "dhash": "d69bcafad8d8dc96",
+                "ahash": "0045030e3c6ceee0",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/",
@@ -13852,7 +14274,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -13861,17 +14283,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   1600,
                   690
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "2096a9f64e81edaf82eac876e566136c37d135e80ffa188cf29b51f37ee7fb59",
+                "sha1": "df7f2124aac33ae2b26640e90134cf3ea34adae8",
+                "bytes": 181388,
+                "dhash": "197a727272120ff1",
+                "ahash": "80081f3f3fff8118",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/",
@@ -13881,7 +14312,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
@@ -13890,17 +14321,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   1600,
                   690
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "f733c144567561d6f8c18e415b8fa509560812ad9340a63ca5f6e905a5bdaaec",
+                "sha1": "7b7cd617ec8a86bd12cdd84c3e3a9b01cbbe01de",
+                "bytes": 201233,
+                "dhash": "8717dcd2b07070f0",
+                "ahash": "0001000018feffff",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           },
           {
             "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/",
@@ -13931,7 +14371,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": "Recovered existing private review source; candidate only, no duplicate allocation; exact subject and native resolution to confirm",
@@ -13940,17 +14380,26 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "delivered source rendition technical check only",
+                "scope": "delivered source rendition technical check and visual review",
                 "observed_http": 200,
                 "observed_dimensions": [
                   2000,
                   1125
                 ],
                 "decoded": true,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+                "sha256": "6869d887dcceb338fb8b73a9f2297057621730ca714ea2a1597d13192a8283b0",
+                "sha1": "9c6d4c3e5ce52d87b9d50b825aa652d6788bf000",
+                "bytes": 743257,
+                "dhash": "08afc810938560b1",
+                "ahash": "c06124d8f8f83810",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "native_original_not_certified": true,
+                "supersedes_lost_digest_checkpoint": "508db42",
+                "source_page": "https://greensafaris.com/kaya-mawa/ndomo-private-house.php"
               }
-            }
+            },
+            "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
           }
         ],
         "existing_image": false
@@ -17589,6 +18038,36 @@
         "native_wikimedia_status": "HTTP 429 respected; nine prior shortlist originals pending",
         "source_delivery_digest_boundary": "44 area + 43 stay actual file decode outputs and area contact sheet observed; per-row digests lost during workbench health failure. 11 Chelinda full delivery digests retained and verified. Do not equate any source delivery with native original or release approval.",
         "source_owner_scope": "same existing candidates; no added URL rows, assets, placement or approval changes",
+        "budget_eur": 0
+      },
+      "signature_stay_delivery_review_resume_20261215": {
+        "status": "PARTIAL_SOURCE_REVIEW_NOT_RELEASED",
+        "source_checkpoint": "508db42d95d6e43f251b88822b01ee310e59da4f",
+        "previous_digest_loss_recovered": 43,
+        "decoded_and_visually_reviewed": 43,
+        "individual_sha256_retained": 43,
+        "delivered_bytes": 18968373,
+        "unique_sha256": 40,
+        "duplicate_binary_pairs": 3,
+        "duplicate_visual_pairs_nonidentical_bytes": 1,
+        "distinct_file_identities_in_batch": 39,
+        "non_photographic_maps": 1,
+        "max_photographic_identities_in_batch": 38,
+        "larger_source_renditions_verified": 3,
+        "additional_delivered_bytes": 684788,
+        "known_identity_upper_bound_after_visual_pairs": 655,
+        "remaining_pending_visual_candidates": 477,
+        "cross_chelinda_11_preview_perceptual_matches": 0,
+        "known_declared_and_signature_assignment_sha256_matches": 0,
+        "review_dispositions": {
+          "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW": 28,
+          "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW": 7,
+          "DUPLICATE_RENDITION_KEEP_SINGLE_IDENTITY": 4,
+          "HOLD_EXACT_ROOM_IDENTITY_CONFLICT": 2,
+          "DOCUMENTARY_ARTWORK_CONTEXT_NOT_PREMIUM_PHOTO": 1,
+          "REJECT_NON_PHOTOGRAPHIC_MAP": 1
+        },
+        "native_original_and_rights": "NOT_CERTIFIED",
         "budget_eur": 0
       }
     },
