@@ -1,0 +1,61 @@
+{
+  "event_id": "africa-guide-likoma-photo-qualification-20261215-24d2f40",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-15T04:20:23Z",
+  "actor": "Project operator / TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/24d2f40761e9324bb8069b120e8c039046e84416"
+  },
+  "idempotency_key": "africa-guide-likoma-photo-qualification-20261215-24d2f40",
+  "parent_event_id": "africa-guide-likoma-hero-recovery-20261215-9479b48",
+  "state_before": "LIKOMA_STAGED_12_OF_30_QA_PASS_PARTIAL",
+  "state_after": "LIKOMA_STAGED_14_OF_30_QA_PASS_PARTIAL",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "Existing QA branch; documentation-only owner checkpoint"
+  },
+  "hierarchy": {
+    "portfolio": "Feel Africa",
+    "project": "Feel Malawi",
+    "workstream": "Area pages and photography",
+    "task": "Likoma attraction-first master",
+    "action": "Qualify and stage exact source imagery; preserve approved hero and private review"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49461856559",
+    "https://github.com/Feel-Malawi/malawiguide/blob/24d2f40761e9324bb8069b120e8c039046e84416/photo-pack/photo_manifest.json"
+  ],
+  "detail": {
+    "candidate_commit": "24d2f40761e9324bb8069b120e8c039046e84416",
+    "cards": 30,
+    "illustrated_cards": 14,
+    "remaining": 16,
+    "new_licensed_assets": 1,
+    "existing_photo_reassigned": 1,
+    "same_source_upgrades": 2,
+    "hero_originals": "unchanged",
+    "manifest_unique_candidate_urls": 687,
+    "derived_register_records": 1402,
+    "decoded_card_and_gallery_images": 17,
+    "source_links": 30,
+    "local_browser_cases": "4/4 PASS",
+    "remote_ci": "SUCCESS",
+    "duplicate_visible_photo_check": "PASS on Likoma",
+    "full_area_regression": "NOT_VERIFIED: runtime timeout and no preserved per-case results",
+    "source_review": "9 alternative source records; 2 rejected for misleading subject; MANA image decoded but dance identity/quality/rights insufficient; table-setting not suitable as a dusk dining image",
+    "save_recovery": "HTTP 413 resolved through separate Git blob objects, verified SHA1, one tree and fast-forward commit",
+    "private_v4_model": "Recovered and retained in original private reference; not merged or published",
+    "editorial_center": "Existing Page amended, no approval mutation, runtime promotion pending",
+    "production": "UNCHANGED; retain current main LIVE/weather changes",
+    "noindex": "retained",
+    "timing_os": "HOLD",
+    "budget": "Four organization zero spending caps with prevention active; December net Actions cost zero at preflight",
+    "mirror": "SYNC_PENDING"
+  },
+  "next_action": "Qualify remaining 16 card placements and five stays; improve gallery; complete private Master promotion and full regression; reconcile QA against latest main without reverting live work."
+}
