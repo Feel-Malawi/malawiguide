@@ -1599,7 +1599,9 @@
       "source_caption_credits_recorded": 24,
       "normalized_candidate_identities": 662,
       "new_source_previews_reviewed_20261215": 36,
-      "preliminary_native_review_shortlist_20261215": 9
+      "preliminary_native_review_shortlist_20261215": 9,
+      "new_area_stay_previews_reviewed_20261215": 55,
+      "known_identity_upper_bound_after_visual_pairs": 659
     },
     "entities": [
       {
@@ -1624,13 +1626,28 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1200,
+                  630
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           },
           {
             "source_page": "https://whc.unesco.org/en/list/289/",
@@ -1726,7 +1743,18 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": null,
+                "observed_dimensions": null,
+                "decoded": false,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "error": "remote connection closed; no decoded image"
+              }
+            }
           },
           {
             "source_page": "https://commons.wikimedia.org/wiki/File:Dugouts_on_Lake_Malawi.jpg",
@@ -2033,7 +2061,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
@@ -2043,8 +2071,21 @@
             "source_metadata": {
               "provider": "original gallery page previously observed",
               "checked_at": "2026-12-14",
-              "native_file_decoded": false
-            }
+              "native_file_decoded": false,
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  800,
+                  533
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           },
           {
             "source_page": "https://www.malawi.si/Locations/slides/Boadzulu%20Island.html",
@@ -2054,7 +2095,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
@@ -2064,8 +2105,21 @@
             "source_metadata": {
               "provider": "original gallery page previously observed",
               "checked_at": "2026-12-14",
-              "native_file_decoded": false
-            }
+              "native_file_decoded": false,
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  800,
+                  600
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           }
         ],
         "existing_image": true
@@ -2528,7 +2582,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
@@ -2538,8 +2592,21 @@
             "source_metadata": {
               "provider": "original gallery page previously observed",
               "checked_at": "2026-12-14",
-              "native_file_decoded": false
-            }
+              "native_file_decoded": false,
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  850,
+                  345
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           },
           {
             "source_page": "https://www.austinmadinga.com/lake-malawi-chintheche-beach/",
@@ -2549,7 +2616,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
@@ -2559,8 +2626,21 @@
             "source_metadata": {
               "provider": "original gallery page previously observed",
               "checked_at": "2026-12-14",
-              "native_file_decoded": false
-            }
+              "native_file_decoded": false,
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  750,
+                  500
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           },
           {
             "source_page": "https://www.austinmadinga.com/lake-malawi-chintheche-beach/",
@@ -2570,7 +2650,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
@@ -2580,8 +2660,21 @@
             "source_metadata": {
               "provider": "original gallery page previously observed",
               "checked_at": "2026-12-14",
-              "native_file_decoded": false
-            }
+              "native_file_decoded": false,
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  750,
+                  500
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           }
         ],
         "existing_image": true
@@ -2608,7 +2701,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
@@ -2618,8 +2711,32 @@
             "source_metadata": {
               "provider": "original gallery page previously observed",
               "checked_at": "2026-12-14",
-              "native_file_decoded": false
-            }
+              "native_file_decoded": false,
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  500,
+                  333
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "larger_source_rendition": {
+                  "source_page": "https://bluezebra.mw/gallery/",
+                  "observed_gallery_href": "https://bluezebra.mw/wp-content/uploads/2020/06/gallery-blue-zebra-lodge-accomodation-bookings-malawi-lodges-location-travel-nankoma-island-marelli-peninsula-aerial-stunning.jpg",
+                  "observed_dimensions": [
+                    1781,
+                    1000
+                  ],
+                  "same_photo_confirmed_by_contact_sheet": true,
+                  "digest_retained": false,
+                  "native_original_not_certified": true
+                }
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           },
           {
             "source_page": "https://bluezebra.mw/gallery/",
@@ -2629,7 +2746,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
@@ -2639,8 +2756,32 @@
             "source_metadata": {
               "provider": "original gallery page previously observed",
               "checked_at": "2026-12-14",
-              "native_file_decoded": false
-            }
+              "native_file_decoded": false,
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  500,
+                  333
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "larger_source_rendition": {
+                  "source_page": "https://bluezebra.mw/gallery/",
+                  "observed_gallery_href": "https://bluezebra.mw/wp-content/uploads/2020/06/gallery-blue-zebra-lodge-accomodation-bookings-malawi-lodges-location-travel-nankoma-island-marelli-peninsula-island-views-aerial.jpg",
+                  "observed_dimensions": [
+                    1781,
+                    1000
+                  ],
+                  "same_photo_confirmed_by_contact_sheet": true,
+                  "digest_retained": false,
+                  "native_original_not_certified": true
+                }
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           },
           {
             "source_page": "https://bluezebra.mw/gallery/",
@@ -2650,7 +2791,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
@@ -2660,8 +2801,32 @@
             "source_metadata": {
               "provider": "original gallery page previously observed",
               "checked_at": "2026-12-14",
-              "native_file_decoded": false
-            }
+              "native_file_decoded": false,
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  500,
+                  333
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "larger_source_rendition": {
+                  "source_page": "https://bluezebra.mw/gallery/",
+                  "observed_gallery_href": "https://bluezebra.mw/wp-content/uploads/2020/06/gallery-blue-zebra-lodge-accomodation-bookings-malawi-lodges-location-travel-nankoma-island-marelli-peninsula-marelli-islands.jpeg",
+                  "observed_dimensions": [
+                    1500,
+                    1124
+                  ],
+                  "same_photo_confirmed_by_contact_sheet": true,
+                  "digest_retained": false,
+                  "native_original_not_certified": true
+                }
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           },
           {
             "source_page": "https://bluezebra.mw/gallery/",
@@ -2671,7 +2836,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
@@ -2681,8 +2846,32 @@
             "source_metadata": {
               "provider": "original gallery page previously observed",
               "checked_at": "2026-12-14",
-              "native_file_decoded": false
-            }
+              "native_file_decoded": false,
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  500,
+                  333
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "larger_source_rendition": {
+                  "source_page": "https://bluezebra.mw/gallery/",
+                  "observed_gallery_href": "https://bluezebra.mw/wp-content/uploads/2020/06/gallery-blue-zebra-lodge-accomodation-bookings-malawi-lodges-location-travel-nankoma-island-marelli-peninsula-kayaking.jpg",
+                  "observed_dimensions": [
+                    1500,
+                    1000
+                  ],
+                  "same_photo_confirmed_by_contact_sheet": true,
+                  "digest_retained": false,
+                  "native_original_not_certified": true
+                }
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           },
           {
             "source_page": "https://bluezebra.mw/gallery/",
@@ -2692,7 +2881,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
@@ -2702,8 +2891,21 @@
             "source_metadata": {
               "provider": "original gallery page previously observed",
               "checked_at": "2026-12-14",
-              "native_file_decoded": false
-            }
+              "native_file_decoded": false,
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  500,
+                  333
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           },
           {
             "source_page": "https://bluezebra.mw/gallery/",
@@ -2713,7 +2915,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
@@ -2723,8 +2925,21 @@
             "source_metadata": {
               "provider": "original gallery page previously observed",
               "checked_at": "2026-12-14",
-              "native_file_decoded": false
-            }
+              "native_file_decoded": false,
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  500,
+                  333
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           },
           {
             "source_page": "https://bluezebra.mw/gallery/",
@@ -2734,7 +2949,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
@@ -2744,8 +2959,32 @@
             "source_metadata": {
               "provider": "original gallery page previously observed",
               "checked_at": "2026-12-14",
-              "native_file_decoded": false
-            }
+              "native_file_decoded": false,
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  500,
+                  333
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW",
+                "larger_source_rendition": {
+                  "source_page": "https://bluezebra.mw/gallery/",
+                  "observed_gallery_href": "https://bluezebra.mw/wp-content/uploads/2020/06/gallery-blue-zebra-lodge-accomodation-bookings-malawi-lodges-location-travel-nankoma-island-marelli-peninsula-dugouts.jpg",
+                  "observed_dimensions": [
+                    1500,
+                    1000
+                  ],
+                  "same_photo_confirmed_by_contact_sheet": true,
+                  "digest_retained": false,
+                  "native_original_not_certified": true
+                }
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           }
         ],
         "existing_image": true
@@ -2805,13 +3044,28 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2000,
+                  1269
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           },
           {
             "source_page": "https://commons.wikimedia.org/wiki/File:Fish_eagle_over_the_river_shire_near_Liwonde_national_park.jpg",
@@ -2901,7 +3155,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
@@ -2911,8 +3165,21 @@
             "source_metadata": {
               "provider": "original gallery page previously observed",
               "checked_at": "2026-12-14",
-              "native_file_decoded": false
-            }
+              "native_file_decoded": false,
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2560,
+                  1707
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           },
           {
             "source_page": "https://visitmalawi.mw/image-gallery-2/",
@@ -2922,7 +3189,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
@@ -2932,8 +3199,21 @@
             "source_metadata": {
               "provider": "original gallery page previously observed",
               "checked_at": "2026-12-14",
-              "native_file_decoded": false
-            }
+              "native_file_decoded": false,
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2560,
+                  1707
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           }
         ],
         "existing_image": true
@@ -2960,13 +3240,28 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2000,
+                  1269
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           },
           {
             "source_page": "https://commons.wikimedia.org/wiki/File:5_Water_buffalo_Wasserb%C3%BCffel_(36884594806).jpg",
@@ -3193,13 +3488,28 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  4000,
+                  2665
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           },
           {
             "source_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_ggallice_-_Miombo_woodland.jpg",
@@ -3346,13 +3656,29 @@
               2560,
               1438
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2560,
+                  1438
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "HOLD_EXACT_LOCALITY_UNVERIFIED",
+                "locality_note": "Filename ManapoolsDrone; actual locality not verified; do not claim Nyika."
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           },
           {
             "source_page": "https://www.peaceparks.org/protected-areas/nyika-vwaza-management-complex/",
@@ -3362,14 +3688,29 @@
               2048,
               793
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
             "author": null,
-            "source_credit": "Peace Parks Foundation (source-caption credit; individual photographer unknown)"
+            "source_credit": "Peace Parks Foundation (source-caption credit; individual photographer unknown)",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2048,
+                  2029
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           },
           {
             "source_page": "https://www.peaceparks.org/protected-areas/nyika-vwaza-management-complex/",
@@ -3379,13 +3720,28 @@
               2560,
               1707
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2560,
+                  1707
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           },
           {
             "source_page": "https://www.peaceparks.org/protected-areas/nyika-vwaza-management-complex/",
@@ -3395,13 +3751,28 @@
               2560,
               1439
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2560,
+                  1439
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           },
           {
             "source_page": "https://www.peaceparks.org/protected-areas/nyika-vwaza-management-complex/",
@@ -3411,13 +3782,28 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  668
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           },
           {
             "source_page": "https://www.peaceparks.org/protected-areas/nyika-vwaza-management-complex/",
@@ -3427,13 +3813,28 @@
               1065,
               240
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1065,
+                  240
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "REJECT_NON_PHOTOGRAPHIC_LOGO"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           },
           {
             "source_page": "https://www.peaceparks.org/protected-areas/nyika-vwaza-management-complex/",
@@ -3443,14 +3844,29 @@
               600,
               400
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
             "author": null,
-            "source_credit": "Peace Parks Foundation (source-caption credit; individual photographer unknown)"
+            "source_credit": "Peace Parks Foundation (source-caption credit; individual photographer unknown)",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  600,
+                  400
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           },
           {
             "source_page": "https://www.peaceparks.org/protected-areas/nyika-vwaza-management-complex/",
@@ -3460,14 +3876,30 @@
               800,
               793
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
             "author": null,
-            "source_credit": "Peace Parks Foundation (source-caption credit; individual photographer unknown)"
+            "source_credit": "Peace Parks Foundation (source-caption credit; individual photographer unknown)",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1024,
+                  1015
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "DUPLICATE_RENDITION_KEEP_SINGLE_IDENTITY"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score",
+            "source_alias_of": "https://www.peaceparks.org/wp-content/uploads/2026/10/01_Beekeeping-activities-in-Nyika-National-Park-©Peace-Parks-Foundation-2048x2029.jpg"
           },
           {
             "source_page": "https://www.peaceparks.org/protected-areas/nyika-vwaza-management-complex/",
@@ -3477,13 +3909,29 @@
               683,
               1024
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  683,
+                  1024
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "DUPLICATE_RENDITION_KEEP_SINGLE_IDENTITY"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score",
+            "source_alias_of": "https://www.peaceparks.org/wp-content/uploads/2026/10/Page_Nyika_-Topic_building-the-trust-.jpg"
           },
           {
             "source_page": "https://www.peaceparks.org/protected-areas/nyika-vwaza-management-complex/",
@@ -3493,13 +3941,28 @@
               854,
               1024
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  854,
+                  1280
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           },
           {
             "source_page": "https://www.peaceparks.org/protected-areas/nyika-vwaza-management-complex/",
@@ -3509,13 +3972,29 @@
               800,
               534
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1024,
+                  683
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "DUPLICATE_RENDITION_KEEP_SINGLE_IDENTITY"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score",
+            "source_alias_of": "https://www.peaceparks.org/wp-content/uploads/2026/11/Malawi_PP_Batch_1_Vwaza_Wiki_West_Compressed_EST7953-1.jpg"
           },
           {
             "source_page": "https://www.peaceparks.org/protected-areas/nyika-vwaza-management-complex/",
@@ -3525,13 +4004,28 @@
               1500,
               534
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1500,
+                  1001
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           },
           {
             "source_page": "https://commons.wikimedia.org/wiki/File:Nyika_Plateau_II_(14874700438).jpg",
@@ -3661,7 +4155,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
@@ -3671,8 +4165,21 @@
             "source_metadata": {
               "provider": "original gallery page previously observed",
               "checked_at": "2026-12-14",
-              "native_file_decoded": false
-            }
+              "native_file_decoded": false,
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2560,
+                  1709
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           }
         ],
         "existing_image": true
@@ -3715,13 +4222,28 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1200,
+                  630
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           },
           {
             "source_page": "https://commons.wikimedia.org/wiki/File:Chambe.jpg",
@@ -3953,13 +4475,28 @@
               1200,
               892
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1200,
+                  892
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "HOLD_EXACT_LOCALITY_UNVERIFIED"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           },
           {
             "source_page": "https://commons.wikimedia.org/wiki/File:At_the_slopes_of_Zomba_Platea.JPG",
@@ -4106,7 +4643,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
@@ -4116,8 +4653,21 @@
             "source_metadata": {
               "provider": "original gallery page previously observed",
               "checked_at": "2026-12-14",
-              "native_file_decoded": false
-            }
+              "native_file_decoded": false,
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  600,
+                  372
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           },
           {
             "source_page": "https://bighearttea.com/blogs/tea-news/partner-story-satemwa",
@@ -4127,7 +4677,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
@@ -4137,8 +4687,21 @@
             "source_metadata": {
               "provider": "original gallery page previously observed",
               "checked_at": "2026-12-14",
-              "native_file_decoded": false
-            }
+              "native_file_decoded": false,
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  600,
+                  372
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           },
           {
             "source_page": "https://bighearttea.com/blogs/tea-news/partner-story-satemwa",
@@ -4148,7 +4711,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
@@ -4158,8 +4721,21 @@
             "source_metadata": {
               "provider": "original gallery page previously observed",
               "checked_at": "2026-12-14",
-              "native_file_decoded": false
-            }
+              "native_file_decoded": false,
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  600,
+                  600
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           },
           {
             "source_page": "https://bighearttea.com/blogs/tea-news/partner-story-satemwa",
@@ -4169,7 +4745,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
@@ -4179,8 +4755,21 @@
             "source_metadata": {
               "provider": "original gallery page previously observed",
               "checked_at": "2026-12-14",
-              "native_file_decoded": false
-            }
+              "native_file_decoded": false,
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  400,
+                  600
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           }
         ],
         "existing_image": true
@@ -4207,7 +4796,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
@@ -4217,8 +4806,21 @@
             "source_metadata": {
               "provider": "original gallery page previously observed",
               "checked_at": "2026-12-14",
-              "native_file_decoded": false
-            }
+              "native_file_decoded": false,
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  400,
+                  600
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           },
           {
             "source_page": "https://www.traveladventures.org/continents/africa/livingstonia12.html",
@@ -4228,7 +4830,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
@@ -4238,8 +4840,21 @@
             "source_metadata": {
               "provider": "original gallery page previously observed",
               "checked_at": "2026-12-14",
-              "native_file_decoded": false
-            }
+              "native_file_decoded": false,
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  600,
+                  400
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           },
           {
             "source_page": "https://www.traveladventures.org/continents/africa/livingstonia12.html",
@@ -4249,7 +4864,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
@@ -4259,8 +4874,21 @@
             "source_metadata": {
               "provider": "original gallery page previously observed",
               "checked_at": "2026-12-14",
-              "native_file_decoded": false
-            }
+              "native_file_decoded": false,
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  600,
+                  400
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           },
           {
             "source_page": "https://www.traveladventures.org/continents/africa/livingstonia12.html",
@@ -4270,7 +4898,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
@@ -4280,8 +4908,21 @@
             "source_metadata": {
               "provider": "original gallery page previously observed",
               "checked_at": "2026-12-14",
-              "native_file_decoded": false
-            }
+              "native_file_decoded": false,
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  400,
+                  600
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           },
           {
             "source_page": "https://www.traveladventures.org/continents/africa/livingstonia12.html",
@@ -4291,7 +4932,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
@@ -4301,8 +4942,21 @@
             "source_metadata": {
               "provider": "original gallery page previously observed",
               "checked_at": "2026-12-14",
-              "native_file_decoded": false
-            }
+              "native_file_decoded": false,
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  400,
+                  600
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           }
         ],
         "existing_image": true
@@ -4835,7 +5489,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2200,
+                  2750
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/",
@@ -4851,7 +5518,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2200,
+                  1056
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/",
@@ -4867,7 +5547,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2200,
+                  1467
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/",
@@ -4883,7 +5576,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2200,
+                  1436
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/",
@@ -4920,7 +5626,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2200,
+                  2047
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/",
@@ -4936,7 +5655,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2200,
+                  1808
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/",
@@ -4952,7 +5684,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2200,
+                  2195
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/",
@@ -4968,7 +5713,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2200,
+                  759
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/",
@@ -4984,7 +5742,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2200,
+                  2933
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/",
@@ -5000,7 +5771,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2200,
+                  3300
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/",
@@ -5016,7 +5800,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2200,
+                  3300
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           }
         ],
         "existing_image": false
@@ -5621,7 +6418,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1600,
+                  1067
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://kayakafrica.co.za/mumbo-island/",
@@ -5637,7 +6447,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1600,
+                  1068
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://kayakafrica.co.za/mumbo-island/",
@@ -5653,7 +6476,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1600,
+                  1068
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://kayakafrica.co.za/mumbo-island/",
@@ -5669,7 +6505,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1200,
+                  798
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://kayakafrica.co.za/mumbo-island/",
@@ -5685,7 +6534,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1600,
+                  1067
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://kayakafrica.co.za/mumbo-island/",
@@ -5701,7 +6563,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1200,
+                  800
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://kayakafrica.co.za/mumbo-island/",
@@ -5717,7 +6592,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1200,
+                  798
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://kayakafrica.co.za/mumbo-island/",
@@ -5733,7 +6621,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1200,
+                  800
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://kayakafrica.co.za/mumbo-island/",
@@ -5749,7 +6650,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  800,
+                  533
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://kayakafrica.co.za/mumbo-island/",
@@ -5765,7 +6679,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1200,
+                  800
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://kayakafrica.co.za/mumbo-island/",
@@ -5781,7 +6708,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  800,
+                  533
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           }
         ],
         "existing_image": true
@@ -8713,7 +9653,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
@@ -8723,8 +9663,21 @@
             "source_metadata": {
               "provider": "original gallery page previously observed",
               "checked_at": "2026-12-14",
-              "native_file_decoded": false
-            }
+              "native_file_decoded": false,
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  3000,
+                  1688
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "REJECT_PREMIUM_PHOTO_TEXT_OVERLAY"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           },
           {
             "source_page": "https://www.dedza-pottery.com/pottery",
@@ -8734,7 +9687,7 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
@@ -8744,8 +9697,21 @@
             "source_metadata": {
               "provider": "original gallery page previously observed",
               "checked_at": "2026-12-14",
-              "native_file_decoded": false
-            }
+              "native_file_decoded": false,
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; native original not certified",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  3000,
+                  1688
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
+                "visual_disposition": "REJECT_PREMIUM_PHOTO_TEXT_OVERLAY"
+              }
+            },
+            "visual_review_scope": "full delivered file decoded and contact sheet manually inspected; digest lost on runtime health failure; no rights clearance or final aesthetic score"
           }
         ],
         "existing_image": true
@@ -10573,13 +11539,32 @@
               2200,
               2698
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2200,
+                  1649
+                ],
+                "decoded": true,
+                "sha256": "bac011d3ff85eb562524620fe1bfc932eabb0c704c8ab5000f47f3f689b1a83e",
+                "sha1": "fe49fca56d09152e386872b7e916a7638ede3d6e",
+                "bytes": 774139,
+                "dhash": "ac5e3e3c20831030",
+                "ahash": "00000f1e0000ffff",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered source file decoded; preview manually inspected; source original and final rights not certified"
           },
           {
             "source_page": "https://cawsmw.com/places/nyika-national-park/chelinda-lodge/",
@@ -10589,13 +11574,32 @@
               2200,
               2832
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2200,
+                  1464
+                ],
+                "decoded": true,
+                "sha256": "85e0f1028f8ed3e89afff622aa0aa36a8a3f5c9ba1e8ce3cba1965d1097976b4",
+                "sha1": "77c60f007bf23a8ce628d725757b28842eee2d50",
+                "bytes": 642606,
+                "dhash": "cd8c9ad86cacafbb",
+                "ahash": "0707080c067f771f",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered source file decoded; preview manually inspected; source original and final rights not certified"
           },
           {
             "source_page": "https://cawsmw.com/places/nyika-national-park/chelinda-lodge/",
@@ -10605,13 +11609,32 @@
               2200,
               2832
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2200,
+                  1464
+                ],
+                "decoded": true,
+                "sha256": "e78967ba65138ef41a1b25aad9d0f5a40a1826edc11a0873fcde0a3d65deb948",
+                "sha1": "2a238968599d73c085c83ffd9d3e9f16a146e379",
+                "bytes": 643134,
+                "dhash": "0d3d396969c9c9c8",
+                "ahash": "00809dbcbcec7170",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered source file decoded; preview manually inspected; source original and final rights not certified"
           },
           {
             "source_page": "https://cawsmw.com/places/nyika-national-park/chelinda-lodge/",
@@ -10621,13 +11644,32 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2200,
+                  1649
+                ],
+                "decoded": true,
+                "sha256": "e7d9023f00f19e31aa91535b6bd4eec17b26423482aaa85f517e506f21677e1c",
+                "sha1": "f318d04d00613e5ce1b0498791144b0c484f6932",
+                "bytes": 1097710,
+                "dhash": "ec5c3c2106e89714",
+                "ahash": "0000000000ffffff",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered source file decoded; preview manually inspected; source original and final rights not certified"
           },
           {
             "source_page": "https://cawsmw.com/places/nyika-national-park/chelinda-lodge/",
@@ -10637,13 +11679,32 @@
               2200,
               3280
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2200,
+                  1464
+                ],
+                "decoded": true,
+                "sha256": "3bd445e1c52fd67333df139a65aa744606fe7b58dc2b92fc855a7f4e92a05e4d",
+                "sha1": "528f3d3aaaf7f5af30ce9c978f18efb15dc61c3d",
+                "bytes": 787719,
+                "dhash": "92988cc9617958c9",
+                "ahash": "7f0eee68b89c0c20",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered source file decoded; preview manually inspected; source original and final rights not certified"
           },
           {
             "source_page": "https://cawsmw.com/places/nyika-national-park/chelinda-lodge/",
@@ -10653,13 +11714,32 @@
               2200,
               1466
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2200,
+                  1466
+                ],
+                "decoded": true,
+                "sha256": "0939ee7e8e6b2a1bf78d6d5201ac00fa6245c73bb2d0168bcd1c48aa7f9e4242",
+                "sha1": "1d76ab2a8dc481b94fa4cd2e62c1495875f774a2",
+                "bytes": 366795,
+                "dhash": "f9f0e0e0e0e0e2e0",
+                "ahash": "00007078ffffff00",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered source file decoded; preview manually inspected; source original and final rights not certified"
           },
           {
             "source_page": "https://cawsmw.com/places/nyika-national-park/chelinda-lodge/",
@@ -10669,13 +11749,32 @@
               2200,
               1468
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2200,
+                  1468
+                ],
+                "decoded": true,
+                "sha256": "a438a795af46ccf6663f7aa8bce93f025b71ca06c000571d2ccd3c5dc2c9cee9",
+                "sha1": "840450ef62c116bf83a97099e721118f59ccbd93",
+                "bytes": 530863,
+                "dhash": "48cececccc86ccf0",
+                "ahash": "00e2e7e7e7e3ffff",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered source file decoded; preview manually inspected; source original and final rights not certified"
           },
           {
             "source_page": "https://cawsmw.com/places/nyika-national-park/chelinda-lodge/",
@@ -10685,13 +11784,32 @@
               2200,
               1464
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2200,
+                  1464
+                ],
+                "decoded": true,
+                "sha256": "a3a7376070d578d7343e09f2873b778399076a6f4e06b49de68eef781c209442",
+                "sha1": "c04354120751112d923061e5df0fa4185d79f9a7",
+                "bytes": 464184,
+                "dhash": "94ccfa77dcd65a6c",
+                "ahash": "0000000307ffffff",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered source file decoded; preview manually inspected; source original and final rights not certified"
           },
           {
             "source_page": "https://cawsmw.com/places/nyika-national-park/chelinda-lodge/",
@@ -10701,13 +11819,32 @@
               2200,
               1463
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2200,
+                  1463
+                ],
+                "decoded": true,
+                "sha256": "e67f899ababc726431869963329ffc1fe10d22dd22fe2c9ee11c5166a96efd58",
+                "sha1": "dde86465085d85919ad24052c547cf6a159dd37b",
+                "bytes": 1051928,
+                "dhash": "90aaa6d67be88000",
+                "ahash": "000000123f7fffff",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered source file decoded; preview manually inspected; source original and final rights not certified"
           },
           {
             "source_page": "https://cawsmw.com/places/nyika-national-park/chelinda-lodge/",
@@ -10717,13 +11854,32 @@
               1500,
               1500
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1500,
+                  1500
+                ],
+                "decoded": true,
+                "sha256": "688b331dcdbf96541f03333d67aa946a8689df48a3dbb4be359585b2732ff408",
+                "sha1": "5a570eb84453aa288ff2804165fb455d4e545ab8",
+                "bytes": 374397,
+                "dhash": "84e16434f25a3620",
+                "ahash": "fefdbc9a18000000",
+                "digest_retained": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered source file decoded; preview manually inspected; source original and final rights not certified"
           },
           {
             "source_page": "https://cawsmw.com/places/nyika-national-park/chelinda-lodge/",
@@ -10733,13 +11889,32 @@
               1500,
               1500
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1500,
+                  1500
+                ],
+                "decoded": true,
+                "sha256": "f2987ac6874f0bdc854e97e8693515b01d7f50a7e75a7f92297c9e0d2f082309",
+                "sha1": "cfb678b19acab9a58e97ba59912f27c1a896fea3",
+                "bytes": 275911,
+                "dhash": "c436126b5ad2fdce",
+                "ahash": "00000000e9ffffff",
+                "digest_retained": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            },
+            "visual_review_scope": "full delivered source file decoded; preview manually inspected; source original and final rights not certified"
           }
         ],
         "existing_image": false
@@ -10772,7 +11947,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1080,
+                  607
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://thyolohouse.com/",
@@ -10788,7 +11976,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1400,
+                  1050
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://thyolohouse.com/",
@@ -10804,7 +12005,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1080,
+                  607
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://thyolohouse.com/",
@@ -10820,7 +12034,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1080,
+                  607
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://thyolohouse.com/",
@@ -10836,7 +12063,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1400,
+                  1400
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://thyolohouse.com/",
@@ -10852,7 +12092,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1600,
+                  1067
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://thyolohouse.com/",
@@ -10868,7 +12121,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1200,
+                  800
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://thyolohouse.com/",
@@ -10884,7 +12150,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1400,
+                  933
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://thyolohouse.com/",
@@ -10900,7 +12179,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1024,
+                  1024
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://thyolohouse.com/",
@@ -10916,7 +12208,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  582,
+                  678
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://thyolohouse.com/gallery/",
@@ -12301,7 +13606,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1600,
+                  690
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/",
@@ -12317,7 +13635,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1600,
+                  690
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/",
@@ -12353,7 +13684,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1500,
+                  998
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/",
@@ -12369,7 +13713,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1500,
+                  998
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/",
@@ -12385,7 +13742,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  500,
+                  333
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/",
@@ -12401,7 +13771,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  500,
+                  333
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/",
@@ -12417,7 +13800,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  500,
+                  333
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/",
@@ -12433,7 +13829,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1600,
+                  690
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/",
@@ -12449,7 +13858,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1600,
+                  690
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/",
@@ -12465,7 +13887,20 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1600,
+                  690
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           },
           {
             "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/",
@@ -12502,7 +13937,20 @@
             "placement_note": "Recovered existing private review source; candidate only, no duplicate allocation; exact subject and native resolution to confirm",
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "delivered source rendition technical check only",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2000,
+                  1125
+                ],
+                "decoded": true,
+                "digest_retained": false,
+                "evidence_boundary": "runtime health failure; observed technical output retained; visual inspection and per-row digest readback pending"
+              }
+            }
           }
         ],
         "existing_image": false
@@ -16119,6 +17567,28 @@
         "native_download_status": "HTTP 429 respected; no workaround",
         "replacement_source_review_note": "Five Commons and nine iNaturalist previews verified as source research only; see existing private Editorial Center for source-level disposition. No additional candidate rows or placement approvals in this public manifest.",
         "publication": "NONE; all rights remain unverified; no hero or renderer changes",
+        "budget_eur": 0
+      },
+      "area_stay_delivery_review_20261215": {
+        "status": "PARTIAL_SOURCE_REVIEW_NOT_RELEASED",
+        "source_checkpoint": "b721d0aef8838f98a55fd7442cefa3f8cbc5b433",
+        "prior_manifest_blob": "48116511a7ef623262d8f6e1b035a996f49fb867",
+        "area_scope": 45,
+        "area_decoded_and_visually_reviewed": 44,
+        "area_unavailable": 1,
+        "stay_scope": 54,
+        "stay_decoded": 54,
+        "stay_visually_reviewed": 11,
+        "stay_technical_only": 43,
+        "new_visually_reviewed": 55,
+        "new_decoded": 98,
+        "larger_source_renditions_verified": 5,
+        "known_near_duplicate_pairs_in_area_batch": 3,
+        "known_candidate_identity_upper_bound_after_visual_pairs": 659,
+        "remaining_pending_visual_candidates": 520,
+        "native_wikimedia_status": "HTTP 429 respected; nine prior shortlist originals pending",
+        "source_delivery_digest_boundary": "44 area + 43 stay actual file decode outputs and area contact sheet observed; per-row digests lost during workbench health failure. 11 Chelinda full delivery digests retained and verified. Do not equate any source delivery with native original or release approval.",
+        "source_owner_scope": "same existing candidates; no added URL rows, assets, placement or approval changes",
         "budget_eur": 0
       }
     },
