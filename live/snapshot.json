@@ -19701,9 +19701,16 @@
   ],
   "alerts": {
     "status": "active",
-    "checked_at": "2026-12-12T23:34:31.578675Z",
-    "source": "https://www.metmalawi.gov.mw/documents/1694/WEATHER_FORECAST_FOR_TONIGHT_AND_TOMORROW_13TH_DECEMBER__2026..pdf",
+    "checked_at": "2026-12-15T06:07:42.585023+00:00",
+    "source": "https://www.metmalawi.gov.mw/products/daily-forecast/weather-forecast-15th-december-2026/",
     "items": [
+      {
+        "title": "DCCMS 15 December daily outlook: thunderstorms and locally heavy rain; remain indoors during storms and avoid trees and power lines",
+        "url": "https://www.metmalawi.gov.mw/products/daily-forecast/weather-forecast-15th-december-2026/",
+        "expires_at": "2026-12-15T22:00:00Z",
+        "expires_at_basis": "Conservative end of forecast day CAT; daily advisory, not a separately issued CAP alert",
+        "verification": "Official dated forecast landing-page text retrieved through current search index. Original PDF and live origin unavailable; no regional forecast values or CAP status inferred."
+      },
       {
         "title": "DCCMS 13 December daily forecast: thunderstorms and locally heavy rain; seek safe indoor shelter during thunderstorms",
         "url": "https://www.metmalawi.gov.mw/documents/1694/WEATHER_FORECAST_FOR_TONIGHT_AND_TOMORROW_13TH_DECEMBER__2026..pdf",
@@ -19734,7 +19741,7 @@
         "expires_at": "2026-12-07T21:00:00Z"
       }
     ],
-    "verification": "13 December original daily bulletin PDF checked; official public warning list showed no active alerts, CAP machine feed not independently queried. Not an all-clear.",
+    "verification": "15 December DCCMS daily advisory from dated official page indexed text; direct origin TLS unavailable, PDF not verified. Prior CAP listing readback retained at original timestamp. Not a current CAP check or all-clear.",
     "cap_listing": {
       "status": "no_active_listed",
       "source": "https://www.metmalawi.gov.mw/weather-warnings/",
