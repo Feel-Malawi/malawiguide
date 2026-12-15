@@ -1604,7 +1604,8 @@
       "known_identity_upper_bound_after_visual_pairs": 655,
       "new_lodge_previews_reviewed_20261215": 43,
       "new_priority_stay_previews_reviewed_20261215": 56,
-      "new_final_signature_previews_reviewed_20261215": 78
+      "new_final_signature_previews_reviewed_20261215": 78,
+      "new_thematic_previews_reviewed_20261215": 29
     },
     "entities": [
       {
@@ -1756,13 +1757,11 @@
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
-                "scope": "existing candidate source rendition; native original not certified",
-                "observed_http": null,
-                "observed_dimensions": null,
-                "decoded": false,
-                "digest_retained": false,
-                "evidence_boundary": "runtime health failure; actual observed dimensions and contact sheet reviewed before loss; per-row hash unavailable for reread",
-                "error": "remote connection closed; no decoded image"
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://whc.unesco.org/en/list/289/",
+                "visual_disposition": "HOLD_SOURCE_UNAVAILABLE",
+                "source_hold": "PREVIOUS_SOURCE_CONNECTION_CLOSED",
+                "decoded": false
               }
             }
           },
@@ -3125,7 +3124,17 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://visitmalawi.mw/northern-region/",
+                "visual_disposition": "HOLD_SOURCE_LOCATION_CONFLICT",
+                "source_hold": "SOURCE_FILENAME_LIKOMA_NOT_CHINTHECHE",
+                "decoded": false,
+                "exact_location_not_verified": true
+              }
+            }
           }
         ],
         "existing_image": true
@@ -5294,13 +5303,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://whc.unesco.org/en/list/476/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1200,
+                  630
+                ],
+                "decoded": true,
+                "sha256": "50cf4e5b38ad8a47b0e9cb41bb656f5453c8f212f7ab12154927714e58eef9f9",
+                "sha1": "dc804deb2cbc210c0f999d19d90e8f5fb10cd95d",
+                "bytes": 135634,
+                "dhash": "e9d4d0e3c2d35367",
+                "ahash": "7c7c7c7323212333",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           }
         ],
         "existing_image": true
@@ -5359,13 +5389,34 @@
               1200,
               892
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://visitmalawi.mw/blantyre-city/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1200,
+                  892
+                ],
+                "decoded": true,
+                "sha256": "c64fe220be88a28a1b174cc028d57677564b890833f7f06cb9f5b561b60566d3",
+                "sha1": "9c8437d516cabb9330934264d55d837e1ca071c1",
+                "bytes": 706636,
+                "dhash": "c0e1696efbe30c99",
+                "ahash": "700000220fffffff",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           }
         ],
         "existing_image": true
@@ -11492,7 +11543,17 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://visitmalawi.mw/kasungu-national-park/",
+                "visual_disposition": "HOLD_SOURCE_LOCATION_CONFLICT",
+                "source_hold": "SOURCE_FILENAME_NKHOTAKOTA_NOT_KASUNGU",
+                "decoded": false,
+                "exact_location_not_verified": true
+              }
+            }
           },
           {
             "source_page": "https://visitmalawi.mw/kasungu-national-park/",
@@ -11502,13 +11563,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://visitmalawi.mw/kasungu-national-park/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  600,
+                  600
+                ],
+                "decoded": true,
+                "sha256": "f947fe12b1bcc230d563c9510c237f2d77d3cb67e19f7a4d437e6540c7b66fae",
+                "sha1": "915ce28c97dbb945e1da2f5e2d5a424073a97b69",
+                "bytes": 443736,
+                "dhash": "e30302d4325e605b",
+                "ahash": "3b00f8ff1a07ff29",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://visitmalawi.mw/kasungu-national-park/",
@@ -11518,13 +11600,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://visitmalawi.mw/kasungu-national-park/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  600,
+                  600
+                ],
+                "decoded": true,
+                "sha256": "3e1285e9ed389b63f692091fbdb867d0e544d6183ada983eed6b09439b07a356",
+                "sha1": "f9386c23ef39e6f9466661d4375c8334702ac869",
+                "bytes": 345302,
+                "dhash": "7fdcd96194809b3d",
+                "ahash": "ff5f0f0000f0030f",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "HOLD_EXACT_LOCALITY_UNVERIFIED"
+              }
+            }
           },
           {
             "source_page": "https://visitmalawi.mw/kasungu-national-park/",
@@ -11540,7 +11643,17 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://visitmalawi.mw/kasungu-national-park/",
+                "visual_disposition": "HOLD_SOURCE_LOCATION_CONFLICT",
+                "source_hold": "SOURCE_FILENAME_VWAZA_NOT_KASUNGU",
+                "decoded": false,
+                "exact_location_not_verified": true
+              }
+            }
           },
           {
             "source_page": "https://visitmalawi.mw/kasungu-national-park/",
@@ -11556,7 +11669,17 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://visitmalawi.mw/kasungu-national-park/",
+                "visual_disposition": "HOLD_SOURCE_LOCATION_CONFLICT",
+                "source_hold": "SOURCE_FILENAME_VWAZA_NOT_KASUNGU",
+                "decoded": false,
+                "exact_location_not_verified": true
+              }
+            }
           },
           {
             "source_page": "https://visitmalawi.mw/kasungu-national-park/",
@@ -11572,7 +11695,17 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://visitmalawi.mw/kasungu-national-park/",
+                "visual_disposition": "HOLD_SOURCE_LOCATION_CONFLICT",
+                "source_hold": "SOURCE_FILENAME_VWAZA_NOT_KASUNGU",
+                "decoded": false,
+                "exact_location_not_verified": true
+              }
+            }
           },
           {
             "source_page": "https://visitmalawi.mw/kasungu-national-park/",
@@ -11582,13 +11715,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://visitmalawi.mw/kasungu-national-park/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  600,
+                  600
+                ],
+                "decoded": true,
+                "sha256": "393b35431ad1c682d90e0d8d3d3f4eeba6f78450255fd827cb79698f04b20062",
+                "sha1": "caacb55e5ce7435796e7194408ff4f110f74e3e7",
+                "bytes": 185176,
+                "dhash": "338c67c4c48d09e3",
+                "ahash": "9fc7e0e07fe7e5f9",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "HOLD_EXACT_LOCALITY_UNVERIFIED"
+              }
+            }
           },
           {
             "source_page": "https://visitmalawi.mw/kasungu-national-park/",
@@ -11598,13 +11752,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://visitmalawi.mw/kasungu-national-park/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  600,
+                  600
+                ],
+                "decoded": true,
+                "sha256": "4b15c7b1b4a000dbf78c6f9ba3269ae65812b16af98ca2cf477aca8f973cbdc9",
+                "sha1": "489ca2e4e524d576e054ee217fba5ef02639275c",
+                "bytes": 340083,
+                "dhash": "2f65edefe3cda464",
+                "ahash": "f0f037377b750010",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "HOLD_EXACT_LOCALITY_UNVERIFIED"
+              }
+            }
           }
         ],
         "existing_image": true
@@ -11695,13 +11870,34 @@
               2560,
               1707
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://lilongwewildlife.org/visit/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2560,
+                  1707
+                ],
+                "decoded": true,
+                "sha256": "05cde928342e1b8c5f61063c3e800d60854ea2445951a8d8d68e02751703bff9",
+                "sha1": "3c99b7b9b300d87351c6afaef98ed033ba9caa08",
+                "bytes": 1103171,
+                "dhash": "a0a2600484243430",
+                "ahash": "50f0f8f0c010beff",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://lilongwewildlife.org/visit/",
@@ -11711,13 +11907,35 @@
               6720,
               4480
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://lilongwewildlife.org/visit/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  6720,
+                  4480
+                ],
+                "decoded": true,
+                "sha256": "ef181caad25b2dd176d41439a30628597e8df32ee75338b33f78b5c4439b3399",
+                "sha1": "68fd09ab2807a9ac45d3c83ac70e9db9ea96904b",
+                "bytes": 2903901,
+                "dhash": "da6ac3c6e2e96da4",
+                "ahash": "0a0860703235bfff",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "people_and_context_review": "Do not infer consent for publication or social reuse; check identity/context, applicable rights and any required consent before release."
+              }
+            }
           },
           {
             "source_page": "https://lilongwewildlife.org/visit/",
@@ -11727,13 +11945,34 @@
               1920,
               1280
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://lilongwewildlife.org/visit/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1920,
+                  1280
+                ],
+                "decoded": true,
+                "sha256": "3a22b8ceb34ad066be06bf5e1f86169cf9d62e1aecb064ac7ea752e1a982c069",
+                "sha1": "a4071e57ddd6b02877513f04a655d63bd65f3938",
+                "bytes": 1234003,
+                "dhash": "2d38b02c18b4ac91",
+                "ahash": "8008fcfe8e7efc78",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://lilongwewildlife.org/visit/",
@@ -11749,7 +11988,28 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://lilongwewildlife.org/visit/",
+                "visual_disposition": "HOLD_NATIVE_FILE_EXCEEDS_BOUNDED_DOWNLOAD",
+                "observed_http": 200,
+                "decoded": false,
+                "source_media_record": {
+                  "media_id": 8648,
+                  "original_url": "https://lilongwewildlife.org/wp-content/uploads/2025/07/BirdHide_2025_ThokoChikondi-8.jpg",
+                  "dimensions": [
+                    6500,
+                    4333
+                  ],
+                  "attachment_page": "https://lilongwewildlife.org/visit/lilongwe-wildlife-centre-2025-4/",
+                  "sizes": []
+                },
+                "native_original_not_certified": true,
+                "error": "SIZE_LIMIT; public source media API confirmed declared dimensions, no smaller exact rendition returned"
+              }
+            }
           },
           {
             "source_page": "https://lilongwewildlife.org/visit/",
@@ -11759,13 +12019,34 @@
               6720,
               4480
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://lilongwewildlife.org/visit/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  6720,
+                  4480
+                ],
+                "decoded": true,
+                "sha256": "484f239d73623e4e14e6d1b685c22780cb46a1d9edeb52debae2c08465417e6d",
+                "sha1": "41785d66c3e4cd34f3965dcba303daae99d57038",
+                "bytes": 2841845,
+                "dhash": "033f3707070e2931",
+                "ahash": "e18381c0c3c3fcfc",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://lilongwewildlife.org/visit/",
@@ -11775,13 +12056,35 @@
               1920,
               1280
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://lilongwewildlife.org/visit/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1920,
+                  1280
+                ],
+                "decoded": true,
+                "sha256": "dcc2c8427597d3920cebd1ca9ace0ae85a050cbc224fa3518e37789cabebddd2",
+                "sha1": "483462ef5cd438ce6fe1cbeb336b929042198a99",
+                "bytes": 566093,
+                "dhash": "44c3f4ebcd8ce4d4",
+                "ahash": "ffff7f3f0006063c",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "people_and_context_review": "Do not infer consent for publication or social reuse; check identity/context, applicable rights and any required consent before release."
+              }
+            }
           },
           {
             "source_page": "https://lilongwewildlife.org/visit/",
@@ -11791,13 +12094,34 @@
               1920,
               1280
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://lilongwewildlife.org/visit/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1920,
+                  1280
+                ],
+                "decoded": true,
+                "sha256": "cd6653ffc691b6ab1bac35f28ca8a5384ff32b65d403a0d06e5916cfc39df8e2",
+                "sha1": "b2701da84b4c7b5012a16a12a5123c59d08e9cec",
+                "bytes": 522221,
+                "dhash": "b44949486859094e",
+                "ahash": "1cfce8fcf8e8e020",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://lilongwewildlife.org/visit/",
@@ -11813,7 +12137,28 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://lilongwewildlife.org/visit/",
+                "visual_disposition": "HOLD_NATIVE_FILE_EXCEEDS_BOUNDED_DOWNLOAD",
+                "observed_http": 200,
+                "decoded": false,
+                "source_media_record": {
+                  "media_id": 8647,
+                  "original_url": "https://lilongwewildlife.org/wp-content/uploads/2025/07/Conference_2025_ThokoChikondi-1.jpg",
+                  "dimensions": [
+                    6500,
+                    4333
+                  ],
+                  "attachment_page": "https://lilongwewildlife.org/visit/lilongwe-wildlife-centre-2025-3/",
+                  "sizes": []
+                },
+                "native_original_not_certified": true,
+                "error": "SIZE_LIMIT; public source media API confirmed declared dimensions, no smaller exact rendition returned"
+              }
+            }
           },
           {
             "source_page": "https://lilongwewildlife.org/visit/",
@@ -11829,7 +12174,28 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://lilongwewildlife.org/visit/",
+                "visual_disposition": "HOLD_NATIVE_FILE_EXCEEDS_BOUNDED_DOWNLOAD",
+                "observed_http": 200,
+                "decoded": false,
+                "source_media_record": {
+                  "media_id": 8588,
+                  "original_url": "https://lilongwewildlife.org/wp-content/uploads/2025/06/EEC-Auditorium.png",
+                  "dimensions": [
+                    4419,
+                    3624
+                  ],
+                  "attachment_page": "https://lilongwewildlife.org/visit/eec-auditorium-2/",
+                  "sizes": []
+                },
+                "native_original_not_certified": true,
+                "error": "SIZE_LIMIT; public source media API confirmed declared dimensions, no smaller exact rendition returned"
+              }
+            }
           },
           {
             "source_page": "https://lilongwewildlife.org/visit/",
@@ -11845,7 +12211,28 @@
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://lilongwewildlife.org/visit/",
+                "visual_disposition": "HOLD_NATIVE_FILE_EXCEEDS_BOUNDED_DOWNLOAD",
+                "observed_http": 200,
+                "decoded": false,
+                "source_media_record": {
+                  "media_id": 8646,
+                  "original_url": "https://lilongwewildlife.org/wp-content/uploads/2025/07/BoardwalkFamily_2025_ThokoChikondi-9.jpg",
+                  "dimensions": [
+                    6500,
+                    4333
+                  ],
+                  "attachment_page": "https://lilongwewildlife.org/visit/lilongwe-wildlife-centre-2025-2/",
+                  "sizes": []
+                },
+                "native_original_not_certified": true,
+                "error": "SIZE_LIMIT; public source media API confirmed declared dimensions, no smaller exact rendition returned"
+              }
+            }
           },
           {
             "source_page": "https://lilongwewildlife.org/visit/",
@@ -11855,13 +12242,35 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://lilongwewildlife.org/visit/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1920,
+                  1280
+                ],
+                "decoded": true,
+                "sha256": "b62a9c21c7ec9ae8a63adf3ceefbb0998335e8fe27a0f8fb789c1728d8abc954",
+                "sha1": "0e6be25a7ec6cb29a346be19af88d0591d3e3657",
+                "bytes": 742967,
+                "dhash": "9091c2ae9a91b1b1",
+                "ahash": "fcfcf82000c808dc",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "people_and_context_review": "Do not infer consent for publication or social reuse; check identity/context, applicable rights and any required consent before release."
+              }
+            }
           },
           {
             "source_page": "https://lilongwewildlife.org/visit/",
@@ -11871,13 +12280,35 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://lilongwewildlife.org/visit/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  740,
+                  1018
+                ],
+                "decoded": true,
+                "sha256": "3a1b5f14b2729d086e0c30e542873a9b96c16b3ab3d1bb554bccac7f43bb9a61",
+                "sha1": "6993fb92e58dafdcb1c201f0f4c6283cd86d6cef",
+                "bytes": 776126,
+                "dhash": "30f0d6642549a3a2",
+                "ahash": "1c3c6202c0fcf1fb",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "people_and_context_review": "Do not infer consent for publication or social reuse; check identity/context, applicable rights and any required consent before release."
+              }
+            }
           }
         ],
         "existing_image": true
@@ -11909,13 +12340,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://www.dedza-pottery.com/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2500,
+                  1550
+                ],
+                "decoded": true,
+                "sha256": "cd4591b8f8b16efde4d9c8736b5c11644dcae94541f60ac1902caf9190d6222f",
+                "sha1": "8adf9ba5e00aea5678528cb9956675f6d1b01c33",
+                "bytes": 553335,
+                "dhash": "8426665de74e16b6",
+                "ahash": "ffbb93802123cfd7",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://www.dedza-pottery.com/pottery-factory-tour",
@@ -11925,13 +12377,35 @@
               805,
               533
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": "Recovered existing private review source; candidate only, no duplicate allocation; exact subject and native resolution to confirm",
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://www.dedza-pottery.com/pottery-factory-tour",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  805,
+                  533
+                ],
+                "decoded": true,
+                "sha256": "7757a030f20b0258ca0349130af593fbae952e861b8788c098e625f3e0b7e4ed",
+                "sha1": "411e41eb26592eeae04a9ac340dc6cee40bf07ab",
+                "bytes": 83433,
+                "dhash": "72f696df0723cd6d",
+                "ahash": "3f3f1f03018000b4",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
+                "people_and_context_review": "Do not infer consent for publication or social reuse; check identity/context, applicable rights and any required consent before release."
+              }
+            }
           }
         ],
         "existing_image": false
@@ -12059,13 +12533,34 @@
               1000,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": "Recovered existing private review source; candidate only, no duplicate allocation; exact subject and native resolution to confirm",
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://www.shanilsamarakoon.com/blogposts/2019/1/23/misuku-hills",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  750
+                ],
+                "decoded": true,
+                "sha256": "8a4e6b95532dc6c02aec61bcb876249d3ca0f2b9bab971c4032c1008aae5e7f6",
+                "sha1": "32013dfaf6de4f9381ae4cbb971d91dbcf455a6c",
+                "bytes": 123984,
+                "dhash": "ac36b788b180ccce",
+                "ahash": "00000000fcfeffff",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW"
+              }
+            }
           }
         ],
         "existing_image": false
@@ -12113,13 +12608,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://www.shirevalleyconservation.com/the-elephant-marsh",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  480,
+                  320
+                ],
+                "decoded": true,
+                "sha256": "85ed662ec1238dc2254a0e5aebc5375b845ac95184b4dfe9a593da7b8e2c1777",
+                "sha1": "3e123621de041928fa30cf307f2332c7031e6d6e",
+                "bytes": 264662,
+                "dhash": "5ac68c48a999fc2e",
+                "ahash": "ffff000000000eff",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "HOLD_LARGER_RENDITION_REQUIRED"
+              }
+            }
           },
           {
             "source_page": "https://www.shirevalleyconservation.com/the-elephant-marsh",
@@ -12129,13 +12645,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://www.shirevalleyconservation.com/the-elephant-marsh",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  480,
+                  320
+                ],
+                "decoded": true,
+                "sha256": "5c6dd8506cf2b9a850dfed27c35e311e7a67fd97c661eaf3e2b2a9fbe97d9004",
+                "sha1": "83083d797bc9b6f2958f1f0f14cba372fd150c28",
+                "bytes": 229527,
+                "dhash": "307c7cfcd8d8d0e8",
+                "ahash": "00000f0f3fffffff",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "HOLD_LARGER_RENDITION_REQUIRED"
+              }
+            }
           },
           {
             "source_page": "https://www.shirevalleyconservation.com/the-elephant-marsh",
@@ -12145,13 +12682,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://www.shirevalleyconservation.com/the-elephant-marsh",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  942,
+                  585
+                ],
+                "decoded": true,
+                "sha256": "8dda7923759c09c4a1dd6d5edb2881dd08712e0fe793c07896fee9c7b226d340",
+                "sha1": "b9e9eb0bbc9ab3acc99a52049d6446c3b30a75ae",
+                "bytes": 137172,
+                "dhash": "c57bebe5e8cdd8b0",
+                "ahash": "0000003f3f7f7fff",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://www.shirevalleyconservation.com/the-elephant-marsh",
@@ -12161,13 +12719,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://www.shirevalleyconservation.com/the-elephant-marsh",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  480,
+                  320
+                ],
+                "decoded": true,
+                "sha256": "6ba354f8c60812027dca1dc3024387ad8bc08b17560431d4bb2c7475afda9c3b",
+                "sha1": "dd29077dcb236f72088ebabaca23aa5f9485ba6e",
+                "bytes": 21878,
+                "dhash": "7a7266f4e2ece4f8",
+                "ahash": "000000103e3e3fff",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "HOLD_LARGER_RENDITION_REQUIRED"
+              }
+            }
           },
           {
             "source_page": "https://www.shirevalleyconservation.com/the-elephant-marsh",
@@ -12177,13 +12756,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://www.shirevalleyconservation.com/the-elephant-marsh",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  480,
+                  320
+                ],
+                "decoded": true,
+                "sha256": "cde89e0a4466cf591dbb11ede197172d584aa5b041b491a3481ab88b2e8316ac",
+                "sha1": "c5d32d81a73f8cba1b615fc21e3814bc1e8a61b5",
+                "bytes": 27938,
+                "dhash": "7367475bd2fdf9e7",
+                "ahash": "fffffffffb0c0400",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "HOLD_LARGER_RENDITION_REQUIRED"
+              }
+            }
           },
           {
             "source_page": "https://www.shirevalleyconservation.com/the-elephant-marsh",
@@ -12193,13 +12793,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://www.shirevalleyconservation.com/the-elephant-marsh",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  480,
+                  320
+                ],
+                "decoded": true,
+                "sha256": "79c638e6336b3609a30edd9b20ab31140d537131576b95cf8c750c85e1cc7e60",
+                "sha1": "27f43c12450e00a3a1e0588e5117cb755e3d4433",
+                "bytes": 314259,
+                "dhash": "67abb03713031383",
+                "ahash": "ff417e000001c3ff",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "HOLD_LARGER_RENDITION_REQUIRED"
+              }
+            }
           },
           {
             "source_page": "https://www.shirevalleyconservation.com/our-story",
@@ -12209,13 +12830,34 @@
               980,
               450
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": "Recovered existing private review source; candidate only, no duplicate allocation; exact subject and native resolution to confirm",
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://www.shirevalleyconservation.com/our-story",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  980,
+                  450
+                ],
+                "decoded": true,
+                "sha256": "26d1fe6a05d30d041197439312bf8bd038ebcd66b6790d25368932db02c6194a",
+                "sha1": "320cd3738800303660d692cf2a39c9927eab0836",
+                "bytes": 52726,
+                "dhash": "0b93960181000820",
+                "ahash": "000000e0fcffffff",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "HOLD_EXACT_LOCALITY_UNVERIFIED"
+              }
+            }
           }
         ],
         "existing_image": false
@@ -12247,13 +12889,34 @@
               1488,
               208
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://www.safaribookings.com/mwabvi/photos",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1488,
+                  744
+                ],
+                "decoded": true,
+                "sha256": "f7b99f185c9f14948944642bb03f40fce13bad6fdb318ff0d67bbef460426644",
+                "sha1": "8fb2a92959d33f2cc3168739a0c9975625ec5bb2",
+                "bytes": 165028,
+                "dhash": "c8c988cda8121028",
+                "ahash": "00000000ecffffff",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           },
           {
             "source_page": "https://www.safaribookings.com/mwabvi/photos",
@@ -12263,13 +12926,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://www.safaribookings.com/mwabvi/photos",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  735
+                ],
+                "decoded": true,
+                "sha256": "010626e3c57bb5434c7f1f800ecb4a7051e7ed0bbb9a2cfdfc042ba0e7a2de0f",
+                "sha1": "ceca634a1a9c01a86d01b1ad56f3419c4d4e2477",
+                "bytes": 167528,
+                "dhash": "383c58d03180c0e1",
+                "ahash": "00fffe3000f8ff00",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "REJECT_PREMIUM_PHOTO_TEXT_OVERLAY"
+              }
+            }
           },
           {
             "source_page": "https://www.safaribookings.com/mwabvi/photos",
@@ -12279,13 +12963,36 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://www.safaribookings.com/mwabvi/photos",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1000,
+                  735
+                ],
+                "decoded": true,
+                "sha256": "d7a68f7f9743f65a21b740aeef21cc02af6f59ef38b0d431f92bb30e22e708c4",
+                "sha1": "35ec4a0d0859ba82caaa561f25696668b6108280",
+                "bytes": 183150,
+                "dhash": "f8ddd8888d282020",
+                "ahash": "00053840e4ffffff",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "REJECT_PREMIUM_PHOTO_TEXT_OVERLAY",
+                "similar_composition_reference": "https://cloudfront.safaribookings.com/lib/malawi/hero/744x372/Mwabvi_Wildlife_Reserve_002@2x.jpg",
+                "similarity_note": "Manual contact sheet suggests same landscape photograph in a screenshot/text-overlay rendition; no exact duplicate certificate; do not count both as independent editorial images."
+              }
+            }
           },
           {
             "source_page": "https://www.safaribookings.com/mwabvi/photos",
@@ -12295,13 +13002,23 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "REJECTED_BY_SOURCE_CAPTION",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "source URL expert profile avatar path and caption, not destination photography; no download needed",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://www.safaribookings.com/mwabvi/photos",
+                "visual_disposition": "REJECT_SOURCE_EXPERT_AVATAR",
+                "source_hold": "EXPERT_PROFILE_AVATAR_NOT_DESTINATION",
+                "decoded": false
+              }
+            }
           },
           {
             "source_page": "https://www.safaribookings.com/mwabvi/photos",
@@ -12311,13 +13028,23 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "REJECTED_BY_SOURCE_CAPTION",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "source URL expert profile avatar path and caption, not destination photography; no download needed",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://www.safaribookings.com/mwabvi/photos",
+                "visual_disposition": "REJECT_SOURCE_EXPERT_AVATAR",
+                "source_hold": "EXPERT_PROFILE_AVATAR_NOT_DESTINATION",
+                "decoded": false
+              }
+            }
           },
           {
             "source_page": "https://www.safaribookings.com/mwabvi/photos",
@@ -12327,13 +13054,23 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "REJECTED_BY_SOURCE_CAPTION",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "source URL expert profile avatar path and caption, not destination photography; no download needed",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://www.safaribookings.com/mwabvi/photos",
+                "visual_disposition": "REJECT_SOURCE_EXPERT_AVATAR",
+                "source_hold": "EXPERT_PROFILE_AVATAR_NOT_DESTINATION",
+                "decoded": false
+              }
+            }
           },
           {
             "source_page": "https://rewildingafrica.org.uk/investments/mwabvi-national-park-southern-malawi/",
@@ -12343,13 +13080,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": "Recovered existing private review source; candidate only, no duplicate allocation; exact subject and native resolution to confirm",
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://rewildingafrica.org.uk/investments/mwabvi-national-park-southern-malawi/",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  2560,
+                  1920
+                ],
+                "decoded": true,
+                "sha256": "f84f3af52c9e766c5412dcff7428221251af6f0fd0d8f14f2c240babdd94c223",
+                "sha1": "cd080078c1f3b364b2613f1d83488c6d067793c3",
+                "bytes": 1132475,
+                "dhash": "0eb4f8ec664e4462",
+                "ahash": "80001c0702a0feff",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           }
         ],
         "existing_image": false
@@ -12376,13 +13134,34 @@
               null,
               null
             ],
-            "visual_review": "PENDING",
+            "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
             "publication_state": "NOT_RELEASED",
-            "author": null
+            "author": null,
+            "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
+            "source_metadata": {
+              "delivery_review_20261215": {
+                "scope": "existing candidate source rendition; no rights clearance",
+                "source_page": "https://www.africanparks.org/the-parks/mangochi",
+                "observed_http": 200,
+                "observed_dimensions": [
+                  1500,
+                  1000
+                ],
+                "decoded": true,
+                "sha256": "4c668d990cd7ddfe6d1c389907468fd5c2f8f7b53e511cf09b7884f8a9c62a25",
+                "sha1": "07ef4067f75307944eba3e16b8f14dad4f3b7f93",
+                "bytes": 2566453,
+                "dhash": "8b85a6dafae26879",
+                "ahash": "0040f20f0e3eb0bd",
+                "digest_retained": true,
+                "native_original_not_certified": true,
+                "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              }
+            }
           }
         ],
         "existing_image": true
@@ -21463,6 +22242,330 @@
         "signature_stays_with_no_pending_candidate_visual_review": 20,
         "remaining_pending_visual_candidates": 343,
         "known_identity_upper_bound_after_visual_pairs": 655,
+        "native_aesthetic_rights_and_placement": "NOT_CERTIFIED",
+        "budget_eur": 0
+      },
+      "thematic_review_and_signature_archive_20261215": {
+        "status": "PARTIAL_SOURCE_REVIEW_NOT_RELEASED",
+        "source_checkpoint": "3b714b5670db950e3c0fa0d5f9bad269c064ed87",
+        "thematic_scope": 42,
+        "new_visual_reviews": 29,
+        "new_source_caption_exclusions": 3,
+        "source_location_holds": 5,
+        "bounded_file_size_holds": 4,
+        "source_unavailable": 1,
+        "new_delivered_bytes": 18870442,
+        "new_distinct_sha256": 29,
+        "within_batch_conservative_near_pairs": 0,
+        "manual_possible_similarity_holds": 1,
+        "existing_declared_hash_matches": 0,
+        "review_dispositions": {
+          "HOLD_SOURCE_UNAVAILABLE": 1,
+          "HOLD_SOURCE_LOCATION_CONFLICT": 5,
+          "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW": 15,
+          "DOCUMENTARY_RESERVE_OR_REPLACEMENT_REVIEW": 3,
+          "HOLD_EXACT_LOCALITY_UNVERIFIED": 4,
+          "HOLD_NATIVE_FILE_EXCEEDS_BOUNDED_DOWNLOAD": 4,
+          "HOLD_LARGER_RENDITION_REQUIRED": 5,
+          "REJECT_PREMIUM_PHOTO_TEXT_OVERLAY": 2,
+          "REJECT_SOURCE_EXPERT_AVATAR": 3
+        },
+        "remaining_pending_visual_candidates": 311,
+        "owner_archive_verified_file_count": 17,
+        "owner_archive_preliminary_selection_count": 12,
+        "owner_archive_selection": [
+          {
+            "collection": "lake",
+            "index": 0,
+            "key": "conforzi-0e5320da4d4a724f",
+            "subject": "conforzi-lake-house-01-living-room",
+            "url": "assets/images/conforzi/lake-house/conforzi-0e5320da4d4a724f.webp",
+            "sha256": "0d0afbe54d974c24c3f8b7c5684a50f6a016dd897e2a46610cf393944c7cf3f1",
+            "dimensions": [
+              1536,
+              864
+            ],
+            "original_sha256_recorded": "0e5320da4d4a724f2572e391af942ecf162b08e26100df957d6ad4ba0a9fef04"
+          },
+          {
+            "collection": "lake",
+            "index": 3,
+            "key": "conforzi-af9fd29c7dfa33cc",
+            "subject": "conforzi-lake-house-04-pool-arches",
+            "url": "assets/images/conforzi/lake-house/conforzi-af9fd29c7dfa33cc.webp",
+            "sha256": "868520cddb463dc9fdcd4e44243c63c44aa5a52bdf4f4fd7b82ddbacc877ac48",
+            "dimensions": [
+              1207,
+              685
+            ],
+            "original_sha256_recorded": "af9fd29c7dfa33cc22ce26eb6b784133e07f46a3bdd71c85b5b4a06c03ee3d0a"
+          },
+          {
+            "collection": "lake",
+            "index": 7,
+            "key": "conforzi-d117e84814e0a2d6",
+            "subject": "conforzi-lake-house-08-sunken-lounge-baobabs",
+            "url": "assets/images/conforzi/lake-house/conforzi-d117e84814e0a2d6.webp",
+            "sha256": "c0091a1d45746c1ea50f154018e82385c26526c599d947865d5ed6d198f61744",
+            "dimensions": [
+              864,
+              1536
+            ],
+            "original_sha256_recorded": "d117e84814e0a2d690da8babebd1b28062c521749385da955cff886048c61a67"
+          },
+          {
+            "collection": "lake",
+            "index": 10,
+            "key": "conforzi-4c71ed98b44c8644",
+            "subject": "conforzi-lake-house-11-estate-aerial-portrait",
+            "url": "assets/images/conforzi/lake-house/conforzi-4c71ed98b44c8644.webp",
+            "sha256": "76f31366065d02caadae4a0abb71aa2a32a44d5088a1e3ce7805600fe133c3e5",
+            "dimensions": [
+              864,
+              1536
+            ],
+            "original_sha256_recorded": "4c71ed98b44c8644c04222690236fd9bfae0ccfcfe6d7ae4985ad80688a2ed64"
+          },
+          {
+            "collection": "lake",
+            "index": 15,
+            "key": "conforzi-e10424ebeea0c419",
+            "subject": "conforzi-lake-house-16-pool-beach-panorama",
+            "url": "assets/images/conforzi/lake-house/conforzi-e10424ebeea0c419.webp",
+            "sha256": "b7fffe3efd79fe1d4703d20717bd1701c0cf19a232e838f4df92354389aaa5bd",
+            "dimensions": [
+              1600,
+              685
+            ],
+            "original_sha256_recorded": "e10424ebeea0c419a8590a2a02c8faf2d5ad264aa535b7ec7d8de2d2f39158e0"
+          },
+          {
+            "collection": "beach",
+            "index": 1,
+            "key": "conforzi-effd3e1c16317d0a",
+            "subject": "beach-house-coast-aerial",
+            "url": "assets/images/conforzi/beach-house/conforzi-effd3e1c16317d0a.webp",
+            "sha256": "d82bf7bfa39a8ebc14e369a29b70c76761581975795b55e259eda622523a40a4",
+            "dimensions": [
+              1536,
+              864
+            ],
+            "original_sha256_recorded": "effd3e1c16317d0a2062702593b963f438ca1e2acc0e35a322d0650c64947f91"
+          },
+          {
+            "collection": "beach",
+            "index": 4,
+            "key": "conforzi-047b09ce680946a8",
+            "subject": "beach-house-exterior",
+            "url": "assets/images/conforzi/beach-house/conforzi-047b09ce680946a8.webp",
+            "sha256": "6c2841ae6b4d678db41b3d2130c4279619132d22bec652b6a28da1709838bbcc",
+            "dimensions": [
+              1536,
+              864
+            ],
+            "original_sha256_recorded": "047b09ce680946a856dd047d72a71276330e356a58848facbf08ee911af43c09"
+          },
+          {
+            "collection": "beach",
+            "index": 8,
+            "key": "conforzi-93a9bf0d3d71ae56",
+            "subject": "beach-house-kitchen-lake-view",
+            "url": "assets/images/conforzi/beach-house/conforzi-93a9bf0d3d71ae56.webp",
+            "sha256": "1f11561bd56cc09822bf98d588df971375c2136b8154f883e96afebf4093706e",
+            "dimensions": [
+              1094,
+              1536
+            ],
+            "original_sha256_recorded": "93a9bf0d3d71ae56a2b673e788f415c9c0bec1693592c7ca68a845087c2c6592"
+          },
+          {
+            "collection": "beach",
+            "index": 18,
+            "key": "conforzi-d72706a1b23ecff2",
+            "subject": "beach-house-living-room-lake-view",
+            "url": "assets/images/conforzi/beach-house/conforzi-d72706a1b23ecff2.webp",
+            "sha256": "7cb08b8d58c98714471ba4231c9127ffa7d6fec229d6ad6356ead48dc1d4032d",
+            "dimensions": [
+              1536,
+              864
+            ],
+            "original_sha256_recorded": "d72706a1b23ecff2237126b0669f39f34856942a523c5a489cb5fa49cdd6b7b5"
+          },
+          {
+            "collection": "beach",
+            "index": 19,
+            "key": "conforzi-dc633e71ca4c0e5c",
+            "subject": "beach-house-bedroom",
+            "url": "assets/images/conforzi/beach-house/conforzi-dc633e71ca4c0e5c.webp",
+            "sha256": "152e8f3ee728104357f089e2979bef1f9a8dc3d873adc3fc59624799e858926a",
+            "dimensions": [
+              1536,
+              864
+            ],
+            "original_sha256_recorded": "dc633e71ca4c0e5c19fe5cafebfef07bda7b98eade0f7e9932a2cd3dd1429655"
+          },
+          {
+            "collection": "beach",
+            "index": 23,
+            "key": "conforzi-2560c8b0efabd0ff",
+            "subject": "beach-house-pool-golden-hour",
+            "url": "assets/images/conforzi/beach-house/conforzi-2560c8b0efabd0ff.webp",
+            "sha256": "52d6d4984fc29c908a024aad7ffe8a2e918ccf8fbaf869301d913af86deb623c",
+            "dimensions": [
+              1536,
+              864
+            ],
+            "original_sha256_recorded": "2560c8b0efabd0ff1330a542c971a0e42ee09095c1056ea158f007f86457db12"
+          },
+          {
+            "collection": "lake",
+            "index": 11,
+            "key": "conforzi-61557ee5720c7ae1",
+            "subject": "conforzi-lake-house-12-timber-pergola",
+            "url": "assets/images/conforzi/lake-house/conforzi-61557ee5720c7ae1.webp",
+            "sha256": "5def66726c46a88a70e6fb579beaacf653ba058489ce7f54516c1d13cf36f32d",
+            "dimensions": [
+              864,
+              1536
+            ],
+            "original_sha256_recorded": "61557ee5720c7ae1471a5e4821f955b6da3e74fa5535d3dc0189a93a4a2ee1bd"
+          }
+        ],
+        "owner_archive_reviewed_alternates": [
+          {
+            "collection": "lake",
+            "index": 1,
+            "key": "conforzi-b879cf2adda637b9",
+            "subject": "conforzi-lake-house-02-dining-room",
+            "url": "assets/images/conforzi/lake-house/conforzi-b879cf2adda637b9.webp",
+            "sha256": "517bba0ce3877bfd17f6b2a94d0bccb442d30add3468469ef04d3e1209e55d55",
+            "dimensions": [
+              1536,
+              864
+            ],
+            "original_sha256_recorded": "b879cf2adda637b9cc7f8b2887339833042a22875474132e81dc93e24d004cd6"
+          },
+          {
+            "collection": "lake",
+            "index": 6,
+            "key": "conforzi-21a6db9805105522",
+            "subject": "conforzi-lake-house-07-garden-veranda-portrait",
+            "url": "assets/images/conforzi/lake-house/conforzi-21a6db9805105522.webp",
+            "sha256": "3ead2d0cc8ad64b6c7b730ab194f074e3709d11769db6639fd2c077ca76a23f2",
+            "dimensions": [
+              864,
+              1536
+            ],
+            "original_sha256_recorded": "21a6db98051055221aa462445fa216944df5cb7aeb6a8c2348fd294e4adb5a07"
+          },
+          {
+            "collection": "lake",
+            "index": 8,
+            "key": "conforzi-de2bd5e7dd7ed267",
+            "subject": "conforzi-lake-house-09-garden-trees-portrait",
+            "url": "assets/images/conforzi/lake-house/conforzi-de2bd5e7dd7ed267.webp",
+            "sha256": "17f4f3e9883c22a5d8d809561157ae33c8db6436ece631fbdb9dbd43e404128b",
+            "dimensions": [
+              864,
+              1536
+            ],
+            "original_sha256_recorded": "de2bd5e7dd7ed26768ac608d3680b428d3b19706cc58fde739e5d6c9875c2e7b"
+          },
+          {
+            "collection": "lake",
+            "index": 12,
+            "key": "conforzi-9fd6c93acb51869b",
+            "subject": "conforzi-lake-house-13-pool-bougainvillea-portrait",
+            "url": "assets/images/conforzi/lake-house/conforzi-9fd6c93acb51869b.webp",
+            "sha256": "2703aea1a3603bc301cfd9ce7d1388cb207831fc4af06b51f497bcdd56f5418b",
+            "dimensions": [
+              864,
+              1536
+            ],
+            "original_sha256_recorded": "9fd6c93acb51869ba28e4547ba07ffc42c1f7dc06bc44b16e64a5f4654388e5b"
+          },
+          {
+            "collection": "lake",
+            "index": 13,
+            "key": "conforzi-53d97c33794436c8",
+            "subject": "conforzi-lake-house-14-garden-tree-framing",
+            "url": "assets/images/conforzi/lake-house/conforzi-53d97c33794436c8.webp",
+            "sha256": "52ea2553f81b8ec600805b2c680539097cb3a9c1e84b8b0acf2c80003fe5be6d",
+            "dimensions": [
+              864,
+              1536
+            ],
+            "original_sha256_recorded": "53d97c33794436c86793b4f85dccdf199ffd52c74419514421f9bc12b7f5a1ac"
+          }
+        ],
+        "owner_archive_reuse_scope": "Existing owner-approved website property archive; actual WebP bytes and dimensions match manifest, visual contact sheets inspected; new gallery/shot assignment, native originals and cross-archive dedup/social permissions not certified. No new approval or placement IDs.",
+        "signature_shortlist_gap_reconciliation": {
+          "huntingdon-house": {
+            "recent_shortlist": 1,
+            "prior_private_assignment_additional_at_exact_url_hash_scope": true,
+            "prior_assignment_url": "https://craftedafrica.com/wp-content/uploads/2022/11/huntingdon-exterior.jpg",
+            "previous_preliminary_gap": 5,
+            "reconciled_preliminary_gap": 4,
+            "global_visual_distinctness_not_certified": true
+          },
+          "zomba-forest-lodge": {
+            "recent_shortlist": 1,
+            "prior_private_assignment_additional_at_exact_url_hash_scope": true,
+            "prior_assignment_url": "https://static.wixstatic.com/media/4a59e7_cb20959fb1954f9898a5112779cdee9e.jpg/v1/fit/w_2500,h_1330,al_c/4a59e7_cb20959fb1954f9898a5112779cdee9e.jpg",
+            "previous_preliminary_gap": 5,
+            "reconciled_preliminary_gap": 4,
+            "global_visual_distinctness_not_certified": true
+          },
+          "blue-zebra-island-lodge": {
+            "recent_shortlist": 4,
+            "prior_private_assignment_additional_at_exact_url_hash_scope": true,
+            "prior_assignment_url": "https://bluezebra.mw/wp-content/uploads/2020/06/blue-zebra-island-lodge-malawi-lodges-accommodation-nankoma-island-marelli-peninsula-location-travel-booking.jpg",
+            "previous_preliminary_gap": 2,
+            "reconciled_preliminary_gap": 1,
+            "global_visual_distinctness_not_certified": true
+          },
+          "ntchisi-forest-lodge": {
+            "recent_shortlist": 3,
+            "prior_private_assignment_additional_at_exact_url_hash_scope": true,
+            "prior_assignment_url": "https://images.squarespace-cdn.com/content/v1/5f3674ac68b4b825728fcde2/1626952569974-BM69YA0ZZVDIL0W85P8Q/FC+Outside.jpg?format=2500w",
+            "previous_preliminary_gap": 3,
+            "reconciled_preliminary_gap": 2,
+            "global_visual_distinctness_not_certified": true
+          },
+          "tongole-wilderness-lodge": {
+            "recent_shortlist": 3,
+            "prior_private_assignment_additional_at_exact_url_hash_scope": true,
+            "prior_assignment_url": "https://craftedafrica.com/wp-content/uploads/2021/02/tongole-wilderness-lodge-malawi-lodges-malawian-style-nkhotakota-rooms-bedroom-exterior-view.jpg",
+            "previous_preliminary_gap": 3,
+            "reconciled_preliminary_gap": 2,
+            "global_visual_distinctness_not_certified": true
+          },
+          "the-makokola-retreat": {
+            "recent_shortlist": 1,
+            "prior_private_assignment_additional_at_exact_url_hash_scope": false,
+            "prior_assignment_url": null,
+            "previous_preliminary_gap": 5,
+            "reconciled_preliminary_gap": 5,
+            "global_visual_distinctness_not_certified": true
+          },
+          "mushroom-farm-eco-lodge": {
+            "recent_shortlist": 4,
+            "prior_private_assignment_additional_at_exact_url_hash_scope": false,
+            "prior_assignment_url": null,
+            "previous_preliminary_gap": 2,
+            "reconciled_preliminary_gap": 2,
+            "global_visual_distinctness_not_certified": true
+          },
+          "the-thyolo-house": {
+            "recent_shortlist": 2,
+            "prior_private_assignment_additional_at_exact_url_hash_scope": true,
+            "prior_assignment_url": "https://thyolohouse.com/images/estate/main-house.jpg",
+            "previous_preliminary_gap": 4,
+            "reconciled_preliminary_gap": 3,
+            "global_visual_distinctness_not_certified": true
+          }
+        },
+        "signature_shortlist_gap_23_scope": "Planning gaps only; six earlier private assignments fill six shortlist shortages at exact URL/hash scope, not rights or global visual clearance. Two historical Makokola/Mushroom Farm licensed references could further reduce gap to 21 if exact relevant subjects, quality, chronology and distinctness pass.",
         "native_aesthetic_rights_and_placement": "NOT_CERTIFIED",
         "budget_eur": 0
       }
