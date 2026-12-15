@@ -1,0 +1,97 @@
+{
+  "event_id": "africa-guide-live-visual-redesign-20261215",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-15T06:04:52Z",
+  "actor": "ChatGPT / TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/afc7370e0ff9244c6c4f08e12d42f65c58f7385d"
+  },
+  "idempotency_key": "africa-guide-live-visual-redesign-20261215",
+  "state_after": "VISUAL_REDESIGN_LIVE_BROWSER_VERIFIED_PROVIDER_PLAYBACK_PENDING",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "GitHub Pages main / https://feelmalawi.com"
+  },
+  "hierarchy": {
+    "portfolio": "SIDE",
+    "project": "africa-guide",
+    "workstream": "Malawi LIVE",
+    "task": "Malawi Alive cinematic redesign"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49476092253",
+    "https://www.eumetsat.int/real-time-imagery/earth-view",
+    "https://www.eumetsat.int/new-satellites-eye-views-europe-and-africa-streaming-online",
+    "https://nasa-gibs.github.io/gibs-api-docs/",
+    "https://github.com/mconforzi/HQ/commit/9c29c2f58a17c46fa69e4d2eb528d4cd0b5713f6"
+  ],
+  "detail": {
+    "release": {
+      "commit": "afc7370e0ff9244c6c4f08e12d42f65c58f7385d",
+      "blob": "9da3c1daa9b5f761b1cef37993b5303a6b9729bd",
+      "pages_run": 49476092253,
+      "public_byte_parity": "PASS JS + both WEBP assets",
+      "public_index_version": "20261215-alive-9da3c1d",
+      "privacy_disclosure": "PASS",
+      "noindex": "PASS"
+    },
+    "camera": {
+      "block_sha256": "25fe86b7a303d309ec49f0819ea9d45c0506d9327f868d6b674edece7e99560c",
+      "existing_block": "byte-identical",
+      "original_section": "present in public browser",
+      "actual_native_playback": "not independently verified"
+    },
+    "design": {
+      "scenes": 5,
+      "old_travel_outlook": "collapsed disclosure",
+      "existing_snapshot_and_clock": "reused",
+      "solar_and_moon": "calculated illustrative diagrams, not live sky",
+      "weather": "16 forecast points with directions, freshness guard and official alerts retained"
+    },
+    "satellite": {
+      "source": "NASA GIBS VIIRS NOAA-21 corrected reflectance",
+      "modis_terra_rejected": "uniform image",
+      "viirs_malawi": "440x957 PNG nonuniform; CORS allow-origin *",
+      "viirs_africa": "950x914 PNG nonuniform",
+      "local_archive_date": "2026-12-14",
+      "asset_blobs": {
+        "live/alive-malawi-20261214.webp": "9f5d74897b22e1dd6b941b8e9a3c26fb2fe17016",
+        "live/alive-africa-20261214.webp": "078823944a5d3d5fb86d0f12b08dbe04ffc61f57"
+      },
+      "source_requests": {
+        "malawi": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG:4326&BBOX=32.4,-17.4,36.4,-8.7&WIDTH=440&HEIGHT=957&FORMAT=image/png&TIME=2026-12-14",
+        "africa": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG:4326&BBOX=-22,-38,58,39&WIDTH=950&HEIGHT=914&FORMAT=image/png&TIME=2026-12-14"
+      },
+      "browser_real_image": "PASS desktop and mobile, nonblank guard",
+      "timeline": "7 frame bounded playback implemented; full sequence not verified",
+      "consent": "existing external-media preference plus visitor action; static same-origin preview on first visit"
+    },
+    "eumetsat": {
+      "stream_id": "U3jRSL3y8Vc",
+      "provider_oembed": "HTTP 200 title/author verified",
+      "embed_permission": "official provider instructions",
+      "player_insertion_and_revocation": "PASS in browser with provider mocked",
+      "native_playback": "NOT_VERIFIED; direct isolated embed Error 153, public embedded browser timeout; original link retained"
+    },
+    "qa": {
+      "candidate": "desktop 1440x900 + mobile 390x844 Chromium PASS",
+      "public": "desktop + mobile PASS, 5 scenes, 16 locations, both local posters loaded, no horizontal overflow, no JS errors, consent revocation, actual NASA image",
+      "native_safari": "NOT_VERIFIED"
+    },
+    "constraints": {
+      "budget_net_usd": 0,
+      "existing_scheduler": "unchanged",
+      "timing_os": "HOLD editorial and social; no new scheduler",
+      "noindex": "preserved",
+      "no_new_engine": true
+    },
+    "mail": "Both project and HQ technical Gmail checked; prior Likoma QA failure superseded by later successful runs; no new matching release failure seen",
+    "alignment": "HQ decision receipt verified; compact project checkpoint sync and mirror to reconcile"
+  },
+  "next_action": "Verify EUMETSAT actual provider playback with normal browser and native iPhone; validate full seven-date sequence; investigate authorized MajeteWatch feed and verified seasonal photography, no fabricated sightings or imagery; preserve existing webcam behavior."
+}
