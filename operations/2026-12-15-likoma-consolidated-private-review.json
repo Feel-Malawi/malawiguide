@@ -1,0 +1,67 @@
+{
+  "event_id": "africa-guide-likoma-private-consolidation-20261215",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-15T05:55:30Z",
+  "actor": "Project operator / TTT",
+  "source": {
+    "kind": "PROJECT_CHAT",
+    "ref": "https://chatgpt.com/space/page_d56b7f0af7f48191819713a9ba31a21c"
+  },
+  "idempotency_key": "africa-guide-likoma-private-consolidation-20261215",
+  "parent_event_id": "africa-guide-likoma-photo-qualification-20261215-24d2f40",
+  "state_after": "PRIVATE_REVIEW_CONSOLIDATED_STATIC_VERIFIED_RELEASE_PENDING",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "Existing Editorial Center private review; metadata-only project receipt"
+  },
+  "hierarchy": {
+    "portfolio": "Feel Africa",
+    "project": "Feel Malawi",
+    "workstream": "Area pages and photography",
+    "task": "Likoma attraction-first master",
+    "action": "Consolidate V4 private guide and V5 structure; remove duplicate placements"
+  },
+  "evidence_refs": [
+    "https://chatgpt.com/space/page_d56b7f0af7f48191819713a9ba31a21c",
+    "https://github.com/Feel-Malawi/malawiguide/commit/67510ebdda4354f81a5e9cf3525df571606efa9a",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49474927019"
+  ],
+  "detail": {
+    "private_preview_sha256": "f4b2789081b29f5b34bc76ca9a06db5a768f128c96223426070dca09bb66c0b6",
+    "private_preview_state": "Saved and read back; static article verification only",
+    "cards": 30,
+    "original_chapters": 11,
+    "faq": 15,
+    "itineraries": 3,
+    "original_sources": 28,
+    "staged_card_photo_references": 14,
+    "missing_card_photos": 16,
+    "distinct_static_image_src_identities": 33,
+    "duplicate_figure_placements_removed": 12,
+    "gallery_entries": 4,
+    "original_hero_images_each_once": true,
+    "secondary_nav_absent": true,
+    "private_approval": "PENDING",
+    "browser_QA": "NOT_VERIFIED for merged private preview",
+    "manifest_reconciliation": {
+      "commit": "67510ebdda4354f81a5e9cf3525df571606efa9a",
+      "origin": "Concurrent project activity, independently verified",
+      "main_source": "508db42d95d6e43f251b88822b01ee310e59da4f",
+      "other_entities_preserved": 109,
+      "main_editorial_assignment_groups_preserved": 5,
+      "prior_QA_URLs_missing": 0,
+      "candidate_urls": 687,
+      "remote_ci": "success"
+    },
+    "full_branch_reconciliation": "NOT_VERIFIED: local attempt lost due to remote sandbox expiration; concurrent commit covers manifest and registry only",
+    "production": "Unchanged by this task; HTTP 200 and noindex observed",
+    "timing_os": "HOLD preserved; no scheduler mutation",
+    "cost": "GitHub organization net Actions cost 0 at latest check; four zero caps prevent further usage",
+    "mirror": "SYNC_PENDING"
+  },
+  "next_action": "Qualify remaining card and gallery imagery, complete accommodation and private review browser/perceptual QA, canonical Master version/approval, full current-main integration and regression. No publication before existing gates."
+}
