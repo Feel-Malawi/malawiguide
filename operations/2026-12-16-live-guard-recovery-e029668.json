@@ -1,0 +1,77 @@
+{
+  "event_id": "africa-guide-live-guard-recovery-20261216-e029668",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-16T07:44:25.626Z",
+  "actor": "Project operator / TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/e02966888d5ce127d923c2754b2cfa3645e5b0cb"
+  },
+  "idempotency_key": "africa-guide-live-guard-recovery-20261216-e029668",
+  "parent_event_id": "africa-guide-live-selected-ttt-20261216-f491e3c",
+  "state_after": "PARTIAL_GUARD_4_OF_4_CANDIDATE_QA_PENDING",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing QA branch and unchanged production"
+  },
+  "hierarchy": {
+    "portfolio": "SIDE. Africa Guide",
+    "project": "Feel Malawi",
+    "workstream": "Malawi LIVE",
+    "task": "Camera controls and visual release recovery"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49744768533",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49745457072",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49746325576",
+    "https://earth.gsfc.nasa.gov/gwm/timeseries/lake000317.10d.2.txt"
+  ],
+  "detail": {
+    "production_live_js_blob": "123e74c5de8f19acca2322280c0629c37fb67617",
+    "qa_branch": "qa/prelaunch-quality-20261212",
+    "latest_candidate": "e02966888d5ce127d923c2754b2cfa3645e5b0cb",
+    "candidate_blob": "560842da9a57b9f72f42470f6206f94169476ebb",
+    "candidate_qa_blob": "28fa23ae68816df538f976c22271b460a89942a8",
+    "guard_attempts": [
+      {
+        "commit": "b727e0ca7e5392d2ac2cdc679a4bd86304e3bdca",
+        "simulated_assertions": 34,
+        "run": 49744768533,
+        "result": "Chromium pointer delivery and details open still fail; WebKit pass"
+      },
+      {
+        "commit": "106715f0ea0a55d9ecfcfdb0f0a15df8e0ae5260",
+        "simulated_assertions": 40,
+        "run": 49745457072,
+        "result": "4/4 browser modes PASS_FIXTURE_TRUSTED_POINTER, 8 to 6 to 8, controls relocated into stable expandable panel before webcams; full browser QA 3/4 due separate EUMETSAT reopen timeout on desktop Chromium"
+      }
+    ],
+    "latest_qa": {
+      "run": 49746325576,
+      "status": "in_progress",
+      "conclusion": null,
+      "change": "Satellite play and close controls separated from iframe; scroll player into view; two open/close cycles; native provider probe moved after independent fixtures; NASA lake CORS probe added"
+    },
+    "preservation": "All eight original camera IDs and player startup function unchanged; latest candidate webcam code identical to 106715f. No production UI release.",
+    "map": "Previous 322 data assertions and four layers/five horizons, browser map and sky pass 4/4; staged",
+    "nasa": "WebKit actual seven dates and automatic sequence verified previously; latest 106715f WebKit autoplay ends at 15 December visible; staged",
+    "eumetsat": "Native attempt in Chrome desktop returned readyState=0, time=0, width=0; not verified; no playback claim",
+    "sightings": "iNaturalist place 7113 HTTP200, 12/12 filtered compatible observation/photo license and attribution, latest date 2026-09-26, not current-day sightings; no images released",
+    "lake": "NASA GWM Sentinel-6A 10-day series 000317, observed 2026-12-09 level 475.38m EGM2008; direct browser access test pending; not navigation data",
+    "weather": "Snapshot 85710c829228941867f4fd64305fce9cb43ea906; fetched 2026-12-15 22:20:30 UTC, model 12:00 UTC, 16/16 hourly coverage, 1168 rows; within freshness gate at check. No duplicate acquisition. Scheduled run 6698db06-f8cc-8324-a3a5-1e0777933be3 still discovery-only; deterministic cutover blocked on private HQ/Gmail runtime gate.",
+    "mirror": "Previous 1652/1652 checkpoint verified; current and preceding new receipt parity not yet verified",
+    "cost": {
+      "github_org_net_usd": 0,
+      "github_personal_net_usd": 0
+    },
+    "noindex": true,
+    "editorial_hold": true,
+    "new_services": 0,
+    "mail": "Technical Gmail checked and failures correlated; HQ clear"
+  },
+  "next_action": "Read completed run 49746325576; release only if qualified full browser acceptance and current production preflight pass; preserve native provider playback as separate unresolved evidence; verify new receipt mirror; solve existing weather runtime authorization and trustworthy camera status without parallel scheduler."
+}
