@@ -94,15 +94,22 @@ const mlCameraConsent=()=>{try{return typeof window.fmExternalMediaPreference===
 const mlCameraMotion=()=>!document.hidden&&mlCameraConsent();
 /* Session-only visibility guard; does not infer standby from YouTube player state. */
 const mlGuardHidden=new Set();
-function mlGuardSet(id,hide){if(hide)mlGuardHidden.add(id);else mlGuardHidden.delete(id);mlCameraQueue()}
+function mlGuardSet(id,hide){if(hide)mlGuardHidden.add(id);else mlGuardHidden.delete(id);mlCameraRefresh();}
 function mlGuardRender(group){
  const hidden=group.views.filter(v=>mlGuardHidden.has(v.cam[1]));
  const sig=hidden.map(v=>v.cam[1]).join('|');
  if(group.guardList.dataset.signature===sig)return;
- group.guardList.dataset.signature=sig;group.guardList.replaceChildren();group.guardList.hidden=!hidden.length;
- if(!hidden.length)return;
- group.guardList.append(el('summary',hidden.length+' hidden camera'+(hidden.length===1?'':'s')));
- for(const v of hidden){const row=el('div',null,'ml-guard-row'),restore=el('button','Restore');restore.type='button';restore.setAttribute('aria-label','Restore '+v.cam[0]);restore.onclick=()=>mlGuardSet(v.cam[1],false);append(row,el('span',v.cam[0]),restore);group.guardList.append(row)}
+ group.guardList.dataset.signature=sig;
+ group.guardList.hidden=!hidden.length;
+ let title=group.guardList.querySelector('summary');
+ if(!title){title=el('summary');group.guardList.append(title)}
+ title.textContent=hidden.length+' hidden camera'+(hidden.length===1?'':'s');
+ for(const row of [...group.guardList.querySelectorAll('[data-ml-restore-id]')])if(!mlGuardHidden.has(row.dataset.mlRestoreId))row.remove();
+ for(const v of hidden){
+  if([...group.guardList.querySelectorAll('[data-ml-restore-id]')].some(row=>row.dataset.mlRestoreId===v.cam[1]))continue;
+  const row=el('div',null,'ml-guard-row'),restore=el('button','Restore');row.dataset.mlRestoreId=v.cam[1];restore.type='button';restore.setAttribute('aria-label','Restore '+v.cam[0]);restore.onclick=e=>{e.preventDefault();e.stopPropagation();mlGuardSet(v.cam[1],false)};append(row,el('span',v.cam[0]),restore);group.guardList.append(row)
+ }
+ if(!hidden.length)group.guardList.open=false;
 }
 
 function mlCameraChoose(on){try{localStorage.setItem('mg4-external-media-consent',on?'true':'false');delete window.fmExternalMediaPreference}catch{window.fmExternalMediaPreference=Boolean(on)};window.dispatchEvent(new Event('fm-external-media-change'));mlCameraRefresh();mlCameraQueue()}
@@ -144,7 +151,7 @@ function mlCameraRefresh(){
  }
 }
 function mlCameraQueue(){if(!mlCameraQueued){mlCameraQueued=true;requestAnimationFrame(mlCameraRefresh)}}
-function mlCameraAdd(group,cam,extra=false){if(group.views.some(v=>v.cam[1]===cam[1]))return;const item=el('article',null,'ml-camera-item'),screen=el('div',null,'ml-camera-screen'),meta=el('div',null,'ml-camera-meta');const view={screen,cam,extra,item};const hide=el('button','Hide');hide.type='button';hide.className='ml-guard-hide';hide.setAttribute('aria-label','Hide '+cam[0]);hide.onclick=()=>mlGuardSet(cam[1],true);const actions=el('div',null,'ml-guard-actions');append(actions,link('Original live stream ↗',cam[2]),hide);append(meta,el('h3',cam[0]),actions);append(item,screen,meta);(extra?group.extraList:group.list).append(item);group.views.push(view);mlCameraObserver?.observe(screen);mlCameraResize?.observe(screen);}
+function mlCameraAdd(group,cam,extra=false){if(group.views.some(v=>v.cam[1]===cam[1]))return;const item=el('article',null,'ml-camera-item'),screen=el('div',null,'ml-camera-screen'),meta=el('div',null,'ml-camera-meta');const view={screen,cam,extra,item};const hide=el('button','Hide');hide.type='button';hide.className='ml-guard-hide';hide.setAttribute('aria-label','Hide '+cam[0]);hide.onclick=e=>{e.preventDefault();e.stopPropagation();mlGuardSet(cam[1],true)};const actions=el('div',null,'ml-guard-actions');append(actions,link('Original live stream ↗',cam[2]),hide);append(meta,el('h3',cam[0]),actions);append(item,screen,meta);(extra?group.extraList:group.list).append(item);group.views.push(view);mlCameraObserver?.observe(screen);mlCameraResize?.observe(screen);}
 
 function mlCameraMount(host){if(host.dataset.mlCameraMounted)return;host.dataset.mlCameraMounted='1';const wrapper=el('div',null,'ml-camera-feed'),list=el('div'),footer=el('div',null,'ml-camera-footer'),controls=el('div',null,'ml-camera-controls');const guardList=el('details',null,'ml-guard-list');guardList.hidden=true;const group={host,list,extraList:list,controls,guardList,views:[],started:false};mlCameraViews.add(group);for(const cam of [...mlCameras,...mlCameraExtras])mlCameraAdd(group,cam);controls.hidden=true;append(footer,el('span','Live streams by Pix African Cams / PixCams · Availability may vary.'),link('Media preferences ↗','https://feelmalawi.com/editorial-policy/#external-media'));append(wrapper,controls,list,guardList,footer);host.replaceChildren(wrapper);mlCameraRefresh();mlCameraQueue();}
 function mlCameraMountFeed(){for(const section of document.querySelectorAll('#app .mg6-live-watch')){const watch=section.closest('.mg7-watch');if(watch){section.classList.add('mg7-live-camera-section');watch.after(section)}if(!section.querySelector('[data-ml-camera-feed]')){const host=el('div');host.dataset.mlCameraFeed='';const heading=el('h2','Malawi, as it happens.');mlCameraTitle(heading);section.replaceChildren(el('span','MALAWI LIVE · Wildlife','mg7-overline'),heading,host);mlCameraMount(host)}}const nav=document.querySelector('#app .editor-nav');if(location.hash.startsWith('#/social')&&nav&&!document.querySelector('#app .ml-camera-social')){const section=el('section',null,'ml-camera-social'),host=el('div'),heading=el('h2','Malawi LIVE');host.dataset.mlCameraFeed='';mlCameraTitle(heading);append(section,heading,host);nav.after(section);mlCameraMount(host)}for(const host of document.querySelectorAll('[data-ml-camera-feed]'))mlCameraMount(host);mlCameraQueue();}
