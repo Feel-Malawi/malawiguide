@@ -1,0 +1,110 @@
+{
+  "event_id": "africa-guide-live-selected-ttt-20261216-f491e3c",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-16T06:30:52.861Z",
+  "actor": "Project operator / TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/f491e3c4778f2d22b66660027be05f8863c2f9aa"
+  },
+  "idempotency_key": "africa-guide-live-selected-ttt-20261216-f491e3c",
+  "parent_event_id": "africa-guide-weather-live-recovery-20261216-00cat",
+  "state_after": "PARTIAL_QA_CANDIDATE_STAGED_PRODUCTION_UNCHANGED",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "Existing GitHub Pages and QA branch"
+  },
+  "hierarchy": {
+    "portfolio": "SIDE. Africa Guide",
+    "project": "Feel Malawi",
+    "workstream": "Malawi LIVE",
+    "task": "Selected residual TTT"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49733741910",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/49734952485",
+    "https://github.com/mconforzi/HQ/actions/runs/49732584686",
+    "https://github.com/mconforzi/HQ/actions/runs/49732584692"
+  ],
+  "detail": {
+    "production_live_js_blob": "123e74c5de8f19acca2322280c0629c37fb67617",
+    "candidate_blob": "3db42d80f65fbe02a519f8527a38ff7e0dbd8e17",
+    "candidate_branch": "qa/prelaunch-quality-20261212",
+    "candidate_commit": "f491e3c4778f2d22b66660027be05f8863c2f9aa",
+    "mirror": {
+      "state": "VERIFIED_PREVIOUS_CHECKPOINT",
+      "source_events": 1652,
+      "matched": 1652,
+      "source_id_digest": "8846ad1202192d37ead5f77d0e53e0122994552e9f1fc9764ad72c974766d263",
+      "receipt_blob": "e3dc1e6d4db8acb194ebd60072e162dddf351968"
+    },
+    "weather": {
+      "state": "FRESH_SNAPSHOT_REUSED_AUTONOMY_BLOCKED",
+      "snapshot_blob": "85710c829228941867f4fd64305fce9cb43ea906",
+      "forecast_fetched_at": "2026-12-15T22:20:30.203142Z",
+      "locations": 16,
+      "records": 1168,
+      "scheduled_run": "6698db06-f8cc-8324-a3a5-1e0777933be3",
+      "scheduler": "Discovery only; no provider execution proof"
+    },
+    "webcams": {
+      "preservation": "byte-identical candidate player block; original eight streams",
+      "standby": "offline detector previously tested 14/14; authorized current frames/status unavailable",
+      "recovery": "blocked by same signal",
+      "manual_guard": "WebKit pass fixture; Chromium desktop hide timeout, Chromium mobile restore timeout; root cause unresolved"
+    },
+    "nasa": {
+      "seven_dates": "2026-12-09 through 2026-12-15; public baseline WebKit desktop and iPhone 7/7",
+      "automatic_candidate": "WebKit desktop reached 2026-12-15 visible and returned to Play 7 days",
+      "production_candidate": "not deployed"
+    },
+    "map": {
+      "layers": 4,
+      "horizons": 5,
+      "locations": 16,
+      "data_assertions_passed": 322,
+      "browser_map_sky_passed": 4,
+      "state": "STAGED"
+    },
+    "planetarium": "Location and time deep link to Stellarium staged, not embedded planetarium",
+    "eumetsat": "Fixture passes in WebKit; native playback unverified; Chromium test stops before native probe",
+    "sightings": "iNaturalist place 7113 and license filtering identified; live probe not reached, no publication",
+    "seasonal": "Registry reviewed; no distinct release-approved season-specific set verified",
+    "lake": "Official level and satellite temperature sources identified; current measurements and navigational conditions not verified",
+    "qa": {
+      "webkit_desktop": "PASS",
+      "webkit_iphone_emulation": "PASS",
+      "chromium_desktop": "FAIL guard hide",
+      "chromium_mobile": "FAIL guard restore",
+      "native_iphone": "NOT_VERIFIED",
+      "public_lighthouse": {
+        "desktop": {
+          "performance": 97,
+          "accessibility": 96,
+          "best_practices": 100,
+          "seo": 69
+        },
+        "mobile": {
+          "performance": 77,
+          "accessibility": 96,
+          "best_practices": 100,
+          "seo": 69,
+          "lcp_ms": 4955.281907348633
+        }
+      }
+    },
+    "budget_github_net_usd": {
+      "organization": 0,
+      "hq": 0
+    },
+    "noindex": true,
+    "editorial_hold": true,
+    "new_services": 0,
+    "mail": "Technical Gmail checked; two QA failure notices correlated to actual runs; HQ query clear"
+  },
+  "next_action": "Isolate Chromium manual guard failure before deployment; test native media independently of guard; verify existing weather runtime access and permitted current camera status; clear distinct seasonal assets and verify real lake measurements; no duplicate acquisition."
+}
