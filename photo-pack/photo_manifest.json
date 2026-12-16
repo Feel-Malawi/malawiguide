@@ -1591,8 +1591,8 @@
       "area_routes": 41,
       "entity_with_candidates": 94,
       "stays_with_candidates": 70,
-      "unique_candidate_urls": 687,
-      "preferred_reviewed": 51,
+      "unique_candidate_urls": 701,
+      "preferred_reviewed": 65,
       "existing_stay_photos": 7,
       "licensed_gallery_photos": 24,
       "rejected_non_subject_references": 7,
@@ -2925,6 +2925,221 @@
             "publication_state": "NOT_RELEASED",
             "download_sha256": "6db4950bdc6ef627698a6246897df4e7c431d5d14abde75bfe8a01b43f05999e",
             "placement_note": "Likoma attraction-first / sailing; source reference only, rights unverified."
+          },
+          {
+            "image_url": "https://africanboutiqueretreats.com/wp-content/uploads/2026/11/Katundu-Workshop.webp",
+            "source_page": "https://africanboutiqueretreats.com/2026/11/20/kaya-mawa-likoma-island/",
+            "caption": "An artisan beneath recycled-glass chandeliers in the Katundu workshop",
+            "source_credit": "Green Safaris / African Boutique Retreats",
+            "resolution_verified": [
+              900,
+              1200
+            ],
+            "download_sha256": "1d38247fd5e6c7cccf302faca2169861106e4c36715f0cebcc30d33e01265b60",
+            "rights_status": "UNVERIFIED",
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "visual_review": "VERIFIED_VISIBLE",
+            "publication_state": "NOT_RELEASED",
+            "placement_note": "Likoma / card/makers; source reference only; public reproduction not approved."
+          },
+          {
+            "image_url": "https://africanboutiqueretreats.com/wp-content/uploads/2026/11/St-Peters-Catherderal-2.webp",
+            "source_page": "https://africanboutiqueretreats.com/2026/11/20/kaya-mawa-likoma-island/",
+            "caption": "E-bike tour at St Peter’s Cathedral on Likoma",
+            "source_credit": "Green Safaris / African Boutique Retreats",
+            "resolution_verified": [
+              1200,
+              800
+            ],
+            "download_sha256": "46fda4500dc2c18ea92fe9d9c4eb945badbe8ed069e0837a1c0672fa69226f55",
+            "rights_status": "UNVERIFIED",
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "visual_review": "VERIFIED_VISIBLE",
+            "publication_state": "NOT_RELEASED",
+            "placement_note": "Likoma / card/cycling; source reference only; public reproduction not approved."
+          },
+          {
+            "image_url": "https://africanboutiqueretreats.com/wp-content/uploads/2026/11/Main-Area-at-Sunset.webp",
+            "source_page": "https://africanboutiqueretreats.com/2026/11/20/kaya-mawa-likoma-island/",
+            "caption": "The lounge at Kaya Mawa overlooking Lake Malawi at sunset",
+            "source_credit": "Green Safaris / African Boutique Retreats",
+            "resolution_verified": [
+              1200,
+              801
+            ],
+            "download_sha256": "b01f05ef63b7bc8a9d753f93f484eeb8f9c7cf1f4e4d1978157cfbf29ee46a75",
+            "rights_status": "UNVERIFIED",
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "visual_review": "VERIFIED_VISIBLE",
+            "publication_state": "NOT_RELEASED",
+            "placement_note": "Likoma / card/sundowners; source reference only; public reproduction not approved."
+          },
+          {
+            "image_url": "https://africanboutiqueretreats.com/wp-content/uploads/2026/11/Kaya-Mawa-2022-299.Mainja-dinner-on-terrace-2.webp",
+            "source_page": "https://africanboutiqueretreats.com/2026/11/20/kaya-mawa-likoma-island/",
+            "caption": "Lantern-lit private dinner on a stone terrace overlooking Lake Malawi at sunset, Kaya Mawa",
+            "source_credit": "Green Safaris / African Boutique Retreats",
+            "resolution_verified": [
+              2000,
+              1333
+            ],
+            "download_sha256": "8ca824ef6a318659742cefc25c2cd99e20f4a038716a3a172f03f25ed2d7b226",
+            "rights_status": "UNVERIFIED",
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "visual_review": "VERIFIED_VISIBLE",
+            "publication_state": "NOT_RELEASED",
+            "placement_note": "Likoma / card/dining; source reference only; public reproduction not approved."
+          },
+          {
+            "image_url": "https://africanboutiqueretreats.com/wp-content/uploads/2026/11/Garden-7.webp",
+            "source_page": "https://africanboutiqueretreats.com/2026/11/20/kaya-mawa-likoma-island/",
+            "caption": "A staff member picking greens in the community garden on Likoma",
+            "source_credit": "Green Safaris / African Boutique Retreats",
+            "resolution_verified": [
+              800,
+              1200
+            ],
+            "download_sha256": "e66f35882b6b79e89d7827634c831fdf3bd19a0b2e3f6e4759e73c75ef369437",
+            "rights_status": "UNVERIFIED",
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "visual_review": "VERIFIED_VISIBLE",
+            "publication_state": "NOT_RELEASED",
+            "placement_note": "Likoma / card/garden; source reference only; public reproduction not approved."
+          },
+          {
+            "image_url": "https://tenayulodge.com/wp-content/uploads/2023/10/PHOTO-2023-09-29-06-34-28.jpg",
+            "source_page": "https://tenayulodge.com/explore/",
+            "caption": "Malipenga dancers on Chizumulu Island",
+            "source_credit": "Tenayu Lodge",
+            "resolution_verified": [
+              1024,
+              683
+            ],
+            "download_sha256": "5b3d757d0e0b90c91e8463031dc6af57f4735a67fdcd7f91ce06ebe05d6cfbe4",
+            "rights_status": "UNVERIFIED",
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "visual_review": "VERIFIED_VISIBLE",
+            "publication_state": "NOT_RELEASED",
+            "placement_note": "Likoma / card/malipenga; source reference only; public reproduction not approved."
+          },
+          {
+            "image_url": "https://i0.wp.com/ianlouisharris.com/wp-content/uploads/2020/12/10318204295_9bf53a0a09_c.jpg?w=800&ssl=1",
+            "source_page": "https://ianlouisharris.com/2013/10/11/another-glorious-day-at-kaya-mawa-likoma-island-malawi-11-october-2013/",
+            "caption": "The shore of Likoma at Kaya Mawa, illustrated travel diary for 11 October 2013",
+            "source_credit": "Ian Louis Harris travel diary",
+            "resolution_verified": [
+              800,
+              600
+            ],
+            "download_sha256": "740e033d2c08a5f0235a3707d922184ffd027dcb1871da9e30e0f81634821a2b",
+            "rights_status": "UNVERIFIED",
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "visual_review": "VERIFIED_VISIBLE",
+            "publication_state": "NOT_RELEASED",
+            "placement_note": "Likoma / card/warm; source reference only; public reproduction not approved."
+          },
+          {
+            "image_url": "https://tenayulodge.com/wp-content/uploads/2023/10/PHOTO-2023-08-29-15-15-19.jpg",
+            "source_page": "https://tenayulodge.com/explore/",
+            "caption": "Stand-up paddling at sunset, Tenayu Lodge’s island activities",
+            "source_credit": "Tenayu Lodge",
+            "rights_status": "UNVERIFIED",
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "visual_review": "VERIFIED_VISIBLE",
+            "publication_state": "NOT_RELEASED",
+            "placement_note": "Likoma / gallery/room; source reference only; public reproduction not approved."
+          },
+          {
+            "image_url": "https://africanboutiqueretreats.com/wp-content/uploads/2026/11/Mainja-4.webp",
+            "source_page": "https://africanboutiqueretreats.com/2026/11/20/kaya-mawa-likoma-island/",
+            "caption": "Mainja plunge pool looking out over Lake Malawi from Kaya Mawa on Likoma",
+            "source_credit": "Green Safaris / African Boutique Retreats",
+            "resolution_verified": [
+              1200,
+              1500
+            ],
+            "download_sha256": "a6c854eb7b95bd52b02e7f6a6560f3f05bf782868efc6d835272302b2ccbd8a2",
+            "rights_status": "UNVERIFIED",
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "visual_review": "VERIFIED_VISIBLE",
+            "publication_state": "NOT_RELEASED",
+            "placement_note": "Likoma / gallery/pool; source reference only; public reproduction not approved."
+          },
+          {
+            "image_url": "https://africanboutiqueretreats.com/wp-content/uploads/2026/11/Likoma-Reforestation-Project.jpg",
+            "source_page": "https://africanboutiqueretreats.com/2026/11/20/kaya-mawa-likoma-island/",
+            "caption": "Tree seedlings in a reforestation nursery on Likoma Island",
+            "source_credit": "Green Safaris / African Boutique Retreats",
+            "resolution_verified": [
+              1586,
+              992
+            ],
+            "download_sha256": "cf7bf61b47bcd562e7c85ddb4aaf514d9c98d0dbef5c7ae3c4599231a6280ca4",
+            "rights_status": "UNVERIFIED",
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "visual_review": "VERIFIED_VISIBLE",
+            "publication_state": "NOT_RELEASED",
+            "placement_note": "Likoma / gallery/nursery; source reference only; public reproduction not approved."
+          },
+          {
+            "image_url": "https://africanboutiqueretreats.com/wp-content/uploads/2026/11/Kaya-Mawa-2022-72.speedboat-1.webp",
+            "source_page": "https://africanboutiqueretreats.com/2026/11/20/kaya-mawa-likoma-island/",
+            "caption": "Kaya Mawa electric speedboat crossing Lake Malawi",
+            "source_credit": "Green Safaris / African Boutique Retreats",
+            "resolution_verified": [
+              1200,
+              675
+            ],
+            "download_sha256": "4b2db7eb3a403b5fd5a51e4a2e50979bd5bea6f46d995ffc0ff3e9e5384aef97",
+            "rights_status": "UNVERIFIED",
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "visual_review": "VERIFIED_VISIBLE",
+            "publication_state": "NOT_RELEASED",
+            "placement_note": "Likoma / gallery/electric-boat; source reference only; public reproduction not approved."
+          },
+          {
+            "image_url": "https://tenayulodge.com/wp-content/uploads/2023/10/Presentation-Lodge-1-1024x768.jpg",
+            "source_page": "https://tenayulodge.com/explore/",
+            "caption": "Boat excursion on Lake Malawi, Tenayu Lodge’s island activities",
+            "source_credit": "Tenayu Lodge",
+            "rights_status": "UNVERIFIED",
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "visual_review": "VERIFIED_VISIBLE",
+            "publication_state": "NOT_RELEASED",
+            "placement_note": "Likoma / gallery/boats; source reference only; public reproduction not approved."
+          },
+          {
+            "image_url": "https://africanboutiqueretreats.com/wp-content/uploads/2026/11/Madimba-1.webp",
+            "source_page": "https://africanboutiqueretreats.com/2026/11/20/kaya-mawa-likoma-island/",
+            "caption": "Madimba room interior at Kaya Mawa on Likoma Island",
+            "source_credit": "Green Safaris / African Boutique Retreats",
+            "resolution_verified": [
+              1200,
+              800
+            ],
+            "download_sha256": "54e61df22b4beb0c5806118212b30b8bff95e7633fdb6969c9d36acda482ec4e",
+            "rights_status": "UNVERIFIED",
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "visual_review": "VERIFIED_VISIBLE",
+            "publication_state": "NOT_RELEASED",
+            "placement_note": "Likoma / stay/kaya-mawa; source reference only; public reproduction not approved."
+          },
+          {
+            "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Chiponde.jpg/960px-Chiponde.jpg",
+            "source_page": "https://commons.wikimedia.org/wiki/File:Chiponde.jpg",
+            "caption": "Chiponde bay, Likoma Island",
+            "source_credit": "fffriendly",
+            "resolution_verified": [
+              960,
+              638
+            ],
+            "declared_license": "CC BY 2.0",
+            "license_evidence_url": "https://creativecommons.org/licenses/by/2.0/",
+            "rights_status": "SOURCE_LICENSE_CONFIRMED",
+            "editorial_selection": "PREFERRED_REFERENCE",
+            "visual_review": "VERIFIED_VISIBLE",
+            "publication_state": "NOT_RELEASED",
+            "placement_note": "Likoma / gallery/chiponde; source reference only; public reproduction not approved."
           }
         ],
         "existing_image": true
