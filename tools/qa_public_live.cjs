@@ -1,5 +1,5 @@
 const assert=require('node:assert/strict');
-const crypto=require('node:crypto');
+const crypto=require('node:crypto');const fs=require('node:fs');const candidate=fs.readFileSync('live/live.js');
 const {chromium,webkit,devices}=require(process.env.RUNNER_TEMP+'/malawi-qa/node_modules/playwright');
 const origin='https://feelmalawi.com/';
 const expected={'':'1baa30276b14e88a9d6d6b6d4b54dcce633f379b','live/live.js':'123e74c5de8f19acca2322280c0629c37fb67617','live/snapshot.json':'85710c829228941867f4fd64305fce9cb43ea906'};
@@ -11,7 +11,7 @@ async function test(mode,engine,opts,launch){
  browser=await engine.launch({headless:true,...launch});const ctx=await browser.newContext(opts);const p=await ctx.newPage();p.setDefaultTimeout(9000);
  for(const path of Object.keys(expected)){const res=await ctx.request.get(origin+path+'?qa=live-final-20261216');assert.equal(res.status(),200);const digest=sha(await res.body());result.checks[path||'homepage']=digest===expected[path]?'EXACT':'SOURCE_CHANGED:'+digest;}
  assert.equal(result.checks['live/live.js'],'EXACT');assert.equal(result.checks['live/snapshot.json'],'EXACT');
- const requested=[];await ctx.route('**/*',r=>{const u=new URL(r.request().url());if(/youtube-nocookie\.com$/.test(u.hostname)){requested.push(u.href);return r.fulfill({status:200,contentType:'text/html',body:'<html>Isolated player fixture</html>'});}if(u.hostname==='gibs.earthdata.nasa.gov'||u.origin===new URL(origin).origin)return r.continue();return r.abort()});
+ const requested=[];let nativeSatellite=false;await ctx.route('**/*',r=>{const u=new URL(r.request().url());if(u.origin===new URL(origin).origin&&u.pathname==='/live/live.js')return r.fulfill({status:200,contentType:'application/javascript',body:candidate});if(nativeSatellite&&u.hostname.endsWith('youtube-nocookie.com')&&u.pathname.includes('U3jRSL3y8Vc'))return r.continue();if(nativeSatellite&&/(^|\.)(youtube\.com|googlevideo\.com|ytimg\.com|gstatic\.com|google\.com|youtube-nocookie\.com)$/.test(u.hostname)&&!u.pathname.startsWith('/embed/'))return r.continue();if(/youtube-nocookie\.com$/.test(u.hostname)){requested.push(u.href);return r.fulfill({status:200,contentType:'text/html',body:'<html>Isolated player fixture</html>'});}if(u.hostname==='gibs.earthdata.nasa.gov'||u.origin===new URL(origin).origin)return r.continue();return r.abort()});
  p.on('pageerror',e=>result.errors.push(String(e)));
  await p.goto(origin+'?qa=live-final-20261216',{waitUntil:'domcontentloaded',timeout:30000});
  const s=p.locator('#app .fm-right-now').first();await s.waitFor({state:'attached'});assert.equal(await s.locator('.rn-scene').count(),5);
@@ -22,20 +22,26 @@ async function test(mode,engine,opts,launch){
  assert(await s.evaluate(n=>n.scrollWidth<=n.clientWidth+2));result.checks.layout='PASS';
  assert.equal(await s.locator('[data-rn-weather-map] g[role=button]').count(),16);
  await s.locator('[data-rn-select]').selectOption('likoma');assert.match(await s.locator('[data-rn-field=sun]').textContent(),/Sunrise/);
- assert.match(await s.locator('[data-rn-field=laketext]').textContent(),/Likoma/);result.checks.mapSolar='PASS';
+ assert.match(await s.locator('[data-rn-field=laketext]').textContent(),/Likoma/);result.checks.mapSolar='PASS';for(const layer of ['temp','wind','rain','cloud']){await s.locator('[data-rn-wx-layer='+layer+']').click();assert.equal(await s.locator('[data-rn-wx-layer='+layer+']').getAttribute('aria-pressed'),'true');assert.equal(await s.locator('[data-rn-weather-map] g[role=button]').count(),16)}for(const hour of [6,12,24,48,0]){await s.locator('[data-rn-wx-hour="'+hour+'"]').click();assert.equal(await s.locator('[data-rn-wx-hour="'+hour+'"]').getAttribute('aria-pressed'),'true')}const sky=new URL(await s.locator('[data-rn-sky-link=now]').getAttribute('href'));assert.equal(sky.searchParams.get('lat'),'-12.06');assert.equal(sky.searchParams.get('lng'),'34.73');assert(sky.searchParams.get('date'));result.checks.mapLayersAndSky='PASS';
  await p.evaluate(()=>{localStorage.setItem('mg4-external-media-consent','true');window.dispatchEvent(new Event('fm-external-media-change'))});
  const cam=p.locator('#app .mg6-live-watch').first();const items=cam.locator('.ml-camera-item');assert.equal(await items.count(),8);await items.first().locator('.ml-camera-screen').scrollIntoViewIfNeeded();
  await p.waitForFunction(()=>document.querySelectorAll('#app .mg6-live-watch .ml-camera-screen iframe').length===8);
- for(const n of [1,2])await items.nth(n).locator('.ml-guard-hide').click();
+ for(const n of [1,2]){await items.nth(n).locator('.ml-guard-hide').click();try{await p.waitForFunction(i=>document.querySelectorAll('#app .mg6-live-watch .ml-camera-item')[i]?.hidden,n,{timeout:6000})}catch(e){result.checks.guardDiagnostic=await items.evaluateAll(ns=>ns.map(n=>({name:n.querySelector('h3')?.textContent,hidden:n.hidden,iframe:!!n.querySelector('iframe')})));throw e}}
  await p.waitForFunction(()=>document.querySelectorAll('#app .mg6-live-watch .ml-camera-screen iframe').length===6);
- const list=cam.locator('.ml-guard-list');await list.locator('summary').click();for(let n=0;n<2;n++)await list.getByRole('button',{name:/Restore/}).first().click();
+ const list=cam.locator('.ml-guard-list');await list.locator('summary').click();for(let n=0;n<2;n++){await list.getByRole('button',{name:/Restore/}).first().click();await p.waitForFunction(count=>document.querySelectorAll('#app .mg6-live-watch .ml-camera-item[hidden]').length===count,1-n)}
  await p.waitForFunction(()=>document.querySelectorAll('#app .mg6-live-watch .ml-camera-screen iframe').length===8);result.checks.manualGuard='PASS_FIXTURE';
  await s.locator('[data-rn-play]').click();await p.waitForFunction(()=>!!document.querySelector('#app .fm-right-now [data-rn-stream] iframe[src*=U3jRSL3y8Vc]'));await s.locator('[data-rn-stop]').click();result.checks.eumetsatPlayer='PASS_FIXTURE_NOT_NATIVE';
- const seq=[];for(let day=7;day>=1;day--){
- await s.locator('[data-rn-offset="'+day+'"]').click();await s.locator('[data-rn-load]').click();
- try{await p.waitForFunction(()=>{const n=document.querySelector('#app .fm-right-now [data-rn-field=satstatus]');return n&&!n.textContent.startsWith('Loading')&&/Requested date|No usable imagery|Image unavailable/.test(n.textContent)},{},{timeout:13000});}catch{}
- seq.push({offset:day,status:await s.locator('[data-rn-field=satstatus]').textContent(),visible:await s.locator('[data-rn-sat-image]').isVisible()});
- }result.checks.nasaSequence=seq;
+
+ if(mode==='webkit-desktop'){
+  await s.locator('[data-rn-animate]').click();await p.waitForFunction(()=>document.querySelector('#app .fm-right-now [data-rn-offset="1"]')?.getAttribute('aria-pressed')==='true',{},{timeout:65000});
+  await p.waitForFunction(()=>{const n=document.querySelector('#app .fm-right-now [data-rn-field=satstatus]');return n&&!n.textContent.startsWith('Loading')},{},{timeout:20000});
+  result.checks.nasaAutomaticSequence={last:await s.locator('[data-rn-field=satstatus]').textContent(),visible:await s.locator('[data-rn-sat-image]').isVisible(),button:await s.locator('[data-rn-animate]').textContent()};
+ }
+ if(mode==='chromium-desktop'){
+  nativeSatellite=true;
+  try{await s.locator('[data-rn-play]').click();const f=s.locator('[data-rn-stream] iframe').contentFrame();const video=f.locator('video').first();await video.waitFor({state:'attached',timeout:12000});const first=await video.evaluate(v=>({ready:v.readyState,time:v.currentTime,width:v.videoWidth}));await p.waitForTimeout(3000);const second=await video.evaluate(v=>({ready:v.readyState,time:v.currentTime,width:v.videoWidth}));result.checks.eumetsatNative={result:second.ready>=2&&second.width>0&&second.time>first.time?'PLAYBACK_VERIFIED':'NOT_VERIFIED',first,second};}catch(e){result.checks.eumetsatNative={result:'NOT_VERIFIED',error:String(e).slice(0,350)}}finally{if(await s.locator('[data-rn-stop]').isVisible())await s.locator('[data-rn-stop]').click();nativeSatellite=false}
+  try{const res=await ctx.request.get('https://api.inaturalist.org/v1/observations?place_id=7113&quality_grade=research&photo_license=cc0%2Ccc-by&order_by=observed_on&order=desc&per_page=12',{timeout:12000});const data=await res.json();const safe=(data.results||[]).filter(o=>o.quality_grade==='research'&&['cc0','cc-by'].includes(o.license_code)&&o.observed_on&&(o.photos||[]).some(p=>['cc0','cc-by'].includes(p.license_code)&&p.attribution&&p.url));result.checks.iNaturalistProbe={http:res.status(),returned:data.results?.length||0,licenceQualified:safe.length,dates:safe.map(o=>o.observed_on).slice(0,6),noImagesPublished:true};}catch(e){result.checks.iNaturalistProbe={result:'NOT_VERIFIED',error:String(e).slice(0,250)}}
+ }
  await p.evaluate(()=>{localStorage.removeItem('mg4-external-media-consent');window.dispatchEvent(new Event('fm-external-media-change'))});await p.waitForFunction(()=>!document.querySelector('#app .ml-camera-screen iframe')&&!document.querySelector('#app .fm-right-now [data-rn-stream] iframe'));assert.equal(await s.locator('[data-rn-sat-image]').getAttribute('src'),null);result.checks.revocation='PASS';assert.equal(result.errors.length,0,result.errors.join('\n'));result.result='PASS';
  await ctx.close();
  }catch(e){result.result='FAIL';result.failure=String(e.stack||e)}finally{await browser?.close();console.log('LIVE_FINAL_QA '+JSON.stringify(result));}return result;
