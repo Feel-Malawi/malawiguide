@@ -3348,16 +3348,20 @@
             "caption": "Chiponde bay, Likoma Island",
             "source_credit": "fffriendly",
             "resolution_verified": [
-              960,
-              638
+              1200,
+              798
             ],
             "declared_license": "CC BY 2.0",
             "license_evidence_url": "https://creativecommons.org/licenses/by/2.0/",
             "rights_status": "SOURCE_LICENSE_CONFIRMED",
             "editorial_selection": "PREFERRED_REFERENCE",
             "visual_review": "VERIFIED_VISIBLE",
-            "publication_state": "NOT_RELEASED",
-            "placement_note": "Likoma / gallery/chiponde; source reference only; public reproduction not approved."
+            "publication_state": "APPROVED_FOR_RELEASE",
+            "placement_note": "Likoma / gallery/chiponde; verified original downloaded 17 December 2026; source SHA1 verified, WebP derivative 1200×798, editorial archival support; included on owner publication request.",
+            "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Chiponde.jpg",
+            "download_sha256": "41cc352e4e015f31b51cd912f0ccf1bbf38a1e2d3d3080f5770e8812395ec33b",
+            "delivery_sha256": "1fc8eaf6085c4030bfc00bc48d8a6da6feabb2ecda285335572545de01f04b02",
+            "verified_delivery_url": "assets/images/quality-first/likoma-chiponde-fffriendly.webp"
           },
           {
             "source_page": "https://greensafaris.com/kaya-mawa/",
@@ -28390,6 +28394,34 @@
           "url": "assets/images/quality-first/area-0-d6916f6e4444.webp",
           "modification": "Converted to WebP; licensed source preview, original full resolution unavailable",
           "sourceDescription": "Exact subject and licence checked on original Flickr source; visually reviewed; delivered preview resolution disclosed",
+          "publication_state": "APPROVED_FOR_RELEASE"
+        },
+        {
+          "id": "likoma-editorial-chiponde",
+          "entity": "likoma-island",
+          "author": "fffriendly",
+          "title": "Chiponde bay, Likoma Island (2006)",
+          "source": "https://commons.wikimedia.org/wiki/File:Chiponde.jpg",
+          "download": "https://upload.wikimedia.org/wikipedia/commons/1/15/Chiponde.jpg",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "deliveredDimensions": [
+            1200,
+            798
+          ],
+          "sourceOriginalDimensions": [
+            1200,
+            798
+          ],
+          "download_sha256": "41cc352e4e015f31b51cd912f0ccf1bbf38a1e2d3d3080f5770e8812395ec33b",
+          "file": "likoma-chiponde-fffriendly.webp",
+          "width": 1200,
+          "height": 798,
+          "sha256": "1fc8eaf6085c4030bfc00bc48d8a6da6feabb2ecda285335572545de01f04b02",
+          "bytes": 141076,
+          "url": "assets/images/quality-first/likoma-chiponde-fffriendly.webp",
+          "modification": "Converted from verified Wikimedia source JPEG to WebP; no upscaling; archival image.",
+          "sourceDescription": "Exact location and CC BY 2.0 confirmed by Wikimedia file record; source SHA1 verified; previously selected private gallery reference.",
           "publication_state": "APPROVED_FOR_RELEASE"
         }
       ],
