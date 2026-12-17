@@ -6,12 +6,13 @@ const expected={'':'1baa30276b14e88a9d6d6b6d4b54dcce633f379b','live/live.js':'12
 const sha=b=>crypto.createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex');
 const modes=[['chromium-desktop',chromium,{viewport:{width:1440,height:900}},{channel:'chrome'}],['chromium-mobile',chromium,{viewport:{width:390,height:844},isMobile:true,hasTouch:true},{channel:'chrome'}],['webkit-desktop',webkit,{viewport:{width:1440,height:900}},{}],['webkit-iphone',webkit,{...devices['iPhone 13']},{}]];
 async function test(mode,engine,opts,launch){
- let browser;const result={mode,checks:{},errors:[]};
+ let browser,p;const result={mode,checks:{},errors:[]};
  try {
- browser=await engine.launch({headless:true,...launch});const ctx=await browser.newContext(opts);const p=await ctx.newPage();p.setDefaultTimeout(15000);await p.addInitScript(()=>{window.__guardEvents=[];document.addEventListener('click',e=>{const b=e.target.closest?.('button,summary');if(!b)return;window.__guardEvents.push({text:b.textContent?.slice(0,70),label:b.getAttribute('aria-label'),trusted:e.isTrusted,hidden:document.hidden,scrollY:window.scrollY});if(window.__guardEvents.length>40)window.__guardEvents.shift()},true)});
+ browser=await engine.launch({headless:true,...launch});const ctx=await browser.newContext(opts);p=await ctx.newPage();p.setDefaultTimeout(15000);await p.addInitScript(()=>{window.__guardEvents=[];document.addEventListener('click',e=>{const b=e.target.closest?.('button,summary');if(!b)return;window.__guardEvents.push({text:b.textContent?.slice(0,70),label:b.getAttribute('aria-label'),trusted:e.isTrusted,hidden:document.hidden,scrollY:window.scrollY});if(window.__guardEvents.length>80)window.__guardEvents.shift()},true)});
  for(const path of Object.keys(expected)){const res=await ctx.request.get(origin+path+'?qa=live-final-20261216');assert.equal(res.status(),200);const digest=sha(await res.body());result.checks[path||'homepage']=digest===expected[path]?'EXACT':'SOURCE_CHANGED:'+digest;}
  assert.equal(result.checks['live/live.js'],'EXACT');assert.equal(result.checks['live/snapshot.json'],'EXACT');
- const requested=[];let nativeSatellite=false;await ctx.route('**/*',r=>{const u=new URL(r.request().url());if(u.origin===new URL(origin).origin&&u.pathname==='/live/live.js')return r.fulfill({status:200,contentType:'application/javascript',body:candidate});if(nativeSatellite&&u.hostname.endsWith('youtube-nocookie.com')&&u.pathname.includes('U3jRSL3y8Vc'))return r.continue();if(nativeSatellite&&/(^|\.)(youtube\.com|googlevideo\.com|ytimg\.com|gstatic\.com|google\.com|youtube-nocookie\.com)$/.test(u.hostname)&&!u.pathname.startsWith('/embed/'))return r.continue();if(/youtube-nocookie\.com$/.test(u.hostname)){requested.push(u.href);return r.fulfill({status:200,contentType:'text/html',body:'<html>Isolated player fixture</html>'});}if(u.hostname==='gibs.earthdata.nasa.gov'||(u.hostname==='earth.gsfc.nasa.gov'&&u.pathname==='/gwm/timeseries/lake000317.10d.2.txt')||u.origin===new URL(origin).origin)return r.continue();return r.abort()});
+ const requested=[];let nativeSatellite=false;
+ const clickStable=async (button)=>{await button.scrollIntoViewIfNeeded();await button.evaluate(async n=>{let previous='',stable=0;const until=performance.now()+2500;while(performance.now()<until){await new Promise(r=>requestAnimationFrame(r));const q=n.getBoundingClientRect();const hit=document.elementFromPoint(q.left+q.width/2,q.top+q.height/2);const current=[q.left,q.top,q.width,q.height,window.scrollY].map(Math.round).join(',');if(current===previous&&(hit===n||n.contains(hit)))stable++;else stable=0;if(stable>=8)return;previous=current;} });await button.click();};await ctx.route('**/*',r=>{const u=new URL(r.request().url());if(u.origin===new URL(origin).origin&&u.pathname==='/live/live.js')return r.fulfill({status:200,contentType:'application/javascript',body:candidate});if(nativeSatellite&&u.hostname.endsWith('youtube-nocookie.com')&&u.pathname.includes('U3jRSL3y8Vc'))return r.continue();if(nativeSatellite&&/(^|\.)(youtube\.com|googlevideo\.com|ytimg\.com|gstatic\.com|google\.com|youtube-nocookie\.com)$/.test(u.hostname)&&!u.pathname.startsWith('/embed/'))return r.continue();if(/youtube-nocookie\.com$/.test(u.hostname)){requested.push(u.href);return r.fulfill({status:200,contentType:'text/html',body:'<html>Isolated player fixture</html>'});}if(u.hostname==='gibs.earthdata.nasa.gov'||(u.hostname==='earth.gsfc.nasa.gov'&&u.pathname==='/gwm/timeseries/lake000317.10d.2.txt')||u.origin===new URL(origin).origin)return r.continue();return r.abort()});
  p.on('pageerror',e=>result.errors.push(String(e)));
  await p.goto(origin+'?qa=live-final-20261216',{waitUntil:'domcontentloaded',timeout:30000});
  const s=p.locator('#app .fm-right-now').first();await s.waitFor({state:'attached'});assert.equal(await s.locator('.rn-scene').count(),5);
@@ -32,18 +33,19 @@ async function test(mode,engine,opts,launch){
  await p.waitForFunction(()=>document.querySelectorAll('#app .mg6-live-watch .ml-camera-screen iframe').length===8);
 
  const list=cam.locator('.ml-guard-list');await list.locator('summary').scrollIntoViewIfNeeded();await list.locator('summary').click();await p.waitForFunction(()=>document.querySelector('#app .mg6-live-watch .ml-guard-list')?.open);
+ for(let cycle=0;cycle<2;cycle++){
  for(const [n,id] of [[1,'s4HYejcrzm4'],[2,'l4BNvBiSWWM']]){
-  const btn=list.locator('[data-ml-camera-id="'+id+'"] button');await btn.click();await p.waitForFunction(i=>document.querySelectorAll('#app .mg6-live-watch .ml-camera-item')[i]?.hidden,n);assert.match(await btn.textContent(),/Restore/);
+  const btn=list.locator('[data-ml-camera-id="'+id+'"] button');await clickStable(btn);await p.waitForFunction(i=>document.querySelectorAll('#app .mg6-live-watch .ml-camera-item')[i]?.hidden,n);assert.match(await btn.textContent(),/Restore/);
  }
  await p.waitForFunction(()=>document.querySelectorAll('#app .mg6-live-watch .ml-camera-screen iframe').length===6);
  for(const [n,id] of [[1,'s4HYejcrzm4'],[2,'l4BNvBiSWWM']]){
-  const btn=list.locator('[data-ml-camera-id="'+id+'"] button');await btn.click();await p.waitForFunction(i=>!document.querySelectorAll('#app .mg6-live-watch .ml-camera-item')[i]?.hidden,n);
+  const btn=list.locator('[data-ml-camera-id="'+id+'"] button');await clickStable(btn);await p.waitForFunction(i=>!document.querySelectorAll('#app .mg6-live-watch .ml-camera-item')[i]?.hidden,n);
  }
  await p.waitForFunction(()=>document.querySelectorAll('#app .mg6-live-watch .ml-camera-screen iframe').length===8);
- assert.match(await list.locator('summary').textContent(),/8\/8 shown/);
- const trace=await p.evaluate(()=>window.__guardEvents);assert.equal(trace.filter(x=>x.trusted&&/^(Hide|Restore) (Majete · Camera 2|Thawale Lodge · Waterhole)$/.test(x.label||'')).length,4);result.checks.manualGuard='PASS_FIXTURE_TRUSTED_POINTER';
+ assert.match(await list.locator('summary').textContent(),/8\/8 shown/);}
+ const trace=await p.evaluate(()=>window.__guardEvents);assert.equal(trace.filter(x=>x.trusted&&/^(Hide|Restore) (Majete · Camera 2|Thawale Lodge · Waterhole)$/.test(x.label||'')).length,8);result.checks.manualGuard='PASS_FIXTURE_TRUSTED_POINTER';
  await list.locator('summary').click();
- for(let attempt=0;attempt<2;attempt++){await s.locator('[data-rn-play]').scrollIntoViewIfNeeded();await s.locator('[data-rn-play]').click();await p.waitForFunction(()=>!!document.querySelector('#app .fm-right-now [data-rn-stream] iframe[src*=U3jRSL3y8Vc]'));await s.locator('[data-rn-stop]').click();await p.waitForFunction(()=>!document.querySelector('#app .fm-right-now [data-rn-stream] iframe'));}result.checks.eumetsatPlayer='PASS_FIXTURE_REOPEN_NOT_NATIVE';
+ for(let attempt=0;attempt<2;attempt++){await clickStable(s.locator('[data-rn-play]'));await p.waitForFunction(()=>!!document.querySelector('#app .fm-right-now [data-rn-stream] iframe[src*=U3jRSL3y8Vc]'));await clickStable(s.locator('[data-rn-stop]'));await p.waitForFunction(()=>!document.querySelector('#app .fm-right-now [data-rn-stream] iframe'));}result.checks.eumetsatPlayer='PASS_FIXTURE_REOPEN_NOT_NATIVE';
 
  if(mode==='webkit-desktop'){
   await s.locator('[data-rn-animate]').click();await p.waitForFunction(()=>document.querySelector('#app .fm-right-now [data-rn-offset="1"]')?.getAttribute('aria-pressed')==='true',{},{timeout:65000});
@@ -56,6 +58,7 @@ async function test(mode,engine,opts,launch){
  }
  await p.evaluate(()=>{localStorage.removeItem('mg4-external-media-consent');window.dispatchEvent(new Event('fm-external-media-change'))});await p.waitForFunction(()=>!document.querySelector('#app .ml-camera-screen iframe')&&!document.querySelector('#app .fm-right-now [data-rn-stream] iframe'));assert.equal(await s.locator('[data-rn-sat-image]').getAttribute('src'),null);result.checks.revocation='PASS';assert.equal(result.errors.length,0,result.errors.join('\n'));result.result='PASS';
  await ctx.close();
- }catch(e){result.result='FAIL';result.failure=String(e.stack||e)}finally{await browser?.close();console.log('LIVE_FINAL_QA '+JSON.stringify(result));}return result;
+ }catch(e){result.result='FAIL';result.failure=String(e.stack||e);try{result.diagnostics=await p.evaluate(()=>({clicks:window.__guardEvents,guard:Array.from(document.querySelectorAll('#app .ml-guard-row')).map(n=>({id:n.dataset.mlCameraId,label:n.querySelector('button')?.getAttribute('aria-label')})),cameraCount:document.querySelectorAll('#app .ml-camera-screen iframe').length,streamCount:document.querySelectorAll('#app [data-rn-stream] iframe').length,viewport:{y:window.scrollY,w:window.innerWidth,h:window.innerHeight},rects:Array.from(document.querySelectorAll('#app [data-rn-play],#app [data-rn-stop]')).map(n=>({text:n.textContent,hidden:n.hidden,rect:n.getBoundingClientRect().toJSON()}))}))}catch{}}finally{await browser?.close();console.log('LIVE_FINAL_QA '+JSON.stringify(result));}return result;
 }
 (async()=>{const results=[];for(const m of modes)results.push(await test(...m));if(results.some(r=>r.result!=='PASS'))process.exitCode=1;})().catch(e=>{console.error(e);process.exit(1)});
+
