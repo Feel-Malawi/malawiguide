@@ -86,3 +86,10 @@
 .area-editorial-clean .area-gallery-item:nth-child(5n+1){grid-column:1/-1}
 .area-editorial-clean .area-gallery-item:nth-child(5n+1) .photo{aspect-ratio:16/9}
 @media(max-width:680px){.area-editorial-clean .area-gallery{grid-template-columns:1fr;gap:12px}.area-editorial-clean .area-gallery-item .photo{aspect-ratio:4/3}}
+
+/* Attraction-first Likoma master. Use the existing tile system and preserve the site header. */
+[data-area-id="likoma-island"] .area-original-link{font-size:12px;line-height:1.4;margin:0 20px 20px}
+[data-area-id="likoma-island"] .area-tile.no-visual .area-tile-visual{min-height:0;aspect-ratio:auto;background:#f4f3ec}
+[data-area-id="likoma-island"] .area-tile.no-visual .area-tile-visual h3{position:static;color:var(--ink,#173e32);padding:24px;text-shadow:none}
+[data-area-id="likoma-island"] #area-reasons .area-tile:not(.no-visual):first-child{grid-column:span 2}
+@media(max-width:680px){[data-area-id="likoma-island"] #area-reasons .area-tile:first-child{grid-column:auto}}
