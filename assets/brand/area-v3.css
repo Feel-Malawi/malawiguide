@@ -93,3 +93,14 @@
 [data-area-id="likoma-island"] .area-tile.no-visual .area-tile-visual h3{position:static;color:var(--ink,#173e32);padding:24px;text-shadow:none}
 [data-area-id="likoma-island"] #area-reasons .area-tile:not(.no-visual):first-child{grid-column:span 2}
 @media(max-width:680px){[data-area-id="likoma-island"] #area-reasons .area-tile:first-child{grid-column:auto}}
+
+/* Likoma: only real photographs enter the photo grid. Text-only details remain readable, not empty image slots. */
+.fm-area-v2[data-area-id="likoma-island"] .area-likoma-photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px);overflow:visible;scroll-snap-type:none;align-items:start;padding-bottom:0}
+.fm-area-v2[data-area-id="likoma-island"] .area-likoma-photo-grid .area-tile{min-width:0;grid-column:auto;align-self:start}
+.fm-area-v2[data-area-id="likoma-island"] .area-likoma-photo-grid .area-tile-visual{aspect-ratio:16/10;min-height:0}
+.fm-area-v2[data-area-id="likoma-island"] .area-likoma-notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px;margin-top:24px;border-top:1px solid #e3e1da}
+.fm-area-v2[data-area-id="likoma-island"] .area-likoma-note{min-width:0;padding:20px 0;border-bottom:1px solid #e3e1da}
+.fm-area-v2[data-area-id="likoma-island"] .area-likoma-note h3{font-size:clamp(20px,2.1vw,28px);line-height:1.15;margin:0 0 8px}
+.fm-area-v2[data-area-id="likoma-island"] .area-likoma-note p{font-size:16px;line-height:1.55;margin:0}
+.fm-area-v2[data-area-id="likoma-island"] .area-original-link{font-size:11px!important;line-height:1.3!important;margin:6px 0 0!important;padding:0!important;color:#67756b}
+@media(max-width:680px){.fm-area-v2[data-area-id="likoma-island"] .area-likoma-photo-grid,.fm-area-v2[data-area-id="likoma-island"] .area-likoma-notes{grid-template-columns:minmax(0,1fr)}.fm-area-v2[data-area-id="likoma-island"] .area-likoma-photo-grid .area-tile-visual{aspect-ratio:4/3}.fm-area-v2[data-area-id="likoma-island"] .area-likoma-photo-grid .area-tile{flex:none}.fm-area-v2[data-area-id="likoma-island"] .area-likoma-notes{margin-top:16px}}
