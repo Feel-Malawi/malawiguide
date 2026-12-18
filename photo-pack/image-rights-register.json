@@ -1651,9 +1651,9 @@
     "Rights requests and personal contact data must never be written to this public repository"
   ],
   "unparsed_maps": [],
-  "record_count": 1417,
+  "record_count": 1418,
   "counts_by_state": {
-    "RECORDED_LICENCE_RECHECK_TERMS": 419,
+    "RECORDED_LICENCE_RECHECK_TERMS": 420,
     "REVIEW_REQUIRED": 175,
     "OWNER_ARCHIVE_RELEASE_RECORDED": 75,
     "ACQUISITION_CANDIDATE_RECHECK": 745,
@@ -6682,18 +6682,18 @@
     },
     {
       "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.0",
-      "asset": "assets/images/quality-first/area-0-d6916f6e4444.webp",
+      "asset": "assets/images/quality-first/likoma-fishermen-gju-2400-85ab6ce33a.webp",
       "title": "Fishing boats on Likoma Island (2026)",
       "credit": "GJU_Malawi",
       "source": "https://www.flickr.com/photos/204672354@N07/55482421133/",
       "licence": "CC BY 4.0",
       "licence_url": "https://creativecommons.org/licenses/by/4.0/deed.en",
-      "modifications": "Converted to WebP; licensed source preview, original full resolution unavailable",
+      "modifications": "Resized licensed 3840 px Wikimedia delivery derivative to responsive WebP; no crop or upscaling.",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance",
-      "mobile_variant": "",
+      "mobile_variant": "assets/images/quality-first/likoma-fishermen-gju-900-17d39f7e41.webp",
       "original_asset": "",
-      "declared_sha256": "d6916f6e4444c31b47954885c530c8e49af1a8e9e00e2006992f7935be9f3483"
+      "declared_sha256": "85ab6ce33ada89189ee1fdcfa0ee3868e630cfa04676c46986eb45d19fc3af03"
     },
     {
       "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.1",
@@ -6784,6 +6784,21 @@
       "mobile_variant": "",
       "original_asset": "",
       "declared_sha256": "0a20ea53bb4ad1a372ef09f5d6cc9d341c79f3a3245fd299901be2418ba900e7"
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.7",
+      "asset": "assets/images/quality-first/likoma-chiponde-fffriendly.webp",
+      "title": "Chiponde bay, Likoma Island (2006)",
+      "credit": "fffriendly",
+      "source": "https://commons.wikimedia.org/wiki/File:Chiponde.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "Converted from verified Wikimedia source JPEG to WebP; no upscaling; archival image.",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": "1fc8eaf6085c4030bfc00bc48d8a6da6feabb2ecda285335572545de01f04b02"
     },
     {
       "reference": "index.html:fmAreaQualityPhotosV3:livingstonia.0",

@@ -2418,10 +2418,13 @@
             ],
             "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "CANDIDATE_REVIEW",
-            "resolution_verified": null,
-            "placement_note": "Macroarea gallery research; exact placement and perceptual duplicate review pending",
-            "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "resolution_verified": [
+              3840,
+              1841
+            ],
+            "placement_note": "Same exact original Flickr source already approved and placed; upgrade delivery resolution only, not a new photo or placement.",
+            "rights_status": "SOURCE_LICENSE_CONFIRMED",
+            "publication_state": "APPROVED_FOR_RELEASE",
             "author": "GJU_Malawi",
             "declared_license": "CC BY 4.0",
             "license_evidence_url": "https://creativecommons.org/licenses/by/4.0",
@@ -2446,7 +2449,9 @@
               "native_original_check": "PENDING_PROVIDER_RATE_LIMIT",
               "publication_clearance": "NOT_INFERRED"
             },
-            "visual_review_scope": "320px source preview decoded and visually inspected; native-file review and final aesthetic scoring pending"
+            "visual_review_scope": "320px source preview decoded and visually inspected; native-file review and final aesthetic scoring pending",
+            "download_sha256": "b8c9b9cb85d0f45d3b37532faf9d2188c0906d3a197a2b7e8c1e41f64aa73768",
+            "verified_delivery_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Likoma_Island_fishermen_in_2026.jpg/3840px-Likoma_Island_fishermen_in_2026.jpg"
           },
           {
             "source_page": "https://commons.wikimedia.org/wiki/File:Shore_Lake_Malawi.jpg",
@@ -28374,27 +28379,31 @@
           "author": "GJU_Malawi",
           "title": "Fishing boats on Likoma Island (2026)",
           "source": "https://www.flickr.com/photos/204672354@N07/55482421133/",
-          "download": "https://live.staticflickr.com/65535/55482421133_3c28e63445_b.jpg",
+          "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Likoma_Island_fishermen_in_2026.jpg/3840px-Likoma_Island_fishermen_in_2026.jpg",
           "license": "CC BY 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.en",
           "deliveredDimensions": [
-            1024,
-            491
+            3840,
+            1841
           ],
           "sourceOriginalDimensions": [
             6000,
             2877
           ],
-          "download_sha256": "03c2f1af266145e4f3c418a670492f554c6490f7047d13232b4cbfa054f11932",
-          "file": "area-0-d6916f6e4444.webp",
-          "width": 1024,
-          "height": 491,
-          "sha256": "d6916f6e4444c31b47954885c530c8e49af1a8e9e00e2006992f7935be9f3483",
-          "bytes": 117802,
-          "url": "assets/images/quality-first/area-0-d6916f6e4444.webp",
-          "modification": "Converted to WebP; licensed source preview, original full resolution unavailable",
-          "sourceDescription": "Exact subject and licence checked on original Flickr source; visually reviewed; delivered preview resolution disclosed",
-          "publication_state": "APPROVED_FOR_RELEASE"
+          "download_sha256": "b8c9b9cb85d0f45d3b37532faf9d2188c0906d3a197a2b7e8c1e41f64aa73768",
+          "file": "likoma-fishermen-gju-2400-85ab6ce33a.webp",
+          "width": 2400,
+          "height": 1151,
+          "sha256": "85ab6ce33ada89189ee1fdcfa0ee3868e630cfa04676c46986eb45d19fc3af03",
+          "bytes": 519190,
+          "url": "assets/images/quality-first/likoma-fishermen-gju-2400-85ab6ce33a.webp",
+          "modification": "Resized licensed 3840 px Wikimedia delivery derivative to responsive WebP; no crop or upscaling.",
+          "sourceDescription": "Same first-party Flickr photo ID 55482421133 as previously approved placement; CC BY 4.0 confirmed by Wikimedia, visual identity checked; full original delivery remains rate-limited.",
+          "publication_state": "APPROVED_FOR_RELEASE",
+          "mobilePath": "assets/images/quality-first/likoma-fishermen-gju-900-17d39f7e41.webp",
+          "mobileWidth": 900,
+          "mobileHeight": 431,
+          "mobile_sha256": "17d39f7e41f252d4172e7e3df7df44b923cbba33404d42fc524349bf30a3b575"
         },
         {
           "id": "likoma-editorial-chiponde",
