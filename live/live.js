@@ -204,7 +204,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button[data-ml-i
 
 function weatherValue(r){const f=r&&exactOfficial(r.id);if(r&&ok(r)&&Number.isFinite(r.current.temp_c))return {text:Math.round(r.current.temp_c)+'°',description:'Forecast · '+cat(r.valid_at||r.observed_at)+' CAT',kind:'forecast',condition:weatherCondition(r.current),wind:Number.isFinite(r.current.wind_kph)?Math.round(r.current.wind_kph)+' km/h '+(r.current.wind_dir||''):''};if(f&&Number.isFinite(f.min_c)&&Number.isFinite(f.max_c))return {text:f.min_c+'–'+f.max_c+'°',description:'Official daily min/max · '+bulletin().forecast_date,kind:'daily',wind:''};return {text:'—',description:'Forecast unavailable',kind:'unavailable',wind:''}}
 function renderHeaderWeather(all){
- for(const [id,t] of summaryCells){const r=all.find(x=>x.id===id),v=weatherValue(r);const label=v.text+(v.kind==='forecast'?' · '+v.condition:'');setWeatherLabel(t,v.text,v.condition,false);t.title=v.text+(v.condition?' · '+v.condition:'')+(v.kind==='forecast'?' · Forecast':'')}
+ for(const [id,t] of summaryCells){const r=all.find(x=>x.id===id),v=weatherValue(r);const label=v.text+(v.kind==='forecast'?' · '+v.condition:'');setWeatherLabel(t,v.text,v.condition,false);t.parentElement.dataset.status=ok(r)?'ok':'none';t.title=v.text+(v.condition?' · '+v.condition:'')+(v.kind==='forecast'?' · Forecast':'')}
  fitHeaderWeather();
  const warning=(snapshot?.alerts?.items||[]).filter(x=>x.title&&x.url&&(!x.expires_at||Date.parse(x.expires_at)>Date.now()));
  ddStatus.textContent=(warning.length?'Weather warning · see full outlook. ':'')+(all.some(ok)?'Select a location for its forecast.':'Local forecasts unavailable. See the official daily outlook.');

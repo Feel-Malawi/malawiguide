@@ -1,0 +1,45 @@
+/* Feel Malawi — review fixes 19 Dec 2026 (home + area template). Layout only: no photo, crop source or caption changed. */
+
+/* Likoma: first "reason" no longer spans two columns, so on phones it cannot create a zero-width column
+   (cards lost their photo and text ran one word per line). */
+html .fm-area-v2[data-area-id="likoma-island"] #area-reasons .area-tile:not(.no-visual):first-child{grid-column:auto}
+
+/* Area template: an odd last photo card takes the full row instead of leaving an empty half-row. */
+html .fm-area-v2 .area-likoma-photo-grid .area-tile:last-child:nth-child(odd){grid-column:1/-1}
+html .fm-area-v2 .area-likoma-photo-grid .area-tile:last-child:nth-child(odd) .area-tile-visual{aspect-ratio:21/9}
+@media(max-width:680px){
+ html .fm-area-v2 .area-likoma-photo-grid .area-tile:last-child:nth-child(odd){grid-column:auto}
+ html .fm-area-v2 .area-likoma-photo-grid .area-tile:last-child:nth-child(odd) .area-tile-visual{aspect-ratio:4/3}
+}
+
+/* Area film block without a poster: compact banner instead of a large empty box. */
+html .fm-area-v2.area-v3 .area-v3-film{min-height:0;aspect-ratio:auto}
+@media(max-width:680px){html .fm-area-v2.area-v3 .area-v3-film{min-height:0;aspect-ratio:auto}}
+
+/* Sources: collapsible list. */
+html .fm-area-v2 .area-sources-box{border-top:1px solid #dedbd1;border-bottom:1px solid #dedbd1;margin:18px 0 24px}
+html .fm-area-v2 .area-sources-box summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700;font-size:14px}
+html .fm-area-v2 .area-sources-box[open] summary{margin-bottom:6px}
+
+/* Weather: hide placeholders while no verified forecast is available (data refresh is a separate task). */
+[title="No verified point forecast available."]{display:none!important}
+html .ml-zone-widget[data-weather-status="unavailable"] > button{display:none}
+html #mg-live-bar .ml-header-cell[data-status="none"]{display:none!important}
+
+/* Home: 14 destinations fill the grid with no empty slot (last row: two wider cards). */
+@media(min-width:681px){
+ html .mg7-destination-track{grid-template-columns:repeat(6,minmax(0,1fr))}
+ html .mg7-destination-track>.mg7-destination{grid-column:span 2}
+ html .mg7-destination-track>.mg7-destination:nth-last-child(2):nth-child(3n+1),
+ html .mg7-destination-track>.mg7-destination:last-child:nth-child(3n+2){grid-column:span 3;aspect-ratio:9/10}
+}
+
+/* Home: Giving Back photos keep 4:3 instead of stretching into tall strips. */
+html #app .fm-give-photo-strip{align-items:start}
+html #app .fm-give-photo-strip img{height:auto!important;aspect-ratio:4/3}
+
+/* Home: empty "Recent local selections" block hidden until it has posts. */
+html .edition-slot:has(> .edition-status:only-of-type):not(:has(.edition-card, article, .edition-grid)){display:none}
+
+/* Footer fine print: links stay inline. */
+html .footer .fine a{display:inline;padding:0}
