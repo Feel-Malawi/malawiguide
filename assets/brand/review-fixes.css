@@ -43,3 +43,9 @@ html .edition-slot:has(> .edition-status:only-of-type):not(:has(.edition-card, a
 
 /* Footer fine print: links stay inline. */
 html .footer .fine a{display:inline;padding:0}
+
+/* Area "Stories" row: text-only story cards no longer stretch to the height of the photo card. */
+html .fm-area-v2 .area-v3-journal{align-items:start}
+html .fm-area-v2 .area-v3-journal .area-tile:not(.no-visual) .area-tile-visual{aspect-ratio:4/5}
+html .fm-area-v2 .area-v3-journal .area-tile.no-visual .area-tile-visual{min-height:0}
+
