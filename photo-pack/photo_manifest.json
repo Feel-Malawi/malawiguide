@@ -1577,6 +1577,696 @@
         "visual_test_verified": false
       },
       "variants": []
+    },
+    {
+      "asset_id": "likoma-owner-20261220-9285",
+      "reference_filename": "IMG_9285",
+      "reference_dimensions": [
+        900,
+        484
+      ],
+      "category": "Likoma Island",
+      "description": "Across the water to the granite islet",
+      "placement_proposed": "Likoma / gallery",
+      "status": "owner_supplied_website_authorized_provenance_review",
+      "source_page": null,
+      "candidate_image_url": "assets/images/quality-first/likoma-owner-20261220-9285.webp",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": "gallery",
+      "rights": {
+        "status": "owner_authorized_website_use_third_party_rights_unverified",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false,
+        "owner_authorization": "Direct image submission and explicit publication instruction, 20 December 2026"
+      },
+      "publication": {
+        "state": "website_release_requested_by_owner",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": [
+        {
+          "path": "assets/images/quality-first/likoma-owner-20261220-9285.webp",
+          "width": 900,
+          "height": 484,
+          "sha256": "7ffd7d4b53fbca833fe59770038a31b13a233ec71bed21d5d7946f9b962642c0"
+        }
+      ]
+    },
+    {
+      "asset_id": "likoma-owner-20261220-9286",
+      "reference_filename": "IMG_9286",
+      "reference_dimensions": [
+        320,
+        500
+      ],
+      "category": "Likoma Island",
+      "description": "Palm trees on a sandy beach",
+      "placement_proposed": "Likoma / gallery",
+      "status": "owner_supplied_website_authorized_provenance_review",
+      "source_page": null,
+      "candidate_image_url": "assets/images/quality-first/likoma-owner-20261220-9286.webp",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": "gallery",
+      "rights": {
+        "status": "owner_authorized_website_use_third_party_rights_unverified",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false,
+        "owner_authorization": "Direct image submission and explicit publication instruction, 20 December 2026"
+      },
+      "publication": {
+        "state": "website_release_requested_by_owner",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": [
+        {
+          "path": "assets/images/quality-first/likoma-owner-20261220-9286.webp",
+          "width": 320,
+          "height": 500,
+          "sha256": "95e362d6a2a20a00595a9bc318ce95e16aea81692e76b5d6a1bf972e5b389f7a"
+        }
+      ]
+    },
+    {
+      "asset_id": "likoma-owner-20261220-9287",
+      "reference_filename": "IMG_9287",
+      "reference_dimensions": [
+        447,
+        447
+      ],
+      "category": "Likoma Island",
+      "description": "A quiet beach and rocky islet",
+      "placement_proposed": "Likoma / gallery",
+      "status": "owner_supplied_website_authorized_provenance_review",
+      "source_page": null,
+      "candidate_image_url": "assets/images/quality-first/likoma-owner-20261220-9287.webp",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": "gallery",
+      "rights": {
+        "status": "owner_authorized_website_use_third_party_rights_unverified",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false,
+        "owner_authorization": "Direct image submission and explicit publication instruction, 20 December 2026"
+      },
+      "publication": {
+        "state": "website_release_requested_by_owner",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": [
+        {
+          "path": "assets/images/quality-first/likoma-owner-20261220-9287.webp",
+          "width": 447,
+          "height": 447,
+          "sha256": "528bdab2ef746fd9a909448f947c0a4049cc7d2f7ea19747d3c98c028d4d2bfe"
+        }
+      ]
+    },
+    {
+      "asset_id": "likoma-owner-20261220-9289",
+      "reference_filename": "IMG_9289",
+      "reference_dimensions": [
+        2000,
+        1125
+      ],
+      "category": "Likoma Island",
+      "description": "Granite island in blue water",
+      "placement_proposed": "Likoma / gallery",
+      "status": "owner_supplied_website_authorized_provenance_review",
+      "source_page": null,
+      "candidate_image_url": "assets/images/quality-first/likoma-owner-20261220-9289.webp",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": "gallery",
+      "rights": {
+        "status": "owner_authorized_website_use_third_party_rights_unverified",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false,
+        "owner_authorization": "Direct image submission and explicit publication instruction, 20 December 2026"
+      },
+      "publication": {
+        "state": "website_release_requested_by_owner",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": [
+        {
+          "path": "assets/images/quality-first/likoma-owner-20261220-9289.webp",
+          "width": 2000,
+          "height": 1125,
+          "sha256": "9991a0653f83d1a6e7e3fa46155859a21c2e17ca2787964650eabc44a173c01f"
+        },
+        {
+          "path": "assets/images/quality-first/likoma-owner-20261220-9289-900.webp",
+          "width": 900,
+          "height": 506,
+          "sha256": "83b15fecfe9478d4510ebaecb7c40e4a9a71dd25847dc4fa77f2d1f971a16c66"
+        }
+      ]
+    },
+    {
+      "asset_id": "likoma-owner-20261220-9291",
+      "reference_filename": "IMG_9291",
+      "reference_dimensions": [
+        1400,
+        788
+      ],
+      "category": "Likoma Island",
+      "description": "Rocky shoreline and turquoise shallows",
+      "placement_proposed": "Likoma / gallery",
+      "status": "owner_supplied_website_authorized_provenance_review",
+      "source_page": null,
+      "candidate_image_url": "assets/images/quality-first/likoma-owner-20261220-9291.webp",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": "gallery",
+      "rights": {
+        "status": "owner_authorized_website_use_third_party_rights_unverified",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false,
+        "owner_authorization": "Direct image submission and explicit publication instruction, 20 December 2026"
+      },
+      "publication": {
+        "state": "website_release_requested_by_owner",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": [
+        {
+          "path": "assets/images/quality-first/likoma-owner-20261220-9291.webp",
+          "width": 1400,
+          "height": 788,
+          "sha256": "2defb282bbf4cea89b84a9b803277ef27453c87eafbd1873a305db5386dbcf35"
+        },
+        {
+          "path": "assets/images/quality-first/likoma-owner-20261220-9291-900.webp",
+          "width": 900,
+          "height": 507,
+          "sha256": "a21489b566d486032c433610ec77a3992b012b455a157315f9e216d7461d0216"
+        }
+      ]
+    },
+    {
+      "asset_id": "likoma-owner-20261220-9292",
+      "reference_filename": "IMG_9292",
+      "reference_dimensions": [
+        960,
+        1349
+      ],
+      "category": "Likoma Island",
+      "description": "Stone cathedral entrance",
+      "placement_proposed": "Likoma / gallery",
+      "status": "owner_supplied_website_authorized_provenance_review",
+      "source_page": null,
+      "candidate_image_url": "assets/images/quality-first/likoma-owner-20261220-9292.webp",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": "gallery",
+      "rights": {
+        "status": "owner_authorized_website_use_third_party_rights_unverified",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false,
+        "owner_authorization": "Direct image submission and explicit publication instruction, 20 December 2026"
+      },
+      "publication": {
+        "state": "website_release_requested_by_owner",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": [
+        {
+          "path": "assets/images/quality-first/likoma-owner-20261220-9292.webp",
+          "width": 960,
+          "height": 1349,
+          "sha256": "d8d1302db85f2daa077ffb1ba99799b63bff86fc2e9dcbce875c4d6585a39e0e"
+        },
+        {
+          "path": "assets/images/quality-first/likoma-owner-20261220-9292-900.webp",
+          "width": 640,
+          "height": 900,
+          "sha256": "680bb071606dcdaed82d9adea6edd686deda6dfdcdefecc02ecf2824d0bfb42b"
+        }
+      ]
+    },
+    {
+      "asset_id": "likoma-owner-20261220-9293",
+      "reference_filename": "IMG_9293",
+      "reference_dimensions": [
+        447,
+        447
+      ],
+      "category": "Likoma Island",
+      "description": "Aerial view of coves and islets",
+      "placement_proposed": "Likoma / gallery",
+      "status": "owner_supplied_website_authorized_provenance_review",
+      "source_page": null,
+      "candidate_image_url": "assets/images/quality-first/likoma-owner-20261220-9293.webp",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": "gallery",
+      "rights": {
+        "status": "owner_authorized_website_use_third_party_rights_unverified",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false,
+        "owner_authorization": "Direct image submission and explicit publication instruction, 20 December 2026"
+      },
+      "publication": {
+        "state": "website_release_requested_by_owner",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": [
+        {
+          "path": "assets/images/quality-first/likoma-owner-20261220-9293.webp",
+          "width": 447,
+          "height": 447,
+          "sha256": "0d4bf42c82b4351a0f5a6908def46ca6576a3e77558d2a7c0466717427ce1047"
+        }
+      ]
+    },
+    {
+      "asset_id": "likoma-owner-20261220-9294",
+      "reference_filename": "IMG_9294",
+      "reference_dimensions": [
+        2000,
+        1125
+      ],
+      "category": "Likoma Island",
+      "description": "A shaded seat above the lake",
+      "placement_proposed": "Likoma / gallery",
+      "status": "owner_supplied_website_authorized_provenance_review",
+      "source_page": null,
+      "candidate_image_url": "assets/images/quality-first/likoma-owner-20261220-9294.webp",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": "gallery",
+      "rights": {
+        "status": "owner_authorized_website_use_third_party_rights_unverified",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false,
+        "owner_authorization": "Direct image submission and explicit publication instruction, 20 December 2026"
+      },
+      "publication": {
+        "state": "website_release_requested_by_owner",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": [
+        {
+          "path": "assets/images/quality-first/likoma-owner-20261220-9294.webp",
+          "width": 2000,
+          "height": 1125,
+          "sha256": "72c6e7d3c66b51bbd356ef31a7c6683169e5ebbb5a94783ee534c8ade8c5626b"
+        },
+        {
+          "path": "assets/images/quality-first/likoma-owner-20261220-9294-900.webp",
+          "width": 900,
+          "height": 506,
+          "sha256": "d7514e744ba9fe604c48d5e6bd31d109d20214874d721654efbf976dea5d6430"
+        }
+      ]
+    },
+    {
+      "asset_id": "likoma-owner-20261220-9295",
+      "reference_filename": "IMG_9295",
+      "reference_dimensions": [
+        2000,
+        1333
+      ],
+      "category": "Likoma Island",
+      "description": "A wide crescent of sand",
+      "placement_proposed": "Likoma / gallery",
+      "status": "owner_supplied_website_authorized_provenance_review",
+      "source_page": null,
+      "candidate_image_url": "assets/images/quality-first/likoma-owner-20261220-9295.webp",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": "gallery",
+      "rights": {
+        "status": "owner_authorized_website_use_third_party_rights_unverified",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false,
+        "owner_authorization": "Direct image submission and explicit publication instruction, 20 December 2026"
+      },
+      "publication": {
+        "state": "website_release_requested_by_owner",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": [
+        {
+          "path": "assets/images/quality-first/likoma-owner-20261220-9295.webp",
+          "width": 2000,
+          "height": 1333,
+          "sha256": "5d6a3e5da560fcb5ac600d46a8da75295f81f079c1be4b11d3ef5cbf1e97d16a"
+        },
+        {
+          "path": "assets/images/quality-first/likoma-owner-20261220-9295-900.webp",
+          "width": 900,
+          "height": 600,
+          "sha256": "f3b2a4c5652f801198ccefce16149f5fe4431c08bd14f51d16c9bbf7fb088df3"
+        }
+      ]
+    },
+    {
+      "asset_id": "likoma-owner-20261220-9296",
+      "reference_filename": "IMG_9296",
+      "reference_dimensions": [
+        1000,
+        900
+      ],
+      "category": "Likoma Island",
+      "description": "Aerial view of lakeside lodgings",
+      "placement_proposed": "Likoma / barefoot-luxury",
+      "status": "owner_supplied_website_authorized_provenance_review",
+      "source_page": null,
+      "candidate_image_url": "assets/images/quality-first/likoma-owner-20261220-9296.webp",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": "barefoot-luxury",
+      "rights": {
+        "status": "owner_authorized_website_use_third_party_rights_unverified",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false,
+        "owner_authorization": "Direct image submission and explicit publication instruction, 20 December 2026"
+      },
+      "publication": {
+        "state": "website_release_requested_by_owner",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": [
+        {
+          "path": "assets/images/quality-first/likoma-owner-20261220-9296.webp",
+          "width": 1000,
+          "height": 900,
+          "sha256": "434de2d83e705175d2e40cd88fde1191f2609ed60c8db47bad71b8bcb528a9c8"
+        },
+        {
+          "path": "assets/images/quality-first/likoma-owner-20261220-9296-900.webp",
+          "width": 900,
+          "height": 810,
+          "sha256": "b6fa8f915a886d9c26638360b3f93bddd03999de957a2e38efa2442c4d73e0c1"
+        }
+      ]
+    },
+    {
+      "asset_id": "likoma-owner-20261220-9297",
+      "reference_filename": "IMG_9297",
+      "reference_dimensions": [
+        563,
+        750
+      ],
+      "category": "Likoma Island",
+      "description": "Aerial view of a rocky shore",
+      "placement_proposed": "Likoma / gallery",
+      "status": "owner_supplied_website_authorized_provenance_review",
+      "source_page": null,
+      "candidate_image_url": "assets/images/quality-first/likoma-owner-20261220-9297.webp",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": "gallery",
+      "rights": {
+        "status": "owner_authorized_website_use_third_party_rights_unverified",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false,
+        "owner_authorization": "Direct image submission and explicit publication instruction, 20 December 2026"
+      },
+      "publication": {
+        "state": "website_release_requested_by_owner",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": [
+        {
+          "path": "assets/images/quality-first/likoma-owner-20261220-9297.webp",
+          "width": 563,
+          "height": 750,
+          "sha256": "42e131bee3c1eed313feab2ae700a09c03e94a475af1f3a7941e735fad281c2d"
+        }
+      ]
+    },
+    {
+      "asset_id": "likoma-owner-20261220-9298",
+      "reference_filename": "IMG_9298",
+      "reference_dimensions": [
+        960,
+        540
+      ],
+      "category": "Likoma Island",
+      "description": "Beach and turquoise peninsula",
+      "placement_proposed": "Likoma / gallery",
+      "status": "owner_supplied_website_authorized_provenance_review",
+      "source_page": null,
+      "candidate_image_url": "assets/images/quality-first/likoma-owner-20261220-9298.webp",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": "gallery",
+      "rights": {
+        "status": "owner_authorized_website_use_third_party_rights_unverified",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false,
+        "owner_authorization": "Direct image submission and explicit publication instruction, 20 December 2026"
+      },
+      "publication": {
+        "state": "website_release_requested_by_owner",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": [
+        {
+          "path": "assets/images/quality-first/likoma-owner-20261220-9298.webp",
+          "width": 960,
+          "height": 540,
+          "sha256": "10f96aa82edfed565fef1a59b03fe7fea989fc044250b4927ab7226fad5cad4d"
+        },
+        {
+          "path": "assets/images/quality-first/likoma-owner-20261220-9298-900.webp",
+          "width": 900,
+          "height": 506,
+          "sha256": "12ee6a816639529fc7ffd66f0c57de54e70688c03f4b8f4b7ff970e59711b40e"
+        }
+      ]
+    },
+    {
+      "asset_id": "likoma-owner-20261220-9299",
+      "reference_filename": "IMG_9299",
+      "reference_dimensions": [
+        2000,
+        1499
+      ],
+      "category": "Likoma Island",
+      "description": "The granite islet from above",
+      "placement_proposed": "Likoma / gallery",
+      "status": "owner_supplied_website_authorized_provenance_review",
+      "source_page": null,
+      "candidate_image_url": "assets/images/quality-first/likoma-owner-20261220-9299.webp",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": "gallery",
+      "rights": {
+        "status": "owner_authorized_website_use_third_party_rights_unverified",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false,
+        "owner_authorization": "Direct image submission and explicit publication instruction, 20 December 2026"
+      },
+      "publication": {
+        "state": "website_release_requested_by_owner",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": [
+        {
+          "path": "assets/images/quality-first/likoma-owner-20261220-9299.webp",
+          "width": 2000,
+          "height": 1499,
+          "sha256": "8876e2c402b80fda67eb4996b44350205067639e418fd55b9ac342b9a2a29c25"
+        },
+        {
+          "path": "assets/images/quality-first/likoma-owner-20261220-9299-900.webp",
+          "width": 900,
+          "height": 675,
+          "sha256": "07cb30779c7761aa101f165d5e46546bd250817ba0ea0f7aa0a39eaffa77de23"
+        }
+      ]
+    },
+    {
+      "asset_id": "likoma-owner-20261220-9300",
+      "reference_filename": "IMG_9300",
+      "reference_dimensions": [
+        1499,
+        1000
+      ],
+      "category": "Likoma Island",
+      "description": "Footbridge over crystal water",
+      "placement_proposed": "Likoma / gallery",
+      "status": "owner_supplied_website_authorized_provenance_review",
+      "source_page": null,
+      "candidate_image_url": "assets/images/quality-first/likoma-owner-20261220-9300.webp",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": "gallery",
+      "rights": {
+        "status": "owner_authorized_website_use_third_party_rights_unverified",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false,
+        "owner_authorization": "Direct image submission and explicit publication instruction, 20 December 2026"
+      },
+      "publication": {
+        "state": "website_release_requested_by_owner",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": [
+        {
+          "path": "assets/images/quality-first/likoma-owner-20261220-9300.webp",
+          "width": 1499,
+          "height": 1000,
+          "sha256": "b9c949a12187bbb6aa876200f80b4fac72b2d03d0a4a453a1799a83592cf50b9"
+        },
+        {
+          "path": "assets/images/quality-first/likoma-owner-20261220-9300-900.webp",
+          "width": 900,
+          "height": 600,
+          "sha256": "39970b2f62266e69d6d22f33e93255f76b0fb6cf8d7bbbd312e7036272fab2ec"
+        }
+      ]
+    },
+    {
+      "asset_id": "likoma-owner-20261220-9301",
+      "reference_filename": "IMG_9301",
+      "reference_dimensions": [
+        1220,
+        800
+      ],
+      "category": "Likoma Island",
+      "description": "Dinner by the water at sunset",
+      "placement_proposed": "Likoma / dining",
+      "status": "owner_supplied_website_authorized_provenance_review",
+      "source_page": null,
+      "candidate_image_url": "assets/images/quality-first/likoma-owner-20261220-9301.webp",
+      "native_dimensions": null,
+      "original_file_local": null,
+      "original_sha256": null,
+      "identity_verified": false,
+      "location_verified": false,
+      "authenticity_verified": false,
+      "placement_confirmed": "dining",
+      "rights": {
+        "status": "owner_authorized_website_use_third_party_rights_unverified",
+        "license": null,
+        "author": null,
+        "evidence_url": null,
+        "commercial_and_web_reuse_verified": false,
+        "owner_authorization": "Direct image submission and explicit publication instruction, 20 December 2026"
+      },
+      "publication": {
+        "state": "website_release_requested_by_owner",
+        "commit": null,
+        "visual_test_verified": false
+      },
+      "variants": [
+        {
+          "path": "assets/images/quality-first/likoma-owner-20261220-9301.webp",
+          "width": 1220,
+          "height": 800,
+          "sha256": "de57c87ab2134e772df6af29cb56f74626166d3d2b8a9bbba1339af44c971dd7"
+        },
+        {
+          "path": "assets/images/quality-first/likoma-owner-20261220-9301-900.webp",
+          "width": 900,
+          "height": 590,
+          "sha256": "de3938db4bd4d58488d2292c8771facbf9f9b52bda1bb284ac6859c89b1e801f"
+        }
+      ]
     }
   ],
   "quality_first_research": {
@@ -29644,6 +30334,28 @@
           "OWNER_AGREEMENT_REQUIRED": 3
         },
         "scope": "Local merge candidate only. No public release, no new registry."
+      },
+      "likoma_owner_contribution_20261220": {
+        "count": 15,
+        "source": "Direct user contribution and explicit owner website authorization; provenance and third-party rights not independently verified",
+        "ids": [
+          "likoma-owner-20261220-9285",
+          "likoma-owner-20261220-9286",
+          "likoma-owner-20261220-9287",
+          "likoma-owner-20261220-9289",
+          "likoma-owner-20261220-9291",
+          "likoma-owner-20261220-9292",
+          "likoma-owner-20261220-9293",
+          "likoma-owner-20261220-9294",
+          "likoma-owner-20261220-9295",
+          "likoma-owner-20261220-9296",
+          "likoma-owner-20261220-9297",
+          "likoma-owner-20261220-9298",
+          "likoma-owner-20261220-9299",
+          "likoma-owner-20261220-9300",
+          "likoma-owner-20261220-9301"
+        ],
+        "scope": "Existing website only; Timing OS HOLD; noindex retained; no new scheduler or registry"
       }
     },
     "editorial_assignments": {
@@ -30969,7 +31681,28 @@
             "publication_state": "REFERENCE"
           }
         },
-        "scope": "Likoma master only; hero preserved; public reproduction not inferred from links; no duplicate assets released"
+        "scope": "Likoma master only; hero preserved; public reproduction not inferred from links; no duplicate assets released",
+        "owner_contribution_20261220": {
+          "placements": {
+            "likoma-owner-20261220-9285": "gallery",
+            "likoma-owner-20261220-9286": "gallery",
+            "likoma-owner-20261220-9287": "gallery",
+            "likoma-owner-20261220-9289": "gallery",
+            "likoma-owner-20261220-9291": "gallery",
+            "likoma-owner-20261220-9292": "gallery",
+            "likoma-owner-20261220-9293": "gallery",
+            "likoma-owner-20261220-9294": "gallery",
+            "likoma-owner-20261220-9295": "gallery",
+            "likoma-owner-20261220-9296": "barefoot-luxury",
+            "likoma-owner-20261220-9297": "gallery",
+            "likoma-owner-20261220-9298": "gallery",
+            "likoma-owner-20261220-9299": "gallery",
+            "likoma-owner-20261220-9300": "gallery",
+            "likoma-owner-20261220-9301": "dining"
+          },
+          "source": "Direct owner contribution; website only",
+          "editorial_distribution": "HOLD"
+        }
       }
     }
   }

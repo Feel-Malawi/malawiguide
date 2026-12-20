@@ -515,6 +515,141 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
+      "asset_key": "assets/images/quality-first/likoma-owner-20261220-9285.webp",
+      "references": [
+        "index.html:fmAreaQualityPhotosV3:likoma-island.8",
+        "photo-pack/photo_manifest.json:likoma-owner-20261220-9285"
+      ],
+      "candidate_references": 1,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/likoma-owner-20261220-9286.webp",
+      "references": [
+        "index.html:fmAreaQualityPhotosV3:likoma-island.9",
+        "photo-pack/photo_manifest.json:likoma-owner-20261220-9286"
+      ],
+      "candidate_references": 1,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/likoma-owner-20261220-9287.webp",
+      "references": [
+        "index.html:fmAreaQualityPhotosV3:likoma-island.10",
+        "photo-pack/photo_manifest.json:likoma-owner-20261220-9287"
+      ],
+      "candidate_references": 1,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/likoma-owner-20261220-9289.webp",
+      "references": [
+        "index.html:fmAreaQualityPhotosV3:likoma-island.11",
+        "photo-pack/photo_manifest.json:likoma-owner-20261220-9289"
+      ],
+      "candidate_references": 1,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/likoma-owner-20261220-9291.webp",
+      "references": [
+        "index.html:fmAreaQualityPhotosV3:likoma-island.12",
+        "photo-pack/photo_manifest.json:likoma-owner-20261220-9291"
+      ],
+      "candidate_references": 1,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/likoma-owner-20261220-9292.webp",
+      "references": [
+        "index.html:fmAreaQualityPhotosV3:likoma-island.13",
+        "photo-pack/photo_manifest.json:likoma-owner-20261220-9292"
+      ],
+      "candidate_references": 1,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/likoma-owner-20261220-9293.webp",
+      "references": [
+        "index.html:fmAreaQualityPhotosV3:likoma-island.14",
+        "photo-pack/photo_manifest.json:likoma-owner-20261220-9293"
+      ],
+      "candidate_references": 1,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/likoma-owner-20261220-9294.webp",
+      "references": [
+        "index.html:fmAreaQualityPhotosV3:likoma-island.15",
+        "photo-pack/photo_manifest.json:likoma-owner-20261220-9294"
+      ],
+      "candidate_references": 1,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/likoma-owner-20261220-9295.webp",
+      "references": [
+        "index.html:fmAreaQualityPhotosV3:likoma-island.16",
+        "photo-pack/photo_manifest.json:likoma-owner-20261220-9295"
+      ],
+      "candidate_references": 1,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/likoma-owner-20261220-9296.webp",
+      "references": [
+        "index.html:fmAreaQualityPhotosV3:likoma-island.17",
+        "photo-pack/photo_manifest.json:likoma-owner-20261220-9296"
+      ],
+      "candidate_references": 1,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/likoma-owner-20261220-9297.webp",
+      "references": [
+        "index.html:fmAreaQualityPhotosV3:likoma-island.18",
+        "photo-pack/photo_manifest.json:likoma-owner-20261220-9297"
+      ],
+      "candidate_references": 1,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/likoma-owner-20261220-9298.webp",
+      "references": [
+        "index.html:fmAreaQualityPhotosV3:likoma-island.19",
+        "photo-pack/photo_manifest.json:likoma-owner-20261220-9298"
+      ],
+      "candidate_references": 1,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/likoma-owner-20261220-9299.webp",
+      "references": [
+        "index.html:fmAreaQualityPhotosV3:likoma-island.20",
+        "photo-pack/photo_manifest.json:likoma-owner-20261220-9299"
+      ],
+      "candidate_references": 1,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/likoma-owner-20261220-9300.webp",
+      "references": [
+        "index.html:fmAreaQualityPhotosV3:likoma-island.21",
+        "photo-pack/photo_manifest.json:likoma-owner-20261220-9300"
+      ],
+      "candidate_references": 1,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/likoma-owner-20261220-9301.webp",
+      "references": [
+        "index.html:fmAreaQualityPhotosV3:likoma-island.22",
+        "photo-pack/photo_manifest.json:likoma-owner-20261220-9301"
+      ],
+      "candidate_references": 1,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
       "asset_key": "assets/images/tribal/heritage-photo-01.webp",
       "references": [
         "culture/the-unseen/index.html:figure:17:image:1",
@@ -1651,12 +1786,12 @@
     "Rights requests and personal contact data must never be written to this public repository"
   ],
   "unparsed_maps": [],
-  "record_count": 1418,
+  "record_count": 1448,
   "counts_by_state": {
     "RECORDED_LICENCE_RECHECK_TERMS": 420,
-    "REVIEW_REQUIRED": 175,
+    "REVIEW_REQUIRED": 190,
     "OWNER_ARCHIVE_RELEASE_RECORDED": 75,
-    "ACQUISITION_CANDIDATE_RECHECK": 745,
+    "ACQUISITION_CANDIDATE_RECHECK": 760,
     "RESTRICTED_REVIEW": 3
   },
   "records": [
@@ -6711,6 +6846,156 @@
       "declared_sha256": "1489cd831ff3e924d7f298126bb5d16ab50523b2307108c72ef6e284cf94181c"
     },
     {
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.10",
+      "asset": "assets/images/quality-first/likoma-owner-20261220-9287.webp",
+      "title": "A quiet beach and rocky islet",
+      "credit": "Owner-supplied photograph; original creator not verified",
+      "source": "",
+      "licence": "Website use authorized by contributor; third-party rights not independently verified",
+      "licence_url": "",
+      "modifications": "WebP conversion; responsive derivative where applicable",
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": "528bdab2ef746fd9a909448f947c0a4049cc7d2f7ea19747d3c98c028d4d2bfe"
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.11",
+      "asset": "assets/images/quality-first/likoma-owner-20261220-9289.webp",
+      "title": "Granite island in blue water",
+      "credit": "Owner-supplied photograph; original creator not verified",
+      "source": "",
+      "licence": "Website use authorized by contributor; third-party rights not independently verified",
+      "licence_url": "",
+      "modifications": "WebP conversion; responsive derivative where applicable",
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "assets/images/quality-first/likoma-owner-20261220-9289-900.webp",
+      "original_asset": "",
+      "declared_sha256": "9991a0653f83d1a6e7e3fa46155859a21c2e17ca2787964650eabc44a173c01f"
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.12",
+      "asset": "assets/images/quality-first/likoma-owner-20261220-9291.webp",
+      "title": "Rocky shoreline and turquoise shallows",
+      "credit": "Owner-supplied photograph; original creator not verified",
+      "source": "",
+      "licence": "Website use authorized by contributor; third-party rights not independently verified",
+      "licence_url": "",
+      "modifications": "WebP conversion; responsive derivative where applicable",
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "assets/images/quality-first/likoma-owner-20261220-9291-900.webp",
+      "original_asset": "",
+      "declared_sha256": "2defb282bbf4cea89b84a9b803277ef27453c87eafbd1873a305db5386dbcf35"
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.13",
+      "asset": "assets/images/quality-first/likoma-owner-20261220-9292.webp",
+      "title": "Stone cathedral entrance",
+      "credit": "Owner-supplied photograph; original creator not verified",
+      "source": "",
+      "licence": "Website use authorized by contributor; third-party rights not independently verified",
+      "licence_url": "",
+      "modifications": "WebP conversion; responsive derivative where applicable",
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "assets/images/quality-first/likoma-owner-20261220-9292-900.webp",
+      "original_asset": "",
+      "declared_sha256": "d8d1302db85f2daa077ffb1ba99799b63bff86fc2e9dcbce875c4d6585a39e0e"
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.14",
+      "asset": "assets/images/quality-first/likoma-owner-20261220-9293.webp",
+      "title": "Aerial view of coves and islets",
+      "credit": "Owner-supplied photograph; original creator not verified",
+      "source": "",
+      "licence": "Website use authorized by contributor; third-party rights not independently verified",
+      "licence_url": "",
+      "modifications": "WebP conversion; responsive derivative where applicable",
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": "0d4bf42c82b4351a0f5a6908def46ca6576a3e77558d2a7c0466717427ce1047"
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.15",
+      "asset": "assets/images/quality-first/likoma-owner-20261220-9294.webp",
+      "title": "A shaded seat above the lake",
+      "credit": "Owner-supplied photograph; original creator not verified",
+      "source": "",
+      "licence": "Website use authorized by contributor; third-party rights not independently verified",
+      "licence_url": "",
+      "modifications": "WebP conversion; responsive derivative where applicable",
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "assets/images/quality-first/likoma-owner-20261220-9294-900.webp",
+      "original_asset": "",
+      "declared_sha256": "72c6e7d3c66b51bbd356ef31a7c6683169e5ebbb5a94783ee534c8ade8c5626b"
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.16",
+      "asset": "assets/images/quality-first/likoma-owner-20261220-9295.webp",
+      "title": "A wide crescent of sand",
+      "credit": "Owner-supplied photograph; original creator not verified",
+      "source": "",
+      "licence": "Website use authorized by contributor; third-party rights not independently verified",
+      "licence_url": "",
+      "modifications": "WebP conversion; responsive derivative where applicable",
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "assets/images/quality-first/likoma-owner-20261220-9295-900.webp",
+      "original_asset": "",
+      "declared_sha256": "5d6a3e5da560fcb5ac600d46a8da75295f81f079c1be4b11d3ef5cbf1e97d16a"
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.17",
+      "asset": "assets/images/quality-first/likoma-owner-20261220-9296.webp",
+      "title": "Aerial view of lakeside lodgings",
+      "credit": "Owner-supplied photograph; original creator not verified",
+      "source": "",
+      "licence": "Website use authorized by contributor; third-party rights not independently verified",
+      "licence_url": "",
+      "modifications": "WebP conversion; responsive derivative where applicable",
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "assets/images/quality-first/likoma-owner-20261220-9296-900.webp",
+      "original_asset": "",
+      "declared_sha256": "434de2d83e705175d2e40cd88fde1191f2609ed60c8db47bad71b8bcb528a9c8"
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.18",
+      "asset": "assets/images/quality-first/likoma-owner-20261220-9297.webp",
+      "title": "Aerial view of a rocky shore",
+      "credit": "Owner-supplied photograph; original creator not verified",
+      "source": "",
+      "licence": "Website use authorized by contributor; third-party rights not independently verified",
+      "licence_url": "",
+      "modifications": "WebP conversion; responsive derivative where applicable",
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": "42e131bee3c1eed313feab2ae700a09c03e94a475af1f3a7941e735fad281c2d"
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.19",
+      "asset": "assets/images/quality-first/likoma-owner-20261220-9298.webp",
+      "title": "Beach and turquoise peninsula",
+      "credit": "Owner-supplied photograph; original creator not verified",
+      "source": "",
+      "licence": "Website use authorized by contributor; third-party rights not independently verified",
+      "licence_url": "",
+      "modifications": "WebP conversion; responsive derivative where applicable",
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "assets/images/quality-first/likoma-owner-20261220-9298-900.webp",
+      "original_asset": "",
+      "declared_sha256": "10f96aa82edfed565fef1a59b03fe7fea989fc044250b4927ab7226fad5cad4d"
+    },
+    {
       "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.2",
       "asset": "assets/images/quality-first/likoma-aerodrome-gju.webp",
       "title": "Likoma Island aerodrome",
@@ -6724,6 +7009,51 @@
       "mobile_variant": "",
       "original_asset": "",
       "declared_sha256": "615baf1479218d8907d0ac9d4119982848ebbfb5a0d142db8200e5c745c5002a"
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.20",
+      "asset": "assets/images/quality-first/likoma-owner-20261220-9299.webp",
+      "title": "The granite islet from above",
+      "credit": "Owner-supplied photograph; original creator not verified",
+      "source": "",
+      "licence": "Website use authorized by contributor; third-party rights not independently verified",
+      "licence_url": "",
+      "modifications": "WebP conversion; responsive derivative where applicable",
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "assets/images/quality-first/likoma-owner-20261220-9299-900.webp",
+      "original_asset": "",
+      "declared_sha256": "8876e2c402b80fda67eb4996b44350205067639e418fd55b9ac342b9a2a29c25"
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.21",
+      "asset": "assets/images/quality-first/likoma-owner-20261220-9300.webp",
+      "title": "Footbridge over crystal water",
+      "credit": "Owner-supplied photograph; original creator not verified",
+      "source": "",
+      "licence": "Website use authorized by contributor; third-party rights not independently verified",
+      "licence_url": "",
+      "modifications": "WebP conversion; responsive derivative where applicable",
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "assets/images/quality-first/likoma-owner-20261220-9300-900.webp",
+      "original_asset": "",
+      "declared_sha256": "b9c949a12187bbb6aa876200f80b4fac72b2d03d0a4a453a1799a83592cf50b9"
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.22",
+      "asset": "assets/images/quality-first/likoma-owner-20261220-9301.webp",
+      "title": "Dinner by the water at sunset",
+      "credit": "Owner-supplied photograph; original creator not verified",
+      "source": "",
+      "licence": "Website use authorized by contributor; third-party rights not independently verified",
+      "licence_url": "",
+      "modifications": "WebP conversion; responsive derivative where applicable",
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "assets/images/quality-first/likoma-owner-20261220-9301-900.webp",
+      "original_asset": "",
+      "declared_sha256": "de57c87ab2134e772df6af29cb56f74626166d3d2b8a9bbba1339af44c971dd7"
     },
     {
       "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.3",
@@ -6799,6 +7129,36 @@
       "mobile_variant": "",
       "original_asset": "",
       "declared_sha256": "1fc8eaf6085c4030bfc00bc48d8a6da6feabb2ecda285335572545de01f04b02"
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.8",
+      "asset": "assets/images/quality-first/likoma-owner-20261220-9285.webp",
+      "title": "Across the water to the granite islet",
+      "credit": "Owner-supplied photograph; original creator not verified",
+      "source": "",
+      "licence": "Website use authorized by contributor; third-party rights not independently verified",
+      "licence_url": "",
+      "modifications": "WebP conversion; responsive derivative where applicable",
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": "7ffd7d4b53fbca833fe59770038a31b13a233ec71bed21d5d7946f9b962642c0"
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.9",
+      "asset": "assets/images/quality-first/likoma-owner-20261220-9286.webp",
+      "title": "Palm trees on a sandy beach",
+      "credit": "Owner-supplied photograph; original creator not verified",
+      "source": "",
+      "licence": "Website use authorized by contributor; third-party rights not independently verified",
+      "licence_url": "",
+      "modifications": "WebP conversion; responsive derivative where applicable",
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": "95e362d6a2a20a00595a9bc318ce95e16aea81692e76b5d6a1bf972e5b389f7a"
     },
     {
       "reference": "index.html:fmAreaQualityPhotosV3:livingstonia.0",
@@ -10329,6 +10689,186 @@
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
       "recorded_candidate_status": "matched_rights_pending",
+      "evidence_scope": "Prior candidate record; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:likoma-owner-20261220-9285",
+      "asset": "assets/images/quality-first/likoma-owner-20261220-9285.webp",
+      "title": "Across the water to the granite islet",
+      "credit": "",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "owner_supplied_website_authorized_provenance_review",
+      "evidence_scope": "Prior candidate record; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:likoma-owner-20261220-9286",
+      "asset": "assets/images/quality-first/likoma-owner-20261220-9286.webp",
+      "title": "Palm trees on a sandy beach",
+      "credit": "",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "owner_supplied_website_authorized_provenance_review",
+      "evidence_scope": "Prior candidate record; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:likoma-owner-20261220-9287",
+      "asset": "assets/images/quality-first/likoma-owner-20261220-9287.webp",
+      "title": "A quiet beach and rocky islet",
+      "credit": "",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "owner_supplied_website_authorized_provenance_review",
+      "evidence_scope": "Prior candidate record; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:likoma-owner-20261220-9289",
+      "asset": "assets/images/quality-first/likoma-owner-20261220-9289.webp",
+      "title": "Granite island in blue water",
+      "credit": "",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "owner_supplied_website_authorized_provenance_review",
+      "evidence_scope": "Prior candidate record; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:likoma-owner-20261220-9291",
+      "asset": "assets/images/quality-first/likoma-owner-20261220-9291.webp",
+      "title": "Rocky shoreline and turquoise shallows",
+      "credit": "",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "owner_supplied_website_authorized_provenance_review",
+      "evidence_scope": "Prior candidate record; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:likoma-owner-20261220-9292",
+      "asset": "assets/images/quality-first/likoma-owner-20261220-9292.webp",
+      "title": "Stone cathedral entrance",
+      "credit": "",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "owner_supplied_website_authorized_provenance_review",
+      "evidence_scope": "Prior candidate record; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:likoma-owner-20261220-9293",
+      "asset": "assets/images/quality-first/likoma-owner-20261220-9293.webp",
+      "title": "Aerial view of coves and islets",
+      "credit": "",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "owner_supplied_website_authorized_provenance_review",
+      "evidence_scope": "Prior candidate record; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:likoma-owner-20261220-9294",
+      "asset": "assets/images/quality-first/likoma-owner-20261220-9294.webp",
+      "title": "A shaded seat above the lake",
+      "credit": "",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "owner_supplied_website_authorized_provenance_review",
+      "evidence_scope": "Prior candidate record; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:likoma-owner-20261220-9295",
+      "asset": "assets/images/quality-first/likoma-owner-20261220-9295.webp",
+      "title": "A wide crescent of sand",
+      "credit": "",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "owner_supplied_website_authorized_provenance_review",
+      "evidence_scope": "Prior candidate record; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:likoma-owner-20261220-9296",
+      "asset": "assets/images/quality-first/likoma-owner-20261220-9296.webp",
+      "title": "Aerial view of lakeside lodgings",
+      "credit": "",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "owner_supplied_website_authorized_provenance_review",
+      "evidence_scope": "Prior candidate record; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:likoma-owner-20261220-9297",
+      "asset": "assets/images/quality-first/likoma-owner-20261220-9297.webp",
+      "title": "Aerial view of a rocky shore",
+      "credit": "",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "owner_supplied_website_authorized_provenance_review",
+      "evidence_scope": "Prior candidate record; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:likoma-owner-20261220-9298",
+      "asset": "assets/images/quality-first/likoma-owner-20261220-9298.webp",
+      "title": "Beach and turquoise peninsula",
+      "credit": "",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "owner_supplied_website_authorized_provenance_review",
+      "evidence_scope": "Prior candidate record; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:likoma-owner-20261220-9299",
+      "asset": "assets/images/quality-first/likoma-owner-20261220-9299.webp",
+      "title": "The granite islet from above",
+      "credit": "",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "owner_supplied_website_authorized_provenance_review",
+      "evidence_scope": "Prior candidate record; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:likoma-owner-20261220-9300",
+      "asset": "assets/images/quality-first/likoma-owner-20261220-9300.webp",
+      "title": "Footbridge over crystal water",
+      "credit": "",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "owner_supplied_website_authorized_provenance_review",
+      "evidence_scope": "Prior candidate record; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:likoma-owner-20261220-9301",
+      "asset": "assets/images/quality-first/likoma-owner-20261220-9301.webp",
+      "title": "Dinner by the water at sunset",
+      "credit": "",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "owner_supplied_website_authorized_provenance_review",
       "evidence_scope": "Prior candidate record; no permission inferred"
     },
     {
