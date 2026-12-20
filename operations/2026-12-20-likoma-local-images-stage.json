@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-20",
+  "project_id": "africa-guide",
+  "scope": "Likoma local-file image integrity maintenance",
+  "state": "STAGING_PREPARED",
+  "source_commit": "b9d37e53187a6cd4b799bbec0cd74f3a2d5c8d48",
+  "owner_decision": "20 December: approved local-file mechanism for Likoma macrosection",
+  "sync_in": "CANONICAL_SOURCE_AND_IDENTITY_VERIFIED",
+  "decision_gate": {
+    "status": "PASS_SCOPED",
+    "decision_event_id": "africa-guide-photography-editorial-selection-owner-20261213",
+    "scope": "existing file references only; no new publication"
+  },
+  "changes": [
+    "Remove previously excluded IMG_9297 reference from both entrypoints",
+    "Require local assets/images paths for Likoma editorial image figures and gallery; preserve credits and hero",
+    "No new photo files, text, scheduler or production deployment"
+  ],
+  "verification": {
+    "local_paths": 45,
+    "missing": 0,
+    "javascript_syntax": "PASS",
+    "local_guard_unit": "PASS",
+    "git_patch_exact_base": "PASS",
+    "browser": "BLOCKED_LOCAL_BROWSER_BINARY_MISSING"
+  },
+  "cost": "No paid runner or service requested; no repository workflows on base; no main update",
+  "sync_out": "PENDING_STAGE_READBACK",
+  "neon_mirror": "NOT_VERIFIED",
+  "noindex": "PRESERVED",
+  "timing_os": "HOLD"
+}
