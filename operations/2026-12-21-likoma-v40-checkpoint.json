@@ -1,0 +1,59 @@
+{
+  "event_id": "africa-guide-likoma-v40-checkpoint-20261221-171d9d2",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-21T10:55:58.841Z",
+  "actor": "Project operator / TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/171d9d227192eca3bf11d150fe6ff64419b5ff5a"
+  },
+  "idempotency_key": "africa-guide-likoma-v40-checkpoint-20261221-171d9d2",
+  "state_before": "LIKOMA_PROPERTY_PHOTO_REFERENCES_LINKED_PARTIAL",
+  "state_after": "LIKOMA_V40_EDITORIAL_LAYOUT_PARTIAL",
+  "hierarchy": {
+    "portfolio": "Feel Africa",
+    "project": "Feel Malawi",
+    "workstream": "Area pages and photography",
+    "task": "Likoma owner corrections",
+    "action": "Independent Chizumulu and expanded editorial chapters, preserve exact 99 reference links"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/50784507851",
+    "https://feelmalawi.com/#/place/likoma-island"
+  ],
+  "detail": {
+    "status": "PARTIAL",
+    "release": "171d9d227192eca3bf11d150fe6ff64419b5ff5a",
+    "content_blob": "2358e6bf112338a8f15a258780d77d36a0d1cfc9",
+    "pages_workflow": "success",
+    "original_reference_tuples_unchanged": 99,
+    "live_unique_reference_positions": 99,
+    "live_unique_inline_image_urls": 45,
+    "loaded_inline_images": 15,
+    "pending_lazy_images": 30,
+    "failed_src_images_observed": 0,
+    "stay_cards": 6,
+    "stay_covers_missing": 5,
+    "wildlife_cards": 13,
+    "chizumulu_reference_positions": 6,
+    "changes": [
+      "Independent Chizumulu section, seven editorial items",
+      "Expanded experiences, culture, taste, hidden gems, practical details and itineraries",
+      "Reallocated satellite and fishing image, kept exact source choices",
+      "Compact section spacing and source markup, removed duplicate property link",
+      "Preserved map and simplified map index"
+    ],
+    "noindex": true,
+    "timing_os": "HOLD",
+    "new_services": 0,
+    "remaining": [
+      "99 actual native photographs not complete",
+      "Five property covers and actual individual galleries not complete",
+      "Wildlife expansion, map points and all links not fully tested",
+      "Physical iPhone QA outstanding",
+      "Neon target and Editorial Center sync unverified",
+      "Certification and cross-area replication withheld"
+    ]
+  }
+}
