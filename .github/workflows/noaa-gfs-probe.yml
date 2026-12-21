@@ -1,0 +1,95 @@
+name: Malawi NOAA GFS weather-only maintenance
+on:
+  schedule:
+    - cron: '0 */2 * * *'
+  workflow_dispatch:
+    inputs:
+      force_refresh:
+        description: Run one full acquisition for validation
+        type: boolean
+        default: false
+  push:
+    branches:
+      - qa/noaa-gfs-probe-20261204
+    paths:
+      - live/gfs-request.json
+      - tools/noaa_gfs_probe.py
+      - tools/noaa_gfs_candidate.py
+      - tools/noaa_gfs_public_verify.py
+      - tools/noaa_gfs_publish.py
+      - tools/noaa_gfs_scheduled.py
+      - live/gfs-publish-request.json
+      - .github/workflows/noaa-gfs-probe.yml
+concurrency:
+  group: malawi-weather-${{ github.ref }}
+  cancel-in-progress: false
+permissions:
+  contents: read
+  actions: read
+jobs:
+  probe:
+    if: ${{ github.event_name == 'push' && github.ref == 'refs/heads/qa/noaa-gfs-probe-20261204' && !startsWith(github.event.head_commit.message, 'Publish approved deterministic weather candidate ') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - name: Validate source and public API
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python3 -m py_compile tools/noaa_gfs_probe.py tools/noaa_gfs_candidate.py tools/noaa_gfs_public_verify.py tools/noaa_gfs_scheduled.py
+          changed="$(git diff --name-only HEAD^ HEAD)"
+          if grep -Fxq 'live/gfs-request.json' <<< "$changed"; then
+            python3 tools/noaa_gfs_probe.py
+          elif grep -Fxq 'tools/noaa_gfs_public_verify.py' <<< "$changed"; then
+            python3 tools/noaa_gfs_public_verify.py
+          elif grep -Fxq 'tools/noaa_gfs_scheduled.py' <<< "$changed" || grep -Fxq '.github/workflows/noaa-gfs-probe.yml' <<< "$changed"; then
+            python3 tools/noaa_gfs_scheduled.py
+          else
+            python3 tools/noaa_gfs_candidate.py
+          fi
+  publish:
+    if: ${{ github.event_name == 'push' && github.ref == 'refs/heads/qa/noaa-gfs-probe-20261204' && github.actor == 'feelmalawi-hue' && startsWith(github.event.head_commit.message, 'Publish approved deterministic weather candidate ') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+      pages: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Publish one approved candidate and verify public Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python3 -m py_compile tools/noaa_gfs_probe.py tools/noaa_gfs_candidate.py tools/noaa_gfs_publish.py
+          python3 tools/noaa_gfs_publish.py
+  weather:
+    if: ${{ github.repository == 'Feel-Malawi/malawiguide' && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pages: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Execute approved weather-only maintenance
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FM_WEATHER_PRODUCTION: '1'
+          FM_WEATHER_APPROVAL: africa-guide-weather-runtime-scope-owner-20261221
+          FM_WEATHER_FORCE: ${{ inputs.force_refresh }}
+        run: |
+          set -euo pipefail
+          python3 -m py_compile tools/noaa_gfs_probe.py tools/noaa_gfs_candidate.py tools/noaa_gfs_publish.py tools/noaa_gfs_public_verify.py tools/noaa_gfs_scheduled.py
+          python3 tools/noaa_gfs_scheduled.py

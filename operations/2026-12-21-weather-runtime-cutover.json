@@ -1,0 +1,45 @@
+{
+  "event_id": "africa-guide-weather-runtime-cutover-20261221",
+  "project_id": "africa-guide",
+  "event_type": "ACTION_RECORDED",
+  "occurred_at": "2026-12-21T06:52:27.467Z",
+  "actor": "Project operator",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/actions/runs/50746263331"
+  },
+  "idempotency_key": "africa-guide-weather-runtime-cutover-20261221",
+  "parent_event_id": "africa-guide-weather-runtime-scope-owner-20261221",
+  "state_after": "CUTOVER_CONFIGURATION_APPROVED_PENDING_RUNTIME_READBACK",
+  "evidence_refs": [
+    "https://github.com/mconforzi/HQ/blob/6527f9037486dc1a36fbac36dcb40eac14a36e73/registry/project-events/ai-hq/africa-guide-weather-runtime-scope-owner-20261221.json",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/50746263331"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing workflow ID 441292088"
+  },
+  "hierarchy": {
+    "portfolio": "SIDE. Africa Guide",
+    "project": "Feel Malawi",
+    "workstream": "Malawi LIVE",
+    "task": "Weather-only deterministic runtime"
+  },
+  "detail": {
+    "approval_id": "africa-guide-weather-runtime-scope-owner-20261221",
+    "scope": "WEATHER_ONLY",
+    "editorial_timing_os": "HOLD",
+    "budget_net_eur": 0,
+    "hard_org_actions_cap_eur": 0,
+    "runner": "ubuntu-latest public standard",
+    "schedule_cat": "Every two hours, even hours",
+    "private_supervision": "Gmail and HQ checks performed during development and separate supervision, not every weather maintenance run",
+    "deployment_target": "live/snapshot.json only",
+    "stage_result": "WEATHER_STAGE_REUSE_PASS",
+    "independent_production_runtime": "PENDING",
+    "official_dccms": "Not refreshed; preserve source and expiry guards"
+  }
+}
