@@ -397,6 +397,17 @@ body[data-header-state=transparent] #mg-live-bar{transform:none;opacity:1;pointe
 @media(min-width:1000px){.fm-right-now[data-rn-home="1"] .rn-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.fm-right-now[data-rn-home="1"] .rn-grid>*{grid-column:auto!important;min-width:0!important}}
 @media(max-width:850px){.mg7-home .mg7-destination-track{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}.mg7-home .mg7-destination-track .mg7-destination-link h3{font-size:clamp(17px,3.8vw,28px)!important}.mg7-home .mg7-reason-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.mg7-home .mg7-scene-photo{min-height:270px!important}.mg7-home .mg7-destination-track>.mg7-destination{aspect-ratio:3/4!important}.mg7-home .mg7-destination-track .mg7-destination-link{padding:10px 10px 25px!important}.mg7-home .mg7-destination-track .mg7-destination-link small{font-size:9px}}
 @media(prefers-reduced-motion:reduce){.mg7-home *{scroll-behavior:auto!important;animation-duration:0.01ms!important}}
+</style><style id="fm-likoma-source-drawer">
+[data-area-id="likoma-island"] .likoma-direct-gallery[hidden]{display:none!important}
+[data-area-id="likoma-island"] .likoma-source-drawer{margin:8px 0 16px;border-top:1px solid #dfe5dc;padding:8px 0;font-size:12px;color:#466357}
+[data-area-id="likoma-island"] .likoma-source-drawer summary{cursor:pointer;font-weight:600;list-style:revert}
+[data-area-id="likoma-island"] .likoma-source-list{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 20px;list-style:none;padding:8px 0 0!important;margin:0!important}
+[data-area-id="likoma-island"] .likoma-source-row{display:block!important;position:static!important;padding:5px 0!important;margin:0!important;background:none!important;border:0!important;font-size:12px;min-width:0;white-space:normal}
+[data-area-id="likoma-island"] .likoma-source-row figure,[data-area-id="likoma-island"] .likoma-source-row button{display:none!important}
+[data-area-id="likoma-island"] .likoma-source-row .likoma-selected-sources{display:block!important}
+[data-area-id="likoma-island"] .likoma-source-row a{color:inherit;text-decoration:underline}
+[data-area-id="likoma-island"] .likoma-source-row .likoma-selected-title{font-size:12px}
+@media(max-width:680px){[data-area-id="likoma-island"] .likoma-source-list{grid-template-columns:1fr}}
 </style></head><body data-header-state="white"><a class="skip" href="#app">Skip to content</a><header class="top"><div id="brand"></div><nav aria-label="Main navigation"></nav><div class="tools"><a class="iconbtn" href="#/discover" aria-label="Search destinations">⌕</a><a class="iconbtn" href="#/saved" aria-label="Saved places">♡<sup id="savedcount" style="font-size:9px"></sup></a><button class="menu-btn" id="menuBtn" aria-controls="overlay" aria-expanded="false">Menu <i aria-hidden="true"></i></button></div></header><div id="mg74-interest-menu"></div><div id="overlay" class="nav-overlay" aria-hidden="true" inert role="dialog" aria-label="Navigation"></div><main id="app" tabindex="-1"></main><footer class="footer" id="footer"></footer><div id="mg7-mobile-nav"></div><dialog id="photo-dialog" aria-label="Photograph detail"></dialog><div class="toast" id="toast" role="status"></div><script>
 const base='https://www.malawitourism.com/',tour=base+'touring-malawi/',stay=base+'accommodation/';
 const raw=`Cape Maclear|Lake|South|Fishing villages, island scenery and UNESCO-listed Lake Malawi National Park (inscribed 1984).|https://whc.unesco.org/en/list/289/
@@ -924,6 +935,20 @@ function renderArea(m,d){
  remoteOriginals.set('assets/images/likoma-v3/baobab-trees-likoma-island.webp','https://upload.wikimedia.org/wikipedia/commons/2/29/Baobab_trees_likoma_island.jpg');
  remoteOriginals.set('assets/images/commons-originals/bf44360bab8a2f8c95c5034f29f718103d5e016afd2566027fc6b9021b6b6c10.jpg','https://upload.wikimedia.org/wikipedia/commons/9/90/Ilala_on_malawi_lake.jpg');
  for(const img of fragment.content.querySelectorAll('img[src]')){const u=remoteOriginals.get(img.getAttribute('src'));if(u)img.setAttribute('data-likoma-remote',u);}
+
+ // Keep unavailable originals accessible without allocating an empty photographic card.
+ function likomaMoveSource(row){
+  const rail=row?.parentElement;if(!rail?.classList.contains('likoma-direct-gallery'))return;
+  let drawer=rail.nextElementSibling;
+  if(!drawer?.classList.contains('likoma-source-drawer')){
+   drawer=root.document.createElement('details');drawer.className='likoma-source-drawer';
+   const label=root.document.createElement('summary');label.textContent='Original sources';drawer.append(label);
+   const ul=root.document.createElement('ul');ul.className='likoma-source-list';drawer.append(ul);rail.after(drawer);
+  }
+  row.classList.add('likoma-source-row');drawer.querySelector('.likoma-source-list').append(row);
+  drawer.querySelector('summary').textContent='Original sources ('+drawer.querySelectorAll('li').length+')';
+  if(!rail.children.length)rail.hidden=true;
+ }
  // Existing local file first. On failure, use the same credited, compatible open-licensed original.
  if(!root.__fmLikomaHybridGuard){root.__fmLikomaHybridGuard=true;root.document.addEventListener('error',ev=>{
   const i=ev.target;if(!i?.matches?.('img[src]')||!i.closest('[data-area-id="likoma-island"]')||i.matches('[data-area-full]'))return;
@@ -932,7 +957,7 @@ function renderArea(m,d){
   if(i.getAttribute('srcset')&&i.dataset.likomaLocalTried!=='1'){i.dataset.likomaLocalTried='1';ev.stopImmediatePropagation();i.removeAttribute('srcset');i.style.removeProperty('display');f.classList.remove('photo-error');i.src=local;return;}
   if(u&&i.dataset.likomaRemoteTried!=='1'){i.dataset.likomaRemoteTried='1';ev.stopImmediatePropagation();i.removeAttribute('srcset');i.style.removeProperty('display');f.classList.remove('photo-error');i.src=u;return;}
   ev.stopImmediatePropagation();f.classList.add('area-likoma-failed');i.hidden=true;
-  const item=f.closest('.area-gallery-item');if(item){item.querySelector('[data-area-open]')?.setAttribute('hidden','');}
+  const item=f.closest('.area-gallery-item');if(item){item.querySelector('[data-area-open]')?.setAttribute('hidden','');if(item.matches('[data-likoma-original-position]'))likomaMoveSource(item);}
   const rail=f.closest('.mg7-destination');if(rail){rail.classList.add('area-likoma-failed-card');if(rail.classList.contains('likoma-stay-remote-cover'))rail.classList.add('fm-signature-text','likoma-stay-no-cover');const copy=rail.querySelector('.fm-signature-fallback');if(copy)copy.hidden=false;}
   const caption=f.querySelector('figcaption');if(caption)caption.classList.add('area-likoma-source-fallback');
  },true);}
@@ -982,7 +1007,7 @@ function renderArea(m,d){
  // Owner's 99-photo override: reuse the existing selected references as native photographic rails.
  // Direct originals are requested by the visitor's browser, never copied or proxied.
  // Sources with an explicit restriction on website reuse stay as source links.
- const linkOnly=new Set([20,26,29,31,37,39,45]);
+ const linkOnly=new Set([20,26,29,31,37,39,45,99]);
  const exactLocal=new Map([[23,'assets/images/likoma-v3/baobab-trees-likoma-island.webp'],[95,'assets/images/commons-originals/bf44360bab8a2f8c95c5034f29f718103d5e016afd2566027fc6b9021b6b6c10.jpg']]);
  const originalRows=new Map();
  function selectedFigure(row,cover=false){
@@ -1028,9 +1053,12 @@ function renderArea(m,d){
  const descriptions={'Kaya Mawa':'A design-led lakeside retreat with individual rooms and houses, including selected suites with private pools. Explore the accommodation, spa and water activities; particularly suited to a special-occasion stay.','Ndomo Private House':'A private, staffed house within the Kaya Mawa collection, with space for a group or family. Ask about exclusive-use terms, meals and transfers.','Pure Likoma':'A small beachfront lodge with three treehouse rooms and three beach rooms. Choose between elevated views and immediate access to the waterfront.','Mango Drift':'A relaxed lakeside base with a dive centre, for travellers who want time in the water rather than a resort-focused itinerary.','Ulisa Bay Lodge':'A quieter lakeshore stay with chalets, a deck restaurant, a kitchen garden and the nearby pottery workshop. Combine the waterfront with an arranged ceramics experience.','Tenayu Lodge':'A Chizumulu base rather than a Likoma lodge. Explore village walks and neighbouring island outings by arrangement; confirm the crossing and return before booking.'};
  for(const panel of stayGroup?.querySelectorAll('.likoma-property-photos')||[]){const summary=panel.querySelector('summary'),name=summary?.textContent.split(' · ')[0];if(!descriptions[name])continue;summary.textContent=name;const p=doc.createElement('p');p.className='likoma-property-intro';p.textContent=descriptions[name];summary.after(p);}
  function placeSelected(section,title,ids){const area=fragment.content.querySelector('#area-'+section),heading=[...(area?.querySelectorAll('h3')||[])].find(h=>h.textContent.trim()===title),article=heading?.closest('article');if(!article)return;const list=doc.createElement('ul');list.className='area-gallery likoma-direct-gallery likoma-inline-gallery';list.setAttribute('aria-label',title+' photographs');for(const id of ids){const row=originalRows.get(id);if(row?.querySelector('figure.photo'))list.append(row);}if(list.children.length)article.append(list);}
- placeSelected('reasons','The cathedral that should not be here',[44,46]);
+ placeSelected('reasons','The cathedral that should not be here',[42,44,46,47]);
+ placeSelected('reasons','An island paradise in the middle of Africa',[11,14,17,24,25,81]);
  placeSelected('hidden-gems','The valley of baobabs',[23]);
  placeSelected('chizumulu','Another island, another pace',[41]);
+ placeSelected('extraordinary','Let the wind take you',[79]);
+ placeSelected('reasons','A freshwater aquarium',[7,77,84]);
  placeSelected('extraordinary','Paddle into a quiet cove',[80,85]);
  placeSelected('extraordinary','Dive into another world',[78,82]);
  placeSelected('nature','Maylandia koningsi',[87]);
@@ -1041,7 +1069,9 @@ function renderArea(m,d){
  placeSelected('people','The island wakes with the fishermen',[48,50,51,83]);
  placeSelected('taste','Dinner with the lake at your feet',[57]);
  placeSelected('planning','Arrive by boat or air',[94,98]);
- for(const refs of fragment.content.querySelectorAll('.likoma-original-references')){if(refs.id==='likoma-stay-photo-sources')continue;const count=refs.querySelectorAll('[data-likoma-original-position]').length;if(!count){refs.hidden=true;continue;}for(const list of refs.querySelectorAll('ul'))if(!list.children.length)list.hidden=true;const sum=refs.querySelector('summary small');if(sum)sum.textContent=count+' additional references';}
+ const ndomo=fragment.content.querySelector('#likoma-property-photos-1 ul.likoma-direct-gallery');if(ndomo&&originalRows.has(63))ndomo.append(originalRows.get(63));
+ for(const row of originalRows.values())if(row.classList.contains('likoma-selected-link-only'))likomaMoveSource(row);
+ for(const refs of fragment.content.querySelectorAll('.likoma-original-references')){if(refs.id==='likoma-stay-photo-sources')continue;const count=refs.querySelectorAll('[data-likoma-original-position]').length;if(!count){refs.hidden=true;continue;}for(const list of refs.querySelectorAll('ul'))if(!list.children.length)list.hidden=true;const sum=refs.querySelector('summary small');if(sum)sum.textContent=count+' additional references';if(!refs.querySelector('ul.likoma-direct-gallery > li'))refs.open=false;}
  for(const row of originalRows.values()){const figure=row.querySelector('figure.photo'),button=row.querySelector('button[data-area-open]');if(figure&&button){button.textContent='↗';button.setAttribute('aria-label','Open '+(figure.querySelector('img')?.alt||'photograph'));}}
  const itinerary=fragment.content.querySelector('#area-itineraries');if(itinerary){for(const article of itinerary.querySelectorAll('.area-itinerary')){article.classList.add('likoma-journey');for(const [i,li] of [...article.querySelectorAll('li')].entries()){const day=doc.createElement('span');day.className='likoma-day';day.textContent='DAY '+(i+1);const title=li.querySelector('strong');if(title)title.textContent=title.textContent.replace(/^Day\s+\d+\s*[—–-]\s*/i,'');li.prepend(day);}}}
  const season=fragment.content.querySelector('#area-season');if(season){const strip=doc.createElement('div');strip.className='likoma-months';strip.setAttribute('aria-label','General seasonal pattern, not a forecast');for(const [i,mon] of ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'].entries()){const el=doc.createElement('span');el.dataset.season=i>=4&&i<=7?'cool':i>=8&&i<=9?'warm':i===3||i===10?'transition':'green';el.textContent=mon;strip.append(el);}const legend=doc.createElement('p');legend.className='area-note';legend.textContent='Green: rainy season · Pale: transition · Blue: cooler, drier season · Gold: warmer months. Conditions vary from year to year.';season.querySelector('.area-head')?.after(strip,legend);}
