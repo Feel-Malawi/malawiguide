@@ -987,21 +987,24 @@ function renderArea(m,d){
  // Owner's 99-photo override: reuse the existing selected references as native photographic rails.
  // Direct originals are requested by the visitor's browser, never copied or proxied.
  // Sources with an explicit restriction on website reuse stay as source links.
- const linkOnly=new Set([20,26,29,31,37,39,45,99]);
+ const linkOnly=new Set([29,37,38,39,45]);
+ // Owner-approved replacements; original selection retained in source references.
+ const likomaReplacements=new Map([[19,{"title":"Fish transport on Likoma Island","src":"https://upload.wikimedia.org/wikipedia/commons/3/3c/Placidochromis_electra_Chambo.jpg","page":"https://commons.wikimedia.org/wiki/File:Placidochromis_electra_Chambo.jpg","author":"fffriendly","license":"CC BY 2.0","licenseUrl":"https://creativecommons.org/licenses/by/2.0/"}],[20,{"title":"Traditional dugout canoe on Lake Malawi","src":"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Dugout_canoe_on_Lake_Malawi.jpg/960px-Dugout_canoe_on_Lake_Malawi.jpg","page":"https://commons.wikimedia.org/wiki/File:Dugout_canoe_on_Lake_Malawi.jpg","author":"Salix Oculus","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/"}],[26,{"title":"Likoma Island lakeshore","src":"https://upload.wikimedia.org/wikipedia/commons/5/53/Likoma_Island,_Lake_Malawi_0525.jpg","page":"https://commons.wikimedia.org/wiki/File:Likoma_Island%2C_Lake_Malawi_0525.jpg","author":"fffriendly","license":"CC BY 2.0","licenseUrl":"https://creativecommons.org/licenses/by/2.0/"}],[31,{"title":"Likoma and Chizumulu from above","src":"https://upload.wikimedia.org/wikipedia/commons/2/21/Likoma_(satellite).jpg","page":"https://commons.wikimedia.org/wiki/File:Likoma_(satellite).jpg","author":"Ulanwp / NASA World Wind","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/"}],[86,{"title":"Elongate mbuna from Likoma waters","src":"https://upload.wikimedia.org/wikipedia/commons/f/f1/Pseudotropheus_elongatus_LikomaIsland.jpg","page":"https://commons.wikimedia.org/wiki/File:Pseudotropheus_elongatus_LikomaIsland.jpg","author":"Dr. David Midgley","license":"CC BY-SA 2.5","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.5/"}],[92,{"title":"Wild cichlids in Lake Malawi","src":"https://upload.wikimedia.org/wikipedia/commons/6/62/Cichlids_in_the_wild_-_DSCN1965.jpg","page":"https://commons.wikimedia.org/wiki/File:Cichlids_in_the_wild_-_DSCN1965.jpg","author":"Lars Plougmann","license":"CC BY 2.0","licenseUrl":"https://creativecommons.org/licenses/by/2.0/"}],[99,{"title":"MV Ilala leaving Nkhata Bay","src":"https://upload.wikimedia.org/wikipedia/commons/3/34/The_ilala.jpg","page":"https://commons.wikimedia.org/wiki/File:The_ilala.jpg","author":"Lukecf","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/"}]]);
  const exactLocal=new Map([[23,'assets/images/likoma-v3/baobab-trees-likoma-island.webp'],[95,'assets/images/commons-originals/bf44360bab8a2f8c95c5034f29f718103d5e016afd2566027fc6b9021b6b6c10.jpg']]);
  const originalRows=new Map();
  function selectedFigure(row,cover=false){
   const n=Number(row.dataset.likomaOriginalPosition),links=[...(row.querySelector('.likoma-selected-sources')||row).querySelectorAll('a[href]')],raw=links[0]?.getAttribute('href')?.replace(/&amp;/g,'&');
   if(!raw||linkOnly.has(n))return null;
-  const title=row.querySelector('.likoma-selected-title')?.textContent?.trim()||row.querySelector('span')?.textContent?.trim()||'Likoma photograph';
-  const src=exactLocal.get(n)||raw;
+  const replacement=likomaReplacements.get(n);
+  const title=replacement?.title||row.querySelector('.likoma-selected-title')?.textContent?.trim()||row.querySelector('span')?.textContent?.trim()||'Likoma photograph';
+  const src=replacement?.src||exactLocal.get(n)||raw;
   const figure=root.document.createElement('figure');figure.className='photo area-v3-real-photo likoma-selected-figure';figure.dataset.likomaSelectedImage=String(n);
   const img=root.document.createElement('img');img.loading='lazy';img.decoding='async';img.alt=title;img.dataset.areaFullSrc=src;img.setAttribute('src',src);
   if(exactLocal.has(n))img.dataset.likomaRemote=raw;
   figure.append(img);
   const credit=root.document.createElement('figcaption');credit.className='credit';
   const source=(links[1]||links[0]).cloneNode(true);let domain='Original source';try{domain=new URL(source.href).hostname.replace(/^www\./,'');}catch(e){}
-  source.textContent=src.startsWith('assets/')?'Original photograph':domain;source.title='Original source · Rights not independently verified';credit.append(source);figure.append(credit);
+  if(replacement){source.href=replacement.page;source.textContent=replacement.author;source.title='Photograph source';credit.append(source,root.document.createTextNode(' · '));const licence=root.document.createElement('a');licence.href=replacement.licenseUrl;licence.target='_blank';licence.rel='noopener noreferrer';licence.textContent=replacement.license;credit.append(licence,root.document.createTextNode(' · display crop where applicable'));}else{source.textContent=src.startsWith('assets/')?'Original photograph':domain;source.title='Original source · Rights not independently verified';credit.append(source);}figure.append(credit);
   if(cover)figure.classList.add('likoma-stay-cover-image');
   return figure;
  }
@@ -1016,6 +1019,7 @@ function renderArea(m,d){
     row.classList.add('area-gallery-item','likoma-selected-item');
     const title=row.querySelector('span');if(title)title.classList.add('likoma-selected-title');
     const sources=row.querySelector('div');if(sources)sources.classList.add('likoma-selected-sources');
+    const replacement=likomaReplacements.get(n);if(replacement){row.dataset.likomaReplacement='true';if(title){title.dataset.originalTitle=title.textContent;title.textContent=replacement.title;}if(sources){for(const a of sources.querySelectorAll('a'))a.textContent='Previous selection ↗';const link=root.document.createElement('a');link.href=replacement.page;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Photo source ↗';sources.prepend(link,root.document.createTextNode(' · '));}}
     row.insertBefore(figure,row.firstChild);
     const expand=root.document.createElement('button');expand.type='button';expand.className='area-gallery-open';expand.dataset.areaOpen=String(n);expand.textContent='Expand ↗';expand.setAttribute('aria-label','Open photograph '+n);row.insertBefore(expand,title||sources||null);
    }
