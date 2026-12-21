@@ -1,0 +1,53 @@
+{
+  "event_id": "africa-guide-likoma-v36-checkpoint-20261221-0c28fef",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-21T06:07:53.739Z",
+  "actor": "Project operator / TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/0c28feffe4d6d8de90c5d0df5f5e984c5b764bd7"
+  },
+  "idempotency_key": "africa-guide-likoma-v36-checkpoint-20261221-0c28fef",
+  "state_before": "LIKOMA_MAP_AND_WILDLIFE_EXPANDED_PARTIAL",
+  "state_after": "LIKOMA_ORIGINAL_REFERENCES_PUBLISHED_PARTIAL",
+  "hierarchy": {
+    "portfolio": "Feel Africa",
+    "project": "Feel Malawi",
+    "workstream": "Area pages and photography",
+    "task": "Likoma owner corrections",
+    "action": "Reconnect original 99 selected photo links to the existing thematic sections"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/50740245853",
+    "https://feelmalawi.com/#/place/likoma-island"
+  ],
+  "detail": {
+    "status": "PARTIAL",
+    "release": "0c28feffe4d6d8de90c5d0df5f5e984c5b764bd7",
+    "content_blob": "b9e98e390da5cd64efb7c9775b197109ff2724cb",
+    "desktop_live": "PASS",
+    "javascript_syntax": "PASS",
+    "template_render": "PASS",
+    "original_reference_count": 99,
+    "unique_original_positions": 99,
+    "original_reference_group_count": 8,
+    "accommodation_reference_count": 40,
+    "original_approval_count": 58,
+    "original_links": "Source link availability not guaranteed; exact candidate link retained, original page alternate where known",
+    "unique_native_image_urls": 42,
+    "selected_99": "NOT_COMPLETE_INLINE; 99 original links, not 99 loaded photographs",
+    "wildlife_carousel_cards": 9,
+    "stays_in_carousel": 6,
+    "stays_with_verified_inline_photo": 1,
+    "original_wetu_embed_preserved": true,
+    "noindex": "retained",
+    "timing_os": "HOLD",
+    "new_paid_resources": 0,
+    "email_guardian": "No technical alert matched before and after deployment",
+    "iphone": "NOT_VERIFIED",
+    "neon": "SYNC_PENDING",
+    "editorial_center": "SYNC_PENDING"
+  },
+  "next_action": "Verify release basis or original supported embed for missing exact candidate images; test mobile physical iPhone."
+}
