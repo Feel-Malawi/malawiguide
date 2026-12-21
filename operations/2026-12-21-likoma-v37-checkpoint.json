@@ -1,0 +1,55 @@
+{
+  "event_id": "africa-guide-likoma-v37-checkpoint-20261221-de6290d",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-21T06:48:38.493Z",
+  "actor": "Project operator / TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/de6290d2d61113378695e70feb3d0a98e8c28454"
+  },
+  "idempotency_key": "africa-guide-likoma-v37-checkpoint-20261221-de6290d",
+  "state_before": "LIKOMA_ORIGINAL_REFERENCES_PUBLISHED_PARTIAL",
+  "state_after": "LIKOMA_NAVIGATION_AND_WILDLIFE_EXPANDED_PARTIAL",
+  "hierarchy": {
+    "portfolio": "Feel Africa",
+    "project": "Feel Malawi",
+    "workstream": "Area pages and photography",
+    "task": "Likoma owner corrections",
+    "action": "Expand native wildlife carousel, compact stays and map controls"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/50745568468",
+    "https://feelmalawi.com/#/place/likoma-island"
+  ],
+  "detail": {
+    "status": "PARTIAL",
+    "release": "de6290d2d61113378695e70feb3d0a98e8c28454",
+    "content_blob": "9161049c6e8eefd6f18103c9cb1a8db631b71325",
+    "desktop_live": "PASS",
+    "javascript_syntax": "PASS",
+    "original_reference_count": 99,
+    "original_approval_count": 58,
+    "unique_native_image_urls": 45,
+    "selected_99": "NOT_COMPLETE_INLINE",
+    "wildlife_carousel_cards": 13,
+    "new_photos_loaded": 3,
+    "new_photos": "Species references, not documented Likoma sightings; separate from 99",
+    "stays_in_carousel": 6,
+    "stays_with_verified_inline_photo": 1,
+    "compact_stays": 5,
+    "empty_stay_section_removed": true,
+    "regional_points": 6,
+    "map_embed_opened": true,
+    "desktop_height_px": 22923,
+    "previous_height_px": 25235,
+    "noindex": "retained",
+    "timing_os": "HOLD",
+    "new_paid_resources": 0,
+    "email_guardian": "No relevant technical alert before and after deployment",
+    "iphone": "NOT_VERIFIED",
+    "neon": "SYNC_PENDING",
+    "editorial_center": "SYNC_PENDING"
+  },
+  "next_action": "Complete exact approved photo native coverage and property galleries; verify physical iPhone."
+}
