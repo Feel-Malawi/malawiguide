@@ -93,7 +93,7 @@ const mlCameraStyle=el('style');mlCameraStyle.textContent=`
 const mlCameraConsent=()=>{try{return typeof window.fmExternalMediaPreference==='boolean'?window.fmExternalMediaPreference:localStorage.getItem('mg4-external-media-consent')==='true'}catch{return window.fmExternalMediaPreference===true}};
 const mlCameraMotion=()=>!document.hidden&&mlCameraConsent();
 /* Session-only visibility guard; does not infer standby from YouTube player state. */
-const mlGuardHidden=new Set();
+const mlGuardHidden=new Set(['l4BNvBiSWWM','0haKdA9WqWk']); // Owner-selected default hidden cameras; Restore remains available.
 function mlGuardSet(id,hide){if(hide)mlGuardHidden.add(id);else mlGuardHidden.delete(id);mlCameraQueue()}
 function mlGuardRender(group){
  const hidden=group.views.filter(v=>mlGuardHidden.has(v.cam[1]));
