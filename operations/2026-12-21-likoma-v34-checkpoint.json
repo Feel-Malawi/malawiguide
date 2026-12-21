@@ -1,0 +1,51 @@
+{
+  "event_id": "africa-guide-likoma-v34-checkpoint-20261221-60b484e",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-21T00:56:14.355Z",
+  "actor": "Project operator / TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/60b484e70d2061660c879bd04944141c2b6220b1"
+  },
+  "idempotency_key": "africa-guide-likoma-v34-checkpoint-20261221-60b484e",
+  "state_before": "LIKOMA_REFINEMENTS_PUBLISHED_PARTIAL",
+  "state_after": "LIKOMA_NATIVE_RAIL_PUBLISHED_PARTIAL",
+  "hierarchy": {
+    "portfolio": "Feel Africa",
+    "project": "Feel Malawi",
+    "workstream": "Area pages and photography",
+    "task": "Likoma owner corrections",
+    "action": "Restore standard gallery, expand stay and wildlife rails"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/50703820396",
+    "https://feelmalawi.com/#/place/likoma-island"
+  ],
+  "detail": {
+    "status": "PARTIAL",
+    "release": "60b484e70d2061660c879bd04944141c2b6220b1",
+    "content_blob": "ae9b38148d5dd65d35727985f7ac9c9da94b4548",
+    "desktop_live": "PASS",
+    "javascript_syntax": "PASS",
+    "template_render": "PASS",
+    "archive_photos_reassigned": 11,
+    "archive_native_carousel_loaded": 11,
+    "legacy_gallery_count": 0,
+    "wildlife_carousel_loaded": 7,
+    "wildlife_reference_photos_added": 5,
+    "stays_in_carousel": 5,
+    "stays_with_verified_inline_photo": 1,
+    "unique_native_image_urls": 40,
+    "original_wetu_embed_preserved": true,
+    "selected_99": "NOT_COMPLETE; species references and provider image elements not exact candidate matches",
+    "map": "Prior map preserved; improvement pending",
+    "noindex": "retained",
+    "timing_os": "HOLD",
+    "new_paid_resources": 0,
+    "email_guardian": "No technical alert matched before and after deployment",
+    "iphone": "NOT_VERIFIED",
+    "neon": "SYNC_PENDING"
+  },
+  "next_action": "Reconcile exact 99 originals and missing property visuals using existing hybrid system, improve map and validate on real iPhone before certification."
+}
