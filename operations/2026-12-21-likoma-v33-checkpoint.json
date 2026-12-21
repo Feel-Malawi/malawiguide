@@ -1,0 +1,52 @@
+{
+  "event_id": "africa-guide-likoma-v33-checkpoint-20261221-a664aec",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-21T00:39:41.380Z",
+  "actor": "Project operator / TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/a664aeccd09cb9017997051b96a7c110c65b1aab"
+  },
+  "idempotency_key": "africa-guide-likoma-v33-checkpoint-20261221-a664aec",
+  "state_before": "LIKOMA_V31_PUBLISHED_PARTIAL",
+  "state_after": "LIKOMA_REFINEMENTS_PUBLISHED_PARTIAL",
+  "hierarchy": {
+    "portfolio": "Feel Africa",
+    "project": "Feel Malawi",
+    "workstream": "Area pages and photography",
+    "task": "Likoma owner corrections",
+    "action": "Expand wildlife, group photographs, restore stays, original gallery and detailed map"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/50701994056",
+    "https://feelmalawi.com/#/place/likoma-island",
+    "https://wetu.com/Embed/Mini/Index/9967"
+  ],
+  "detail": {
+    "status": "PARTIAL",
+    "release": "a664aeccd09cb9017997051b96a7c110c65b1aab",
+    "wildlife_details": 8,
+    "photographs_redistributed": 11,
+    "photo_groups": 4,
+    "signature_stays": [
+      "Kaya Mawa",
+      "Ndomo Private House",
+      "Pure Likoma"
+    ],
+    "other_stays": [
+      "Mango Drift",
+      "Ulisa Bay Lodge"
+    ],
+    "original_wetu_embed": "Verified on published route, 35 img elements in gallery iframe (not unique reconciled candidates)",
+    "map": "10 local pins; detailed OSM iframe opens; browser WebGL unavailable so detailed map rendering NOT_VERIFIED",
+    "noindex": "retained",
+    "timing_os": "HOLD",
+    "new_paid_resources": 0,
+    "email_guardian": "No technical alert matched",
+    "iphone": "NOT_VERIFIED",
+    "candidate_complete": "NOT_VERIFIED",
+    "neon": "SYNC_PENDING"
+  },
+  "next_action": "Verify detailed map on supported mobile renderer, enrich local pins, complete exact 99 asset reconciliation and other property galleries before certification."
+}
