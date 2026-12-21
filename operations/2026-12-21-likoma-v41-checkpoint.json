@@ -1,0 +1,51 @@
+{
+  "event_id": "africa-guide-likoma-v41-checkpoint-20261221-c1366b3",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-21T13:18:46.242Z",
+  "actor": "Project operator / TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/c1366b38f1addadc6ff86f43b2da5b96794d6eb4"
+  },
+  "idempotency_key": "africa-guide-likoma-v41-checkpoint-20261221-c1366b3",
+  "state_before": "LIKOMA_V40_EDITORIAL_LAYOUT_PARTIAL",
+  "state_after": "LIKOMA_V41_GEOGRAPHY_PHOTO_RECOVERY_PARTIAL",
+  "hierarchy": {
+    "portfolio": "Feel Africa",
+    "project": "Feel Malawi",
+    "workstream": "Area pages and photography",
+    "task": "Likoma owner corrections",
+    "action": "Recover original photo 95 and enrich map and wildlife without new selection"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/50809023357",
+    "https://feelmalawi.com/#/place/likoma-island",
+    "https://commons.wikimedia.org/wiki/File:Ilala_on_malawi_lake.jpg"
+  ],
+  "detail": {
+    "status": "PARTIAL",
+    "release": "c1366b38f1addadc6ff86f43b2da5b96794d6eb4",
+    "content_blob": "a567192fe6082f37953c572f240448deab32523d",
+    "pages_workflow": "success",
+    "original_reference_positions": 99,
+    "inline_image_urls": 46,
+    "exact_new_image_position": 95,
+    "exact_image_loaded_width": 2599,
+    "local_mapped_places": 17,
+    "map_filter_verified": true,
+    "regional_outline": true,
+    "new_species_notes": 2,
+    "stay_options": 6,
+    "stay_covers_missing": 5,
+    "noindex": true,
+    "timing_os": "HOLD",
+    "new_services": 0,
+    "desktop_live_verified": true,
+    "iphone_qa": "BLOCKED_LOCAL_BROWSER_BINARY_MISSING",
+    "neon": "NOT_VERIFIED",
+    "editorial_center": "NOT_VERIFIED",
+    "certification": "HOLD",
+    "remaining": "Complete exact selected photos, property covers and galleries; pending lazy image QA; sync existing canonical editorial and Neon destinations; no release basis confirmed for unresolved third-party photos."
+  }
+}
