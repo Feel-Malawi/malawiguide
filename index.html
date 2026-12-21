@@ -337,6 +337,17 @@ body[data-header-state=transparent] #mg-live-bar{transform:none;opacity:1;pointe
 [data-area-id="likoma-island"] .likoma-property-photos li{padding:9px 0;border-bottom:1px solid #e1e6dd}
 [data-area-id="likoma-island"] #area-map .likoma-regional-overview{padding-bottom:12px}
 @media(max-width:680px){[data-area-id="likoma-island"] .likoma-region-canvas{max-height:none}[data-area-id="likoma-island"] .likoma-stay-no-cover{min-height:220px!important}}
+
+[data-area-id="likoma-island"] .likoma-direct-gallery{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding:4px 0 12px!important;margin:12px 0 20px;list-style:none;align-items:start}
+[data-area-id="likoma-island"] .likoma-direct-gallery>.likoma-selected-item{flex:0 0 min(38%,420px);scroll-snap-align:start;position:relative;min-width:0;padding:0!important;border:0!important}
+[data-area-id="likoma-island"] .likoma-selected-figure{width:100%;aspect-ratio:4/3;background:#e8ede7}
+[data-area-id="likoma-island"] .likoma-selected-title{display:block;font-size:14px;font-weight:650;line-height:1.35;margin:8px 0 3px}
+[data-area-id="likoma-island"] .likoma-selected-sources{font-size:11px;line-height:1.4}
+[data-area-id="likoma-island"] .likoma-selected-link-only{flex:0 0 min(38%,330px);scroll-snap-align:start;background:#f5f2e9;padding:16px!important;align-self:start}
+[data-area-id="likoma-island"] .likoma-stay-remote-cover .likoma-stay-cover-image{order:-1;position:relative!important;inset:auto!important;display:block;width:100%;height:auto!important;aspect-ratio:4/3}
+[data-area-id="likoma-island"] .likoma-stay-remote-cover .likoma-stay-cover-image.area-likoma-failed{display:none!important}
+[data-area-id="likoma-island"] .likoma-selected-figure .credit{font-size:9px;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:680px){[data-area-id="likoma-island"] .likoma-direct-gallery>.likoma-selected-item{flex-basis:78%}[data-area-id="likoma-island"] .likoma-selected-link-only{flex-basis:72%}}
 </style></head><body data-header-state="white"><a class="skip" href="#app">Skip to content</a><header class="top"><div id="brand"></div><nav aria-label="Main navigation"></nav><div class="tools"><a class="iconbtn" href="#/discover" aria-label="Search destinations">⌕</a><a class="iconbtn" href="#/saved" aria-label="Saved places">♡<sup id="savedcount" style="font-size:9px"></sup></a><button class="menu-btn" id="menuBtn" aria-controls="overlay" aria-expanded="false">Menu <i aria-hidden="true"></i></button></div></header><div id="mg74-interest-menu"></div><div id="overlay" class="nav-overlay" aria-hidden="true" inert role="dialog" aria-label="Navigation"></div><main id="app" tabindex="-1"></main><footer class="footer" id="footer"></footer><div id="mg7-mobile-nav"></div><dialog id="photo-dialog" aria-label="Photograph detail"></dialog><div class="toast" id="toast" role="status"></div><script>
 const base='https://www.malawitourism.com/',tour=base+'touring-malawi/',stay=base+'accommodation/';
 const raw=`Cape Maclear|Lake|South|Fishing villages, island scenery and UNESCO-listed Lake Malawi National Park (inscribed 1984).|https://whc.unesco.org/en/list/289/
@@ -918,6 +929,49 @@ function renderArea(m,d){
    if(name==='Kaya Mawa'){const provider=stayGroup.querySelector('[aria-label="Kaya Mawa official gallery"]');if(provider){panel.insertBefore(provider,list);provider.classList.remove('area-wrap');provider.classList.add('likoma-property-provider');}}
   }
  }
+
+ // Owner's 99-photo override: reuse the existing selected references as native photographic rails.
+ // Direct originals are requested by the visitor's browser, never copied or proxied.
+ // Sources with an explicit restriction on website reuse stay as source links.
+ const linkOnly=new Set([20,26,29,31,37,39,45]);
+ const exactLocal=new Map([[23,'assets/images/likoma-v3/baobab-trees-likoma-island.webp'],[95,'assets/images/commons-originals/bf44360bab8a2f8c95c5034f29f718103d5e016afd2566027fc6b9021b6b6c10.jpg']]);
+ const originalRows=new Map();
+ function selectedFigure(row,cover=false){
+  const n=Number(row.dataset.likomaOriginalPosition),links=[...(row.querySelector('.likoma-selected-sources')||row).querySelectorAll('a[href]')],raw=links[0]?.getAttribute('href');
+  if(!raw||linkOnly.has(n))return null;
+  const title=row.querySelector('.likoma-selected-title')?.textContent?.trim()||row.querySelector('span')?.textContent?.trim()||'Likoma photograph';
+  const src=exactLocal.get(n)||raw;
+  const figure=root.document.createElement('figure');figure.className='photo area-v3-real-photo likoma-selected-figure';figure.dataset.likomaSelectedImage=String(n);
+  const img=root.document.createElement('img');img.loading='lazy';img.decoding='async';img.alt=title;img.dataset.areaFullSrc=src;img.setAttribute('src',src);
+  if(exactLocal.has(n))img.dataset.likomaRemote=raw;
+  figure.append(img);
+  const credit=root.document.createElement('figcaption');credit.className='credit';
+  const source=(links[1]||links[0]).cloneNode(true);let domain='Original source';try{domain=new URL(source.href).hostname.replace(/^www\./,'');}catch(e){}
+  source.textContent=src.startsWith('assets/')?'Original photograph':domain;source.title='Original source · Rights not independently verified';credit.append(source);figure.append(credit);
+  if(cover)figure.classList.add('likoma-stay-cover-image');
+  return figure;
+ }
+ for(const refs of fragment.content.querySelectorAll('.likoma-original-references')){
+  const isStay=refs.id==='likoma-stay-photo-sources';if(!isStay){refs.open=true;const sum=refs.querySelector('summary span');if(sum)sum.textContent='Selected photographs';}
+  const note=refs.querySelector('.area-note');if(note)note.textContent='Photographs from the original selection. Select a photograph to expand it or open its original source.';
+  for(const list of refs.querySelectorAll('ul')){
+   list.classList.add('area-gallery','likoma-direct-gallery');
+   for(const row of list.querySelectorAll('li[data-likoma-original-position]')){
+    const n=Number(row.dataset.likomaOriginalPosition);originalRows.set(n,row);
+    const figure=selectedFigure(row);if(!figure){row.classList.add('likoma-selected-link-only');continue;}
+    row.classList.add('area-gallery-item','likoma-selected-item');
+    const title=row.querySelector('span');if(title)title.classList.add('likoma-selected-title');
+    const sources=row.querySelector('div');if(sources)sources.classList.add('likoma-selected-sources');
+    row.insertBefore(figure,row.firstChild);
+    const expand=root.document.createElement('button');expand.type='button';expand.className='area-gallery-open';expand.dataset.areaOpen=String(n);expand.textContent='Expand ↗';expand.setAttribute('aria-label','Open photograph '+n);row.insertBefore(expand,title||sources||null);
+   }
+  }
+ }
+ const coverIds={'Ndomo Private House':69,'Pure Likoma':65,'Mango Drift':67,'Ulisa Bay Lodge':74,'Tenayu Lodge':30};
+ for(const card of stayGroup?.querySelectorAll('#area-signature .fm-signature-text')||[]){
+  const n=coverIds[card.dataset.stayName],row=originalRows.get(n);if(!row)continue;
+  const figure=selectedFigure(row,true);if(figure){card.insertBefore(figure,card.firstChild);card.classList.add('likoma-stay-remote-cover');}
+ }
  // Keep individual wildlife cards linked to their matching existing content.
  const nature=fragment.content.querySelector('#area-nature'),wild=fragment.content.querySelector('#area-wildlife-rail');
  if(nature&&wild){
@@ -953,7 +1007,7 @@ function renderArea(m,d){
  return fragment.innerHTML;
 }
 function install(doc){if(!doc||doc.__fmAreaV2Installed)return;doc.__fmAreaV2Installed=true;let active=null,prior=null,ix=0,photos=[];function show(n){if(!active||!photos.length)return;ix=(n+photos.length)%photos.length;const figure=photos[ix],img=figure.querySelector('img'),full=active.querySelector('[data-area-full]');const status=active.querySelector('[data-area-image-status]');full.hidden=false;if(status)status.hidden=true;full.onerror=()=>{full.hidden=true;if(status)status.hidden=false;};full.onload=()=>{full.hidden=false;if(status)status.hidden=true;};full.src=img.dataset.likomaRemoteTried==='1'?img.src:(img.dataset.areaFullSrc||img.currentSrc||img.src);full.alt=img.alt||'';active.querySelector('[data-area-count]').textContent=(ix+1)+' / '+photos.length;const credit=figure.querySelector('figcaption'),cap=active.querySelector('[data-area-caption]');cap.replaceChildren();if(img.alt)cap.append(doc.createTextNode(img.alt+' '));if(credit){const c=credit.cloneNode(true);if(c.title&&/Owner-supplied photograph/i.test(c.title))c.append(doc.createTextNode(' · '+c.title));cap.append(c);}}
- doc.addEventListener('click',ev=>{const b=ev.target.closest?.('button');const page=b?.closest('.fm-area-v2');if(!page)return;if(b.hasAttribute('data-area-scroll')){if(page.classList.contains('area-v3')&&b.closest('.area-nav')){page.querySelectorAll('.area-nav button').forEach(x=>x.removeAttribute('aria-current'));b.setAttribute('aria-current','location');}const t=doc.getElementById('area-'+ID(b.dataset.areaScroll));t?.scrollIntoView({block:'start',behavior:root.matchMedia?.('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});return}if(b.hasAttribute('data-area-print')){root.print?.();return}if(b.hasAttribute('data-area-open')){active=page.querySelector('dialog.area-dialog');if(!active)return;const theme=b.closest('.mg7-stay-rail,.area-likoma-themed');photos=[...(theme||page).querySelectorAll('.area-gallery-item figure.photo,.area-likoma-archive-card figure.photo')].filter(f=>!f.classList.contains('area-likoma-failed'));prior=b;const selected=b.closest('.area-gallery-item,.area-likoma-archive-card')?.querySelector('figure.photo');show(Math.max(0,photos.indexOf(selected)));if(active.showModal)active.showModal();else active.setAttribute('open','');active.querySelector('[data-area-close]')?.focus();return}if(b.hasAttribute('data-area-close')){if(active?.close)active.close();else{active?.removeAttribute('open');prior?.focus();active=null;}return}if(b.hasAttribute('data-area-prev'))show(ix-1);if(b.hasAttribute('data-area-next'))show(ix+1)});
+ doc.addEventListener('click',ev=>{const b=ev.target.closest?.('button');const page=b?.closest('.fm-area-v2');if(!page)return;if(b.hasAttribute('data-area-scroll')){if(page.classList.contains('area-v3')&&b.closest('.area-nav')){page.querySelectorAll('.area-nav button').forEach(x=>x.removeAttribute('aria-current'));b.setAttribute('aria-current','location');}const t=doc.getElementById('area-'+ID(b.dataset.areaScroll));t?.scrollIntoView({block:'start',behavior:root.matchMedia?.('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});return}if(b.hasAttribute('data-area-print')){root.print?.();return}if(b.hasAttribute('data-area-open')){active=page.querySelector('dialog.area-dialog');if(!active)return;const theme=b.closest('.likoma-direct-gallery,.mg7-stay-rail,.area-likoma-themed');photos=[...(theme||page).querySelectorAll('.area-gallery-item figure.photo,.area-likoma-archive-card figure.photo')].filter(f=>!f.classList.contains('area-likoma-failed'));prior=b;const selected=b.closest('.area-gallery-item,.area-likoma-archive-card')?.querySelector('figure.photo');show(Math.max(0,photos.indexOf(selected)));if(active.showModal)active.showModal();else active.setAttribute('open','');active.querySelector('[data-area-close]')?.focus();return}if(b.hasAttribute('data-area-close')){if(active?.close)active.close();else{active?.removeAttribute('open');prior?.focus();active=null;}return}if(b.hasAttribute('data-area-prev'))show(ix-1);if(b.hasAttribute('data-area-next'))show(ix+1)});
  // Provider-supported original photographs: load only after the visitor opens the gallery.
  doc.addEventListener('click',ev=>{const b=ev.target.closest?.('[data-likoma-property],[data-likoma-stay-embed]');if(!b)return;const page=b.closest('[data-area-id="likoma-island"]');if(!page)return;let panel;if(b.dataset.likomaProperty){panel=doc.getElementById(b.dataset.likomaProperty);const outer=panel?.closest('#likoma-stay-photo-sources');if(outer)outer.open=true;for(const p of page.querySelectorAll('.likoma-property-photos'))p.open=p===panel;const original=panel?.querySelector('.likoma-provider-details');if(original)original.open=true;}else{panel=page.querySelector('[aria-label="Kaya Mawa official gallery"] .likoma-provider-details');if(panel)panel.open=true;}panel?.scrollIntoView({block:'start',behavior:'smooth'});});
  doc.addEventListener('click',ev=>{const b=ev.target.closest?.('[data-likoma-open-map]');if(!b)return;const panel=b.closest('[data-area-id="likoma-island"]')?.querySelector('.likoma-map-details');if(panel){panel.open=true;panel.scrollIntoView({block:'start',behavior:'smooth'});}});
