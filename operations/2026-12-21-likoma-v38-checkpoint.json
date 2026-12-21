@@ -1,0 +1,41 @@
+{
+  "event_id": "africa-guide-likoma-v38-checkpoint-20261221-d3ddcdc",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-21T06:56:25.954Z",
+  "actor": "Project operator / TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/d3ddcdc9e788f93a7c53c537761a26761ec2f234"
+  },
+  "idempotency_key": "africa-guide-likoma-v38-checkpoint-20261221-d3ddcdc",
+  "state_before": "LIKOMA_NAVIGATION_AND_WILDLIFE_EXPANDED_PARTIAL",
+  "state_after": "LIKOMA_PROPERTY_PHOTO_REFERENCES_LINKED_PARTIAL",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/50746650119",
+    "https://feelmalawi.com/#/place/likoma-island"
+  ],
+  "detail": {
+    "status": "PARTIAL",
+    "release": "d3ddcdc9e788f93a7c53c537761a26761ec2f234",
+    "deployed_head": "ae562d5c8db42ed2540b1c33278a37dc80e5490c",
+    "content_blob": "5a44465c2630716e83e51140cd234eb40eaf7861",
+    "desktop_live": "PASS",
+    "javascript_syntax": "PASS",
+    "original_reference_count": 99,
+    "accommodation_reference_count": 40,
+    "original_approval_count": 58,
+    "stay_buttons": 6,
+    "archive_group": 4,
+    "unique_native_image_urls": 45,
+    "selected_99": "NOT_COMPLETE_INLINE",
+    "original_wetu_embed": "IFRAME_SRC_VERIFIED",
+    "noindex": "retained",
+    "timing_os": "HOLD",
+    "new_paid_resources": 0,
+    "email_guardian": "No relevant alert",
+    "iphone": "NOT_VERIFIED",
+    "neon": "READ_ONLY; hq-core project exists, org free; Africa Guide not registered in public.hq_projects; no new DB registry created",
+    "editorial_center": "SYNC_PENDING"
+  }
+}
