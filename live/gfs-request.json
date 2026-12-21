@@ -1,4 +1,4 @@
 {
-  "request_id": "gfs-20261216-00CAT",
-  "purpose": "Controlled read-only recovery of overdue NOAA GFS acquisition; existing weather-only Timing OS and editorial HOLD unchanged"
+  "request_id": "gfs-20261221-weather-recovery",
+  "purpose": "Controlled read-only recovery of overdue NOAA GFS forecasts; preserve editorial HOLD, existing paused scheduler, zero budget and production until validation"
 }
