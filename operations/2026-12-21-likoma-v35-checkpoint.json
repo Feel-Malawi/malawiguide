@@ -1,0 +1,51 @@
+{
+  "event_id": "africa-guide-likoma-v35-checkpoint-20261221-3c4d693",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-21T05:53:22.638Z",
+  "actor": "Project operator / TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/3c4d693ca93220d734444a924508d24b5fe90518"
+  },
+  "idempotency_key": "africa-guide-likoma-v35-checkpoint-20261221-3c4d693",
+  "state_before": "LIKOMA_NATIVE_RAIL_PUBLISHED_PARTIAL",
+  "state_after": "LIKOMA_MAP_AND_WILDLIFE_EXPANDED_PARTIAL",
+  "hierarchy": {
+    "portfolio": "Feel Africa",
+    "project": "Feel Malawi",
+    "workstream": "Area pages and photography",
+    "task": "Likoma owner corrections",
+    "action": "Expand native wildlife, map and stay rails"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/50738139579",
+    "https://feelmalawi.com/#/place/likoma-island"
+  ],
+  "detail": {
+    "status": "PARTIAL",
+    "release": "3c4d693ca93220d734444a924508d24b5fe90518",
+    "content_blob": "c5200a210bbf4692795764ca228e5b13348745d8",
+    "desktop_live": "PASS",
+    "javascript_syntax": "PASS",
+    "template_render": "PASS",
+    "archive_photos_reassigned": 11,
+    "legacy_gallery_count": 0,
+    "wildlife_carousel_cards": 9,
+    "new_wildlife_photos_loaded": 2,
+    "stays_in_carousel": 6,
+    "stays_with_verified_inline_photo": 1,
+    "unique_native_image_urls": 42,
+    "original_wetu_embed_preserved": true,
+    "selected_99": "NOT_COMPLETE; new species references not counted as original candidate matches",
+    "map": "13 list locations, 6 regional links; Yofu Bay selection tested",
+    "noindex": "retained",
+    "timing_os": "HOLD",
+    "new_paid_resources": 0,
+    "email_guardian": "No technical alert matched before and after deployment",
+    "iphone": "NOT_VERIFIED",
+    "neon": "SYNC_PENDING",
+    "editorial_center": "SYNC_PENDING"
+  },
+  "next_action": "Reconcile exact 99 originals and missing property visuals using existing hybrid system; validate on real iPhone before certification."
+}
