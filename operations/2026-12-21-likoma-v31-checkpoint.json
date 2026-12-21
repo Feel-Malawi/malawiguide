@@ -1,0 +1,60 @@
+{
+  "event_id": "africa-guide-likoma-v31-checkpoint-20261221-441fb45",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-21T00:24:24.912Z",
+  "actor": "Project operator / TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/441fb4598bceb40b508722e97d75803b24f34420"
+  },
+  "idempotency_key": "africa-guide-likoma-v31-checkpoint-20261221-441fb45",
+  "state_before": "LIKOMA_V3_PUBLISHED_PARTIAL",
+  "state_after": "LIKOMA_V31_PUBLISHED_PARTIAL",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "main / GitHub Pages"
+  },
+  "hierarchy": {
+    "portfolio": "Feel Africa",
+    "project": "Feel Malawi",
+    "workstream": "Area pages and photography",
+    "task": "Likoma V3.1",
+    "action": "Incremental template, gallery and hybrid fallback release"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/50700195851",
+    "https://feelmalawi.com/#/place/likoma-island"
+  ],
+  "detail": {
+    "release": "441fb4598bceb40b508722e97d75803b24f34420",
+    "status": "PARTIAL",
+    "candidate_references_recovered": 99,
+    "owner_editorial_approvals_recovered": 58,
+    "rendered_initial_image_elements": 35,
+    "exact_candidate_matches_not_certified": true,
+    "existing_gallery_images_redistributed": 11,
+    "theme_counts": [
+      4,
+      3,
+      4
+    ],
+    "map_points": 10,
+    "sections": 15,
+    "desktop": "LIVE PASS: thematic gallery opening, 3 subgroup counts and next navigation",
+    "iphone": "NOT_VERIFIED",
+    "hybrid": "existing local images and same-source direct fallback; new embeds and missing photo placements not released",
+    "gallery_standalone": "removed",
+    "new_paid_resources": 0,
+    "noindex": "noindex,nofollow",
+    "timing_os": "HOLD",
+    "email_guardian": "No technical alert matched after release",
+    "editorial_center": "SYNC_PENDING",
+    "neon": "NOT_VERIFIED",
+    "replication": "PENDING reference certification"
+  },
+  "next_action": "Reconcile exact approved photo placements, supported original embeds, missing card galleries and content; verify mobile and full assets; certify reference before replication."
+}
