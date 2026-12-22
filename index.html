@@ -789,8 +789,18 @@ function mg73Hero(){
   mg73HeroSessions.delete(frame);if(v7)frame.dataset.mgHeroState='fallback';frame.removeAttribute('src');
  }
 }
-window.addEventListener('storage',e=>{if(e.key==='mg4-external-media-consent'||e.key===null){mg73Hero();if(!fmExternalMediaAllowed())document.querySelectorAll('[data-mg76-film]').forEach(mg76FilmStop);else mg76FilmsRefresh()}});
-window.addEventListener('fm-external-media-change',()=>{mg73Hero();if(!fmExternalMediaAllowed())document.querySelectorAll('[data-mg76-film]').forEach(mg76FilmStop);else mg76FilmsRefresh()});
+function mg73SyncExternalPreference(){
+ mg73Hero();
+ if(!fmExternalMediaAllowed()){
+  document.querySelectorAll('[data-mg76-film]').forEach(mg76FilmStop);
+  document.querySelectorAll('video[data-mg73-native]').forEach(v=>{v.autoplay=false;v.pause();if(v.hasAttribute('src')){v.removeAttribute('src');v.load()}});
+ }else{
+  mg76FilmsRefresh();
+  for(const v of mg73Visible){if(v.isConnected){v.autoplay=mg71MotionAllowed();mg73Play(v)}}
+ }
+}
+window.addEventListener('storage',e=>{if(e.key==='mg4-external-media-consent'||e.key===null){delete window.fmExternalMediaPreference;mg73SyncExternalPreference()}});
+window.addEventListener('fm-external-media-change',mg73SyncExternalPreference);
 function mg73PauseAll(){document.querySelectorAll('video[data-mg73-native]').forEach(v=>{v.autoplay=false;v.pause();if(mg73Paused&&v.hasAttribute('src')){v.removeAttribute('src');v.load()}});mg73Hero()}
 function mg72Portrait(img){if(!img?.naturalWidth||!img.naturalHeight)return;const fig=img.closest('figure.photo');if(!fig)return;if(fig.closest('.mg7-home')){fig.dataset.fmImageReady='true';const fallback=fig.querySelector('.fallback');if(fallback){fallback.setAttribute('aria-hidden','true');fallback.inert=true}}const responsiveGallery=fig.closest('.mg-clh-gallery-grid,.gallery-large,.gallery-preview,.gallery-sec,.credits-grid,.edition-photo,.card,.mg-stay-card');if(responsiveGallery&&!fig.closest('.mg7-destination,.mg7-scene-photo,.mg7-hero,.mg7-article-photo,.mg-clh-grid'))fig.classList.toggle('mg72-portrait',img.naturalHeight>img.naturalWidth)}
 document.addEventListener('load',e=>{if(e.target?.tagName==='IMG')mg72Portrait(e.target)},true);document.addEventListener('error',e=>{if(e.target?.tagName!=='IMG')return;const fig=e.target.closest('.mg7-home figure.photo');if(!fig)return;delete fig.dataset.fmImageReady;const fallback=fig.querySelector('.fallback');if(fallback){fallback.removeAttribute('aria-hidden');fallback.inert=false}},true);
