@@ -432,6 +432,21 @@ body[data-header-state=transparent] #mg-live-bar{transform:none;opacity:1;pointe
  [data-area-id="likoma-island"] .likoma-map-index-panel summary{font-size:14px;padding:8px 0}
  body:has([data-area-id="likoma-island"]){--mg77-header-h:54px!important}
 }
+
+[data-area-id="likoma-island"] .likoma-direct-gallery:focus-visible{outline:2px solid #ad8150;outline-offset:3px}
+[data-area-id="likoma-island"] .likoma-v5-context-link{display:inline-block;margin-top:8px;font-size:14px;font-weight:650;color:#315747}
+[data-area-id="likoma-island"] #area-related .area-tiles{display:grid!important;grid-template-columns:minmax(0, min(100%,520px));overflow:visible!important}
+[data-area-id="likoma-island"] #area-related .area-tile{width:100%!important;max-width:520px;min-width:0!important}
+[data-area-id="likoma-island"] #area-related .area-tile-visual figure.photo{height:auto!important;min-height:0!important;aspect-ratio:16/10}
+[data-area-id="likoma-island"] #area-related .area-tile-visual figure.photo img{height:100%!important;object-fit:cover}
+[data-area-id="likoma-island"] .likoma-regional-overview .area-note{font-size:11px;line-height:1.35}
+[data-area-id="likoma-island"] .likoma-v5-species-fit img{object-position:center!important}
+@media(max-width:680px){
+ [data-area-id="likoma-island"] #area-related .area-tiles{grid-template-columns:minmax(0,1fr)}
+ [data-area-id="likoma-island"] .likoma-direct-gallery{scroll-padding-inline:6px}
+ [data-area-id="likoma-island"] .likoma-quicklinks{scroll-snap-type:x proximity}
+ [data-area-id="likoma-island"] .likoma-quicklinks a{scroll-snap-align:start}
+}
 </style>
 </head><body data-header-state="white"><a class="skip" href="#app">Skip to content</a><header class="top"><div id="brand"></div><nav aria-label="Main navigation"></nav><div class="tools"><a class="iconbtn" href="#/discover" aria-label="Search destinations">⌕</a><a class="iconbtn" href="#/saved" aria-label="Saved places">♡<sup id="savedcount" style="font-size:9px"></sup></a><button class="menu-btn" id="menuBtn" aria-controls="overlay" aria-expanded="false">Menu <i aria-hidden="true"></i></button></div></header><div id="mg74-interest-menu"></div><div id="overlay" class="nav-overlay" aria-hidden="true" inert role="dialog" aria-label="Navigation"></div><main id="app" tabindex="-1"></main><footer class="footer" id="footer"></footer><div id="mg7-mobile-nav"></div><dialog id="photo-dialog" aria-label="Photograph detail"></dialog><div class="toast" id="toast" role="status"></div><script>
 const base='https://www.malawitourism.com/',tour=base+'touring-malawi/',stay=base+'accommodation/';
@@ -988,6 +1003,8 @@ function renderArea(m,d){
   const item=f.closest('.area-gallery-item');if(item){item.querySelector('[data-area-open]')?.setAttribute('hidden','');if(item.matches('[data-likoma-original-position]'))likomaMoveSource(item);}
   const rail=f.closest('.mg7-destination');if(rail){rail.classList.add('area-likoma-failed-card');if(rail.classList.contains('likoma-stay-remote-cover'))rail.classList.add('fm-signature-text','likoma-stay-no-cover');const copy=rail.querySelector('.fm-signature-fallback');if(copy)copy.hidden=false;}
   const caption=f.querySelector('figcaption');if(caption)caption.classList.add('area-likoma-source-fallback');
+  const editorialTile=f.closest('#area-journal .area-tile,#area-related .area-tile');if(editorialTile){f.hidden=true;editorialTile.classList.add('no-visual');}
+  else if(!item&&!rail&&f.closest('article'))f.hidden=true;
  },true);}
  // Initial visible rail images should start loading before the visitor swipes down.
  for(const i of [...fragment.content.querySelectorAll('#area-places-rail img[src]')].slice(0,3)){i.setAttribute('loading','eager');i.setAttribute('fetchpriority','low');}
@@ -1095,12 +1112,12 @@ function renderArea(m,d){
  placeSelected('extraordinary','Dive into another world',[78,82]);
  placeSelected('nature','Maylandia koningsi',[87]);
  placeSelected('nature','Maylandia aurora',[88]);
- placeSelected('nature','The underwater world of cichlids',[89,90,91]);
- placeSelected('people','Beyond the resort',[43,49]);
+ placeSelected('nature','The underwater world of cichlids',[89,90,91,86,92]);
+ placeSelected('people','Beyond the resort',[43,49,18,53]);
  placeSelected('people','The people behind the design',[54,55]);
- placeSelected('people','The island wakes with the fishermen',[48,50,51,83]);
+ placeSelected('people','The island wakes with the fishermen',[48,50,51,83,19,20]);
  placeSelected('taste','Dinner with the lake at your feet',[57]);
- placeSelected('planning','Arrive by boat or air',[94,98]);
+ placeSelected('planning','Arrive by boat or air',[94,98,93,96,97,76]);
  const ndomo=fragment.content.querySelector('#likoma-property-photos-1 ul.likoma-direct-gallery');if(ndomo&&originalRows.has(63))ndomo.append(originalRows.get(63));
  for(const row of originalRows.values())if(row.classList.contains('likoma-selected-link-only'))likomaMoveSource(row);
  for(const refs of fragment.content.querySelectorAll('.likoma-original-references')){if(refs.id==='likoma-stay-photo-sources')continue;const count=refs.querySelectorAll('[data-likoma-original-position]').length;if(!count){refs.hidden=true;continue;}for(const list of refs.querySelectorAll('ul'))if(!list.children.length)list.hidden=true;const sum=refs.querySelector('summary small');if(sum)sum.textContent=count+' additional references';if(!refs.querySelector('ul.likoma-direct-gallery > li'))refs.open=false;}
@@ -1150,7 +1167,8 @@ function renderArea(m,d){
  v5facts.forEach((f,i)=>{if(compactFacts[i])f.textContent=compactFacts[i]});
  const nav5=v5.querySelector('.likoma-quicklinks');if(nav5){const stay=nav5.querySelector('[data-area-jump="area-signature"]');if(stay)nav5.prepend(stay);}
  const regional5=v5.querySelector('.likoma-regional-overview');if(regional5){regional5.querySelector('.likoma-regional-links')?.remove();const note=regional5.querySelector('.area-note');if(note)note.replaceChildren('Approximate locations · Chizumulu shoreline: ',Object.assign(root.document.createElement('a'),{href:'https://www.openstreetmap.org/way/8036006',target:'_blank',rel:'noopener noreferrer',textContent:'© OpenStreetMap contributors'}));regional5.querySelector('.likoma-region-head span')?.remove();}
- const mapBlock=v5.querySelector('#area-map');if(mapBlock){const duplicate=mapBlock.querySelector('a[href="https://www.openstreetmap.org/way/8036006"]');if(duplicate){const holder=duplicate.closest('.area-v3-useful');if(holder)holder.remove();}const credit=[...mapBlock.querySelectorAll('p.muted')].find(p=>p.textContent.startsWith('Cartography:'));if(credit){credit.replaceChildren(...[...credit.querySelectorAll('a')].flatMap((a,i)=>i?[' · ',a]:[a]),' · Approximate positions.');credit.classList.add('likoma-v5-map-credit');}}
+ for(const duplicate of v5.querySelectorAll('.area-v3-useful a[href="https://www.openstreetmap.org/way/8036006"]'))duplicate.closest('.area-v3-useful')?.remove();
+ const mapBlock=v5.querySelector('#area-map');if(mapBlock){const credit=[...mapBlock.querySelectorAll('p.muted')].find(p=>p.textContent.startsWith('Cartography:'));if(credit){credit.replaceChildren(...[...credit.querySelectorAll('a')].flatMap((a,i)=>i?[' · ',a]:[a]),' · Approximate positions.');credit.classList.add('likoma-v5-map-credit');}}
  const detailed=v5.querySelector('.likoma-map-details summary');if(detailed){detailed.querySelector('small')?.remove();const strong=detailed.querySelector('strong');if(strong)strong.textContent='Detailed map of both islands';}
  // Preserve the selection and source history without exposing editorial workflow terminology.
  for(const refs of v5.querySelectorAll('.likoma-original-references:not(#likoma-stay-photo-sources)')){
@@ -1183,6 +1201,10 @@ function renderArea(m,d){
  const relatedChiz=[...v5.querySelectorAll('#area-related .area-tile')].find(c=>/Chizumulu/i.test(c.querySelector('h3')?.textContent||''));
  storyCover(relatedChiz,pickRow(31));
  for(const gallery of v5.querySelectorAll('.likoma-direct-gallery')){if(!gallery.querySelector('[data-likoma-original-position]:not([hidden]) figure.photo'))gallery.hidden=true;}
+ // Keep gallery navigation keyboard accessible and avoid accidental image crop.
+ for(const g of v5.querySelectorAll('.likoma-direct-gallery:not([hidden])')){g.tabIndex=0;}
+ for(const f of v5.querySelectorAll('#area-wildlife-rail figure.photo')){const i=f.querySelector('img');if(i&&/Cynotilapia|Astatotilapia|Melanochromis/i.test(i.alt))f.classList.add('likoma-v5-species-fit');}
+ const stayChiz=[...v5.querySelectorAll('#area-chizumulu h3')].find(h=>h.textContent.trim()==='Stay on Chizumulu')?.closest('article');if(stayChiz){const a=root.document.createElement('a');a.href='#/place/likoma-island';a.dataset.areaJump='area-signature';a.className='likoma-v5-context-link';a.textContent='Explore island stays →';stayChiz.append(a);}
  // Use the photograph card itself as the single property action.
  for(const card of v5.querySelectorAll('#area-signature .mg7-destination')){const open=card.querySelector('.likoma-property-open'),old=card.querySelector('.mg7-destination-link');if(open&&old){open.className='mg7-destination-link likoma-v5-stay-open';open.replaceChildren(...old.childNodes);old.replaceWith(open);}}
  for(const i of [...v5.querySelectorAll('#area-signature img[src]')].slice(0,3)){i.loading='eager';}
@@ -1193,7 +1215,7 @@ function install(doc){if(!doc||doc.__fmAreaV2Installed)return;doc.__fmAreaV2Inst
  // Provider-supported original photographs: load only after the visitor opens the gallery.
  doc.addEventListener('click',ev=>{const b=ev.target.closest?.('[data-likoma-property],[data-likoma-stay-embed]');if(!b)return;const page=b.closest('[data-area-id="likoma-island"]');if(!page)return;let panel;if(b.dataset.likomaProperty){panel=doc.getElementById(b.dataset.likomaProperty);const outer=panel?.closest('#likoma-stay-photo-sources');if(outer)outer.open=true;for(const p of page.querySelectorAll('.likoma-property-photos'))p.open=p===panel;const original=panel?.querySelector('.likoma-provider-details');if(original)original.open=true;}else{panel=page.querySelector('[aria-label="Kaya Mawa official gallery"] .likoma-provider-details');if(panel)panel.open=true;}panel?.scrollIntoView({block:'start',behavior:'smooth'});});
  doc.addEventListener('click',ev=>{const b=ev.target.closest?.('[data-likoma-open-map]');if(!b)return;const panel=b.closest('[data-area-id="likoma-island"]')?.querySelector('.likoma-map-details');if(panel){panel.open=true;panel.scrollIntoView({block:'start',behavior:'smooth'});}});
- doc.addEventListener('toggle',ev=>{const panel=ev.target;if(!panel.matches?.('[data-area-id="likoma-island"] .likoma-provider-details'))return;const host=panel.querySelector('[data-likoma-provider-frame]');if(!host)return;if(!panel.open){host.replaceChildren();return;}if(host.querySelector('iframe'))return;const frame=doc.createElement('iframe');const isMap=panel.classList.contains('likoma-map-details');if(isMap){let available=false;try{const canvas=doc.createElement('canvas');available=!!(canvas.getContext('webgl2')||canvas.getContext('webgl'));}catch(e){}const notice=doc.createElement('p');notice.className='area-note';notice.textContent=available?'Zoom or pan the detailed map.':'The detailed map provider requires WebGL. You can still explore all mapped places, zoom and filter using our interactive local map above.';host.append(notice);if(!available){const back=doc.createElement('button');back.type='button';back.className='likoma-regional-open';back.textContent='Return to the interactive map ↑';back.addEventListener('click',()=>doc.getElementById('mg-map-local-canvas')?.scrollIntoView({block:'center',behavior:'smooth'}));host.append(back);return;}}frame.title=isMap?'Detailed map of Likoma and Chizumulu — OpenStreetMap':'Kaya Mawa original photo and room gallery — Wetu';frame.src=isMap?'https://www.openstreetmap.org/export/embed.html?bbox=34.58%2C-12.117%2C34.79%2C-11.98&layer=mapnik':'https://wetu.com/Embed/Mini/Index/9967';frame.width='680';frame.height='546';frame.loading='lazy';frame.referrerPolicy='strict-origin-when-cross-origin';host.append(frame);},true);
+ doc.addEventListener('toggle',ev=>{const panel=ev.target;if(!panel.matches?.('[data-area-id="likoma-island"] .likoma-provider-details'))return;const host=panel.querySelector('[data-likoma-provider-frame]');if(!host)return;if(!panel.open){host.replaceChildren();return;}if(host.querySelector('iframe'))return;const frame=doc.createElement('iframe');const isMap=panel.classList.contains('likoma-map-details');if(isMap){const notice=doc.createElement('p');notice.className='area-note';const link=doc.createElement('a');link.href='https://www.openstreetmap.org/#map=12/-12.064/34.677';link.target='_blank';link.rel='noopener noreferrer';link.textContent='Open map in a new tab ↗';notice.append(link);host.append(notice);}frame.title=isMap?'Detailed map of Likoma and Chizumulu — OpenStreetMap':'Kaya Mawa original photo and room gallery — Wetu';frame.src=isMap?'https://www.openstreetmap.org/export/embed.html?bbox=34.58%2C-12.117%2C34.79%2C-11.98&layer=mapnik':'https://wetu.com/Embed/Mini/Index/9967';frame.width='680';frame.height='546';frame.loading='lazy';frame.referrerPolicy='strict-origin-when-cross-origin';host.append(frame);},true);
  doc.addEventListener('close',ev=>{if(ev.target===active){prior?.focus();active=null;photos=[]}},true);
  doc.addEventListener('keydown',ev=>{if(!active?.open)return;if(ev.key==='ArrowLeft'){ev.preventDefault();show(ix-1)}if(ev.key==='ArrowRight'){ev.preventDefault();show(ix+1)}if(ev.key==='Escape'&&!active.close){active.removeAttribute('open');prior?.focus();active=null}});
  let v3ScrollQueued=false;doc.addEventListener('scroll',()=>{if(v3ScrollQueued)return;v3ScrollQueued=true;root.requestAnimationFrame(()=>{v3ScrollQueued=false;const page=doc.querySelector('.area-v3');if(!page)return;const nav=page.querySelector('.area-nav');if(!nav)return;const bs=[...nav.querySelectorAll('button[data-area-scroll]')];let current=bs[0];const y=nav.getBoundingClientRect().bottom+24;for(const b of bs){const t=doc.getElementById('area-'+ID(b.dataset.areaScroll));if(t&&t.getBoundingClientRect().top<=y)current=b;}bs.forEach(b=>b===current?b.setAttribute('aria-current','location'):b.removeAttribute('aria-current'));});},{passive:true,capture:true});
@@ -1271,8 +1293,10 @@ function fmAreaV3FilmCard(f,photo){
 }
 function fmAreaV3LocalPins(rows){
  if(!fmAreaV3LikomaActive())return rows;
- const base=rows.filter(p=>p.name!=='Chizumulu Island'&&p.name!=='Likoma Island');
+ const base=rows.filter(p=>p.name!=='Chizumulu Island'&&p.name!=='Likoma Island'&&p.name!=='Pure Likoma'&&p.name!=='Ndomo Private House');
  return [...base,
+ {id:'stay:Pure Likoma',name:'Pure Likoma',lat:-12.09444,lon:34.72223,kind:'stays',route:names['Pure Likoma']?'place/'+names['Pure Likoma'].id:null,source:'https://purelikoma.com/',note:'Published business listing plus code WP4C+6VH, approximate property position; confirm pickup with the lodge'},
+ {id:'stay:Ndomo Private House',name:'Ndomo Private House',lat:-12.08289,lon:34.71119,kind:'stays',route:names['Ndomo Private House']?'place/'+names['Ndomo Private House'].id:null,source:'https://www.expertafrica.com/malawi/likoma-island/ndomo-point-house',note:'Published villa location; confirm current availability directly with Kaya Mawa'},
  {id:'zone:Yofu Bay',name:'Yofu Bay',lat:-12.03333,lon:34.73333,kind:'zones',route:null,source:'https://mapcarta.com/14192430',note:'Approximate bay centre; rocky-water exploring with a qualified guide'},
  {id:'zone:Chipyela market',name:'Chipyela local market',lat:-12.07111,lon:34.73707,kind:'zones',route:null,source:'https://mapcarta.com/N14125329501',note:'OpenStreetMap marketplace; opening times not confirmed'},
  {id:'food:mbungo-chilling-point',name:'Mbungo Chilling Point',lat:-12.08509,lon:34.713,kind:'restaurants',route:null,source:'https://mapcarta.com/N14128020002',note:'Mapped bar; confirm opening locally'},
