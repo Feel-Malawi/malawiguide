@@ -732,17 +732,17 @@ function mg73Hero(){
  if(play&&!frame.getAttribute('src')){
   if(!v7){frame.setAttribute('src',frame.dataset.mg73Src);return;}
   frame.dataset.mgHeroState='loading';
-  const session={playing:false,seeked:false,seeking:false,attempted:false,lastTime:null,loopRetryAt:0};
+  const session={playing:false,seeked:false,seeking:false,seekAttempts:0,lastTime:null,loopRetryAt:0,seekRetryAt:0};
   mg73HeroSessions.set(frame,session);
   const active=()=>frame.isConnected&&mg73HeroSessions.get(frame)===session&&!!frame.getAttribute('src')&&mg73HeroMotionAllowed();
   const fallback=()=>{if(active()&&!session.playing)frame.dataset.mgHeroState='fallback';};
   frame.setAttribute('src',frame.dataset.mg73Src);
-  session.timer=setTimeout(fallback,10000);
+  session.timer=setTimeout(fallback,15000);
   const bounded=(promise,ms=5000)=>new Promise((resolve,reject)=>{const t=setTimeout(()=>reject(new Error('Vimeo response timeout')),ms);Promise.resolve(promise).then(v=>{clearTimeout(t);resolve(v)},e=>{clearTimeout(t);reject(e)})});
   mg73LoadVimeo().then(async Vimeo=>{
    if(!active())return;
    const player=new Vimeo.Player(frame);session.player=player;
-   const seek=async()=>{if(!active()||session.attempted||session.playing)return;session.attempted=true;session.seeking=true;try{await bounded(player.setCurrentTime(40));session.seeked=true;}catch(e){fallback();}finally{session.seeking=false}};
+   const seek=async()=>{if(!active()||session.seeking||session.playing||session.seekAttempts>=3||Date.now()<session.seekRetryAt)return;session.seekAttempts++;session.seeking=true;try{await bounded(player.setCurrentTime(40));session.seeked=true;session.lastTime=null;}catch(e){session.seekRetryAt=Date.now()+1000;fallback();}finally{session.seeking=false}};
    // Repeat only the owner-approved 00:40–02:50 segment; keep this iframe alive.
    const rewindSegment=async()=>{
     if(!active()||session.seeking||Date.now()<session.loopRetryAt)return;
@@ -765,7 +765,9 @@ function mg73Hero(){
    await bounded(player.ready());
    if(!active())return;
    await bounded(player.setMuted(true)).catch(()=>{});
-   if(active())await bounded(player.play()).catch(fallback);
+   if(!active())return;
+   await seek();if(!active())return;
+   await bounded(player.play()).catch(fallback);
   }).catch(fallback);
  }else if(!play&&frame.getAttribute('src')){
   const session=mg73HeroSessions.get(frame);if(session){clearTimeout(session.timer);if(session.player){if(session.onTime)session.player.off('timeupdate',session.onTime);if(session.onError)session.player.off('error',session.onError);}}
