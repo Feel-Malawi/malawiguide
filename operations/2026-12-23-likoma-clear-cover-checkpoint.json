@@ -1,0 +1,34 @@
+{
+  "event_id": "africa-guide-likoma-clear-cover-checkpoint-20261223-46b800a",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-23T07:16:15.439Z",
+  "actor": "Project operator / TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/46b800a8949c1488655f07693fc3af20e6821744"
+  },
+  "idempotency_key": "africa-guide-likoma-clear-cover-checkpoint-20261223-46b800a",
+  "state_after": "SCOPED_COVER_DEPLOY_VERIFIED",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/51273816789",
+    "https://feelmalawi.com/?v=46b800a#/place/likoma-island"
+  ],
+  "detail": {
+    "status": "PARTIAL",
+    "release": "46b800a8949c1488655f07693fc3af20e6821744",
+    "deploy": "success",
+    "ui_lock": "Remove Likoma card gradients only; main hero and all assets preserved",
+    "browser_readback": {
+      "cards": 34,
+      "gradient_free": 34,
+      "stay_covers_loaded": 6
+    },
+    "noindex": true,
+    "timing_os": "HOLD; unchanged",
+    "new_services": 0,
+    "iphone_native": "NOT_VERIFIED",
+    "certification": "HOLD",
+    "ulisa_bay": "550x412 source; higher quality alternative remains outstanding"
+  }
+}
