@@ -762,7 +762,7 @@ let mg73VimeoSDK=null;const mg73HeroSessions=new WeakMap();
 function mg73LoadVimeo(){if(window.Vimeo?.Player)return Promise.resolve(window.Vimeo);if(!mg73VimeoSDK){mg73VimeoSDK=new Promise((resolve,reject)=>{const script=document.createElement('script');script.src='https://player.vimeo.com/api/player.js';script.async=true;script.onload=()=>window.Vimeo?.Player?resolve(window.Vimeo):reject(new Error('Vimeo SDK unavailable'));script.onerror=reject;document.head.appendChild(script)}).catch(e=>{mg73VimeoSDK=null;throw e})}return mg73VimeoSDK}
 const fmExternalMediaAllowed=()=>{try{return typeof window.fmExternalMediaPreference==='boolean'?window.fmExternalMediaPreference:localStorage.getItem('mg4-external-media-consent')==='true'}catch{return window.fmExternalMediaPreference===true}};
 const mg73HeroMotionAllowed=()=>fmExternalMediaAllowed()&&!document.hidden&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&!navigator.connection?.saveData;
-function mg73Hero(){
+function mg73Hero(retry=0){
  const frame=document.getElementById('mg-cinematic-player');if(!frame)return;
  const play=mg73HeroMotionAllowed(),v7=!!frame.closest('.mg7-hero');
  if(play&&!frame.getAttribute('src')){
@@ -772,8 +772,9 @@ function mg73Hero(){
   mg73HeroSessions.set(frame,session);
   const active=()=>frame.isConnected&&mg73HeroSessions.get(frame)===session&&!!frame.getAttribute('src')&&mg73HeroMotionAllowed();
   const fallback=()=>{if(active()&&!session.playing)frame.dataset.mgHeroState='fallback';};
+  const retryOnce=()=>{fallback();if(!active()||session.playing||retry>=1)return;clearTimeout(session.timer);if(session.player){if(session.onTime)session.player.off('timeupdate',session.onTime);if(session.onError)session.player.off('error',session.onError);}mg73HeroSessions.delete(frame);frame.removeAttribute('src');mg73Hero(retry+1);};
   frame.setAttribute('src',frame.dataset.mg73Src);
-  session.timer=setTimeout(fallback,15000);
+  session.timer=setTimeout(retryOnce,15000);
   const bounded=(promise,ms=5000)=>new Promise((resolve,reject)=>{const t=setTimeout(()=>reject(new Error('Vimeo response timeout')),ms);Promise.resolve(promise).then(v=>{clearTimeout(t);resolve(v)},e=>{clearTimeout(t);reject(e)})});
   mg73LoadVimeo().then(async Vimeo=>{
    if(!active())return;
@@ -804,7 +805,7 @@ function mg73Hero(){
    if(!active())return;
    await seek();if(!active())return;
    await bounded(player.play()).catch(fallback);
-  }).catch(fallback);
+  }).catch(retryOnce);
  }else if(!play&&frame.getAttribute('src')){
   const session=mg73HeroSessions.get(frame);if(session){clearTimeout(session.timer);if(session.player){if(session.onTime)session.player.off('timeupdate',session.onTime);if(session.onError)session.player.off('error',session.onError);}}
   mg73HeroSessions.delete(frame);if(v7)frame.dataset.mgHeroState='fallback';frame.removeAttribute('src');
