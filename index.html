@@ -1819,7 +1819,9 @@ document.addEventListener('error',e=>{
 },true);
 document.addEventListener('click',e=>{const b=e.target.closest('[data-stay-scroll]');if(!b)return;const rail=b.closest('.mg7-stay-nav')?.previousElementSibling;if(!rail?.classList.contains('mg7-stay-rail'))return;const first=rail.firstElementChild;if(!first)return;rail.scrollBy({left:Number(b.dataset.stayScroll)*(first.getBoundingClientRect().width+16),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});});
 function mgNationalStayFeatureV7(){
- return '<div class="mg7-stay-feature"><span class="mg7-overline">THE SIGNATURE COLLECTION · '+mgStayHomeV7.length+' STAYS</span>'+mgStayNavigationV7('signature')+mgStayRailV7(mgStayHomeV7,true,'Signature Stays')+'<p class="mg-clh-disclosure">Editorial selection, not a quality ranking. Conforzi properties are publisher-affiliated. Nkwichi is on the Mozambique shore.</p>'+link('stay/all','Explore all stays ↗','btn solid')+'</div>';
+ const kayaCover=fmAreaQualityPhotosV3['likoma-island']?.find(p=>p.id==='likoma-owner-20261220-9300'&&p.publication_state==='OWNER_AUTHORIZED_CONTRIBUTION_PROVENANCE_REVIEW');
+ const coverOverrides=kayaCover?{'Kaya Mawa':fmAreaQualityFigureV3(kayaCover,'home/stays/kaya-mawa')}:null;
+ return '<div class="mg7-stay-feature"><span class="mg7-overline">THE SIGNATURE COLLECTION · '+mgStayHomeV7.length+' STAYS</span>'+mgStayNavigationV7('signature')+mgStayRailV7(mgStayHomeV7,true,'Signature Stays',coverOverrides)+'<p class="mg-clh-disclosure">Editorial selection, not a quality ranking. Conforzi properties are publisher-affiliated. Nkwichi is on the Mozambique shore.</p>'+link('stay/all','Explore all stays ↗','btn solid')+'</div>';
 }
 function mgNationalStayPageV7(){
  const requested=route.split('/')[1]||'all',filter=mgStayTabsV7.some(([k])=>k===requested)?requested:'all';
