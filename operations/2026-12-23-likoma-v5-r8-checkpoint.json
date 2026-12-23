@@ -1,0 +1,34 @@
+{
+  "event_id": "africa-guide-likoma-v5-r8-checkpoint-20261223-736b479",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-23T06:34:45.309Z",
+  "actor": "Project operator / TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/736b47901d8050fd7570c174a16c8516e68d4f78"
+  },
+  "idempotency_key": "africa-guide-likoma-v5-r8-checkpoint-20261223-736b479",
+  "state_before": "LIKOMA_V5_R7_UI_LOCKED_PARTIAL_VERIFIED",
+  "state_after": "LIKOMA_V5_R8_HERO_PUBLISHED_DESKTOP_VERIFIED",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/51266845669",
+    "https://feelmalawi.com/?v=736b479#/place/likoma-island"
+  ],
+  "detail": {
+    "status": "PARTIAL",
+    "release": "736b47901d8050fd7570c174a16c8516e68d4f78",
+    "deploy": "success",
+    "ui_lock": "Scoped owner-requested hero exception only",
+    "title_pattern": "existing Lake brand pattern",
+    "cta_bottom_gap_desktop_px": 32,
+    "hero_original_unchanged": true,
+    "weather_live_present": true,
+    "noindex": true,
+    "timing_os": "HOLD; unchanged",
+    "new_services": 0,
+    "iphone_native": "NOT_VERIFIED",
+    "certification": "HOLD",
+    "remaining": "Native Safari and prior outstanding R7 certification remain pending."
+  }
+}
