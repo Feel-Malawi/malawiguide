@@ -379,6 +379,7 @@ body[data-header-state=transparent] #mg-live-bar{transform:none;opacity:1;pointe
 @media(max-width:680px){[data-area-id="likoma-island"] .likoma-months{grid-template-columns:repeat(6,minmax(0,1fr))}[data-area-id="likoma-island"] .likoma-journey{padding:18px}}
 </style><style id="fm-likoma-source-drawer">
 [data-area-id="likoma-island"] .likoma-direct-gallery[hidden]{display:none!important}
+[data-area-id="likoma-island"] .likoma-source-drawer[hidden]{display:none!important}
 [data-area-id="likoma-island"] .likoma-source-drawer{margin:8px 0 16px;border-top:1px solid #dfe5dc;padding:8px 0;font-size:12px;color:#466357}
 [data-area-id="likoma-island"] .likoma-source-drawer summary{cursor:pointer;font-weight:600;list-style:revert}
 [data-area-id="likoma-island"] .likoma-source-list{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 20px;list-style:none;padding:8px 0 0!important;margin:0!important}
@@ -995,12 +996,12 @@ function renderArea(m,d){
   let drawer=rail.nextElementSibling;
   if(!drawer?.classList.contains('likoma-source-drawer')){
    drawer=root.document.createElement('details');drawer.className='likoma-source-drawer';
-   const label=root.document.createElement('summary');label.textContent='Original sources';drawer.append(label);
+   const label=root.document.createElement('summary');label.textContent='Photograph sources';drawer.hidden=true;drawer.append(label);
    const ul=root.document.createElement('ul');ul.className='likoma-source-list';drawer.append(ul);rail.after(drawer);
   }
   row.classList.add('likoma-source-row');drawer.querySelector('.likoma-source-list').append(row);
-  drawer.querySelector('summary').textContent='Original sources ('+drawer.querySelectorAll('li').length+')';
-  if(!rail.children.length)rail.hidden=true;
+  drawer.querySelector('summary').textContent='Photograph sources ('+drawer.querySelectorAll('li').length+')';
+  if(!rail.querySelector('.likoma-selected-item:not([hidden]) figure.photo:not(.area-likoma-failed)'))rail.hidden=true;
  }
  // Existing local file first. On failure, use the same credited, compatible open-licensed original.
  if(!root.__fmLikomaHybridGuard){root.__fmLikomaHybridGuard=true;root.document.addEventListener('error',ev=>{
@@ -1113,9 +1114,11 @@ function renderArea(m,d){
  for(const panel of stayGroup?.querySelectorAll('.likoma-property-photos')||[]){const summary=panel.querySelector('summary'),name=summary?.textContent.split(' · ')[0];if(!descriptions[name])continue;summary.textContent=name;const p=doc.createElement('p');p.className='likoma-property-intro';p.textContent=descriptions[name];summary.after(p);}
  function placeSelected(section,title,ids){const area=fragment.content.querySelector('#area-'+section),heading=[...(area?.querySelectorAll('h3')||[])].find(h=>h.textContent.trim()===title),article=heading?.closest('article');if(!article)return;const list=doc.createElement('ul');list.className='area-gallery likoma-direct-gallery likoma-inline-gallery';list.setAttribute('aria-label',title+' photographs');for(const id of ids){const row=originalRows.get(id);if(row?.querySelector('figure.photo'))list.append(row);}if(list.children.length)article.append(list);}
  placeSelected('reasons','The cathedral that should not be here',[42,44,46,47]);
- placeSelected('reasons','An island paradise in the middle of Africa',[11,14,17,24,25,81]);
- placeSelected('hidden-gems','The valley of baobabs',[23]);
+ placeSelected('reasons','An island paradise in the middle of Africa',[11,14,17,24,81]);
+ placeSelected('hidden-gems','The secret lookout',[25]);
+ placeSelected('hidden-gems','The valley of baobabs',[23,18]);
  placeSelected('chizumulu','Another island, another pace',[41]);
+ placeSelected('chizumulu','The smaller sister',[32]);
  placeSelected('extraordinary','Let the wind take you',[79]);
  placeSelected('reasons','A freshwater aquarium',[7,77,84]);
  placeSelected('extraordinary','Paddle into a quiet cove',[80,85]);
@@ -1123,7 +1126,7 @@ function renderArea(m,d){
  placeSelected('nature','Maylandia koningsi',[87]);
  placeSelected('nature','Maylandia aurora',[88]);
  placeSelected('nature','The underwater world of cichlids',[89,90,91,86,92]);
- placeSelected('people','Beyond the resort',[43,49,18,53]);
+ placeSelected('people','Beyond the resort',[43,49,53]);
  placeSelected('people','The people behind the design',[54]);
  placeSelected('hidden-gems','From discarded glass to extraordinary design',[55]);
  placeSelected('people','The island wakes with the fishermen',[48,50,51,83,19,20]);
@@ -1212,6 +1215,10 @@ function renderArea(m,d){
  const relatedChiz=[...v5.querySelectorAll('#area-related .area-tile')].find(c=>/Chizumulu/i.test(c.querySelector('h3')?.textContent||''));
  storyCover(relatedChiz,pickRow(31));
  for(const gallery of v5.querySelectorAll('.likoma-direct-gallery')){if(!gallery.querySelector('[data-likoma-original-position]:not([hidden]) figure.photo'))gallery.hidden=true;}
+ // Maintain a direct editorial path to the authenticated Maingano population reference, without repeating the photo.
+ const maingano=[...v5.querySelectorAll('#area-hidden-gems h3')].find(h=>h.textContent.trim()==='Maingano, below the surface')?.closest('article');
+ const koningsi=[...v5.querySelectorAll('#area-nature h3')].find(h=>h.textContent.trim()==='Maylandia koningsi')?.closest('article');
+ if(maingano&&koningsi){koningsi.id='area-wildlife-koningsi';const a=root.document.createElement('a');a.href='#/place/likoma-island';a.dataset.areaJump=koningsi.id;a.className='likoma-v5-context-link';a.textContent='Meet the local cichlids →';maingano.append(a);}
  // Keep gallery navigation keyboard accessible and avoid accidental image crop.
  for(const g of v5.querySelectorAll('.likoma-direct-gallery:not([hidden])')){g.tabIndex=0;}
  for(const f of v5.querySelectorAll('#area-wildlife-rail figure.photo')){const i=f.querySelector('img');if(i&&/Cynotilapia|Astatotilapia|Melanochromis/i.test(i.alt))f.classList.add('likoma-v5-species-fit');}
