@@ -409,6 +409,15 @@ body[data-header-state=transparent] #mg-live-bar{transform:none;opacity:1;pointe
 [data-area-id="likoma-island"] #area-map .mg-map-pending summary{font-size:13px;font-weight:600}
 [data-area-id="likoma-island"] .area-hero-copy [data-ml-zone]{margin:8px 0!important}
 [data-area-id="likoma-island"] .area-hero-copy .ml-zone-datetime{margin-top:3px!important}
+/* Likoma V5 R8: approved Lake wordmark treatment and bottom-anchored hero controls. */
+[data-area-id="likoma-island"] .area-hero-copy{align-self:stretch;display:flex;flex-direction:column;justify-content:flex-start;padding-top:clamp(34px,8svh,80px);padding-bottom:32px}
+[data-area-id="likoma-island"] .area-hero-copy>.ml-zone-title-row{display:contents}
+[data-area-id="likoma-island"] .area-hero-copy h1{flex:none!important;margin-bottom:0!important}
+[data-area-id="likoma-island"] .area-hero-copy h1 .fm-accent-word{text-shadow:none}
+[data-area-id="likoma-island"] .area-hero-copy .ml-zone-widget{align-self:flex-start;margin: auto 0 6px!important;padding-top:0}
+[data-area-id="likoma-island"] .area-hero-copy>p{margin:6px 0 12px!important}
+[data-area-id="likoma-island"] .area-hero-copy>.area-actions{margin-top:0!important}
+
 [data-area-id="likoma-island"] a:not(.credit a){text-decoration:none!important}
 [data-area-id="likoma-island"] .likoma-map-details summary{padding:12px 16px!important}
 [data-area-id="likoma-island"] .mg-map-filters{gap:6px;margin:6px 0}
@@ -425,7 +434,7 @@ body[data-header-state=transparent] #mg-live-bar{transform:none;opacity:1;pointe
  [data-area-id="likoma-island"] .area-hero-copy{align-self:stretch;display:flex;flex-direction:column;justify-content:flex-start;padding:clamp(50px,14svh,118px) 20px 34px!important}
  [data-area-id="likoma-island"] .area-hero-copy>p{margin:6px 0 12px!important;font-size:17px!important;line-height:1.35}
  [data-area-id="likoma-island"] .area-hero-copy>.area-actions{margin-top:0!important}
- [data-area-id="likoma-island"] .area-hero-copy>h1{margin-bottom:auto!important}
+ [data-area-id="likoma-island"] .area-hero-copy>h1{margin-bottom:0!important}
  [data-area-id="likoma-island"] .area-wrap{padding-top:22px!important;padding-bottom:22px!important}
  [data-area-id="likoma-island"] .area-head{margin-bottom:16px!important}
  [data-area-id="likoma-island"] .area-fact{padding:10px 12px!important}
@@ -979,7 +988,7 @@ function renderArea(m,d){
   }).join('')+(gallery.length?"<dialog class=\"area-dialog\" aria-label=\"Destination photo gallery\"><div class=\"area-lightbox-top\"><span data-area-count></span><button type=\"button\" data-area-close>Close</button></div><img data-area-full alt=\"\"><p data-area-image-status class=\"area-note\" role=\"status\" hidden>Photograph temporarily unavailable.</p><div class=\"area-lightbox-bottom\"><button type=\"button\" data-area-prev aria-label=\"Previous photograph\">\u2190</button><div data-area-caption></div><button type=\"button\" data-area-next aria-label=\"Next photograph\">\u2192</button></div></dialog>":'');
  }
  const hero=usable(m.hero)?m.hero:'';
- const result=`<article class="fm-area-v2${m.v3?' area-v3':''}${m.noChapterNav?' area-editorial-clean':''}" data-area-id="${E(m.id)}" data-area-status="${m.review?'review-required':'catalogue'}"><header class="area-hero">${hero}<div class="area-hero-copy"><span class="area-kicker">${E(m.region)} MALAWI / ${E(m.category)}</span><h1>${E(m.title)}.</h1><p>${E(dft.tagline||m.description)}</p><div class="area-actions"><button type="button" data-area-scroll="overview">Explore the guide ↓</button>${d.save?.()||''}</div></div></header>${m.noChapterNav?'':'<nav class="area-nav" aria-label="Destination chapters">'+navHtml+'</nav>'}${m.review?'<p class="area-review-note" role="note">Editorial review candidate · not approved for publication.</p>':''}${referenceV3?'':factsMarkup}${areaContent}</article>`;
+ const result=`<article class="fm-area-v2${m.v3?' area-v3':''}${m.noChapterNav?' area-editorial-clean':''}" data-area-id="${E(m.id)}" data-area-status="${m.review?'review-required':'catalogue'}"><header class="area-hero">${hero}<div class="area-hero-copy"><span class="area-kicker">${E(m.region)} MALAWI / ${E(m.category)}</span><h1>${m.id==='likoma-island'?'<span class="fm-accent-word" data-fm-theme="lake" data-fm-on-dark="true">'+E(m.title)+'</span>.':E(m.title)+'.'}</h1><p>${E(dft.tagline||m.description)}</p><div class="area-actions"><button type="button" data-area-scroll="overview">Explore the guide ↓</button>${d.save?.()||''}</div></div></header>${m.noChapterNav?'':'<nav class="area-nav" aria-label="Destination chapters">'+navHtml+'</nav>'}${m.review?'<p class="area-review-note" role="note">Editorial review candidate · not approved for publication.</p>':''}${referenceV3?'':factsMarkup}${areaContent}</article>`;
  if(!referenceV3||!root.document?.createElement)return result;
  const fragment=root.document.createElement('template');fragment.innerHTML=result;
  // Recover the exact selected reference 95, already stored in the repository under its verified Commons identity.
