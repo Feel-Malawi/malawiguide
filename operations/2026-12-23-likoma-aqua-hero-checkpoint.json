@@ -1,0 +1,31 @@
+{
+  "event_id": "africa-guide-likoma-aqua-hero-checkpoint-20261223-518e919",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-23T06:51:33.041Z",
+  "actor": "Project operator / TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/518e9199a17f93346c713d31026ad99b0ce59f83"
+  },
+  "idempotency_key": "africa-guide-likoma-aqua-hero-checkpoint-20261223-518e919",
+  "state_after": "LIKOMA_AQUA_HERO_PUBLISHED_DESKTOP_VERIFIED",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/51269613175",
+    "https://feelmalawi.com/?v=518e919#/place/likoma-island"
+  ],
+  "detail": {
+    "status": "PARTIAL",
+    "release": "518e9199a17f93346c713d31026ad99b0ce59f83",
+    "deploy": "success",
+    "ui_lock": "Scoped owner-requested hero color only",
+    "title_pattern": "existing aqua-home theme",
+    "cta_bottom_gap_desktop_px": 32,
+    "hero_original_unchanged": true,
+    "noindex": true,
+    "timing_os": "HOLD; unchanged",
+    "new_services": 0,
+    "iphone_native": "NOT_VERIFIED",
+    "certification": "HOLD"
+  }
+}
