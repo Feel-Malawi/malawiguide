@@ -1,0 +1,31 @@
+{
+  "event_id": "africa-guide-likoma-split-hero-checkpoint-20261223-9aeb94a",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-23T07:00:28.231Z",
+  "actor": "Project operator / TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/9aeb94a28f48ff3ade06f5720955ec4aec541bf3"
+  },
+  "idempotency_key": "africa-guide-likoma-split-hero-checkpoint-20261223-9aeb94a",
+  "state_after": "LIKOMA_SPLIT_HERO_PUBLISHED_DESKTOP_VERIFIED",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/51271079272",
+    "https://feelmalawi.com/?v=9aeb94a#/place/likoma-island"
+  ],
+  "detail": {
+    "status": "PARTIAL",
+    "release": "9aeb94a28f48ff3ade06f5720955ec4aec541bf3",
+    "deploy": "success",
+    "ui_lock": "Scoped owner-requested hero title only",
+    "title_pattern": "Likoma & white; Chizumulu existing aqua-home theme",
+    "cta_bottom_gap_desktop_px": 32,
+    "hero_original_unchanged": true,
+    "noindex": true,
+    "timing_os": "HOLD; unchanged",
+    "new_services": 0,
+    "iphone_native": "NOT_VERIFIED",
+    "certification": "HOLD"
+  }
+}
