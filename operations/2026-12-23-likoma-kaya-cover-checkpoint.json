@@ -1,0 +1,34 @@
+{
+  "event_id": "africa-guide-likoma-kaya-cover-checkpoint-20261223-b0b08cb",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-23T07:08:58.126Z",
+  "actor": "Project operator / TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/b0b08cba0b95ba4ee8c8f79c0daa0eef44b90cf7"
+  },
+  "idempotency_key": "africa-guide-likoma-kaya-cover-checkpoint-20261223-b0b08cb",
+  "state_after": "SCOPED_COVER_DEPLOY_VERIFIED",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/51272527939",
+    "https://feelmalawi.com/?v=b0b08cb#/place/likoma-island"
+  ],
+  "detail": {
+    "status": "PARTIAL",
+    "release": "b0b08cba0b95ba4ee8c8f79c0daa0eef44b90cf7",
+    "deploy": "success",
+    "ui_lock": "Scoped Kaya Mawa cover crop; original image retained",
+    "browser_readback": {
+      "loaded_width": 681,
+      "object_position": "8% 65%",
+      "scale": 1.13
+    },
+    "noindex": true,
+    "timing_os": "HOLD; unchanged",
+    "new_services": 0,
+    "iphone_native": "NOT_VERIFIED",
+    "certification": "HOLD",
+    "awaiting_images": "not addressed in this change"
+  }
+}
