@@ -1,0 +1,42 @@
+{
+  "event_id": "africa-guide-likoma-v5-r6-checkpoint-20261223-2a49472",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-23T05:54:19.932Z",
+  "actor": "Project operator / TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/2a49472e50181628ae839c742e2b16d052d0dea0"
+  },
+  "idempotency_key": "africa-guide-likoma-v5-r6-checkpoint-20261223-2a49472",
+  "state_after": "LIKOMA_V5_R6_PARTIAL_VERIFIED",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/51259874325",
+    "https://feelmalawi.com/#/place/likoma-island"
+  ],
+  "detail": {
+    "status": "PARTIAL",
+    "release": "2a49472e50181628ae839c742e2b16d052d0dea0",
+    "pages_workflow": "success",
+    "original_reference_positions": 99,
+    "link_only_positions": [
+      29,
+      37,
+      38,
+      39,
+      45
+    ],
+    "stay_galleries_open_verified": 6,
+    "mapped_places": 19,
+    "map_filters_verified": 3,
+    "desktop_live_verified": true,
+    "lightbox_navigation_verified": true,
+    "hidden_gems_without_direct_photo": 7,
+    "noindex": true,
+    "timing_os": "HOLD",
+    "new_services": 0,
+    "iphone_native": "NOT_VERIFIED",
+    "certification": "HOLD",
+    "remaining": "Complete exact photos and gallery visual QA, geographical verification, native iPhone and accessibility/performance certification."
+  }
+}
