@@ -461,7 +461,15 @@ body[data-header-state=transparent] #mg-live-bar{transform:none;opacity:1;pointe
  [data-area-id="likoma-island"] .likoma-quicklinks a{scroll-snap-align:start}
 }
 </style>
-</head><body data-header-state="white"><a class="skip" href="#app">Skip to content</a><header class="top"><div id="brand"></div><nav aria-label="Main navigation"></nav><div class="tools"><a class="iconbtn" href="#/discover" aria-label="Search destinations">⌕</a><a class="iconbtn" href="#/saved" aria-label="Saved places">♡<sup id="savedcount" style="font-size:9px"></sup></a><button class="menu-btn" id="menuBtn" aria-controls="overlay" aria-expanded="false">Menu <i aria-hidden="true"></i></button></div></header><div id="mg74-interest-menu"></div><div id="overlay" class="nav-overlay" aria-hidden="true" inert role="dialog" aria-label="Navigation"></div><main id="app" tabindex="-1"></main><footer class="footer" id="footer"></footer><div id="mg7-mobile-nav"></div><dialog id="photo-dialog" aria-label="Photograph detail"></dialog><div class="toast" id="toast" role="status"></div><script>
+<style id="fm-likoma-clear-cover-v5">
+/* Owner-approved: clear photography on Likoma editorial cards, retain the established typography. Main destination hero stays untouched. */
+[data-area-id="likoma-island"] .mg7-destination::after{background:none!important;display:none!important}
+[data-area-id="likoma-island"] .mg7-destination .mg7-destination-link{background:none!important;text-shadow:0 1px 2px #071a16,0 2px 6px rgba(0,0,0,.9)}
+[data-area-id="likoma-island"] .mg7-destination .mg7-destination-link :is(h3,small,span){text-shadow:inherit}
+[data-area-id="likoma-island"] .likoma-stay-remote-cover:not(.area-likoma-failed-card) .mg7-destination-link{background:none!important}
+[data-area-id="likoma-island"] #area-signature [data-stay-name="Ndomo Private House"]>.photo img{object-position:34% 50%}
+[data-area-id="likoma-island"] #area-signature [data-stay-name="Ulisa Bay Lodge"]>.photo img{object-position:42% 100%}
+</style></head><body data-header-state="white"><a class="skip" href="#app">Skip to content</a><header class="top"><div id="brand"></div><nav aria-label="Main navigation"></nav><div class="tools"><a class="iconbtn" href="#/discover" aria-label="Search destinations">⌕</a><a class="iconbtn" href="#/saved" aria-label="Saved places">♡<sup id="savedcount" style="font-size:9px"></sup></a><button class="menu-btn" id="menuBtn" aria-controls="overlay" aria-expanded="false">Menu <i aria-hidden="true"></i></button></div></header><div id="mg74-interest-menu"></div><div id="overlay" class="nav-overlay" aria-hidden="true" inert role="dialog" aria-label="Navigation"></div><main id="app" tabindex="-1"></main><footer class="footer" id="footer"></footer><div id="mg7-mobile-nav"></div><dialog id="photo-dialog" aria-label="Photograph detail"></dialog><div class="toast" id="toast" role="status"></div><script>
 const base='https://www.malawitourism.com/',tour=base+'touring-malawi/',stay=base+'accommodation/';
 const raw=`Cape Maclear|Lake|South|Fishing villages, island scenery and UNESCO-listed Lake Malawi National Park (inscribed 1984).|https://whc.unesco.org/en/list/289/
 Mangochi & Boadzulu Island|Lake|South|A southern lakeshore base for unhurried holidays and boat excursions.|https://www.malawitourism.com/regions/south-malawi/mangochi-lakeshore/
