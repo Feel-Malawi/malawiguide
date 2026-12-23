@@ -1,0 +1,37 @@
+{
+  "event_id": "africa-guide-home-kaya-photo-20261223-2a2a65b",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-23T22:34:28.913Z",
+  "actor": "Project operator / TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/2a2a65bc8704e5273602730d38716d481b8cfe31"
+  },
+  "idempotency_key": "africa-guide-home-kaya-photo-20261223-2a2a65b",
+  "state_after": "PUBLISHED_SOURCE_READBACK_PASS_VISUAL_RUNTIME_NOT_VERIFIED",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/51454154608",
+    "https://feelmalawi.com/"
+  ],
+  "detail": {
+    "scope": "Homepage photography",
+    "status": "PARTIAL",
+    "release_sha": "2a2a65bc8704e5273602730d38716d481b8cfe31",
+    "public_index_blob": "1e1e798866a8c535b05c7242f34066e4dc92cff6",
+    "signature_stays_configured_source_audit": 7,
+    "signature_stays_total": 20,
+    "macroarea_hero_files_reachable": 14,
+    "prior_candidate_files_reachable": 14,
+    "prior_candidate_hashes_unchanged": 12,
+    "changes": "Kaya Mawa existing responsive Likoma asset reused; Ndomo and Pure Likoma sources identified but not released on homepage",
+    "no_new_binary": true,
+    "noindex": true,
+    "timing_os": "HOLD",
+    "budget_eur": 0,
+    "owner_website_use_authorized_in_existing_record": true,
+    "third_party_rights_independently_verified": false,
+    "visual_runtime": "NOT_VERIFIED",
+    "neon": "NOT_VERIFIED"
+  }
+}
