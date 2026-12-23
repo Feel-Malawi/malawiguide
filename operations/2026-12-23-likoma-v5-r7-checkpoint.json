@@ -1,0 +1,69 @@
+{
+  "event_id": "africa-guide-likoma-v5-r7-checkpoint-20261223-00f1a86",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-23T06:18:05.442Z",
+  "actor": "Project operator / TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/00f1a86c258627c794466af5918591a92d2f4422"
+  },
+  "idempotency_key": "africa-guide-likoma-v5-r7-checkpoint-20261223-00f1a86",
+  "state_before": "LIKOMA_V5_R6_PARTIAL_VERIFIED",
+  "state_after": "LIKOMA_V5_R7_UI_LOCKED_PARTIAL_VERIFIED",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/51263976514",
+    "https://feelmalawi.com/#/place/likoma-island",
+    "https://mapcarta.com/N3134810426",
+    "https://mapcarta.com/N3134810427",
+    "https://mapcarta.com/N5576245923"
+  ],
+  "detail": {
+    "status": "PARTIAL",
+    "release": "00f1a86c258627c794466af5918591a92d2f4422",
+    "deploy": "success",
+    "ui_lock": true,
+    "original_reference_positions": 99,
+    "link_only_positions": [
+      29,
+      37,
+      38,
+      39,
+      45
+    ],
+    "reallocated_positions": [
+      18,
+      25,
+      32
+    ],
+    "reallocated_lightbox_widths": [
+      760,
+      1400,
+      1040
+    ],
+    "hidden_gems_photographed": 3,
+    "hidden_gems_total": 8,
+    "maingano_species_internal_link": true,
+    "technical_source_drawer_hidden": true,
+    "visible_image_elements": 133,
+    "loaded_during_observation": 23,
+    "loaded_broken": 0,
+    "empty_alt": 0,
+    "local_mapped_places": 19,
+    "coordinate_exact_match_to_published_map": 15,
+    "restaurant_colocated": 2,
+    "property_positions_independent_exact_match_pending": [
+      "Pure Likoma",
+      "Ndomo Private House"
+    ],
+    "regional_tenayu_matches_published_map": true,
+    "desktop_live_verified": true,
+    "iphone_native": "NOT_VERIFIED",
+    "noindex": true,
+    "timing_os": "HOLD",
+    "new_services": 0,
+    "certification": "HOLD",
+    "editorial_design": "LOCKED",
+    "remaining": "5 originals with unresolved display rights/source; 5 Hidden Gems without their own photo, 1 has species link; complete native Safari, performance/accessibility and full photo QA."
+  }
+}
