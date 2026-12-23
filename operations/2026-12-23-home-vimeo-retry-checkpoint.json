@@ -1,0 +1,40 @@
+{
+  "event_id": "africa-guide-home-vimeo-retry-20261223-6660813",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-23T22:20:59.934Z",
+  "actor": "Project operator / TTT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/6660813bbf19d18fe45e403d40446390fd11b651"
+  },
+  "idempotency_key": "africa-guide-home-vimeo-retry-20261223-6660813",
+  "state_after": "PUBLISHED_SOURCE_READBACK_PASS_RUNTIME_NOT_VERIFIED",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/51451663694",
+    "https://feelmalawi.com/?verify=6660813"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing main GitHub Pages"
+  },
+  "detail": {
+    "storage_mode": "FEDERATED",
+    "decision_gate": "PASS hero-segment-loop and website-media-autoplay",
+    "commit": "6660813bbf19d18fe45e403d40446390fd11b651",
+    "public_blob": "dd9a64c9d0909df73313163602cbe11dad7c012b",
+    "change": "One bounded retry of Vimeo initialization before confirmed playback; 40–170s loop, source and consent safeguards unchanged.",
+    "verification": "5 inline scripts syntax PASS; mocked player regression PASS; Pages run success; HTTP 200 published blob matches; provider metadata Vimeo and six selected webcams HTTP 200; playback on actual iPhone/desktop not verified",
+    "stays": "14 original selections retained in photo manifest, not released; lawful basis unverified",
+    "weather": "Public snapshot 2026-12-23T16:59:52.131793Z; 16 locations; cadence not certified",
+    "budget_eur": 0,
+    "noindex": true,
+    "timing_os": "HOLD; unchanged",
+    "master_v20_cas": "NOT_VERIFIED",
+    "neon": "NOT_VERIFIED"
+  },
+  "next_action": "Verify actual Vimeo/webcam playback, weather cadence and exact photo release evidence; preserve UI lock."
+}
