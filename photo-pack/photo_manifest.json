@@ -30859,7 +30859,14 @@
             "subject": "Madimba pool and lakeside suite at sunset",
             "source_credit": "Source publisher: greensafaris.com; photographer not confirmed",
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED"
+            "publication_state": "NOT_RELEASED",
+            "preferred_existing_reference": {
+              "kind": "EXISTING_PHOTO_RECORD",
+              "asset_id": "likoma-owner-20261220-9300",
+              "location": "fmAreaQualityPhotosV3/likoma-island",
+              "state": "OWNER_AUTHORIZED_CONTRIBUTION_PROVENANCE_REVIEW",
+              "note": "Existing published master; earlier candidate retained solely as alternate, not released."
+            }
           },
           "home/stays/ndomo-private-house": {
             "entity_id": "ndomo-private-house",
@@ -30873,7 +30880,21 @@
             "subject": "Aerial view of Ndomo private house beside the lake",
             "source_credit": "Source publisher: craftedafrica.com; photographer not confirmed",
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED"
+            "publication_state": "NOT_RELEASED",
+            "preferred_existing_reference": {
+              "kind": "EXISTING_LIKOMA_SELECTION",
+              "reference_position": 69,
+              "title": "Ndomo House on Likoma Island",
+              "source_page": "https://www.timbuktutravel.com/hotel/ndomo-house",
+              "dimensions": [
+                1024,
+                670
+              ],
+              "sha256_reviewed_original": "74afeeabda6b7deb2e2ab287b5780ac01c8f65fd7480613a2c6b6d2e63669625",
+              "rights_status": "UNVERIFIED",
+              "publication_state": "NOT_RELEASED_FOR_ADDITIONAL_ROUTES",
+              "note": "Reference to existing selected source in Likoma; earlier private candidate retained solely as alternate. No duplicate binary, no broader rights inferred."
+            }
           },
           "home/stays/blue-zebra-island-lodge": {
             "entity_id": "blue-zebra-island-lodge",
@@ -30915,7 +30936,21 @@
             "subject": "Rustic timber beach-house exterior under trees",
             "source_credit": "Source publisher: craftedafrica.com; photographer not confirmed",
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED"
+            "publication_state": "NOT_RELEASED",
+            "preferred_existing_reference": {
+              "kind": "EXISTING_LIKOMA_SELECTION",
+              "reference_position": 65,
+              "title": "Pure Likoma Beach Lodge",
+              "source_page": "https://www.tripadvisor.in/Hotel_Review-g667246-d27180152-Reviews-Pure_Likoma-Likoma_Island_Northern_Region.html",
+              "dimensions": [
+                700,
+                875
+              ],
+              "sha256_reviewed_original": "2d9678afa15758ba1d258cd7c532a5358ae63b4fa6ef5b171b30e77245dbe8e1",
+              "rights_status": "UNVERIFIED",
+              "publication_state": "NOT_RELEASED_FOR_ADDITIONAL_ROUTES",
+              "note": "Reference to existing selected source in Likoma; earlier private candidate retained solely as alternate. No duplicate binary, no broader rights inferred."
+            }
           },
           "home/stays/mkulumadzi-lodge": {
             "entity_id": "mkulumadzi-lodge",
@@ -31044,7 +31079,7 @@
             "publication_state": "NOT_RELEASED"
           }
         },
-        "scope": "14 missing signature-stay homepage placements only; preserve existing photographs and earlier assignments",
+        "scope": "Existing home/stays review placements; use the existing Likoma source or released asset as preferred master when available, retain prior selections as alternatives. All additional route release decisions remain subject to actual compatible permission.",
         "verification": "Thumbnails visually inspected; all 14 fetched and decoded; native fetched dimensions and SHA256 verified; distinct source URLs and byte hashes; no exact URL overlap with prior editorial assignments or live homepage source. Global perceptual duplicate audit not certified. No publication rights inferred."
       },
       "macroarea-owner-heroes-20261213": {
