@@ -31,15 +31,15 @@ jobs:
             const engine=process.env.QA_ENGINE, mobile=engine==='webkit';
             const browser=await (mobile?webkit:chromium).launch({headless:true});
             const ctx=await browser.newContext(mobile?{...devices['iPhone 16 Pro']}:{viewport:{width:1363,height:936}});
-            const home=await ctx.newPage(), origin='https://feelmalawi.com/?audit=b6ecbd4-home-qa';
+            const home=await ctx.newPage(), origin='https://feelmalawi.com/?audit=9eed60d-home-qa';
             let release='';
             for(let attempt=0;attempt<8;attempt++){
               const res=await home.goto(origin+'&verify='+attempt,{waitUntil:'domcontentloaded',timeout:45000});const body=await res.body();
               release=crypto.createHash('sha1').update('blob '+body.length+'\0').update(body).digest('hex');
-              if(release==='fb3e18c397b073e6e46c6e3bc7ecf077051ff636')break;
+              if(release==='7751e382b47524761fe7188d2eb3f098cfece65a')break;
               await new Promise(r=>setTimeout(r,8000));
             }
-            if(release!=='fb3e18c397b073e6e46c6e3bc7ecf077051ff636')throw Error('Release mismatch '+release);
+            if(release!=='7751e382b47524761fe7188d2eb3f098cfece65a')throw Error('Release mismatch '+release);
             await home.waitForSelector('article[data-stay-name]');
             const cards=await home.locator('article[data-stay-name]').evaluateAll(els=>els.map(e=>({name:e.dataset.stayName,src:e.querySelector('img')?.getAttribute('src'),href:e.querySelector('a[href*="place/"]')?.href,position:getComputedStyle(e.querySelector('img')).objectPosition})));
             console.log('QA_HOME '+JSON.stringify({engine,device:mobile?'iPhone 16 Pro emulation, WebKit':'desktop Chromium',count:cards.length,noindex:await home.locator('meta[name=robots]').getAttribute('content'),cards:cards.map(c=>[c.name,c.position])}));
@@ -52,6 +52,10 @@ jobs:
             const dupeHome=Object.entries(main.images.reduce((a,i)=>{if(i.raw)(a[i.raw]??=[]).push(i.alt);return a},{})).filter(([,v])=>v.length>1);console.log('QA_DUPLICATES '+JSON.stringify({home:dupeHome}));console.log('QA_HOMEPAGE '+JSON.stringify({...main,images:main.images.length,loaded:main.images.filter(i=>i.loaded).length,failed:main.images.filter(i=>!i.loaded),routes:main.routes.length,sections}));
             const mapChecks=await home.locator('.mg7-home-map input[type=checkbox]').all();
             if(mapChecks.length){const before=await home.locator('#mg-map-local-canvas a:visible').count();await mapChecks[0].uncheck().catch(()=>{});const after=await home.locator('#mg-map-local-canvas a:visible').count();await mapChecks[0].check().catch(()=>{});console.log('QA_MAP '+JSON.stringify({before,after,filters:mapChecks.length}));}
+            const perf=await home.evaluate(()=>{const n=performance.getEntriesByType('navigation')[0];const a=performance.getEntriesByType('resource').filter(r=>r.initiatorType==='img');return {domReadyMs:Math.round(n.domContentLoadedEventEnd),imageDecodedBytes:a.reduce((s,r)=>s+r.decodedBodySize,0),imageRequests:a.length,heaviest:a.filter(r=>r.decodedBodySize).sort((a,b)=>b.decodedBodySize-a.decodedBodySize).slice(0,6).map(r=>[r.name,r.decodedBodySize]),people:document.querySelector('[data-placement="home/v7/culture"] img')?.getAttribute('src'),journal:document.querySelector('[data-placement="home/v7/editorial/mulanje"] img')?.getAttribute('src')}});console.log('QA_PERF '+JSON.stringify(perf));
+            const areaIDs=['likoma-island','mangochi-boadzulu-island','cape-maclear','liwonde-national-park','mount-mulanje','satemwa-thyolo-tea-estates','nyika-national-park','majete-wildlife-reserve','livingstonia','nkhata-bay','zomba-plateau','senga-bay','nkhotakota-wildlife-reserve','dedza-mountain'];
+            let areaC=0;const areaResults=[];async function testAreas(){const p=await ctx.newPage();for(;;){const id=areaIDs[areaC++];if(!id)break;try{await p.goto('https://feelmalawi.com/#/place/'+id,{waitUntil:'domcontentloaded',timeout:45000});await p.waitForTimeout(500);const info=await p.evaluate(()=>{const imgs=[...document.querySelectorAll('main img')].map(i=>({u:i.getAttribute('src'),slot:i.closest('figure')?.dataset.placement,alt:i.alt}));const dup=Object.entries(imgs.reduce((a,i)=>{if(i.u)(a[i.u]??=[]).push(i.slot||i.alt);return a},{})).filter(([,v])=>v.length>1);return {title:document.querySelector('main h1')?.textContent.trim(),images:imgs,duplicates:dup}});const masters=cards.filter(c=>info.images.some(i=>i.u===c.src)).map(c=>c.name);areaResults.push({id,title:info.title,count:info.images.length,masters,duplicates:info.duplicates});}catch(e){areaResults.push({id,error:String(e)})}}await p.close()}
+            await Promise.all([testAreas(),testAreas(),testAreas()]);console.log('QA_AREAS '+JSON.stringify(areaResults));
             const routeChecks=[...new Set([...main.routes,...main.staticRoutes])];
             const page2=await ctx.newPage();
             const routeResults=[];let nextRoute=0;
