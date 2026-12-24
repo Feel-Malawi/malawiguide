@@ -30844,7 +30844,7 @@
         "selected_count": 2
       },
       "homepage-signature-stays": {
-        "status": "PRIVATE_REVIEW_NOT_RELEASED",
+        "status": "HYBRID_DIRECT_SOURCE_REFERENCE_OWNER_INSTRUCTION",
         "editorial_center": "https://chatgpt.com/space/page_d56b7f0af7f48191819713a9ba31a21c",
         "placements": {
           "home/stays/kaya-mawa": {
@@ -30892,8 +30892,9 @@
               ],
               "sha256_reviewed_original": "74afeeabda6b7deb2e2ab287b5780ac01c8f65fd7480613a2c6b6d2e63669625",
               "rights_status": "UNVERIFIED",
-              "publication_state": "NOT_RELEASED_FOR_ADDITIONAL_ROUTES",
-              "note": "Reference to existing selected source in Likoma; earlier private candidate retained solely as alternate. No duplicate binary, no broader rights inferred."
+              "publication_state": "DIRECT_SOURCE_REFERENCE_ACTIVE_RIGHTS_UNVERIFIED",
+              "note": "Existing selected source used by reference, not copied. Earlier candidate remains private alternate; no licence inferred.",
+              "display_mode": "VISITOR_BROWSER_DIRECT_ORIGINAL"
             }
           },
           "home/stays/blue-zebra-island-lodge": {
@@ -30908,7 +30909,13 @@
             "subject": "Nankoma island and the lodge setting",
             "source_credit": "Source publisher: bluezebra.mw; photographer not confirmed",
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED"
+            "publication_state": "DIRECT_SOURCE_REFERENCE_ACTIVE_RIGHTS_UNVERIFIED",
+            "display_mode": "VISITOR_BROWSER_DIRECT_ORIGINAL",
+            "sha256_latest_fetched_original": "4f1fc812f1f9176e142b2e73d297e623fb6ee1b28fb430f85ec2fb87aceeaf95",
+            "dimensions_latest_fetched": [
+              1200,
+              628
+            ]
           },
           "home/stays/pumulani-lodge": {
             "entity_id": "pumulani-lodge",
@@ -30922,7 +30929,13 @@
             "subject": "Terrace overlooking Lake Malawi",
             "source_credit": "Source publisher: www.robinpopesafaris.net; photographer not confirmed",
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED"
+            "publication_state": "DIRECT_SOURCE_REFERENCE_ACTIVE_RIGHTS_UNVERIFIED",
+            "display_mode": "VISITOR_BROWSER_DIRECT_ORIGINAL",
+            "sha256_latest_fetched_original": "68dbc8680f9ab383175f8c0b36aab30c88029d2e015837dda3c5102b292e1de6",
+            "dimensions_latest_fetched": [
+              1200,
+              799
+            ]
           },
           "home/stays/pure-likoma": {
             "entity_id": "pure-likoma",
@@ -30948,8 +30961,9 @@
               ],
               "sha256_reviewed_original": "2d9678afa15758ba1d258cd7c532a5358ae63b4fa6ef5b171b30e77245dbe8e1",
               "rights_status": "UNVERIFIED",
-              "publication_state": "NOT_RELEASED_FOR_ADDITIONAL_ROUTES",
-              "note": "Reference to existing selected source in Likoma; earlier private candidate retained solely as alternate. No duplicate binary, no broader rights inferred."
+              "publication_state": "DIRECT_SOURCE_REFERENCE_ACTIVE_RIGHTS_UNVERIFIED",
+              "note": "Existing selected source used by reference, not copied. Earlier candidate remains private alternate; no licence inferred.",
+              "display_mode": "VISITOR_BROWSER_DIRECT_ORIGINAL"
             }
           },
           "home/stays/mkulumadzi-lodge": {
@@ -30964,7 +30978,13 @@
             "subject": "Open chalet and warm evening light",
             "source_credit": "Source publisher: www.robinpopesafaris.net; photographer not confirmed",
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED"
+            "publication_state": "DIRECT_SOURCE_REFERENCE_ACTIVE_RIGHTS_UNVERIFIED",
+            "display_mode": "VISITOR_BROWSER_DIRECT_ORIGINAL",
+            "sha256_latest_fetched_original": "11782abbc356acd265ef7e83d629e596c5f9ad5afef0c0ce76c3815d987c82da",
+            "dimensions_latest_fetched": [
+              1000,
+              563
+            ]
           },
           "home/stays/kuthengo-camp": {
             "entity_id": "kuthengo-camp",
@@ -30978,7 +30998,13 @@
             "subject": "Safari tent overlooking the river at blue hour",
             "source_credit": "Source publisher: www.robinpopesafaris.net; photographer not confirmed",
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED"
+            "publication_state": "DIRECT_SOURCE_REFERENCE_ACTIVE_RIGHTS_UNVERIFIED",
+            "display_mode": "VISITOR_BROWSER_DIRECT_ORIGINAL",
+            "sha256_latest_fetched_original": "2545a51eaaa08e7805d4ed33a20d8add20c17f994654d4fa4eac18f9f58f2d1c",
+            "dimensions_latest_fetched": [
+              1000,
+              563
+            ]
           },
           "home/stays/mvuu-lodge": {
             "entity_id": "mvuu-lodge",
@@ -30992,7 +31018,13 @@
             "subject": "Private deck above the lagoon",
             "source_credit": "Source publisher: cawsmw.com; photographer not confirmed",
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED"
+            "publication_state": "DIRECT_SOURCE_REFERENCE_ACTIVE_RIGHTS_UNVERIFIED",
+            "display_mode": "VISITOR_BROWSER_DIRECT_ORIGINAL",
+            "sha256_latest_fetched_original": "d030c155cf1f27af4cc1ac8f7c58ac5bda6b072293197962a784ce6010b90826",
+            "dimensions_latest_fetched": [
+              2400,
+              2051
+            ]
           },
           "home/stays/tongole-wilderness-lodge": {
             "entity_id": "tongole-wilderness-lodge",
@@ -31006,7 +31038,13 @@
             "subject": "Open-front suite set into riverside forest",
             "source_credit": "Source publisher: craftedafrica.com; photographer not confirmed",
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED"
+            "publication_state": "DIRECT_SOURCE_REFERENCE_ACTIVE_RIGHTS_UNVERIFIED",
+            "display_mode": "VISITOR_BROWSER_DIRECT_ORIGINAL",
+            "sha256_latest_fetched_original": "acfd04f122cbc0e147fabf2eb8d5d3460426d2e011f955acf0f5b3b0b43c366a",
+            "dimensions_latest_fetched": [
+              1500,
+              1000
+            ]
           },
           "home/stays/chelinda-lodge": {
             "entity_id": "chelinda-lodge",
@@ -31020,7 +31058,13 @@
             "subject": "Chelinda cabins with the Nyika Plateau beyond",
             "source_credit": "Source publisher: cawsmw.com; photographer not confirmed",
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED"
+            "publication_state": "DIRECT_SOURCE_REFERENCE_ACTIVE_RIGHTS_UNVERIFIED",
+            "display_mode": "VISITOR_BROWSER_DIRECT_ORIGINAL",
+            "sha256_latest_fetched_original": "bf77954b6138c738ee35c39e8d0d713efbfe80a3945078ed1e309cb51129f1f5",
+            "dimensions_latest_fetched": [
+              2200,
+              1649
+            ]
           },
           "home/stays/the-thyolo-house": {
             "entity_id": "the-thyolo-house",
@@ -31034,7 +31078,13 @@
             "subject": "Historic main-house veranda and tropical garden",
             "source_credit": "Source publisher: thyolohouse.com; photographer not confirmed",
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED"
+            "publication_state": "DIRECT_SOURCE_REFERENCE_ACTIVE_RIGHTS_UNVERIFIED",
+            "display_mode": "VISITOR_BROWSER_DIRECT_ORIGINAL",
+            "sha256_latest_fetched_original": "683d9f27f50e15553811f07c81d3b721a638af72b475e07604992838894f12d6",
+            "dimensions_latest_fetched": [
+              1400,
+              933
+            ]
           },
           "home/stays/huntingdon-house": {
             "entity_id": "huntingdon-house",
@@ -31048,7 +31098,13 @@
             "subject": "Historic house illuminated at dusk",
             "source_credit": "Source publisher: craftedafrica.com; photographer not confirmed",
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED"
+            "publication_state": "DIRECT_SOURCE_REFERENCE_ACTIVE_RIGHTS_UNVERIFIED",
+            "display_mode": "VISITOR_BROWSER_DIRECT_ORIGINAL",
+            "sha256_latest_fetched_original": "a2482de67ca9d568e3ad322608c2b4d9ec5979e9252547f54749c19ef45a7dab",
+            "dimensions_latest_fetched": [
+              1600,
+              690
+            ]
           },
           "home/stays/zomba-forest-lodge": {
             "entity_id": "zomba-forest-lodge",
@@ -31062,7 +31118,13 @@
             "subject": "Forest lodge exterior in evening light",
             "source_credit": "Source publisher: www.zombaforestlodge.com; photographer not confirmed",
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED"
+            "publication_state": "DIRECT_SOURCE_REFERENCE_ACTIVE_RIGHTS_UNVERIFIED",
+            "display_mode": "VISITOR_BROWSER_DIRECT_ORIGINAL",
+            "sha256_latest_fetched_original": "66c05cb36f4473161640cff33a368d454fa56414af44553148573281fdc6b907",
+            "dimensions_latest_fetched": [
+              1986,
+              1330
+            ]
           },
           "home/stays/ntchisi-forest-lodge": {
             "entity_id": "ntchisi-forest-lodge",
@@ -31076,10 +31138,16 @@
             "subject": "Forest cabin exterior with timber and glazing",
             "source_credit": "Source publisher: www.thecommonage.mw; photographer not confirmed",
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED"
+            "publication_state": "DIRECT_SOURCE_REFERENCE_ACTIVE_RIGHTS_UNVERIFIED",
+            "display_mode": "VISITOR_BROWSER_DIRECT_ORIGINAL",
+            "sha256_latest_fetched_original": "bc67d1e6c1369b193849686ed7a4eb3a27561563b59b697a65490922b54780cc",
+            "dimensions_latest_fetched": [
+              2500,
+              1667
+            ]
           }
         },
-        "scope": "Existing home/stays review placements; use the existing Likoma source or released asset as preferred master when available, retain prior selections as alternatives. All additional route release decisions remain subject to actual compatible permission.",
+        "scope": "Signature Stay shared master references; existing local master first, otherwise existing direct third-party source reference with source credit and fallback. Rights remain independently unverified where applicable.",
         "verification": "Thumbnails visually inspected; all 14 fetched and decoded; native fetched dimensions and SHA256 verified; distinct source URLs and byte hashes; no exact URL overlap with prior editorial assignments or live homepage source. Global perceptual duplicate audit not certified. No publication rights inferred."
       },
       "macroarea-owner-heroes-20261213": {

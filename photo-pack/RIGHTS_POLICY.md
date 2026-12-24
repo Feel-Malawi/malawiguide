@@ -17,6 +17,10 @@ Owner photography direction reaffirmed 13 December 2026. Supersedes only earlier
 
 The acquisition order below governs rights-compatible **release options**, not the universe or ranking of editorial research candidates.
 
+## Signature Stay hybrid source references — owner direction 24 December 2026
+
+Reuse the existing Likoma hybrid mechanism across the Signature Stay collection: local published master assets first, otherwise reference the existing selected public original image directly in the visitor's browser. The image remains at the source; do not download it into the production repository, proxy it, bypass source access controls, or generate a duplicate binary. This scoped display mode replaces the previous internal source-link-only fallback for these selected public references; it does not certify third-party permission or alter applicable law. Keep the original source and unresolved rights status visible and recorded, and immediately suspend a reference on an identified restriction, failure or removal request, using the existing source-link fallback. No other distribution channel or asset release is approved by this scope.
+
 ## Acquisition order
 
 1. Original/owner-contributed imagery with documented rights and any required releases.
