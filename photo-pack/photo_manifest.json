@@ -32555,6 +32555,74 @@
         "canonical_owner_photo": "assets/images/conforzi/lake-house/conforzi-d117e84814e0a2d6.webp",
         "rights_verified": false,
         "ui_lock": true
+      },
+      "signature_stay_followup_20261224": {
+        "source_revision": "be6c71ab12ef4d3ff89ca50ee94d5bfde2f581f5",
+        "source_pages": {
+          "checked": 47,
+          "http_200": 45,
+          "unverified": [
+            {
+              "url": "https://www.audleytravel.com/us/malawi/accommodation/kaya-mawa",
+              "result": "HTTP Error 403: Forbidden"
+            },
+            {
+              "url": "https://www.audleytravel.com/malawi/accommodation/kaya-mawa",
+              "result": "HTTP Error 403: Forbidden"
+            }
+          ],
+          "rights_verified": false
+        },
+        "macroarea_master_check": {
+          "macroareas": 14,
+          "represented_signature_stays": 19,
+          "identical_master_urls": 19,
+          "nkwichi": "Mozambique; not represented in 14 Malawi macroareas"
+        },
+        "optimized_display": [
+          {
+            "path": "assets/images/optimized-v1/f5d67302a0f938b378084387dcf1a0a9b6d5d00119ca470ff3a5c915ef4b3c09-1600.webp",
+            "previous_bytes": 3367724,
+            "display_bytes": 699122,
+            "sha256": "ac4b43db9a486a50d50c6592aece9cb81610d76fe67852d5e79490f80c1a655d",
+            "dimensions": [
+              1600,
+              1067
+            ],
+            "ssim": 0.958613
+          },
+          {
+            "path": "assets/images/optimized-v1/490d1a78270c19b9e8c6cf99de5286dca77dad883c6d1daead2b61a17482a9a4-2400.webp",
+            "previous_bytes": 1249380,
+            "display_bytes": 769402,
+            "sha256": "06b87eaaafb8283900610703f0d0af72230912c7b5be71885729bc1ccaded94f",
+            "dimensions": [
+              2400,
+              1800
+            ],
+            "ssim": 0.969461
+          },
+          {
+            "path": "assets/images/optimized-v1/6111344f3bd2bd6866bd1ba9271a166dfc3c7e81b3fc0dc0458484895a11016c-2400.webp",
+            "previous_bytes": 1189550,
+            "display_bytes": 767066,
+            "sha256": "a9f0fbd3179de9798e84bb97cd610ce51e283b10b93c4a186ee2d918c4e10957",
+            "dimensions": [
+              2400,
+              1594
+            ],
+            "ssim": 0.976937
+          }
+        ],
+        "crop_changes": [
+          "Kaya Mawa",
+          "Ndomo Private House",
+          "Kuthengo Camp",
+          "Huntingdon House",
+          "Zomba Forest Lodge"
+        ],
+        "ui_lock": true,
+        "no_new_image_files": true
       }
     },
     "editorial_assignments": {

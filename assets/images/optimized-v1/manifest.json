@@ -47,6 +47,59 @@
       "width": 1600,
       "height": 1067,
       "sha256": "3a0dcb78aca65663be0121b3e2a3bb4c8664e7229bf4bf7d950c67907466fa42"
+    },
+    {
+      "photo_key": "majete-portrait",
+      "aliases": [
+        "majete"
+      ],
+      "original": "assets/images/commons-originals/f5d67302a0f938b378084387dcf1a0a9b6d5d00119ca470ff3a5c915ef4b3c09.jpg",
+      "display": "assets/images/optimized-v1/f5d67302a0f938b378084387dcf1a0a9b6d5d00119ca470ff3a5c915ef4b3c09-1600.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Elephant_at_Majete_wildlife_reserve.jpg",
+      "author": "David Davies",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "change": "Existing display rendition recompressed in place, original unchanged, aspect ratio and size preserved, WebP quality 86",
+      "old_bytes": 3367724,
+      "display_bytes": 699122,
+      "width": 1600,
+      "height": 1067,
+      "sha256": "ac4b43db9a486a50d50c6592aece9cb81610d76fe67852d5e79490f80c1a655d",
+      "ssim_vs_prior_display": 0.958613
+    },
+    {
+      "photo_key": "mumbo-jetty",
+      "aliases": [],
+      "original": "assets/images/commons-originals/490d1a78270c19b9e8c6cf99de5286dca77dad883c6d1daead2b61a17482a9a4.jpg",
+      "display": "assets/images/optimized-v1/490d1a78270c19b9e8c6cf99de5286dca77dad883c6d1daead2b61a17482a9a4-2400.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Mumbo_Island_jetty.jpg",
+      "author": "Akerbeltz",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "change": "Existing display rendition recompressed in place, original unchanged, aspect ratio and size preserved, WebP quality 86",
+      "old_bytes": 1249380,
+      "display_bytes": 769402,
+      "width": 2400,
+      "height": 1800,
+      "sha256": "06b87eaaafb8283900610703f0d0af72230912c7b5be71885729bc1ccaded94f",
+      "ssim_vs_prior_display": 0.969461
+    },
+    {
+      "photo_key": "mushroom-farm-eco-lodge",
+      "aliases": [],
+      "original": "assets/images/commons-originals/6111344f3bd2bd6866bd1ba9271a166dfc3c7e81b3fc0dc0458484895a11016c.jpg",
+      "display": "assets/images/optimized-v1/6111344f3bd2bd6866bd1ba9271a166dfc3c7e81b3fc0dc0458484895a11016c-2400.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Mushroom_Farm_I_(15058260431).jpg",
+      "author": "Ludger Heide",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "change": "Existing display rendition recompressed in place, original unchanged, aspect ratio and size preserved, WebP quality 86",
+      "old_bytes": 1189550,
+      "display_bytes": 767066,
+      "width": 2400,
+      "height": 1594,
+      "sha256": "a9f0fbd3179de9798e84bb97cd610ce51e283b10b93c4a186ee2d918c4e10957",
+      "ssim_vs_prior_display": 0.976937
     }
   ]
 }
