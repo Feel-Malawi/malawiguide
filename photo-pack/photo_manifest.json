@@ -10760,7 +10760,7 @@
             "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "SELECTED_GALLERY_REFERENCE",
             "rights_status": "UNVERIFIED",
-            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
+            "publication_state": "SOURCE_DELIVERY_HOLD_REPLACED",
             "author": null,
             "source_metadata": {
               "hybrid_delivery_review_20261224": {
@@ -10772,6 +10772,34 @@
                 "sha256": "e1d6a4bf29ec7e7071b5df9e9fd560f5170bb73b65471f73354fcd892721323c",
                 "source_reference_only": true,
                 "rights_verified": false
+              },
+              "browser_qa_20261224": {
+                "observed": "image failed browser gallery decode; intermittent source delivery",
+                "replacement": "assets/images/optimized-v1/62cf497e5fecebe78c4ef44552fdfc335d4c355ded3f541827e6c63beb625a09-2400.webp",
+                "run_id": 51610342544
+              }
+            }
+          },
+          {
+            "source_page": "https://commons.wikimedia.org/wiki/File:Mumbo_Island_02.jpg",
+            "image_url": "assets/images/optimized-v1/62cf497e5fecebe78c4ef44552fdfc335d4c355ded3f541827e6c63beb625a09-2400.webp",
+            "caption": "Mumbo Island bay from shaded viewpoint",
+            "declared_dimensions": [
+              2400,
+              1800
+            ],
+            "visual_review": "VERIFIED_VISIBLE",
+            "editorial_selection": "EXISTING_MASTER_REUSE",
+            "rights_status": "LICENSE_CREDIT_EXISTING_CC_BY_SA_4_0",
+            "publication_state": "EXISTING_MASTER_REUSED",
+            "author": "Akerbeltz",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "source_metadata": {
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "existing_asset": true,
+                "placement": "place/mumbo-island-camp/gallery/recovered-12",
+                "no_new_image_file": true
               }
             }
           }
@@ -13313,7 +13341,7 @@
             "image_url": "https://craftedafrica.com/wp-content/uploads/2021/11/pure-likoma-island-lake-malawi-beach-scaled.jpeg",
             "caption": "Rustic timber beach-house exterior under trees",
             "rights_status": "UNVERIFIED",
-            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
+            "publication_state": "SOURCE_DELIVERY_HOLD_REPLACED",
             "editorial_selection": "PREFERRED_REFERENCE",
             "visual_review": "VERIFIED_VISIBLE",
             "author": null,
@@ -13333,6 +13361,38 @@
                 ],
                 "sha256": "6543d23aa11c4217e78ea9b762fea900fedaf381c297cbd3f1b33a9b17cc05ea",
                 "dh": "221e3e169fdddf6f",
+                "placement": "place/pure-likoma/gallery/recovered-14",
+                "source_reference_only": true,
+                "rights_verified": false
+              },
+              "browser_qa_20261224": {
+                "observed": "image failed browser gallery decode; intermittent source delivery",
+                "replacement": "https://purelikoma.com/wp-content/uploads/2024/02/LIKOMA_ISLAND_DRONE_PIC_3-scaled.jpg",
+                "run_id": 51610342544
+              }
+            }
+          },
+          {
+            "source_page": "https://purelikoma.com/",
+            "image_url": "https://purelikoma.com/wp-content/uploads/2024/02/LIKOMA_ISLAND_DRONE_PIC_3-scaled.jpg",
+            "caption": "Pure Likoma beach-house exterior and landscaped grounds",
+            "declared_dimensions": [
+              2560,
+              1919
+            ],
+            "visual_review": "VERIFIED_VISIBLE",
+            "editorial_selection": "REPLACEMENT_REFERENCE",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
+            "source_metadata": {
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  2560,
+                  1919
+                ],
+                "sha256": "f9237d51afc419eacfa34460f5bc360333b759fc7c31da374ca802bba55a7613",
+                "bytes": 1779156,
                 "placement": "place/pure-likoma/gallery/recovered-14",
                 "source_reference_only": true,
                 "rights_verified": false
@@ -32622,7 +32682,33 @@
           "Zomba Forest Lodge"
         ],
         "ui_lock": true,
-        "no_new_image_files": true
+        "no_new_image_files": true,
+        "browser_qa": {
+          "run_id": 51610342544,
+          "chromium": {
+            "properties": 20,
+            "loaded": 224,
+            "total": 225,
+            "overflow": 0
+          },
+          "webkit": {
+            "properties": 20,
+            "loaded": 224,
+            "total": 225,
+            "overflow": 0
+          },
+          "corrections": [
+            {
+              "from": "https://craftedafrica.com/wp-content/uploads/2021/11/pure-likoma-island-lake-malawi-beach-scaled.jpeg",
+              "to": "https://purelikoma.com/wp-content/uploads/2024/02/LIKOMA_ISLAND_DRONE_PIC_3-scaled.jpg"
+            },
+            {
+              "from": "https://glampinginafrica.com/wp-content/uploads/2026/10/Mumbo-Island-8.jpg",
+              "to": "assets/images/optimized-v1/62cf497e5fecebe78c4ef44552fdfc335d4c355ded3f541827e6c63beb625a09-2400.webp"
+            }
+          ],
+          "native_iphone": false
+        }
       }
     },
     "editorial_assignments": {
