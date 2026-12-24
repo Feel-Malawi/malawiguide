@@ -13837,6 +13837,84 @@
                 "scope": "Source image visually reviewed in contact sheet during preceding recovery pass; source URL retained, no persistent image copy."
               }
             }
+          },
+          {
+            "source_page": "https://craftedafrica.com/lodges/the-commonage/",
+            "image_url": "https://craftedafrica.com/wp-content/uploads/2022/11/commonage-food.jpg",
+            "caption": "Ntchisi Forest Lodge · Lodge dining",
+            "declared_dimensions": [
+              1600,
+              690
+            ],
+            "visual_review": "VERIFIED_VISIBLE",
+            "editorial_selection": "SELECTED_GALLERY_REFERENCE",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
+            "author": null,
+            "source_metadata": {
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1600,
+                  690
+                ],
+                "sha256": "afb3baf82772d47981a1ff645899cdfdc9afaff387f7952bb11c66e70218e434",
+                "source_reference_only": true,
+                "rights_verified": false
+              }
+            }
+          },
+          {
+            "source_page": "https://craftedafrica.com/lodges/the-commonage/",
+            "image_url": "https://craftedafrica.com/wp-content/uploads/2022/11/commonage-hospitality.jpg",
+            "caption": "Ntchisi Forest Lodge · Lodge exterior at dusk",
+            "declared_dimensions": [
+              1600,
+              690
+            ],
+            "visual_review": "VERIFIED_VISIBLE",
+            "editorial_selection": "SELECTED_GALLERY_REFERENCE",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
+            "author": null,
+            "source_metadata": {
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1600,
+                  690
+                ],
+                "sha256": "62f5029161ac80e4a185f5f3f51d8fa8c561fac342d6504e4f6efe7fccba969b",
+                "source_reference_only": true,
+                "rights_verified": false
+              }
+            }
+          },
+          {
+            "source_page": "https://craftedafrica.com/lodges/the-commonage/",
+            "image_url": "https://craftedafrica.com/wp-content/uploads/2022/11/commonage-sunset.jpg",
+            "caption": "Ntchisi Forest Lodge · Sunset over Ntchisi",
+            "declared_dimensions": [
+              1600,
+              690
+            ],
+            "visual_review": "VERIFIED_VISIBLE",
+            "editorial_selection": "SELECTED_GALLERY_REFERENCE",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
+            "author": null,
+            "source_metadata": {
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1600,
+                  690
+                ],
+                "sha256": "38567a7448ed77f3d014f9db919db55c3cf1acc9d711718216c2065f6a650a53",
+                "source_reference_only": true,
+                "rights_verified": false
+              }
+            }
           }
         ],
         "existing_image": false
