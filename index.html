@@ -396,6 +396,10 @@ body[data-header-state=transparent] #mg-live-bar{transform:none;opacity:1;pointe
 /* Home maintenance only: preserve layout and master paths. */
 #app .mg7-home figure.photo figcaption.credit{color:#fff!important;background:rgba(8,28,23,.82)!important;text-shadow:none!important;padding:3px 5px!important;opacity:1!important;line-height:1.3!important;font-size:9px!important;pointer-events:auto!important;z-index:5!important}
 #app .mg7-home figure.photo figcaption.credit a{color:inherit!important;text-decoration:underline!important}
+#app .mg7-home .mg7-destination>.photo{z-index:auto!important;isolation:auto!important;background:transparent!important}
+#app .mg7-home .mg7-destination>.photo img,#app .mg7-home .mg7-destination>.photo .fallback{z-index:-2!important}
+#app .mg7-home .mg7-destination>.photo figcaption.credit{bottom:0!important;right:0!important;max-width:100%!important;max-height:30px;overflow:auto;overscroll-behavior:contain}
+#app .mg7-home .mg7-destination>.photo figcaption.credit:focus-within,#app .mg7-home .mg7-destination>.photo figcaption.credit:hover{max-height:98px}
 #app .mg7-home .mg7-scene.mg7-culture .mg7-scene-photo img{object-position:center 25%}
 .mg73-native-film .mg73-film-still{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}.mg73-native-film video:not([src]),.mg73-native-film video[data-mg73-failed="true"]{display:none}.mg73-native-film video[src]:not([data-mg73-failed="true"])+.mg73-film-still{display:none}.mg73-native-film:has(video[src]:not([data-mg73-failed="true"])) .mg73-still-credit{display:none}
 </style><style id="fm-likoma-final-v5">
