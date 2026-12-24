@@ -25069,7 +25069,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
@@ -25090,6 +25090,18 @@
                 "native_original_not_certified": true,
                 "supersedes_lost_digest_checkpoint": "508db42",
                 "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1500,
+                  998
+                ],
+                "sha256": "43206fcfde5617e980d0b51600b03abd74440edaf3744d2bca04284cb93d72de",
+                "placement": "place/ndomo-private-house/gallery/63",
+                "replaces": "https://www.malawitourism.com/wp-content/uploads/2019/11/ndomo_swahili_terrace1-1220x800.jpg",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             },
             "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
@@ -32530,6 +32542,19 @@
           "likoma-owner-20261220-9301"
         ],
         "scope": "Existing website only; Timing OS HOLD; noindex retained; no new scheduler or registry"
+      },
+      "signature_stay_live_audit_20261224": {
+        "parent_manifest_blob": "bda245fc1b258063e1b8b6994825c5431eb9ad64",
+        "scope": "20 Signature Stays (homepage and article covers); source delivery and duplicates",
+        "reference_tests": 230,
+        "unique_sources": 228,
+        "initial_decode_success": 221,
+        "transient_503_recovered": 8,
+        "unavailable_replaced": 1,
+        "duplicate_owner_variant_excluded": "assets/images/conforzi/lake-house/conforzi-a8ec9138a45a3c19.webp",
+        "canonical_owner_photo": "assets/images/conforzi/lake-house/conforzi-d117e84814e0a2d6.webp",
+        "rights_verified": false,
+        "ui_lock": true
       }
     },
     "editorial_assignments": {
