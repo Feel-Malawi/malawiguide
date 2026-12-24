@@ -31,10 +31,15 @@ jobs:
             const engine=process.env.QA_ENGINE, mobile=engine==='webkit';
             const browser=await (mobile?webkit:chromium).launch({headless:true});
             const ctx=await browser.newContext(mobile?{...devices['iPhone 13']}:{viewport:{width:1363,height:936}});
-            const home=await ctx.newPage(), origin='https://feelmalawi.com/?audit=4029c3a-qa';
-            const res=await home.goto(origin,{waitUntil:'domcontentloaded',timeout:45000});
-            const release=crypto.createHash('sha1').update('blob '+(await res.body()).length+'\0').update(await res.body()).digest('hex');
-            if(release!=='c2bf26677ab882748be78041aeaeece9954be46c')throw Error('Release mismatch '+release);
+            const home=await ctx.newPage(), origin='https://feelmalawi.com/?audit=cdd39b5-qa';
+            let release='';
+            for(let attempt=0;attempt<8;attempt++){
+              const res=await home.goto(origin+'&verify='+attempt,{waitUntil:'domcontentloaded',timeout:45000});const body=await res.body();
+              release=crypto.createHash('sha1').update('blob '+body.length+'\0').update(body).digest('hex');
+              if(release==='d69d3cceddfdd056dcbcf42c41c92c40492ca43b')break;
+              await new Promise(r=>setTimeout(r,8000));
+            }
+            if(release!=='d69d3cceddfdd056dcbcf42c41c92c40492ca43b')throw Error('Release mismatch '+release);
             await home.waitForSelector('article[data-stay-name]');
             const cards=await home.locator('article[data-stay-name]').evaluateAll(els=>els.map(e=>({name:e.dataset.stayName,src:e.querySelector('img')?.getAttribute('src'),href:e.querySelector('a[href*="place/"]')?.href,position:getComputedStyle(e.querySelector('img')).objectPosition})));
             console.log('QA_HOME '+JSON.stringify({engine,device:mobile?'iPhone 13 emulation, WebKit':'desktop Chromium',count:cards.length,noindex:await home.locator('meta[name=robots]').getAttribute('content'),cards:cards.map(c=>[c.name,c.position])}));
