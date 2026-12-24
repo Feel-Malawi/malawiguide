@@ -7966,7 +7966,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
@@ -7987,6 +7987,18 @@
                 "native_original_not_certified": true,
                 "supersedes_lost_digest_checkpoint": "508db42",
                 "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  2200,
+                  2750
+                ],
+                "sha256": "4775a4f1b13796eb20d05186a2de11638986a8e5ff984c8c28823f3dfa29feba",
+                "dh": "c6c4a4a4bebcf8b0",
+                "placement": "place/mvuu-lodge/gallery/recovered-0",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             },
             "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
@@ -8004,7 +8016,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
@@ -8025,6 +8037,18 @@
                 "native_original_not_certified": true,
                 "supersedes_lost_digest_checkpoint": "508db42",
                 "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  2200,
+                  1056
+                ],
+                "sha256": "a568aa6dfa93e298e1b992628f53c19754b431e4dda607d2a7afd89bea1c3de9",
+                "dh": "1e323212333377de",
+                "placement": "place/mvuu-lodge/gallery/recovered-1",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             },
             "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
@@ -8042,7 +8066,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
@@ -8063,6 +8087,18 @@
                 "native_original_not_certified": true,
                 "supersedes_lost_digest_checkpoint": "508db42",
                 "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  2200,
+                  1467
+                ],
+                "sha256": "6befe6a081f330a17bfd8d0bc06817a3d43bec71a7aab75a446575587b9650b9",
+                "dh": "e1c1d2dada4a2b79",
+                "placement": "place/mvuu-lodge/gallery/recovered-2",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             },
             "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
@@ -8080,7 +8116,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
@@ -8101,6 +8137,18 @@
                 "native_original_not_certified": true,
                 "supersedes_lost_digest_checkpoint": "508db42",
                 "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  2200,
+                  1436
+                ],
+                "sha256": "5b401444076ab77af99dd1aaf5cbeda52ca0f8c74599b3d6bcd32524e30abeed",
+                "dh": "272726278f8e1b3b",
+                "placement": "place/mvuu-lodge/gallery/recovered-3",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             },
             "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
@@ -8139,7 +8187,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
@@ -8160,6 +8208,18 @@
                 "native_original_not_certified": true,
                 "supersedes_lost_digest_checkpoint": "508db42",
                 "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  2200,
+                  2047
+                ],
+                "sha256": "c292b56a5c4ac7e1bc19faaab80a33c957e65db10df9e1aa60284e2a6f36cc8c",
+                "dh": "d751e1ecc6cf9ab8",
+                "placement": "place/mvuu-lodge/gallery/recovered-5",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             },
             "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
@@ -8177,7 +8237,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
@@ -8198,6 +8258,18 @@
                 "native_original_not_certified": true,
                 "supersedes_lost_digest_checkpoint": "508db42",
                 "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  2200,
+                  1808
+                ],
+                "sha256": "3e59852bda1a203d97c7696573dc19316f12fdd4e33eeadd2bf66f1472861df3",
+                "dh": "e4f8d9bbdbc34272",
+                "placement": "place/mvuu-lodge/gallery/recovered-6",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             },
             "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
@@ -8215,7 +8287,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
@@ -8236,6 +8308,18 @@
                 "native_original_not_certified": true,
                 "supersedes_lost_digest_checkpoint": "508db42",
                 "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  2200,
+                  2195
+                ],
+                "sha256": "f7d5f0eb41db38db2da48865851202c385b9dc812a159301967b522cf0ad0356",
+                "dh": "818b87a7a485c4fc",
+                "placement": "place/mvuu-lodge/gallery/recovered-7",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             },
             "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
@@ -8253,7 +8337,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
@@ -8274,6 +8358,18 @@
                 "native_original_not_certified": true,
                 "supersedes_lost_digest_checkpoint": "508db42",
                 "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  2200,
+                  759
+                ],
+                "sha256": "652f04265a8f393be840dbfa6fd28287a94e1cc11f92925184f0520e23f00e12",
+                "dh": "b93bd696327670e8",
+                "placement": "place/mvuu-lodge/gallery/recovered-8",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             },
             "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
@@ -8329,7 +8425,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
@@ -8350,6 +8446,18 @@
                 "native_original_not_certified": true,
                 "supersedes_lost_digest_checkpoint": "508db42",
                 "source_page": "https://cawsmw.com/places/liwonde-national-park/mvuu-lodge/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  2200,
+                  3300
+                ],
+                "sha256": "19191b0954d56d9ca5b96ac84a3940fc210c91ff392581b8d8192eb9dabddfa9",
+                "dh": "dfbc3331c8e7e3c7",
+                "placement": "place/mvuu-lodge/gallery/recovered-10",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             },
             "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
@@ -8422,7 +8530,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -8443,6 +8551,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1920,
+                  600
+                ],
+                "sha256": "52e30e280e3dfdaef559a80ce308a0c68bd368f7917bac95a6ee9111a6e80b25",
+                "dh": "f2e3939394ecd948",
+                "placement": "place/kuthengo-camp/gallery/recovered-0",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -8480,7 +8600,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -8501,6 +8621,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "sha256": "f5161b1c0f9fcc5ddbe1751ef156979f7e30477ed849d64b28bc59a3c239a75a",
+                "dh": "a8b5d4c0e0c0c0c0",
+                "placement": "place/kuthengo-camp/gallery/recovered-2",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -8517,7 +8649,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -8538,6 +8670,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "sha256": "340d7fdac4a110325c1c8d5268fad2b8c1c4dac5238f588c5b0f67cd04fa2c4a",
+                "dh": "33b290a293938a46",
+                "placement": "place/kuthengo-camp/gallery/recovered-3",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -8554,7 +8698,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -8597,6 +8741,18 @@
                   "original_camera_file_not_certified": true,
                   "source_link_evidence": "public WordPress media size exact URL"
                 }
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "sha256": "7bcaa229327b2fd62ba7360ba209e95d70af256c3dd7d00061993653f0c61876",
+                "dh": "d3d30fa77e76f4f0",
+                "placement": "place/kuthengo-camp/gallery/recovered-4",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -8613,7 +8769,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -8634,6 +8790,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "sha256": "278934545c0bb2e6b9c70a6a03c9106eff0de223df624aebadd0db26bd0f7d39",
+                "dh": "4a1a9a8e8c3c7830",
+                "placement": "place/kuthengo-camp/gallery/recovered-5",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -8650,7 +8818,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -8671,6 +8839,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "sha256": "f609830fff50e3bddfb119dab0484c2a82264d70a235ac0c44d4c91846935d14",
+                "dh": "2c0c2a2218281c86",
+                "placement": "place/kuthengo-camp/gallery/recovered-6",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -8724,7 +8904,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -8745,6 +8925,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "sha256": "8dbdeb2afe7b0f6db4823a8db935f4ff7f1d1a15a14d7433efdfa169b8c431b4",
+                "dh": "b838d3d09c94e6ce",
+                "placement": "place/kuthengo-camp/gallery/recovered-8",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -8761,7 +8953,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -8782,6 +8974,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "sha256": "84b09e46eb00da062b20bef49a37f64e0bb6962a5b9f42f21a40b7599c2ffd0d",
+                "dh": "fbebdb9b98f8bba9",
+                "placement": "place/kuthengo-camp/gallery/recovered-9",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -8835,7 +9039,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -8856,6 +9060,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://www.robinpopesafaris.net/camps-lodges/kuthengo-camp/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "sha256": "fba08ea4b787720322eaf5d1f2cc02931f6d5a9e0acbdb37f4d95ac392a86fff",
+                "dh": "dcf6ccd988c67400",
+                "placement": "place/kuthengo-camp/gallery/recovered-11",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           }
@@ -8889,7 +9105,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -8910,6 +9126,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "sha256": "e3291c275c6afe0515679c3fa536e4fbb1ab642a7207e9e257f990002ebd7e37",
+                "dh": "68690c8d898d949",
+                "placement": "place/mkulumadzi-lodge/gallery/recovered-0",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -8986,7 +9214,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -9007,6 +9235,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "sha256": "a69ed31056bffdb06ea915a4ed4a60df3d3bd664d30b8f019fcc2e195783de81",
+                "dh": "4e4e862747961530",
+                "placement": "place/mkulumadzi-lodge/gallery/recovered-3",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -9023,7 +9263,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -9044,6 +9284,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "sha256": "c648d5b1d785325903cb65cf0bf51ba5d8c00b8af451fbb4b79cec641bc0be51",
+                "dh": "384b3cbcbaf41c16",
+                "placement": "place/mkulumadzi-lodge/gallery/recovered-4",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -9060,7 +9312,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -9081,6 +9333,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "sha256": "478274470ab25970bbe906171549b0574a423e8ef2fb1c4ef9b00cb80b7bc0dd",
+                "dh": "cb5c4ed0c0c6c2e3",
+                "placement": "place/mkulumadzi-lodge/gallery/recovered-5",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -9097,7 +9361,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -9140,6 +9404,18 @@
                   "original_camera_file_not_certified": true,
                   "source_link_evidence": "public WordPress media size exact URL"
                 }
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "sha256": "1d669316c725c7ed55f6c60d9d892781b3fcfce94213da338d41abf4b7208a47",
+                "dh": "f0709cdbd1f0f0f8",
+                "placement": "place/mkulumadzi-lodge/gallery/recovered-6",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -9156,7 +9432,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -9177,6 +9453,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "sha256": "45387c4038d7842fa113aeb38384efe768a48c3e010309a52a54d8a58637778d",
+                "dh": "6962b12929382423",
+                "placement": "place/mkulumadzi-lodge/gallery/recovered-7",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -9193,7 +9481,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -9214,6 +9502,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "sha256": "1716acbd5c00d996ff708b9fa2451884bdfbeeeb5dc665f171822280ab960739",
+                "dh": "20689585c46682c6",
+                "placement": "place/mkulumadzi-lodge/gallery/recovered-8",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -9267,7 +9567,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -9288,6 +9588,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "sha256": "e5307c54391a6d7c7f10776df777607ec80d586e7ddd513a8caf346b2eb55915",
+                "dh": "5a5cd47969e1f8e0",
+                "placement": "place/mkulumadzi-lodge/gallery/recovered-10",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -9304,7 +9616,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -9325,6 +9637,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://www.robinpopesafaris.net/camps-lodges/mkulumadzi-lodge/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "sha256": "c142f27d9f9a85e61fb0c530638ebcdbde79dd9d55056a174730c372f4b7ab8d",
+                "dh": "e4e8e8c8ccccc9cd",
+                "placement": "place/mkulumadzi-lodge/gallery/recovered-11",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           }
@@ -9361,7 +9685,7 @@
             ],
             "placement_note": "Source-linked reference; subject and visual quality still require editorial review",
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -9382,6 +9706,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://craftedafrica.com/lodges/huntingdon-house/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  2847,
+                  4031
+                ],
+                "sha256": "0550885f93e499494db2c01335e5981752d8d021cbd60670ced598194010d73c",
+                "dh": "d97373694daacce8",
+                "placement": "place/huntingdon-house/gallery/recovered-0",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -9587,7 +9923,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
@@ -9608,6 +9944,18 @@
                 "native_original_not_certified": true,
                 "supersedes_lost_digest_checkpoint": "508db42",
                 "source_page": "https://kayakafrica.co.za/mumbo-island/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1600,
+                  1067
+                ],
+                "sha256": "6eaba0e87fbf2907c2c786315b2b1a698ea8e87bda8ada108f9ac675eac09a7f",
+                "dh": "c7cd98a1c3e927b3",
+                "placement": "place/mumbo-island-camp/gallery/recovered-0",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             },
             "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
@@ -9625,7 +9973,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
@@ -9646,6 +9994,18 @@
                 "native_original_not_certified": true,
                 "supersedes_lost_digest_checkpoint": "508db42",
                 "source_page": "https://kayakafrica.co.za/mumbo-island/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1600,
+                  1068
+                ],
+                "sha256": "034bf86174273444c704f65c705f638cd8a898836a92c92bbd2b48d86503c03d",
+                "dh": "534929b9812446c7",
+                "placement": "place/mumbo-island-camp/gallery/recovered-1",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             },
             "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
@@ -9663,7 +10023,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
@@ -9684,6 +10044,18 @@
                 "native_original_not_certified": true,
                 "supersedes_lost_digest_checkpoint": "508db42",
                 "source_page": "https://kayakafrica.co.za/mumbo-island/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1600,
+                  1068
+                ],
+                "sha256": "010ab07919ae45c9ec1700f71e01d61a10b4cdb19f6f1cbbf1aa3f519e1b8657",
+                "dh": "e4c493bb381c98e0",
+                "placement": "place/mumbo-island-camp/gallery/recovered-2",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             },
             "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
@@ -9701,7 +10073,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
@@ -9722,6 +10094,18 @@
                 "native_original_not_certified": true,
                 "supersedes_lost_digest_checkpoint": "508db42",
                 "source_page": "https://kayakafrica.co.za/mumbo-island/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1200,
+                  798
+                ],
+                "sha256": "e866609a38b99eae16c9c90e9e55fb5d6986b9d258584b3b4419b6339e14ed46",
+                "dh": "e4243c0e0ce8f8e6",
+                "placement": "place/mumbo-island-camp/gallery/recovered-3",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             },
             "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
@@ -9739,7 +10123,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
@@ -9760,6 +10144,18 @@
                 "native_original_not_certified": true,
                 "supersedes_lost_digest_checkpoint": "508db42",
                 "source_page": "https://kayakafrica.co.za/mumbo-island/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1600,
+                  1067
+                ],
+                "sha256": "ff6a3fda8ca9eaa9ec1315d04e5195fb75acd43d31bf337c16f6b4dcc2a53853",
+                "dh": "30149e0c04249a8e",
+                "placement": "place/mumbo-island-camp/gallery/recovered-4",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             },
             "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
@@ -10476,7 +10872,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -10497,6 +10893,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://bluezebra.mw/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1920,
+                  1280
+                ],
+                "sha256": "8b9bf79bf8a2a01aedad1898a6a01adca6534c5f341212f8ac346234b7dbc2b9",
+                "dh": "cfff1f1f3fffc84c",
+                "placement": "place/blue-zebra-island-lodge/gallery/recovered-0",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -10647,7 +11055,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -10668,6 +11076,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://bluezebra.mw/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  850,
+                  550
+                ],
+                "sha256": "fa4f5e8d4293c7761cc30778e2ccac176a3c44fad792b7649eaa25a518dd451a",
+                "dh": "e0e4ece6f7acd8d9",
+                "placement": "place/blue-zebra-island-lodge/gallery/recovered-5",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -10722,7 +11142,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -10743,6 +11163,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://bluezebra.mw/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  850,
+                  550
+                ],
+                "sha256": "8aa5e18d853d5fa72c6572c5ae4192624e3696f588b62a670f7da207b11650ac",
+                "dh": "c6d82081c4e0f8fe",
+                "placement": "place/blue-zebra-island-lodge/gallery/recovered-7",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -10797,7 +11229,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -10818,6 +11250,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://bluezebra.mw/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  850,
+                  550
+                ],
+                "sha256": "c3e0e83e7ef92ceffa7a396cd24a00ef5b429414d3d095d838ea697a85082e7d",
+                "dh": "602037d171525af0",
+                "placement": "place/blue-zebra-island-lodge/gallery/recovered-9",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -10927,7 +11371,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -10948,6 +11392,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1920,
+                  600
+                ],
+                "sha256": "c7c67bab03d0c94d54f7f7da5378d3e27d96305f15a9a2f09034ea67e3f84818",
+                "dh": "acfbc9cc68d8989a",
+                "placement": "place/pumulani-lodge/gallery/recovered-0",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -11001,7 +11457,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -11022,6 +11478,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "sha256": "44dfcf06d30923f613c73cab24ba46482a1c7399539056f3c734b9f264a2f4bc",
+                "dh": "d0c09292d2a4e4e0",
+                "placement": "place/pumulani-lodge/gallery/recovered-2",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -11038,7 +11506,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -11059,6 +11527,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "sha256": "e98f363a4db7456fe5ce337c9c656bce3805ac34c1944387848b084896f997a2",
+                "dh": "facac020123af263",
+                "placement": "place/pumulani-lodge/gallery/recovered-3",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -11075,7 +11555,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -11096,6 +11576,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "sha256": "8103fb2823a7eac4510325880f2becc51ecaf8ed753996880e92e29812630e94",
+                "dh": "2734a327edcdcd4e",
+                "placement": "place/pumulani-lodge/gallery/recovered-4",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -11149,7 +11641,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -11170,6 +11662,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://www.robinpopesafaris.net/camps-lodges/pumulani-lodge/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1000,
+                  563
+                ],
+                "sha256": "2e595dce48e026a5b4c29da5b97a955278abd9914ad0103680b9eb2dfd3639df",
+                "dh": "a6a42c74fcdeeef9",
+                "placement": "place/pumulani-lodge/gallery/recovered-6",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -11809,8 +12313,22 @@
             ],
             "placement_note": "Bedroom and traditional architecture; supporting photograph",
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
-            "author": null
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
+            "author": null,
+            "source_metadata": {
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  800,
+                  533
+                ],
+                "sha256": "60d6497820d21b823741fd481ca23da2ab98c2357b4cf65f766a9de13cceaac2",
+                "dh": "76dbc7d7d3d3a3b9",
+                "placement": "place/pure-likoma/gallery/recovered-1",
+                "source_reference_only": true,
+                "rights_verified": false
+              }
+            }
           },
           {
             "source_page": "https://purelikoma.com/",
@@ -11825,7 +12343,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -11846,6 +12364,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://purelikoma.com/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  800,
+                  533
+                ],
+                "sha256": "9dd222b1016a3de995385010da3484e59056c51d3b0226c32879cf4f69a57173",
+                "dh": "c8daf8f3d3d3d1d0",
+                "placement": "place/pure-likoma/gallery/recovered-2",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -11899,7 +12429,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -11920,6 +12450,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://purelikoma.com/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1080,
+                  1350
+                ],
+                "sha256": "577723e86ad1db68d56e27baabddc9aca791653b08c863878a6f1ed17d284609",
+                "dh": "92c2f0cacbf3f76f",
+                "placement": "place/pure-likoma/gallery/recovered-4",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -12012,7 +12554,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -12033,6 +12575,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://purelikoma.com/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  800,
+                  533
+                ],
+                "sha256": "13a43787e800719c0d250c17845a6d479d4bb14cf0cb879078dcdb53f72d6446",
+                "dh": "e0e9e9cda9f9d3db",
+                "placement": "place/pure-likoma/gallery/recovered-7",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -12123,7 +12677,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -12144,6 +12698,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://purelikoma.com/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  2560,
+                  1440
+                ],
+                "sha256": "a9a043b2870474643c8f4a1493521a83c31c67e5ee413aa5a11ceb6269f32669",
+                "dh": "d8b0b2a9a9939333",
+                "placement": "place/pure-likoma/gallery/recovered-10",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -12230,7 +12796,7 @@
               null
             ],
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "source_credit": "Crafted Africa (source publisher; photographer not confirmed)",
             "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "PREFERRED_REFERENCE",
@@ -12238,14 +12804,28 @@
               2560,
               1707
             ],
-            "placement_note": "Likoma V4 private reference / stay-pure-likoma; not a public release; exact subject reviewed"
+            "placement_note": "Likoma V4 private reference / stay-pure-likoma; not a public release; exact subject reviewed",
+            "source_metadata": {
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  2560,
+                  1707
+                ],
+                "sha256": "c316fb88ae65017b9543d21f89cb060152510ec3b2c14a3536e0a21974f8d8be",
+                "dh": "f6fd393322000000",
+                "placement": "place/pure-likoma/gallery/recovered-13",
+                "source_reference_only": true,
+                "rights_verified": false
+              }
+            }
           },
           {
             "source_page": "https://craftedafrica.com/lodges/pure-likoma/",
             "image_url": "https://craftedafrica.com/wp-content/uploads/2021/11/pure-likoma-island-lake-malawi-beach-scaled.jpeg",
             "caption": "Rustic timber beach-house exterior under trees",
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "editorial_selection": "PREFERRED_REFERENCE",
             "visual_review": "VERIFIED_VISIBLE",
             "author": null,
@@ -12255,7 +12835,21 @@
             ],
             "sha256_reviewed_original": "6543d23aa11c4217e78ea9b762fea900fedaf381c297cbd3f1b33a9b17cc05ea",
             "placement_note": "Homepage Signature Stays private review; Rustic timber beach-house exterior under trees; no public reproduction approved",
-            "source_credit": "Source publisher: craftedafrica.com; photographer not confirmed"
+            "source_credit": "Source publisher: craftedafrica.com; photographer not confirmed",
+            "source_metadata": {
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  2560,
+                  1707
+                ],
+                "sha256": "6543d23aa11c4217e78ea9b762fea900fedaf381c297cbd3f1b33a9b17cc05ea",
+                "dh": "221e3e169fdddf6f",
+                "placement": "place/pure-likoma/gallery/recovered-14",
+                "source_reference_only": true,
+                "rights_verified": false
+              }
+            }
           }
         ],
         "existing_image": false
@@ -12574,7 +13168,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -12595,6 +13189,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://www.thecommonage.mw/lodge"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1024,
+                  683
+                ],
+                "sha256": "97087b8731f398f2301e083ba2b96dd098d52a854263f5e04a7f3226431636cb",
+                "dh": "f714e1762724c8c0",
+                "placement": "place/ntchisi-forest-lodge/gallery/recovered-0",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -12632,7 +13238,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -12653,6 +13259,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://www.thecommonage.mw/lodge"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1024,
+                  683
+                ],
+                "sha256": "50552388e51bfa515afa00fa8b82f4ef2bb5fd25da4f8ca2e5d7ed8ef505f1b1",
+                "dh": "6d2dabae34242426",
+                "placement": "place/ntchisi-forest-lodge/gallery/recovered-2",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -12669,7 +13287,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -12690,6 +13308,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://www.thecommonage.mw/lodge"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  2500,
+                  1875
+                ],
+                "sha256": "3a895a1ac6a80181edaf0d488624e6bff60663b465529ac7468dae86183711a0",
+                "dh": "766c687b19b1f3e9",
+                "placement": "place/ntchisi-forest-lodge/gallery/recovered-3",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           }
@@ -12931,7 +13561,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -12952,6 +13582,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://tongole.com/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1710,
+                  1710
+                ],
+                "sha256": "34dc22ca5cd653eb02da658b84e9ad53d0e71463cd8dab5682c8400c47a35897",
+                "dh": "98980c3b97d7c6e6",
+                "placement": "place/tongole-wilderness-lodge/gallery/recovered-0",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -13042,7 +13684,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -13063,6 +13705,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://tongole.com/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1121,
+                  1121
+                ],
+                "sha256": "9a53bb61cfea861b47e3787e8ef31eeee67fb4c4a47a5ae4af89d52da49d7822",
+                "dh": "b8f8f973336cd22c",
+                "placement": "place/tongole-wilderness-lodge/gallery/recovered-3",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -15756,7 +16410,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -15777,6 +16431,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://makokola.com/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1920,
+                  1080
+                ],
+                "sha256": "a636d31d9a065eac97f662a0e72ac60763e7e299c1373e670fa54b89d495b316",
+                "dh": "7f1fa23c166beef3",
+                "placement": "place/the-makokola-retreat/gallery/recovered-0",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -17873,7 +18539,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -17894,6 +18560,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://www.themushroomfarmmalawi.com/lodging.html"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1100,
+                  733
+                ],
+                "sha256": "a8c1bfd8cd9caf6f163fd55e845cb6f78037e0b072938a89864bd3dcfb7edb94",
+                "dh": "b527278f9f9dedfc",
+                "placement": "place/mushroom-farm-eco-lodge/gallery/recovered-5",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -17947,7 +18625,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -17968,6 +18646,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://www.themushroomfarmmalawi.com/lodging.html"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  800,
+                  600
+                ],
+                "sha256": "f2aff309275a5b782c67f712db1ebe6db2699e270f1cf1ffa46b779ab36b7606",
+                "dh": "8f87e1c484c6a2e2",
+                "placement": "place/mushroom-farm-eco-lodge/gallery/recovered-7",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -17984,7 +18674,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -18005,6 +18695,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://www.themushroomfarmmalawi.com/lodging.html"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  800,
+                  600
+                ],
+                "sha256": "d2c592e7ab3c4d9352b5210c7587a1fee9a240c4e0474c801f4219ba93eba4da",
+                "dh": "4d4d6d4e4c8e8e89",
+                "placement": "place/mushroom-farm-eco-lodge/gallery/recovered-8",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -18058,7 +18760,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -18079,6 +18781,18 @@
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW",
                 "native_original_not_certified": true,
                 "source_page": "https://www.themushroomfarmmalawi.com/lodging.html"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  800,
+                  600
+                ],
+                "sha256": "5f749bdcb6fd8a6ff916980632ba80710c18f73bf89469130418dc3f201cbef7",
+                "dh": "e0f83a6b4b0e380",
+                "placement": "place/mushroom-farm-eco-lodge/gallery/recovered-10",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -19343,7 +20057,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
@@ -19361,6 +20075,18 @@
                 "ahash": "00000f1e0000ffff",
                 "digest_retained": true,
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  2200,
+                  1649
+                ],
+                "sha256": "bac011d3ff85eb562524620fe1bfc932eabb0c704c8ab5000f47f3f689b1a83e",
+                "dh": "8e5f3e3c20831030",
+                "placement": "place/chelinda-lodge/gallery/recovered-1",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             },
             "visual_review_scope": "full delivered source file decoded; preview manually inspected; source original and final rights not certified"
@@ -19378,7 +20104,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
@@ -19396,6 +20122,18 @@
                 "ahash": "0707080c067f771f",
                 "digest_retained": true,
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  2200,
+                  1464
+                ],
+                "sha256": "85e0f1028f8ed3e89afff622aa0aa36a8a3f5c9ba1e8ce3cba1965d1097976b4",
+                "dh": "cd8e9a586cacafbb",
+                "placement": "place/chelinda-lodge/gallery/recovered-2",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             },
             "visual_review_scope": "full delivered source file decoded; preview manually inspected; source original and final rights not certified"
@@ -19413,7 +20151,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
@@ -19431,6 +20169,18 @@
                 "ahash": "00809dbcbcec7170",
                 "digest_retained": true,
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  2200,
+                  1464
+                ],
+                "sha256": "e78967ba65138ef41a1b25aad9d0f5a40a1826edc11a0873fcde0a3d65deb948",
+                "dh": "c3d396969c9c9c8",
+                "placement": "place/chelinda-lodge/gallery/recovered-3",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             },
             "visual_review_scope": "full delivered source file decoded; preview manually inspected; source original and final rights not certified"
@@ -19483,7 +20233,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
@@ -19501,6 +20251,18 @@
                 "ahash": "7f0eee68b89c0c20",
                 "digest_retained": true,
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  2200,
+                  1464
+                ],
+                "sha256": "3bd445e1c52fd67333df139a65aa744606fe7b58dc2b92fc855a7f4e92a05e4d",
+                "dh": "929888c9617958c9",
+                "placement": "place/chelinda-lodge/gallery/recovered-5",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             },
             "visual_review_scope": "full delivered source file decoded; preview manually inspected; source original and final rights not certified"
@@ -19553,7 +20315,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
@@ -19571,6 +20333,18 @@
                 "ahash": "00e2e7e7e7e3ffff",
                 "digest_retained": true,
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  2200,
+                  1468
+                ],
+                "sha256": "a438a795af46ccf6663f7aa8bce93f025b71ca06c000571d2ccd3c5dc2c9cee9",
+                "dh": "4ccececccc86ccf0",
+                "placement": "place/chelinda-lodge/gallery/recovered-7",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             },
             "visual_review_scope": "full delivered source file decoded; preview manually inspected; source original and final rights not certified"
@@ -19588,7 +20362,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
@@ -19606,6 +20380,18 @@
                 "ahash": "0000000307ffffff",
                 "digest_retained": true,
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  2200,
+                  1464
+                ],
+                "sha256": "a3a7376070d578d7343e09f2873b778399076a6f4e06b49de68eef781c209442",
+                "dh": "94ccfa77dcd65a6c",
+                "placement": "place/chelinda-lodge/gallery/recovered-8",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             },
             "visual_review_scope": "full delivered source file decoded; preview manually inspected; source original and final rights not certified"
@@ -19693,7 +20479,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
@@ -19711,6 +20497,18 @@
                 "ahash": "00000000e9ffffff",
                 "digest_retained": true,
                 "visual_disposition": "SHORTLIST_SOURCE_AND_RIGHTS_REVIEW"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1500,
+                  1500
+                ],
+                "sha256": "f2987ac6874f0bdc854e97e8693515b01d7f50a7e75a7f92297c9e0d2f082309",
+                "dh": "c4361b7b52f2fece",
+                "placement": "place/chelinda-lodge/gallery/recovered-11",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             },
             "visual_review_scope": "full delivered source file decoded; preview manually inspected; source original and final rights not certified"
@@ -19899,7 +20697,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
@@ -19920,6 +20718,18 @@
                 "native_original_not_certified": true,
                 "supersedes_lost_digest_checkpoint": "508db42",
                 "source_page": "https://thyolohouse.com/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1400,
+                  1400
+                ],
+                "sha256": "16aebdc248dcfdd21049880ba1e66a484f8b155430461373cb4bcb5df0cf1dd3",
+                "dh": "4ec64df83f1ee1b0",
+                "placement": "place/the-thyolo-house/gallery/recovered-4",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             },
             "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
@@ -19937,7 +20747,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
@@ -19958,6 +20768,18 @@
                 "native_original_not_certified": true,
                 "supersedes_lost_digest_checkpoint": "508db42",
                 "source_page": "https://thyolohouse.com/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1600,
+                  1067
+                ],
+                "sha256": "885e24cc870f5467db359d53eb97b5bb798ef8db88e1c0e3e6d1c744f8ca119b",
+                "dh": "302cdcecf1f1d293",
+                "placement": "place/the-thyolo-house/gallery/recovered-5",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             },
             "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
@@ -22955,7 +23777,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
@@ -22976,6 +23798,18 @@
                 "native_original_not_certified": true,
                 "supersedes_lost_digest_checkpoint": "508db42",
                 "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1600,
+                  690
+                ],
+                "sha256": "14f9d1181643ce8f28c3e988cb2c05a8dfa991388a6cd25222885ecc04c25339",
+                "dh": "89292b2eae8a3858",
+                "placement": "place/ndomo-private-house/gallery/recovered-0",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             },
             "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
@@ -22993,7 +23827,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
@@ -23014,6 +23848,18 @@
                 "native_original_not_certified": true,
                 "supersedes_lost_digest_checkpoint": "508db42",
                 "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1600,
+                  690
+                ],
+                "sha256": "fd1eb37f729d9d53020195a0de030f13da4cf581686ebc443438510532a0e5e1",
+                "dh": "ac999b60c8eff37b",
+                "placement": "place/ndomo-private-house/gallery/recovered-1",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             },
             "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
@@ -23034,9 +23880,23 @@
             ],
             "placement_note": "Likoma V4 private reference / stay-ndomo-private-house; not a public release; exact subject reviewed",
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
-            "source_credit": "Crafted Africa (source publisher; photographer not confirmed)"
+            "source_credit": "Crafted Africa (source publisher; photographer not confirmed)",
+            "source_metadata": {
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1600,
+                  690
+                ],
+                "sha256": "a5900d04bc833d29e9827d5e87d818fc50a4a0c3674bf5d4996cb6b3150895fd",
+                "dh": "8ec9e264671e6fcf",
+                "placement": "place/ndomo-private-house/gallery/recovered-2",
+                "source_reference_only": true,
+                "rights_verified": false
+              }
+            }
           },
           {
             "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/",
@@ -23089,7 +23949,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
@@ -23110,6 +23970,18 @@
                 "native_original_not_certified": true,
                 "supersedes_lost_digest_checkpoint": "508db42",
                 "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1500,
+                  998
+                ],
+                "sha256": "9471e1c5c241c0718a265783bcdbe368dc49b91e827b0a38479ab6c9a4aaa7c5",
+                "dh": "e7f7f7b7bbf87cce",
+                "placement": "place/ndomo-private-house/gallery/recovered-4",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             },
             "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
@@ -23292,7 +24164,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
@@ -23313,6 +24185,18 @@
                 "native_original_not_certified": true,
                 "supersedes_lost_digest_checkpoint": "508db42",
                 "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1600,
+                  690
+                ],
+                "sha256": "1241e502f4caef35f2f738e05af1ba4a5f33e57dd7ee6bae1bc7cb576c844ad3",
+                "dh": "d69bcafad8d8dc8e",
+                "placement": "place/ndomo-private-house/gallery/recovered-8",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             },
             "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
@@ -23330,7 +24214,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
@@ -23351,6 +24235,18 @@
                 "native_original_not_certified": true,
                 "supersedes_lost_digest_checkpoint": "508db42",
                 "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1600,
+                  690
+                ],
+                "sha256": "2096a9f64e81edaf82eac876e566136c37d135e80ffa188cf29b51f37ee7fb59",
+                "dh": "197a7272721207f1",
+                "placement": "place/ndomo-private-house/gallery/recovered-9",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             },
             "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
@@ -23368,7 +24264,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "source_metadata": {
               "delivery_review_20261215": {
@@ -23389,6 +24285,18 @@
                 "native_original_not_certified": true,
                 "supersedes_lost_digest_checkpoint": "508db42",
                 "source_page": "https://craftedafrica.com/lodges/ndomo-private-house/"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1600,
+                  690
+                ],
+                "sha256": "f733c144567561d6f8c18e415b8fa509560812ad9340a63ca5f6e905a5bdaaec",
+                "dh": "8717dcd2f070f0f0",
+                "placement": "place/ndomo-private-house/gallery/recovered-10",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             },
             "visual_review_scope": "complete delivered file decoded and SHA-256 verified; contact sheet manually inspected; native original and publication rights not certified"
@@ -27762,7 +28670,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -27784,6 +28692,18 @@
                 "native_original_not_certified": true,
                 "source_page": "https://www.nkwichi.com/",
                 "geographic_scope": "Nkwichi Lodge, Mozambique; do not present as property in Malawi"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  2560,
+                  1704
+                ],
+                "sha256": "d9349d0343cacae89e15b89be2bf3e00d1239cdee50fc013a86d7c8cf415ddd7",
+                "dh": "98c2f0f8f0e4cecc",
+                "placement": "place/nkwichi-lodge/gallery/recovered-0",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -27876,7 +28796,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -27898,6 +28818,18 @@
                 "native_original_not_certified": true,
                 "source_page": "https://www.nkwichi.com/",
                 "geographic_scope": "Nkwichi Lodge, Mozambique; do not present as property in Malawi"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1536,
+                  1024
+                ],
+                "sha256": "414daa1651acd3b4b325ec49983fb9225d7394be5a9c10ddbb93eb3b9897c7d6",
+                "dh": "de786070f07930ec",
+                "placement": "place/nkwichi-lodge/gallery/recovered-3",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -27914,7 +28846,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -27936,6 +28868,18 @@
                 "native_original_not_certified": true,
                 "source_page": "https://www.nkwichi.com/",
                 "geographic_scope": "Nkwichi Lodge, Mozambique; do not present as property in Malawi"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1774,
+                  887
+                ],
+                "sha256": "563328101b2bada9ba505bd63265d3a14e38be79cf33e5d695028e468550197a",
+                "dh": "dddaef53d2e3c2ca",
+                "placement": "place/nkwichi-lodge/gallery/recovered-4",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -27952,7 +28896,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -27974,6 +28918,18 @@
                 "native_original_not_certified": true,
                 "source_page": "https://www.nkwichi.com/",
                 "geographic_scope": "Nkwichi Lodge, Mozambique; do not present as property in Malawi"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1000,
+                  672
+                ],
+                "sha256": "30e693ae90a8d53258dde5c1f65fa9d9624c688c0b4ebf097229132f33b137f6",
+                "dh": "65bcbdae8efefbe0",
+                "placement": "place/nkwichi-lodge/gallery/recovered-5",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -27990,7 +28946,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -28012,6 +28968,18 @@
                 "native_original_not_certified": true,
                 "source_page": "https://www.nkwichi.com/",
                 "geographic_scope": "Nkwichi Lodge, Mozambique; do not present as property in Malawi"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1584,
+                  993
+                ],
+                "sha256": "5057a76e3f7f3dc37006ec7a06e0e0b107ddec540925fbc73627709651770007",
+                "dh": "90f0c49180d06c6c",
+                "placement": "place/nkwichi-lodge/gallery/recovered-6",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -28028,7 +28996,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -28050,6 +29018,18 @@
                 "native_original_not_certified": true,
                 "source_page": "https://www.nkwichi.com/",
                 "geographic_scope": "Nkwichi Lodge, Mozambique; do not present as property in Malawi"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1536,
+                  1024
+                ],
+                "sha256": "ab5653a51fca70cfce896ec318d190a59f7cf141ca60da224d6f48ebd2239e56",
+                "dh": "7a742e555ce8ea6a",
+                "placement": "place/nkwichi-lodge/gallery/recovered-7",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -28066,7 +29046,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -28088,6 +29068,18 @@
                 "native_original_not_certified": true,
                 "source_page": "https://www.nkwichi.com/",
                 "geographic_scope": "Nkwichi Lodge, Mozambique; do not present as property in Malawi"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1536,
+                  1024
+                ],
+                "sha256": "50965b85720ec42169ccebf8864256f395cea16f166d2348ff4e086258765ff6",
+                "dh": "f4ece8e4f8f8f4f4",
+                "placement": "place/nkwichi-lodge/gallery/recovered-8",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -28104,7 +29096,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -28126,6 +29118,18 @@
                 "native_original_not_certified": true,
                 "source_page": "https://www.nkwichi.com/",
                 "geographic_scope": "Nkwichi Lodge, Mozambique; do not present as property in Malawi"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1536,
+                  1024
+                ],
+                "sha256": "b60f908f045e2f90ac52f6570097f0cd1eba2c399328921bce880564d7f2015a",
+                "dh": "98caed99382a7a9c",
+                "placement": "place/nkwichi-lodge/gallery/recovered-9",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
@@ -28142,7 +29146,7 @@
             "resolution_verified": null,
             "placement_note": null,
             "rights_status": "UNVERIFIED",
-            "publication_state": "NOT_RELEASED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
             "author": null,
             "visual_review_scope": "complete delivered source file decoded; SHA-256 retained; contact sheet manually inspected; native original and publication rights not certified",
             "source_metadata": {
@@ -28164,6 +29168,18 @@
                 "native_original_not_certified": true,
                 "source_page": "https://www.nkwichi.com/",
                 "geographic_scope": "Nkwichi Lodge, Mozambique; do not present as property in Malawi"
+              },
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  1536,
+                  1024
+                ],
+                "sha256": "0eb52af6c746fb9143500ccd4522c579f7d62740b920f0181b88006e342741da",
+                "dh": "261229212149759a",
+                "placement": "place/nkwichi-lodge/gallery/recovered-10",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           },
