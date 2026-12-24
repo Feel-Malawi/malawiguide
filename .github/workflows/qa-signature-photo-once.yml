@@ -1,0 +1,66 @@
+name: One-time Signature Stay photo QA
+on:
+  push:
+    branches:
+      - qa/signature-photo-20261224-4029c3a
+    paths:
+      - .github/workflows/qa-signature-photo-once.yml
+permissions:
+  contents: read
+jobs:
+  gallery:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [webkit, chromium]
+    steps:
+      - name: Install official Playwright
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps ${{ matrix.browser }}
+      - name: Verify published release
+        env:
+          QA_ENGINE: ${{ matrix.browser }}
+        run: |
+          cat > qa.cjs <<'JS'
+          const {webkit,chromium,devices}=require('playwright');
+          const crypto=require('node:crypto');
+          (async()=>{
+            const engine=process.env.QA_ENGINE, mobile=engine==='webkit';
+            const browser=await (mobile?webkit:chromium).launch({headless:true});
+            const ctx=await browser.newContext(mobile?{...devices['iPhone 13']}:{viewport:{width:1363,height:936}});
+            const home=await ctx.newPage(), origin='https://feelmalawi.com/?audit=4029c3a-qa';
+            const res=await home.goto(origin,{waitUntil:'domcontentloaded',timeout:45000});
+            const release=crypto.createHash('sha1').update('blob '+(await res.body()).length+'\0').update(await res.body()).digest('hex');
+            if(release!=='c2bf26677ab882748be78041aeaeece9954be46c')throw Error('Release mismatch '+release);
+            await home.waitForSelector('article[data-stay-name]');
+            const cards=await home.locator('article[data-stay-name]').evaluateAll(els=>els.map(e=>({name:e.dataset.stayName,src:e.querySelector('img')?.getAttribute('src'),href:e.querySelector('a[href*="place/"]')?.href,position:getComputedStyle(e.querySelector('img')).objectPosition})));
+            console.log('QA_HOME '+JSON.stringify({engine,device:mobile?'iPhone 13 emulation, WebKit':'desktop Chromium',count:cards.length,noindex:await home.locator('meta[name=robots]').getAttribute('content'),cards:cards.map(c=>[c.name,c.position])}));
+            const rows=[]; let cursor=0;
+            async function worker(){
+              const page=await ctx.newPage();
+              for(;;){
+                const card=cards[cursor++]; if(!card)break;
+                try{
+                  await page.goto(card.href,{waitUntil:'domcontentloaded',timeout:45000});
+                  await page.waitForFunction(n=>document.querySelector('main h1')?.textContent.trim()===n,card.name,{timeout:15000});
+                  const loc=page.locator('main img');
+                  const count=await loc.count();
+                  for(let j=0;j<count;j++){await loc.nth(j).scrollIntoViewIfNeeded({timeout:4000}).catch(()=>{});}
+                  await page.waitForFunction(()=>[...document.querySelectorAll('main img')].every(i=>i.complete),null,{timeout:18000}).catch(()=>{});
+                  const result=await page.evaluate(()=>({viewport:[innerWidth,innerHeight],overflow:document.documentElement.scrollWidth>innerWidth+1,imgs:[...document.querySelectorAll('main img')].map(i=>({u:i.getAttribute('src'),loaded:i.complete&&i.naturalWidth>0,credit:!!i.closest('figure')?.querySelector('figcaption a[href]')}))}));
+                  const row={name:card.name,viewport:result.viewport,overflow:result.overflow,coverMatch:result.imgs[0]?.u===card.src,total:count,loaded:result.imgs.filter(x=>x.loaded).length,credits:result.imgs.filter(x=>x.credit).length,failures:result.imgs.filter(x=>!x.loaded).map(x=>x.u)};
+                  rows.push(row);console.log('QA_ROW '+JSON.stringify(row));
+                }catch(e){const row={name:card.name,error:String(e)};rows.push(row);console.log('QA_ROW '+JSON.stringify(row));}
+              }
+              await page.close();
+            }
+            await Promise.all([worker(),worker(),worker()]);
+            const summary={engine,release,properties:rows.length,photos:rows.reduce((s,r)=>s+(r.total||0),0),loaded:rows.reduce((s,r)=>s+(r.loaded||0),0),credits:rows.reduce((s,r)=>s+(r.credits||0),0),matching:rows.filter(r=>r.coverMatch).length,overflow:rows.filter(r=>r.overflow).map(r=>r.name),errors:rows.filter(r=>r.error).map(r=>r.name),failures:rows.filter(r=>r.failures?.length).map(r=>({name:r.name,urls:r.failures}))};
+            console.log('QA_SUMMARY '+JSON.stringify(summary));await browser.close();
+            if(summary.properties!==20||summary.photos!==summary.loaded||summary.photos!==summary.credits||summary.matching!==20||summary.overflow.length||summary.errors.length)process.exitCode=1;
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+          node qa.cjs
