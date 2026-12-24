@@ -10737,11 +10737,41 @@
             "visual_review": "VERIFIED_VISIBLE",
             "editorial_selection": "SELECTED_GALLERY_REFERENCE",
             "rights_status": "UNVERIFIED",
-            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
+            "publication_state": "SOURCE_DELIVERY_HOLD_REPLACED",
             "author": null,
             "source_metadata": {
               "visual_review_20261224": {
                 "scope": "Source image visually reviewed in contact sheet during preceding recovery pass; source URL retained, no persistent image copy."
+              },
+              "delivery_recheck_20261224": {
+                "decoded": false,
+                "replacement_url": "https://glampinginafrica.com/wp-content/uploads/2026/10/Mumbo-Island-8.jpg"
+              }
+            }
+          },
+          {
+            "source_page": "https://glampinginafrica.com/property/mumbo-island-camp/",
+            "image_url": "https://glampinginafrica.com/wp-content/uploads/2026/10/Mumbo-Island-8.jpg",
+            "caption": "Mumbo Island Camp · Snorkelling in Lake Malawi",
+            "declared_dimensions": [
+              900,
+              600
+            ],
+            "visual_review": "VERIFIED_VISIBLE",
+            "editorial_selection": "SELECTED_GALLERY_REFERENCE",
+            "rights_status": "UNVERIFIED",
+            "publication_state": "HYBRID_DIRECT_REFERENCE_CONFIGURED_RIGHTS_UNVERIFIED",
+            "author": null,
+            "source_metadata": {
+              "hybrid_delivery_review_20261224": {
+                "decoded": true,
+                "observed_dimensions": [
+                  900,
+                  600
+                ],
+                "sha256": "e1d6a4bf29ec7e7071b5df9e9fd560f5170bb73b65471f73354fcd892721323c",
+                "source_reference_only": true,
+                "rights_verified": false
               }
             }
           }
