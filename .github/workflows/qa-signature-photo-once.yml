@@ -1,4 +1,4 @@
-name: One-time Signature Stay photo QA
+name: One-time Malawi LIVE and Today QA
 on:
   push:
     branches:
@@ -8,9 +8,9 @@ on:
 permissions:
   contents: read
 jobs:
-  gallery:
+  sections:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 8
     strategy:
       fail-fast: false
       matrix:
@@ -28,77 +28,41 @@ jobs:
           const {webkit,chromium,devices}=require('playwright');
           const crypto=require('node:crypto');
           (async()=>{
-            const engine=process.env.QA_ENGINE, mobile=engine==='webkit';
+            const engine=process.env.QA_ENGINE,mobile=engine==='webkit';
             const browser=await (mobile?webkit:chromium).launch({headless:true});
             const ctx=await browser.newContext(mobile?{...devices['iPhone 16 Pro']}:{viewport:{width:1363,height:936}});
-            const home=await ctx.newPage(), origin='https://feelmalawi.com/?audit=a4abae4-home-qa';
-            let release='';
-            for(let attempt=0;attempt<8;attempt++){
-              const res=await home.goto(origin+'&verify='+attempt,{waitUntil:'domcontentloaded',timeout:45000});const body=await res.body();
-              release=crypto.createHash('sha1').update('blob '+body.length+'\0').update(body).digest('hex');
-              if(release==='abf20a8209b1b90c546bcbe5545c7abab68ceb37')break;
-              await new Promise(r=>setTimeout(r,8000));
+            await ctx.route('**/*',async r=>{const u=r.request().url();if(r.request().resourceType()==='media'||/youtube(?:-nocookie)?\.com|youtu\.be|vimeo\.com|spotify\.com|googlevideo\.com/i.test(u)){return r.fulfill({status:200,contentType:'text/html',body:'<!doctype html><title>Media disabled for QA</title>'})}return r.continue()});
+            const page=await ctx.newPage(),errors=[];page.on('pageerror',e=>errors.push(String(e)));
+            const hash=b=>crypto.createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex');
+            let release='',script='';
+            for(let attempt=0;attempt<14;attempt++){
+              const res=await page.goto('https://feelmalawi.com/?audit=579fe55-live-today&verify='+attempt,{waitUntil:'domcontentloaded',timeout:45000});release=hash(await res.body());
+              const sr=await ctx.request.get('https://feelmalawi.com/live/live.js?v=20261225-live-today&verify='+attempt);script=hash(await sr.body());
+              if(release==='e39c43454dbbe6e8178a830e9cc93227ea44385e'&&script==='449a7996a6ac9edb5ddc2159f5a0fc23205c5b7a')break;
+              await new Promise(r=>setTimeout(r,5000));
             }
-            if(release!=='abf20a8209b1b90c546bcbe5545c7abab68ceb37')throw Error('Release mismatch '+release);
-            await home.waitForSelector('article[data-stay-name]');
-            const cards=await home.locator('article[data-stay-name]').evaluateAll(els=>els.map(e=>({name:e.dataset.stayName,src:e.querySelector('img')?.getAttribute('src'),href:e.querySelector('a[href*="place/"]')?.href,position:getComputedStyle(e.querySelector('img')).objectPosition})));
-            console.log('QA_HOME '+JSON.stringify({engine,device:mobile?'iPhone 16 Pro emulation, WebKit':'desktop Chromium',count:cards.length,noindex:await home.locator('meta[name=robots]').getAttribute('content'),cards:cards.map(c=>[c.name,c.position])}));
-                        const failed=[];
-            const sections=await home.locator('.mg7-home section').count();
-            const images=await home.locator('.mg7-home img:visible').all();
-            for(const image of images){try{await image.scrollIntoViewIfNeeded({timeout:3000});}catch{}}
-            await home.waitForFunction(()=>[...document.querySelectorAll('.mg7-home img')].filter(i=>i.getBoundingClientRect().width>0).every(i=>i.complete),null,{timeout:20000}).catch(()=>{});
-            const main=await home.evaluate(()=>({viewport:[innerWidth,innerHeight],height:document.documentElement.scrollHeight,overflow:document.documentElement.scrollWidth>innerWidth+1,images:[...document.querySelectorAll('.mg7-home img')].filter(i=>i.getBoundingClientRect().width>0).map(i=>({alt:i.alt,src:i.currentSrc,raw:i.getAttribute('src'),loaded:i.complete&&i.naturalWidth>0})),routes:[...new Set([...document.querySelectorAll('.mg7-home a[href],footer a[href]')].map(a=>a.getAttribute('href')).filter(h=>h&&h.startsWith('#/')))].map(h=>h.slice(1)),staticRoutes:[...new Set([...document.querySelectorAll('.mg7-home a[href],footer a[href]')].map(a=>a.getAttribute('href')).filter(h=>h&&!h.startsWith('#')&&!h.startsWith('http')&&!h.startsWith('mailto:')&&!h.startsWith('tel:')))],map:document.querySelectorAll('#mg-map-local-canvas a').length,filmFallback:!!document.querySelector('.mg73-film-still')&&getComputedStyle(document.querySelector('.mg73-film-still')).display!=='none',heroConsentOff:!document.querySelector('#mg-cinematic-player')?.getAttribute('src')}));
-            const dupeHome=Object.entries(main.images.reduce((a,i)=>{if(i.raw)(a[i.raw]??=[]).push(i.alt);return a},{})).filter(([,v])=>v.length>1);console.log('QA_DUPLICATES '+JSON.stringify({home:dupeHome}));console.log('QA_HOMEPAGE '+JSON.stringify({...main,images:main.images.length,loaded:main.images.filter(i=>i.loaded).length,failed:main.images.filter(i=>!i.loaded),routes:main.routes.length,sections}));
-            const mapChecks=await home.locator('.mg7-home-map input[type=checkbox]').all();
-            if(mapChecks.length){const before=await home.locator('#mg-map-local-canvas a:visible').count();await mapChecks[0].uncheck().catch(()=>{});const after=await home.locator('#mg-map-local-canvas a:visible').count();await mapChecks[0].check().catch(()=>{});console.log('QA_MAP '+JSON.stringify({before,after,filters:mapChecks.length}));}
-            const perf=await home.evaluate(()=>{const n=performance.getEntriesByType('navigation')[0];const a=performance.getEntriesByType('resource').filter(r=>r.initiatorType==='img');return {domReadyMs:Math.round(n.domContentLoadedEventEnd),imageDecodedBytes:a.reduce((s,r)=>s+r.decodedBodySize,0),imageRequests:a.length,heaviest:a.filter(r=>r.decodedBodySize).sort((a,b)=>b.decodedBodySize-a.decodedBodySize).slice(0,6).map(r=>[r.name,r.decodedBodySize]),people:document.querySelector('[data-placement="home/v7/culture"] img')?.getAttribute('src'),journal:document.querySelector('[data-placement="home/v7/editorial/mulanje"] img')?.getAttribute('src')}});console.log('QA_PERF '+JSON.stringify(perf));
-            const areaIDs=['likoma-island','mangochi-boadzulu-island','cape-maclear','liwonde-national-park','mount-mulanje','satemwa-thyolo-tea-estates','nyika-national-park','majete-wildlife-reserve','livingstonia','nkhata-bay','zomba-plateau','senga-bay','nkhotakota-wildlife-reserve','dedza-mountain'];
-            let areaC=0;const areaResults=[];async function testAreas(){const p=await ctx.newPage();for(;;){const id=areaIDs[areaC++];if(!id)break;try{await p.goto('https://feelmalawi.com/#/place/'+id,{waitUntil:'domcontentloaded',timeout:45000});await p.waitForTimeout(500);const info=await p.evaluate(()=>{const imgs=[...document.querySelectorAll('main img')].filter(i=>i.getBoundingClientRect().width>0&&i.getBoundingClientRect().height>0&&getComputedStyle(i).visibility!=='hidden').map(i=>({u:i.getAttribute('src'),slot:i.closest('figure')?.dataset.placement,alt:i.alt}));const dup=Object.entries(imgs.reduce((a,i)=>{if(i.u)(a[i.u]??=[]).push(i.slot||i.alt);return a},{})).filter(([,v])=>v.length>1);return {title:document.querySelector('main h1')?.textContent.trim(),images:imgs,duplicates:dup}});const masters=cards.filter(c=>info.images.some(i=>i.u===c.src)).map(c=>c.name);areaResults.push({id,title:info.title,count:info.images.length,masters,duplicates:info.duplicates});}catch(e){areaResults.push({id,error:String(e)})}}await p.close()}
-            await Promise.all([testAreas(),testAreas(),testAreas()]);console.log('QA_AREAS '+JSON.stringify(areaResults));
-            const routeChecks=[...new Set([...main.routes,...main.staticRoutes])];
-            const page2=await ctx.newPage();
-            const routeResults=[];let nextRoute=0;
-            async function testRoutes(){const p=await ctx.newPage();for(;;){const route=routeChecks[nextRoute++];if(!route)break;try{const url=route.startsWith('/')?'https://feelmalawi.com/#'+route:new URL(route,'https://feelmalawi.com/').href;const res=await p.goto(url,{waitUntil:'domcontentloaded',timeout:22000});await p.waitForTimeout(250);let title='',pass=false;if(route.startsWith('assets/')){title=res?.headers()['content-type']||'';pass=Boolean(res?.ok()&&title.startsWith('image/'));}else{title=await p.locator('main h1:visible,main h2:visible,h1:visible').first().evaluate(h=>h.textContent.trim()||h.querySelector('img')?.alt||'');pass=!!title&&!/not found|page unavailable|lost your way/i.test(title)&&(!res||res.ok());}routeResults.push({route,title,pass,status:res?.status()});}catch(e){routeResults.push({route,pass:false,error:String(e)});}}await p.close()}
-            await Promise.all([testRoutes(),testRoutes(),testRoutes(),testRoutes()]);
-            console.log('QA_ROUTES '+JSON.stringify({total:routeResults.length,passed:routeResults.filter(r=>r.pass).length,failed:routeResults.filter(r=>!r.pass)}));
-            const fav=await ctx.newPage();await fav.goto('https://feelmalawi.com/#/discover',{waitUntil:'domcontentloaded'});const save=fav.locator('button[data-save]').first();let favResult={};try{await save.waitFor({timeout:10000});const id=await save.getAttribute('data-save');await save.click();const pressed=await fav.locator('button[data-save="'+id+'"]').first().getAttribute('aria-pressed');await fav.reload({waitUntil:'domcontentloaded'});const after=await fav.locator('button[data-save="'+id+'"]').first().getAttribute('aria-pressed');await fav.goto('https://feelmalawi.com/#/saved',{waitUntil:'domcontentloaded'});const listed=await fav.locator('button[data-save="'+id+'"]').count();if(listed)await fav.locator('button[data-save="'+id+'"]').first().click();await fav.reload({waitUntil:'domcontentloaded'});const removed=await fav.locator('button[data-save="'+id+'"]').count()===0;favResult={id,pressed,after,listed,removed,pass:pressed==='true'&&after==='true'&&listed>0&&removed}}catch(e){favResult={pass:false,error:String(e)}}console.log('QA_FAVORITES '+JSON.stringify(favResult));await fav.close();
-            await page2.close();
-            const consent=await browser.newContext(mobile?{...devices['iPhone 16 Pro']}:{viewport:{width:1363,height:936}});
-            await consent.addInitScript(()=>localStorage.setItem('mg4-external-media-consent','true'));
-            await consent.route('https://player.vimeo.com/**',r=>r.abort());const media=await consent.newPage();await media.goto(origin,{waitUntil:'domcontentloaded',timeout:45000});
-            // Vimeo playback excluded; original film has a third-party soundtrack.
-            const hero=await media.locator('#mg-cinematic-player').evaluate(f=>({src:f.getAttribute('src'),state:f.dataset.mgHeroState})).catch(e=>({error:String(e)}));
-            const vid=media.locator('video[data-mg73-native]');await media.locator('.mg73-native-film').first().scrollIntoViewIfNeeded({timeout:10000}).catch(()=>{});
-            await media.waitForFunction(()=>{const v=document.querySelector('video[data-mg73-native]');return !!v&&v.readyState>=2&&!v.paused},null,{timeout:24000}).catch(()=>{});
-            const film=await vid.evaluate(v=>({ready:v.readyState,paused:v.paused,currentTime:v.currentTime,src:v.currentSrc,error:v.error?.message})).catch(e=>({error:String(e)}));
-            console.log('QA_MEDIA '+JSON.stringify({hero,film}));
-            await media.locator('.mg7-live-camera-section').scrollIntoViewIfNeeded({timeout:8000}).catch(()=>{}); const cameras=await media.locator('.mg7-live-camera-section').evaluate(el=>({players:el.querySelectorAll('iframe').length,labels:[...el.querySelectorAll('h3')].map(x=>x.textContent.trim())})).catch(e=>({error:String(e)}));
-            const cameraFrames=media.frames().filter(f=>f.url().includes('youtube-nocookie.com/embed/'));const cameraPlayback=[];await Promise.all(cameraFrames.map(f=>f.waitForFunction(()=>{const v=document.querySelector('video');return v&&v.readyState>=2&&!v.paused&&v.currentTime>0},null,{timeout:15000}).catch(()=>{})));for(const f of cameraFrames){try{const state=await f.locator('video').first().evaluate(v=>({ready:v.readyState,paused:v.paused,time:v.currentTime}),undefined,{timeout:2500});cameraPlayback.push({url:f.url(),...state,playing:state.ready>=2&&!state.paused&&state.time>0});}catch(e){cameraPlayback.push({url:f.url(),playing:false,error:String(e).slice(0,200)})}}console.log('QA_CAMERAS '+JSON.stringify({...cameras,playback:cameraPlayback})); await consent.close();
-            if(dupeHome.length||main.overflow||!main.filmFallback||!main.heroConsentOff||!favResult.pass||routeResults.some(r=>!r.pass)||main.images.some(i=>!i.loaded))process.exitCode=1;
-            const rows=[]; let cursor=0;
-            async function worker(){
-              const page=await ctx.newPage();
-              for(;;){
-                const card=cards[cursor++]; if(!card)break;
-                try{
-                  await page.goto(card.href,{waitUntil:'domcontentloaded',timeout:45000});
-                  await page.waitForFunction(n=>document.querySelector('main h1')?.textContent.trim()===n,card.name,{timeout:15000});
-                  const loc=page.locator('main img');
-                  const count=await loc.count();
-                  for(let j=0;j<count;j++){await loc.nth(j).scrollIntoViewIfNeeded({timeout:4000}).catch(()=>{});}
-                  await page.waitForFunction(()=>[...document.querySelectorAll('main img')].every(i=>i.complete),null,{timeout:18000}).catch(()=>{});
-                  const result=await page.evaluate(()=>({viewport:[innerWidth,innerHeight],overflow:document.documentElement.scrollWidth>innerWidth+1,imgs:[...document.querySelectorAll('main img')].map(i=>({u:i.getAttribute('src'),loaded:i.complete&&i.naturalWidth>0,credit:!!i.closest('figure')?.querySelector('figcaption a[href]')}))}));
-                  const row={name:card.name,viewport:result.viewport,overflow:result.overflow,coverMatch:result.imgs[0]?.u===card.src,total:count,loaded:result.imgs.filter(x=>x.loaded).length,credits:result.imgs.filter(x=>x.credit).length,failures:result.imgs.filter(x=>!x.loaded).map(x=>x.u)};
-                  rows.push(row);console.log('QA_ROW '+JSON.stringify(row));
-                }catch(e){const row={name:card.name,error:String(e)};rows.push(row);console.log('QA_ROW '+JSON.stringify(row));}
-              }
-              await page.close();
-            }
-            await Promise.all([worker(),worker(),worker()]);
-            const summary={engine,release,properties:rows.length,photos:rows.reduce((s,r)=>s+(r.total||0),0),loaded:rows.reduce((s,r)=>s+(r.loaded||0),0),credits:rows.reduce((s,r)=>s+(r.credits||0),0),matching:rows.filter(r=>r.coverMatch).length,overflow:rows.filter(r=>r.overflow).map(r=>r.name),errors:rows.filter(r=>r.error).map(r=>r.name),failures:rows.filter(r=>r.failures?.length).map(r=>({name:r.name,urls:r.failures}))};
-            console.log('QA_SUMMARY '+JSON.stringify(summary));await browser.close();
-            if(summary.properties!==20||summary.photos!==summary.loaded||summary.photos!==summary.credits||summary.matching!==20||summary.overflow.length||summary.errors.length)process.exitCode=1;
+            if(release!=='e39c43454dbbe6e8178a830e9cc93227ea44385e'||script!=='449a7996a6ac9edb5ddc2159f5a0fc23205c5b7a')throw Error('Release mismatch '+release+' '+script);
+            await page.waitForSelector('#malawi-today .rn-today-news',{timeout:30000});
+            await page.waitForFunction(()=>document.querySelector('#malawi-today [data-rn-select]')?.options.length===16,{timeout:30000});
+            const initial=await page.evaluate(()=>{const l=document.querySelector('#malawi-live'),t=document.querySelector('#malawi-today'),r=l.getBoundingClientRect();return {liveCount:document.querySelectorAll('#malawi-live').length,todayCount:document.querySelectorAll('#malawi-today').length,liveTitle:l.querySelector('h2').textContent,todayTitle:t.querySelector('h2').textContent,configured:l.querySelectorAll('.ml-camera-item').length,visible:l.querySelectorAll('.ml-camera-item:not([hidden])').length,hidden:l.querySelectorAll('.ml-camera-item[hidden]').length,embeds:l.querySelectorAll('iframe').length,todayItems:[...t.querySelectorAll('.rn-scene h3')].map(e=>e.textContent),temp:t.querySelector('[data-rn-field=temp]').textContent,lake:t.querySelector('[data-rn-field=lake]').textContent,next:t.querySelector('[data-rn-field=sun]').textContent,news:t.querySelector('[data-rn-news]').innerText.slice(0,500),noindex:document.querySelector('meta[name=robots]').content,hero:document.querySelector('.mg7-lake .mg7-scene-photo img')?.getAttribute('src'),overflow:document.documentElement.scrollWidth>innerWidth+2,sectionOverflow:l.scrollWidth>l.clientWidth+2||t.scrollWidth>t.clientWidth+2,oldTitle:[...document.querySelectorAll('#app h2')].some(x=>x.textContent.trim()==='Malawi. Alive.'),cameraScreenCount:l.querySelectorAll('.ml-camera-screen').length}});
+            console.log('QA_INITIAL '+JSON.stringify({engine,...initial}));
+            if(initial.liveCount!==1||initial.todayCount!==1||initial.configured!==8||initial.visible!==6||initial.hidden!==2||initial.embeds!==0||initial.oldTitle||initial.overflow||initial.sectionOverflow||!initial.noindex.includes('noindex')||!initial.hero?.includes('likoma-hero-01-owner.jpeg')||initial.todayItems.length<7)throw Error('Initial section contract failed');
+            await page.locator('#malawi-today [data-rn-select]').selectOption('likoma');
+            await page.waitForFunction(()=>document.querySelector('#malawi-today [data-rn-select]').value==='likoma');
+            await page.locator('#malawi-live .ml-camera-controls button').click();
+            await page.waitForFunction(()=>document.querySelectorAll('#malawi-live iframe').length===6,{timeout:15000});
+            let camera=await page.evaluate(()=>[...document.querySelectorAll('#malawi-live iframe')].map(x=>({title:x.title,src:x.src,screen:x.parentElement.getBoundingClientRect().width})));
+            console.log('QA_EMBED_CONTRACT '+JSON.stringify({engine,count:camera.length,autoplay:camera.every(x=>x.src.includes('autoplay=1')&&x.src.includes('mute=1')),media:'provider blocked deliberately; playback not tested',camera}));
+            if(camera.length!==6||!camera.every(x=>x.src.includes('mute=1')&&x.src.includes('autoplay=1')))throw Error('Camera mount failed');
+            await page.locator('#malawi-live .ml-camera-item:not([hidden]) .ml-guard-hide').first().click();
+            await page.waitForFunction(()=>document.querySelectorAll('#malawi-live iframe').length===5);
+            await page.locator('#malawi-live .ml-guard-list summary').click();
+            await page.locator('#malawi-live .ml-guard-row button').filter({hasText:'Restore'}).first().click();
+            await page.waitForFunction(()=>document.querySelectorAll('#malawi-live iframe').length===6);
+            const final=await page.evaluate(()=>({overflow:document.documentElement.scrollWidth>innerWidth+2,news:document.querySelector('#malawi-today [data-rn-news]').childElementCount,clock:document.querySelector('#malawi-today [data-rn-field=clock]').textContent,photos:[...document.querySelectorAll('#malawi-today img')].map(i=>({src:i.getAttribute('src'),loaded:i.complete&&i.naturalWidth>0})),errors:[]}));
+            console.log('QA_FINAL '+JSON.stringify({engine,...final,errors}));
+            if(final.overflow||final.news<1||errors.length)throw Error('Final section checks failed '+JSON.stringify(errors));
+            await browser.close();
           })().catch(e=>{console.error(e);process.exit(1)});
           JS
           node qa.cjs
