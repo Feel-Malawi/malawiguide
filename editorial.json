@@ -1,7 +1,59 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T23:43:26.047Z",
+  "updatedAt": "2026-12-25T19:07:00.000Z",
   "news": [
+    {
+      "id": "dccms-festive-weather-2026-12-24",
+      "category": "Travel",
+      "title": "Festive-season travel outlook: check lake and road conditions",
+      "publishedAt": "2026-12-24",
+      "summary": "The Department of Climate Change and Meteorological Services issued a five-day forecast valid through 29 December, advising caution on the lakes because of expected moderate to strong winds and warning of possible local flash flooding. Check the latest official warnings and confirm transfers directly with your operator before departure. This is a forecast, not an observed lake report.",
+      "sources": [
+        {
+          "name": "DCCMS — five-day forecast issued 24 December",
+          "url": "https://www.metmalawi.gov.mw/products/five-day-weather-forecast/five-day-weather-forecast-issued-on-24th-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "sunbird-senga-bay-2026-12-18",
+      "category": "Travel",
+      "title": "Senga Bay adds a new international conference venue",
+      "publishedAt": "2026-12-18",
+      "summary": "Malawi Tourism reports that Sunbird has opened the Livingstonia International Conference Centre at Senga Bay, alongside accommodation and dining developments on the lakeshore. The new facility broadens options for meetings and group travel. Ask the operator directly about current facilities and availability.",
+      "sources": [
+        {
+          "name": "Malawi Tourism — Sunbird lakeside developments",
+          "url": "https://www.malawitourism.com/news-blogs/sunbird-hotels-resorts-expands-its-lakeside-offering-with-major-developments-in-2026/"
+        }
+      ]
+    },
+    {
+      "id": "caws-safari-guide-2026-12-11",
+      "category": "Travel",
+      "title": "A new planning resource for Malawi’s safaris",
+      "publishedAt": "2026-12-11",
+      "summary": "Central African Wilderness Safaris has published an online guide covering destination choices, seasonality and combinations of parks, according to Malawi Tourism. It is a useful starting point for comparing the Shire Valley with the northern highlands, alongside direct checks of access and transfers.",
+      "sources": [
+        {
+          "name": "Malawi Tourism — CAWS Safari Guide announcement",
+          "url": "https://www.malawitourism.com/news-blogs/central-african-wilderness-safaris-launches-new-malawi-safari-guide/"
+        }
+      ]
+    },
+    {
+      "id": "festive-music-2026-12-09",
+      "category": "Culture",
+      "title": "New Year’s Eve music plans in Mangochi and Blantyre",
+      "publishedAt": "2026-12-09",
+      "summary": "Malawi Broadcasting Corporation reported an announced festive programme including New Year’s Eve celebrations at Nkopola Leisure Centre in Mangochi and Amaryllis Hotel in Blantyre. These are announced plans, not a live confirmation. Contact the venues to check the programme, tickets and transport.",
+      "sources": [
+        {
+          "name": "Malawi Broadcasting Corporation — festive programme",
+          "url": "https://mbc.mw/mr-entertainer-unveils-festive-season-entertainment-lineup/"
+        }
+      ]
+    },
     {
       "id": "dccms-travel-advisory-2026-12-06",
       "category": "Travel",

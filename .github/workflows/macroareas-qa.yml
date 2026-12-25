@@ -1,4 +1,4 @@
-name: One-time macroarea V25 deterministic UI and map lock
+name: One-time macroarea V28 deterministic UI and map lock
 on:
   push:
     branches: [qa/macroareas-v13-20261224]
@@ -25,7 +25,7 @@ jobs:
         env:
           QA_ENGINE: ${{ matrix.browser }}
         run: |
-          git show HEAD~2:index.html > baseline-qa.html
+          git show f97e91717a1f112e6ee7d989a05987beb7a38a10:index.html > baseline-qa.html
           python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/fm-qa-server.log 2>&1 &
           cat > qa.cjs <<'JS'
           const {chromium,webkit,devices}=require('playwright');
@@ -67,7 +67,7 @@ jobs:
                   const files=imgs.map(i=>i.getAttribute('src')).filter(Boolean);
                   const seen=new Set(),dupes=files.filter(u=>seen.has(u)||!seen.add(u));
                   const pins=root.querySelectorAll('#mg-map-local-canvas a,[data-map-pin]').length;
-                  return {sourceRefs:[...root.querySelectorAll('.area-original-link a')].filter(a=>a.textContent.includes('Original photograph')).length,railRefs:root.querySelectorAll('#area-places-rail [data-photo-source]').length,visiblePhotos:imgs.map(i=>({src:i.getAttribute('src'),section:i.closest('section')?.id||i.closest('header')?.className||'',alt:i.alt})),allPhotos:[...root.querySelectorAll('img[src]')].map(i=>({src:i.getAttribute('src'),section:i.closest('section')?.id||i.closest('header')?.className||'',visible:i.getBoundingClientRect().width>0})),newAssets:[...new Set([...root.querySelectorAll('img[src]')].map(i=>i.getAttribute('src')).filter(u=>u.includes('macro-v25-')))],railPhotos:root.querySelectorAll('#area-places-rail img[src]').length,inlinePhotos:root.querySelectorAll('.area-inline-gallery img[src]').length,regional:!!root.querySelector('.likoma-regional-overview svg'),detail:!!root.querySelector('[data-macro-bbox]'),title:root.querySelector('h1')?.textContent.trim(),images:imgs.length,loaded:imgs.filter(i=>i.complete&&i.naturalWidth>0).length,broken:imgs.filter(i=>!i.complete||!i.naturalWidth).map(i=>i.getAttribute('src')),duplicateURLs:[...new Set(dupes)],itineraries:root.querySelectorAll('#area-itineraries .area-itinerary').length,pins,overflow:document.documentElement.scrollWidth>innerWidth+2,robots:document.querySelector('meta[name=robots]')?.content};
+                  return {sourceRefs:[...root.querySelectorAll('.area-original-link a')].filter(a=>a.textContent.includes('Original photograph')).length,railRefs:root.querySelectorAll('#area-places-rail [data-photo-source]').length,visiblePhotos:imgs.map(i=>({src:i.getAttribute('src'),section:i.closest('section')?.id||i.closest('header')?.className||'',alt:i.alt})),allPhotos:[...root.querySelectorAll('img[src]')].map(i=>({src:i.getAttribute('src'),section:i.closest('section')?.id||i.closest('header')?.className||'',visible:i.getBoundingClientRect().width>0})),newAssets:[...new Set([...root.querySelectorAll('img[src]')].map(i=>i.getAttribute('src')).filter(u=>u.includes('macro-v28-')))],newCredits:[...root.querySelectorAll('img[src*="macro-v28-"]')].every(i=>{const f=i.closest('figure');return !!f?.querySelector('figcaption a[href*="commons.wikimedia.org"]')&&!!f?.querySelector('figcaption a[href*="creativecommons.org/licenses"]')&&/Nkolokosa|Hein waschefort/.test(f.querySelector('figcaption')?.textContent||'')}),railPhotos:root.querySelectorAll('#area-places-rail img[src]').length,inlinePhotos:root.querySelectorAll('.area-inline-gallery img[src]').length,regional:!!root.querySelector('.likoma-regional-overview svg'),detail:!!root.querySelector('[data-macro-bbox]'),title:root.querySelector('h1')?.textContent.trim(),images:imgs.length,loaded:imgs.filter(i=>i.complete&&i.naturalWidth>0).length,broken:imgs.filter(i=>!i.complete||!i.naturalWidth).map(i=>i.getAttribute('src')),duplicateURLs:[...new Set(dupes)],itineraries:root.querySelectorAll('#area-itineraries .area-itinerary').length,pins,overflow:document.documentElement.scrollWidth>innerWidth+2,robots:document.querySelector('meta[name=robots]')?.content};
                 });
                 const reset=p.locator('[data-map-zoom="reset"]').first();let resetOK=null;
                 if(await reset.count()){try{await reset.click({timeout:2500});resetOK=true}catch{resetOK=false}}
@@ -76,7 +76,7 @@ jobs:
               }catch(e){const row={id,error:String(e)};result.push(row);console.log('QA_AREA '+JSON.stringify(row))}
             }
             const newAssets=[...new Set(result.flatMap(r=>r.newAssets||[]))]; console.log('QA_NEW_ASSETS '+JSON.stringify(newAssets));
-            console.log('QA_RESULT '+JSON.stringify({engine,newAssets:newAssets.length,count:result.length,loaded:result.reduce((a,r)=>a+(r.loaded||0),0),images:result.reduce((a,r)=>a+(r.images||0),0),failures:result.filter(r=>r.error||r.sourceRefs!==r.expectedSourceRefs||r.overflow||r.broken?.length||r.duplicateURLs?.length||r.itineraries!==2||!r.regional||!r.detail||!r.galleryOK||!r.mapDetailOK||!r.title||!r.robots?.includes('noindex')||r.errors?.length).map(r=>r.id)}));
+            console.log('QA_RESULT '+JSON.stringify({engine,newAssets:newAssets.length,count:result.length,loaded:result.reduce((a,r)=>a+(r.loaded||0),0),images:result.reduce((a,r)=>a+(r.images||0),0),failures:result.filter(r=>r.error||r.newCredits===false||r.sourceRefs!==r.expectedSourceRefs||r.overflow||r.broken?.length||r.duplicateURLs?.length||r.itineraries!==2||!r.regional||!r.detail||!r.galleryOK||!r.mapDetailOK||!r.title||!r.robots?.includes('noindex')||r.errors?.length).map(r=>r.id)}));
             const stayChecks=[];
             for(const [id,count] of [['mushroom-farm-eco-lodge',5],['mumbo-island-camp',1],['nkwichi-lodge',9]]){
               errors.length=0;
@@ -90,7 +90,7 @@ jobs:
             const stayOK=stayChecks.every(r=>r.newCount===r.expected&&r.loaded===r.expected&&r.distinct===r.expected&&r.credit&&!r.overflow&&!r.errors.length);
             console.log('QA_STAY_RESULT '+JSON.stringify({engine,stayOK,stayChecks}));
             await browser.close();
-            if(!stayOK||newAssets.length!==27||!lockOK||result.some(r=>r.error||r.sourceRefs!==r.expectedSourceRefs||r.overflow||r.broken?.length||r.duplicateURLs?.length||r.itineraries!==2||!r.regional||!r.detail||!r.galleryOK||!r.mapDetailOK||!r.title||!r.robots?.includes('noindex')||r.errors?.length))process.exitCode=1;
+            if(!stayOK||newAssets.length!==4||!lockOK||result.some(r=>r.error||r.newCredits===false||r.sourceRefs!==r.expectedSourceRefs||r.overflow||r.broken?.length||r.duplicateURLs?.length||r.itineraries!==2||!r.regional||!r.detail||!r.galleryOK||!r.mapDetailOK||!r.title||!r.robots?.includes('noindex')||r.errors?.length))process.exitCode=1;
           })().catch(e=>{console.error(e);process.exit(1)});
           JS
           node qa.cjs
