@@ -1,7 +1,7 @@
 name: Malawi NOAA GFS weather-only maintenance
 on:
   schedule:
-    - cron: '0 */2 * * *'
+    - cron: '17 */2 * * *'
   workflow_dispatch:
     inputs:
       force_refresh:
