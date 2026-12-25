@@ -93,7 +93,7 @@ const mlCameraStyle=el('style');mlCameraStyle.textContent=`
 const mlCameraConsent=()=>{try{return typeof window.fmExternalMediaPreference==='boolean'?window.fmExternalMediaPreference:localStorage.getItem('mg4-external-media-consent')==='true'}catch{return window.fmExternalMediaPreference===true}};
 const mlCameraMotion=()=>!document.hidden&&mlCameraConsent();
 /* Session-only visibility guard; does not infer standby from YouTube player state. */
-const mlGuardHidden=new Set(['l4BNvBiSWWM','0haKdA9WqWk']); // Owner-selected default hidden cameras; Restore remains available.
+const mlGuardHidden=new Set(['l4BNvBiSWWM','0haKdA9WqWk','BF_avKDJd-k','mNxI6aPshXk']); // Owner-selected default hidden cameras; Restore remains available.
 function mlGuardSet(id,hide){if(hide)mlGuardHidden.add(id);else mlGuardHidden.delete(id);mlCameraQueue()}
 function mlGuardRender(group){
  const hidden=group.views.filter(v=>mlGuardHidden.has(v.cam[1]));
@@ -106,13 +106,13 @@ function mlGuardRender(group){
 }
 
 function mlCameraChoose(on){try{localStorage.setItem('mg4-external-media-consent',on?'true':'false');delete window.fmExternalMediaPreference}catch{window.fmExternalMediaPreference=Boolean(on)};window.dispatchEvent(new Event('fm-external-media-change'));mlCameraRefresh();mlCameraQueue()}
-function mlCameraPlaceholder(view){view.screen.dataset.state=mlCameraConsent()?(view.failed?'unavailable':'paused'):'disabled';view.screen.replaceChildren();if(view.failed&&mlCameraConsent())view.state.textContent='Provider unavailable · retry below';else view.state.textContent=mlCameraConsent()?'Awaiting player':'Stream not loaded';view.retry.hidden=!view.failed||!mlCameraConsent();}
+function mlCameraPlaceholder(view){view.screen.dataset.state=mlCameraConsent()?(view.failed?'unavailable':'paused'):'disabled';view.screen.replaceChildren();if(view.failed&&mlCameraConsent())view.state.textContent=view.failureReason||'Provider unavailable · retry below';else view.state.textContent=mlCameraConsent()?'Awaiting player':'Stream not loaded';view.retry.hidden=!view.failed||!mlCameraConsent();}
 function mlCameraTitle(h){if(!h||h.querySelector('.ml-camera-live-indicator'))return;h.classList.add('ml-camera-live-title');const badge=el('span','LIVE CAMS','ml-camera-live-indicator');badge.title='Live camera feeds; availability depends on the provider';h.append(badge);}
 function mlCameraStop(view){if(!view)return;mlCameraPlaceholder(view);}
 function mlCameraStart(view){
  if(!mlCameraMotion()||view.failed||view.screen.querySelector('iframe'))return;
  const frame=el('iframe');frame.title=view.cam[0]+' — official Pix African Cams live stream';frame.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';frame.allowFullscreen=true;frame.loading='eager';frame.referrerPolicy='strict-origin-when-cross-origin';
- view.screen.dataset.state='player';view.state.textContent='Connecting to provider';frame.src='https://www.youtube-nocookie.com/embed/'+view.cam[1]+'?autoplay=1&mute=1&playsinline=1&controls=1&fs=1&rel=0&enablejsapi=1&origin='+encodeURIComponent(location.origin);frame.addEventListener('load',()=>{if(frame.isConnected){try{frame.contentWindow?.postMessage(JSON.stringify({event:'listening',id:view.cam[1]}),'https://www.youtube-nocookie.com');for(const name of ['onStateChange','onError'])frame.contentWindow?.postMessage(JSON.stringify({event:'command',func:'addEventListener',args:[name]}),'https://www.youtube-nocookie.com')}catch{}}});view.screen.replaceChildren(frame);
+ view.screen.dataset.state='player';view.livePlayerState=-1;view.liveDuration=null;view.liveTime=null;view.liveConfirmed=null;view.liveLastSeek=0;view.state.textContent='Connecting to live feed';frame.src='https://www.youtube-nocookie.com/embed/'+view.cam[1]+'?autoplay=1&mute=1&playsinline=1&controls=0&disablekb=1&fs=1&rel=0&enablejsapi=1&origin='+encodeURIComponent(location.origin);frame.addEventListener('load',()=>{if(frame.isConnected){try{frame.contentWindow?.postMessage(JSON.stringify({event:'listening',id:view.cam[1]}),'https://www.youtube-nocookie.com');for(const name of ['onStateChange','onError'])frame.contentWindow?.postMessage(JSON.stringify({event:'command',func:'addEventListener',args:[name]}),'https://www.youtube-nocookie.com')}catch{}}});view.screen.replaceChildren(frame);
 }
 const mlCameraRatios=new WeakMap();
 const mlCameraObserver=typeof IntersectionObserver==='function'?new IntersectionObserver(entries=>{for(const entry of entries)mlCameraRatios.set(entry.target,entry.intersectionRatio);mlCameraQueue()},{threshold:[0,.001,1]}):null;
@@ -144,7 +144,26 @@ function mlCameraRefresh(){
   mlGuardRender(group);
  }
 }
-window.addEventListener('message',e=>{if(!['https://www.youtube-nocookie.com','https://www.youtube.com'].includes(e.origin))return;let d;try{d=typeof e.data==='string'?JSON.parse(e.data):e.data}catch{return}if(!d||typeof d!=='object')return;for(const group of mlCameraViews)for(const view of group.views){const frame=view.screen.querySelector('iframe');if(!frame||frame.contentWindow!==e.source)continue;const code=d.event==='onStateChange'?d.info:d.info?.playerState;if(d.event==='onError'){view.failed=true;mlCameraStop(view);return}if(code===1)view.state.textContent='Player reports playback';else if(code===2||code===0)view.state.textContent='Playback paused or ended';else if(code===3)view.state.textContent='Buffering';return}});
+// Live-edge guard. YouTube duration/currentTime represent the provider timeline, not a wall-clock latency measurement.
+function mlLiveCommand(frame,origin,func,args=[]){try{frame.contentWindow?.postMessage(JSON.stringify({event:'command',func,args}),origin)}catch{}}
+function mlLiveEdge(view,frame,origin,now=Date.now()){
+ if(view.livePlayerState!==1||!Number.isFinite(view.liveDuration)||!Number.isFinite(view.liveTime)||view.liveDuration<=0)return;
+ const behind=Math.max(0,view.liveDuration-view.liveTime);
+ if(behind>20){view.state.textContent='Synchronizing to live edge';if(!view.liveLastSeek||now-view.liveLastSeek>=20000){view.liveLastSeek=now;mlLiveCommand(frame,origin,'seekTo',[view.liveDuration,true]);}}
+ else view.state.textContent='At provider live edge · broadcast latency may vary';
+}
+window.addEventListener('message',e=>{
+ if(!['https://www.youtube-nocookie.com','https://www.youtube.com'].includes(e.origin))return;let d;try{d=typeof e.data==='string'?JSON.parse(e.data):e.data}catch{return}if(!d||typeof d!=='object')return;
+ for(const group of mlCameraViews)for(const view of group.views){const frame=view.screen.querySelector('iframe');if(!frame||frame.contentWindow!==e.source)continue;
+ const info=d.info&&typeof d.info==='object'?d.info:{},code=d.event==='onStateChange'?d.info:info.playerState;
+ if(Number.isFinite(code))view.livePlayerState=code;
+ if(Number.isFinite(info.duration))view.liveDuration=info.duration;if(Number.isFinite(info.currentTime))view.liveTime=info.currentTime;
+ if(typeof info.videoData?.isLive==='boolean')view.liveConfirmed=info.videoData.isLive;
+ if(d.event==='onError'||code===0||(view.livePlayerState===1&&view.liveConfirmed===false)){view.failureReason=d.event==='onError'?'Provider unavailable · retry below':'Not broadcasting live · retry below';view.failed=true;mlCameraStop(view);return}
+ if(view.livePlayerState===1){if(!Number.isFinite(view.liveDuration)||!Number.isFinite(view.liveTime))view.state.textContent='Playing · checking live edge';else mlLiveEdge(view,frame,e.origin);}
+ else if(code===2){view.state.textContent='Paused · resuming live';view.liveTime=null;mlLiveCommand(frame,e.origin,'playVideo');}
+ else if(code===3)view.state.textContent='Buffering live feed';return}
+});
 function mlCameraQueue(){if(!mlCameraQueued){mlCameraQueued=true;requestAnimationFrame(mlCameraRefresh)}}
 function mlCameraAdd(group,cam,extra=false){if(group.views.some(v=>v.cam[1]===cam[1]))return;const item=el('article',null,'ml-camera-item'),screen=el('div',null,'ml-camera-screen'),meta=el('div',null,'ml-camera-meta');const state=el('span','Stream not loaded','ml-camera-status'),retry=el('button','Retry');retry.type='button';retry.hidden=true;const view={screen,cam,extra,item,state,retry,failed:false};retry.onclick=()=>{view.failed=false;retry.hidden=true;mlCameraStop(view);mlCameraQueue()};const hide=el('button','Hide');hide.type='button';hide.className='ml-guard-hide';hide.setAttribute('aria-label','Hide '+cam[0]);hide.onclick=()=>mlGuardSet(cam[1],true);const actions=el('div',null,'ml-guard-actions');append(actions,link('Original live stream ↗',cam[2]),retry,hide);const label=el('div');append(label,el('h3',cam[0]),state);append(meta,label,actions);append(item,screen,meta);(extra?group.extraList:group.list).append(item);group.views.push(view);mlCameraObserver?.observe(screen);mlCameraResize?.observe(screen);}
 
