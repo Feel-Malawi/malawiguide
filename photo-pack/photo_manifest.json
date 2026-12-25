@@ -32709,6 +32709,16 @@
           ],
           "native_iphone": false
         }
+      },
+      "hero_lock_restore_20261225": {
+        "baseline": "be6c71ab12ef4d3ff89ca50ee94d5bfde2f581f5",
+        "homepage_baseline": "cdd39b5b175177e3a8d22a16e936388df061d269",
+        "restored_git_blobs": {
+          "Majete": "62df3cf1ced2470f5b37bec96e8ac70b182ee849",
+          "Mumbo": "dda9fbca8f1bf2c49d604a2d9a6ea296024be07d",
+          "Mushroom": "2fc97577749d9d0c4d21775d9ad3b5ca10326007"
+        },
+        "notes": "Hero lock supersedes previous recompression; existing paths retained; no additional copies."
       }
     },
     "editorial_assignments": {
