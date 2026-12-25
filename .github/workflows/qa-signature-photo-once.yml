@@ -1,4 +1,4 @@
-name: One-time Malawi LIVE and Today QA
+name: One-time webcam live-edge QA
 on:
   push:
     branches:
@@ -8,7 +8,7 @@ on:
 permissions:
   contents: read
 jobs:
-  sections:
+  webcams:
     runs-on: ubuntu-latest
     timeout-minutes: 8
     strategy:
@@ -20,7 +20,7 @@ jobs:
         run: |
           npm install --no-save playwright
           npx playwright install --with-deps ${{ matrix.browser }}
-      - name: Verify published release
+      - name: Verify published release and live-edge behavior
         env:
           QA_ENGINE: ${{ matrix.browser }}
         run: |
@@ -31,44 +31,38 @@ jobs:
             const engine=process.env.QA_ENGINE,mobile=engine==='webkit';
             const browser=await (mobile?webkit:chromium).launch({headless:true});
             const ctx=await browser.newContext(mobile?{...devices['iPhone 16 Pro']}:{viewport:{width:1363,height:936}});
-            await ctx.route('**/*',async r=>{const u=r.request().url();if(r.request().resourceType()==='media'||/youtube(?:-nocookie)?\.com|youtu\.be|vimeo\.com|spotify\.com|googlevideo\.com/i.test(u)){return r.request().resourceType()==='script'?r.fulfill({status:200,contentType:'application/javascript',body:'/* external player disabled for QA */'}):r.request().resourceType()==='document'?r.fulfill({status:200,contentType:'text/html',body:'<!doctype html><title>Media disabled for QA</title>'}):r.abort()}return r.continue()});
-            const page=await ctx.newPage(),errors=[];page.on('pageerror',e=>errors.push(String(e)+' '+(e.stack||'').slice(0,350)));
+            const stub='<!doctype html><title>QA player stub</title><script>window.seekCommands=[];const emit=(currentTime,live=true,state=1)=>parent.postMessage(JSON.stringify({event:"infoDelivery",info:{currentTime,duration:1000,playerState:state,videoData:{isLive:live}}}),"https://feelmalawi.com");window.addEventListener("message",e=>{try{const m=JSON.parse(e.data);if(m.func==="seekTo"){window.seekCommands.push(m.args);emit(998)}}catch{}});window.emit=emit;<\/script>';
+            await ctx.route('**/*',async r=>{const u=r.request().url(),t=r.request().resourceType();if(/youtube-nocookie\.com\/embed\//i.test(u)&&t==='document')return r.fulfill({status:200,contentType:'text/html',body:stub});if(t==='media'||/youtube(?:-nocookie)?\.com|youtu\.be|vimeo\.com|spotify\.com|googlevideo\.com/i.test(u))return t==='script'?r.fulfill({status:200,contentType:'application/javascript',body:'/* external media disabled for QA */'}):t==='document'?r.fulfill({status:200,contentType:'text/html',body:'<!doctype html><title>Media disabled for QA</title>'}):r.abort();return r.continue()});
+            const page=await ctx.newPage(),errors=[];page.on('pageerror',e=>errors.push(String(e)));
             const hash=b=>crypto.createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex');
             let release='',script='';
             for(let attempt=0;attempt<14;attempt++){
-              const res=await page.goto('https://feelmalawi.com/?audit=8bd69fb-live-today&verify='+attempt,{waitUntil:'domcontentloaded',timeout:45000});release=hash(await res.body());
-              const sr=await ctx.request.get('https://feelmalawi.com/live/live.js?v=20261225-live-today&verify='+attempt);script=hash(await sr.body());
-              if(release==='f2f2c6a49695560009327c360ea138fbe6a4a67e'&&script==='449a7996a6ac9edb5ddc2159f5a0fc23205c5b7a')break;
+              const res=await page.goto('https://feelmalawi.com/?audit=f0da8e8-edge&verify='+attempt,{waitUntil:'domcontentloaded',timeout:45000});release=hash(await res.body());
+              const sr=await ctx.request.get('https://feelmalawi.com/live/live.js?v=20261225-live-edge&verify='+attempt);script=hash(await sr.body());
+              if(release==='35f3f5cf1039ee989c9e12e6756a73bf7e6eea52'&&script==='df2919e78dba18ce7aa5ea73da51300b830baa29')break;
               await new Promise(r=>setTimeout(r,5000));
             }
-            if(release!=='f2f2c6a49695560009327c360ea138fbe6a4a67e'||script!=='449a7996a6ac9edb5ddc2159f5a0fc23205c5b7a')throw Error('Release mismatch '+release+' '+script);
-            await page.waitForSelector('#malawi-today .rn-today-news',{timeout:30000});
+            if(release!=='35f3f5cf1039ee989c9e12e6756a73bf7e6eea52'||script!=='df2919e78dba18ce7aa5ea73da51300b830baa29')throw Error('Release mismatch '+release+' '+script);
             await page.waitForSelector('#malawi-live .ml-camera-item',{timeout:30000});
-            await page.waitForFunction(()=>document.querySelector('#malawi-today [data-rn-select]')?.options.length===16,{timeout:30000});
-            const initial=await page.evaluate(()=>{const l=document.querySelector('#malawi-live'),t=document.querySelector('#malawi-today'),r=l.getBoundingClientRect();return {liveCount:document.querySelectorAll('#malawi-live').length,todayCount:document.querySelectorAll('#malawi-today').length,liveTitle:l.querySelector('h2').textContent,todayTitle:t.querySelector('h2').textContent,configured:l.querySelectorAll('.ml-camera-item').length,visible:l.querySelectorAll('.ml-camera-item:not([hidden])').length,hidden:l.querySelectorAll('.ml-camera-item[hidden]').length,embeds:l.querySelectorAll('iframe').length,todayItems:[...t.querySelectorAll('.rn-scene h3')].map(e=>e.textContent),temp:t.querySelector('[data-rn-field=temp]').textContent,lake:t.querySelector('[data-rn-field=lake]').textContent,next:t.querySelector('[data-rn-field=sun]').textContent,news:t.querySelector('[data-rn-news]').innerText.slice(0,500),noindex:document.querySelector('meta[name=robots]').content,hero:document.querySelector('.mg7-lake .mg7-scene-photo img')?.getAttribute('src'),overflow:document.documentElement.scrollWidth>innerWidth+2,sectionOverflow:l.scrollWidth>l.clientWidth+2||t.scrollWidth>t.clientWidth+2,oldTitle:[...document.querySelectorAll('#app h2')].some(x=>x.textContent.trim()==='Malawi. Alive.'),cameraScreenCount:l.querySelectorAll('.ml-camera-screen').length}});
+            const initial=await page.evaluate(()=>({visible:[...document.querySelectorAll('#malawi-live .ml-camera-item:not([hidden]) h3')].map(e=>e.textContent),hidden:[...document.querySelectorAll('#malawi-live .ml-camera-item[hidden] h3')].map(e=>e.textContent),embeds:document.querySelectorAll('#malawi-live iframe').length,noindex:document.querySelector('meta[name=robots]').content,hero:document.querySelector('.mg7-lake .mg7-scene-photo img')?.getAttribute('src')}));
             console.log('QA_INITIAL '+JSON.stringify({engine,...initial}));
-            if(initial.liveCount!==1||initial.todayCount!==1||initial.configured!==8||initial.visible!==6||initial.hidden!==2||initial.embeds!==0||initial.oldTitle||initial.overflow||initial.sectionOverflow||!initial.noindex.includes('noindex')||!initial.hero?.includes('likoma-hero-01-owner.jpeg')||initial.todayItems.length<7)throw Error('Initial section contract failed');
-            await page.locator('#malawi-today [data-rn-select]').selectOption('likoma');
-            await page.waitForFunction(()=>document.querySelector('#malawi-today [data-rn-select]').value==='likoma');
+            if(initial.visible.length!==4||initial.hidden.length!==4||initial.embeds!==0||initial.visible.some(x=>/Camera 6|AI Auto-Switch/.test(x))||!initial.noindex.includes('noindex')||!initial.hero?.includes('likoma-hero-01-owner.jpeg'))throw Error('Hidden camera or lock contract failed');
             await page.locator('#malawi-live .ml-camera-controls button').click();
-            await page.waitForFunction(()=>document.querySelectorAll('#malawi-live iframe').length===6,{timeout:15000});
-            let camera=await page.evaluate(()=>[...document.querySelectorAll('#malawi-live iframe')].map(x=>({title:x.title,src:x.src,screen:x.parentElement.getBoundingClientRect().width})));
-            console.log('QA_EMBED_CONTRACT '+JSON.stringify({engine,count:camera.length,autoplay:camera.every(x=>x.src.includes('autoplay=1')&&x.src.includes('mute=1')),media:'provider blocked deliberately; playback not tested',camera}));
-            if(camera.length!==6||!camera.every(x=>x.src.includes('mute=1')&&x.src.includes('autoplay=1')))throw Error('Camera mount failed');
-            await page.locator('#malawi-live .ml-camera-item:not([hidden]) .ml-guard-hide').first().click();
-            await page.waitForFunction(()=>document.querySelectorAll('#malawi-live iframe').length===5);
-            await page.locator('#malawi-live .ml-guard-list summary').click();
-            await page.locator('#malawi-live .ml-guard-row button').filter({hasText:'Restore'}).first().click();
-            await page.waitForFunction(()=>document.querySelectorAll('#malawi-live iframe').length===6);
-            await page.locator('#malawi-today .rn-sat-frame').scrollIntoViewIfNeeded();
-            await page.locator('#malawi-today .rn-map-outline').evaluate(i=>i.loading='eager');
-            await page.waitForFunction(()=>{const i=document.querySelector('#malawi-today .rn-map-outline');return i?.complete&&i.naturalWidth>0},null,{timeout:15000});
-            await page.waitForTimeout(2500);
-            console.log('QA_SATELLITE '+JSON.stringify(await page.locator('#malawi-today').evaluate(t=>({archiveLoaded:t.querySelector('.rn-map-outline').naturalWidth>0,dateControls:t.querySelectorAll('[data-rn-offset]').length,status:t.querySelector('[data-rn-field=satstatus]').textContent}))));
-            const final=await page.evaluate(()=>({overflow:document.documentElement.scrollWidth>innerWidth+2,news:document.querySelector('#malawi-today [data-rn-news]').childElementCount,clock:document.querySelector('#malawi-today [data-rn-field=clock]').textContent,photos:[...document.querySelectorAll('#malawi-today img')].map(i=>({src:i.getAttribute('src'),loaded:i.complete&&i.naturalWidth>0})),errors:[]}));
-            console.log('QA_FINAL '+JSON.stringify({engine,...final,errors}));
-            if(final.overflow||final.news<1||errors.length)throw Error('Final section checks failed '+JSON.stringify(errors));
-            await browser.close();
+            await page.waitForFunction(()=>document.querySelectorAll('#malawi-live iframe').length===4,{timeout:15000});
+            const frames=await page.locator('#malawi-live iframe').all();await Promise.all(frames.map(f=>f.evaluate(e=>{if(!e.src.includes('controls=0')||!e.src.includes('autoplay=1'))throw Error('Controls or autoplay missing')})));
+            const child=await (await frames[0].elementHandle()).contentFrame();await child.waitForFunction(()=>typeof window.emit==='function');
+            await child.evaluate(()=>window.emit(900,true,1));
+            await child.waitForFunction(()=>window.seekCommands.length>0);
+            const seek=await child.evaluate(()=>window.seekCommands[0]);
+            await page.waitForFunction(()=>document.querySelector('#malawi-live .ml-camera-item:not([hidden]) .ml-camera-status').textContent.includes('At provider live edge'));
+            console.log('QA_EDGE '+JSON.stringify({engine,simulatedDelay:100,seek,realPlayback:'not tested; media provider isolated'}));
+            if(seek[0]!==1000||seek[1]!==true)throw Error('Seek did not target newest edge');
+            await child.evaluate(()=>window.emit(998,false,1));
+            await page.waitForFunction(()=>document.querySelectorAll('#malawi-live iframe').length===3);
+            const failed=await page.locator('#malawi-live .ml-camera-item:not([hidden]) .ml-camera-status').first().textContent();
+            if(!failed.includes('Not broadcasting live'))throw Error('Non-live guard failed '+failed);
+            const final=await page.evaluate(()=>({overflow:document.documentElement.scrollWidth>innerWidth+2,today:!!document.querySelector('#malawi-today'),hero:document.querySelector('.mg7-lake .mg7-scene-photo img')?.getAttribute('src')}));
+            console.log('QA_FINAL '+JSON.stringify({engine,...final,failed,errors}));if(final.overflow||!final.today||errors.length)throw Error('Final checks failed '+JSON.stringify(errors));await browser.close();
           })().catch(e=>{console.error(e);process.exit(1)});
           JS
           node qa.cjs
