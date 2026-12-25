@@ -265,9 +265,32 @@ const wild=section('Wildlife LIVE');wild.id='ml-wild';mlCameraTitle(wild.querySe
 const n=section('News & events');n.id='ml-news';if(editorial?.updatedAt&&Number.isFinite(Date.parse(editorial.updatedAt)))note(n,'Editorial source last updated '+cat(editorial.updatedAt)+' CAT. Dates shown are publication dates.');let entries=(editorial?.news||[]).filter(x=>x.title&&Number.isFinite(Date.parse(x.publishedAt))&&Date.parse(x.publishedAt)<=Date.now()).sort((a,b)=>Date.parse(b.publishedAt)-Date.parse(a.publishedAt));for(const item of entries.slice(0,8)){const a=el('article',null,'ml-news');append(a,el('small',item.publishedAt+' · '+(item.category||'News')),el('h4',item.title),el('p',item.summary||''));if(item.sources?.[0]?.url)a.append(link('Original source',item.sources[0].url));n.append(a)}if(!entries.length)note(n,'No dated editorial records available.');for(const s of snapshot?.news||[]){if(['checked','verified'].includes(s.status)&&Array.isArray(s.items)&&s.items.length){note(n,'Source update'+(Number.isFinite(Date.parse(s.checked_at))?' · checked '+cat(s.checked_at)+' CAT':''));list(n,s.items)}}const events=section('Coming up & seasonal offers');for(const e of snapshot?.events||[]){if(!e.title||!e.url||!e.end_date||e.end_date<new Intl.DateTimeFormat('en-CA',{timeZone:'Africa/Blantyre',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date()))continue;const a=el('article',null,'ml-news');append(a,el('small',e.start_date+' – '+e.end_date+' · '+(e.category||'Event')),el('h4',e.title),el('p',e.summary||''),link('Details and conditions',e.url));events.append(a)}if(!events.querySelector('article'))note(events,'No verified upcoming entries; check with organisers.');append(n,el('p'),link('Tourism news','https://www.malawitourism.com/news-blogs/'),el('p'),link('Local culture news','https://www.nyasatimes.com/category/entertainment/'),el('p'),link('Events calendar — verify dates with organisers','https://www.malawitourism.com/experiences/events/'));
 const exp=section('What to do today');if(all.some(ok)&&fresh(snapshot?.generated_at)&&snapshot?.alerts?.status==='checked'&&fresh(snapshot.alerts.checked_at)&&!snapshot.alerts.items.length){for(const x of snapshot.experiences||[])append(exp,el('p',x.name+' · '+x.idea+' · '+x.hour+' CAT · Rain '+v(x.rain_chance,'%')));if(!snapshot.experiences?.length)note(exp,'No suitable verified recommendations.')}else note(exp,'Weather-based recommendations are withheld when data is missing or warnings are reported.');note(exp,'Planning ideas only; confirm conditions with local authorities and operators.');
 renderV7Home(all);rnSync(all);}
-async function json(url){let r=await fetch(url,{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);return r.json()}
+// Bound existing feed requests so one stalled provider cannot freeze all future refreshes.
+async function json(url){
+ const controller=new AbortController();let timeout;
+ try{
+  return await Promise.race([
+   (async()=>{const r=await fetch(url,{cache:'no-store',signal:controller.signal});if(!r.ok)throw Error('HTTP '+r.status);return await r.json()})(),
+   new Promise((_,reject)=>{timeout=setTimeout(()=>{controller.abort();reject(Error('Feed request timed out'))},12000)})
+  ]);
+ }finally{clearTimeout(timeout)}
+}
+function mlAcceptFeed(previous,next,key){
+ const time=Date.parse(next?.[key]),prior=Date.parse(previous?.[key]);
+ return Number.isFinite(time)&&time<=Date.now()+300000&&(!Number.isFinite(prior)||time>=prior);
+}
 let mlRefreshInFlight=false;
-async function refresh(){if(mlRefreshInFlight)return;mlRefreshInFlight=true;try{const results=await Promise.allSettled([json(new URL('snapshot.json',base)),json(new URL('../editorial.json',base)),locations.length?Promise.resolve(locations):json(new URL('locations.json',base))]);if(results[0].status==='fulfilled'&&results[0].value?.schema===1)snapshot=results[0].value;if(results[1].status==='fulfilled'&&results[1].value?.schemaVersion===1)editorial=results[1].value;if(results[2].status==='fulfilled'&&Array.isArray(results[2].value)&&results[2].value.length)locations=results[2].value;render()}finally{mlRefreshInFlight=false}}
+async function refresh(){
+ if(mlRefreshInFlight)return;mlRefreshInFlight=true;
+ try{
+  const results=await Promise.allSettled([json(new URL('snapshot.json',base)),json(new URL('../editorial.json',base)),locations.length?Promise.resolve(locations):json(new URL('locations.json',base))]);
+  const weather=results[0].status==='fulfilled'?results[0].value:null,news=results[1].status==='fulfilled'?results[1].value:null;
+  if(weather?.schema===1&&Array.isArray(weather.locations)&&weather.locations.length&&mlAcceptFeed(snapshot,weather,'generated_at'))snapshot=weather;
+  if(news?.schemaVersion===1&&Array.isArray(news.news)&&mlAcceptFeed(editorial,news,'updatedAt'))editorial=news;
+  if(results[2].status==='fulfilled'&&Array.isArray(results[2].value)&&results[2].value.length)locations=results[2].value;
+  render();
+ }finally{mlRefreshInFlight=false}
+}
 
 /* Malawi Right Now — additive experience. Uses the existing location/forecast snapshot, clock and privacy controls. */
 const rnDay=86400000,rnRad=Math.PI/180,rnFmt=new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Blantyre',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
