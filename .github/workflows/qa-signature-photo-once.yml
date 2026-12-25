@@ -36,13 +36,14 @@ jobs:
             const hash=b=>crypto.createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex');
             let release='',script='';
             for(let attempt=0;attempt<14;attempt++){
-              const res=await page.goto('https://feelmalawi.com/?audit=579fe55-live-today&verify='+attempt,{waitUntil:'domcontentloaded',timeout:45000});release=hash(await res.body());
+              const res=await page.goto('https://feelmalawi.com/?audit=8bd69fb-live-today&verify='+attempt,{waitUntil:'domcontentloaded',timeout:45000});release=hash(await res.body());
               const sr=await ctx.request.get('https://feelmalawi.com/live/live.js?v=20261225-live-today&verify='+attempt);script=hash(await sr.body());
-              if(release==='e39c43454dbbe6e8178a830e9cc93227ea44385e'&&script==='449a7996a6ac9edb5ddc2159f5a0fc23205c5b7a')break;
+              if(release==='f2f2c6a49695560009327c360ea138fbe6a4a67e'&&script==='449a7996a6ac9edb5ddc2159f5a0fc23205c5b7a')break;
               await new Promise(r=>setTimeout(r,5000));
             }
-            if(release!=='e39c43454dbbe6e8178a830e9cc93227ea44385e'||script!=='449a7996a6ac9edb5ddc2159f5a0fc23205c5b7a')throw Error('Release mismatch '+release+' '+script);
+            if(release!=='f2f2c6a49695560009327c360ea138fbe6a4a67e'||script!=='449a7996a6ac9edb5ddc2159f5a0fc23205c5b7a')throw Error('Release mismatch '+release+' '+script);
             await page.waitForSelector('#malawi-today .rn-today-news',{timeout:30000});
+            await page.waitForSelector('#malawi-live .ml-camera-item',{timeout:30000});
             await page.waitForFunction(()=>document.querySelector('#malawi-today [data-rn-select]')?.options.length===16,{timeout:30000});
             const initial=await page.evaluate(()=>{const l=document.querySelector('#malawi-live'),t=document.querySelector('#malawi-today'),r=l.getBoundingClientRect();return {liveCount:document.querySelectorAll('#malawi-live').length,todayCount:document.querySelectorAll('#malawi-today').length,liveTitle:l.querySelector('h2').textContent,todayTitle:t.querySelector('h2').textContent,configured:l.querySelectorAll('.ml-camera-item').length,visible:l.querySelectorAll('.ml-camera-item:not([hidden])').length,hidden:l.querySelectorAll('.ml-camera-item[hidden]').length,embeds:l.querySelectorAll('iframe').length,todayItems:[...t.querySelectorAll('.rn-scene h3')].map(e=>e.textContent),temp:t.querySelector('[data-rn-field=temp]').textContent,lake:t.querySelector('[data-rn-field=lake]').textContent,next:t.querySelector('[data-rn-field=sun]').textContent,news:t.querySelector('[data-rn-news]').innerText.slice(0,500),noindex:document.querySelector('meta[name=robots]').content,hero:document.querySelector('.mg7-lake .mg7-scene-photo img')?.getAttribute('src'),overflow:document.documentElement.scrollWidth>innerWidth+2,sectionOverflow:l.scrollWidth>l.clientWidth+2||t.scrollWidth>t.clientWidth+2,oldTitle:[...document.querySelectorAll('#app h2')].some(x=>x.textContent.trim()==='Malawi. Alive.'),cameraScreenCount:l.querySelectorAll('.ml-camera-screen').length}});
             console.log('QA_INITIAL '+JSON.stringify({engine,...initial}));
