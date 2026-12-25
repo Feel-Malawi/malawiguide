@@ -31,8 +31,8 @@ jobs:
             const engine=process.env.QA_ENGINE,mobile=engine==='webkit';
             const browser=await (mobile?webkit:chromium).launch({headless:true});
             const ctx=await browser.newContext(mobile?{...devices['iPhone 16 Pro']}:{viewport:{width:1363,height:936}});
-            await ctx.route('**/*',async r=>{const u=r.request().url();if(r.request().resourceType()==='media'||/youtube(?:-nocookie)?\.com|youtu\.be|vimeo\.com|spotify\.com|googlevideo\.com/i.test(u)){return r.fulfill({status:200,contentType:'text/html',body:'<!doctype html><title>Media disabled for QA</title>'})}return r.continue()});
-            const page=await ctx.newPage(),errors=[];page.on('pageerror',e=>errors.push(String(e)));
+            await ctx.route('**/*',async r=>{const u=r.request().url();if(r.request().resourceType()==='media'||/youtube(?:-nocookie)?\.com|youtu\.be|vimeo\.com|spotify\.com|googlevideo\.com/i.test(u)){return r.request().resourceType()==='script'?r.fulfill({status:200,contentType:'application/javascript',body:'/* external player disabled for QA */'}):r.request().resourceType()==='document'?r.fulfill({status:200,contentType:'text/html',body:'<!doctype html><title>Media disabled for QA</title>'}):r.abort()}return r.continue()});
+            const page=await ctx.newPage(),errors=[];page.on('pageerror',e=>errors.push(String(e)+' '+(e.stack||'').slice(0,350)));
             const hash=b=>crypto.createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex');
             let release='',script='';
             for(let attempt=0;attempt<14;attempt++){
@@ -60,6 +60,11 @@ jobs:
             await page.locator('#malawi-live .ml-guard-list summary').click();
             await page.locator('#malawi-live .ml-guard-row button').filter({hasText:'Restore'}).first().click();
             await page.waitForFunction(()=>document.querySelectorAll('#malawi-live iframe').length===6);
+            await page.locator('#malawi-today .rn-sat-frame').scrollIntoViewIfNeeded();
+            await page.locator('#malawi-today .rn-map-outline').evaluate(i=>i.loading='eager');
+            await page.waitForFunction(()=>{const i=document.querySelector('#malawi-today .rn-map-outline');return i?.complete&&i.naturalWidth>0},null,{timeout:15000});
+            await page.waitForTimeout(2500);
+            console.log('QA_SATELLITE '+JSON.stringify(await page.locator('#malawi-today').evaluate(t=>({archiveLoaded:t.querySelector('.rn-map-outline').naturalWidth>0,dateControls:t.querySelectorAll('[data-rn-offset]').length,status:t.querySelector('[data-rn-field=satstatus]').textContent}))));
             const final=await page.evaluate(()=>({overflow:document.documentElement.scrollWidth>innerWidth+2,news:document.querySelector('#malawi-today [data-rn-news]').childElementCount,clock:document.querySelector('#malawi-today [data-rn-field=clock]').textContent,photos:[...document.querySelectorAll('#malawi-today img')].map(i=>({src:i.getAttribute('src'),loaded:i.complete&&i.naturalWidth>0})),errors:[]}));
             console.log('QA_FINAL '+JSON.stringify({engine,...final,errors}));
             if(final.overflow||final.news<1||errors.length)throw Error('Final section checks failed '+JSON.stringify(errors));
