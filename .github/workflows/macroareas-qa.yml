@@ -1,0 +1,96 @@
+name: One-time macroarea V25 deterministic UI and map lock
+on:
+  push:
+    branches: [qa/macroareas-v13-20261224]
+permissions:
+  contents: read
+jobs:
+  macroareas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 3
+      - name: Install official Playwright
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps ${{ matrix.browser }}
+      - name: Verify macroareas on local candidate
+        env:
+          QA_ENGINE: ${{ matrix.browser }}
+        run: |
+          git show HEAD~2:index.html > baseline-qa.html
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/fm-qa-server.log 2>&1 &
+          cat > qa.cjs <<'JS'
+          const {chromium,webkit,devices}=require('playwright');
+          const areas=['mangochi-boadzulu-island','cape-maclear','liwonde-national-park','mount-mulanje','satemwa-thyolo-tea-estates','nyika-national-park','majete-wildlife-reserve','livingstonia','nkhata-bay','zomba-plateau','senga-bay','nkhotakota-wildlife-reserve','dedza-mountain'];
+          (async()=>{
+            const engine=process.env.QA_ENGINE,mobile=engine==='webkit';
+            const browser=await (mobile?webkit:chromium).launch({headless:true});
+            const ctx=await browser.newContext(mobile?{...devices['iPhone 16 Pro']}:{viewport:{width:1363,height:936}});
+            const p=await ctx.newPage(), origin='http://127.0.0.1:8765/';
+            const errors=[];let lockOK=true;p.on('pageerror',e=>errors.push(String(e)));
+            const snapshot=async(file,hash)=>{
+              const c=await browser.newContext(mobile?{...devices['iPhone 16 Pro'],serviceWorkers:'block'}:{viewport:{width:1363,height:936},serviceWorkers:'block'});
+              const page=await c.newPage();
+              if(file==='baseline-qa.html')await page.route(origin+'index.html',r=>r.fulfill({path:'baseline-qa.html',contentType:'text/html'}));
+              await page.goto(origin+'index.html'+hash,{waitUntil:'domcontentloaded',timeout:30000});
+              await page.waitForLoadState('networkidle',{timeout:9000}).catch(()=>{});
+              await page.waitForTimeout(1700);
+              const value=await page.evaluate(()=>({headings:[...document.querySelectorAll('main h1,main h2,main h3')].map(e=>e.textContent.trim()),photos:[...document.querySelectorAll('main figure[data-placement] img')].map(i=>[i.closest('figure').dataset.placement,i.getAttribute('src')]),robots:document.querySelector('meta[name=robots]')?.content}));
+              await c.close();
+              return value;
+            };
+            for(const hash of ['','#/place/likoma-island']){
+              const a=await snapshot('baseline-qa.html',hash), b=await snapshot('index.html',hash);
+              const match=JSON.stringify(a)===JSON.stringify(b);lockOK=lockOK&&match;
+              console.log('QA_LOCK '+JSON.stringify({hash,headings:a.headings.length,candidateHeadings:b.headings.length,photos:a.photos.length,candidatePhotos:b.photos.length,match}));
+              if(!match)console.log('QA_LOCK_DIFFERENCES '+JSON.stringify({hash,baselineOnly:a.headings.filter(x=>!b.headings.includes(x)),candidateOnly:b.headings.filter(x=>!a.headings.includes(x)),photoMatch:JSON.stringify(a.photos)===JSON.stringify(b.photos),firstDifferent:a.headings.findIndex((x,i)=>x!==b.headings[i]),robots:[a.robots,b.robots]}));
+            }
+            const result=[];
+            for(const id of areas){
+              try{
+                errors.length=0;
+                await p.goto(origin+'index.html#/place/'+id,{waitUntil:'domcontentloaded',timeout:30000});
+                await p.locator('.area-golden-macro').waitFor({timeout:10000});
+                await p.waitForTimeout(350);
+                await p.evaluate(()=>{for(const i of document.querySelectorAll('.area-golden-macro img')) if(i.getBoundingClientRect().width>0)i.loading='eager'});
+                await p.waitForFunction(()=>[...document.querySelectorAll('.area-golden-macro img')].filter(i=>i.getBoundingClientRect().width>0).every(i=>i.complete),null,{timeout:16000}).catch(()=>{});
+                const row=await p.evaluate(()=>{
+                  const root=document.querySelector('.area-golden-macro'), imgs=[...root.querySelectorAll('img')].filter(i=>i.getBoundingClientRect().width>0);
+                  const files=imgs.map(i=>i.getAttribute('src')).filter(Boolean);
+                  const seen=new Set(),dupes=files.filter(u=>seen.has(u)||!seen.add(u));
+                  const pins=root.querySelectorAll('#mg-map-local-canvas a,[data-map-pin]').length;
+                  return {sourceRefs:[...root.querySelectorAll('.area-original-link a')].filter(a=>a.textContent.includes('Original photograph')).length,railRefs:root.querySelectorAll('#area-places-rail [data-photo-source]').length,visiblePhotos:imgs.map(i=>({src:i.getAttribute('src'),section:i.closest('section')?.id||i.closest('header')?.className||'',alt:i.alt})),allPhotos:[...root.querySelectorAll('img[src]')].map(i=>({src:i.getAttribute('src'),section:i.closest('section')?.id||i.closest('header')?.className||'',visible:i.getBoundingClientRect().width>0})),newAssets:[...new Set([...root.querySelectorAll('img[src]')].map(i=>i.getAttribute('src')).filter(u=>u.includes('macro-v25-')))],railPhotos:root.querySelectorAll('#area-places-rail img[src]').length,inlinePhotos:root.querySelectorAll('.area-inline-gallery img[src]').length,regional:!!root.querySelector('.likoma-regional-overview svg'),detail:!!root.querySelector('[data-macro-bbox]'),title:root.querySelector('h1')?.textContent.trim(),images:imgs.length,loaded:imgs.filter(i=>i.complete&&i.naturalWidth>0).length,broken:imgs.filter(i=>!i.complete||!i.naturalWidth).map(i=>i.getAttribute('src')),duplicateURLs:[...new Set(dupes)],itineraries:root.querySelectorAll('#area-itineraries .area-itinerary').length,pins,overflow:document.documentElement.scrollWidth>innerWidth+2,robots:document.querySelector('meta[name=robots]')?.content};
+                });
+                const reset=p.locator('[data-map-zoom="reset"]').first();let resetOK=null;
+                if(await reset.count()){try{await reset.click({timeout:2500});resetOK=true}catch{resetOK=false}}
+                const gal=p.locator('.area-golden-macro .area-inline-gallery [data-area-open]:visible').first();let galleryOK=false;let galleryErr=null;if(await gal.count()){try{await gal.click({timeout:5000});const dialog=p.locator('.area-golden-macro dialog.area-dialog').first();await dialog.waitFor({state:'visible',timeout:3000});galleryOK=await dialog.evaluate(d=>d.open);await dialog.locator('[data-area-close]').click({timeout:4000});}catch(e){galleryErr=String(e).slice(0,400);}} const detail=p.locator('[data-macro-bbox]');let mapDetailOK=false;if(await detail.count()){try{await detail.locator('summary').click({timeout:3000});await p.locator('[data-macro-map-frame] iframe').waitFor({state:'attached',timeout:3000});mapDetailOK=(await p.locator('[data-macro-map-frame] iframe').getAttribute('src')).startsWith('https://www.openstreetmap.org/export/embed.html?bbox=');await detail.locator('summary').click({timeout:3000});}catch{}} row.galleryOK=galleryOK;row.galleryErr=galleryErr;row.mapDetailOK=mapDetailOK;row.id=id;row.expectedSourceRefs={"mangochi-boadzulu-island":1,"cape-maclear":3,"liwonde-national-park":4,"mount-mulanje":2,"satemwa-thyolo-tea-estates":6,"nyika-national-park":2,"majete-wildlife-reserve":1,"livingstonia":3,"nkhata-bay":5,"zomba-plateau":1,"senga-bay":8,"nkhotakota-wildlife-reserve":4,"dedza-mountain":2}[id];row.mapReset=resetOK;row.errors=[...errors];result.push(row);
+                console.log('QA_AREA '+JSON.stringify(row));
+              }catch(e){const row={id,error:String(e)};result.push(row);console.log('QA_AREA '+JSON.stringify(row))}
+            }
+            const newAssets=[...new Set(result.flatMap(r=>r.newAssets||[]))]; console.log('QA_NEW_ASSETS '+JSON.stringify(newAssets));
+            console.log('QA_RESULT '+JSON.stringify({engine,newAssets:newAssets.length,count:result.length,loaded:result.reduce((a,r)=>a+(r.loaded||0),0),images:result.reduce((a,r)=>a+(r.images||0),0),failures:result.filter(r=>r.error||r.sourceRefs!==r.expectedSourceRefs||r.overflow||r.broken?.length||r.duplicateURLs?.length||r.itineraries!==2||!r.regional||!r.detail||!r.galleryOK||!r.mapDetailOK||!r.title||!r.robots?.includes('noindex')||r.errors?.length).map(r=>r.id)}));
+            const stayChecks=[];
+            for(const [id,count] of [['mushroom-farm-eco-lodge',5],['mumbo-island-camp',1],['nkwichi-lodge',9]]){
+              errors.length=0;
+              await p.goto(origin+'index.html#/place/'+id,{waitUntil:'domcontentloaded',timeout:30000});
+              await p.waitForFunction(()=>document.querySelector('.mg-clh-gallery img[src*="v20-stay-"]'),null,{timeout:10000});
+              await p.evaluate(()=>{for(const i of document.querySelectorAll('.mg-clh-gallery img'))i.loading='eager'});
+              await p.waitForFunction(()=>[...document.querySelectorAll('.mg-clh-gallery img[src*="v20-stay-"]')].every(i=>i.complete&&i.naturalWidth>0),null,{timeout:20000}).catch(()=>{});
+              const row=await p.evaluate(()=>{const is=[...document.querySelectorAll('.mg-clh-gallery img[src*="v20-stay-"]')];return {title:document.querySelector('main h1')?.textContent.trim(),newCount:is.length,loaded:is.filter(i=>i.complete&&i.naturalWidth>0&&i.getBoundingClientRect().width>0).length,allGallery:document.querySelectorAll('.mg-clh-gallery img').length,credit:is.every(i=>i.closest('figure')?.querySelector('figcaption a[href*="flickr.com/photos"]')&&i.closest('figure')?.querySelector('figcaption a[href*="creativecommons.org/licenses"]')),distinct:new Set(is.map(i=>i.getAttribute('src'))).size,overflow:document.documentElement.scrollWidth>innerWidth+2}});
+              row.id=id;row.expected=count;row.errors=[...errors];stayChecks.push(row);console.log('QA_STAY '+JSON.stringify(row));
+            }
+            const stayOK=stayChecks.every(r=>r.newCount===r.expected&&r.loaded===r.expected&&r.distinct===r.expected&&r.credit&&!r.overflow&&!r.errors.length);
+            console.log('QA_STAY_RESULT '+JSON.stringify({engine,stayOK,stayChecks}));
+            await browser.close();
+            if(!stayOK||newAssets.length!==27||!lockOK||result.some(r=>r.error||r.sourceRefs!==r.expectedSourceRefs||r.overflow||r.broken?.length||r.duplicateURLs?.length||r.itineraries!==2||!r.regional||!r.detail||!r.galleryOK||!r.mapDetailOK||!r.title||!r.robots?.includes('noindex')||r.errors?.length))process.exitCode=1;
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+          node qa.cjs
