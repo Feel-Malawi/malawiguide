@@ -1,0 +1,19 @@
+{
+  "event_id": "africa-guide-macroarea-overview-galleries-56bedb7",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-26T15:16:28.158Z",
+  "actor": "ChatGPT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/56bedb72601b3926af31456b5493e8bfd404592a"
+  },
+  "detail": "Published all 14 gallery rails immediately after Why should you go; public DOM checks confirmed 78 photos and 78 captions, revision marker, nav and noindex on 14/14. Per-area counts: {\"mangochi-boadzulu-island\":10,\"cape-maclear\":4,\"liwonde-national-park\":3,\"mount-mulanje\":10,\"satemwa-thyolo-tea-estates\":5,\"nyika-national-park\":6,\"majete-wildlife-reserve\":6,\"livingstonia\":2,\"nkhata-bay\":8,\"zomba-plateau\":7,\"senga-bay\":6,\"nkhotakota-wildlife-reserve\":3,\"dedza-mountain\":5,\"likoma-island\":3}. Initial responsive simulation and lightbox tested; final physical iPhone and full visual image audit not certified. Reused existing assets, relocated secondary photos, omitted ambiguous images. Budget EUR 0, HERO/UI locks preserved, no new services. HQ projection sync pending due to existing failing HQ checks.",
+  "state_after": "PARTIAL",
+  "idempotency_key": "africa-guide-overview-56bedb7",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/51966337524",
+    "https://feelmalawi.com/"
+  ],
+  "next_action": "Optional enrichment of short galleries with exact, authorized photographs; verify physical iPhone and HQ projection."
+}
