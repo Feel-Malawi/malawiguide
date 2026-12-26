@@ -88,9 +88,7 @@ body[data-fm-static="legal"] main h1{color:var(--sp-dark);font-size:clamp(32px,5
 html:has(link[rel="canonical"][href$="/flora.html"]) body[data-fm-static][data-fm-ui-palette="mountains"]{--fm-tribal-art:url("tribal/flora.svg");}
 /* Chapter headings only, not repeated accommodation cards, gallery credits or navigation. */
 :is(#app[data-fm-subpage]:not([data-fm-subpage="home"]),body[data-fm-static]) :where(.wrap,.v5chapter,.mg7-article-text,.fm-m-wrap,.chapter,main,article) > h2:not(:where(.card *,figure *,nav *,[role="dialog"] *))::after {
-  content:"";display:block;width:var(--fm-tribal-width);max-width:100%;height:auto;aspect-ratio:320/144;
-  margin-block:12px 16px;background-image:var(--fm-tribal-art);background-position:left center;background-repeat:no-repeat;background-size:contain;
-  pointer-events:none;
+  content:none;display:none;background-image:none;
 }
 /* Quiet visual markers on administrative/legal pages. */
 body[data-fm-static="legal"]{--fm-tribal-width:76px;--fm-tribal-art:url("tribal/pattern.svg");}
@@ -107,8 +105,7 @@ body[data-fm-static]:not([data-fm-static="legal"]) h1:not(:where(nav *,figure *,
 #app[data-fm-subpage]:not([data-fm-subpage="home"]) h1:not(:where(nav *,figure *,[role="dialog"] *))::after,
 body[data-fm-static] :where(section,.head,.intro,.atlas-copy,.featurecopy,.forms-guide) > h2:not(:where(.card *,figure *,nav *,[role="dialog"] *))::after,
 #app[data-fm-subpage]:not([data-fm-subpage="home"]) section > h2:not(:where(.card *,figure *,nav *,[role="dialog"] *))::after{
-  content:"";display:block;width:var(--fm-tribal-width);max-width:100%;height:auto;aspect-ratio:320/144;
-  margin-block:12px 16px;background-image:var(--fm-tribal-art);background-position:left center;background-repeat:no-repeat;background-size:contain;pointer-events:none;
+  content:none;display:none;background-image:none;
 }
 /* Art on dark hero panels has its own restrained paper ground, not a text overlay. */
 #app[data-fm-subpage]:not([data-fm-subpage="home"]) :is(.subhead,.mg7-article-intro,.article-head .copy,.fm-m-hero) h1::after,
@@ -129,8 +126,7 @@ body[data-fm-static][data-fm-ui-palette="culture"] .heritage-timeline .years a b
 
 /* Giving Back renders a nested h2 rather than h1, and is shared with the home layout. */
 #app[data-fm-subpage="giving-back"] #fm-giving-title::after{
-  content:"";display:block;width:var(--fm-tribal-width);max-width:100%;height:auto;aspect-ratio:320/144;
-  margin-block:12px 16px;background-image:var(--fm-tribal-art);background-position:left center;background-repeat:no-repeat;background-size:contain;pointer-events:none;
+  content:none;display:none;background-image:none;
 }
 @media print{#app[data-fm-subpage="giving-back"] #fm-giving-title::after{display:none!important;}}
 
@@ -286,3 +282,6 @@ body[data-fm-static="journal"] .fm-journal-list>.card h3{font-size:clamp(25px,3v
  body[data-fm-static="journal"] .fm-journal-list>.card:nth-child(n){grid-column:span 12}
  body[data-fm-static="journal"] .fm-journal-photo-hero img{aspect-ratio:4/3}
 }
+
+/* Owner-approved removal of purely decorative inline artwork; factual diagrams, maps, photography and typography remain unchanged. */
+body[data-fm-static] :is(svg[data-fm-inline-art="tribal-v1"],svg[data-fm-inline-art="vocabulary-v1"],.fm-vocabulary-art){visibility:hidden!important;}
