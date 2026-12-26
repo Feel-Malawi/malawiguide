@@ -1,0 +1,33 @@
+{
+  "event_id": "africa-guide-editorial-tone-12-macroareas-20261226-c86d3fc",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-26T05:11:43.886Z",
+  "actor": "Project operator / editorial recovery",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/c86d3fca51f5b83eb7be14a966da0e2130f877ff"
+  },
+  "idempotency_key": "africa-guide-editorial-tone-12-macroareas-20261226-c86d3fc",
+  "state_after": "EDITORIAL_TONE_RELEASED_LIVE_VERIFIED",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/51901006291",
+    "https://feelmalawi.com/index.html?v=c86d3fc#/place/cape-maclear",
+    "https://github.com/mconforzi/HQ/blob/main/registry/project-events/ai-hq/africa-guide-final-sprint-national-repository-owner-20261226.json"
+  ],
+  "detail": {
+    "scope": "12 macroareas excluding Likoma and Mangochi; 12 introductions and 60 existing editorial cards rewritten",
+    "decision_gate": "PASS; final-sprint owner decision 20261226",
+    "source_readback": "Exact candidate content verified; all non-text fields and remainder of index unchanged; protected area objects equal",
+    "deployment": "success",
+    "desktop_live": "12/12 routes confirmed with a revised heading and rendered destination title; all noindex,nofollow",
+    "photo_layout": "Existing image assignments, UI, hero and code unchanged; separate exact subject-photo review remains",
+    "budget_eur": 0,
+    "new_services": 0,
+    "timing_os": "HOLD; no modification",
+    "mobile": "Physical iPhone not verified",
+    "existing_qa": "Earlier V35 failure isolated to QA branch; no new failure notifications for this release",
+    "sync_in": "Read canonical linkage, owner decision and latest receipts; preflight passed. No separate pre-write event persisted."
+  },
+  "next_action": "Independent comprehensive attraction discovery and exact photographic reconciliation in existing pipeline; preserve protected pages."
+}
