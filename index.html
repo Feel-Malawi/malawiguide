@@ -1325,12 +1325,11 @@ function renderArea(m,d){
    const overview=article.querySelector('#area-overview');
    if(overview){
     const picks=['cape-provider-mumbo-bridge','cape-mumbo-rock-chalet','cape-provider-pumulani-pool','cape-chembe-lake','cape-thumbi-snorkel','cape-provider-domwe-kayaks','cape-fat-veranda','cape-provider-pumulani-sunset'];
-    const wrap=doc.createElement('div');wrap.className='area-wrap cape-overview-photos';
-    const rail=doc.createElement('div');rail.className='likoma-direct-gallery likoma-inline-gallery';rail.setAttribute('role','region');rail.setAttribute('aria-label','Cape Maclear highlights photographs');rail.tabIndex=0;
+    const rail=doc.createElement('div');rail.className='likoma-direct-gallery likoma-inline-gallery fm-overview-gallery';rail.setAttribute('role','region');rail.setAttribute('aria-label','Cape Maclear highlights photographs');rail.tabIndex=0;
     const candidates=[...article.querySelectorAll('.likoma-inline-gallery .area-gallery-item')];const affected=new Set();
     for(const id of picks){const item=candidates.find(el=>el.querySelector('figure[data-placement]')?.dataset.placement==='place/cape-maclear/editorial/'+id);if(!item)continue;affected.add(item.parentElement);rail.append(item);}
     for(const group of affected){if(!group.querySelector('.area-gallery-item'))group.hidden=true;}
-    if(rail.children.length){wrap.append(rail);overview.after(wrap);}
+    if(rail.children.length){overview.append(rail);}
    }
    const signature=article.querySelector('#area-signature'), moreStays=article.querySelector('#area-stay');
    const fatRail=signature?.querySelector('.mg7-stay-rail');if(fatRail){const tile=doc.createElement('article');tile.className='mg7-destination mg7-stay-tile';tile.dataset.stayGuide=d.path('place/cape-fat-monkeys-lodge');tile.dataset.stayName='Fat Monkeys';tile.dataset.staySource='https://fatmonkeysmw.com/bar.html';const visual=d.photo('hybrid:cape-fat-cover');tile.innerHTML=visual+'<div class="fm-signature-fallback" hidden><p>Beachfront rooms, bar and restaurant.</p></div><a class="mg7-destination-link" href="'+E(tile.dataset.stayGuide)+'"><small>CAPE MACLEAR BEACH</small><h3>Fat Monkeys</h3><span aria-hidden="true">↗</span></a>';if(usable(visual))fatRail.insertBefore(tile,fatRail.querySelector('.fm-stay-all-card'));}
