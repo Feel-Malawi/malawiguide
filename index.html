@@ -1237,7 +1237,7 @@ function renderArea(m,d){
     for(const alt of selected){
      const im=[...article.querySelectorAll('.area-gallery-item figure.photo img')].find(x=>x.alt===alt);
      const item=im?.closest('.area-gallery-item');if(!item)continue;
-     const previous=item.parentElement;item.classList.add('likoma-selected-item');if(Number(im.getAttribute('height'))>Number(im.getAttribute('width')))item.classList.add('fm-overview-portrait');
+     const previous=item.parentElement;item.classList.add('likoma-selected-item');if(Number(im.getAttribute('height'))>Number(im.getAttribute('width')))item.classList.add('fm-overview-portrait');const fig=im.closest('figure.photo');for(const [k,v] of [['height','var(--fm-overview-height)'],['aspect-ratio','auto'],['max-height','none'],['min-height','0'],['width','100%']])fig.style.setProperty(k,v,'important');for(const [k,v] of [['height','100%'],['width','100%'],['object-fit','cover'],['object-position','center']])im.style.setProperty(k,v,'important');
      const button=item.querySelector('[data-area-open]');if(button){button.dataset.areaOpen=String(rail.children.length);button.textContent='↗';button.setAttribute('aria-label','Open photograph '+(rail.children.length+1));}
      rail.append(item);if(previous&&!previous.querySelector('.area-gallery-item'))previous.remove();
     }
