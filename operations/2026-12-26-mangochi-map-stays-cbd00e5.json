@@ -1,0 +1,35 @@
+{
+  "event_id": "africa-guide-mangochi-map-stays-20261226-cbd00e5",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-26T10:32:05.734Z",
+  "actor": "Project operator / Mangochi editorial",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/cbd00e5b37e7527f694bf550ada623ba788db413"
+  },
+  "idempotency_key": "africa-guide-mangochi-map-stays-20261226-cbd00e5",
+  "state_after": "IN_PROGRESS",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/51934189369",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/51934931850",
+    "https://feelmalawi.com/?audit=cbd00e5#/place/mangochi-boadzulu-island"
+  ],
+  "detail": {
+    "scope": "Mangochi only, editorial and map updates; all photo source rows retained",
+    "decision_gate": "PASS limited scope, photo replacement BLOCKED",
+    "website_commits": [
+      "456e4eb9b9cd25a497c1b1ebdb506d0f8b1e24fe",
+      "cbd00e5b37e7527f694bf550ada623ba788db413"
+    ],
+    "deployment": "Build and deploy jobs completed successfully on both runs",
+    "live": "Nanchengwa Lodge, Zaburi Beach and Mlambe Golf Course visible; one map, 12 tiles and 11 marker icons verified in first release; 65 photo figcaptions; no multi-image editorial cover detected",
+    "mobile": "393px responsive wrapper on previous release; portrait 338 x 450.7px, no horizontal overflow; physical iPhone not tested",
+    "remaining": "15 editorial articles have no explicit cover assignment; three recovered owner-uploaded eagle examples not published pending provenance and explicit technical authorization; complete exact source/rights qualification and gallery coverage.",
+    "budget_eur": 0,
+    "new_services": 0,
+    "noindex": true,
+    "timing_os": "HOLD; unchanged"
+  },
+  "next_action": "Await explicit photo scope override and provenance confirmation; qualify exact matched photographs including Makokola, other properties, birds and activity covers."
+}
