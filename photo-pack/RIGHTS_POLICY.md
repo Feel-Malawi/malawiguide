@@ -30,6 +30,10 @@ Reuse the existing Likoma hybrid mechanism across the Signature Stay collection:
 5. Official permitted embeds, without defeating access or framing restrictions; check privacy/consent.
 6. Source links only when reproduction rights are not established. Do not substitute unrelated locations or synthetic imagery for documentary property photography.
 
+### Introductory macroarea highlights — owner direction 26 December 2026
+
+The owner explicitly accepts repeated photographs in the introductory gallery immediately after “Why you should go”, including when fewer than ten suitable photographs are available. This is a narrow exception to the one-placement rule: reuse an already released, location-accurate photograph as a single-image preview of its existing editorial placement, with the same original source and licence credit. Never duplicate a binary, repeat the same photograph within one introductory gallery, reuse unresolved rights material, remove existing primary photographs, or change hero/UI locks. Each gallery container holds exactly one photograph. Ten remains the editorial target, not a reason to fill with inaccurate or inferior material. Other galleries, social and all rights requirements remain unchanged.
+
 ## Microcredits
 
 Keep existing credit element and CSS. Supply identified creator or honestly labelled archive/source, clickable original source, applicable licence and modifications, and title via the source link or expanded credit record. Do not claim a business is the photographer without evidence. Distinguish AI-assisted images, archival/context images and unknown locations. For existing material with unresolved provenance, flag it in the source inventory; do not extend/reuse it in new placements before resolution. A claim of authorship, waiver or licence must be evidence-based.

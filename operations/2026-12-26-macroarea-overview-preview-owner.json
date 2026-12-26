@@ -1,0 +1,21 @@
+{
+  "event_id": "africa-guide-macroarea-overview-preview-owner-20261226",
+  "project_id": "africa-guide",
+  "event_type": "DECISION_RECORDED",
+  "occurred_at": "2026-12-26T16:54:47.830Z",
+  "actor": "Project operator recording direct owner reply",
+  "source": {
+    "kind": "PROJECT_CHAT",
+    "ref": "SIDE. Africa guide / 26 December 2026 — introductory macroarea photo galleries"
+  },
+  "detail": {
+    "owner_statement": "Mi vanno bene ripetute anche se non arrivano a 10 va bene lo stesso ma una immagine a contenitore",
+    "scope": "Accept already released same-macroarea preview reuse only; no duplicates within a rail, one image per container, no additional binary, credits and rights unchanged, target ten but no low-quality padding."
+  },
+  "state_after": "OWNER_APPROVED_SCOPE",
+  "idempotency_key": "africa-guide-macroarea-overview-preview-owner-20261226",
+  "evidence_refs": [
+    "Direct user reply to scoped question in SIDE. Africa guide conversation",
+    "https://github.com/Feel-Malawi/malawiguide/blob/main/photo-pack/RIGHTS_POLICY.md"
+  ]
+}
