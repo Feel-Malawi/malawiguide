@@ -625,6 +625,10 @@ body[data-header-state=transparent] #mg-live-bar{transform:none;opacity:1;pointe
 #app button.area-gallery-open[data-area-open]::before,#app button.area-gallery-open[data-area-open]::after{content:none!important;display:none!important}
 #app .area-gallery-item:has(button.area-gallery-open:focus-visible) figure.photo{outline:3px solid #ad8150!important;outline-offset:-3px}
 #app .area-gallery-item:has(button.area-gallery-open:not([hidden])) figure.photo img{cursor:zoom-in}
+</style><style id="fm-compact-grey-credits">
+#app .photo .credit,#app .mg7-home figure.photo figcaption.credit,#app .fm-area-v2 #area-overview .fm-overview-gallery figure.photo figcaption.credit,#app .mg-opening-credit,#app .mg7-hero-credit,#app .mg74-credit,#app .mg76-source,#app .mg73-still-credit{color:#b8b8b8!important}
+#app .fm-m-credit,#app [data-area-id="likoma-island"] .area-likoma-failed .credit,#app .credits-grid p{color:#747474!important}
+#app :is(.credit,.mg-opening-credit,.mg7-hero-credit,.mg74-credit,.mg76-source,.mg73-still-credit,.fm-m-credit,.credits-grid) a{color:inherit!important}
 </style></head><body data-header-state="white"><a class="skip" href="#app">Skip to content</a><header class="top"><div id="brand"></div><nav aria-label="Main navigation"></nav><div class="tools"><a class="iconbtn" href="#/discover" aria-label="Search destinations">⌕</a><a class="iconbtn" href="#/saved" aria-label="Saved places">♡<sup id="savedcount" style="font-size:9px"></sup></a><button class="menu-btn" id="menuBtn" aria-controls="overlay" aria-expanded="false">Menu <i aria-hidden="true"></i></button></div></header><div id="mg74-interest-menu"></div><div id="overlay" class="nav-overlay" aria-hidden="true" inert role="dialog" aria-label="Navigation"></div><main id="app" tabindex="-1"></main><footer class="footer" id="footer"></footer><div id="mg7-mobile-nav"></div><dialog id="photo-dialog" aria-label="Photograph detail"></dialog><div class="toast" id="toast" role="status"></div><script>
 const base='https://www.malawitourism.com/',tour=base+'touring-malawi/',stay=base+'accommodation/';
 const raw=`Cape Maclear|Lake|South|Fishing villages, island scenery and UNESCO-listed Lake Malawi National Park (inscribed 1984).|https://whc.unesco.org/en/list/289/
@@ -2490,4 +2494,39 @@ function fmMusicExplore(){const d=fmMusicExploreData;return '<section class="fm-
 render();
 refreshEditorial();
 
-</script><script id="fm-qa-viewport">(()=>{const q=new URLSearchParams(location.search),w=Number(q.get('fm-qa-width'));if(![393,430,768].includes(w))return;const id=q.get('fm-qa-area');if(!/^[a-z0-9-]+$/.test(id||''))return;const f=document.createElement('iframe');f.title='Responsive QA viewport';f.src=location.pathname+'?fm-qa-inner='+w+(id==='mangochi-boadzulu-island'?'&fm-qa-rev='+encodeURIComponent(new URLSearchParams(location.search).get('v')||'mangochi'):'')+'#/place/'+id;f.style.cssText='position:fixed;top:8px;left:50%;transform:translateX(-50%);width:'+w+'px;height:852px;border:0;background:white;z-index:2147483647;';document.body.append(f);})();</script></body></html>
+</script><script id="fm-qa-viewport">(()=>{const q=new URLSearchParams(location.search),w=Number(q.get('fm-qa-width'));if(![393,430,768].includes(w))return;const id=q.get('fm-qa-area');if(!/^[a-z0-9-]+$/.test(id||''))return;const f=document.createElement('iframe');f.title='Responsive QA viewport';f.src=location.pathname+'?fm-qa-inner='+w+(id==='mangochi-boadzulu-island'?'&fm-qa-rev='+encodeURIComponent(new URLSearchParams(location.search).get('v')||'mangochi'):'')+'#/place/'+id;f.style.cssText='position:fixed;top:8px;left:50%;transform:translateX(-50%);width:'+w+'px;height:852px;border:0;background:white;z-index:2147483647;';document.body.append(f);})();</script><script id="fm-compact-grey-credit-render">(function(){
+const selector='figcaption.credit,.photo .credit,.mg-opening-credit,.mg7-hero-credit,.mg74-credit,.mg76-source,.mg73-still-credit,.fm-m-credit';
+function shorten(t){return t
+ .replace(/\bPhotography\s*·\s*/gi,'')
+ .replace(/^\s*Archive\s*·\s*/i,'')
+ .replace(/Conforzi\s*·?\s*property archive/gi,'Conforzi archive')
+ .replace(/photographer not specified/gi,'photographer unknown')
+ .replace(/\s*·\s*Original source(?=\s*(?:·|$))/gi,'')
+ .replace(/\s*·\s*Archive image(?=\s*(?:·|$))/gi,'')
+ .replace(/display crop where applicable/gi,'crop if applicable')
+ .replace(/display crop only/gi,'cropped')
+ .replace(/display crop/gi,'cropped')
+ .replace(/reuse rights not independently verified/gi,'rights unverified')
+ .replace(/\s*·\s*(?:Original (?:source|owner-supplied|owner-site)|Downloaded|Uploaded) JPEG preserved without editing(?:; no generated content)?\.?/gi,'')
+ .replace(/Resized if necessary and encoded WebP; no generated content or upscaling(?:; source license retained)?/gi,'WebP; resized if needed')
+ .replace(/Resized if necessary and encoded WebP; no upscaling or generated content(?:; source license retained)?/gi,'WebP; resized if needed')
+ .replace(/Resized and encoded WebP; no upscaling/gi,'resized WebP')
+ .replace(/Resized and re-encoded WebP/gi,'resized WebP')
+ .replace(/Standard source derivative; converted to WebP; no generated content/gi,'WebP derivative')
+ .replace(/Published Commons version, cropped/gi,'Commons crop')
+ .replace(/\s*·\s*cropped\s*·\s*Commons crop/gi,' · Commons crop')
+ .replace(/; exact location not verified/gi,' · location unverified');
+}
+function compact(el){
+ if(el.hasAttribute('data-fm-full-credit'))return;
+ const full=el.textContent.trim();if(!full)return;
+ el.setAttribute('data-fm-full-credit',full);
+ if(!el.hasAttribute('title'))el.title=full;
+ const walker=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);let nodes=[],n;
+ while(n=walker.nextNode())nodes.push(n);
+ for(const node of nodes)node.nodeValue=shorten(node.nodeValue);
+}
+function visit(el){if(el.nodeType!==1)return;if(el.matches(selector))compact(el);el.querySelectorAll(selector).forEach(compact);}
+function start(){visit(document.body);new MutationObserver(records=>{for(const r of records)for(const n of r.addedNodes)visit(n)}).observe(document.body,{childList:true,subtree:true});}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
+})();</script></body></html>
