@@ -1,0 +1,262 @@
+{
+  "event_id": "africa-guide-cape-maclear-photo-source-recheck-20261226-cb306f2",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-26T16:54:52.148333+00:00",
+  "actor": "ChatGPT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/cb306f291e19a0a34037c09012251104fa4697ff"
+  },
+  "task_id": "cape-maclear-residual-photo-and-hq-review",
+  "idempotency_key": "africa-guide-cape-maclear-photo-source-recheck-20261226-cb306f2",
+  "detail": {
+    "scope": "Cape Maclear only",
+    "status": "PARTIAL_VERIFIED",
+    "records_total": 114,
+    "recorded_license_source_rechecked": 30,
+    "provider_reference_rights_unverified": 69,
+    "other_unresolved_source_only": 15,
+    "license_records": [
+      {
+        "id": "v32-cape-dugouts",
+        "source": "https://commons.wikimedia.org/wiki/File:Dugouts_on_Lake_Malawi.jpg",
+        "license": "CC BY-SA 4.0",
+        "recorded_author": "Hans Hillewaert",
+        "verification": "source_page_creative_commons_link"
+      },
+      {
+        "id": "v32-cape-fish-eagle",
+        "source": "https://commons.wikimedia.org/wiki/File:Fish_Eagle,_Cape_McLear,_Malawi_(2499267744).jpg",
+        "license": "CC BY-SA 2.0",
+        "recorded_author": "Joachim Huber",
+        "verification": "source_page_creative_commons_link"
+      },
+      {
+        "id": "v32-cape-sunset",
+        "source": "https://commons.wikimedia.org/wiki/File:Sunset_at_Cape_Macclear_(Malawi).jpg",
+        "license": "CC BY-SA 4.0",
+        "recorded_author": "Hans Hillewaert",
+        "verification": "source_page_creative_commons_link"
+      },
+      {
+        "id": "hybrid-underwater-colour",
+        "source": "https://commons.wikimedia.org/wiki/File:Cichlids_in_the_wild_-_DSCN1965.jpg",
+        "license": "CC BY 2.0",
+        "recorded_author": "Lars Plougmann",
+        "verification": "source_page_creative_commons_link"
+      },
+      {
+        "id": "hybrid-domwe-island-meets-bush",
+        "source": "https://commons.wikimedia.org/wiki/File:ISS023-E-35148_-_View_of_Malawi_-_Lake_Malawi_-_Kasankha_Bay_-_Nkhunguni_Peninsula_-_Chembe_-_Domwe_Island_-_town_Monkey_Bay_-_Linthipe_river_%28cropped%29.jpg",
+        "license": "Public domain (NASA)",
+        "recorded_author": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center · NASA",
+        "verification": "commons_public_domain_license_template"
+      },
+      {
+        "id": "v14-3eb94f4b269274",
+        "source": "https://commons.wikimedia.org/wiki/File:Mumbo_Island_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "recorded_author": "Akerbeltz",
+        "verification": "source_page_creative_commons_link"
+      },
+      {
+        "id": "v14-eab7690d79752e",
+        "source": "https://commons.wikimedia.org/wiki/File:Copadichromis_cf._azureus.jpg",
+        "license": "CC BY-SA 4.0",
+        "recorded_author": "Hans Hillewaert",
+        "verification": "source_page_creative_commons_link"
+      },
+      {
+        "id": "v14-365b333fca2b31",
+        "source": "https://commons.wikimedia.org/wiki/File:Cape_McLear,_Malawi_(2499273862).jpg",
+        "license": "CC BY-SA 2.0",
+        "recorded_author": "Joachim Huber  from Switzerland",
+        "verification": "source_page_creative_commons_link"
+      },
+      {
+        "id": "v15-e2c7d48e605c1b",
+        "source": "https://commons.wikimedia.org/wiki/File:ISS023-E-35132_-_View_of_Malawi_-_Chembe_-_Lake_Malawi_-_Cape_Maklear_(cropped).jpg",
+        "license": "Public domain",
+        "recorded_author": "Earth Science and Remote Sensing Unit ,   Lyndon B. Johnson Space Center",
+        "verification": "commons_public_domain_license_template"
+      },
+      {
+        "id": "v18-95ef6d59fa3b85",
+        "source": "https://commons.wikimedia.org/wiki/File:Haliaeetus_vocifer_-Cape_Maclear,_Malawi_-fishing-8.jpg",
+        "license": "CC BY-SA 2.0",
+        "recorded_author": "Joachim Huber",
+        "verification": "source_page_creative_commons_link"
+      },
+      {
+        "id": "v22-c593192b39d55c",
+        "source": "https://www.flickr.com/photos/48539981@N03/6092025095",
+        "license": "CC BY 2.0",
+        "recorded_author": "Felix Dance",
+        "verification": "source_page_creative_commons_link"
+      },
+      {
+        "id": "v22-1bba6c0c3ad1bb",
+        "source": "https://www.flickr.com/photos/86657422@N00/2892118956",
+        "license": "CC BY 2.0",
+        "recorded_author": "SarahDepper",
+        "verification": "source_page_creative_commons_link"
+      },
+      {
+        "id": "v23-bebe20aed6db36",
+        "source": "https://commons.wikimedia.org/wiki/File:Epomophorus_wahlbergi.jpg",
+        "license": "CC BY-SA 4.0",
+        "recorded_author": "Hans Hillewaert",
+        "verification": "source_page_creative_commons_link"
+      },
+      {
+        "id": "v23-15df8bf60b14a5",
+        "source": "https://commons.wikimedia.org/wiki/File:Trying_out_a_new_dugout.jpg",
+        "license": "CC BY-SA 4.0",
+        "recorded_author": "Hans Hillewaert",
+        "verification": "source_page_creative_commons_link"
+      },
+      {
+        "id": "v23-7217daee7968ad",
+        "source": "https://commons.wikimedia.org/wiki/File:Cape_McLear,_Malawi_(2499271326).jpg",
+        "license": "CC BY-SA 2.0",
+        "recorded_author": "Joachim Huber  from Switzerland",
+        "verification": "source_page_creative_commons_link"
+      },
+      {
+        "id": "v23-aea5702ec0ed7b",
+        "source": "https://commons.wikimedia.org/wiki/File:Dugout_canoe.jpg",
+        "license": "CC BY-SA 4.0",
+        "recorded_author": "Hans Hillewaert",
+        "verification": "source_page_creative_commons_link"
+      },
+      {
+        "id": "v25-839829d21ad445",
+        "source": "https://commons.wikimedia.org/wiki/File:Cape_McLear,_Malawi_(2498435659).jpg",
+        "license": "CC BY-SA 2.0",
+        "recorded_author": "Joachim Huber  from Switzerland",
+        "verification": "source_page_creative_commons_link"
+      },
+      {
+        "id": "v25-84e8f4569948dc",
+        "source": "https://commons.wikimedia.org/wiki/File:Sailing_boat_at_Cape_Maclear,_Malawi,_(s.d.)_(imp-cswc-GB-237-CSWC47-LS5-1-011).jpg",
+        "license": "Public domain",
+        "recorded_author": "Unknown author Unknown author",
+        "verification": "commons_public_domain_license_template"
+      },
+      {
+        "id": "v31-c8eef4b1524838",
+        "source": "https://commons.wikimedia.org/wiki/File:Lake_Malawi_-_Cape_Maclear_-_Thumbi_Island_Sunset.jpg",
+        "license": "CC0 1.0",
+        "recorded_author": "Andrew Whalley",
+        "verification": "source_page_creative_commons_link"
+      },
+      {
+        "id": "v31-c5c36fcb81b5fa",
+        "source": "https://www.inaturalist.org/observations/248654009",
+        "license": "CC BY-SA",
+        "recorded_author": "Tony Rebelo",
+        "verification": "inaturalist_api_photo_license_code_and_attribution"
+      },
+      {
+        "id": "v31-78e1b1ef4f29f7",
+        "source": "https://www.inaturalist.org/observations/248654107",
+        "license": "CC BY-SA",
+        "recorded_author": "Tony Rebelo",
+        "verification": "inaturalist_api_photo_license_code_and_attribution"
+      },
+      {
+        "id": "cape-beach-music-2017",
+        "source": "https://commons.wikimedia.org/wiki/File:Young_Boys_Band_Westlife.jpg",
+        "license": "CC BY-SA 4.0",
+        "recorded_author": "Noah Dean Jordan",
+        "verification": "source_page_creative_commons_link"
+      },
+      {
+        "id": "cape-granite-tree-2007",
+        "source": "https://commons.wikimedia.org/wiki/File:Cape_McLear,_Malawi_(2498445835).jpg",
+        "license": "CC BY-SA 2.0",
+        "recorded_author": "Joachim Huber",
+        "verification": "source_page_creative_commons_link"
+      },
+      {
+        "id": "cape-beach-cove-2007",
+        "source": "https://commons.wikimedia.org/wiki/File:Cape_McLear,_Malawi_(2499280818).jpg",
+        "license": "CC BY-SA 2.0",
+        "recorded_author": "Joachim Huber",
+        "verification": "source_page_creative_commons_link"
+      },
+      {
+        "id": "cape-mission-archive",
+        "source": "https://commons.wikimedia.org/wiki/File:Derelict_Mission_House_at_Cape_Maclear,_Malawi,_(s.d.)_(imp-cswc-GB-237-CSWC47-LS5-1-024).jpg",
+        "license": "Public domain",
+        "recorded_author": "Unknown photographer · Centre for the Study of World Christianity, University of Edinburgh; USC Libraries",
+        "verification": "commons_public_domain_license_template"
+      },
+      {
+        "id": "cape-tree-hyrax-1989",
+        "source": "https://commons.wikimedia.org/wiki/File:Dendrohyrax_arboreus.jpg",
+        "license": "CC BY-SA 3.0",
+        "recorded_author": "Hans Hillewaert",
+        "verification": "source_page_creative_commons_link"
+      },
+      {
+        "id": "cape-cichlids-enhanced",
+        "source": "https://commons.wikimedia.org/wiki/File:Cichlids_in_Lake_Malawi_-_enhanced.jpg",
+        "license": "CC BY 2.0",
+        "recorded_author": "Lars Plougmann; colour editing: Oliversvedman",
+        "verification": "source_page_creative_commons_link"
+      },
+      {
+        "id": "cape-mbuna-mitande-2010",
+        "source": "https://commons.wikimedia.org/wiki/File:Mitande_Rocks_mbuna.jpg",
+        "license": "CC BY-SA 2.0",
+        "recorded_author": "Alexandra Tyers",
+        "verification": "source_page_creative_commons_link"
+      },
+      {
+        "id": "cape-mbuna-thumbi-west-2010",
+        "source": "https://commons.wikimedia.org/wiki/File:Thumbi_West_mbuna.jpg",
+        "license": "CC BY-SA 2.0",
+        "recorded_author": "Alexandra Tyers",
+        "verification": "source_page_creative_commons_link"
+      },
+      {
+        "id": "cape-washing-shore-2012",
+        "source": "https://commons.wikimedia.org/wiki/File:Washing_time_at_Lake_Malawi.jpg",
+        "license": "CC BY-SA 4.0",
+        "recorded_author": "Hans Hillewaert",
+        "verification": "source_page_creative_commons_link"
+      }
+    ],
+    "restaurant_sources": [
+      {
+        "name": "Sangalala Focal Point",
+        "source": "https://www.247malawi.com/cape-maclear-unites-music-and-environmental-conservation/",
+        "status": "SOURCE_ONLY; event coverage, no established venue photo reuse"
+      },
+      {
+        "name": "ZATHU Cape Community Kitchen & Bar",
+        "source": "https://a-goal.org/zathu_cape_community_kitchenbar/",
+        "additional_original_photo_evidence": "https://a-goal.org/wp-content/uploads/2023/08/%E3%80%90%E4%BF%AE%E6%AD%A3%E7%89%88%E3%80%912022%E5%B9%B4%E5%BA%A6%E4%BA%8B%E6%A5%AD%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=15",
+        "status": "SOURCE_ONLY; no reuse permission established"
+      },
+      {
+        "name": "Froggies at Cape Mac Lodge",
+        "source": "https://www.travelmalawiguide.com/listing/cape-mac-lodge-the-froggies-restaurant/",
+        "status": "SOURCE_ONLY; original venue gallery, reuse not established"
+      }
+    ],
+    "hq_sync": "BLOCKED: malformed Mangochi reports in HQ event directory (at least 6fe28e6 and cc1dfabe). Preserve untouched; no false sync.",
+    "outreach": 0,
+    "new_paid_resources": 0,
+    "site_changes": "none in this audit; existing published page and protected branches retained",
+    "limits": "Source license category check only, not a new rights certification, not all author names independently matched, and no new publication rights claimed."
+  },
+  "evidence_refs": [
+    "https://feelmalawi.com/#/place/cape-maclear",
+    "https://github.com/mconforzi/HQ/actions/runs/51965407216",
+    "https://a-goal.org/wp-content/uploads/2023/08/%E3%80%90%E4%BF%AE%E6%AD%A3%E7%89%88%E3%80%912022%E5%B9%B4%E5%BA%A6%E4%BA%8B%E6%A5%AD%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=15"
+  ],
+  "next_action": "Retain source-only cards until authentic permitted photographs become available; repair malformed HQ data separately with owner-authorized canonical integrity gate."
+}
