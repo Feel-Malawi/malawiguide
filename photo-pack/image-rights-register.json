@@ -150,7 +150,7 @@
     {
       "page": "journal/lake-malawi-living-world-2026-12-04/index.html",
       "role": "static_page",
-      "literal_image_tags": 0,
+      "literal_image_tags": 1,
       "excluded_nonphotographic_or_unresolved_literal": 0,
       "loose_image_tags": 0,
       "dynamic_render_qa_required": false
@@ -158,7 +158,7 @@
     {
       "page": "journal/mulanje-beyond-the-summit-2026-12-04/index.html",
       "role": "static_page",
-      "literal_image_tags": 0,
+      "literal_image_tags": 1,
       "excluded_nonphotographic_or_unresolved_literal": 0,
       "loose_image_tags": 0,
       "dynamic_render_qa_required": false
@@ -166,7 +166,7 @@
     {
       "page": "journal/music-a-country-in-rhythm/index.html",
       "role": "static_page",
-      "literal_image_tags": 0,
+      "literal_image_tags": 1,
       "excluded_nonphotographic_or_unresolved_literal": 0,
       "loose_image_tags": 0,
       "dynamic_render_qa_required": false
@@ -174,7 +174,7 @@
     {
       "page": "journal/music-dance-and-community/index.html",
       "role": "static_page",
-      "literal_image_tags": 0,
+      "literal_image_tags": 1,
       "excluded_nonphotographic_or_unresolved_literal": 0,
       "loose_image_tags": 0,
       "dynamic_render_qa_required": false
@@ -190,7 +190,7 @@
     {
       "page": "journal/music-instruments/index.html",
       "role": "static_page",
-      "literal_image_tags": 0,
+      "literal_image_tags": 1,
       "excluded_nonphotographic_or_unresolved_literal": 0,
       "loose_image_tags": 0,
       "dynamic_render_qa_required": false
@@ -214,7 +214,7 @@
     {
       "page": "journal/nyika-beyond-the-view-2026-12-01/index.html",
       "role": "static_page",
-      "literal_image_tags": 0,
+      "literal_image_tags": 1,
       "excluded_nonphotographic_or_unresolved_literal": 0,
       "loose_image_tags": 0,
       "dynamic_render_qa_required": false
@@ -265,14 +265,19 @@
     },
     {
       "map": "mgPhotoIntegrityExtraV7",
-      "equal": true,
-      "missing_on_one_side": [],
+      "equal": false,
+      "missing_on_one_side": [
+        "blantyre-card"
+      ],
       "different_values": []
     },
     {
       "map": "mgOwnerPhotoV7",
-      "equal": true,
-      "missing_on_one_side": [],
+      "equal": false,
+      "missing_on_one_side": [
+        "activities",
+        "mangochi"
+      ],
       "different_values": []
     },
     {
@@ -283,9 +288,11 @@
     },
     {
       "map": "mgOwnerSlotsV7",
-      "equal": true,
+      "equal": false,
       "missing_on_one_side": [],
-      "different_values": []
+      "different_values": [
+        "place/mangochi-boadzulu-island/article-hero"
+      ]
     },
     {
       "map": "mgOwnerCoverV7",
@@ -301,9 +308,11 @@
     },
     {
       "map": "fmAreaQualityPhotosV3",
-      "equal": true,
+      "equal": false,
       "missing_on_one_side": [],
-      "different_values": []
+      "different_values": [
+        "likoma-island"
+      ]
     },
     {
       "map": "fmAreaV3LikomaPhotos",
@@ -314,10 +323,20 @@
   ],
   "repeated_asset_groups": [
     {
+      "asset_key": "assets/images/commons-originals/28815fb60850b51344f28ce0963451c58c9e4b5a7512f86a11eb36a855a130ad.jpg",
+      "references": [
+        "index.html:photos:cichlids",
+        "journal/lake-malawi-living-world-2026-12-04/index.html:figure:1:image:1"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
       "asset_key": "assets/images/commons-originals/294f5dc53cb2b98751c1c5c614860d7c3123730440233f0512f77b35e293c313.jpg",
       "references": [
         "culture/the-unseen/index.html:figure:18:image:1",
-        "index.html:photos:mulanje"
+        "index.html:photos:mulanje",
+        "journal/mulanje-beyond-the-summit-2026-12-04/index.html:figure:1:image:1"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -404,6 +423,15 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
+      "asset_key": "assets/images/conforzi/mangochi/owner-title-aerial-9466.jpg",
+      "references": [
+        "index.html:mgOwnerPhotoV7:mangochi.0",
+        "index.html:mgOwnerSlotsV7:place/mangochi-boadzulu-island/article-hero"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
       "asset_key": "assets/images/conforzi/panoramic/conforzi-035704fc33e647fd.webp",
       "references": [
         "index.html:mgOwnerPhotoV7:panoramic.16",
@@ -418,15 +446,6 @@
         "index.html:mgOwnerPhotoV7:panoramic.3",
         "index.html:mgOwnerPhotoV7:panoramic.4",
         "index.html:mgOwnerSlotsV7:home/stay-feature"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
-      "asset_key": "assets/images/conforzi/panoramic/conforzi-34589e609be457fd.webp",
-      "references": [
-        "index.html:mgOwnerPhotoV7:panoramic.2",
-        "index.html:mgOwnerSlotsV7:place/mangochi-boadzulu-island/article-hero"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -506,10 +525,37 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
+      "asset_key": "assets/images/optimized-v1/62cf497e5fecebe78c4ef44552fdfc335d4c355ded3f541827e6c63beb625a09-2400.webp",
+      "references": [
+        "index.html:photos:mumbo-island",
+        "photo-pack/photo_manifest.json:quality-first:mumbo-island-camp:060eda7cf56ab97a"
+      ],
+      "candidate_references": 1,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
       "asset_key": "assets/images/optimized-v1/f5d67302a0f938b378084387dcf1a0a9b6d5d00119ca470ff3a5c915ef4b3c09-1600.webp",
       "references": [
         "index.html:photos:majete",
         "index.html:photos:majete-portrait"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/optimized-v1/f7ef3b5c0ba0fb277d5ae7657bc9a7bdbe66ac06df45db188839291ebf5f5223-2400.webp",
+      "references": [
+        "index.html:photos:nyika",
+        "journal/nyika-beyond-the-view-2026-12-01/index.html:figure:1:image:1"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/optimized-v1/gule-wamkulu-1920-19f40a170f3c.webp",
+      "references": [
+        "index.html:mgAllocation:home/v7/culture",
+        "journal/music-dance-and-community/index.html:figure:1:image:1"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -605,18 +651,9 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
-      "asset_key": "assets/images/quality-first/likoma-owner-20261220-9297.webp",
-      "references": [
-        "index.html:fmAreaQualityPhotosV3:likoma-island.18",
-        "photo-pack/photo_manifest.json:likoma-owner-20261220-9297"
-      ],
-      "candidate_references": 1,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
       "asset_key": "assets/images/quality-first/likoma-owner-20261220-9298.webp",
       "references": [
-        "index.html:fmAreaQualityPhotosV3:likoma-island.19",
+        "index.html:fmAreaQualityPhotosV3:likoma-island.18",
         "photo-pack/photo_manifest.json:likoma-owner-20261220-9298"
       ],
       "candidate_references": 1,
@@ -625,7 +662,7 @@
     {
       "asset_key": "assets/images/quality-first/likoma-owner-20261220-9299.webp",
       "references": [
-        "index.html:fmAreaQualityPhotosV3:likoma-island.20",
+        "index.html:fmAreaQualityPhotosV3:likoma-island.19",
         "photo-pack/photo_manifest.json:likoma-owner-20261220-9299"
       ],
       "candidate_references": 1,
@@ -634,7 +671,7 @@
     {
       "asset_key": "assets/images/quality-first/likoma-owner-20261220-9300.webp",
       "references": [
-        "index.html:fmAreaQualityPhotosV3:likoma-island.21",
+        "index.html:fmAreaQualityPhotosV3:likoma-island.20",
         "photo-pack/photo_manifest.json:likoma-owner-20261220-9300"
       ],
       "candidate_references": 1,
@@ -643,7 +680,7 @@
     {
       "asset_key": "assets/images/quality-first/likoma-owner-20261220-9301.webp",
       "references": [
-        "index.html:fmAreaQualityPhotosV3:likoma-island.22",
+        "index.html:fmAreaQualityPhotosV3:likoma-island.21",
         "photo-pack/photo_manifest.json:likoma-owner-20261220-9301"
       ],
       "candidate_references": 1,
@@ -1786,12 +1823,12 @@
     "Rights requests and personal contact data must never be written to this public repository"
   ],
   "unparsed_maps": [],
-  "record_count": 1448,
+  "record_count": 1538,
   "counts_by_state": {
-    "RECORDED_LICENCE_RECHECK_TERMS": 420,
-    "REVIEW_REQUIRED": 190,
-    "OWNER_ARCHIVE_RELEASE_RECORDED": 75,
-    "ACQUISITION_CANDIDATE_RECHECK": 760,
+    "RECORDED_LICENCE_RECHECK_TERMS": 440,
+    "REVIEW_REQUIRED": 189,
+    "OWNER_ARCHIVE_RELEASE_RECORDED": 86,
+    "ACQUISITION_CANDIDATE_RECHECK": 820,
     "RESTRICTED_REVIEW": 3
   },
   "records": [
@@ -6967,21 +7004,6 @@
     },
     {
       "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.18",
-      "asset": "assets/images/quality-first/likoma-owner-20261220-9297.webp",
-      "title": "Aerial view of a rocky shore",
-      "credit": "Owner-supplied photograph; original creator not verified",
-      "source": "",
-      "licence": "Website use authorized by contributor; third-party rights not independently verified",
-      "licence_url": "",
-      "modifications": "WebP conversion; responsive derivative where applicable",
-      "rights_state": "REVIEW_REQUIRED",
-      "evidence_scope": "Source metadata only, not a new rights clearance",
-      "mobile_variant": "",
-      "original_asset": "",
-      "declared_sha256": "42e131bee3c1eed313feab2ae700a09c03e94a475af1f3a7941e735fad281c2d"
-    },
-    {
-      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.19",
       "asset": "assets/images/quality-first/likoma-owner-20261220-9298.webp",
       "title": "Beach and turquoise peninsula",
       "credit": "Owner-supplied photograph; original creator not verified",
@@ -6994,6 +7016,21 @@
       "mobile_variant": "assets/images/quality-first/likoma-owner-20261220-9298-900.webp",
       "original_asset": "",
       "declared_sha256": "10f96aa82edfed565fef1a59b03fe7fea989fc044250b4927ab7226fad5cad4d"
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.19",
+      "asset": "assets/images/quality-first/likoma-owner-20261220-9299.webp",
+      "title": "The granite islet from above",
+      "credit": "Owner-supplied photograph; original creator not verified",
+      "source": "",
+      "licence": "Website use authorized by contributor; third-party rights not independently verified",
+      "licence_url": "",
+      "modifications": "WebP conversion; responsive derivative where applicable",
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "assets/images/quality-first/likoma-owner-20261220-9299-900.webp",
+      "original_asset": "",
+      "declared_sha256": "8876e2c402b80fda67eb4996b44350205067639e418fd55b9ac342b9a2a29c25"
     },
     {
       "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.2",
@@ -7012,21 +7049,6 @@
     },
     {
       "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.20",
-      "asset": "assets/images/quality-first/likoma-owner-20261220-9299.webp",
-      "title": "The granite islet from above",
-      "credit": "Owner-supplied photograph; original creator not verified",
-      "source": "",
-      "licence": "Website use authorized by contributor; third-party rights not independently verified",
-      "licence_url": "",
-      "modifications": "WebP conversion; responsive derivative where applicable",
-      "rights_state": "REVIEW_REQUIRED",
-      "evidence_scope": "Source metadata only, not a new rights clearance",
-      "mobile_variant": "assets/images/quality-first/likoma-owner-20261220-9299-900.webp",
-      "original_asset": "",
-      "declared_sha256": "8876e2c402b80fda67eb4996b44350205067639e418fd55b9ac342b9a2a29c25"
-    },
-    {
-      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.21",
       "asset": "assets/images/quality-first/likoma-owner-20261220-9300.webp",
       "title": "Footbridge over crystal water",
       "credit": "Owner-supplied photograph; original creator not verified",
@@ -7041,7 +7063,7 @@
       "declared_sha256": "b9c949a12187bbb6aa876200f80b4fac72b2d03d0a4a453a1799a83592cf50b9"
     },
     {
-      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.22",
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.21",
       "asset": "assets/images/quality-first/likoma-owner-20261220-9301.webp",
       "title": "Dinner by the water at sunset",
       "credit": "Owner-supplied photograph; original creator not verified",
@@ -7054,6 +7076,126 @@
       "mobile_variant": "assets/images/quality-first/likoma-owner-20261220-9301-900.webp",
       "original_asset": "",
       "declared_sha256": "de57c87ab2134e772df6af29cb56f74626166d3d2b8a9bbba1339af44c971dd7"
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.22",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Haliaeetus_vocifer_-Cape_Maclear,_Malawi_-fishing-8d.jpg",
+      "title": "African fish eagle — species reference, Cape Maclear, Lake Malawi",
+      "credit": "Joachim Huber",
+      "source": "https://commons.wikimedia.org/wiki/File:Haliaeetus_vocifer_-Cape_Maclear,_Malawi_-fishing-8d.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "Display crop only",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": ""
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.23",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/9/98/White-breasted_Cormorant_(Phalacrocorax_lucidus)_(11464689673).jpg",
+      "title": "White-breasted cormorant — species reference, South Africa",
+      "credit": "Bernard DUPONT",
+      "source": "https://commons.wikimedia.org/wiki/File:White-breasted_Cormorant_(Phalacrocorax_lucidus)_(11464689673).jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "Display crop only",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": ""
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.24",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/7/75/Pied_Kingfisher,_Ceryle_rudis_(32494956813).jpg",
+      "title": "Pied kingfisher — species reference, South Africa",
+      "credit": "Derek Keats",
+      "source": "https://commons.wikimedia.org/wiki/File:Pied_Kingfisher,_Ceryle_rudis_(32494956813).jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "Display crop only",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": ""
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.25",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/4/49/Elanus_caeruleus.jpg",
+      "title": "Black-winged kite — juvenile, species reference, Namibia",
+      "credit": "Thomas Schoch",
+      "source": "https://commons.wikimedia.org/wiki/File:Elanus_caeruleus.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "Display crop only",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": ""
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.26",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Cichladusa_arquata_-near_Jongomero%2C_Ruaha_National_Park%2C_Tanzania_-two-8.jpg",
+      "title": "Collared palm thrush — species reference, Tanzania",
+      "credit": "Jenny Varley",
+      "source": "https://commons.wikimedia.org/wiki/File:Cichladusa_arquata_-near_Jongomero,_Ruaha_National_Park,_Tanzania_-two-8.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "Display crop only",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": ""
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.27",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/4/48/African_Palm-Swift_%28Cypsiurus_parvus%29_%2846524567502%29.jpg",
+      "title": "African palm swift — species reference, Tanzania",
+      "credit": "Dominic Sherony",
+      "source": "https://commons.wikimedia.org/wiki/File:African_Palm-Swift_(Cypsiurus_parvus)_(46524567502).jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "Display crop only",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": ""
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.28",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/6/6a/African_golden_weaver%2C_Ploceus_xanthops%2C_also_called_Holub%27s_golden_weaver_at_Vumba_Botanical_Garden%2C_Zimbabwe_%2821904939786%29.jpg",
+      "title": "Holub’s golden weaver — species reference, Zimbabwe",
+      "credit": "Derek Keats",
+      "source": "https://commons.wikimedia.org/wiki/File:African_golden_weaver,_Ploceus_xanthops,_also_called_Holub's_golden_weaver_at_Vumba_Botanical_Garden,_Zimbabwe_(21904939786).jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "Display crop only",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": ""
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.29",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Ngorongoro_Yellow-billed_Kite.jpg",
+      "title": "Yellow-billed kite — species reference, Tanzania",
+      "credit": "Schuyler Shepherd (Unununium272)",
+      "source": "https://commons.wikimedia.org/wiki/File:Ngorongoro_Yellow-billed_Kite.jpg",
+      "licence": "CC BY-SA 2.5",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "modifications": "Display crop only",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": ""
     },
     {
       "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.3",
@@ -7069,6 +7211,36 @@
       "mobile_variant": "",
       "original_asset": "",
       "declared_sha256": "77f993f70124c95b3da241c7cd12a51c0354ac37cde3582677fb0b607d195c57"
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.30",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Cynotilapia_mbamba.jpg",
+      "title": "Cynotilapia mbamba — wild-caught female from Likoma Island, aquarium photograph",
+      "credit": "Alexandra Tyers",
+      "source": "https://commons.wikimedia.org/wiki/File:Cynotilapia_mbamba.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "Display crop only",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": ""
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.31",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/2/28/Astatotilapia_sp._%22Chizumulu%22.jpg",
+      "title": "Astatotilapia sp. Chizumulu — captive-bred male of Chizumulu population",
+      "credit": "Alexandra Tyers",
+      "source": "https://commons.wikimedia.org/wiki/File:Astatotilapia_sp._%22Chizumulu%22.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "Display crop only",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": ""
     },
     {
       "reference": "index.html:fmAreaQualityPhotosV3:likoma-island.4",
@@ -8111,6 +8283,51 @@
       "archive_original_reference": "originals/conforzi-lake-house-05-pool-lake-portrait.jpeg"
     },
     {
+      "reference": "index.html:mgOwnerPhotoV7:activities.0",
+      "asset": "assets/images/conforzi/activities/mangochi-boadzulu-owner-original.jpg",
+      "title": "Trip to Boadzulu Island — original Conforzi Lake House activity archive",
+      "credit": "Conforzi · property archive",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "modifications": "",
+      "rights_state": "OWNER_ARCHIVE_RELEASE_RECORDED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": ""
+    },
+    {
+      "reference": "index.html:mgOwnerPhotoV7:activities.1",
+      "asset": "assets/images/conforzi/activities/mangochi-owner-lake-view.jpg",
+      "title": "Southern lakeshore panorama — Conforzi useful information archive",
+      "credit": "Conforzi · property archive",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "modifications": "",
+      "rights_state": "OWNER_ARCHIVE_RELEASE_RECORDED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": ""
+    },
+    {
+      "reference": "index.html:mgOwnerPhotoV7:activities.2",
+      "asset": "assets/images/conforzi/activities/mangochi-owner-night-pool.jpg",
+      "title": "Night swimming at Conforzi — original activity archive",
+      "credit": "Conforzi · property archive",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "modifications": "",
+      "rights_state": "OWNER_ARCHIVE_RELEASE_RECORDED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": ""
+    },
+    {
       "reference": "index.html:mgOwnerPhotoV7:beach.0",
       "asset": "assets/images/conforzi/beach-house/conforzi-c9d0241998899699.webp",
       "title": "Lakefront",
@@ -8951,6 +9168,126 @@
       "archive_original_reference": "originals/conforzi-lake-house-10-pool-lake-detail.jpeg"
     },
     {
+      "reference": "index.html:mgOwnerPhotoV7:mangochi.0",
+      "asset": "assets/images/conforzi/mangochi/owner-title-aerial-9466.jpg",
+      "title": "Aerial view of the Conforzi estate and the southern lakeshore",
+      "credit": "Conforzi · property archive",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "modifications": "",
+      "rights_state": "OWNER_ARCHIVE_RELEASE_RECORDED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": ""
+    },
+    {
+      "reference": "index.html:mgOwnerPhotoV7:mangochi.1",
+      "asset": "assets/images/conforzi/mangochi/owner-03.webp",
+      "title": "Bougainvillea, Lake House arches and swimming pool",
+      "credit": "Conforzi · property archive",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "modifications": "",
+      "rights_state": "OWNER_ARCHIVE_RELEASE_RECORDED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": ""
+    },
+    {
+      "reference": "index.html:mgOwnerPhotoV7:mangochi.2",
+      "asset": "assets/images/conforzi/mangochi/owner-06.webp",
+      "title": "Shaded pergola and tropical garden",
+      "credit": "Conforzi · property archive",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "modifications": "",
+      "rights_state": "OWNER_ARCHIVE_RELEASE_RECORDED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": ""
+    },
+    {
+      "reference": "index.html:mgOwnerPhotoV7:mangochi.3",
+      "asset": "assets/images/conforzi/mangochi/owner-07.webp",
+      "title": "Beachfront swimming pool beneath the trees",
+      "credit": "Conforzi · property archive",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "modifications": "",
+      "rights_state": "OWNER_ARCHIVE_RELEASE_RECORDED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": ""
+    },
+    {
+      "reference": "index.html:mgOwnerPhotoV7:mangochi.4",
+      "asset": "assets/images/conforzi/mangochi/owner-08.webp",
+      "title": "Beach House and mature tree roots",
+      "credit": "Conforzi · property archive",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "modifications": "",
+      "rights_state": "OWNER_ARCHIVE_RELEASE_RECORDED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": ""
+    },
+    {
+      "reference": "index.html:mgOwnerPhotoV7:mangochi.5",
+      "asset": "assets/images/conforzi/mangochi/owner-09.webp",
+      "title": "Palms framing the beach and lake",
+      "credit": "Conforzi · property archive",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "modifications": "",
+      "rights_state": "OWNER_ARCHIVE_RELEASE_RECORDED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": ""
+    },
+    {
+      "reference": "index.html:mgOwnerPhotoV7:mangochi.6",
+      "asset": "assets/images/conforzi/mangochi/owner-13.jpg",
+      "title": "Twilight over the lake and pool",
+      "credit": "Conforzi · property archive",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "modifications": "",
+      "rights_state": "OWNER_ARCHIVE_RELEASE_RECORDED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": ""
+    },
+    {
+      "reference": "index.html:mgOwnerPhotoV7:mangochi.7",
+      "asset": "assets/images/conforzi/mangochi/owner-16.webp",
+      "title": "Beach House dining table overlooking the banyan and lake",
+      "credit": "Conforzi · property archive",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
+      "modifications": "",
+      "rights_state": "OWNER_ARCHIVE_RELEASE_RECORDED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": ""
+    },
+    {
       "reference": "index.html:mgOwnerPhotoV7:panoramic.0",
       "asset": "assets/images/conforzi/lake-house/conforzi-4c71ed98b44c8644.webp",
       "title": "Estate aerial portrait",
@@ -9492,23 +9829,18 @@
     },
     {
       "reference": "index.html:mgOwnerSlotsV7:place/mangochi-boadzulu-island/article-hero",
-      "asset": "assets/images/conforzi/panoramic/conforzi-34589e609be457fd.webp",
-      "title": "Beach framed by trees",
-      "credit": "Conforzi property archive",
-      "source": "assets/images/conforzi/panoramic/conforzi-34589e609be457fd.webp",
-      "licence": "Publisher-supplied photograph",
-      "licence_url": "assets/images/conforzi/credits.txt",
+      "asset": "assets/images/conforzi/mangochi/owner-title-aerial-9466.jpg",
+      "title": "Aerial view of the Conforzi estate and the southern lakeshore",
+      "credit": "Conforzi · property archive",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
       "modifications": "",
       "rights_state": "OWNER_ARCHIVE_RELEASE_RECORDED",
-      "evidence_scope": "Exact manifest asset and recorded archive release; original author and current bytes not independently certified",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
       "mobile_variant": "",
       "original_asset": "",
-      "declared_sha256": "30b11d02edc90389e29869750bb38692ac600e647f7803eca9ec820d488af98e",
-      "source_kind": "PUBLISHER_ARCHIVE_DERIVATIVE",
-      "source_evidence": "assets/images/conforzi/manifest.json#conforzi-34589e609be457fd",
-      "release_evidence": "operations/CONFORZI-PHOTO-RELEASE.md",
-      "archive_original_sha256": "34589e609be457fda66963eb4b41bf54552c155138e529143f3817d101463336",
-      "archive_original_reference": "originals/03-beach-framed-by-trees.jpeg"
+      "declared_sha256": ""
     },
     {
       "reference": "index.html:mgOwnerSlotsV7:region/cape-maclear-mangochi/cover",
@@ -9529,6 +9861,21 @@
       "release_evidence": "operations/CONFORZI-PHOTO-RELEASE.md",
       "archive_original_sha256": "db00c94e6f4b9310c0f4deb6162c9fa76fda796cdbbb9b986f2400bfb34efa17",
       "archive_original_reference": "originals/08-coastline-panorama.jpeg"
+    },
+    {
+      "reference": "index.html:mgPhotoIntegrityExtraV7:blantyre-card",
+      "asset": "assets/images/commons-originals/blantyre-street-malcolm-manners-2012.jpg",
+      "title": "Blantyre street scene (2012)",
+      "credit": "Malcolm Manners",
+      "source": "https://commons.wikimedia.org/wiki/File:Blantyre_street_scene_(Malcolm_Manners)_-_Flickr.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "Reduced-resolution JPEG preview; display crop",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": ""
     },
     {
       "reference": "index.html:mgPhotoIntegrityExtraV7:chintheche",
@@ -9794,6 +10141,51 @@
       "licence": "CC BY-SA 3.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "modifications": "",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": ""
+    },
+    {
+      "reference": "index.html:photos:fm-overview-cape-sunset-huber",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/8/84/Sunset_at_Cape_McLear%2C_Malawi_%282498456845%29.jpg",
+      "title": "Cape Maclear — golden light on the lakeshore",
+      "credit": "Joachim Huber",
+      "source": "https://commons.wikimedia.org/wiki/File:Sunset_at_Cape_McLear,_Malawi_(2498456845).jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "Source-hosted original; display crop only",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": ""
+    },
+    {
+      "reference": "index.html:photos:fm-overview-liwonde-turaco-lipkee",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Purple-crested_Turaco_%28Gallirex_porphyreolophus%29_%2822585859451%29.jpg",
+      "title": "Purple-crested turaco in flight, Liwonde National Park",
+      "credit": "Lip Kee",
+      "source": "https://commons.wikimedia.org/wiki/File:Purple-crested_Turaco_(Gallirex_porphyreolophus)_(22585859451).jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "Source-hosted original; display crop only",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": ""
+    },
+    {
+      "reference": "index.html:photos:fm-overview-majete-hippos-kibelka",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/3/38/8_Lazy_hippos_Faule_Flusspferde_%2836237972314%29.jpg",
+      "title": "Hippopotamus family resting by the river in Majete Wildlife Reserve",
+      "credit": "Cornelius Kibelka",
+      "source": "https://commons.wikimedia.org/wiki/File:8_Lazy_hippos_Faule_Flusspferde_(36237972314).jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "Source-hosted original; display crop only",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "mobile_variant": "",
@@ -10174,6 +10566,114 @@
       "mobile_variant": "",
       "original_asset": "assets/images/commons-originals/3fc9ef8c803fc30f87a48cd510fa8b0027dc17f564693da56c4beb13aff7e16a.jpg",
       "declared_sha256": ""
+    },
+    {
+      "reference": "journal/lake-malawi-living-world-2026-12-04/index.html:figure:1:image:1",
+      "asset": "/assets/images/commons-originals/28815fb60850b51344f28ce0963451c58c9e4b5a7512f86a11eb36a855a130ad.jpg",
+      "title": "Lake Malawi cichlids, photographed at Toronto Zoo (2003)",
+      "credit": "Lake Malawi cichlids, photographed at Toronto Zoo (2003) · Pburka · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Cichlids-of-Lake-Malawi.jpg",
+      "licence": "Public domain",
+      "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "all_caption_links": [
+        "https://commons.wikimedia.org/wiki/File:Cichlids-of-Lake-Malawi.jpg",
+        "https://creativecommons.org/publicdomain/mark/1.0/"
+      ],
+      "alternate_asset": "",
+      "figure_id": ""
+    },
+    {
+      "reference": "journal/mulanje-beyond-the-summit-2026-12-04/index.html:figure:1:image:1",
+      "asset": "/assets/images/commons-originals/294f5dc53cb2b98751c1c5c614860d7c3123730440233f0512f77b35e293c313.jpg",
+      "title": "Mount Mulanje",
+      "credit": "Mount Mulanje · Wetcha116 · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mulanje_Mountain%2C_Malawi.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "all_caption_links": [
+        "https://commons.wikimedia.org/wiki/File:Mulanje_Mountain%2C_Malawi.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      "alternate_asset": "",
+      "figure_id": ""
+    },
+    {
+      "reference": "journal/music-a-country-in-rhythm/index.html:figure:1:image:1",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/1/13/Gidesi_Chalamanda_-_July_2016.jpg",
+      "title": "Giddes Chalamanda, 5 July 2016",
+      "credit": "Giddes Chalamanda, 5 July 2016 · Library of Congress: African & Middle Eastern Division · Public domain (US government work)",
+      "source": "https://commons.wikimedia.org/wiki/File:Gidesi_Chalamanda_-_July_2016.jpg",
+      "licence": "Public domain",
+      "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "all_caption_links": [
+        "https://commons.wikimedia.org/wiki/File:Gidesi_Chalamanda_-_July_2016.jpg",
+        "https://creativecommons.org/publicdomain/mark/1.0/"
+      ],
+      "alternate_asset": "",
+      "figure_id": ""
+    },
+    {
+      "reference": "journal/music-dance-and-community/index.html:figure:1:image:1",
+      "asset": "/assets/images/optimized-v1/gule-wamkulu-1920-19f40a170f3c.webp",
+      "title": "Gule Wamkulu dancers, Malawi",
+      "credit": "Gule Wamkulu dancers, Malawi · Twiggalite / Eamon Kaponda · CC BY-SA 4.0 · resized and encoded as WebP",
+      "source": "https://commons.wikimedia.org/wiki/File:Gule_Wamkulu_2.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "all_caption_links": [
+        "https://commons.wikimedia.org/wiki/File:Gule_Wamkulu_2.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      "alternate_asset": "",
+      "figure_id": ""
+    },
+    {
+      "reference": "journal/music-instruments/index.html:figure:1:image:1",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Gasper_Nali_-_Purbeck_Valley_Folk_Festival_2022_%2852319846585%29.jpg/960px-Gasper_Nali_-_Purbeck_Valley_Folk_Festival_2022_%2852319846585%29.jpg",
+      "title": "Gasper Nali performing at Purbeck Valley Folk Festival, 2022",
+      "credit": "Gasper Nali performing at Purbeck Valley Folk Festival, 2022 · Stephen and Helen Jones · CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gasper_Nali_-_Purbeck_Valley_Folk_Festival_2022_(52319846585).jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "all_caption_links": [
+        "https://commons.wikimedia.org/wiki/File:Gasper_Nali_-_Purbeck_Valley_Folk_Festival_2022_(52319846585).jpg",
+        "https://creativecommons.org/licenses/by-sa/2.0/"
+      ],
+      "alternate_asset": "",
+      "figure_id": ""
+    },
+    {
+      "reference": "journal/nyika-beyond-the-view-2026-12-01/index.html:figure:1:image:1",
+      "asset": "/assets/images/optimized-v1/f7ef3b5c0ba0fb277d5ae7657bc9a7bdbe66ac06df45db188839291ebf5f5223-2400.webp",
+      "title": "Nyika Plateau (2014)",
+      "credit": "Nyika Plateau (2014) · Ludger Heide · CC BY-SA 2.0 · Resized to 2400px and encoded as WebP",
+      "source": "https://commons.wikimedia.org/wiki/File:Altopiano_nyika-malawi.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "all_caption_links": [
+        "https://commons.wikimedia.org/wiki/File:Altopiano_nyika-malawi.jpg",
+        "https://creativecommons.org/licenses/by-sa/2.0/"
+      ],
+      "alternate_asset": "",
+      "figure_id": ""
     },
     {
       "reference": "photo-pack/photo_manifest.json:MG-8673",
@@ -11016,6 +11516,18 @@
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:blue-zebra-island-lodge:177fcb2ed75eddfc",
+      "asset": "https://bluezebra.mw/wp-content/uploads/2020/06/blue-zebra-lodge-accomodation-bookings-malawi-lodge-accomodation-location-travel-booking-nankoma-island-marelli-peninsula-cichlids-paradise-49.jpg",
+      "title": "Blue Zebra Island Lodge · Lakeside sunset",
+      "credit": "",
+      "source": "https://bluezebra.mw/accommodation/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:blue-zebra-island-lodge:1b1643f9c47c9f86",
       "asset": "https://bluezebra.mw/wp-content/uploads/2023/05/kayak-orange-boat-water.jpg",
       "title": "kayak-orange-boat-water",
@@ -11028,6 +11540,18 @@
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:blue-zebra-island-lodge:1c3547bcc94ef47b",
+      "asset": "https://bluezebra.mw/wp-content/uploads/2020/03/blue-zebra-lodge-accomodation-bookings-malawi-lodge-accomodation-Lake-Safari-Tents.jpg",
+      "title": "Blue Zebra Island Lodge · Safari tent",
+      "credit": "",
+      "source": "https://bluezebra.mw/accommodation/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:blue-zebra-island-lodge:371d51b55e2b1e55",
       "asset": "https://bluezebra.mw/wp-content/uploads/2020/06/Fig-Tree-Bar-copy.png",
       "title": "Fig Tree Bar copy",
@@ -11037,6 +11561,18 @@
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
       "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:blue-zebra-island-lodge:434700c053b3cecb",
+      "asset": "https://bluezebra.mw/wp-content/uploads/2025/06/Sandpiper-Mike-Wendel-scaled.jpg",
+      "title": "Blue Zebra Island Lodge · Guest bedroom",
+      "credit": "",
+      "source": "https://bluezebra.mw/accommodation/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -11085,6 +11621,30 @@
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
       "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:blue-zebra-island-lodge:7ebac14546038c43",
+      "asset": "https://bluezebra.mw/wp-content/uploads/2020/03/blue-zebra-lodge-accomodation-bookings-malawi-lodge-accomodation-Superior-Family-Cottage-2.jpg",
+      "title": "Blue Zebra Island Lodge · Lakeside lounge",
+      "credit": "",
+      "source": "https://bluezebra.mw/accommodation/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:blue-zebra-island-lodge:b30e6dc85d467f5a",
+      "asset": "https://bluezebra.mw/wp-content/uploads/2020/03/blue-zebra-lodge-accomodation-bookings-malawi-lodge-accomodation-Executive-Family-Chalets.jpg",
+      "title": "Blue Zebra Island Lodge · Lodge walkway",
+      "credit": "",
+      "source": "https://bluezebra.mw/accommodation/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -11616,6 +12176,18 @@
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:chelinda-lodge:09b219e889c70440",
+      "asset": "https://cawsmw.com/media/october/walkNyika.jpg",
+      "title": "Chelinda Lodge · Guided walk on Nyika Plateau",
+      "credit": "",
+      "source": "https://cawsmw.com/places/nyika-national-park/chelinda-lodge/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:chelinda-lodge:1819fa871700f4f2",
       "asset": "https://cawsmw.com/media/review-oct06/nr0_5502-2200.jpg",
       "title": "A roan antelope in Nyika’s grasslands. A roan antelope in Nyika’s grasslands.",
@@ -11709,6 +12281,18 @@
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
       "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:chelinda-lodge:c49a4ff95fecbb4d",
+      "asset": "https://cawsmw.com/media/review-oct06/nr0_5517.jpg",
+      "title": "Chelinda Lodge · Serval on Nyika Plateau",
+      "credit": "",
+      "source": "https://cawsmw.com/places/nyika-national-park/chelinda-lodge/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -12600,6 +13184,30 @@
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:huntingdon-house:65d97d31a72ec1f7",
+      "asset": "https://craftedafrica.com/wp-content/uploads/2022/11/huntingdon-hills-2.jpg",
+      "title": "Huntingdon House · Satemwa tea fields",
+      "credit": "",
+      "source": "https://craftedafrica.com/lodges/huntingdon-house/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:huntingdon-house:95535f1aba5a9a2b",
+      "asset": "https://craftedafrica.com/wp-content/uploads/2022/11/huntingdon-hills.jpg",
+      "title": "Huntingdon House · Tea estate from above",
+      "credit": "",
+      "source": "https://craftedafrica.com/lodges/huntingdon-house/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:huntingdon-house:9771a10834e00018",
       "asset": "https://craftedafrica.com/wp-content/uploads/2026/04/Copy-of-IMG_3843.jpg",
       "title": "Room views, Huntingdon House, Satemwa Tea Estate",
@@ -12609,6 +13217,78 @@
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
       "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:huntingdon-house:97fef385f298a30d",
+      "asset": "https://craftedafrica.com/wp-content/uploads/2025/08/IMG_3837-e1754031035514.jpg",
+      "title": "Huntingdon House · Historic veranda",
+      "credit": "",
+      "source": "https://craftedafrica.com/lodges/huntingdon-house/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:huntingdon-house:a6acc1414f8c812d",
+      "asset": "https://craftedafrica.com/wp-content/uploads/2021/02/huntingdon-house-malawi-lodges-malawian-style-satemwa-tea-estate-food-sandwiches.jpg",
+      "title": "Huntingdon House · Afternoon tea",
+      "credit": "",
+      "source": "https://craftedafrica.com/lodges/huntingdon-house/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:huntingdon-house:bd8fcd8c4f511111",
+      "asset": "https://static.wixstatic.com/media/655360_5bdf74b1945de6fab4d0093a9e01f5f2.jpg",
+      "title": "Huntingdon House · Sitting room",
+      "credit": "",
+      "source": "https://www.satemwalodges.com/gallery",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:huntingdon-house:c0165a3b055ad7f2",
+      "asset": "https://static.wixstatic.com/media/655360_62631e305724bb737a4ed1f960525791.jpg",
+      "title": "Huntingdon House · Clawfoot bath",
+      "credit": "",
+      "source": "https://www.satemwalodges.com/gallery",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:huntingdon-house:d3c242aeefe0b2ad",
+      "asset": "https://static.wixstatic.com/media/655360_325a5d257b3a01f06d8de0a973ced3e9.jpg",
+      "title": "Huntingdon House · Fireside lounge",
+      "credit": "",
+      "source": "https://www.satemwalodges.com/gallery",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:huntingdon-house:de6136219fc8ddab",
+      "asset": "https://craftedafrica.com/wp-content/uploads/2021/02/huntingdon-house-malawi-lodges-malawian-style-satemwa-tea-estate-rooms-mothers-room-bed.jpg",
+      "title": "Huntingdon House · Mother’s Room",
+      "credit": "",
+      "source": "https://craftedafrica.com/lodges/huntingdon-house/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -15420,6 +16100,18 @@
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:mumbo-island-camp:060eda7cf56ab97a",
+      "asset": "assets/images/optimized-v1/62cf497e5fecebe78c4ef44552fdfc335d4c355ded3f541827e6c63beb625a09-2400.webp",
+      "title": "Mumbo Island bay from shaded viewpoint",
+      "credit": "Akerbeltz",
+      "source": "https://commons.wikimedia.org/wiki/File:Mumbo_Island_02.jpg",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "EXISTING_MASTER_REUSE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:mumbo-island-camp:0d8240c4039ee1e9",
       "asset": "https://kasites.co.za/kayak-africa/wp-content/uploads/sites/3/2017/05/Mumbo-bridge-and-child-201104_CapeMaclear_010.jpg",
       "title": "Mumbo Island Camp",
@@ -15429,6 +16121,18 @@
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
       "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:mumbo-island-camp:14dad37e5875f314",
+      "asset": "https://glampinginafrica.com/wp-content/uploads/2026/10/Mumbo-Island-8.jpg",
+      "title": "Mumbo Island Camp · Snorkelling in Lake Malawi",
+      "credit": "",
+      "source": "https://glampinginafrica.com/property/mumbo-island-camp/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -15540,6 +16244,18 @@
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:mumbo-island-camp:d637bbaf63c1c289",
+      "asset": "https://www.tribes.co.uk/app/uploads/2021/02/9.-Mumbo-Island-Lake-Malawi-%C2%A9-Jonathan-Ramael-47-1800x960-c-center.jpg",
+      "title": "Mumbo Island Camp · Cabin interior",
+      "credit": "",
+      "source": "https://www.tribes.co.uk/accommodation/mumbo-island-camp/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:mushroom-farm-eco-lodge:14b90e1dec02eec0",
       "asset": "https://www.themushroomfarmmalawi.com/uploads/1/6/4/2/16427362/img-4189.jpg",
       "title": "Mushroom Farm Eco-Lodge",
@@ -15549,6 +16265,30 @@
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
       "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:mushroom-farm-eco-lodge:31457f851adcfb87",
+      "asset": "https://www.themushroomfarmmalawi.com/uploads/1/6/4/2/16427362/img-4343_orig.jpg",
+      "title": "Mushroom Farm Eco-Lodge · Woodland chalet",
+      "credit": "",
+      "source": "https://www.themushroomfarmmalawi.com/lodging.html",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:mushroom-farm-eco-lodge:3564243c918f3fe6",
+      "asset": "https://www.themushroomfarmmalawi.com/uploads/1/6/4/2/16427362/619ec5fa-3f47-4f40-a0b2-5a040d8ac004-1-201-a_orig.jpeg",
+      "title": "Mushroom Farm Eco-Lodge · Tent bedroom",
+      "credit": "",
+      "source": "https://www.themushroomfarmmalawi.com/lodging.html",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -15636,6 +16376,18 @@
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:mushroom-farm-eco-lodge:b96d9748b5d8c39c",
+      "asset": "https://www.themushroomfarmmalawi.com/uploads/1/6/4/2/16427362/5e8229e1-721d-4834-8260-6e8aac2a0506_orig.jpeg",
+      "title": "Mushroom Farm Eco-Lodge · Panoramic terrace",
+      "credit": "",
+      "source": "https://www.themushroomfarmmalawi.com/lodging.html",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:mushroom-farm-eco-lodge:bafd3f104bf8a018",
       "asset": "https://www.themushroomfarmmalawi.com/uploads/1/6/4/2/16427362/img-4351.jpg",
       "title": "Lodging - THE MUSHROOM FARM ECO-LODGE",
@@ -15660,6 +16412,18 @@
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:mushroom-farm-eco-lodge:cd18c6ff11693754",
+      "asset": "https://www.themushroomfarmmalawi.com/uploads/1/6/4/2/16427362/2b16137e-a3d9-4bfb-9ccb-490d9fa9a4fe-1-201-a_orig.jpeg",
+      "title": "Mushroom Farm Eco-Lodge · Private terrace",
+      "credit": "",
+      "source": "https://www.themushroomfarmmalawi.com/lodging.html",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:mushroom-farm-eco-lodge:e5d15981f178ef0d",
       "asset": "https://www.themushroomfarmmalawi.com/uploads/1/6/4/2/16427362/img-4350.jpg",
       "title": "Lodging - THE MUSHROOM FARM ECO-LODGE",
@@ -15681,6 +16445,18 @@
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
       "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:mushroom-farm-eco-lodge:fc701bb0a30d2223",
+      "asset": "https://www.themushroomfarmmalawi.com/uploads/1/6/4/2/16427362/690f3753-7b73-437e-b79c-2ba049950460_orig.jpeg",
+      "title": "Mushroom Farm Eco-Lodge · Chalet interior",
+      "credit": "",
+      "source": "https://www.themushroomfarmmalawi.com/lodging.html",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -16584,6 +17360,18 @@
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:ntchisi-forest-lodge:1f014af99a7e347f",
+      "asset": "https://craftedafrica.com/wp-content/uploads/2022/11/commonage-food.jpg",
+      "title": "Ntchisi Forest Lodge · Lodge dining",
+      "credit": "",
+      "source": "https://craftedafrica.com/lodges/the-commonage/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:ntchisi-forest-lodge:25473ae2caa2e34e",
       "asset": "https://images.squarespace-cdn.com/content/v1/5f3674ac68b4b825728fcde2/4d30be40-7e88-478a-ba68-4978b34c50ee/9e36f4ad-c795-4b81-801f-ebdce03d9b5c.jpg?format=2500w",
       "title": "Ntchisi Forest Lodge",
@@ -16608,6 +17396,30 @@
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:ntchisi-forest-lodge:633aef9ae6dc3ea1",
+      "asset": "https://images.squarespace-cdn.com/content/v1/5f3674ac68b4b825728fcde2/1597415669542-O90HCQNI1S3UEX79O2CH/PHOTO-2019-11-07-18-00-31.jpg/",
+      "title": "Ntchisi Forest Lodge · Guest bedroom",
+      "credit": "",
+      "source": "https://www.thecommonage.mw/accommodation",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:ntchisi-forest-lodge:86fb3a985e8cf8e6",
+      "asset": "https://images.squarespace-cdn.com/content/v1/5f3674ac68b4b825728fcde2/1743087256306-IRYXFGCUG6RQNI5A8OOM/Outside+01.jpeg/",
+      "title": "Ntchisi Forest Lodge · Accommodation exterior",
+      "credit": "",
+      "source": "https://www.thecommonage.mw/accommodation",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:ntchisi-forest-lodge:9d14298921e92b29",
       "asset": "https://images.squarespace-cdn.com/content/v1/5f3674ac68b4b825728fcde2/1598263896854-WGT4KPD3BU9QQ1IRXL04/PHOTO-2019-11-07-17-58-21.jpg?format=2500w",
       "title": "Ntchisi Forest Lodge",
@@ -16617,6 +17429,42 @@
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
       "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:ntchisi-forest-lodge:b5982b9cf9dc72d7",
+      "asset": "https://craftedafrica.com/wp-content/uploads/2022/11/commonage-hospitality.jpg",
+      "title": "Ntchisi Forest Lodge · Lodge exterior at dusk",
+      "credit": "",
+      "source": "https://craftedafrica.com/lodges/the-commonage/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:ntchisi-forest-lodge:ca319d487b150761",
+      "asset": "https://craftedafrica.com/wp-content/uploads/2022/11/commonage-sunset.jpg",
+      "title": "Ntchisi Forest Lodge · Sunset over Ntchisi",
+      "credit": "",
+      "source": "https://craftedafrica.com/lodges/the-commonage/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:ntchisi-forest-lodge:d290b3a96b18a0d6",
+      "asset": "https://images.squarespace-cdn.com/content/v1/5f3674ac68b4b825728fcde2/1597666372661-A6BL3MM9FAS75ZSLWJCL/IMG_0957.JPG/",
+      "title": "Ntchisi Forest Lodge · Forest tent interior",
+      "credit": "",
+      "source": "https://www.thecommonage.mw/accommodation",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -17229,6 +18077,18 @@
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
       "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:pure-likoma:d47dc7a7d7ef9a63",
+      "asset": "https://purelikoma.com/wp-content/uploads/2024/02/LIKOMA_ISLAND_DRONE_PIC_3-scaled.jpg",
+      "title": "Pure Likoma beach-house exterior and landscaped grounds",
+      "credit": "",
+      "source": "https://purelikoma.com/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "REPLACEMENT_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -18564,6 +19424,102 @@
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:the-makokola-retreat:0d94c0b3330c87f1",
+      "asset": "https://makokola.com/img/features/feature-5.jpg",
+      "title": "The Makokola Retreat · Lakeside terrace seating",
+      "credit": "",
+      "source": "https://makokola.com/rooms",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:the-makokola-retreat:0e6157db60130632",
+      "asset": "https://makokola.com/img/accommodation/lake/03.jpg",
+      "title": "The Makokola Retreat · Lakeside veranda",
+      "credit": "",
+      "source": "https://makokola.com/accommodation",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:the-makokola-retreat:6944bc6c24439706",
+      "asset": "https://makokola.com/img/accommodation/sunset/01.jpg",
+      "title": "The Makokola Retreat · Lakefront villa at dusk",
+      "credit": "",
+      "source": "https://makokola.com/accommodation",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:the-makokola-retreat:6ac879dfa8db7713",
+      "asset": "https://makokola.com/img/accommodation/sunset/02.jpg",
+      "title": "The Makokola Retreat · Private pool at night",
+      "credit": "",
+      "source": "https://makokola.com/accommodation",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:the-makokola-retreat:70db87b6d5aa1de1",
+      "asset": "https://makokola.com/img/accommodation/sunset/04.jpg",
+      "title": "The Makokola Retreat · Villa living room",
+      "credit": "",
+      "source": "https://makokola.com/accommodation",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:the-makokola-retreat:71a2493c472571cd",
+      "asset": "https://makokola.com/img/accommodation/lake/04.jpg",
+      "title": "The Makokola Retreat · Guest bedroom",
+      "credit": "",
+      "source": "https://makokola.com/accommodation",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:the-makokola-retreat:726c4dd6f32b5117",
+      "asset": "https://makokola.com/img/accommodation/standard/04.jpg",
+      "title": "The Makokola Retreat · Guest bedroom",
+      "credit": "",
+      "source": "https://makokola.com/accommodation",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:the-makokola-retreat:db03ead2d09a4c53",
+      "asset": "https://makokola.com/img/features/feature-7.jpg",
+      "title": "The Makokola Retreat · Villa terrace and pool",
+      "credit": "",
+      "source": "https://makokola.com/rooms",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:the-makokola-retreat:e4b79fbf95275c5e",
       "asset": "https://makokola.com/img/banners/page-banner-facilities.jpg",
       "title": "Southern Lake Malawi Accommodation | The Makokola Retreat | Lake Malawi Villas",
@@ -18648,6 +19604,18 @@
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:the-thyolo-house:45b5743b51f616ef",
+      "asset": "https://thyolohouse.com/images/rooms/heritage-suite.jpg",
+      "title": "The Thyolo House · Heritage suite",
+      "credit": "",
+      "source": "https://thyolohouse.com/gallery/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:the-thyolo-house:6e1847bc0102f7a3",
       "asset": "https://thyolohouse.com/images/estate/garden-view.jpg",
       "title": "Tea Plantation Walks experience at The Thyolo House",
@@ -18657,6 +19625,30 @@
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
       "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:the-thyolo-house:720137611029ee6b",
+      "asset": "https://thyolohouse.com/images/rooms/dining-room.jpg",
+      "title": "The Thyolo House · Dining room",
+      "credit": "",
+      "source": "https://thyolohouse.com/gallery/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:the-thyolo-house:8cb187e2384aae61",
+      "asset": "https://thyolohouse.com/images/estate/pool-area.jpg",
+      "title": "The Thyolo House · Swimming pool",
+      "credit": "",
+      "source": "https://thyolohouse.com/gallery/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -18693,6 +19685,42 @@
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
       "recorded_candidate_status": "PREFERRED_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:the-thyolo-house:cb17719061516fae",
+      "asset": "https://thyolohouse.com/images/estate/cottage-veranda.jpg",
+      "title": "The Thyolo House · Cottage veranda",
+      "credit": "",
+      "source": "https://thyolohouse.com/gallery/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:the-thyolo-house:da45708a59aaf03a",
+      "asset": "https://thyolohouse.com/images/rooms/lounge.jpg",
+      "title": "The Thyolo House · Grand sitting room",
+      "credit": "",
+      "source": "https://thyolohouse.com/gallery/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:the-thyolo-house:e011db0a7ec9d48e",
+      "asset": "https://thyolohouse.com/images/estate/garden-walkway.jpg",
+      "title": "The Thyolo House · Garden walkway",
+      "credit": "",
+      "source": "https://thyolohouse.com/gallery/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -18852,6 +19880,18 @@
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:tongole-wilderness-lodge:2d2161c4d18d1369",
+      "asset": "https://craftedafrica.com/wp-content/uploads/2021/02/tongole-wilderness-lodge-malawi-lodges-malawian-style-nkhotakota-pool.jpg",
+      "title": "Tongole Wilderness Lodge · Pool after dark",
+      "credit": "",
+      "source": "https://craftedafrica.com/lodges/tongole-wilderness-retreat/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:tongole-wilderness-lodge:3a4c96b39a1f0097",
       "asset": "https://tongole.com/wp-content/uploads/2024/03/2019MostRomanticSafariPropertyFinalist.png",
       "title": "Tongole Wilderness Lodge",
@@ -18873,6 +19913,18 @@
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
       "recorded_candidate_status": "PREFERRED_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:tongole-wilderness-lodge:3bc3541530f37ad8",
+      "asset": "https://craftedafrica.com/wp-content/uploads/2021/02/tongole-wilderness-lodge-malawi-lodges-malawian-style-nkhotakota-bar.jpg",
+      "title": "Tongole Wilderness Lodge · Bar and lounge",
+      "credit": "",
+      "source": "https://craftedafrica.com/lodges/tongole-wilderness-retreat/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -18900,6 +19952,18 @@
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:tongole-wilderness-lodge:4731efc11ea7f705",
+      "asset": "https://craftedafrica.com/wp-content/uploads/2021/02/tongole-wilderness-lodge-malawi-lodges-malawian-style-nkhotakota-conservation-elephants.jpg",
+      "title": "Tongole Wilderness Lodge · Elephants seen from lodge deck",
+      "credit": "",
+      "source": "https://craftedafrica.com/lodges/tongole-wilderness-retreat/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:tongole-wilderness-lodge:48369254e8c3d9fc",
       "asset": "https://tongole.com/wp-content/uploads/2024/05/2024BestSafariHouseThirdPlace.png",
       "title": "Tongole Wilderness Lodge",
@@ -18909,6 +19973,18 @@
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
       "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:tongole-wilderness-lodge:4836ead8adcbada2",
+      "asset": "https://craftedafrica.com/wp-content/uploads/2021/02/tongole-wilderness-lodge-malawi-lodges-malawian-style-nkhotakota-river-buildings.jpg",
+      "title": "Tongole Wilderness Lodge · Lodge overlooking Bua River",
+      "credit": "",
+      "source": "https://craftedafrica.com/lodges/tongole-wilderness-retreat/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -18936,6 +20012,30 @@
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:tongole-wilderness-lodge:946ca76b40cc8b36",
+      "asset": "https://craftedafrica.com/wp-content/uploads/2021/02/tongole-wilderness-lodge-malawi-lodges-malawian-style-nkhotakota-main-building.jpg",
+      "title": "Tongole Wilderness Lodge · Main lodge exterior",
+      "credit": "",
+      "source": "https://craftedafrica.com/lodges/tongole-wilderness-retreat/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:tongole-wilderness-lodge:ac16b2a2ba6d6363",
+      "asset": "https://craftedafrica.com/wp-content/uploads/2021/06/Tongole-Lodge-PJM55-scaled.jpg",
+      "title": "Tongole Wilderness Lodge · Riverside suite",
+      "credit": "",
+      "source": "https://craftedafrica.com/lodges/tongole-wilderness-retreat/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:tongole-wilderness-lodge:bfcde99d1c931d85",
       "asset": "https://tongole.com/wp-content/uploads/2024/02/River-e1708940949993.jpeg",
       "title": "Tongole Wilderness Lodge",
@@ -18957,6 +20057,18 @@
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
       "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:tongole-wilderness-lodge:c910c1f6d145302e",
+      "asset": "https://craftedafrica.com/wp-content/uploads/2021/02/tongole-wilderness-lodge-malawi-lodges-malawian-style-nkhotakota-river-canoeing.jpg",
+      "title": "Tongole Wilderness Lodge · Canoeing on Bua River",
+      "credit": "",
+      "source": "https://craftedafrica.com/lodges/tongole-wilderness-retreat/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -19188,6 +20300,66 @@
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:zomba-forest-lodge:086bd92cdcab9d59",
+      "asset": "https://static.wixstatic.com/media/4a59e7_b4ca6a80b3af4ba49d3c0b4510126d7b~mv2.jpg",
+      "title": "Zomba Forest Lodge · Guest bedroom",
+      "credit": "",
+      "source": "https://www.zombaforestlodge.com/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:zomba-forest-lodge:1254114934abea3e",
+      "asset": "https://static.wixstatic.com/media/4a59e7_3f4baa7136ff4c6b886cef48433a01b7~mv2.jpg",
+      "title": "Zomba Forest Lodge · Fireside sitting room",
+      "credit": "",
+      "source": "https://www.zombaforestlodge.com/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:zomba-forest-lodge:524e555e7b9731b2",
+      "asset": "https://static.wixstatic.com/media/4a59e7_59fc6b6b9f3e4b42b1bcf4629c29285f~mv2.jpg",
+      "title": "Zomba Forest Lodge · Local wildlife",
+      "credit": "",
+      "source": "https://www.zombaforestlodge.com/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:zomba-forest-lodge:612766ea54c95677",
+      "asset": "https://static.wixstatic.com/media/4a59e7_562f7a056a004171bd7b9db2494e4410~mv2.jpg",
+      "title": "Zomba Forest Lodge · Forest setting",
+      "credit": "",
+      "source": "https://www.zombaforestlodge.com/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:zomba-forest-lodge:73f3c701b1a4ea12",
+      "asset": "https://static.wixstatic.com/media/4a59e7_b9862bd90fa3421fa22c7c44a3bf49e1~mv2.jpeg",
+      "title": "Zomba Forest Lodge · Garden seating",
+      "credit": "",
+      "source": "https://www.zombaforestlodge.com/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:zomba-forest-lodge:839e7bbf38b90a90",
       "asset": "https://static.wixstatic.com/media/4a59e7_e6e86aded0b9431aa62d26266607e0d3~mv2.jpg/v1/fill/w_647,h_386,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/4__Zomba_%C3%82%C2%A9_Jonathan_Ramael-45.jpg",
       "title": "4._Zomba_Â©_Jonathan_Ramael-45.jpg",
@@ -19197,6 +20369,18 @@
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
       "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:zomba-forest-lodge:899b93ee6dc923e8",
+      "asset": "https://static.wixstatic.com/media/4a59e7_673ca31905ff4e12ac8bb1cd3df5a6c5~mv2.jpg",
+      "title": "Zomba Forest Lodge · Garden",
+      "credit": "",
+      "source": "https://www.zombaforestlodge.com/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
@@ -19212,6 +20396,30 @@
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
+      "reference": "photo-pack/photo_manifest.json:quality-first:zomba-forest-lodge:b47ccfbe94f17491",
+      "asset": "https://static.wixstatic.com/media/4a59e7_12aa3cf97751481898c30ce6a1ae28ca~mv2.jpg",
+      "title": "Zomba Forest Lodge · Forest trail",
+      "credit": "",
+      "source": "https://www.zombaforestlodge.com/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:zomba-forest-lodge:b50c6b7fe92e7773",
+      "asset": "https://static.wixstatic.com/media/4a59e7_1dcb6cb7e7174535807dbfc12bc16d60~mv2.jpg",
+      "title": "Zomba Forest Lodge · Zomba Plateau sunset",
+      "credit": "",
+      "source": "https://www.zombaforestlodge.com/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
       "reference": "photo-pack/photo_manifest.json:quality-first:zomba-forest-lodge:dfbda4a0beaa4f44",
       "asset": "https://static.wixstatic.com/media/278019192ae045d191a9430cf507c7f6.png/v1/fill/w_49,h_48,al_c,q_85,usm_0.66_1.00_0.01,blur_1,enc_auto/278019192ae045d191a9430cf507c7f6.png",
       "title": "Zomba Forest Lodge",
@@ -19221,6 +20429,18 @@
       "licence_url": "",
       "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
       "recorded_candidate_status": "CANDIDATE_REVIEW",
+      "evidence_scope": "Public source reference only; no permission inferred"
+    },
+    {
+      "reference": "photo-pack/photo_manifest.json:quality-first:zomba-forest-lodge:e08897fd2298df3a",
+      "asset": "https://static.wixstatic.com/media/4a59e7_30ae2a0f2ca14aeba6534b67c9cc7a95~mv2.jpg",
+      "title": "Zomba Forest Lodge · Zomba Plateau scenery",
+      "credit": "",
+      "source": "https://www.zombaforestlodge.com/",
+      "licence": "",
+      "licence_url": "",
+      "rights_state": "ACQUISITION_CANDIDATE_RECHECK",
+      "recorded_candidate_status": "SELECTED_GALLERY_REFERENCE",
       "evidence_scope": "Public source reference only; no permission inferred"
     },
     {
