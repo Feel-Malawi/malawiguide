@@ -1,0 +1,36 @@
+{
+  "event_id": "africa-guide-remove-ornamental-art-owner-20261226",
+  "project_id": "africa-guide",
+  "event_type": "DECISION_RECORDED",
+  "occurred_at": "2026-12-26T01:03:26.527Z",
+  "actor": "Manfredi Conforzi (owner; direct instruction in current project chat)",
+  "source": {
+    "kind": "PROJECT_CHAT",
+    "ref": "SIDE. Africa Guide — current user instruction 2026-12-26: Ttt. Rimuovile tutte adesso, senza modificare il resto del layout. Pubblica e verifica."
+  },
+  "idempotency_key": "africa-guide-remove-ornamental-art-owner-20261226",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/blob/921304b82681334f49334a58552040dc1602485d/assets/brand/subpage-ui.css",
+    "https://chatgpt.com/g/g-p-6b0d17e0a3288191a7bb227686b25ec0"
+  ],
+  "detail": {
+    "decision_contract": {
+      "project_id": "africa-guide",
+      "subject": "ornamental-art-removal",
+      "approval": "OWNER_APPROVED",
+      "required_configuration": {
+        "scope": "all macroareas and subpages purely decorative drawings",
+        "layout": "preserve other layout, original title patterns, photos and information diagrams",
+        "target": "existing GitHub Pages main",
+        "budget": "EUR0",
+        "hold": "Timing OS HOLD; noindex unchanged"
+      },
+      "forbidden_required_components": [
+        "paid service",
+        "new scheduler",
+        "layout redesign"
+      ]
+    },
+    "supersedes": "2026-12-10 thematic ornamental SVG release only"
+  }
+}

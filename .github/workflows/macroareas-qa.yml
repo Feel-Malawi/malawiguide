@@ -25,7 +25,7 @@ jobs:
         env:
           QA_ENGINE: ${{ matrix.browser }}
         run: |
-          git show 921304b82681334f49334a58552040dc1602485d:index.html > baseline-qa.html
+          git show e3b4cc5e04d9279bb805d1ccb4cab3d6ac954062:index.html > baseline-qa.html
           python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/fm-qa-server.log 2>&1 &
           cat > qa.cjs <<'JS'
           const {chromium,webkit,devices}=require('playwright');
