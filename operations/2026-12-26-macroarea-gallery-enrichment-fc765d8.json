@@ -1,0 +1,20 @@
+{
+  "event_id": "africa-guide-macroarea-gallery-enrichment-fc765d8",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-26T16:43:12.771Z",
+  "actor": "ChatGPT",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/fc765d8c4f1a7513988b244bd1d159aa9962084b"
+  },
+  "detail": "Public Pages deployment success; all 14 overview rail counts verified in browser: Likoma 3, Mangochi 10, Cape Maclear 10, Liwonde 4, Mulanje 10, Thyolo 5, Nyika 6, Majete 7, Livingstonia 2, Nkhata Bay 8, Zomba 7, Senga Bay 6, Nkhotakota 3, Dedza 5. Total 86/140, 54 remaining. Three exact-source CC BY-SA 2.0 new photographs visibly decoded at native widths 3008, 2018, 4000, with linked source credits. Existing photo catalogue and mirror updated; canonical registry generator --write and --check passed (1538 records, previously stale). No new paid service, hero/UI layout preserved; noindex confirmed 14/14; lightbox click failed to open in three browser spot checks, physical iPhone not verified. Existing concurrent Cape updates included in public counts; no claim that all 86 loaded or passed quality audit. HQ sync pending due to existing failing HQ checks.",
+  "state_after": "PARTIAL",
+  "idempotency_key": "africa-guide-gallery-enrichment-fc765d8",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/51976839763",
+    "https://feelmalawi.com/",
+    "https://github.com/Feel-Malawi/malawiguide/blob/main/photo-pack/image-rights-register.json"
+  ],
+  "next_action": "Acquire at least 54 additional exact location, rights-compatible distinct photographs; repair overview lightbox; verify desktop/mobile; reconcile HQ projection."
+}
