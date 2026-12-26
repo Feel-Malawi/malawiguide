@@ -1732,7 +1732,7 @@ function fmAreaEditorialApplyV4(m,d){
   d.journalCards=js=>fmAreaV3JournalCards(js,m.id,excluded);
   d.related=ns=>ns.map(n=>fmAreaV2RelatedCard(n,excluded)).join('');
   if(m.id==='mangochi-boadzulu-island'){
-   const navFigure=key=>{const f=key?d.photo(key):'';const src=(f||'').match(/<img\b[^>]*\bsrc=["']([^"']+)["']/i)?.[1];if(!src||excluded.has(src))return '';excluded.add(src);return f;};
+   const navFigure=key=>{const f=key?d.photo(key):'';const src=(f||'').match(/<img\b[^>]*\bsrc=["']([^"']+)["']/i)?.[1];if(!src||shown.has(src)||src===heroSrc)return '';return f;};
    const navCard=(f,title,href,desc)=>'<article class="area-tile'+(f?'':' no-visual')+'"><div class="area-tile-visual">'+f+'<h3><a href="'+esc(href)+'">'+esc(title)+'</a></h3></div><p>'+esc(desc)+'</p></article>';
    d.journalCards=js=>'<div class="area-tiles area-v3-journal">'+js.map(j=>navCard(navFigure(ed.journalCovers?.[j.id]),j.title,path(j.route),j.intro)).join('')+'</div>';
    d.related=ns=>ns.map(n=>{const x=names[n];if(!x)return '';return navCard(navFigure(ed.relatedCovers?.[n]),x.name,path('place/'+x.id),x.desc)}).join('');
