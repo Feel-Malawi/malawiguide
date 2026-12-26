@@ -1198,6 +1198,17 @@ function renderArea(m,d){
  if(m.goldenMacro){
   const article=fragment.content.querySelector('.area-golden-macro');
   const doc=root.document;
+  if(m.id==='mangochi-boadzulu-island'){
+   const ed=m.draft, covers={...Object.fromEntries((m.journal||[]).map(j=>[j.title,ed.journalCovers?.[j.id]])),...(ed.relatedCovers||{})};
+   for(const tile of article.querySelectorAll('#area-journal .area-tile,#area-related .area-tile')){
+    const title=tile.querySelector('h3')?.textContent?.trim(),key=covers[title];if(!key)continue;
+    const p=(ed.photoSources||[]).find(q=>q.id===key.slice(7)&&q.mode==='direct'&&q.author&&(q.ownerProvided||q.licenseUrl));if(!p)continue;
+    const box=tile.querySelector('.area-tile-visual');if(!box)continue;
+    for(const old of box.querySelectorAll('figure.photo'))old.remove();
+    const tpl=doc.createElement('template');tpl.innerHTML=fmAreaQualityFigureV3(p,'place/'+m.id+'/navigation/'+p.id);
+    box.prepend(tpl.content);tile.classList.remove('no-visual');
+   }
+  }
   // Golden macroareas: one displayed master per page. Retain the hero and approved Signature Stays covers first.
   const ledgers=new Set();
   const duplicateNavigationAlts=new Set(["Mangochi lakeshore · Conforzi Beach House — Lakefront","Cape Maclear, Otter Point (1989)","Fishing boats at Cape Maclear, October 2017","Elephant herd in Liwonde National Park, Malawi (2014)","Mpasa docked at Monkey Bay (archival image published 2014)","Mount Mulanje","Fishing on Lake Malawi","Elephants in Liwonde (2008)","Nkhotakota Wildlife Reserve (2007)","Ku Chawe, Zomba Plateau (2023)","Mount Mulanje — tea fields and mountain at sunset","Tea estates and flowering gardens","Historic photograph of Mandala House, Blantyre","Nyika Plateau grasslands, June 2005","Nyika Plateau (2014)","Livingstonia Mission Church (2011)","Mzuzu (2009)","Old Bandawe mission station (circa 1910; archival photograph)","Senga Bay beach (2008)"]);for(const im of article.querySelectorAll('#area-journal img,#area-related img'))if(duplicateNavigationAlts.has(im.alt)||/likoma/i.test(im.alt)&&m.id==='nkhata-bay'){const fig=im.closest('figure.photo');fig?.closest('.area-tile')?.classList.add('no-visual');fig?.remove();}
