@@ -62,11 +62,11 @@ jobs:
                 return {id,title:root.querySelector('h1')?.textContent.trim(),headings:[...root.querySelectorAll('h1,h2,h3')].map(e=>e.textContent.trim()),hero:root.querySelector('.area-hero img,[data-placement$="/article-hero"] img')?.getAttribute('src')||null,placements:[...root.querySelectorAll('figure[data-placement] img')].map(i=>[i.closest('figure').dataset.placement,i.getAttribute('src')]),gallery:ims.length,duplicates:files.length-new Set(files).size,galleryLoaded:ims.filter(i=>i.complete&&i.naturalWidth>0).length,images:all.length,loaded:all.filter(i=>i.complete&&i.naturalWidth>0).length,broken:all.filter(i=>i.complete&&!i.naturalWidth).map(i=>i.getAttribute('src')),pins:[...root.querySelectorAll('#mg-map-local-canvas a')].map(x=>x.getAttribute('aria-label')||x.textContent.trim()),robots:document.querySelector('meta[name=robots]')?.content,overflow:document.documentElement.scrollWidth>innerWidth+2,view:innerWidth};
               },id);
               if(id&&!baseline){
-                try{await p.locator('#area-overview .likoma-direct-gallery [data-area-open], #area-overview .likoma-direct-gallery .area-gallery-open').first().click({timeout:5000});
+                try{await p.locator('#area-overview .likoma-direct-gallery .area-gallery-item figure.photo img').first().click({timeout:5000});
                 const d=p.locator('dialog.area-dialog[open]').first();await d.waitFor({state:'visible',timeout:4000});
-                const first=await d.locator('img').first().getAttribute('alt');
+                const first=await d.locator('img').first().getAttribute('src');
                 await d.locator('[data-area-next]').click({timeout:4000});
-                const second=await d.locator('img').first().getAttribute('alt');
+                const second=await d.locator('img').first().getAttribute('src');
                 await d.locator('[data-area-close]').click({timeout:4000});metric.lightbox=first!==second&&!(await d.count());}catch(e){metric.lightbox=false;metric.lightboxError=String(e).slice(0,200)}
               }
               metric.errors=pageErrors;await p.close();return metric;
