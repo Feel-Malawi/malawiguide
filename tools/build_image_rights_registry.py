@@ -11,6 +11,7 @@ from urllib.parse import urlsplit
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'photo-pack/image-rights-register.json'
 MAPS=('photos','mgAllocation','mgCoverageExactV7','mgPhotoIntegrityExtraV7','mgOwnerPhotoV7','mgDestinationHeroV7','mgOwnerSlotsV7','mgOwnerCoverV7','mgOwnerMobileV7','fmAreaQualityPhotosV3')
+ADDITIONAL_MAPS=('fmAreaEditorialV4',)
 STATIC=('culture/masks-art/index.html','culture/the-unseen/index.html','deep-time/index.html','extraordinary-stories/index.html','flora.html','history.html','taste.html')
 LIKOMA_MANIFEST='assets/images/likoma-v3/media-manifest.json'
 OWNER_MANIFEST='assets/images/conforzi/manifest.json'
@@ -46,6 +47,7 @@ def records(v,path=()):
         for i,x in enumerate(v):yield from records(x,path+(str(i),))
 def status(credit,licence,source):
     c=(credit+' '+licence).lower()
+    if 'all rights reserved' in c or 'permission denied' in c:return 'RESTRICTED_REVIEW'
     if re.search(r'\bCC\s*BY\b',licence,re.I) and re.search(r'\b(?:NC|ND)\b',licence,re.I):return 'RESTRICTED_REVIEW'
     if any(w in c for w in ('not verified','unverified','not independently verified','not confirmed','permission pending','rights unclear','permission not','not established')):return 'REVIEW_REQUIRED'
     if licence and source and re.search(r'cc\s*(by|0)|public domain|pexels|unsplash',licence,re.I):
@@ -87,6 +89,76 @@ def build():
             ref='index.html:'+name+':'+'.'.join(keys)
             author=v.get('author') or v.get('credit') or ('Conforzi · property archive' if name.startswith('mgOwner') else 'Editor-supplied image')
             add(ref,v.get('url') or v.get('path') or '',v.get('title') or v.get('caption') or v.get('subject') or '',str(author),v.get('sourceUrl') or v.get('source') or '',v.get('license') or '',v.get('licenseUrl') or '',v.get('modification') or v.get('displayDerivative') or v.get('sourceDescription') or '',{'mobile_variant':v.get('mobilePath') or '', 'original_asset':v.get('originalUrl') or '', 'declared_sha256':v.get('sha256') or ''})
+    # Macroarea source tables drive editorial galleries, stay covers and map-linked cards.
+    # Enumerate runtime source records without inferring which candidate actually rendered.
+    def add_runtime(ref,v,scope):
+        add(ref,v.get('url') or v.get('path') or '',v.get('title') or v.get('caption') or v.get('subject') or '',str(v.get('author') or v.get('credit') or ''),v.get('sourceUrl') or v.get('source') or '',v.get('license') or '',v.get('licenseUrl') or '',v.get('modification') or v.get('displayDerivative') or '',{'placement_scope':scope,'declared_delivery_mode':v.get('mode') or v.get('display') or '', 'declared_sha256':v.get('sha256') or ''})
+    for name in ADDITIONAL_MAPS:
+        d=load_js_json(s,name)
+        if not isinstance(d,dict):unparsed.append('index.html:'+name);continue
+        for keys,v in records(d):
+            add_runtime('index.html:'+name+':'+'.'.join(keys),v,'macroarea editorial source; visible placement not certified')
+    # The canonical script extends the photos object with literal Object.assign records.
+    runtime_photos=dict(load_js_json(s,'photos') or {})
+    for i,m in enumerate(re.finditer(r'Object\.assign\(photos\s*,\s*',s)):
+        try:d=json.JSONDecoder().raw_decode(s[m.end():])[0]
+        except ValueError:unparsed.append('index.html:photos:Object.assign:'+str(i));continue
+        if not isinstance(d,dict):unparsed.append('index.html:photos:Object.assign:'+str(i));continue
+        runtime_photos.update(d)
+        for keys,v in records(d):
+            add_runtime('index.html:photos:Object.assign:'+str(i)+':'+'.'.join(keys),v,'runtime photo source; visible placement not certified')
+    photos_by_url={v.get('url'):v for v in runtime_photos.values() if isinstance(v,dict) and v.get('url')}
+    signature=load_js_json(s,'mgStayHomeV7') or []
+    # Cover map includes eleven JSON entries and two historical shorthand entries.
+    cover_start=re.search(r'\bconst mgLodgePhotoCandidates\s*=\s*\{',s)
+    cover_end=s.find('\n};',cover_start.end()) if cover_start else -1
+    if not cover_start or cover_end<0:unparsed.append('index.html:mgLodgePhotoCandidates')
+    else:
+        for i,line in enumerate(s[cover_start.end():cover_end].splitlines()):
+            line=line.strip().rstrip(',')
+            if not line:continue
+            if line.startswith('"'):
+                try:item=json.loads('{'+line+'}');name,v=next(iter(item.items()))
+                except ValueError:unparsed.append('index.html:mgLodgePhotoCandidates:cover:'+str(i));continue
+                add_runtime('index.html:mgLodgePhotoCandidates:cover:'+name,{**v,'url':v['image'],'title':name+' · '+v.get('subject',''),'license':'Third-party hosted reference; reuse rights not independently verified'},'signature cover source reference' if name in signature else 'source candidate only')
+            else:
+                # The two historical non-display entries are source-only, not licensed covers.
+                name=re.match(r"'([^']+)'",line)
+                image=re.search(r"image:'([^']+)'",line);subject=re.search(r"subject:'([^']+)'",line)
+                src=re.search(r"source:'([^']+)'",line)
+                if not(name and image and subject):unparsed.append('index.html:mgLodgePhotoCandidates:cover:'+str(i));continue
+                provider=src.group(1) if src else ''
+                if not provider:
+                    lookup=re.search(r"'"+re.escape(name.group(1))+r"'\s*:\s*'([^']+)'",s[s.find('const mgLodgeGalleryOverrides='):cover_start.start()])
+                    provider=lookup.group(1) if lookup else ''
+                add_runtime('index.html:mgLodgePhotoCandidates:cover:'+name.group(1),{'url':image.group(1),'title':name.group(1)+' · '+subject.group(1),'source':provider,'license':'Reuse rights not verified'},'source candidate only; non-display cover')
+    # Recognize the existing literal gallery additions (not arbitrary JS evaluation).
+    # Resolve local references by exact URL against the effective runtime photos table.
+    galleries=defaultdict(list)
+    for i,m in enumerate(re.finditer(r'\(mgLodgePhotoCandidates\["([^"]+)"\]\|\|=\{\}\)\.gallery\s*=\s*([^;]+);',s)):
+        name,expression=m.groups();start=expression.find('[[')
+        try:rows=json.JSONDecoder().raw_decode(expression[start:])[0] if start>=0 else None
+        except ValueError:rows=None
+        if not isinstance(rows,list):unparsed.append('index.html:mgLodgePhotoCandidates:gallery:'+str(i));continue
+        if expression.startswith('[['):galleries[name]=rows
+        else:galleries[name].extend(rows)
+    mushroom=load_js_json(s,'mgMushroomVerifiedGalleryV7') or []
+    for m in re.finditer(r'mgMushroomVerifiedGalleryV7\.push\(\.\.\.',s):
+        try:mushroom.extend(json.JSONDecoder().raw_decode(s[m.end():])[0])
+        except ValueError:unparsed.append('index.html:mgMushroomVerifiedGalleryV7:push')
+    def append_gallery(name,rows,kind):
+        seen=set()
+        for i,row in enumerate(rows):
+            if not isinstance(row,list) or len(row)!=5:unparsed.append('index.html:gallery:'+name+':'+str(i));continue
+            url,src,title,author,pos=row
+            if url in seen:continue
+            seen.add(url)
+            known=photos_by_url.get(url)
+            v={**known,'title':title} if known else {'url':url,'source':src,'title':title,'author':author,'license':'Third-party hosted reference; reuse rights not independently verified'}
+            add_runtime('index.html:'+kind+':'+name+':'+str(pos)+':'+str(i),v,'existing signature gallery source; exact visible placement not certified' if name in signature else 'non-signature source candidate')
+    for name,rows in sorted(galleries.items()):
+        append_gallery(name,rows,'mgLodgePhotoCandidates:gallery')
+    append_gallery('Mushroom Farm Eco-Lodge',mushroom,'mgMushroomVerifiedGalleryV7')
     # Existing route-scoped supplement is a runtime photography source, not a second registry.
     supplement_path='assets/brand/subpage-ui.js'
     supplement=load_js_json((ROOT/supplement_path).read_text(),'exactSupplement')
@@ -115,7 +187,14 @@ def build():
         left=load_js_json(s,name);right=load_js_json(mirror_text,name)
         missing=[] if not isinstance(left,dict) or not isinstance(right,dict) else sorted(set(left)^set(right))
         different=[] if not isinstance(left,dict) or not isinstance(right,dict) else sorted(k for k in set(left)&set(right) if left[k]!=right[k])
-        mirror_audit.append({'map':name,'equal':left==right,'missing_on_one_side':missing,'different_values':different})
+        canonical_only=sorted(set(left)-set(right)) if isinstance(left,dict) and isinstance(right,dict) else []
+        mirror_only=sorted(set(right)-set(left)) if isinstance(left,dict) and isinstance(right,dict) else []
+        mirror_audit.append({'map':name,'equal':left==right,'missing_on_one_side':missing,'different_values':different,'canonical_only':canonical_only,'mirror_only':mirror_only,'disposition':'MATCH' if left==right else 'CANONICAL_INDEX_AUTHORITATIVE; historical mirror not overwritten under HERO/UI LOCK'})
+        # The old public mirror is a separate entrypoint. Record its discrepant source records once.
+        if isinstance(right,dict):
+            for key in sorted(set(mirror_only+different)):
+                for keys,v in records(right[key]):
+                    add_runtime('design-v7.html:'+name+':'+'.'.join((key,*keys)),v,'historical mirror discrepancy; not canonical index; visual source preserved')
     page_audit=[]
     for p in html_inputs():
         parser=FigureScan();parser.feed((ROOT/p).read_text())
@@ -179,7 +258,7 @@ def build():
     out.sort(key=lambda x:x['reference'])
     counts={}
     for x in out:counts[x['rights_state']]=counts.get(x['rights_state'],0)+1
-    return {'schema_version':1,'kind':'DERIVED_SOURCE_INVENTORY','policy':'photo-pack/RIGHTS_POLICY.md','canonical_inputs':[*html_inputs(),LIKOMA_MANIFEST,OWNER_MANIFEST,OWNER_RELEASE,'photo-pack/photo_manifest.json','assets/brand/subpage-ui.js'],'page_audit':page_audit,'mirror_map_audit':mirror_audit,'repeated_asset_groups':repeated,'scope_limits':['index.html is canonical; design-v7 mirrors its photo metadata','All HTML entrypoints inspected for literal photo markup; canonical dynamic tables and explicit media manifests enumerated. Legacy and mirror pages are audited but not double-counted. CSS backgrounds, dynamic runtime placement and raw repository history require separate QA','No external rights, authorship, current asset availability or provider permission independently confirmed by this inventory','Rights requests and personal contact data must never be written to this public repository'],'unparsed_maps':unparsed,'record_count':len(out),'counts_by_state':counts,'records':out}
+    return {'schema_version':1,'kind':'DERIVED_SOURCE_INVENTORY','policy':'photo-pack/RIGHTS_POLICY.md','canonical_inputs':[*html_inputs(),LIKOMA_MANIFEST,OWNER_MANIFEST,OWNER_RELEASE,'photo-pack/photo_manifest.json','assets/brand/subpage-ui.js'],'page_audit':page_audit,'mirror_map_audit':mirror_audit,'repeated_asset_groups':repeated,'scope_limits':['index.html is canonical; design-v7 is a historical mirror with explicitly recorded divergent references','All HTML entrypoints inspected for literal photo markup; canonical dynamic tables and explicit media manifests enumerated. Legacy and mirror pages are audited; only discrepant historical mirror source records are added, and dynamic gallery references remain separate from unique images. CSS backgrounds, dynamic runtime placement and raw repository history require separate QA','No external rights, authorship, current asset availability or provider permission independently confirmed by this inventory','Rights requests and personal contact data must never be written to this public repository'],'unparsed_maps':unparsed,'record_count':len(out),'counts_by_state':counts,'records':out}
 def main():
     parser=argparse.ArgumentParser();g=parser.add_mutually_exclusive_group(required=True);g.add_argument('--write',action='store_true');g.add_argument('--check',action='store_true');g.add_argument('--find')
     a=parser.parse_args();d=build()

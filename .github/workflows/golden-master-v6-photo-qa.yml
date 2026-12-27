@@ -1,0 +1,39 @@
+name: Golden Master V6 full photography regression
+on:
+  push:
+    branches: [qa/subpage-golden-master-v6-20261227]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - name: Save exact parent files and assert source lock
+        run: |
+          git diff --exit-code HEAD^ HEAD -- design-v7.html assets/brand/subpage-ui.css journal/
+          python tools/build_image_rights_registry.py --check
+          for file in index.html assets/brand/subpage-ui.js; do
+            mkdir -p "/tmp/gm-baseline/$(dirname "$file")"
+            git show "HEAD^:$file" > "/tmp/gm-baseline/$file"
+          done
+          python -c "from pathlib import Path; assert Path('index.html').read_bytes().replace(b'subpage-ui.js?v=20261227-gm-v6',b'subpage-ui.js?v=20261227-gm-v5') == Path('/tmp/gm-baseline/index.html').read_bytes()"
+          node --check assets/brand/subpage-ui.js
+      - name: Install official Playwright
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps ${{ matrix.browser }}
+      - name: Check committed source in desktop and iPhone profiles
+        env:
+          QA_ENGINE: ${{ matrix.browser }}
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/gm-server.log 2>&1 &
+          node .qa-gm-v6/qa.cjs
