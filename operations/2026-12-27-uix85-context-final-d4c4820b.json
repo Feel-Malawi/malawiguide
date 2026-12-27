@@ -1,0 +1,55 @@
+{
+  "project_id": "africa-guide",
+  "kind": "FINAL_UIX_FUNNEL_EVIDENCE",
+  "state": "PARTIAL",
+  "release": "d4c4820b7f22c86c00a2b05956ed1975dbaa8144",
+  "published": true,
+  "deploy_run": 52117038661,
+  "qa": {
+    "candidate_run": 52115785786,
+    "public_run": 52116328039,
+    "public_initial": {
+      "chromium_pass": 210,
+      "webkit_pass": 211,
+      "total": 422
+    },
+    "targeted_retry_run": 52117076860,
+    "targeted_retry_pass": 10,
+    "unique_checks_cumulatively_passed": 422,
+    "local_asset_live_verified": {
+      "route": "#/place/mvuu-camp",
+      "naturalWidth": 1600,
+      "credit": "Malcolm Manners",
+      "noindex": true,
+      "cache_version": "20261227-uix-context-v2"
+    },
+    "iphone": "WebKit emulated; physical device not tested"
+  },
+  "locks": {
+    "hero": "PRESERVED",
+    "ui": "PRESERVED",
+    "timing_os": "HOLD",
+    "noindex": "PRESERVED",
+    "locked_profiles_candidate": 15
+  },
+  "budget": {
+    "limit_eur": 0,
+    "github_org_caps_verified_zero": true
+  },
+  "photography": {
+    "context_placements": 7,
+    "exact_current_stays_missing": 34,
+    "exact_restaurants_missing": 10,
+    "stay_candidate_references": 115,
+    "stay_candidates_cover": 24,
+    "restaurant_candidates_cover": 2,
+    "registry_records": 2365,
+    "context_not_facility_photography": true
+  },
+  "quality_target": "8.5/10 per page NOT_CERTIFIED",
+  "ai_hq": {
+    "canonical_neon_projection": "BLOCKED",
+    "github_receipt": "PENDING"
+  },
+  "gmail": "Reviewed 2026-12-27; latest UIX failure traced to Mvuu external asset and repaired; historical alerts not counted as current failures."
+}
