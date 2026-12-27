@@ -16215,18 +16215,19 @@
     },
     {
       "reference": "index.html:fmAreaEditorialV4:mount-mulanje.photoSources.5",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/4/45/Mulanje_Mountain_from_Likhubula.jpg",
+      "asset": "assets/images/quality-first/mulanje-likhubula-akerbeltz-cc-by-sa-4.jpg",
       "title": "Mulanje massif viewed from near Likhubula Falls (2013)",
       "credit": "Akerbeltz",
       "source": "https://commons.wikimedia.org/wiki/File:Mulanje_Mountain_from_Likhubula.jpg",
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "",
+      "modifications": "Resized 1000×750 JPEG rendition of the same original; attribution and original CC BY-SA licence retained",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
-      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "evidence_scope": "Commons author and terms verified 2026-12-27; local rendition only, no general rights clearance",
       "placement_scope": "macroarea editorial source; visible placement not certified",
       "declared_delivery_mode": "direct",
-      "declared_sha256": ""
+      "declared_sha256": "",
+      "original_asset": "https://upload.wikimedia.org/wikipedia/commons/4/45/Mulanje_Mountain_from_Likhubula.jpg"
     },
     {
       "reference": "index.html:fmAreaEditorialV4:mount-mulanje.photoSources.6",
@@ -25225,17 +25226,17 @@
     },
     {
       "reference": "index.html:photos:fm-overview-majete-hippos-kibelka",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/3/38/8_Lazy_hippos_Faule_Flusspferde_%2836237972314%29.jpg",
+      "asset": "assets/images/quality-first/majete-hippos-kibelka-cc-by-sa-2.jpg",
       "title": "Hippopotamus family resting by the river in Majete Wildlife Reserve",
       "credit": "Cornelius Kibelka",
       "source": "https://commons.wikimedia.org/wiki/File:8_Lazy_hippos_Faule_Flusspferde_(36237972314).jpg",
       "licence": "CC BY-SA 2.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "modifications": "Source-hosted original; display crop only",
+      "modifications": "Resized 1000×750 JPEG rendition of the same original; attribution and original CC BY-SA licence retained",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
-      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "evidence_scope": "Commons author and terms verified 2026-12-27; local rendition only, no general rights clearance",
       "mobile_variant": "",
-      "original_asset": "",
+      "original_asset": "https://upload.wikimedia.org/wikipedia/commons/3/38/8_Lazy_hippos_Faule_Flusspferde_%2836237972314%29.jpg",
       "declared_sha256": ""
     },
     {

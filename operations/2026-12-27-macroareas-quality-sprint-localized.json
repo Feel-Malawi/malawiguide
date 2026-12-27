@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-27",
+  "candidate_scope": "Recover 17 scoped editorial changes and stabilize two identical licensed gallery images",
+  "base": "71b6e15dd9f00389a00a63943aaf9897c6389639",
+  "prior_candidate": "708d01048e3ac278cb20fde5e3cc9e5b94e4c902",
+  "photos": [
+    {
+      "path": "assets/images/quality-first/mulanje-likhubula-akerbeltz-cc-by-sa-4.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/45/Mulanje_Mountain_from_Likhubula.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Akerbeltz",
+      "rendition": "1000x750 JPEG; same original",
+      "sha": "dba2aa9659764aa6c319efff4fe256740b72faf9"
+    },
+    {
+      "path": "assets/images/quality-first/majete-hippos-kibelka-cc-by-sa-2.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/38/8_Lazy_hippos_Faule_Flusspferde_%2836237972314%29.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Cornelius Kibelka",
+      "rendition": "1000x750 JPEG; same original",
+      "sha": "2c60e845c70575f453c785a356e9766d1a5291fc"
+    }
+  ],
+  "constraints": "No change to image selection, protected areas, UIX CSS/JS, noindex or Timing OS; QA pending; no claim of general photographic clearance or >8.5"
+}
