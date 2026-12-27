@@ -15,14 +15,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 69ce6ae2884662aa73fcbae5034002b34be6bdf6
+          ref: 708d01048e3ac278cb20fde5e3cc9e5b94e4c902
           persist-credentials: false
           fetch-depth: 1
       - name: Fetch exact release baseline
         run: |
           git fetch --depth=1 origin bf29dac476a465565906c665d0716d3828c182b8
           git show FETCH_HEAD:index.html > baseline-qa.html
-          test "$(git hash-object index.html)" = d6e789b57db968dcb736a8fda3e67a3ae5a4c9f4
+          test "$(git hash-object index.html)" = 239355266365db48a384900ee5fc63f75f560c94
       - name: Install official Playwright
         run: |
           npm install --no-save playwright
@@ -75,10 +75,10 @@ jobs:
               const a=await snapshot(id,true),b=await snapshot(id,false);
               const lockOK=JSON.stringify([a.title,a.headings,a.hero,a.placements,a.robots])===JSON.stringify([b.title,b.headings,b.hero,b.placements,b.robots]);
               console.log('QA_LOCK '+JSON.stringify({id:id||'home',lockOK,baselineTitle:a.title,candidateTitle:b.title,baselinePhotos:a.placements.length,candidatePhotos:b.placements.length}));
-              if(!lockOK)failures.push('LOCK:'+id);
+              if(!lockOK){failures.push('LOCK:'+id);console.log('QA_LOCK_DIFF '+JSON.stringify({id,removed:a.headings.filter(x=>!b.headings.includes(x)),added:b.headings.filter(x=>!a.headings.includes(x)),photoEqual:JSON.stringify(a.placements)===JSON.stringify(b.placements),heroEqual:a.hero===b.hero}));}
             }
             for(const id of ids){
-              const row=await snapshot(id);
+              const row=await snapshot(id);if(row.broken.length){const prior=await snapshot(id,true);console.log('QA_BASELINE_EXTERNAL '+JSON.stringify({id,baselineBroken:prior.broken,candidateBroken:row.broken}));}
               const missingCards=(expected.cards[id]||[]).filter(s=>!row.headings.includes(s)),missingPins=(expected.pins[id]||[]).filter(s=>!row.pins.includes(s));
               const pass=row.gallery===10&&row.galleryLoaded===10&&!row.duplicates&&!row.overflow&&row.robots?.includes('noindex')&&row.lightbox&&!missingCards.length&&!missingPins.length&&!row.errors.length&&!row.broken.length;
               if(!pass)failures.push(id);
