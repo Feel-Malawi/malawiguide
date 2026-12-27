@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-27",
+  "base": "244bf16859a795ddfe1e857775665ba713472c02",
+  "scope": "Existing six public music Journal stories; inline contextual navigation links only",
+  "public_pages": 6,
+  "links_added": 13,
+  "macroarea_targets": 2,
+  "qa": {
+    "live_desktop_macroarea_routes": 14,
+    "route_h1_and_noindex": "14/14",
+    "horizontal_overflow": "0/14 at browser viewport",
+    "photo_quality": "NOT_CERTIFIED",
+    "iphone": "NOT_VERIFIED_THIS_RUN",
+    "local_content_parity": "six existing pages text unchanged; anchors only"
+  },
+  "constraints": "EUR 0; HERO/UI LOCK; noindex; Timing OS HOLD; no social distribution; no new engine; no photo mutation; no private draft release"
+}
