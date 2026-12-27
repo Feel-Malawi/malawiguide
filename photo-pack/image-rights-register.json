@@ -17731,18 +17731,19 @@
     },
     {
       "reference": "index.html:fmAreaEditorialV4:satemwa-thyolo-tea-estates.photoSources.4",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/3/30/Teeplantage_bei_Thyolo.jpg",
+      "asset": "assets/images/quality-first/thyolo-tea-groeger-cc-by-sa-3.jpg",
       "title": "Tea country near Thyolo (1984 archive)",
       "credit": "Dr. Ferdinand Groeger",
       "source": "https://commons.wikimedia.org/wiki/File:Teeplantage_bei_Thyolo.jpg",
       "licence": "CC BY-SA 3.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "modifications": "1984 archival photograph; not a current estate view",
+      "modifications": "Resized 960×550 JPEG rendition of same original; attribution and original CC BY-SA licence retained; archival 1984, not current estate",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
-      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "evidence_scope": "Commons author and terms verified 2026-12-27; local rendition only, no general rights clearance",
       "placement_scope": "macroarea editorial source; visible placement not certified",
       "declared_delivery_mode": "direct",
-      "declared_sha256": ""
+      "declared_sha256": "",
+      "original_asset": "https://upload.wikimedia.org/wikipedia/commons/3/30/Teeplantage_bei_Thyolo.jpg"
     },
     {
       "reference": "index.html:fmAreaEditorialV4:satemwa-thyolo-tea-estates.photoSources.5",
@@ -25211,17 +25212,17 @@
     },
     {
       "reference": "index.html:photos:fm-overview-liwonde-turaco-lipkee",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Purple-crested_Turaco_%28Gallirex_porphyreolophus%29_%2822585859451%29.jpg",
+      "asset": "assets/images/quality-first/liwonde-turaco-lipkee-cc-by-sa-2.jpg",
       "title": "Purple-crested turaco in flight, Liwonde National Park",
       "credit": "Lip Kee",
       "source": "https://commons.wikimedia.org/wiki/File:Purple-crested_Turaco_(Gallirex_porphyreolophus)_(22585859451).jpg",
       "licence": "CC BY-SA 2.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "modifications": "Source-hosted original; display crop only",
+      "modifications": "Resized 1000×799 JPEG rendition of same original; attribution and original CC BY-SA licence retained",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
-      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "evidence_scope": "Commons author and terms verified 2026-12-27; local rendition only, no general rights clearance",
       "mobile_variant": "",
-      "original_asset": "",
+      "original_asset": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Purple-crested_Turaco_%28Gallirex_porphyreolophus%29_%2822585859451%29.jpg",
       "declared_sha256": ""
     },
     {
