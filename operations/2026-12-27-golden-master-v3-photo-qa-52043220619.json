@@ -1,0 +1,417 @@
+{
+  "schema_version": "1",
+  "project": "africa-guide",
+  "event_type": "GOLDEN_MASTER_V3_PHOTO_QA",
+  "date": "2026-12-27",
+  "state": "PARTIAL",
+  "candidate": "acbe5a9ee5f3f0a7c53b4ad6301f1eb0977bdaa3",
+  "baseline": "c2033b9412fc9c540ab093d2e2eb33d29c0c313f",
+  "qa_run": "https://github.com/Feel-Malawi/malawiguide/actions/runs/52043220619",
+  "tests": [
+    {
+      "engine": "webkit",
+      "pages": 139,
+      "protected_locks": 15,
+      "all_pass": true,
+      "empty_routes": [
+        "journal/music-new-voices/",
+        "journal/music-peter-mawanga/",
+        "editorial-policy/",
+        "#/saved",
+        "#/credits",
+        "#/restaurant/21-grill-on-hannover",
+        "#/sitemap",
+        "#/restaurant/kabula-grill",
+        "#/restaurant/kumbali-country-lodge-restaurant",
+        "#/restaurant/the-thyolo-house-restaurant",
+        "#/restaurant/mayoka-village-restaurant",
+        "#/restaurant/ryalls-restaurant",
+        "#/restaurant/ama-khofi",
+        "#/restaurant/kaya-mawa-dining",
+        "#/restaurant/kips-mangochi",
+        "#/restaurant/orchid-caf-restaurant",
+        "#/place/butterfly-space",
+        "#/place/mayoka-village",
+        "#/place/mango-drift",
+        "#/place/luwawa-forest-lodge",
+        "#/place/jb-shoreline-villa",
+        "#/place/lakeshore-romantic-bungalow",
+        "#/place/sunbird-chintheche",
+        "#/place/ulisa-bay-lodge",
+        "#/place/chelinda-camp",
+        "#/place/njaya-lodge",
+        "#/place/kachere-kastle",
+        "#/place/safari-beach-lodge",
+        "#/place/wheelhouse-marina",
+        "#/place/kumbali-country-lodge",
+        "#/place/latitude-13",
+        "#/place/bua-river-lodge",
+        "#/place/kachenga-bush-camp",
+        "#/place/rafiki-safari-camp",
+        "#/place/kumbali-lake-retreat",
+        "#/place/president-hotel-at-umodzi-park",
+        "#/place/dzalanyama-forest-lodge",
+        "#/place/africa-house-malawi",
+        "#/place/kuwona-cottage",
+        "#/place/thawale-lodge",
+        "#/place/sunbird-nkopola",
+        "#/place/chawani-bungalow",
+        "#/place/the-bay-cottage",
+        "#/place/escapes",
+        "#/place/the-cabana",
+        "#/place/norman-carr-cottage",
+        "#/place/africawildtruck-camp-lodge",
+        "#/place/kara-o-mula-country-lodge",
+        "#/place/amaryllis-hotel",
+        "#/place/sunbird-mount-soche",
+        "#/place/game-haven-lodge",
+        "#/place/zua-safari-lodge",
+        "#/place/thangadzi-lodge",
+        "#/place/hill-springs-lodge",
+        "#/place/fisherman-s-rest"
+      ],
+      "new_placements": [
+        {
+          "route": "journal/",
+          "photos": 3,
+          "loaded": 3,
+          "lightbox": true
+        },
+        {
+          "route": "journal/music-festival-travel/",
+          "photos": 2,
+          "loaded": 2,
+          "lightbox": true
+        },
+        {
+          "route": "#/place/makuzi-beach-lodge",
+          "photos": 2,
+          "loaded": 2,
+          "lightbox": true
+        },
+        {
+          "route": "#/place/karonga-cultural-and-museum-centre",
+          "photos": 2,
+          "loaded": 2,
+          "lightbox": true
+        },
+        {
+          "route": "#/place/kande-beach",
+          "photos": 1,
+          "loaded": 1,
+          "lightbox": true
+        },
+        {
+          "route": "#/place/kasungu-national-park",
+          "photos": 2,
+          "loaded": 2,
+          "lightbox": true
+        },
+        {
+          "route": "#/place/lilongwe-wildlife-centre",
+          "photos": 2,
+          "loaded": 2,
+          "lightbox": true
+        },
+        {
+          "route": "#/place/sunbird-livingstonia-beach",
+          "photos": 2,
+          "loaded": 2,
+          "lightbox": true
+        },
+        {
+          "route": "#/place/lake-chilwa",
+          "photos": 2,
+          "loaded": 2,
+          "lightbox": true
+        },
+        {
+          "route": "#/place/elephant-marsh",
+          "photos": 1,
+          "loaded": 1,
+          "lightbox": true
+        },
+        {
+          "route": "#/place/sunbird-ku-chawe",
+          "photos": 1,
+          "loaded": 1,
+          "lightbox": true
+        },
+        {
+          "route": "#/place/protea-hotel-blantyre-ryalls",
+          "photos": 1,
+          "loaded": 1,
+          "lightbox": true
+        }
+      ]
+    },
+    {
+      "engine": "chromium",
+      "pages": 139,
+      "protected_locks": 15,
+      "all_pass": true,
+      "empty_routes": [
+        "journal/music-new-voices/",
+        "journal/music-peter-mawanga/",
+        "editorial-policy/",
+        "#/saved",
+        "#/credits",
+        "#/sitemap",
+        "#/restaurant/21-grill-on-hannover",
+        "#/restaurant/kabula-grill",
+        "#/restaurant/kumbali-country-lodge-restaurant",
+        "#/restaurant/the-thyolo-house-restaurant",
+        "#/restaurant/mayoka-village-restaurant",
+        "#/restaurant/ryalls-restaurant",
+        "#/restaurant/ama-khofi",
+        "#/restaurant/kaya-mawa-dining",
+        "#/restaurant/kips-mangochi",
+        "#/restaurant/orchid-caf-restaurant",
+        "#/place/butterfly-space",
+        "#/place/mayoka-village",
+        "#/place/mango-drift",
+        "#/place/luwawa-forest-lodge",
+        "#/place/jb-shoreline-villa",
+        "#/place/lakeshore-romantic-bungalow",
+        "#/place/ulisa-bay-lodge",
+        "#/place/sunbird-chintheche",
+        "#/place/njaya-lodge",
+        "#/place/chelinda-camp",
+        "#/place/kachere-kastle",
+        "#/place/safari-beach-lodge",
+        "#/place/wheelhouse-marina",
+        "#/place/kumbali-country-lodge",
+        "#/place/latitude-13",
+        "#/place/bua-river-lodge",
+        "#/place/kachenga-bush-camp",
+        "#/place/rafiki-safari-camp",
+        "#/place/kumbali-lake-retreat",
+        "#/place/president-hotel-at-umodzi-park",
+        "#/place/africa-house-malawi",
+        "#/place/dzalanyama-forest-lodge",
+        "#/place/kuwona-cottage",
+        "#/place/thawale-lodge",
+        "#/place/sunbird-nkopola",
+        "#/place/chawani-bungalow",
+        "#/place/the-bay-cottage",
+        "#/place/escapes",
+        "#/place/the-cabana",
+        "#/place/norman-carr-cottage",
+        "#/place/africawildtruck-camp-lodge",
+        "#/place/kara-o-mula-country-lodge",
+        "#/place/amaryllis-hotel",
+        "#/place/sunbird-mount-soche",
+        "#/place/game-haven-lodge",
+        "#/place/zua-safari-lodge",
+        "#/place/thangadzi-lodge",
+        "#/place/hill-springs-lodge",
+        "#/place/fisherman-s-rest"
+      ],
+      "new_placements": [
+        {
+          "route": "journal/",
+          "photos": 3,
+          "loaded": 3,
+          "lightbox": true
+        },
+        {
+          "route": "journal/music-festival-travel/",
+          "photos": 2,
+          "loaded": 2,
+          "lightbox": true
+        },
+        {
+          "route": "#/place/makuzi-beach-lodge",
+          "photos": 2,
+          "loaded": 2,
+          "lightbox": true
+        },
+        {
+          "route": "#/place/karonga-cultural-and-museum-centre",
+          "photos": 2,
+          "loaded": 2,
+          "lightbox": true
+        },
+        {
+          "route": "#/place/kande-beach",
+          "photos": 1,
+          "loaded": 1,
+          "lightbox": true
+        },
+        {
+          "route": "#/place/kasungu-national-park",
+          "photos": 2,
+          "loaded": 2,
+          "lightbox": true
+        },
+        {
+          "route": "#/place/lilongwe-wildlife-centre",
+          "photos": 2,
+          "loaded": 2,
+          "lightbox": true
+        },
+        {
+          "route": "#/place/sunbird-livingstonia-beach",
+          "photos": 2,
+          "loaded": 2,
+          "lightbox": true
+        },
+        {
+          "route": "#/place/lake-chilwa",
+          "photos": 2,
+          "loaded": 2,
+          "lightbox": true
+        },
+        {
+          "route": "#/place/elephant-marsh",
+          "photos": 1,
+          "loaded": 1,
+          "lightbox": true
+        },
+        {
+          "route": "#/place/sunbird-ku-chawe",
+          "photos": 1,
+          "loaded": 1,
+          "lightbox": true
+        },
+        {
+          "route": "#/place/protea-hotel-blantyre-ryalls",
+          "photos": 1,
+          "loaded": 1,
+          "lightbox": true
+        }
+      ]
+    }
+  ],
+  "photography": {
+    "places": {
+      "makuzi-beach-lodge": [
+        {
+          "url": "assets/images/quality-first/gm-v3-7993398701.webp",
+          "title": "Makuzi Beach Lodge reception gardens · archival photograph",
+          "author": "chris_freiburg",
+          "source": "https://www.flickr.com/photos/10419171@N02/7993398701",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "displayDerivative": "Resized if needed; WebP conversion"
+        },
+        {
+          "url": "assets/images/quality-first/gm-v3-7997007525.webp",
+          "title": "Makuzi Beach Lodge bar · archival photograph",
+          "author": "chris_freiburg",
+          "source": "https://www.flickr.com/photos/10419171@N02/7997007525",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "displayDerivative": "Resized if needed; WebP conversion"
+        }
+      ],
+      "kande-beach": [
+        {
+          "url": "assets/images/quality-first/gm-v3-kande-beach.webp",
+          "title": "Kande Beach shoreline, 2011 · local setting, not lodge facilities",
+          "author": "Martijn.Munneke",
+          "source": "https://commons.wikimedia.org/wiki/File:Kande_Beach_(6645710637).jpg",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "displayDerivative": "Resized if needed; WebP conversion"
+        }
+      ],
+      "sunbird-livingstonia-beach": [
+        {
+          "url": "assets/images/quality-first/gm-v3-livingstonia-a.webp",
+          "title": "Livingstonia Hotel beach, 2013 · archival photograph",
+          "author": "Marvin Khama Gama",
+          "source": "https://commons.wikimedia.org/wiki/File:Livingsonia_hotel.JPG",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "displayDerivative": "Resized if needed; WebP conversion"
+        },
+        {
+          "url": "assets/images/quality-first/gm-v3-livingstonia-b.webp",
+          "title": "Livingstonia Hotel shoreline, 2013 · archival photograph",
+          "author": "Marvin Khama Gama",
+          "source": "https://commons.wikimedia.org/wiki/File:Livingstonia_hotel.JPG",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "displayDerivative": "Resized if needed; WebP conversion"
+        }
+      ],
+      "sunbird-ku-chawe": [
+        {
+          "url": "assets/images/quality-first/gm-v3-ku-chawe-archive.webp",
+          "title": "Historic Kuchawe Hotel · National Archives photograph; not current accommodation",
+          "author": "National Archives of Malawi",
+          "source": "https://commons.wikimedia.org/wiki/File:Kuchawe_Hotel,_Zomba_Hotel.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "displayDerivative": "Resized if needed; WebP conversion"
+        }
+      ],
+      "protea-hotel-blantyre-ryalls": [
+        {
+          "url": "assets/images/quality-first/gm-v3-ryalls-archive.webp",
+          "title": "Ryalls Hotel, c. 1925 · historical photograph; not the modern property",
+          "author": "Society of Malawi, Historical and Scientific",
+          "source": "https://commons.wikimedia.org/wiki/File:Ryalls_Hotel_c._1925.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "displayDerivative": "Resized if needed; WebP conversion"
+        }
+      ]
+    },
+    "festival": [
+      {
+        "url": "assets/images/quality-first/gm-v3-lake-of-stars-2015.webp",
+        "title": "Ric Hassani performing at Lake of Stars, 2015",
+        "author": "Casperntilo",
+        "source": "https://commons.wikimedia.org/wiki/File:Ric_Hassani_at_LOS.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "displayDerivative": "Resized if needed; WebP conversion"
+      },
+      {
+        "url": "assets/images/quality-first/gm-v3-lake-of-stars-2008.webp",
+        "title": "Lake of Stars main stage after sundown, 2008",
+        "author": "Brian Dell (Bdell555)",
+        "source": "https://commons.wikimedia.org/wiki/File:Lake_of_Stars_festival_main_stage_at_night.JPG",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "displayDerivative": "Resized if needed; WebP conversion"
+      }
+    ],
+    "journal_reuse": [
+      "journal/music-dance-and-community/index.html",
+      "journal/mulanje-beyond-the-summit-2026-12-04/index.html",
+      "journal/nyika-beyond-the-view-2026-12-01/index.html"
+    ],
+    "specific_photo_caveats": {
+      "kande-beach": "local beach only, not lodge facility",
+      "sunbird-ku-chawe": "historical location only",
+      "protea-hotel-blantyre-ryalls": "historic hotel only",
+      "makuzi-beach-lodge": "archival photos identified by original Flickr titles/description and license metadata; 2007 camera metadata, upload 2012",
+      "sunbird-livingstonia-beach": "source titles Livingstonia hotel, 2013; archival only"
+    },
+    "assets": {
+      "assets/images/quality-first/gm-v3-kande-beach.webp": "dd28c3e180777b21a1931dd57a5379f4bd3ed1669a84ed0eb511f95a81202338",
+      "assets/images/quality-first/gm-v3-7993398701.webp": "fd7a18dce94db6f3e44e73739b97fc0832571d7953ecb03c4cfe4d55b7ee09fa",
+      "assets/images/quality-first/gm-v3-livingstonia-b.webp": "6f64663ee9e3c1e33d3384546ebbb9ebaebdfa6e61b53a015c12e0d33139fb3f",
+      "assets/images/quality-first/gm-v3-ku-chawe-archive.webp": "cffb7fd855a65a645e67b22f6d20567400cda69315c9e2d25636d9d99065604c",
+      "assets/images/quality-first/gm-v3-lake-of-stars-2008.webp": "956f9ffc6f18b384e39808a55cf3b87779e85fd838e3daf063224909f8769b6c",
+      "assets/images/quality-first/gm-v3-7997007525.webp": "6bedd7e88a179e3c492840453c5866312efc1fcf668e1a518ccfcad6f6c71dd1",
+      "assets/images/quality-first/gm-v3-livingstonia-a.webp": "79ea1cb2e253250c0ccc18f75a2715fbf951828543aa2dd81cb23cd854c5a53c",
+      "assets/images/quality-first/gm-v3-lake-of-stars-2015.webp": "f031e7d52fb63c161f1b6cf00cb2e508b266b6fbfc582b86b51c0345fd77e322",
+      "assets/images/quality-first/gm-v3-ryalls-archive.webp": "93d0d0c7463d1c13475420aad5921baaffb88d904ef4143b41430d8f1adf62e9"
+    },
+    "publication_status": "QA candidate; not yet published"
+  },
+  "policy": {
+    "hero_lock": true,
+    "ui_lock": true,
+    "robots": "noindex,nofollow",
+    "timing_os": "HOLD",
+    "budget": "EUR 0",
+    "new_paid_services": false
+  },
+  "deployment": "pending at creation",
+  "remaining": "51 editorial routes without images; contemporary property photos also missing in archival-only routes; HQ projection pending"
+}
