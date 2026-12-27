@@ -1,4 +1,4 @@
-name: Mangochi fish eagle and cichlid QA
+name: National macroareas V2 desktop and iPhone regression
 on:
   push:
     branches: [qa/macroareas-v13-20261224]
@@ -15,81 +15,76 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: 709020a4498d63d2a54f3260494402ba76e7a8d8
           persist-credentials: false
-          fetch-depth: 8
+          fetch-depth: 1
+      - name: Fetch exact release baseline
+        run: |
+          git fetch --depth=1 origin e6588b20a086bc8d853531ecda17e980866912f0
+          git show FETCH_HEAD:index.html > baseline-qa.html
+          test "$(git hash-object index.html)" = 6ae1fd311e1b87f8b7cd112de56fda8dd5dc6d30
       - name: Install official Playwright
         run: |
           npm install --no-save playwright
           npx playwright install --with-deps ${{ matrix.browser }}
-      - name: Verify macroareas on local candidate
+      - name: Verify 14 macroareas on exact release
         env:
           QA_ENGINE: ${{ matrix.browser }}
         run: |
-          git show e3b4cc5e04d9279bb805d1ccb4cab3d6ac954062:index.html > baseline-qa.html
           python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/fm-qa-server.log 2>&1 &
           cat > qa.cjs <<'JS'
           const {chromium,webkit,devices}=require('playwright');
-          const areas=['mangochi-boadzulu-island','cape-maclear','liwonde-national-park','mount-mulanje','satemwa-thyolo-tea-estates','nyika-national-park','majete-wildlife-reserve','livingstonia','nkhata-bay','zomba-plateau','senga-bay','nkhotakota-wildlife-reserve','dedza-mountain'];
+          const expected={"cards":{"liwonde-national-park":["Chimwala Bush Camp","The quieter river safari","Choose your camp before you travel"],"mount-mulanje":["Likhubula pools and Chambe","Plan at the foot of the mountain"],"satemwa-thyolo-tea-estates":["Explore Satemwa by bicycle","Afternoon tea at Huntingdon House"],"nyika-national-park":["Chisanga Falls","Lake Kaulime and the highlands"],"majete-wildlife-reserve":["A safari across different habitats","Kapichira: confirm the viewpoint"],"livingstonia":["Behind the waterfall","From the garden to the table"],"nkhata-bay":["Meet the makers at Butterfly Space","Paddle and meet a local honey maker","Makuzi Beach and Chintheche"],"zomba-plateau":["Williams Falls","A walk through the former capital"],"senga-bay":["Walk among Nankoma’s trees","Snorkel near Nakantenga","Dinner at the Bee-eater"],"nkhotakota-wildlife-reserve":["On the Bua with a guide","A different way to stay in the wilderness"],"dedza-mountain":["Make a pot in Dedza","Coffee and cheesecake in the pottery garden","The Kungoni Centre at Mua"]},"pins":{"mount-mulanje":["Likhubula Pools","Chambe Peak","Lichenya Hut"],"nyika-national-park":["Chisanga Falls","Nganda Hill","Lake Kaulime"],"majete-wildlife-reserve":["Kapichira Falls","Majete main entrance","Majete Camp Site"],"livingstonia":["Stone House Museum"],"nkhata-bay":["Chikale Beach"],"zomba-plateau":["Williams Falls","Emperor’s View"],"liwonde-national-park":["Chimwala Campsite"],"senga-bay":["Cool Runnings","Hanifa Restaurant"],"nkhotakota-wildlife-reserve":["Chisaka Falls"],"dedza-mountain":["Namzeze","Chentcherere shelter","Mphunzi rock art area"]}};
+          const locked=['likoma-island','mangochi-boadzulu-island','cape-maclear'];
+          const ids=[...locked,...Object.keys(expected.cards)];
           (async()=>{
-            const engine=process.env.QA_ENGINE,mobile=engine==='webkit';
-            const browser=await (mobile?webkit:chromium).launch({headless:true});
-            const ctx=await browser.newContext(mobile?{...devices['iPhone 16 Pro']}:{viewport:{width:1363,height:936}});
-            const p=await ctx.newPage(), origin='http://127.0.0.1:8765/';
-            const errors=[];let lockOK=true;p.on('pageerror',e=>errors.push(String(e)));
-            const snapshot=async(file,hash)=>{
-              const c=await browser.newContext(mobile?{...devices['iPhone 16 Pro'],serviceWorkers:'block'}:{viewport:{width:1363,height:936},serviceWorkers:'block'});
-              const page=await c.newPage();
-              if(file==='baseline-qa.html')await page.route(origin+'index.html',r=>r.fulfill({path:'baseline-qa.html',contentType:'text/html'}));
-              await page.goto(origin+'index.html'+hash,{waitUntil:'domcontentloaded',timeout:30000});
-              await page.waitForLoadState('networkidle',{timeout:9000}).catch(()=>{});
-              await page.waitForTimeout(1700);
-              const value=await page.evaluate(()=>({headings:[...document.querySelectorAll('main h1,main h2,main h3')].map(e=>e.textContent.trim()),photos:[...document.querySelectorAll('main figure[data-placement] img')].map(i=>[i.closest('figure').dataset.placement,i.getAttribute('src')]),robots:document.querySelector('meta[name=robots]')?.content}));
-              await c.close();
-              return value;
-            };
-            for(const hash of ['','#/place/likoma-island']){
-              const a=await snapshot('baseline-qa.html',hash), b=await snapshot('index.html',hash);
-              const match=JSON.stringify(a)===JSON.stringify(b);lockOK=lockOK&&match;
-              console.log('QA_LOCK '+JSON.stringify({hash,headings:a.headings.length,candidateHeadings:b.headings.length,photos:a.photos.length,candidatePhotos:b.photos.length,match}));
-              if(!match)console.log('QA_LOCK_DIFFERENCES '+JSON.stringify({hash,baselineOnly:a.headings.filter(x=>!b.headings.includes(x)),candidateOnly:b.headings.filter(x=>!a.headings.includes(x)),photoMatch:JSON.stringify(a.photos)===JSON.stringify(b.photos),firstDifferent:a.headings.findIndex((x,i)=>x!==b.headings[i]),robots:[a.robots,b.robots]}));
-            }
-            const getPage=async(file)=>{
-              const c=await browser.newContext(mobile?{...devices['iPhone 16 Pro'],serviceWorkers:'block'}:{viewport:{width:1363,height:936},serviceWorkers:'block'});
-              const page=await c.newPage(), errs=[];page.on('pageerror',e=>errs.push(String(e)));
-              if(file==='baseline-qa.html')await page.route(origin+'index.html',r=>r.fulfill({path:'baseline-qa.html',contentType:'text/html'}));
-              await page.goto(origin+'index.html#/place/mangochi-boadzulu-island',{waitUntil:'domcontentloaded',timeout:30000});
-              await page.locator('.area-golden-macro').waitFor({timeout:10000});
-              await page.evaluate(()=>{for(const i of document.querySelectorAll('.area-golden-macro img'))if(i.getBoundingClientRect().width>0)i.loading='eager'});
-              await page.waitForFunction(()=>[...document.querySelectorAll('.area-golden-macro img')].filter(i=>i.getBoundingClientRect().width>0).every(i=>i.complete),null,{timeout:18000}).catch(()=>{});
-              const row=await page.evaluate(()=>{
-                const root=document.querySelector('.area-golden-macro'), imgs=[...root.querySelectorAll('img[src]')].filter(i=>i.getBoundingClientRect().width>0), files=imgs.map(i=>i.getAttribute('src')), seen=new Set(), duplicates=files.filter(u=>seen.has(u)||!seen.add(u));
-                const sect=[...root.querySelectorAll('section[id]')].map(e=>[e.id,e.className]);
-                const hero=root.querySelector('.area-hero img,header img,[data-placement$="/article-hero"] img');
-                const rail=root.querySelector('#area-places-rail')?.innerText||'';
-                const signature=root.querySelector('#area-signature')?.innerText||'';
-                const newPhotoQA=([{"path": "assets/images/conforzi/activities/mangochi-boadzulu-owner-original.jpg", "source": "https://conforzilakehouse.com/useful-info/", "author": "Conforzi Lake House · official website archive (photographer not specified)", "licenseUrl": null}, {"path": "assets/images/conforzi/activities/mangochi-owner-lake-view.jpg", "source": "https://conforzilakehouse.com/useful-info/", "author": "Conforzi Lake House · official website archive (photographer not specified)", "licenseUrl": null}, {"path": "assets/images/conforzi/activities/mangochi-owner-night-pool.jpg", "source": "https://conforzilakehouse.com/useful-info/", "author": "Conforzi Lake House · official website archive (photographer not specified)", "licenseUrl": null}, {"path": "assets/images/quality-first/mangochi-obs-4694958.jpg", "source": "https://www.inaturalist.org/observations/4694958", "author": "Michael K. Oliver, Ph.D.", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"}, {"path": "assets/images/quality-first/mangochi-obs-60511088.jpg", "source": "https://www.inaturalist.org/observations/60511088", "author": "Manuel Schwarz", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"}, {"path": "assets/images/quality-first/mangochi-obs-60511089.jpg", "source": "https://www.inaturalist.org/observations/60511089", "author": "Manuel Schwarz", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"}, {"path": "assets/images/quality-first/mangochi-lake-archive.jpg", "source": "https://commons.wikimedia.org/wiki/File:Lake_malawi_mangochi.jpg", "author": "Andrew Maganga", "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0"}, {"path": "assets/images/quality-first/mangochi-mbuna-reference.jpg", "source": "https://commons.wikimedia.org/wiki/File:Maylandia_zebra.jpg", "author": "Klaus Rudloff", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"},{"path": "assets/images/quality-first/mangochi-fish-eagle-flight.jpg", "source": "https://commons.wikimedia.org/wiki/File:Lake_Malawi_fish_eagle.jpg", "author": "Sara & Joachim (Joachim Huber)", "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"}, {"path": "assets/images/quality-first/mangochi-blue-mbuna-reference.jpg", "source": "https://commons.wikimedia.org/wiki/File:Labeotropheus_fuelleborni.jpg", "author": "Gareth J. Fraser, C. Darrin Hulsey, Ryan F. Bloomquist, Kristine Uyesugi, Nancy R. Manley, J. Todd Streelman", "licenseUrl": "https://creativecommons.org/licenses/by/2.5/"}]).map(e=>{const found=imgs.filter(i=>i.getAttribute('src')===e.path);const f=found[0]?.closest('figure'),c=f?.querySelector('figcaption');const links=[...c?.querySelectorAll('a[href]')||[]].map(a=>a.getAttribute('href'));return {path:e.path,count:found.length,loaded:!!found[0]?.complete&&found[0].naturalWidth>0,credited:!!c&&c.textContent.includes(e.author)&&links.includes(e.source)&&(!e.licenseUrl||links.includes(e.licenseUrl))}}); const mapPins=[...root.querySelectorAll('#mg-map-local-canvas a,[data-map-pin]')].map(e=>e.getAttribute('aria-label')||e.closest('[aria-label]')?.getAttribute('aria-label')).filter(Boolean); const reasonImages=root.querySelectorAll('#area-reasons img[src]').length,experienceImages=root.querySelectorAll('#area-extraordinary img[src]').length; return {newPhotoQA,mapPins,reasonImages,experienceImages,sections:sect,hero:hero?.getAttribute('src')||null,heroText:root.querySelector('.area-hero-copy')?.innerText,title:root.querySelector('h1')?.textContent.trim(),rail,signature,reasons:[...root.querySelectorAll('#area-reasons article h3')].map(e=>e.textContent.trim()),experiences:[...root.querySelectorAll('#area-extraordinary article h3')].map(e=>e.textContent.trim()),visible:files,images:imgs.length,loaded:imgs.filter(i=>i.complete&&i.naturalWidth>0).length,broken:imgs.filter(i=>!i.complete||!i.naturalWidth).map(i=>i.getAttribute('src')),duplicates:[...new Set(duplicates)],overflow:document.documentElement.scrollWidth>innerWidth+2,robots:document.querySelector('meta[name=robots]')?.content};
-              });
-              if(file!=='baseline-qa.html'){
-                const dialogButton=page.locator('.area-inline-gallery [data-area-open]:visible').first();
-                await dialogButton.click({timeout:5000});
-                const dialog=page.locator('.area-golden-macro dialog.area-dialog').first();
-                await dialog.waitFor({state:'visible',timeout:3000});
-                const opened=await dialog.evaluate(d=>d.open);
-                await dialog.locator('[data-area-close]').click({timeout:4000});
-                row.galleryOK=opened&&await dialog.evaluate(d=>!d.open);
+            const mobile=process.env.QA_ENGINE==='webkit',engine=mobile?webkit:chromium;
+            const browser=await engine.launch({headless:true});
+            const options=mobile?{...devices['iPhone 16 Pro'],serviceWorkers:'block'}:{viewport:{width:1363,height:936},serviceWorkers:'block'};
+            const ctx=await browser.newContext(options), origin='http://127.0.0.1:8765/';
+            const errors=[],failures=[];
+            const snapshot=async(id,baseline=false)=>{
+              const p=await ctx.newPage();const pageErrors=[];p.on('pageerror',e=>pageErrors.push(e.message));
+              if(baseline)await p.route(origin+'index.html',r=>r.fulfill({path:'baseline-qa.html',contentType:'text/html'}));
+              await p.goto(origin+'index.html'+(id?'#/place/'+id:''),{waitUntil:'domcontentloaded',timeout:30000});
+              if(id)await p.locator('[data-area-id="'+id+'"]').waitFor({state:'attached',timeout:15000});
+              else await p.locator('main,#app').first().waitFor({state:'attached',timeout:15000});
+              if(id){
+                await p.locator('#area-map').scrollIntoViewIfNeeded({timeout:8000}).catch(()=>{});
+                await p.waitForFunction(()=>document.querySelectorAll('#mg-map-local-canvas a').length>0,null,{timeout:10000}).catch(()=>{});
               }
-              row.errors=errs;await c.close();return row;
+              await p.evaluate(()=>{for(const i of document.querySelectorAll('main img,#app img'))if(i.getBoundingClientRect().width>0)i.loading='eager'});
+              await p.waitForFunction(()=>[...document.querySelectorAll('main img,#app img')].filter(i=>i.getBoundingClientRect().width>0).every(i=>i.complete),null,{timeout:18000}).catch(()=>{});
+              const metric=await p.evaluate(id=>{
+                const root=id?document.querySelector('[data-area-id="'+id+'"]'):document.querySelector('#app')||document.body;
+                const g=root.querySelector('#area-overview .likoma-direct-gallery'),ims=[...g?.querySelectorAll('img')||[]];
+                const files=ims.map(i=>i.getAttribute('src')),all=[...root.querySelectorAll('img[src]')].filter(i=>i.getBoundingClientRect().width>0);
+                return {id,title:root.querySelector('h1')?.textContent.trim(),headings:[...root.querySelectorAll('h1,h2,h3')].map(e=>e.textContent.trim()),hero:root.querySelector('.area-hero img,[data-placement$="/article-hero"] img')?.getAttribute('src')||null,placements:[...root.querySelectorAll('figure[data-placement] img')].map(i=>[i.closest('figure').dataset.placement,i.getAttribute('src')]),gallery:ims.length,duplicates:files.length-new Set(files).size,galleryLoaded:ims.filter(i=>i.complete&&i.naturalWidth>0).length,images:all.length,loaded:all.filter(i=>i.complete&&i.naturalWidth>0).length,broken:all.filter(i=>i.complete&&!i.naturalWidth).map(i=>i.getAttribute('src')),pins:[...root.querySelectorAll('#mg-map-local-canvas a')].map(x=>x.getAttribute('aria-label')||x.textContent.trim()),robots:document.querySelector('meta[name=robots]')?.content,overflow:document.documentElement.scrollWidth>innerWidth+2,view:innerWidth};
+              },id);
+              if(id&&!baseline){
+                try{await p.locator('#area-overview .likoma-direct-gallery [data-area-open], #area-overview .likoma-direct-gallery .area-gallery-open').first().click({timeout:5000});
+                const d=p.locator('dialog.area-dialog[open]').first();await d.waitFor({state:'visible',timeout:4000});
+                const first=await d.locator('img').first().getAttribute('alt');
+                await d.locator('[data-area-next]').click({timeout:4000});
+                const second=await d.locator('img').first().getAttribute('alt');
+                await d.locator('[data-area-close]').click({timeout:4000});metric.lightbox=first!==second&&!(await d.count());}catch(e){metric.lightbox=false;metric.lightboxError=String(e).slice(0,200)}
+              }
+              metric.errors=pageErrors;await p.close();return metric;
             };
-            const old=await getPage('baseline-qa.html'), next=await getPage('index.html');
-            const sameSections=JSON.stringify(old.sections)===JSON.stringify(next.sections);
-            const sameHero=!!old.hero&&old.hero===next.hero&&old.heroText===next.heroText;
-            const railOrder=['Boadzulu Island','African fish eagles','The colourful cichlids','Golden beaches','Mpandi & Nkudzi Bay','Conforzi & Makokola'].map(s=>next.rail.indexOf(s)); const order=railOrder.every(x=>x>=0)&&railOrder.every((x,i)=>i===0||railOrder[i-1]<x);
-            const stays=['Conforzi Lake House','Conforzi Beach House','The Makokola Retreat'].map(s=>next.signature.indexOf(s));
-            const stayOrder=stays.every(x=>x>=0)&&stays[0]<stays[1]&&stays[1]<stays[2];
-            const editorial=next.reasons[0]?.includes('Boadzulu')&&next.reasons[1]?.includes('fish eagles')&&next.reasons[2]?.includes('cichlids')&&next.experiences[0]?.includes('fish eagles')&&next.reasons.some(x=>x.includes('extraordinary beaches'))&&next.experiences.some(x=>x.includes('Conforzi Lake House'))&&next.experiences.some(x=>x.includes('Conforzi Beach House'))&&next.experiences.some(x=>x.includes('Makokola'));
-            const imagesOK=next.newPhotoQA.every(x=>x.count===1&&x.loaded&&x.credited)&&next.images>old.images&&next.reasonImages>=8&&next.experienceImages>=11; const pinsOK=['Boadzulu Island','Mpandi Island','Nkudzi Bay','Kanchedza Island','Crocodile Rocks'].every(n=>next.mapPins.includes(n)); const pass=imagesOK&&pinsOK&&lockOK&&sameSections&&sameHero&&order&&stayOrder&&editorial&&next.galleryOK&&!next.overflow&&!next.duplicates.length&&!next.broken.length&&!next.errors.length&&next.robots?.includes('noindex');
-            console.log('QA_MANGOCHI '+JSON.stringify({engine,pass,imagesOK,pinsOK,sameSections,sameHero,order,stayOrder,editorial,old:{hero:old.hero,sections:old.sections,images:old.images,broken:old.broken},next}));
-            await browser.close();if(!pass)process.exitCode=1;
+            for(const id of ['',...locked]){
+              const a=await snapshot(id,true),b=await snapshot(id,false);
+              const lockOK=JSON.stringify([a.title,a.headings,a.hero,a.placements,a.robots])===JSON.stringify([b.title,b.headings,b.hero,b.placements,b.robots]);
+              console.log('QA_LOCK '+JSON.stringify({id:id||'home',lockOK,baselineTitle:a.title,candidateTitle:b.title,baselinePhotos:a.placements.length,candidatePhotos:b.placements.length}));
+              if(!lockOK)failures.push('LOCK:'+id);
+            }
+            for(const id of ids){
+              const row=await snapshot(id);
+              const missingCards=(expected.cards[id]||[]).filter(s=>!row.headings.includes(s)),missingPins=(expected.pins[id]||[]).filter(s=>!row.pins.includes(s));
+              const pass=row.gallery===10&&row.galleryLoaded===10&&!row.duplicates&&!row.overflow&&row.robots?.includes('noindex')&&row.lightbox&&!missingCards.length&&!missingPins.length&&!row.errors.length&&!row.broken.length;
+              if(!pass)failures.push(id);
+              const {headings,placements,...summary}=row;console.log('QA_AREA '+JSON.stringify({...summary,missingCards,missingPins,pass}));
+            }
+            await ctx.close();await browser.close();console.log('QA_FINAL '+JSON.stringify({engine:process.env.QA_ENGINE,total:ids.length,failures,pass:!failures.length}));if(failures.length)process.exitCode=1;
           })().catch(e=>{console.error(e);process.exit(1)});
           JS
           node qa.cjs
