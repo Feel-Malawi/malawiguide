@@ -1,4 +1,4 @@
-name: UIX 211-page visual baseline (existing Golden Master QA)
+name: UIX gallery loading retest (existing Golden Master QA)
 on:
   push:
     branches: [qa/uix85-211-visual-v4-20261227]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        browser: [chromium, webkit]
+        browser: [chromium]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -29,7 +29,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: visual-v4-${{ matrix.browser }}
+          name: visual-v4-gallery-retest-${{ matrix.browser }}
           path: |
             visual-qa/results.json
             visual-qa/sheet*.jpg
