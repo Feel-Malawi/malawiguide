@@ -1,0 +1,37 @@
+name: UIX localize existing CC BY Mvuu image
+on:
+  push:
+    branches: [qa/uix85-localize-mvuu-20261227]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Fetch exact existing licensed source and optimize
+        run: |
+          curl -fL --retry 2 --max-time 60 -A 'FeelMalawiGuide/1.0 (feelmalawi@gmail.com)' 'https://upload.wikimedia.org/wikipedia/commons/f/f5/Impala_%287174328985%29.jpg' -o /tmp/mvuu-original.jpg
+          python -m pip install Pillow --quiet
+          python - <<'PY'
+          from PIL import Image,ImageOps
+          im=ImageOps.exif_transpose(Image.open('/tmp/mvuu-original.jpg')).convert('RGB')
+          assert im.width>=1000 and im.height>=800
+          im.thumbnail((1600,1600),Image.Resampling.LANCZOS)
+          im.save('assets/images/quality-first/gm-uix-mvuu-impala.webp','WEBP',quality=87)
+          print(im.size)
+          PY
+          sha256sum /tmp/mvuu-original.jpg assets/images/quality-first/gm-uix-mvuu-impala.webp
+          node --check assets/brand/subpage-ui.js
+          python tools/build_image_rights_registry.py --write
+          python tools/build_image_rights_registry.py --check
+      - uses: actions/upload-artifact@v4
+        with:
+          name: uix-mvuu-local-asset
+          path: |
+            assets/images/quality-first/gm-uix-mvuu-impala.webp
+            photo-pack/image-rights-register.json
+          retention-days: 1
