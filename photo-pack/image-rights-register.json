@@ -1022,6 +1022,15 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
+      "asset_key": "assets/images/optimized-v1/3fc9ef8c803fc30f87a48cd510fa8b0027dc17f564693da56c4beb13aff7e16a-2400.webp",
+      "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:sunbird-ku-chawe.1",
+        "index.html:photos:zomba"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
       "asset_key": "assets/images/optimized-v1/62cf497e5fecebe78c4ef44552fdfc335d4c355ded3f541827e6c63beb625a09-2400.webp",
       "references": [
         "assets/brand/subpage-ui.js:exactSupplement:top10-editorial.4",
@@ -1391,6 +1400,15 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
+      "asset_key": "assets/images/quality-first/macro-v23-3f7c4af13b0f6f.webp",
+      "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:top10-eat-context.2",
+        "index.html:fmAreaEditorialV4:satemwa-thyolo-tea-estates.photoSources.13"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
       "asset_key": "assets/images/quality-first/macro-v23-785ab9e71246ef.webp",
       "references": [
         "assets/brand/subpage-ui.js:exactSupplement:kara-o-mula-country-lodge.0",
@@ -1409,8 +1427,27 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
+      "asset_key": "assets/images/quality-first/macro-v24-6f796aa43e44a6.webp",
+      "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:chelinda-camp.1",
+        "index.html:fmAreaEditorialV4:nyika-national-park.photoSources.30"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/macro-v33-8675e9416f94d4.jpg",
+      "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:top10-eat-context.0",
+        "index.html:fmAreaEditorialV4:mangochi-boadzulu-island.photoSources.29"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
       "asset_key": "assets/images/quality-first/macro-v33-c336232270a48b.jpg",
       "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:top10-eat-context.1",
         "assets/brand/subpage-ui.js:exactSupplement:top10-editorial.2",
         "index.html:fmAreaEditorialV4:mangochi-boadzulu-island.photoSources.30"
       ],
@@ -1422,6 +1459,15 @@
       "references": [
         "index.html:fmAreaEditorialV4:mangochi-boadzulu-island.photoSources.85",
         "index.html:fmAreaQualityPhotosV3:mangochi-boadzulu-island.0"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/mangochi-obs-60511089.jpg",
+      "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:sunbird-nkopola.1",
+        "index.html:fmAreaEditorialV4:mangochi-boadzulu-island.photoSources.42"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -3767,6 +3813,7 @@
     {
       "asset_key": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Impala_%287174328985%29.jpg",
       "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:mvuu-camp.0",
         "wildlife.html:photos:profile-21",
         "wildlife.html:photos:species-21",
         "wildlife.html:rows:20.photo"
@@ -4690,9 +4737,9 @@
     "Rights requests and personal contact data must never be written to this public repository"
   ],
   "unparsed_maps": [],
-  "record_count": 2358,
+  "record_count": 2365,
   "counts_by_state": {
-    "RECORDED_LICENCE_RECHECK_TERMS": 832,
+    "RECORDED_LICENCE_RECHECK_TERMS": 839,
     "REVIEW_REQUIRED": 561,
     "RESTRICTED_REVIEW": 5,
     "OWNER_ARCHIVE_RELEASE_RECORDED": 140,
@@ -4727,6 +4774,21 @@
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "original_asset": "",
       "declared_sha256": "851251ba64128f08ea6a8591a8ff64da5c7f6c41c92af11d52749019e3468067",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:chelinda-camp.1",
+      "asset": "assets/images/quality-first/macro-v24-6f796aa43e44a6.webp",
+      "title": "Wild orchid photographed at Chelinda, 2017 · local flora, not camp facilities",
+      "credit": "Seth Musker",
+      "source": "https://www.inaturalist.org/observations/21064777",
+      "licence": "CC BY",
+      "licence_url": "https://www.inaturalist.org/photos/32544637",
+      "modifications": "Encoded WebP; no generated content or upscaling; source license retained",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
       "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
     },
     {
@@ -4985,6 +5047,21 @@
       "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
     },
     {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:mvuu-camp.0",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Impala_%287174328985%29.jpg",
+      "title": "Impala photographed at Mvuu Camp, 2012 · wildlife context, not guest facilities",
+      "credit": "Malcolm Manners",
+      "source": "https://commons.wikimedia.org/wiki/File:Impala_%287174328985%29.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
       "reference": "assets/brand/subpage-ui.js:exactSupplement:protea-hotel-blantyre-ryalls.0",
       "asset": "assets/images/quality-first/gm-v3-ryalls-archive.webp",
       "title": "Ryalls Hotel, c. 1925 · historical photograph; not the modern property",
@@ -5008,6 +5085,21 @@
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "modifications": "Resized if needed; WebP conversion",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:sunbird-ku-chawe.1",
+      "asset": "assets/images/optimized-v1/3fc9ef8c803fc30f87a48cd510fa8b0027dc17f564693da56c4beb13aff7e16a-2400.webp",
+      "title": "Ku Chawe, Zomba Plateau, 2023 · local landscape, not hotel facilities",
+      "credit": "Nkolokosa",
+      "source": "https://commons.wikimedia.org/wiki/File:Zomba_Plateau_1.jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "Resized to 2400px and encoded as WebP",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "original_asset": "",
@@ -5053,6 +5145,66 @@
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "modifications": "Resized if needed; WebP conversion",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:sunbird-nkopola.1",
+      "asset": "assets/images/quality-first/mangochi-obs-60511089.jpg",
+      "title": "Hamerkop at Nkopola, Mangochi, 2015 · local wildlife, not hotel facilities",
+      "credit": "Manuel Schwarz",
+      "source": "https://www.inaturalist.org/observations/60511089",
+      "licence": "CC BY",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "Original source JPEG preserved without editing",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:top10-eat-context.0",
+      "asset": "assets/images/quality-first/macro-v33-8675e9416f94d4.jpg",
+      "title": "Fried chambo — Malawi culinary reference",
+      "credit": "PETER LUNGILE CHIDOTHE",
+      "source": "https://commons.wikimedia.org/wiki/File:Fried_Chambo.JPG",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "Downloaded JPEG preserved without editing; no generated content",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:top10-eat-context.1",
+      "asset": "assets/images/quality-first/macro-v33-c336232270a48b.jpg",
+      "title": "Cooked nsima — Malawi culinary reference",
+      "credit": "PETER LUNGILE CHIDOTHE",
+      "source": "https://commons.wikimedia.org/wiki/File:Cooked_Nsima.JPG",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "Downloaded JPEG preserved without editing; no generated content",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:top10-eat-context.2",
+      "asset": "assets/images/quality-first/macro-v23-3f7c4af13b0f6f.webp",
+      "title": "Lunch of nsima, beans and beef in Matapwata, Thyolo District, 2016",
+      "credit": "MacDonald Nyirenda",
+      "source": "https://commons.wikimedia.org/wiki/File:MacDonald_2.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "Resized if necessary and encoded WebP; no generated content or upscaling",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "original_asset": "",
