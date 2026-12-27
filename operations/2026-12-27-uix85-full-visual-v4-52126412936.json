@@ -30,9 +30,45 @@
       "result": "first image lazy-loading screenshot timing; not broken"
     },
     "mobile": {
-      "status": "PENDING_WEBKIT_INSTALLATION",
-      "job": 161182911233,
-      "note": "previous release checks not equivalent to current all pages"
+      "status": "COMPLETED",
+      "engine": "WebKit iPhone emulation, not physical hardware",
+      "pages": 211,
+      "pass": 211,
+      "captured": 211,
+      "all_http_200": true,
+      "overflow": 0,
+      "visible_broken": 0,
+      "first_view_fully_loaded": 210,
+      "visible_pending": 2,
+      "pending_route": "#/experiences",
+      "artifact": 17983542313,
+      "sha256": "768897cc0f3073548a871f428875490fc201e3b0ebf2504c695c5284aaf26d5f",
+      "scope": "Release V4, before later editorial commits; all-route QA does not automatically certify newer version."
+    },
+    "post_audit_production": {
+      "main_observed": "797f3fab51448e6527e961dd99a5db700ac8ba48",
+      "comparison": {
+        "base": "4b5472ccb9dc626f7387d7173c69ba5b8f15eb0a",
+        "ahead_by": 2,
+        "files": [
+          "index.html",
+          "operations/2026-12-27-liwonde-thyolo-editorial-revision.json"
+        ]
+      },
+      "browser_checks": [
+        {
+          "route": "#/place/liwonde-national-park",
+          "result": "Updated elephant and river lead gallery and owner-led text observed on live site."
+        },
+        {
+          "route": "#/place/satemwa-thyolo-tea-estates",
+          "result": "Updated owner-led tea country narrative observed on live site."
+        },
+        {
+          "route": "#/experiences",
+          "result": "Images present on real desktop browser. WebKit pending first-view decoding not retested on mobile."
+        }
+      ]
     }
   },
   "quality": {
@@ -53,20 +89,23 @@
     "new_sources_rejected": [
       "Blantyre City 2015: streetscape with lens artefacts, not distinctive current hotel photography",
       "Kumbali cultural village 2008: historic dance, not current accommodation facility",
-      "Green Safaris press materials require contacting press team; no request sent"
+      "Green Safaris press materials require contacting press team; no request sent",
+      "Kumbali Lodge Flickr photography: explicitly all rights reserved; noncommercial bird photography does not establish venue facilities.",
+      "Chintheche Flickr beach photo: all rights reserved; available satellite imagery not hospitality-grade.",
+      "Kande Beach local context could illustrate nearby shore, not Kachere Kastle itself; not added as gap-filling substitute."
     ]
   },
   "locks": {
     "hero": "PRESERVED",
     "ui": "PRESERVED",
-    "noindex": "211/211 desktop",
+    "noindex": "211/211 desktop and WebKit on audited release",
     "timing_os": "HOLD"
   },
   "budget": "€0; GitHub budget four zero settings verified; no paid services",
   "gmail": "Project and HQ checked after QA runs; no new run-failure message observed after previously resolved 13:37 notification, existing HQ failures remain",
   "ai_hq": {
-    "canonical_projection": "NOT_VERIFIED_CANONICAL_NEON_ORG_UNAVAILABLE",
-    "github_receipt": "PENDING"
+    "canonical_projection": "BLOCKED: canonical project fancy-sun-55734798 returns 404 via both available Neon connections",
+    "github_receipt": "Previous audit receipt exists in HQ registry; latest mobile results not yet confirmed there."
   },
   "page_inventory": [
     {
@@ -84,7 +123,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 132,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "culture/the-unseen/",
@@ -101,7 +149,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 29,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "taste.html",
@@ -118,7 +175,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 12,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "deep-time/",
@@ -135,7 +201,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 21,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "history.html",
@@ -152,7 +227,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 74,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "flora.html",
@@ -169,7 +253,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 66,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "extraordinary-stories/",
@@ -186,7 +279,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 68,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "culture/masks-art/",
@@ -203,7 +305,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 26,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "journal/music-a-country-in-rhythm/",
@@ -220,7 +331,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "journal/music-dance-and-community/",
@@ -237,7 +357,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "journal/",
@@ -254,7 +383,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 3,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "journal/music-instruments/",
@@ -271,7 +409,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "journal/music-festival-travel/",
@@ -288,7 +435,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 2,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "journal/music-new-voices/",
@@ -305,7 +461,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 3,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "journal/lake-malawi-living-world-2026-12-04/",
@@ -322,7 +487,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "journal/mulanje-beyond-the-summit-2026-12-04/",
@@ -339,7 +513,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "journal/music-peter-mawanga/",
@@ -356,7 +539,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "journal/nyika-beyond-the-view-2026-12-01/",
@@ -373,7 +565,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "editorial-policy/",
@@ -390,7 +591,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 0,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/edition/music-new-voices",
@@ -407,7 +617,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 3,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/edition/music-peter-mawanga",
@@ -424,7 +643,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/stay/signature",
@@ -441,7 +669,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 21,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/stay",
@@ -458,7 +695,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 26,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/experiences",
@@ -475,7 +721,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 2,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 11,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/discover",
@@ -492,7 +747,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 58,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/films",
@@ -509,7 +773,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 9,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/gallery",
@@ -526,7 +799,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 72,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/social",
@@ -543,7 +825,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 6,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/music",
@@ -560,7 +851,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 7,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/journal",
@@ -577,7 +877,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 24,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/essentials",
@@ -594,7 +903,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/attractions",
@@ -611,7 +929,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/itineraries",
@@ -628,7 +955,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/saved",
@@ -645,7 +981,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 0,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/credits",
@@ -662,7 +1007,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 0,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/sitemap",
@@ -679,7 +1033,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 0,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/restaurant/21-grill-on-hannover",
@@ -696,7 +1059,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 0,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/restaurant/kabula-grill",
@@ -713,7 +1085,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 0,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/restaurant/kumbali-country-lodge-restaurant",
@@ -730,7 +1111,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 0,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/restaurant/mayoka-village-restaurant",
@@ -747,7 +1137,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 0,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/restaurant/the-thyolo-house-restaurant",
@@ -764,7 +1163,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 0,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/restaurant/ryalls-restaurant",
@@ -781,7 +1189,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 0,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/restaurant/ama-khofi",
@@ -798,7 +1215,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 0,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/restaurant/kaya-mawa-dining",
@@ -815,7 +1241,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 0,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/restaurant/kips-mangochi",
@@ -832,7 +1267,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 0,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/restaurant/orchid-caf-restaurant",
@@ -849,7 +1293,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 0,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/top10",
@@ -866,7 +1319,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 6,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/discover/Lake",
@@ -883,7 +1345,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 11,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/area/cape-maclear-mangochi",
@@ -900,7 +1371,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 9,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/discover/Safari",
@@ -917,7 +1397,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 9,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/discover/Mountains",
@@ -934,7 +1423,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 7,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/discover/Tea & Coffee",
@@ -951,7 +1449,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 2,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/discover/Culture",
@@ -968,7 +1475,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 12,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/stay/lake",
@@ -985,7 +1501,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 8,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/stay/safari",
@@ -1002,7 +1527,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 7,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/stay/private",
@@ -1019,7 +1553,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 4,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/stay/highlands",
@@ -1036,7 +1579,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 6,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/stay/boutique",
@@ -1053,7 +1605,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/stay/all",
@@ -1070,7 +1631,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 26,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/stay/all-stays",
@@ -1087,7 +1657,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/itineraries/7",
@@ -1104,7 +1683,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/itineraries/10",
@@ -1121,7 +1709,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/itineraries/14",
@@ -1138,7 +1735,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 2,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/when-to-go",
@@ -1155,7 +1761,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/itineraries/21",
@@ -1172,7 +1787,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 2,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/food-culture",
@@ -1189,7 +1813,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/conservation",
@@ -1206,7 +1839,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/giving-back",
@@ -1223,7 +1865,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 4,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/operators",
@@ -1240,7 +1891,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 0,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/getting-around",
@@ -1257,7 +1917,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/visas",
@@ -1274,7 +1943,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/etiquette",
@@ -1291,7 +1969,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/health",
@@ -1308,7 +1995,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/news",
@@ -1325,7 +2021,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 5,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/thandi",
@@ -1342,7 +2047,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 11,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/thandi/news",
@@ -1359,7 +2073,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 3,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/thandi/features",
@@ -1376,7 +2099,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 9,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/thandi/video",
@@ -1393,7 +2125,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/curiosities",
@@ -1410,7 +2151,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 7,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/community",
@@ -1427,7 +2177,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/chintheche",
@@ -1444,7 +2203,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 4,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/vwaza-marsh-wildlife-reserve",
@@ -1461,7 +2229,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 4,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/kaya-mawa",
@@ -1478,7 +2255,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 16,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/pure-likoma",
@@ -1495,7 +2281,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 10,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/karonga-cultural-and-museum-centre",
@@ -1512,7 +2307,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 5,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/makuzi-beach-lodge",
@@ -1529,7 +2333,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 2,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/mzuzu",
@@ -1546,7 +2359,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 4,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/viphya-highlands",
@@ -1563,7 +2385,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 3,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/chizumulu-island",
@@ -1580,7 +2411,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 6,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/bandawe-mission",
@@ -1597,7 +2437,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 4,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/chitimba",
@@ -1614,7 +2463,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 4,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/butterfly-space",
@@ -1631,7 +2489,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 2,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/mayoka-village",
@@ -1648,7 +2515,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 2,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/misuku-hills",
@@ -1665,7 +2541,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 2,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/mango-drift",
@@ -1687,7 +2572,16 @@
         "settled": true,
         "src": "https://feelmalawi.com/assets/images/likoma-v3/likoma-island-boats.webp"
       },
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 2,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/jb-shoreline-villa",
@@ -1704,7 +2598,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 0,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/luwawa-forest-lodge",
@@ -1721,7 +2624,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/mushroom-farm-eco-lodge",
@@ -1743,7 +2655,16 @@
         "settled": true,
         "src": "assets/images/optimized-v1/mushroom-farm-cabin-47f9e3a9-1280.webp"
       },
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 10,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/chelinda-lodge",
@@ -1760,7 +2681,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 10,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/lakeshore-romantic-bungalow",
@@ -1777,7 +2707,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 0,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/ulisa-bay-lodge",
@@ -1794,7 +2733,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 2,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/ndomo-private-house",
@@ -1811,7 +2759,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 10,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/sunbird-chintheche",
@@ -1828,7 +2785,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 0,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/kande-beach",
@@ -1845,7 +2811,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/njaya-lodge",
@@ -1862,7 +2837,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 2,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/kachere-kastle",
@@ -1879,7 +2863,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 0,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/chelinda-camp",
@@ -1896,7 +2889,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 2,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/chongoni-rock-art-area",
@@ -1913,7 +2915,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 5,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/mua-mission-kungoni",
@@ -1930,7 +2941,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 3,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/lilongwe",
@@ -1947,7 +2967,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 4,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/safari-beach-lodge",
@@ -1969,7 +2998,16 @@
         "settled": true,
         "src": "https://feelmalawi.com/assets/images/quality-first/area-v4-senga-bay-e07fb0aa5f.webp"
       },
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 2,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/wheelhouse-marina",
@@ -1991,7 +3029,16 @@
         "settled": true,
         "src": "https://feelmalawi.com/assets/images/quality-first/area-v4-senga-bay-e07fb0aa5f.webp"
       },
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 2,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/blue-zebra-island-lodge",
@@ -2008,7 +3055,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 10,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/ntchisi-forest-lodge",
@@ -2025,7 +3081,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 10,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/tongole-wilderness-lodge",
@@ -2042,7 +3107,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 10,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/dzalanyama-forest-reserve",
@@ -2059,7 +3133,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 3,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/ntchisi-forest-reserve",
@@ -2076,7 +3159,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 5,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/kasungu-national-park",
@@ -2093,7 +3185,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 5,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/dedza-pottery",
@@ -2110,7 +3211,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 3,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/nkhotakota-town",
@@ -2127,7 +3237,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 3,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/kumbali-country-lodge",
@@ -2144,7 +3263,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 0,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/lilongwe-wildlife-centre",
@@ -2161,7 +3289,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 5,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/latitude-13",
@@ -2178,7 +3315,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 0,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/kachenga-bush-camp",
@@ -2195,7 +3341,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 2,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/bua-river-lodge",
@@ -2212,7 +3367,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/rafiki-safari-camp",
@@ -2229,7 +3393,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 2,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/kumbali-lake-retreat",
@@ -2246,7 +3419,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 2,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/sunbird-livingstonia-beach",
@@ -2263,7 +3445,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 2,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/president-hotel-at-umodzi-park",
@@ -2280,7 +3471,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 0,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/africa-house-malawi",
@@ -2297,7 +3497,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 0,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/blantyre",
@@ -2314,7 +3523,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 8,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/kuwona-cottage",
@@ -2331,7 +3549,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 2,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/dzalanyama-forest-lodge",
@@ -2348,7 +3575,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 2,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/conforzi-lake-house",
@@ -2370,7 +3606,16 @@
         "settled": true,
         "src": "assets/images/conforzi/lake-house/conforzi-0e5320da4d4a724f.webp"
       },
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 14,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/conforzi-beach-house",
@@ -2387,7 +3632,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 25,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/mvuu-lodge",
@@ -2404,7 +3658,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 10,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/kuthengo-camp",
@@ -2421,7 +3684,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 10,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/mkulumadzi-lodge",
@@ -2438,7 +3710,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 10,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/huntingdon-house",
@@ -2455,7 +3736,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 10,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/pumulani-lodge",
@@ -2472,7 +3762,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 14,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/mumbo-island-camp",
@@ -2494,7 +3793,16 @@
         "settled": true,
         "src": "https://kayakafrica.co.za/wp-content/uploads/sites/3/2017/05/Mumbo-Deck-Slider.jpg"
       },
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 16,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/zomba-forest-lodge",
@@ -2511,7 +3819,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 10,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/thawale-lodge",
@@ -2533,7 +3850,16 @@
         "settled": true,
         "src": "https://feelmalawi.com/assets/images/quality-first/macro-v14-50f34b80976a09.webp"
       },
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 2,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/lengwe-national-park",
@@ -2550,7 +3876,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 3,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/chembe-eagles-nest",
@@ -2567,7 +3902,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 6,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/monkey-bay",
@@ -2584,7 +3928,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 8,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/lake-chilwa",
@@ -2601,7 +3954,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 6,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/elephant-marsh",
@@ -2623,7 +3985,16 @@
         "settled": true,
         "src": "https://feelmalawi.com/assets/images/quality-first/gm-v2-elephant-marsh.webp"
       },
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 4,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/mwabvi-wildlife-reserve",
@@ -2640,7 +4011,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/mandala-house",
@@ -2657,7 +4037,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 3,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/mangochi-forest-reserve",
@@ -2674,7 +4063,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 3,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/the-makokola-retreat",
@@ -2696,7 +4094,16 @@
         "settled": true,
         "src": "https://makokola.com/img/banners/page-banner-facilities.jpg"
       },
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 10,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/chawani-bungalow",
@@ -2718,7 +4125,16 @@
         "settled": true,
         "src": "https://feelmalawi.com/assets/images/quality-first/macro-v16-9ed83510d0090d.webp"
       },
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 2,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/sunbird-nkopola",
@@ -2735,7 +4151,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 2,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/domwe-island-adventure-camp",
@@ -2757,7 +4182,16 @@
         "settled": true,
         "src": "https://kayakafrica.co.za/wp-content/uploads/sites/3/2017/05/Domwe-Island-arrival-by-boat-DavidRogers.jpg"
       },
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 7,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/the-bay-cottage",
@@ -2779,7 +4213,16 @@
         "settled": true,
         "src": "https://feelmalawi.com/assets/images/quality-first/area-v4-cape-maclear-708452f2a0.webp"
       },
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 2,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/escapes",
@@ -2796,7 +4239,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 2,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/sunbird-ku-chawe",
@@ -2813,7 +4265,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 2,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/the-thyolo-house",
@@ -2830,7 +4291,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 10,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/protea-hotel-blantyre-ryalls",
@@ -2847,7 +4317,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/the-cabana",
@@ -2864,7 +4343,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 2,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/norman-carr-cottage",
@@ -2881,7 +4369,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 0,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/mvuu-camp",
@@ -2903,7 +4400,16 @@
         "settled": true,
         "src": "https://feelmalawi.com/assets/images/quality-first/gm-uix-mvuu-impala.webp"
       },
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 2,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/africawildtruck-camp-lodge",
@@ -2920,7 +4426,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 2,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/mgoza-lodge",
@@ -2937,7 +4452,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 4,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/thumbi-view-lodge",
@@ -2959,7 +4483,16 @@
         "settled": true,
         "src": "https://thumbiviewlodge.com/wp-content/uploads/2019/10/View-from-the-deck-at-our-Cape-Maclear-accommodation.jpg"
       },
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 10,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/kara-o-mula-country-lodge",
@@ -2981,7 +4514,16 @@
         "settled": true,
         "src": "https://feelmalawi.com/assets/images/quality-first/macro-v23-785ab9e71246ef.webp"
       },
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 3,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/sunbird-mount-soche",
@@ -2998,7 +4540,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 0,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/amaryllis-hotel",
@@ -3015,7 +4566,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 0,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/game-haven-lodge",
@@ -3032,7 +4592,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 0,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/zua-safari-lodge",
@@ -3049,7 +4618,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 2,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/hill-springs-lodge",
@@ -3066,7 +4644,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 2,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/thangadzi-lodge",
@@ -3083,7 +4670,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 0,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/fisherman-s-rest",
@@ -3100,7 +4696,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 0,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/warm-heart-adventure-lodge",
@@ -3117,7 +4722,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 5,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/story/lake",
@@ -3134,7 +4748,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/story/wild",
@@ -3151,7 +4774,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/story/tea",
@@ -3168,7 +4800,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/story/north",
@@ -3185,7 +4826,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/story/first",
@@ -3202,7 +4852,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/story/island",
@@ -3219,7 +4878,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/story/heritage",
@@ -3236,7 +4904,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/story/ilala-journey",
@@ -3253,7 +4930,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/story/mandala-house",
@@ -3270,7 +4956,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/story/nkhotakota-woodland",
@@ -3287,7 +4982,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/thandi-article/lake-islands",
@@ -3304,7 +5008,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/thandi-article/mulanje-tea",
@@ -3321,7 +5034,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/thandi-article/majete-honey",
@@ -3338,7 +5060,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/thandi-article/mulanje-unesco",
@@ -3355,7 +5086,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 1,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "",
@@ -3372,7 +5112,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 58,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/likoma-island",
@@ -3389,7 +5138,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 149,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/nkhata-bay",
@@ -3406,7 +5164,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 28,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/nyika-national-park",
@@ -3423,7 +5190,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 34,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/livingstonia",
@@ -3440,7 +5216,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 27,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/senga-bay",
@@ -3457,7 +5242,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 36,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/nkhotakota-wildlife-reserve",
@@ -3474,7 +5268,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 28,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/dedza-mountain",
@@ -3491,7 +5294,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 27,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/cape-maclear",
@@ -3508,7 +5320,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 101,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/majete-wildlife-reserve",
@@ -3525,7 +5346,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 27,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/liwonde-national-park",
@@ -3542,7 +5372,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 33,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/mangochi-boadzulu-island",
@@ -3559,7 +5398,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 177,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/mount-mulanje",
@@ -3576,7 +5424,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 35,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/satemwa-thyolo-tea-estates",
@@ -3593,7 +5450,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 23,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/place/zomba-plateau",
@@ -3610,7 +5476,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 33,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/top10/all/malawi",
@@ -3627,7 +5502,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 6,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/top10/do/malawi",
@@ -3644,7 +5528,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 11,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/top10/see/malawi",
@@ -3661,7 +5554,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 11,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/top10/beaches/malawi",
@@ -3678,7 +5580,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 10,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/top10/stay/malawi",
@@ -3695,7 +5606,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 11,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/top10/eat/malawi",
@@ -3712,7 +5632,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 4,
+      "mobile_multi_image_tiles": 0
     },
     {
       "route": "#/top10/gems/malawi",
@@ -3729,7 +5658,16 @@
       "overflow": false,
       "noindex": "noindex,nofollow",
       "gallery_retest": null,
-      "quality_gate": "NOT_CERTIFIED"
+      "quality_gate": "NOT_CERTIFIED",
+      "mobile_pass": true,
+      "mobile_screenshot_captured": true,
+      "mobile_http": 200,
+      "mobile_visible_broken": 0,
+      "mobile_visible_pending": 0,
+      "mobile_overflow": false,
+      "mobile_noindex": "noindex,nofollow",
+      "mobile_photos": 9,
+      "mobile_multi_image_tiles": 0
     }
   ]
 }
