@@ -3813,7 +3813,6 @@
     {
       "asset_key": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Impala_%287174328985%29.jpg",
       "references": [
-        "assets/brand/subpage-ui.js:exactSupplement:mvuu-camp.0",
         "wildlife.html:photos:profile-21",
         "wildlife.html:photos:species-21",
         "wildlife.html:rows:20.photo"
@@ -5048,13 +5047,13 @@
     },
     {
       "reference": "assets/brand/subpage-ui.js:exactSupplement:mvuu-camp.0",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Impala_%287174328985%29.jpg",
+      "asset": "assets/images/quality-first/gm-uix-mvuu-impala.webp",
       "title": "Impala photographed at Mvuu Camp, 2012 · wildlife context, not guest facilities",
       "credit": "Malcolm Manners",
       "source": "https://commons.wikimedia.org/wiki/File:Impala_%287174328985%29.jpg",
       "licence": "CC BY 2.0",
       "licence_url": "https://creativecommons.org/licenses/by/2.0/",
-      "modifications": "",
+      "modifications": "Resized to 1600px and encoded as WebP; no generated content",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "original_asset": "",
