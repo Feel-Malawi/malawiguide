@@ -32,7 +32,8 @@
     "assets/images/likoma-v3/media-manifest.json",
     "assets/images/conforzi/manifest.json",
     "operations/CONFORZI-PHOTO-RELEASE.md",
-    "photo-pack/photo_manifest.json"
+    "photo-pack/photo_manifest.json",
+    "assets/brand/subpage-ui.js"
   ],
   "page_audit": [
     {
@@ -324,6 +325,15 @@
   ],
   "repeated_asset_groups": [
     {
+      "asset_key": "assets/images/commons-originals/0250424562e7e208e7a6abbe45c9c625ef6b7dd820092f224fa96b2cfeb9d7c1.jpg",
+      "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:lilongwe-wildlife-centre.0",
+        "index.html:mgCoverageExactV7:lilongwe-wildlife-centre"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
       "asset_key": "assets/images/commons-originals/28815fb60850b51344f28ce0963451c58c9e4b5a7512f86a11eb36a855a130ad.jpg",
       "references": [
         "index.html:photos:cichlids",
@@ -339,6 +349,24 @@
         "index.html:photos:mulanje",
         "journal/index.html:figure:2:image:1",
         "journal/mulanje-beyond-the-summit-2026-12-04/index.html:figure:1:image:1"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/commons-originals/42c9ab98e6c56f1dd0756b5acad778aafe3980aa2b13323f4606ce929dcb5dca.jpg",
+      "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:kasungu-national-park.0",
+        "index.html:mgCoverageExactV7:kasungu-national-park"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/commons-originals/d7331e499696b4af826c12e96d19f915a9d9565b5616e70a24990832b63413c8.jpg",
+      "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:karonga-cultural-and-museum-centre.0",
+        "index.html:mgCoverageExactV7:karonga-cultural-and-museum-centre"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -533,6 +561,15 @@
         "photo-pack/photo_manifest.json:quality-first:mumbo-island-camp:060eda7cf56ab97a"
       ],
       "candidate_references": 1,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/optimized-v1/7368166ca0ec94231549ad8f3f440cef664af95f0e653ade480525b7cf30bfaa-2400.webp",
+      "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:lake-chilwa.0",
+        "index.html:mgCoverageExactV7:lake-chilwa"
+      ],
+      "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
@@ -1826,15 +1863,315 @@
     "Rights requests and personal contact data must never be written to this public repository"
   ],
   "unparsed_maps": [],
-  "record_count": 1559,
+  "record_count": 1579,
   "counts_by_state": {
-    "RECORDED_LICENCE_RECHECK_TERMS": 449,
+    "RECORDED_LICENCE_RECHECK_TERMS": 469,
     "REVIEW_REQUIRED": 189,
     "OWNER_ARCHIVE_RELEASE_RECORDED": 98,
     "ACQUISITION_CANDIDATE_RECHECK": 820,
     "RESTRICTED_REVIEW": 3
   },
   "records": [
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:bua-river-lodge.0",
+      "asset": "assets/images/quality-first/gm-v5-bua-river.webp",
+      "title": "Bua River, 2008 · river context; not a photograph of Bua River Lodge",
+      "credit": "Dr. Thomas Wagner",
+      "source": "https://commons.wikimedia.org/wiki/File:Bua.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "Resized if needed; WebP conversion; same licence",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "d1ff7ee82869dd7b4d5618146a493c3669d27456fcce2ee1b1bd2d67afb9b1c9",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:chelinda-camp.0",
+      "asset": "assets/images/quality-first/gm-v5-chelinda-campground.webp",
+      "title": "Chelinda campground, Nyika National Park, 2007 · archival photograph; not current cabins",
+      "credit": "paulshaffner",
+      "source": "https://www.flickr.com/photos/paulshaffner/1872549780/",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "Resized if needed; WebP conversion; same licence",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "851251ba64128f08ea6a8591a8ff64da5c7f6c41c92af11d52749019e3468067",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:dzalanyama-forest-lodge.0",
+      "asset": "assets/images/quality-first/gm-v5-dzalanyama-skipper.webp",
+      "title": "Zambezi paradise skipper photographed in Dzalanyama Forest Reserve, 2018 · forest wildlife",
+      "credit": "Seth",
+      "source": "https://commons.wikimedia.org/wiki/File:Abantis_zambesiaca_30431365.jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "Resized if needed; WebP conversion; same licence",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "6b712d5dde256d869b12317460ad268a2ef6849b537971866dbd5d15df8dbad5",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:dzalanyama-forest-lodge.1",
+      "asset": "assets/images/quality-first/gm-v5-dzalanyama-ringlet.webp",
+      "title": "Marsh ringlet photographed in Dzalanyama Forest Reserve, 2018 · forest wildlife",
+      "credit": "Seth",
+      "source": "https://commons.wikimedia.org/wiki/File:Ypthimomorpha_itonia_30431245.jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "Resized if needed; WebP conversion; same licence",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "ce6c9ed49a3d8f6477adef3b1f2e7e32a8e1e236f198b00e6e77bc9c486dabcf",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:elephant-marsh.0",
+      "asset": "assets/images/quality-first/gm-v2-elephant-marsh.webp",
+      "title": "Elephant Marsh near Chikwawa (1984 archival photograph)",
+      "credit": "Dr. Ferdinand Groeger",
+      "source": "https://commons.wikimedia.org/wiki/File:Elefantmarsh_Chikwawa.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "Resized if needed and encoded as WebP; original source linked",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:kande-beach.0",
+      "asset": "assets/images/quality-first/gm-v3-kande-beach.webp",
+      "title": "Kande Beach shoreline, 2011 · local setting, not lodge facilities",
+      "credit": "Martijn.Munneke",
+      "source": "https://commons.wikimedia.org/wiki/File:Kande_Beach_(6645710637).jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "Resized if needed; WebP conversion",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:karonga-cultural-and-museum-centre.0",
+      "asset": "assets/images/commons-originals/d7331e499696b4af826c12e96d19f915a9d9565b5616e70a24990832b63413c8.jpg",
+      "title": "Karonga Museum (2014)",
+      "credit": "Michaelphoya",
+      "source": "https://commons.wikimedia.org/wiki/File:Karonga_Museum%2C_Karonga%2C_northern_Malawi.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:karonga-cultural-and-museum-centre.1",
+      "asset": "assets/images/quality-first/gm-v2-karonga-malawisaurus.webp",
+      "title": "Malawisaurus exhibit, Karonga Museum (2006)",
+      "credit": "Alexander Leisser",
+      "source": "https://commons.wikimedia.org/wiki/File:Malawisaurus_04.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized if needed and encoded as WebP; original source linked",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:kasungu-national-park.0",
+      "asset": "assets/images/commons-originals/42c9ab98e6c56f1dd0756b5acad778aafe3980aa2b13323f4606ce929dcb5dca.jpg",
+      "title": "Lifupa Dam, Kasungu National Park (2008)",
+      "credit": "Dr. Thomas Wagner",
+      "source": "https://commons.wikimedia.org/wiki/File:Kasungu_lifupa2.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:kasungu-national-park.1",
+      "asset": "assets/images/quality-first/gm-v2-kasungu-dambo1.webp",
+      "title": "Dambo landscape, Kasungu National Park (2008)",
+      "credit": "Dr. Thomas Wagner",
+      "source": "https://commons.wikimedia.org/wiki/File:Kasungu_dambo1.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "Resized if needed and encoded as WebP; original source linked",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:lake-chilwa.0",
+      "asset": "assets/images/optimized-v1/7368166ca0ec94231549ad8f3f440cef664af95f0e653ade480525b7cf30bfaa-2400.webp",
+      "title": "Western shore of Lake Chilwa (2014)",
+      "credit": "Felefuchs",
+      "source": "https://commons.wikimedia.org/wiki/File:Lakechilwa.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized to 2400px and encoded as WebP",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "assets/images/commons-originals/7368166ca0ec94231549ad8f3f440cef664af95f0e653ade480525b7cf30bfaa.jpg",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:lake-chilwa.1",
+      "asset": "assets/images/quality-first/gm-v2-chilwa-punter.webp",
+      "title": "Traditional punting on Lake Chilwa (2013)",
+      "credit": "Wardtmar",
+      "source": "https://commons.wikimedia.org/wiki/File:Punter_on_Lake_Chilwa,_Malawi.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "Resized if needed and encoded as WebP; original source linked",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:lilongwe-wildlife-centre.0",
+      "asset": "assets/images/commons-originals/0250424562e7e208e7a6abbe45c9c625ef6b7dd820092f224fa96b2cfeb9d7c1.jpg",
+      "title": "Lilongwe Wildlife Centre entrance (2018)",
+      "credit": "Nesnad",
+      "source": "https://commons.wikimedia.org/wiki/File:Lilongwe_Wildlife_Centre_-_entrance_-_Jan_2018.jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:lilongwe-wildlife-centre.1",
+      "asset": "assets/images/quality-first/gm-v2-lilongwe-centre-inside.webp",
+      "title": "Inside Lilongwe Wildlife Centre (2018)",
+      "credit": "Nesnad",
+      "source": "https://commons.wikimedia.org/wiki/File:Lilongwe_Wildlife_Centre_-_inside_-_Jan_2018.jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "Resized if needed and encoded as WebP; original source linked",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:makuzi-beach-lodge.0",
+      "asset": "assets/images/quality-first/gm-v3-7993398701.webp",
+      "title": "Makuzi Beach Lodge reception gardens · archival photograph",
+      "credit": "chris_freiburg",
+      "source": "https://www.flickr.com/photos/10419171@N02/7993398701",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "Resized if needed; WebP conversion",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:makuzi-beach-lodge.1",
+      "asset": "assets/images/quality-first/gm-v3-7997007525.webp",
+      "title": "Makuzi Beach Lodge bar · archival photograph",
+      "credit": "chris_freiburg",
+      "source": "https://www.flickr.com/photos/10419171@N02/7997007525",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "Resized if needed; WebP conversion",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:protea-hotel-blantyre-ryalls.0",
+      "asset": "assets/images/quality-first/gm-v3-ryalls-archive.webp",
+      "title": "Ryalls Hotel, c. 1925 · historical photograph; not the modern property",
+      "credit": "Society of Malawi, Historical and Scientific",
+      "source": "https://commons.wikimedia.org/wiki/File:Ryalls_Hotel_c._1925.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized if needed; WebP conversion",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:sunbird-ku-chawe.0",
+      "asset": "assets/images/quality-first/gm-v3-ku-chawe-archive.webp",
+      "title": "Historic Kuchawe Hotel · National Archives photograph; not current accommodation",
+      "credit": "National Archives of Malawi",
+      "source": "https://commons.wikimedia.org/wiki/File:Kuchawe_Hotel,_Zomba_Hotel.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized if needed; WebP conversion",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:sunbird-livingstonia-beach.0",
+      "asset": "assets/images/quality-first/gm-v3-livingstonia-a.webp",
+      "title": "Livingstonia Hotel beach, 2013 · archival photograph",
+      "credit": "Marvin Khama Gama",
+      "source": "https://commons.wikimedia.org/wiki/File:Livingsonia_hotel.JPG",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized if needed; WebP conversion",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:sunbird-livingstonia-beach.1",
+      "asset": "assets/images/quality-first/gm-v3-livingstonia-b.webp",
+      "title": "Livingstonia Hotel shoreline, 2013 · archival photograph",
+      "credit": "Marvin Khama Gama",
+      "source": "https://commons.wikimedia.org/wiki/File:Livingstonia_hotel.JPG",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized if needed; WebP conversion",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
     {
       "reference": "assets/images/likoma-v3/media-manifest.json:baobabs",
       "asset": "assets/images/likoma-v3/baobab-trees-likoma-island.webp",

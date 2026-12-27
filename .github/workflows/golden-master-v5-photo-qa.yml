@@ -1,0 +1,38 @@
+name: Golden Master V5 full photography regression
+on:
+  push:
+    branches: [qa/subpage-golden-master-v5-20261227]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - name: Save exact parent files and assert source lock
+        run: |
+          git diff --exit-code HEAD^ HEAD -- index.html design-v7.html assets/brand/subpage-ui.css journal/
+          python tools/build_image_rights_registry.py --check
+          for file in assets/brand/subpage-ui.js editorial.json; do
+            mkdir -p "/tmp/gm-baseline/$(dirname "$file")"
+            git show "HEAD^:$file" > "/tmp/gm-baseline/$file"
+          done
+          node --check assets/brand/subpage-ui.js
+      - name: Install official Playwright
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps ${{ matrix.browser }}
+      - name: Check committed source in desktop and iPhone profiles
+        env:
+          QA_ENGINE: ${{ matrix.browser }}
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/gm-server.log 2>&1 &
+          node .qa-gm-v5/qa.cjs
