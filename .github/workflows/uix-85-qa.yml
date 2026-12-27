@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-          fetch-depth: 3
+          fetch-depth: 8
       - name: Save exact production baseline and assert source lock
         run: |
           git diff --exit-code bf29dac476a465565906c665d0716d3828c182b8 HEAD -- index.html design-v7.html journal/ live/
