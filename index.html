@@ -1317,12 +1317,20 @@ function renderArea(m,d){
   const duplicateNavigationAlts=new Set(["Mangochi lakeshore · Conforzi Beach House — Lakefront","Cape Maclear, Otter Point (1989)","Fishing boats at Cape Maclear, October 2017","Elephant herd in Liwonde National Park, Malawi (2014)","Mpasa docked at Monkey Bay (archival image published 2014)","Mount Mulanje","Fishing on Lake Malawi","Elephants in Liwonde (2008)","Nkhotakota Wildlife Reserve (2007)","Ku Chawe, Zomba Plateau (2023)","Mount Mulanje — tea fields and mountain at sunset","Tea estates and flowering gardens","Historic photograph of Mandala House, Blantyre","Nyika Plateau grasslands, June 2005","Nyika Plateau (2014)","Livingstonia Mission Church (2011)","Mzuzu (2009)","Old Bandawe mission station (circa 1910; archival photograph)","Senga Bay beach (2008)"]);for(const im of article.querySelectorAll('#area-journal img,#area-related img'))if(duplicateNavigationAlts.has(im.alt)||/likoma/i.test(im.alt)&&m.id==='nkhata-bay'){const fig=im.closest('figure.photo');fig?.closest('.area-tile')?.classList.add('no-visual');fig?.remove();}
   const priority=[...article.querySelectorAll('.area-hero img[src],#area-signature img[src]'),...article.querySelectorAll('img[src]')].filter(i=>!i.closest('#area-gallery')).concat([...article.querySelectorAll('#area-gallery img[src]')]);
   const originalKey=image=>{const link=image.closest('figure.photo')?.querySelector('figcaption a[href]')?.getAttribute('href')||'';let v=link;try{v=decodeURIComponent(v)}catch{}const flickr=v.match(/flickr\.com\/photos\/[^/]+\/(\d+)(?:\/|$)/i)||v.match(/commons\.wikimedia\.org\/wiki\/File:.*?\((\d{9,})\)\.[a-z]+$/i);if(flickr)return 'flickr:'+flickr[1];const commons=v.match(/commons\.wikimedia\.org\/wiki\/File:(.+)$/i);return commons?'commons:'+commons[1].replace(/_/g,' ').toLowerCase():null;};
-  const sourceLedger=new Set();
+  const sourceLedger=new Set(), mangochiGalleryLedgers=new WeakMap();
   for(const image of new Set(priority)){
    if(!image.isConnected&& !article.contains(image))continue;
    if(image.closest('[hidden],dialog'))continue;
    const src=image.getAttribute('src');if(!src)continue;
-   const identity=originalKey(image);if(!ledgers.has(src)&&(!identity||!sourceLedger.has(identity))){ledgers.add(src);if(identity)sourceLedger.add(identity);continue;}
+   const identity=originalKey(image);
+   // Mangochi: allow the same credited photograph in different editorial galleries, never twice in one gallery. Preserve the locked hero and main highlights rail.
+   const localGalleryItem=m.id==='mangochi-boadzulu-island'&&!image.closest('#area-gallery,#area-overview')?image.closest('.area-gallery-item'):null;
+   if(localGalleryItem?.parentElement){
+    const rail=localGalleryItem.parentElement;let local=mangochiGalleryLedgers.get(rail);if(!local){local={urls:new Set(),sources:new Set()};mangochiGalleryLedgers.set(rail,local);}
+    if(local.urls.has(src)||(identity&&local.sources.has(identity))){localGalleryItem.remove();continue;}
+    local.urls.add(src);if(identity)local.sources.add(identity);continue;
+   }
+   if(!ledgers.has(src)&&(!identity||!sourceLedger.has(identity))){ledgers.add(src);if(identity)sourceLedger.add(identity);continue;}
    const figure=image.closest('figure.photo');if(!figure)continue;
    const galleryItem=figure.closest('.area-gallery-item');
    if(galleryItem){galleryItem.remove();continue;}
