@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-27",
+  "scope": "Existing public Journal crosslinks and canonical URL tracking; no new content, page, photo, engine, scheduler or public private draft",
+  "base": "2ccd91836aa956731b92879aa3bb09312d3c1156",
+  "public_journal_links": 4,
+  "updated_journal_pages": 3,
+  "queue_link_target": "Existing public /journal/<article-id>/ with UTM; draft-only guard unchanged",
+  "private_crosswalk": {
+    "existing_blocks_updated": 14,
+    "source_cards_routed": 503,
+    "review_only_drafts": 14,
+    "exact_individual_article_assignment": "NOT_VERIFIED",
+    "no_social_publication": true
+  },
+  "constraints": "HERO LOCK; UI LOCK; noindex; Timing OS HOLD; EUR0; parallel UIX source preserved",
+  "photo_research": "No exact additional secondary scene with cleared use verified; no generic substitution or new image release"
+}

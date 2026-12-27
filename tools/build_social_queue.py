@@ -24,7 +24,7 @@ def private_target():
 
 def author_name(value):
     return {'Thandi Banda':'Thandiwe Kaira','101 Malawi Editors':'Feel Malawi Editors'}.get(value,value)
-BASE='https://feelmalawi.com/design-v7.html'
+BASE='https://feelmalawi.com/journal/'
 
 def build(raw, old=None):
     feed=json.loads(raw)
@@ -45,7 +45,7 @@ def build(raw, old=None):
         if author_name(a['author'])=='Thandiwe Kaira':
             caption+='\n\nThrough Thandiwe’s eyes · Fictional AI-assisted editorial persona.'
         caption+='\n\nRead the full story on Feel Malawi.'
-        links={p:BASE+'?'+urlencode({'utm_source':p,'utm_medium':'social','utm_campaign':'editorial','utm_content':a['id']})+'#/edition/'+quote(a['id'],safe='') for p in ('instagram','facebook')}
+        links={p:BASE+quote(a['id'],safe='')+'/?'+urlencode({'utm_source':p,'utm_medium':'social','utm_campaign':'editorial','utm_content':a['id']}) for p in ('instagram','facebook')}
         item={'id':uid,'articleId':a['id'],'title':a['title'],'publishedAt':a['publishedAt'],'sourceRevision':source_revision,'author':author_name(a['author']),'caption':caption,'destinations':['instagram','facebook'],'state':'draft_not_sent','publication':{'state':'blocked_unconnected_accounts','providerPostId':None,'verifiedAt':None},'media':{'state':'blocked_no_approved_unique_media','assetId':None},'links':links,'sources':a['sources']}
         existing=prior.get(uid)
         if existing and all(existing.get(k)==item[k] for k in ('caption','links','sources','author','publishedAt')):
