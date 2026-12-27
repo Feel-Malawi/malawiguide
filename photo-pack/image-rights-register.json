@@ -405,6 +405,15 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
+      "asset_key": "assets/images/commons-originals/a49ec5ed24cd561444692fa8a2dc54fedc7b845b19de1bf0163ad8dd6f38a700.jpg",
+      "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:luwawa-forest-lodge.0",
+        "index.html:mgPhotoIntegrityExtraV7:viphya-highlands"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
       "asset_key": "assets/images/commons-originals/d7331e499696b4af826c12e96d19f915a9d9565b5616e70a24990832b63413c8.jpg",
       "references": [
         "assets/brand/subpage-ui.js:exactSupplement:karonga-cultural-and-museum-centre.0",
@@ -994,6 +1003,15 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
+      "asset_key": "assets/images/likoma-v3/likoma-island-boats.webp",
+      "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:mango-drift.0",
+        "assets/images/likoma-v3/media-manifest.json:boats"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
       "asset_key": "assets/images/masks-art/chewa-mask-800.jpg",
       "references": [
         "culture/masks-art/index.html:figure:12:image:1",
@@ -1134,10 +1152,44 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
+      "asset_key": "assets/images/quality-first/area-v4-cape-maclear-708452f2a0.webp",
+      "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:escapes.0",
+        "assets/brand/subpage-ui.js:exactSupplement:the-bay-cottage.0",
+        "assets/brand/subpage-ui.js:exactSupplement:the-cabana.0",
+        "index.html:fmAreaQualityPhotosV3:cape-maclear.0"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/area-v4-nkhata-bay-6f104e5004.webp",
+      "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:butterfly-space.0",
+        "assets/brand/subpage-ui.js:exactSupplement:mayoka-village.0",
+        "assets/brand/subpage-ui.js:exactSupplement:njaya-lodge.0",
+        "index.html:fmAreaQualityPhotosV3:nkhata-bay.1"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
       "asset_key": "assets/images/quality-first/area-v4-nkhata-bay-7fb3665648.webp",
       "references": [
         "index.html:fmAreaEditorialV4:nkhata-bay.photoSources.8",
         "index.html:fmAreaQualityPhotosV3:nkhata-bay.0"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/area-v4-senga-bay-e07fb0aa5f.webp",
+      "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:kumbali-lake-retreat.0",
+        "assets/brand/subpage-ui.js:exactSupplement:kuwona-cottage.0",
+        "assets/brand/subpage-ui.js:exactSupplement:safari-beach-lodge.0",
+        "assets/brand/subpage-ui.js:exactSupplement:wheelhouse-marina.0",
+        "index.html:fmAreaQualityPhotosV3:senga-bay.0"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -1190,6 +1242,7 @@
     {
       "asset_key": "assets/images/quality-first/likoma-chiponde-fffriendly.webp",
       "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:ulisa-bay-lodge.1",
         "design-v7.html:fmAreaQualityPhotosV3:likoma-island.7",
         "index.html:fmAreaQualityPhotosV3:likoma-island.7"
       ],
@@ -1208,6 +1261,7 @@
     {
       "asset_key": "assets/images/quality-first/likoma-fishermen-gju-2400-85ab6ce33a.webp",
       "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:mango-drift.1",
         "design-v7.html:fmAreaQualityPhotosV3:likoma-island.0",
         "index.html:fmAreaQualityPhotosV3:likoma-island.0"
       ],
@@ -1217,6 +1271,7 @@
     {
       "asset_key": "assets/images/quality-first/likoma-lake-fffriendly.webp",
       "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:ulisa-bay-lodge.0",
         "design-v7.html:fmAreaQualityPhotosV3:likoma-island.4",
         "index.html:fmAreaQualityPhotosV3:likoma-island.4"
       ],
@@ -1382,6 +1437,63 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
+      "asset_key": "assets/images/quality-first/macro-v14-50f34b80976a09.webp",
+      "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:thawale-lodge.0",
+        "assets/brand/subpage-ui.js:exactSupplement:zua-safari-lodge.0",
+        "index.html:fmAreaEditorialV4:majete-wildlife-reserve.photoSources.10"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/macro-v16-9ed83510d0090d.webp",
+      "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:chawani-bungalow.0",
+        "index.html:fmAreaEditorialV4:satemwa-thyolo-tea-estates.photoSources.9"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/macro-v21-101d5d0167d702.webp",
+      "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:zua-safari-lodge.1",
+        "index.html:fmAreaEditorialV4:majete-wildlife-reserve.photoSources.15"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/macro-v21-4369d7e9136f98.webp",
+      "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:chawani-bungalow.1",
+        "index.html:fmAreaEditorialV4:satemwa-thyolo-tea-estates.photoSources.12"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/macro-v21-93f10eed9ecc9e.webp",
+      "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:thawale-lodge.1",
+        "index.html:fmAreaEditorialV4:majete-wildlife-reserve.photoSources.13"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/macro-v22-c593192b39d55c.webp",
+      "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:escapes.1",
+        "assets/brand/subpage-ui.js:exactSupplement:the-bay-cottage.1",
+        "assets/brand/subpage-ui.js:exactSupplement:the-cabana.1",
+        "index.html:fmAreaEditorialV4:cape-maclear.photoSources.12"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
       "asset_key": "assets/images/quality-first/macro-v22-fa03a546b382d9.webp",
       "references": [
         "assets/brand/subpage-ui.js:exactSupplement:top10-editorial.0",
@@ -1436,6 +1548,17 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
+      "asset_key": "assets/images/quality-first/macro-v25-ce4ab377997438.webp",
+      "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:butterfly-space.1",
+        "assets/brand/subpage-ui.js:exactSupplement:mayoka-village.1",
+        "assets/brand/subpage-ui.js:exactSupplement:njaya-lodge.1",
+        "index.html:fmAreaEditorialV4:nkhata-bay.photoSources.16"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
       "asset_key": "assets/images/quality-first/macro-v33-8675e9416f94d4.jpg",
       "references": [
         "assets/brand/subpage-ui.js:exactSupplement:top10-eat-context.0",
@@ -1468,6 +1591,18 @@
       "references": [
         "assets/brand/subpage-ui.js:exactSupplement:sunbird-nkopola.1",
         "index.html:fmAreaEditorialV4:mangochi-boadzulu-island.photoSources.42"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/senga-bay-football-timon-zingg-cd1fa11b.webp",
+      "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:kumbali-lake-retreat.1",
+        "assets/brand/subpage-ui.js:exactSupplement:kuwona-cottage.1",
+        "assets/brand/subpage-ui.js:exactSupplement:safari-beach-lodge.1",
+        "assets/brand/subpage-ui.js:exactSupplement:wheelhouse-marina.1",
+        "index.html:fmAreaEditorialV4:senga-bay.photoSources.9"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -4736,9 +4871,9 @@
     "Rights requests and personal contact data must never be written to this public repository"
   ],
   "unparsed_maps": [],
-  "record_count": 2365,
+  "record_count": 2396,
   "counts_by_state": {
-    "RECORDED_LICENCE_RECHECK_TERMS": 839,
+    "RECORDED_LICENCE_RECHECK_TERMS": 870,
     "REVIEW_REQUIRED": 561,
     "RESTRICTED_REVIEW": 5,
     "OWNER_ARCHIVE_RELEASE_RECORDED": 140,
@@ -4758,6 +4893,66 @@
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "original_asset": "",
       "declared_sha256": "d1ff7ee82869dd7b4d5618146a493c3669d27456fcce2ee1b1bd2d67afb9b1c9",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:butterfly-space.0",
+      "asset": "assets/images/quality-first/area-v4-nkhata-bay-6f104e5004.webp",
+      "title": "Sunset on Lake Malawi at Nkhata Bay · regional context, not property facilities",
+      "credit": "Geoff Gallice from Gainesville, FL, USA",
+      "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_ggallice_-_Lake_Malawi_sunset_(1).jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "modifications": "Standard source derivative; converted to WebP; no generated content",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:butterfly-space.1",
+      "asset": "assets/images/quality-first/macro-v25-ce4ab377997438.webp",
+      "title": "Plank boats on the shore at Nkhata Bay · regional context, not property facilities",
+      "credit": "Dhumiwiki",
+      "source": "https://commons.wikimedia.org/wiki/File:20170116-Children_of_the_lake_-_Lake_Malawi,_Nkhata-Bay,_Malawi.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "Resized if necessary and encoded WebP; no generated content or upscaling; source license retained",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:chawani-bungalow.0",
+      "asset": "assets/images/quality-first/macro-v16-9ed83510d0090d.webp",
+      "title": "Tea-country landscape catalogued under Thyolo, 2014 — exact estate not established · regional context, not property facilities",
+      "credit": "Ludger Heide",
+      "source": "https://commons.wikimedia.org/wiki/File:DSCF1434_(14874758407).jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modifications": "Resized and encoded WebP; no upscaling or generated content",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:chawani-bungalow.1",
+      "asset": "assets/images/quality-first/macro-v21-4369d7e9136f98.webp",
+      "title": "Tea leaves withering in Thyolo, August 2007 — individual estate not identified · regional context, not property facilities",
+      "credit": "litrate",
+      "source": "https://www.flickr.com/photos/71655509@N00/1434083869",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "Encoded WebP from original Flickr display image; no upscaling or generated content",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
       "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
     },
     {
@@ -4829,6 +5024,36 @@
       "licence": "CC BY-SA 3.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "modifications": "Resized if needed and encoded as WebP; original source linked",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:escapes.0",
+      "asset": "assets/images/quality-first/area-v4-cape-maclear-708452f2a0.webp",
+      "title": "Blue water and wooded shoreline at Cape Maclear · regional context, not property facilities",
+      "credit": "Joachim Huber from Switzerland",
+      "source": "https://commons.wikimedia.org/wiki/File:Cape_McLear,_Malawi_(2498443819).jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modifications": "Standard source derivative; converted to WebP; no generated content",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:escapes.1",
+      "asset": "assets/images/quality-first/macro-v22-c593192b39d55c.webp",
+      "title": "Fishing boat crossing the Ilala wake at dusk near Cape Maclear, 2011 · regional context, not property facilities",
+      "credit": "Felix Dance",
+      "source": "https://www.flickr.com/photos/48539981@N03/6092025095",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "Encoded WebP; no upscaling or generated content",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "original_asset": "",
@@ -4956,6 +5181,66 @@
       "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
     },
     {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:kumbali-lake-retreat.0",
+      "asset": "assets/images/quality-first/area-v4-senga-bay-e07fb0aa5f.webp",
+      "title": "The fishing village at Senga Bay · regional context, not property facilities",
+      "credit": "Corenetic",
+      "source": "https://commons.wikimedia.org/wiki/File:Senga_Bay_Fischerdorf.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "Standard source derivative; converted to WebP; no generated content",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:kumbali-lake-retreat.1",
+      "asset": "assets/images/quality-first/senga-bay-football-timon-zingg-cd1fa11b.webp",
+      "title": "Football at sunset, Senga Bay (2013) · regional context, not property facilities",
+      "credit": "Timon Zingg",
+      "source": "https://commons.wikimedia.org/wiki/File:Boys_playing_Football_in_Senga_bay_-_panoramio.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "Resized to 1440px and WebP conversion",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:kuwona-cottage.0",
+      "asset": "assets/images/quality-first/area-v4-senga-bay-e07fb0aa5f.webp",
+      "title": "The fishing village at Senga Bay · regional context, not property facilities",
+      "credit": "Corenetic",
+      "source": "https://commons.wikimedia.org/wiki/File:Senga_Bay_Fischerdorf.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "Standard source derivative; converted to WebP; no generated content",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:kuwona-cottage.1",
+      "asset": "assets/images/quality-first/senga-bay-football-timon-zingg-cd1fa11b.webp",
+      "title": "Football at sunset, Senga Bay (2013) · regional context, not property facilities",
+      "credit": "Timon Zingg",
+      "source": "https://commons.wikimedia.org/wiki/File:Boys_playing_Football_in_Senga_bay_-_panoramio.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "Resized to 1440px and WebP conversion",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
       "reference": "assets/brand/subpage-ui.js:exactSupplement:lake-chilwa.0",
       "asset": "assets/images/optimized-v1/7368166ca0ec94231549ad8f3f440cef664af95f0e653ade480525b7cf30bfaa-2400.webp",
       "title": "Western shore of Lake Chilwa (2014)",
@@ -5016,6 +5301,21 @@
       "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
     },
     {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:luwawa-forest-lodge.0",
+      "asset": "assets/images/commons-originals/a49ec5ed24cd561444692fa8a2dc54fedc7b845b19de1bf0163ad8dd6f38a700.jpg",
+      "title": "Indigenous forest on the Viphya Plateau (2008) · regional context, not property facilities",
+      "credit": "Dr. Thomas Wagner",
+      "source": "https://commons.wikimedia.org/wiki/File:Viphya1.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modifications": "Original source asset; no new edits",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
       "reference": "assets/brand/subpage-ui.js:exactSupplement:makuzi-beach-lodge.0",
       "asset": "assets/images/quality-first/gm-v3-7993398701.webp",
       "title": "Makuzi Beach Lodge reception gardens · archival photograph",
@@ -5046,6 +5346,66 @@
       "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
     },
     {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:mango-drift.0",
+      "asset": "assets/images/likoma-v3/likoma-island-boats.webp",
+      "title": "Boats in a bay on Likoma Island · regional context, not property facilities",
+      "credit": "GJU_Malawi",
+      "source": "https://commons.wikimedia.org/wiki/File:Likoma_Island_boats.jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "modifications": "Resized and converted to WebP; display crop only. No generated content.",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:mango-drift.1",
+      "asset": "assets/images/quality-first/likoma-fishermen-gju-2400-85ab6ce33a.webp",
+      "title": "Fishing boats on Likoma Island (2026) · regional context, not property facilities",
+      "credit": "GJU_Malawi",
+      "source": "https://www.flickr.com/photos/204672354@N07/55482421133/",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+      "modifications": "Resized licensed 3840 px Wikimedia delivery derivative to responsive WebP; no crop or upscaling.",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:mayoka-village.0",
+      "asset": "assets/images/quality-first/area-v4-nkhata-bay-6f104e5004.webp",
+      "title": "Sunset on Lake Malawi at Nkhata Bay · regional context, not property facilities",
+      "credit": "Geoff Gallice from Gainesville, FL, USA",
+      "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_ggallice_-_Lake_Malawi_sunset_(1).jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "modifications": "Standard source derivative; converted to WebP; no generated content",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:mayoka-village.1",
+      "asset": "assets/images/quality-first/macro-v25-ce4ab377997438.webp",
+      "title": "Plank boats on the shore at Nkhata Bay · regional context, not property facilities",
+      "credit": "Dhumiwiki",
+      "source": "https://commons.wikimedia.org/wiki/File:20170116-Children_of_the_lake_-_Lake_Malawi,_Nkhata-Bay,_Malawi.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "Resized if necessary and encoded WebP; no generated content or upscaling; source license retained",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
       "reference": "assets/brand/subpage-ui.js:exactSupplement:mvuu-camp.0",
       "asset": "assets/images/quality-first/gm-uix-mvuu-impala.webp",
       "title": "Impala photographed at Mvuu Camp, 2012 · wildlife context, not guest facilities",
@@ -5061,6 +5421,36 @@
       "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
     },
     {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:njaya-lodge.0",
+      "asset": "assets/images/quality-first/area-v4-nkhata-bay-6f104e5004.webp",
+      "title": "Sunset on Lake Malawi at Nkhata Bay · regional context, not property facilities",
+      "credit": "Geoff Gallice from Gainesville, FL, USA",
+      "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_ggallice_-_Lake_Malawi_sunset_(1).jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "modifications": "Standard source derivative; converted to WebP; no generated content",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:njaya-lodge.1",
+      "asset": "assets/images/quality-first/macro-v25-ce4ab377997438.webp",
+      "title": "Plank boats on the shore at Nkhata Bay · regional context, not property facilities",
+      "credit": "Dhumiwiki",
+      "source": "https://commons.wikimedia.org/wiki/File:20170116-Children_of_the_lake_-_Lake_Malawi,_Nkhata-Bay,_Malawi.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "Resized if necessary and encoded WebP; no generated content or upscaling; source license retained",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
       "reference": "assets/brand/subpage-ui.js:exactSupplement:protea-hotel-blantyre-ryalls.0",
       "asset": "assets/images/quality-first/gm-v3-ryalls-archive.webp",
       "title": "Ryalls Hotel, c. 1925 · historical photograph; not the modern property",
@@ -5069,6 +5459,36 @@
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "modifications": "Resized if needed; WebP conversion",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:safari-beach-lodge.0",
+      "asset": "assets/images/quality-first/area-v4-senga-bay-e07fb0aa5f.webp",
+      "title": "The fishing village at Senga Bay · regional context, not property facilities",
+      "credit": "Corenetic",
+      "source": "https://commons.wikimedia.org/wiki/File:Senga_Bay_Fischerdorf.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "Standard source derivative; converted to WebP; no generated content",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:safari-beach-lodge.1",
+      "asset": "assets/images/quality-first/senga-bay-football-timon-zingg-cd1fa11b.webp",
+      "title": "Football at sunset, Senga Bay (2013) · regional context, not property facilities",
+      "credit": "Timon Zingg",
+      "source": "https://commons.wikimedia.org/wiki/File:Boys_playing_Football_in_Senga_bay_-_panoramio.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "Resized to 1440px and WebP conversion",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "original_asset": "",
@@ -5159,6 +5579,96 @@
       "licence": "CC BY",
       "licence_url": "https://creativecommons.org/licenses/by/4.0/",
       "modifications": "Original source JPEG preserved without editing",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:thawale-lodge.0",
+      "asset": "assets/images/quality-first/macro-v14-50f34b80976a09.webp",
+      "title": "Majete river and woodland · regional context, not property facilities",
+      "credit": "David Davies",
+      "source": "https://commons.wikimedia.org/wiki/File:Majete_wildlife_reserve.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modifications": "Resized and encoded WebP; no upscaling",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:thawale-lodge.1",
+      "asset": "assets/images/quality-first/macro-v21-93f10eed9ecc9e.webp",
+      "title": "Elephant herd at Majete Wildlife Reserve, November 2014 · regional context, not property facilities",
+      "credit": "David Davies",
+      "source": "https://www.flickr.com/photos/44124390461@N01/15690923541",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "Encoded WebP from original Flickr display image; no upscaling or generated content",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:the-bay-cottage.0",
+      "asset": "assets/images/quality-first/area-v4-cape-maclear-708452f2a0.webp",
+      "title": "Blue water and wooded shoreline at Cape Maclear · regional context, not property facilities",
+      "credit": "Joachim Huber from Switzerland",
+      "source": "https://commons.wikimedia.org/wiki/File:Cape_McLear,_Malawi_(2498443819).jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modifications": "Standard source derivative; converted to WebP; no generated content",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:the-bay-cottage.1",
+      "asset": "assets/images/quality-first/macro-v22-c593192b39d55c.webp",
+      "title": "Fishing boat crossing the Ilala wake at dusk near Cape Maclear, 2011 · regional context, not property facilities",
+      "credit": "Felix Dance",
+      "source": "https://www.flickr.com/photos/48539981@N03/6092025095",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "Encoded WebP; no upscaling or generated content",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:the-cabana.0",
+      "asset": "assets/images/quality-first/area-v4-cape-maclear-708452f2a0.webp",
+      "title": "Blue water and wooded shoreline at Cape Maclear · regional context, not property facilities",
+      "credit": "Joachim Huber from Switzerland",
+      "source": "https://commons.wikimedia.org/wiki/File:Cape_McLear,_Malawi_(2498443819).jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modifications": "Standard source derivative; converted to WebP; no generated content",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:the-cabana.1",
+      "asset": "assets/images/quality-first/macro-v22-c593192b39d55c.webp",
+      "title": "Fishing boat crossing the Ilala wake at dusk near Cape Maclear, 2011 · regional context, not property facilities",
+      "credit": "Felix Dance",
+      "source": "https://www.flickr.com/photos/48539981@N03/6092025095",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "Encoded WebP; no upscaling or generated content",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "original_asset": "",
@@ -5294,6 +5804,96 @@
       "licence": "CC BY-SA 2.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/deed.en",
       "modifications": "Converted to WebP; licensed source preview, original full resolution unavailable",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:ulisa-bay-lodge.0",
+      "asset": "assets/images/quality-first/likoma-lake-fffriendly.webp",
+      "title": "Lake Malawi seen from Likoma, 20 June 2006 · regional context, not property facilities",
+      "credit": "fffriendly",
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_Malawi_from_Likoma.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "Official thumbnail, resized to native dimensions or smaller, WebP",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:ulisa-bay-lodge.1",
+      "asset": "assets/images/quality-first/likoma-chiponde-fffriendly.webp",
+      "title": "Chiponde bay, Likoma Island (2006) · regional context, not property facilities",
+      "credit": "fffriendly",
+      "source": "https://commons.wikimedia.org/wiki/File:Chiponde.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "Converted from verified Wikimedia source JPEG to WebP; no upscaling; archival image.",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:wheelhouse-marina.0",
+      "asset": "assets/images/quality-first/area-v4-senga-bay-e07fb0aa5f.webp",
+      "title": "The fishing village at Senga Bay · regional context, not property facilities",
+      "credit": "Corenetic",
+      "source": "https://commons.wikimedia.org/wiki/File:Senga_Bay_Fischerdorf.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "Standard source derivative; converted to WebP; no generated content",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:wheelhouse-marina.1",
+      "asset": "assets/images/quality-first/senga-bay-football-timon-zingg-cd1fa11b.webp",
+      "title": "Football at sunset, Senga Bay (2013) · regional context, not property facilities",
+      "credit": "Timon Zingg",
+      "source": "https://commons.wikimedia.org/wiki/File:Boys_playing_Football_in_Senga_bay_-_panoramio.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "Resized to 1440px and WebP conversion",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:zua-safari-lodge.0",
+      "asset": "assets/images/quality-first/macro-v14-50f34b80976a09.webp",
+      "title": "Majete river and woodland · regional context, not property facilities",
+      "credit": "David Davies",
+      "source": "https://commons.wikimedia.org/wiki/File:Majete_wildlife_reserve.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modifications": "Resized and encoded WebP; no upscaling",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:zua-safari-lodge.1",
+      "asset": "assets/images/quality-first/macro-v21-101d5d0167d702.webp",
+      "title": "Hippos in the Shire River at Majete Wildlife Reserve, November 2014 · regional context, not property facilities",
+      "credit": "David Davies",
+      "source": "https://www.flickr.com/photos/44124390461@N01/15507630437",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "Encoded WebP from original Flickr display image; no upscaling or generated content",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "original_asset": "",
