@@ -1,0 +1,34 @@
+{
+  "event_id": "africa-guide-uix-85-sync-in-20261227",
+  "project_id": "africa-guide",
+  "event_type": "SYNC_IN",
+  "occurred_at": "2026-12-27T11:54:12.102Z",
+  "actor": "Project operator / UIX incremental release",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/bf29dac476a465565906c665d0716d3828c182b8"
+  },
+  "idempotency_key": "africa-guide-uix-85-sync-in-20261227",
+  "state_after": "IN_PROGRESS",
+  "evidence_refs": [
+    "https://github.com/organizations/Feel-Malawi/settings/billing/budgets",
+    "https://github.com/mconforzi/HQ/blob/main/registry/project-events/ai-hq/africa-guide-v7-subpage-ui-harmonization-owner-20261209.json",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/52103727029",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/52104350004"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing main and GitHub Pages; ID 1478567027"
+  },
+  "detail": {
+    "decision_gate": "PASS",
+    "budget_eur": 0,
+    "scope": "Existing unlocked public subpages: typography, spacing, gallery control and static header styling; no source photo placement changes; deterministic repair of pre-existing stale inventory",
+    "locks": "Home and 14 macroarea lock fingerprints PASS on both engines; noindex retained, Timing OS HOLD",
+    "hq_projection": "SYNC_PENDING; remote HQ canonical database not verified"
+  },
+  "next_action": "Release verified source with compare-and-swap; verify deployed Pages and browser; do not claim page-by-page visual 8.5 or HQ projection without evidence."
+}

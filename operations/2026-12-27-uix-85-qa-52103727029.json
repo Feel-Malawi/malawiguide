@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "project": "africa-guide",
+  "event_type": "UIX_85_PARTIAL_CHECKPOINT",
+  "date": "2026-12-27",
+  "state": "PARTIAL",
+  "baseline": "bf29dac476a465565906c665d0716d3828c182b8",
+  "candidate": "54bec184684ee34c13d873041f40e212e0bf9b44",
+  "qa": {
+    "full_run": "https://github.com/Feel-Malawi/malawiguide/actions/runs/52103727029",
+    "extra_run": "https://github.com/Feel-Malawi/malawiguide/actions/runs/52104350004",
+    "chromium": {
+      "routes": 141,
+      "locked": 15,
+      "extra_routes": 54,
+      "pass": true
+    },
+    "webkit_iphone": {
+      "routes": 141,
+      "locked": 15,
+      "extra_routes": 54,
+      "pass": true
+    },
+    "superseded_failures": [
+      "52103507757 pre-existing stale photo-derived registry",
+      "52103690020 shallow checkout missing baseline",
+      "52104118359 duplicate Home and History redirect aliases already covered"
+    ]
+  },
+  "rights_inventory": {
+    "total_references": 2350,
+    "recorded_licence_recheck": 823,
+    "review_required": 562,
+    "restricted_review": 5,
+    "owner_archives": 140,
+    "candidates": 820,
+    "unparsed_maps": [],
+    "blob_sha": "1c8d6557b45537efd34258e2358ffe2533d7d760",
+    "source_inventory_baseline_equals_candidate": true,
+    "generated_by": "existing tools/build_image_rights_registry.py",
+    "clearance": "NOT_COMPLETE"
+  },
+  "remaining": {
+    "zero_photo_stays": 34,
+    "zero_photo_restaurants": 10,
+    "top10_landing_photos": 0,
+    "top10_eat_photos": 1,
+    "per_page_visual_8_5_certification": "NOT_VERIFIED",
+    "protected_macroarea_controls": "not changed"
+  },
+  "budget": {
+    "currency": "EUR",
+    "authorized": 0,
+    "organization_budget_caps_zero_and_blocked": true
+  },
+  "constraints": {
+    "hero_lock": true,
+    "ui_lock": true,
+    "noindex": true,
+    "timing_os": "HOLD"
+  },
+  "sync": {
+    "contract": "mconforzi/HQ:docs/PROJECT_TASK_SYNC_CONTRACT.md",
+    "project_source_receipt": "written_with_release",
+    "hq_projection": "NOT_VERIFIED"
+  },
+  "publication": "PENDING_LIVE_READBACK"
+}

@@ -15,7 +15,6 @@
     "extraordinary-stories/index.html",
     "flora.html",
     "history.html",
-    "index-v7-qa.html",
     "index.html",
     "journal/index.html",
     "journal/lake-malawi-living-world-2026-12-04/index.html",
@@ -131,14 +130,6 @@
       "literal_image_tags": 74,
       "excluded_nonphotographic_or_unresolved_literal": 3,
       "loose_image_tags": 14,
-      "dynamic_render_qa_required": false
-    },
-    {
-      "page": "index-v7-qa.html",
-      "role": "static_page",
-      "literal_image_tags": 0,
-      "excluded_nonphotographic_or_unresolved_literal": 0,
-      "loose_image_tags": 0,
       "dynamic_render_qa_required": false
     },
     {
