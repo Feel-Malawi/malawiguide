@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "project": "africa-guide",
+  "event_type": "UIX_85_PARTIAL_CHECKPOINT",
+  "date": "2026-12-27",
+  "state": "PARTIAL",
+  "baseline": "1db530a1aefa3195377423389feb73e322689056",
+  "release": "891a907efd2c9d3e346dcf5068ac1d4cf2ff32b4",
+  "qa_commit": "efaec97068b0e1e09b4d1854aa1dd7a5d4860479",
+  "candidate_qa": "https://github.com/Feel-Malawi/malawiguide/actions/runs/52110461257",
+  "release_run": "https://github.com/Feel-Malawi/malawiguide/actions/runs/52110737235",
+  "qa": {
+    "chromium": {
+      "routes": 4,
+      "locked": 15,
+      "pass": true
+    },
+    "webkit_iphone": {
+      "routes": 4,
+      "locked": 15,
+      "pass": true
+    },
+    "prior_regression": {
+      "routes": 210,
+      "profiles": 2,
+      "checks": 420,
+      "scope": "previous release, not this new live review"
+    },
+    "public_desktop": {
+      "standalone_pages": 19,
+      "new_ui_loaded": 19,
+      "top10_cards": 6,
+      "loaded": 6,
+      "credit_links": 12,
+      "noindex": true,
+      "overflow": false,
+      "taste_hero_natural_width": 1280
+    },
+    "full_live_run": "https://github.com/Feel-Malawi/malawiguide/actions/runs/52111096514",
+    "public_full": {
+      "routes": 211,
+      "profiles": 2,
+      "checks": 422,
+      "passed_initial": 416,
+      "initial_run": "https://github.com/Feel-Malawi/malawiguide/actions/runs/52111096514",
+      "retry_run": "https://github.com/Feel-Malawi/malawiguide/actions/runs/52111573172",
+      "retry_checks": 10,
+      "retry_passed": 10,
+      "unique_checks_passed_after_retry": 422,
+      "noindex": 422,
+      "overflow": 0,
+      "page_errors": 0,
+      "retry_scope": "Home heading alt fallback; realistic gallery interaction timeout; no public UI changes"
+    }
+  },
+  "rights_inventory": {
+    "total_references": 2358,
+    "new_placement_references": 6,
+    "new_binary_files": 0,
+    "clearance": "recorded licences not new comprehensive clearance",
+    "methods": "existing registry, authentic local images, original source and licence links"
+  },
+  "remaining": {
+    "zero_photo_stays": 34,
+    "zero_photo_restaurants": 10,
+    "one_photo_stays": 7,
+    "top10_eat": 1,
+    "regional_top10": "not populated with national images to avoid geographic ambiguity",
+    "protected_gallery_controls": "requires lock-compatible change or explicit owner decision",
+    "protected_duplicate_headings": "requires lock-compatible change or explicit owner decision",
+    "quality_minimum_85": "NOT_CERTIFIED"
+  },
+  "budget": {
+    "currency": "EUR",
+    "authorized": 0,
+    "organization_budget_caps_zero_and_blocked": true
+  },
+  "constraints": {
+    "hero_lock": true,
+    "ui_lock": true,
+    "noindex": true,
+    "timing_os": "HOLD"
+  },
+  "sync": {
+    "contract": "mconforzi/HQ:docs/PROJECT_TASK_SYNC_CONTRACT.md",
+    "hq_projection": "NOT_VERIFIED",
+    "blocker": "Both Neon connectors returned no canonical personal HQ organization; no foreign DB writes"
+  },
+  "publication": "RELEASE_VERIFIED_PUBLIC_FULL_TECHNICAL_QA",
+  "next": "Finish exact-location photography and page-level visual assessment; verify canonical AI.HQ projection."
+}
