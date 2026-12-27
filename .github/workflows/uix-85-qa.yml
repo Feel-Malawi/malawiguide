@@ -1,0 +1,26 @@
+name: UIX 8.5 live-site regression
+on:
+  push:
+    branches: [qa/uix-85-public-20261227]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install official Playwright
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps ${{ matrix.browser }}
+      - name: Check published domain on desktop and iPhone
+        env:
+          QA_ENGINE: ${{ matrix.browser }}
+        run: node .qa-gm-v7/qa.cjs
