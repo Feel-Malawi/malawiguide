@@ -1,0 +1,154 @@
+{
+  "schema_version": "1",
+  "project": "africa-guide",
+  "event_type": "GOLDEN_MASTER_V4_JOURNAL_PHOTO_QA",
+  "date": "2026-12-27",
+  "state": "PARTIAL",
+  "candidate": "bcb1133392a45f0440b45e916252c2cf3dc222f3",
+  "baseline": "376e0dd3fbddadae3537d7c4fc2d5368316d6abe",
+  "qa_run": "https://github.com/Feel-Malawi/malawiguide/actions/runs/52081018854",
+  "tests": [
+    {
+      "engine": "webkit",
+      "protected_locks": 15,
+      "pages": 2,
+      "all_pass": true,
+      "details": [
+        {
+          "route": "journal/music-peter-mawanga/",
+          "title": "Peter Mawanga: a Malawian sound in motion",
+          "marker": "true",
+          "photos": 1,
+          "galleries": 1,
+          "tiles": 1,
+          "overflow": false,
+          "robots": "noindex,nofollow",
+          "view": 402,
+          "errors": [],
+          "lightbox": true,
+          "exactPhotos": 1,
+          "exactLoaded": 1,
+          "pass": true
+        },
+        {
+          "route": "journal/music-new-voices/",
+          "title": "Beyond the familiar: Malawi's new musical voices",
+          "marker": "true",
+          "photos": 3,
+          "galleries": 1,
+          "tiles": 3,
+          "overflow": false,
+          "robots": "noindex,nofollow",
+          "view": 402,
+          "errors": [],
+          "lightbox": true,
+          "exactPhotos": 3,
+          "exactLoaded": 3,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "engine": "chromium",
+      "protected_locks": 15,
+      "pages": 2,
+      "all_pass": true,
+      "details": [
+        {
+          "route": "journal/music-peter-mawanga/",
+          "title": "Peter Mawanga: a Malawian sound in motion",
+          "marker": "true",
+          "photos": 1,
+          "galleries": 1,
+          "tiles": 1,
+          "overflow": false,
+          "robots": "noindex,nofollow",
+          "view": 1363,
+          "errors": [],
+          "lightbox": true,
+          "exactPhotos": 1,
+          "exactLoaded": 1,
+          "pass": true
+        },
+        {
+          "route": "journal/music-new-voices/",
+          "title": "Beyond the familiar: Malawi's new musical voices",
+          "marker": "true",
+          "photos": 3,
+          "galleries": 1,
+          "tiles": 3,
+          "overflow": false,
+          "robots": "noindex,nofollow",
+          "view": 1363,
+          "errors": [],
+          "lightbox": true,
+          "exactPhotos": 3,
+          "exactLoaded": 3,
+          "pass": true
+        }
+      ]
+    }
+  ],
+  "photography": [
+    {
+      "url": "assets/images/quality-first/gm-v4-lazarus-live.webp",
+      "title": "Lazarus Chigwandali performing at the Scotland Malawi Partnership gathering, 2019",
+      "author": "Scotland Malawi Partnership",
+      "source": "https://commons.wikimedia.org/wiki/File:Scotland_Malawi_Partnership_Annual_Gathering_and_AGM_2019_Lazarus_Chigwandali.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized and converted to WebP; derivative under the same licence",
+      "sha256": "861d89ad859a68625095c20368bf20bd074d4e81ae591177741dec61ebf48236"
+    },
+    {
+      "url": "assets/images/quality-first/gm-v4-phyzix-portrait.webp",
+      "title": "Malawian hip-hop artist Phyzix · archive portrait",
+      "author": "Chipson16",
+      "source": "https://commons.wikimedia.org/wiki/File:Main_Picture_2._Phyzix_in_2019.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized and converted to WebP; derivative under the same licence",
+      "sha256": "818b774b138c39f8356392c3556bf11a12c661351cd5d90ec6c3502648a46900"
+    },
+    {
+      "url": "assets/images/quality-first/gm-v4-lazarus-stage.webp",
+      "title": "Lazarus Chigwandali on stage at the Scotland Malawi Partnership gathering, 2019",
+      "author": "Scotland Malawi Partnership",
+      "source": "https://commons.wikimedia.org/wiki/File:Lazarus_Chigwandali_at_the_Scotland_Malawi_Partnership_Annual_Gathering_and_AGM_2019_03.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized and converted to WebP; derivative under the same licence",
+      "sha256": "5ca354ea93deb312f5117c6090afcf004d73b01c6cf6caea84f2c0cf173c7f0b"
+    },
+    {
+      "url": "assets/images/quality-first/gm-v4-mangolongondo.webp",
+      "title": "A musician playing a traditional mangolongondo in Malawi, 2005 · contextual archive; not Peter Mawanga",
+      "author": "Steve Evans",
+      "source": "https://commons.wikimedia.org/wiki/File:Malawi_n3.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "Resized and converted to WebP; derivative under the same licence",
+      "sha256": "e07cdbf308ab1d8b44230d3c280efd430cc3051b9c2532305822484e73075453"
+    }
+  ],
+  "registry": {
+    "records": 1559,
+    "check": "PASS",
+    "mirror_differences": "Pre-existing differences in mgPhotoIntegrityExtraV7, mgOwnerPhotoV7, mgOwnerSlotsV7, fmAreaQualityPhotosV3; protected sources unchanged"
+  },
+  "budget": {
+    "incremental_eur": 0,
+    "github_cost_limits": "Four organization budgets USD 0.00 spent / USD 0.00, usage blocked; public repo"
+  },
+  "deployment": "PENDING_AT_RECEIPT_CREATION",
+  "sync": "PROJECT_SOURCE_RECEIPT_ONLY; HQ projection and provider mirror NOT VERIFIED",
+  "remainder": {
+    "accommodation": 39,
+    "restaurants": 10,
+    "peter_mawanga_exact_portrait": "not located with reusable rights; contextual instrument photograph only",
+    "dynamic_edition_routes": "unchanged; static journal only"
+  },
+  "timing_os": "HOLD",
+  "indexing": "noindex",
+  "next": "verify GitHub Pages deployment; exact public file digests; continue rights-compatible place photographs and existing AI.HQ reconciliation"
+}
