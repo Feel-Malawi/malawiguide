@@ -1,0 +1,55 @@
+name: UIX 8.5 existing Golden Master regression
+on:
+  push:
+    branches: [qa/uix85-context-20261227]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 8
+      - name: Save exact production baseline and assert source lock
+        run: |
+          git diff --exit-code 244bf16859a795ddfe1e857775665ba713472c02 HEAD -- index.html design-v7.html journal/ live/
+          for file in assets/brand/subpage-ui.css assets/brand/subpage-ui.js; do
+            mkdir -p "/tmp/gm-baseline/$(dirname "$file")"
+            git show "244bf16859a795ddfe1e857775665ba713472c02:$file" > "/tmp/gm-baseline/$file"
+          done
+          node --check assets/brand/subpage-ui.js
+          python tools/build_image_rights_registry.py --write
+          python tools/build_image_rights_registry.py --check
+          python - <<'PY'
+          import json
+          r=json.load(open('photo-pack/image-rights-register.json'))['records']
+          x=[v for v in r if ':top10-editorial.' in v['reference']]
+          assert len(x)==6, len(x)
+          y=[v for v in r if ':top10-eat-context.' in v['reference']]
+          assert len(y)==3 and all(v.get('source') and v.get('licence_url') and v.get('credit') for v in y)
+          assert all(v.get('source') and v.get('licence_url') and v.get('credit') for v in x)
+          PY
+      - name: Save existing registry deterministic refresh
+        if: matrix.browser == 'chromium'
+        uses: actions/upload-artifact@v4
+        with:
+          name: uix-context-rights-20261227
+          path: photo-pack/image-rights-register.json
+          retention-days: 1
+      - name: Install official Playwright
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps ${{ matrix.browser }}
+      - name: Check committed source in desktop and iPhone profiles
+        env:
+          QA_ENGINE: ${{ matrix.browser }}
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/gm-server.log 2>&1 &
+          node .qa-gm-v7/qa.cjs
