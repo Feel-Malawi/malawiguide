@@ -471,3 +471,87 @@ body[data-fm-gm-static] .fm-gm-weather-panel a {display:block;text-decoration:un
 }
 :is(#app[data-fm-gm],body[data-fm-gm-static]) .fm-gm-open[hidden] {display:none!important}
 #app[data-fm-gm] .fm-gm-exact-section {box-sizing:border-box;max-width:var(--gm-max,1200px);margin:clamp(34px,6vw,80px) auto;padding-inline:var(--gm-gutter,24px)}
+
+/* UIX 8.5 — align the unlocked page family with the existing Home/Likoma
+   visual grammar. The protected routes never receive the scope marker. */
+:is(#app[data-fm-gm],body[data-fm-gm-static]) {
+ --gm-title:var(--gm-copy);
+ --gm-gutter:clamp(20px,4vw,64px);
+ --gm-section:clamp(32px,5vw,72px);
+}
+:is(#app[data-fm-gm],body[data-fm-gm-static]) h1 {
+ font-weight:850!important;line-height:1.04!important;letter-spacing:-.055em!important;
+ font-size:clamp(40px,6.1vw,88px)!important;
+}
+:is(#app[data-fm-gm],body[data-fm-gm-static]) h2 {
+ font-weight:800!important;line-height:1.12!important;letter-spacing:-.04em!important;
+ font-size:clamp(28px,3.8vw,52px)!important;
+}
+:is(#app[data-fm-gm],body[data-fm-gm-static]) h3 {
+ font-weight:700!important;line-height:1.22!important;letter-spacing:-.025em!important;
+ font-size:clamp(20px,2.1vw,30px)!important;
+}
+#app[data-fm-gm] :is(.card,.mg-stay-card,.mg101-entry,.fm-m-card) h3 {
+ font-size:clamp(18px,1.7vw,25px)!important;
+}
+#app[data-fm-gm] .mg101-top-hero h1 {
+ font-size:clamp(50px,8vw,104px)!important;
+}
+:is(#app[data-fm-gm],body[data-fm-gm-static]) .fm-gm-open {
+ background:transparent!important;color:#fff!important;
+ text-shadow:0 1px 5px #000,0 0 8px #000!important;
+ font-size:23px;border:0!important;
+}
+:is(#app[data-fm-gm],body[data-fm-gm-static]) .fm-gm-open:hover {
+ background:#0005!important;
+}
+.fm-gm-dialog button {
+ border:0!important;border-radius:0;background:transparent;
+}
+.fm-gm-dialog button:hover:not(:disabled) {background:#fff2}
+.fm-gm-dialog button:disabled {opacity:.35;cursor:default}
+.fm-gm-dialog button:focus-visible {outline:2px solid #fff;outline-offset:2px}
+body[data-fm-gm-static] .fm-gm-static-header {
+ min-height:64px;gap:clamp(8px,2vw,24px);padding-block:5px;
+}
+body[data-fm-gm-static] .fm-gm-static-header .fm-gm-brand {
+ flex:0 0 auto;
+}
+body[data-fm-gm-static] .fm-gm-static-header>nav {
+ gap:clamp(10px,1.4vw,22px);white-space:nowrap;
+}
+body[data-fm-gm-static] .fm-gm-header-actions {
+ flex:0 0 auto;gap:clamp(4px,1vw,14px);
+}
+body[data-fm-gm-static] .fm-gm-header-actions> a {
+ display:inline-flex;align-items:center;min-height:44px;
+}
+body[data-fm-gm-static] .fm-gm-static-header :is(a,summary):focus-visible {
+ outline:2px solid #183b32;outline-offset:3px;
+}
+body[data-fm-gm-static] .fm-gm-static-header details[open] summary {
+ color:#1e5949;
+}
+body[data-fm-gm-static] .fm-gm-legacy-page-header[data-fm-gm-section-nav] {
+ padding:10px var(--gm-gutter)!important;gap:12px!important;
+ flex-wrap:wrap!important;min-height:0!important;box-sizing:border-box;
+}
+body[data-fm-gm-static] .fm-gm-legacy-page-header[data-fm-gm-section-nav] nav {
+ display:flex;flex-wrap:wrap;gap:10px 20px;
+}
+body[data-fm-gm-static] .fm-gm-legacy-page-header[data-fm-gm-empty-header] {display:none!important}
+@media(max-width:1050px) {
+ body[data-fm-gm-static] .fm-gm-static-header>nav {display:none!important}
+}
+@media(max-width:680px) {
+ :is(#app[data-fm-gm],body[data-fm-gm-static]) h1 {font-size:clamp(36px,9vw,54px)!important}
+ :is(#app[data-fm-gm],body[data-fm-gm-static]) h2 {font-size:clamp(26px,6.8vw,38px)!important}
+ :is(#app[data-fm-gm],body[data-fm-gm-static]) h3 {font-size:clamp(19px,5vw,26px)!important}
+ #app[data-fm-gm] .mg101-top-hero h1 {font-size:clamp(46px,13vw,68px)!important}
+ body[data-fm-gm-static] .fm-gm-static-header {min-height:56px;padding-inline:12px!important}
+ body[data-fm-gm-static] .fm-gm-legacy-page-header[data-fm-gm-section-nav] {font-size:12px}
+}
+@media(max-width:360px) {
+ body[data-fm-gm-static] .fm-gm-header-actions {gap:3px!important;font-size:10px}
+ body[data-fm-gm-static] .fm-gm-static-header .fm-gm-brand img {width:70px}
+}

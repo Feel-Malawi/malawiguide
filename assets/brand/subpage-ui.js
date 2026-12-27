@@ -282,7 +282,27 @@ function buildStaticHeader(){
  const brand=a('','#/home');brand.className='fm-gm-brand';brand.setAttribute('aria-label','Feel Malawi home');const logo=document.createElement('img');logo.src=routeUrl('assets/brand/feel-malawi.svg?v=1.2');logo.alt='Feel Malawi';logo.width=112;logo.height=66;brand.append(logo);header.append(brand,nav());
  const tools=document.createElement('div');tools.className='fm-gm-header-actions';tools.append(a('Search','#/discover'),a('Saved','#/saved'));mountStaticWeather(tools);
  const menu=document.createElement('details'),summary=document.createElement('summary');summary.textContent='MENU';menu.append(summary,nav());tools.append(menu);header.append(tools);
- const former=document.body.querySelector(':scope > header');if(former){former.classList.add('fm-gm-legacy-page-header');for(const link of former.querySelectorAll('a.brand')){if(!link.getAttribute('href')?.startsWith('#'))link.dataset.fmGmDuplicateBrand='true';}}
+ const former=document.body.querySelector(':scope > header');
+ if(former){
+  former.classList.add('fm-gm-legacy-page-header');
+  // A chapter navigation is retained; only a redundant Home identity is hidden.
+  const homePaths=new Set(['/',new URL('index.html',scriptBase).pathname,scriptBase.pathname]);
+  for(const link of former.querySelectorAll('a')){
+   const dest=new URL(link.href,location.href);
+   if(dest.origin===location.origin&&homePaths.has(dest.pathname)&&(!dest.hash||/^#\/?home$/.test(dest.hash))&&
+      (link.classList.contains('brand')||/feel\s*malawi|explore feel malawi/i.test(link.textContent)||/feel malawi/i.test(link.getAttribute('aria-label')||''))){
+    // Do not hide a distinct link to Home if it is part of chapter navigation.
+    if(!link.closest('nav'))link.dataset.fmGmDuplicateBrand='true';
+   }
+  }
+  for(const node of former.querySelectorAll(':scope > b')){
+   if(/^feel\s*malawi\.?$/i.test(node.textContent.trim()))node.dataset.fmGmDuplicateBrand='true';
+  }
+  if(!former.querySelector('h1,h2,h3,p,form,button')){
+   former.dataset.fmGmSectionNav='true';
+   if(!former.querySelector('a:not([data-fm-gm-duplicate-brand])'))former.dataset.fmGmEmptyHeader='true';
+  }
+ }
  document.body.prepend(header);
  if(!document.querySelector('.fm-gm-static-footer')){
   const footer=document.createElement('footer');footer.className='fm-gm-static-footer';
@@ -313,3 +333,4 @@ if(typeof previous==='function'){
 if(document.body?.hasAttribute('data-fm-gm-static')){buildStaticHeader();enhance(document.body);}
 else document.addEventListener('DOMContentLoaded',()=>{if(document.body.hasAttribute('data-fm-gm-static')){buildStaticHeader();enhance(document.body)}},{once:true});
 })();
+
