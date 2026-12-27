@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "project": "africa-guide",
+  "event_type": "FINAL_SPRINT_V7_PARTIAL_CHECKPOINT",
+  "date": "2026-12-27",
+  "state": "PARTIAL",
+  "baseline": "923b2e49123866f710b259ab5c9b02e145d4f931",
+  "qa_commit": "01def016b2af1d562c6dec6ce9aaf97cadc29dee",
+  "qa_run": "https://github.com/Feel-Malawi/malawiguide/actions/runs/52093079013",
+  "superseded_failed_qa": "https://github.com/Feel-Malawi/malawiguide/actions/runs/52092699001",
+  "qa": {
+    "chromium": {
+      "routes": 141,
+      "locked": 15,
+      "external_library_failure_fallback": 13,
+      "likoma_local_map": 1,
+      "pass": true
+    },
+    "webkit_iphone": {
+      "routes": 141,
+      "locked": 15,
+      "external_library_failure_fallback": 13,
+      "likoma_local_map": 1,
+      "pass": true
+    },
+    "live_previous_mangochi": {
+      "tiles": 10,
+      "loading_status_hidden": true
+    },
+    "geographic_accuracy": "NOT_INDEPENDENTLY_CERTIFIED",
+    "new_registry_integrity": "PASS local deterministic --check using candidate index and existing source files"
+  },
+  "rights_inventory": {
+    "total": 2350,
+    "recorded_licence_recheck": 823,
+    "review_required": 562,
+    "restricted_review": 5,
+    "owner_archives": 140,
+    "candidates": 820,
+    "caption_metadata_false_positive_corrections": 12,
+    "unique_sources": 5,
+    "scope": "references, not unique photos or clearance"
+  },
+  "photo_research": {
+    "mount_soche": "street photograph facing hotel rejected for editorial suitability",
+    "peter_mawanga": "specific portraits found without compatible reuse evidence",
+    "new_binary_assets": 0
+  },
+  "remaining": {
+    "zero_photo_stays": 34,
+    "zero_photo_restaurants": 10,
+    "context_only_properties": 4,
+    "peter_mawanga_exact_portrait": "not cleared",
+    "rights_clearance": "NOT_COMPLETE"
+  },
+  "budget": {
+    "currency": "EUR",
+    "authorized": 0,
+    "organization_budget_caps_zero_and_blocked": true
+  },
+  "constraints": {
+    "hero_lock": true,
+    "ui_lock": true,
+    "noindex": true,
+    "timing_os": "HOLD"
+  },
+  "sync": {
+    "contract": "mconforzi/HQ:docs/PROJECT_TASK_SYNC_CONTRACT.md",
+    "project_source_receipt": "written_with_release",
+    "hq_projection": "NOT_VERIFIED",
+    "blocker": "Both available Neon connections returned no organization matching canonical personal HQ organization; no foreign DB writes"
+  },
+  "publication": "PENDING_LIVE_READBACK"
+}

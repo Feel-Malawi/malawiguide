@@ -46,7 +46,12 @@ def records(v,path=()):
     elif isinstance(v,list):
         for i,x in enumerate(v):yield from records(x,path+(str(i),))
 def status(credit,licence,source):
-    c=(credit+' '+licence).lower()
+    # Editorial date/location caveats in captions are not copyright caveats.
+    # Preserve rights-related uncertainty and never convert recorded licence metadata into clearance.
+    rights_credit=credit
+    if licence and source and re.search(r'cc\s*(by|0)|public domain|pexels|unsplash',licence,re.I):
+        rights_credit=re.sub(r'\b(?:location not verified|(?:original )?date not established)\b','',credit,flags=re.I)
+    c=(rights_credit+' '+licence).lower()
     if 'all rights reserved' in c or 'permission denied' in c:return 'RESTRICTED_REVIEW'
     if re.search(r'\bCC\s*BY\b',licence,re.I) and re.search(r'\b(?:NC|ND)\b',licence,re.I):return 'RESTRICTED_REVIEW'
     if any(w in c for w in ('not verified','unverified','not independently verified','not confirmed','permission pending','rights unclear','permission not','not established')):return 'REVIEW_REQUIRED'

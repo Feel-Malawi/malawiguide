@@ -15,6 +15,7 @@
     "extraordinary-stories/index.html",
     "flora.html",
     "history.html",
+    "index-v7-qa.html",
     "index.html",
     "journal/index.html",
     "journal/lake-malawi-living-world-2026-12-04/index.html",
@@ -130,6 +131,14 @@
       "literal_image_tags": 74,
       "excluded_nonphotographic_or_unresolved_literal": 3,
       "loose_image_tags": 14,
+      "dynamic_render_qa_required": false
+    },
+    {
+      "page": "index-v7-qa.html",
+      "role": "static_page",
+      "literal_image_tags": 0,
+      "excluded_nonphotographic_or_unresolved_literal": 0,
+      "loose_image_tags": 0,
       "dynamic_render_qa_required": false
     },
     {
@@ -4652,8 +4661,8 @@
   "unparsed_maps": [],
   "record_count": 2350,
   "counts_by_state": {
-    "RECORDED_LICENCE_RECHECK_TERMS": 811,
-    "REVIEW_REQUIRED": 574,
+    "RECORDED_LICENCE_RECHECK_TERMS": 823,
+    "REVIEW_REQUIRED": 562,
     "RESTRICTED_REVIEW": 5,
     "OWNER_ARCHIVE_RELEASE_RECORDED": 140,
     "ACQUISITION_CANDIDATE_RECHECK": 820
@@ -8746,7 +8755,7 @@
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "modifications": "",
-      "rights_state": "REVIEW_REQUIRED",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "all_caption_links": [
         "https://creativecommons.org/licenses/by-sa/4.0",
@@ -9177,7 +9186,7 @@
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "modifications": "",
-      "rights_state": "REVIEW_REQUIRED",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "all_caption_links": [
         "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -9285,7 +9294,7 @@
       "licence": "CC BY 3.0",
       "licence_url": "https://creativecommons.org/licenses/by/3.0/",
       "modifications": "",
-      "rights_state": "REVIEW_REQUIRED",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "all_caption_links": [
         "https://creativecommons.org/licenses/by/3.0/",
@@ -9429,7 +9438,7 @@
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "modifications": "",
-      "rights_state": "REVIEW_REQUIRED",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "all_caption_links": [
         "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -9609,7 +9618,7 @@
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "modifications": "",
-      "rights_state": "REVIEW_REQUIRED",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "all_caption_links": [
         "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -9663,7 +9672,7 @@
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "modifications": "",
-      "rights_state": "REVIEW_REQUIRED",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "all_caption_links": [
         "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -9717,7 +9726,7 @@
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "modifications": "",
-      "rights_state": "REVIEW_REQUIRED",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "all_caption_links": [
         "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -9897,7 +9906,7 @@
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "modifications": "",
-      "rights_state": "REVIEW_REQUIRED",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "all_caption_links": [
         "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -10005,7 +10014,7 @@
       "licence": "CC BY 3.0",
       "licence_url": "https://creativecommons.org/licenses/by/3.0/",
       "modifications": "",
-      "rights_state": "REVIEW_REQUIRED",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "all_caption_links": [
         "https://creativecommons.org/licenses/by/3.0/",
@@ -10195,7 +10204,7 @@
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "modifications": "",
-      "rights_state": "REVIEW_REQUIRED",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Same exact asset reference; metadata copied, not a fresh clearance",
       "placement_scope": "literal img outside figure; actual visible occurrence not certified",
       "metadata_from_reference": "history.html:figure:26:image:1"
@@ -10279,7 +10288,7 @@
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "modifications": "",
-      "rights_state": "REVIEW_REQUIRED",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Same exact asset reference; metadata copied, not a fresh clearance",
       "placement_scope": "literal img outside figure; actual visible occurrence not certified",
       "metadata_from_reference": "history.html:figure:13:image:1"
@@ -10320,7 +10329,7 @@
       "licence": "CC BY 3.0",
       "licence_url": "https://creativecommons.org/licenses/by/3.0/",
       "modifications": "",
-      "rights_state": "REVIEW_REQUIRED",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Same exact asset reference; metadata copied, not a fresh clearance",
       "placement_scope": "literal img outside figure; actual visible occurrence not certified",
       "metadata_from_reference": "history.html:figure:19:image:1"
