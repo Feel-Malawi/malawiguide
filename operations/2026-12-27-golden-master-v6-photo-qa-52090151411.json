@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "project": "africa-guide",
+  "event_type": "FINAL_SPRINT_V6_PARTIAL_CHECKPOINT",
+  "date": "2026-12-27",
+  "state": "PARTIAL",
+  "baseline": "9408f6ef405ea82b6fca3e28cad66d4b43504962",
+  "qa_commit": "e6661912f154cf8cda77812f0579ac857e6c900d",
+  "qa_run": "https://github.com/Feel-Malawi/malawiguide/actions/runs/52090151411",
+  "qa": {
+    "chromium": {
+      "routes": 141,
+      "locked": 15,
+      "pass": true
+    },
+    "webkit_iphone": {
+      "routes": 141,
+      "locked": 15,
+      "pass": true
+    },
+    "macroarea_map_access": 14,
+    "svg_fallback": 13,
+    "mangochi_live_tiles_observed": 10,
+    "mangochi_live_markers_observed": 19,
+    "mangochi_status_text_not_confirmed_resolved": true
+  },
+  "rights_inventory": {
+    "previous": 1579,
+    "current": 2350,
+    "unparsed_maps": 0,
+    "review_required": 574,
+    "restricted_review": 5,
+    "candidates": 820,
+    "recorded_licence_recheck": 811,
+    "owner_archive_release_recorded": 140,
+    "scope": "references, not unique photos or clearance",
+    "historical_map_divergences": 4
+  },
+  "contextual_archive_gallery": {
+    "kara_o_mula": 3,
+    "sunbird_nkopola": 1,
+    "not_property_facilities": true,
+    "new_binary_assets": 0
+  },
+  "remaining": {
+    "zero_photo_stays": 34,
+    "zero_photo_restaurants": 10,
+    "context_only_properties": 4,
+    "peter_mawanga_exact_portrait": "not cleared",
+    "full_map_geographic_accuracy": "NOT_VERIFIED",
+    "rights_clearance": "NOT_COMPLETE"
+  },
+  "budget": {
+    "currency": "EUR",
+    "authorized": 0,
+    "organization_budget_caps_zero_and_blocked": true
+  },
+  "constraints": {
+    "hero_lock": true,
+    "ui_lock": true,
+    "noindex": true,
+    "timing_os": "HOLD"
+  },
+  "sync": {
+    "contract": "mconforzi/HQ:docs/PROJECT_TASK_SYNC_CONTRACT.md",
+    "project_source_receipt": "written_with_release",
+    "hq_projection": "NOT_VERIFIED"
+  },
+  "publication": "PENDING_LIVE_READBACK"
+}
