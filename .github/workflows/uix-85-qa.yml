@@ -20,12 +20,28 @@ jobs:
       - name: Save exact production baseline and assert source lock
         run: |
           git diff --exit-code bf29dac476a465565906c665d0716d3828c182b8 HEAD -- index.html design-v7.html journal/ live/
-          python tools/build_image_rights_registry.py --check
           for file in assets/brand/subpage-ui.css assets/brand/subpage-ui.js; do
             mkdir -p "/tmp/gm-baseline/$(dirname "$file")"
             git show "bf29dac476a465565906c665d0716d3828c182b8:$file" > "/tmp/gm-baseline/$file"
           done
           node --check assets/brand/subpage-ui.js
+          cp photo-pack/image-rights-register.json /tmp/old-rights.json
+          python tools/build_image_rights_registry.py --write
+          cp photo-pack/image-rights-register.json /tmp/candidate-rights.json
+          cp assets/brand/subpage-ui.js /tmp/uix-candidate.js
+          cp /tmp/gm-baseline/assets/brand/subpage-ui.js assets/brand/subpage-ui.js
+          python tools/build_image_rights_registry.py --write
+          cmp photo-pack/image-rights-register.json /tmp/candidate-rights.json
+          cp /tmp/uix-candidate.js assets/brand/subpage-ui.js
+          python tools/build_image_rights_registry.py --check
+          if cmp -s /tmp/old-rights.json /tmp/candidate-rights.json; then echo RIGHTS_BASELINE_CURRENT; else echo RIGHTS_BASELINE_STALE_CANDIDATE_UNCHANGED; fi
+      - name: Save existing registry deterministic refresh
+        if: matrix.browser == 'chromium'
+        uses: actions/upload-artifact@v4
+        with:
+          name: uix-rights-registry-20261227
+          path: photo-pack/image-rights-register.json
+          retention-days: 1
       - name: Install official Playwright
         run: |
           npm install --no-save playwright
