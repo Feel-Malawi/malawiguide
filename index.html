@@ -1156,6 +1156,12 @@ function fmOverviewGallery(m,d,article){
  }
  if(prioritizeOverview)appendPending();
  if(!rail.children.length)return 0;
+ // Liwonde: same approved photographs, reordered to lead with elephants and the river.
+ if(m.id==='liwonde-national-park'){
+  const rank=['Elephants in Liwonde (2008)','Elephants in Liwonde National Park','The river at Liwonde National Park','Elephant in Liwonde woodland, 2016','Palms and open woodland photographed in Liwonde National Park, 2014','Southern sable antelope in Liwonde National Park, 2009','Goliath heron photographed in Liwonde, 2012','Purple-crested turaco in flight, Liwonde National Park','Böhm’s bee-eater in Liwonde National Park, 2025','Striated heron photographed in Liwonde, 2012'];
+  const priority=item=>{const index=rank.indexOf(imageOf(item)?.alt);return index<0?rank.length:index;};
+  [...rail.children].sort((a,b)=>priority(a)-priority(b)).forEach((item,index)=>{rail.append(item);const button=item.querySelector('button[data-area-open]');if(button)button.dataset.areaOpen=String(index);});
+ }
  if(!rail.parentNode)overview.append(rail);
  // Apply the owner-approved 1+2 mosaic only to the introductory highlights gallery.
  // Normalize legacy Mangochi inline dimensions; preserve all source assets and attribution.
