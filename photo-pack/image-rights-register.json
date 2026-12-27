@@ -12425,18 +12425,19 @@
     },
     {
       "reference": "index.html:fmAreaEditorialV4:livingstonia.photoSources.6",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/4/47/Manchewe_Falls%2C_Livingstonia._1998.jpg",
+      "asset": "assets/images/quality-first/livingstonia-manchewe-society-malawi-cc-by-3.jpg",
       "title": "Manchewe Falls (1998 archive)",
       "credit": "Society of Malawi, Historical and Scientific",
       "source": "https://commons.wikimedia.org/wiki/File:Manchewe_Falls,_Livingstonia._1998.jpg",
       "licence": "CC BY 3.0",
       "licence_url": "https://creativecommons.org/licenses/by/3.0/",
-      "modifications": "",
+      "modifications": "JPEG rendition of same original, no change to subject; archival 1998",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
-      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "evidence_scope": "Commons author and terms verified 2026-12-27; local rendition only, no general rights clearance",
       "placement_scope": "macroarea editorial source; visible placement not certified",
       "declared_delivery_mode": "direct",
-      "declared_sha256": ""
+      "declared_sha256": "",
+      "original_asset": "https://upload.wikimedia.org/wikipedia/commons/4/47/Manchewe_Falls%2C_Livingstonia._1998.jpg"
     },
     {
       "reference": "index.html:fmAreaEditorialV4:livingstonia.photoSources.7",

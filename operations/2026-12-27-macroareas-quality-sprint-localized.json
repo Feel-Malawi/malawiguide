@@ -35,6 +35,14 @@
       "author": "Lip Kee",
       "rendition": "1000x799 JPEG; same original",
       "sha": "caa8e0e41a9172e1429670f9a1d69728df45f46a"
+    },
+    {
+      "path": "assets/images/quality-first/livingstonia-manchewe-society-malawi-cc-by-3.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/47/Manchewe_Falls%2C_Livingstonia._1998.jpg",
+      "license": "CC BY 3.0",
+      "author": "Society of Malawi, Historical and Scientific",
+      "rendition": "JPEG rendition of archival 1998 photo",
+      "sha": "2fcadf160b4318fbb9a0da7a81e1987f6eba8240"
     }
   ],
   "constraints": "No change to image selection, protected areas, UIX CSS/JS, noindex or Timing OS; QA pending; no claim of general photographic clearance or >8.5",
@@ -43,5 +51,10 @@
     "webkit": "14/14",
     "chromium": "11/14, Mulanje/Majete pass, other existing hotlinks fail",
     "cape_external": "two provider-reference files unverified reuse permission; unchanged by lock"
+  },
+  "second_qa": {
+    "run": 52108045474,
+    "chromium": "12/14, 4 repairs passed; Cape external and Livingstonia external failed",
+    "source": "same baseline failures"
   }
 }
