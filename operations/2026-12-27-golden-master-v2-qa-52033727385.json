@@ -1,0 +1,191 @@
+{
+  "event_id": "africa-guide-gm-v2-qa-52033727385-20261227",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2026-12-27T00:51:20.675Z",
+  "actor": "Feel Malawi project operator",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/actions/runs/52033727385"
+  },
+  "idempotency_key": "africa-guide-gm-v2-qa-52033727385-20261227",
+  "state_before": "IN_PROGRESS",
+  "state_after": "PARTIAL",
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing GitHub Pages internal subpages"
+  },
+  "hierarchy": {
+    "portfolio": "Feel Africa",
+    "project": "Feel Malawi",
+    "workstream": "Website UI / photography",
+    "task": "Golden Master V2"
+  },
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/52033002935",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/52033727385",
+    "https://github.com/Feel-Malawi/malawiguide/commit/6613d59ff7ab960e8845606b8304fdb83103ab69"
+  ],
+  "detail": {
+    "tested_parent": "b888ec9a0eeb93ff9ff57a0a7cd87059929295d3",
+    "protected_index_blob": "fbf4981e042f1998836415cd523162aa30c9a25d",
+    "first_qa": {
+      "chromium_passed": 127,
+      "chromium_failed": [
+        "history.html",
+        "flora.html"
+      ],
+      "webkit_passed": 129,
+      "protected_per_engine": 15
+    },
+    "final_qa": {
+      "chromium": {
+        "pages": 139,
+        "passed": 139,
+        "protected": 15,
+        "viewport": 1363
+      },
+      "webkit": {
+        "pages": 139,
+        "passed": 139,
+        "protected": 15,
+        "viewport": 402,
+        "profile": "iPhone 16 Pro emulation"
+      },
+      "additional_gallery_placements": 9,
+      "new_destination_photos": 5,
+      "local_flora_mirror": 1,
+      "all_nine_supplemental_gallery_placements_loaded_per_engine": true
+    },
+    "files": [
+      {
+        "path": "assets/brand/subpage-ui.js",
+        "blob": "e652c9da82a8112c32aacfa54b281b519ace6dfd"
+      },
+      {
+        "path": "assets/brand/subpage-ui.css",
+        "blob": "350774fba798768451ce146be5f627fdccd65f10"
+      },
+      {
+        "path": "culture/masks-art/index.html",
+        "blob": "b58cf00c75f5634ccc1ee3353a5acdd43ca7ad35"
+      },
+      {
+        "path": "editorial-policy/index.html",
+        "blob": "3b8183457eec6b3cc3cff9990dfc6cb533dc8fda"
+      },
+      {
+        "path": "deep-time/index.html",
+        "blob": "7f323f041d42e186835c8611b8891a0420d5a40a"
+      },
+      {
+        "path": "culture/the-unseen/index.html",
+        "blob": "8bd9ffff4dd9cde0b6a83b9c3360cda01628c680"
+      },
+      {
+        "path": "extraordinary-stories/index.html",
+        "blob": "a0968ec9ce146078dbb884e9d3135a067d9efb9e"
+      },
+      {
+        "path": "journal/index.html",
+        "blob": "7a0ea686dca7801df14785d311167689d963f3e1"
+      },
+      {
+        "path": "journal/lake-malawi-living-world-2026-12-04/index.html",
+        "blob": "24b41bd68316cfbf98b2144da9f991f2b57f99d0"
+      },
+      {
+        "path": "journal/mulanje-beyond-the-summit-2026-12-04/index.html",
+        "blob": "9e71e9bbe2a9501eee8f5d61007e31709cc71eb5"
+      },
+      {
+        "path": "history.html",
+        "blob": "e44d52dcedf8bec1f88e20130c013fdf9a839999"
+      },
+      {
+        "path": "journal/music-a-country-in-rhythm/index.html",
+        "blob": "d0f6f1339b01c974a9a1dda1f895e3ef8e8b1518"
+      },
+      {
+        "path": "flora.html",
+        "blob": "ce74497e602a55f528362406f54af17d2c88a269"
+      },
+      {
+        "path": "journal/music-dance-and-community/index.html",
+        "blob": "06c9a950a0e8c3fb191adc42941da78abaf3a700"
+      },
+      {
+        "path": "journal/music-festival-travel/index.html",
+        "blob": "e432a5e18d7d09852fd16add0049e56e609e112e"
+      },
+      {
+        "path": "journal/music-instruments/index.html",
+        "blob": "20cd97cae15a8699bee3488741648c7e679af409"
+      },
+      {
+        "path": "journal/music-new-voices/index.html",
+        "blob": "7f7282d335067014baf89a6f3195244fa73bb66e"
+      },
+      {
+        "path": "journal/music-peter-mawanga/index.html",
+        "blob": "7939da9ed8ffd29011da18fcf77a2190b58c1ce3"
+      },
+      {
+        "path": "journal/nyika-beyond-the-view-2026-12-01/index.html",
+        "blob": "75736c8e1c1b51c5fc043cb937ba96c737d21d00"
+      },
+      {
+        "path": "taste.html",
+        "blob": "04070abe9b054846102ec8d291037592fa2b732a"
+      },
+      {
+        "path": "wildlife.html",
+        "blob": "2959122143c221c100f165a29fcfa3afbe66e1ac"
+      },
+      {
+        "path": "assets/images/quality-first/gm-v2-karonga-malawisaurus.webp",
+        "blob": "1e2ff7d7295b3b76664cbfa4e438997d672f3f07"
+      },
+      {
+        "path": "assets/images/quality-first/gm-v2-kasungu-dambo1.webp",
+        "blob": "418bb5f44275d399a214f240d2578b9ee1a0eb99"
+      },
+      {
+        "path": "assets/images/quality-first/gm-v2-elephant-marsh.webp",
+        "blob": "bf236e926ff383dce7835a8cce85e490683e9d82"
+      },
+      {
+        "path": "assets/images/quality-first/gm-v2-flora-mulanje.webp",
+        "blob": "a3f327fc08a85474254b0a46ff06d5b56748e7d7"
+      },
+      {
+        "path": "assets/images/quality-first/gm-v2-lilongwe-centre-inside.webp",
+        "blob": "9369ebe6fd8e22aba40c67fdc12820b481d09735"
+      },
+      {
+        "path": "assets/images/quality-first/gm-v2-chilwa-punter.webp",
+        "blob": "dee047ced548b9d1929f62aec61b6c5f28079294"
+      }
+    ],
+    "photo_gaps": {
+      "routes_without_img_elements": 62,
+      "accommodation_or_places": 44,
+      "restaurants": 10,
+      "other": 8,
+      "exact_name_candidates_without_recorded_reuse_rights": 31,
+      "photo_coverage_complete": false
+    },
+    "constraints": [
+      "HERO LOCK",
+      "UI LOCK",
+      "noindex",
+      "Timing OS HOLD",
+      "EUR 0"
+    ],
+    "release": "QA-certified candidate; publication provider readback pending; no claim of completed editorial photography"
+  },
+  "next_action": "Publish only verified blobs on current main; inspect Pages run, public content and AI.HQ compact receipt; finish licensed photographic coverage separately."
+}
