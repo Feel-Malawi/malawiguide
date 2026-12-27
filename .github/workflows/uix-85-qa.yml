@@ -1,0 +1,36 @@
+name: UIX 211-page visual baseline (existing Golden Master QA)
+on:
+  push:
+    branches: [qa/uix85-211-visual-v4-20261227]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps ${{ matrix.browser }}
+          python -m pip install Pillow
+      - name: Capture actual production pages and visual evidence
+        env:
+          QA_ENGINE: ${{ matrix.browser }}
+        run: |
+          node .qa-gm-v7/visual-audit.cjs
+          python .qa-gm-v7/contact-sheets.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: visual-v4-${{ matrix.browser }}
+          path: |
+            visual-qa/results.json
+            visual-qa/sheet*.jpg
+          retention-days: 1
