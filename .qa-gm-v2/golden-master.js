@@ -48,7 +48,7 @@ function show(next){
  d.querySelector('[data-gm-next]').disabled=active.length===1;
 }
 function openGallery(gallery,tile,button){
- const records=[...gallery.children].filter(t=>t.classList.contains('fm-gm-tile')).map(t=>({tile:t,img:t.querySelector('.fm-gm-frame img')})).filter(r=>eligibleMedia(r.img));
+ const records=[...gallery.children].filter(t=>t.classList.contains('fm-gm-tile')).map(t=>({tile:t,img:t.querySelector('.fm-gm-frame img')})).filter(r=>eligibleMedia(r.img)&&(!r.img.complete||r.img.naturalWidth>0));
  if(!records.length)return;
  active=records;returnFocus=button;show(Math.max(0,records.findIndex(r=>r.tile===tile)));const d=makeDialog();if(!d.open)d.showModal();d.querySelector('[data-gm-close]').focus();
 }
@@ -58,18 +58,28 @@ function enhanceGallery(gallery){
  // images, interactive maps, or scientific profile grids.
  const tiles=[...gallery.children].filter(t=>t.nodeType===1);
  const records=tiles.map(tile=>({tile,images:[...tile.querySelectorAll('img')].filter(eligibleMedia)}));
- if(records.length<2||records.some(r=>r.images.length!==1))return false;
+ if(records.length<(gallery.hasAttribute('data-fm-gm-exact')?1:2)||records.some(r=>r.images.length!==1))return false;
  gallery.classList.add('fm-gm-gallery');
  for(const {tile,images:[img]} of records){
    tile.classList.add('fm-gm-tile');
    const visual=img.parentElement?.tagName==='PICTURE'?img.parentElement:img;
    const parent=visual.parentElement;if(!parent)continue;
+   const legacyParent=img.parentElement,legacyFallback=legacyParent?.nextElementSibling,legacyError=img.getAttribute('onerror')||'';
+   // Preserve the original fallback target when wrapping a photo in a new frame.
+   if(legacyError.includes('this.parentElement.nextElementSibling.hidden=false')){
+    img.removeAttribute('onerror');img.addEventListener('error',()=>{img.hidden=true;if(legacyFallback)legacyFallback.hidden=false;});
+   }else if(legacyError.includes("this.parentElement.classList.add('missing')")){
+    img.removeAttribute('onerror');img.addEventListener('error',()=>{img.hidden=true;legacyParent?.classList.add('missing');});
+   }
    const frame=document.createElement('div');frame.className='fm-gm-frame';
    parent.insertBefore(frame,visual);frame.append(visual);
    const button=document.createElement('button');button.type='button';button.className='fm-gm-open';button.setAttribute('aria-label','Enlarge photograph: '+(img.alt||'gallery image'));button.textContent='↗';
    // An existing link around the image remains independently usable; never
    // introduce a nested button inside an anchor.
    if(frame.closest('a')){frame.closest('a').after(button)}else frame.append(button);
+   const setAvailable=ok=>{button.hidden=!ok;button.disabled=!ok;};
+   img.addEventListener('error',()=>setAvailable(false));img.addEventListener('load',()=>setAvailable(true));
+   if(img.complete&&!img.naturalWidth)setAvailable(false);
    button.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();openGallery(gallery,tile,button)});
    if(!frame.closest('a'))img.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();openGallery(gallery,tile,button)});
    // Existing national View button continues to serve the same purpose, with
@@ -78,6 +88,28 @@ function enhanceGallery(gallery){
  }
  return true;
 }
+// Supplemental exact-location galleries. The existing original registry provides
+// the first image when available; the additional image has a verified Commons license.
+const exactSupplement={"lake-chilwa":[{"url":"assets/images/optimized-v1/7368166ca0ec94231549ad8f3f440cef664af95f0e653ade480525b7cf30bfaa-2400.webp","originalUrl":"assets/images/commons-originals/7368166ca0ec94231549ad8f3f440cef664af95f0e653ade480525b7cf30bfaa.jpg","displayDerivative":"Resized to 2400px and encoded as WebP","source":"https://commons.wikimedia.org/wiki/File:Lakechilwa.jpg","title":"Western shore of Lake Chilwa (2014)","author":"Felefuchs","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/"},{"url":"assets/images/quality-first/gm-v2-chilwa-punter.webp","title":"Traditional punting on Lake Chilwa (2013)","author":"Wardtmar","source":"https://commons.wikimedia.org/wiki/File:Punter_on_Lake_Chilwa,_Malawi.jpg","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/","displayDerivative":"Resized if needed and encoded as WebP; original source linked"}],"karonga-cultural-and-museum-centre":[{"url":"assets/images/commons-originals/d7331e499696b4af826c12e96d19f915a9d9565b5616e70a24990832b63413c8.jpg","source":"https://commons.wikimedia.org/wiki/File:Karonga_Museum%2C_Karonga%2C_northern_Malawi.jpg","title":"Karonga Museum (2014)","author":"Michaelphoya","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","width":1536,"height":1152,"checked_date":"2026-12-05"},{"url":"assets/images/quality-first/gm-v2-karonga-malawisaurus.webp","title":"Malawisaurus exhibit, Karonga Museum (2006)","author":"Alexander Leisser","source":"https://commons.wikimedia.org/wiki/File:Malawisaurus_04.jpg","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","displayDerivative":"Resized if needed and encoded as WebP; original source linked"}],"kasungu-national-park":[{"url":"assets/images/commons-originals/42c9ab98e6c56f1dd0756b5acad778aafe3980aa2b13323f4606ce929dcb5dca.jpg","source":"https://commons.wikimedia.org/wiki/File:Kasungu_lifupa2.jpg","title":"Lifupa Dam, Kasungu National Park (2008)","author":"Dr. Thomas Wagner","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/"},{"url":"assets/images/quality-first/gm-v2-kasungu-dambo1.webp","title":"Dambo landscape, Kasungu National Park (2008)","author":"Dr. Thomas Wagner","source":"https://commons.wikimedia.org/wiki/File:Kasungu_dambo1.jpg","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/","displayDerivative":"Resized if needed and encoded as WebP; original source linked"}],"elephant-marsh":[{"url":"assets/images/quality-first/gm-v2-elephant-marsh.webp","title":"Elephant Marsh near Chikwawa (1984 archival photograph)","author":"Dr. Ferdinand Groeger","source":"https://commons.wikimedia.org/wiki/File:Elefantmarsh_Chikwawa.jpg","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/","displayDerivative":"Resized if needed and encoded as WebP; original source linked"}],"lilongwe-wildlife-centre":[{"url":"assets/images/commons-originals/0250424562e7e208e7a6abbe45c9c625ef6b7dd820092f224fa96b2cfeb9d7c1.jpg","source":"https://commons.wikimedia.org/wiki/File:Lilongwe_Wildlife_Centre_-_entrance_-_Jan_2018.jpg","title":"Lilongwe Wildlife Centre entrance (2018)","author":"Nesnad","license":"CC BY 3.0","licenseUrl":"https://creativecommons.org/licenses/by/3.0/","width":4160,"height":3120,"checked_date":"2026-12-05"},{"url":"assets/images/quality-first/gm-v2-lilongwe-centre-inside.webp","title":"Inside Lilongwe Wildlife Centre (2018)","author":"Nesnad","source":"https://commons.wikimedia.org/wiki/File:Lilongwe_Wildlife_Centre_-_inside_-_Jan_2018.jpg","license":"CC BY 3.0","licenseUrl":"https://creativecommons.org/licenses/by/3.0/","displayDerivative":"Resized if needed and encoded as WebP; original source linked"}]};
+function addExactGallery(root,route){
+ const [kind,id]=String(route).split('/');
+ if(kind!=='place'||!exactSupplement[id]||isLocked(route,root)||root.querySelector('[data-fm-gm-exact]'))return;
+ const section=document.createElement('section');section.className='fm-gm-exact-section';
+ const heading=document.createElement('h2');heading.textContent='Gallery';
+ const gallery=document.createElement('div');gallery.className='photo-gallery';gallery.dataset.fmGmExact='true';
+ for(const item of exactSupplement[id]){
+  const figure=document.createElement('figure');figure.className='photo';
+  const img=document.createElement('img');img.src=routeUrl(item.url);img.alt=item.title;img.loading='lazy';img.decoding='async';
+  const caption=document.createElement('figcaption');caption.textContent=item.title+' · ';
+  const author=document.createElement('a');author.textContent=item.author;author.href=item.source;author.target='_blank';author.rel='noopener noreferrer';
+  const license=document.createElement('a');license.textContent=item.license;license.href=item.licenseUrl;license.target='_blank';license.rel='noopener noreferrer';
+  caption.append(author,document.createTextNode(' · '),license);
+  if(item.displayDerivative)caption.append(document.createTextNode(' · '+item.displayDerivative));
+  figure.append(img,caption);gallery.append(figure);
+ }
+ section.append(heading,gallery);(root.querySelector('.mg7-article')||root).append(section);
+}
+
 function enhance(root){for(const gallery of root.querySelectorAll(listSelector))enhanceGallery(gallery)}
 // Read-only view of the existing Malawi LIVE snapshot. No new provider or scheduler.
 function mountStaticWeather(host){
@@ -142,7 +174,7 @@ if(typeof previous==='function'){
   root.dataset.fmGm=r==='place'?((places||[]).some(p=>p.id===id&&p.cat==='Stays')?'accommodation':'destination'):family[r]||'service';
   if(root.querySelector('.mg7-article')&&!root.querySelector('.mg7-article-photo img'))root.dataset.fmGmPhoto='missing';
   for(const label of root.querySelectorAll('.mg7-article-text .eyebrow'))if(/^CHAPTER\s+\d+$/i.test(label.textContent.trim()))label.dataset.fmGmDecorativeChapter='true';
-  enhance(root);return result;
+  addExactGallery(root,route);enhance(root);return result;
  };
  // Gallery topic filters rebuild app.innerHTML without the main route renderer.
  // The existing filter listener is kept; only enhance the freshly rendered grid.
