@@ -87,6 +87,13 @@ def build():
             ref='index.html:'+name+':'+'.'.join(keys)
             author=v.get('author') or v.get('credit') or ('Conforzi · property archive' if name.startswith('mgOwner') else 'Editor-supplied image')
             add(ref,v.get('url') or v.get('path') or '',v.get('title') or v.get('caption') or v.get('subject') or '',str(author),v.get('sourceUrl') or v.get('source') or '',v.get('license') or '',v.get('licenseUrl') or '',v.get('modification') or v.get('displayDerivative') or v.get('sourceDescription') or '',{'mobile_variant':v.get('mobilePath') or '', 'original_asset':v.get('originalUrl') or '', 'declared_sha256':v.get('sha256') or ''})
+    # Existing route-scoped supplement is a runtime photography source, not a second registry.
+    supplement_path='assets/brand/subpage-ui.js'
+    supplement=load_js_json((ROOT/supplement_path).read_text(),'exactSupplement')
+    if not isinstance(supplement,dict):unparsed.append(supplement_path+':exactSupplement')
+    else:
+        for keys,v in records(supplement):
+            add(supplement_path+':exactSupplement:'+ '.'.join(keys),v.get('url') or '',v.get('title') or '',v.get('author') or '',v.get('source') or '',v.get('license') or '',v.get('licenseUrl') or '',v.get('displayDerivative') or '',{'original_asset':v.get('originalUrl') or '', 'declared_sha256':v.get('sha256') or '', 'placement_scope':'route-scoped supplemental gallery; dynamic browser verification required'})
     w=(ROOT/'wildlife.html').read_text();d=load_js_json(w,'rows')
     if d is None:unparsed.append('wildlife.html:rows')
     else:
@@ -172,7 +179,7 @@ def build():
     out.sort(key=lambda x:x['reference'])
     counts={}
     for x in out:counts[x['rights_state']]=counts.get(x['rights_state'],0)+1
-    return {'schema_version':1,'kind':'DERIVED_SOURCE_INVENTORY','policy':'photo-pack/RIGHTS_POLICY.md','canonical_inputs':[*html_inputs(),LIKOMA_MANIFEST,OWNER_MANIFEST,OWNER_RELEASE,'photo-pack/photo_manifest.json'],'page_audit':page_audit,'mirror_map_audit':mirror_audit,'repeated_asset_groups':repeated,'scope_limits':['index.html is canonical; design-v7 mirrors its photo metadata','All HTML entrypoints inspected for literal photo markup; canonical dynamic tables and explicit media manifests enumerated. Legacy and mirror pages are audited but not double-counted. CSS backgrounds, dynamic runtime placement and raw repository history require separate QA','No external rights, authorship, current asset availability or provider permission independently confirmed by this inventory','Rights requests and personal contact data must never be written to this public repository'],'unparsed_maps':unparsed,'record_count':len(out),'counts_by_state':counts,'records':out}
+    return {'schema_version':1,'kind':'DERIVED_SOURCE_INVENTORY','policy':'photo-pack/RIGHTS_POLICY.md','canonical_inputs':[*html_inputs(),LIKOMA_MANIFEST,OWNER_MANIFEST,OWNER_RELEASE,'photo-pack/photo_manifest.json','assets/brand/subpage-ui.js'],'page_audit':page_audit,'mirror_map_audit':mirror_audit,'repeated_asset_groups':repeated,'scope_limits':['index.html is canonical; design-v7 mirrors its photo metadata','All HTML entrypoints inspected for literal photo markup; canonical dynamic tables and explicit media manifests enumerated. Legacy and mirror pages are audited but not double-counted. CSS backgrounds, dynamic runtime placement and raw repository history require separate QA','No external rights, authorship, current asset availability or provider permission independently confirmed by this inventory','Rights requests and personal contact data must never be written to this public repository'],'unparsed_maps':unparsed,'record_count':len(out),'counts_by_state':counts,'records':out}
 def main():
     parser=argparse.ArgumentParser();g=parser.add_mutually_exclusive_group(required=True);g.add_argument('--write',action='store_true');g.add_argument('--check',action='store_true');g.add_argument('--find')
     a=parser.parse_args();d=build()
