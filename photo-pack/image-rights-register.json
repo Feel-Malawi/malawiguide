@@ -1040,6 +1040,17 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
+      "asset_key": "assets/images/optimized-v1/1085d04660533cd8e2763c4538c9173798b2aba07fe0c7c6810730fedf418791-2400.webp",
+      "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:butterfly-space.1",
+        "assets/brand/subpage-ui.js:exactSupplement:mayoka-village.1",
+        "assets/brand/subpage-ui.js:exactSupplement:njaya-lodge.1",
+        "index.html:photos:nkhata"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
       "asset_key": "assets/images/optimized-v1/3fc9ef8c803fc30f87a48cd510fa8b0027dc17f564693da56c4beb13aff7e16a-2400.webp",
       "references": [
         "assets/brand/subpage-ui.js:exactSupplement:sunbird-ku-chawe.1",
@@ -1208,6 +1219,16 @@
       "references": [
         "assets/brand/subpage-ui.js:exactSupplement:sunbird-nkopola.0",
         "journal/music-festival-travel/index.html:figure:1:image:1"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/gm-v5-bua-river.webp",
+      "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:bua-river-lodge.0",
+        "assets/brand/subpage-ui.js:exactSupplement:kachenga-bush-camp.1",
+        "assets/brand/subpage-ui.js:exactSupplement:rafiki-safari-camp.1"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -1437,11 +1458,30 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
+      "asset_key": "assets/images/quality-first/macro-v14-41bd7384db7b2c.webp",
+      "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:kachenga-bush-camp.0",
+        "assets/brand/subpage-ui.js:exactSupplement:rafiki-safari-camp.0",
+        "index.html:fmAreaEditorialV4:nkhotakota-wildlife-reserve.photoSources.8"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
       "asset_key": "assets/images/quality-first/macro-v14-50f34b80976a09.webp",
       "references": [
         "assets/brand/subpage-ui.js:exactSupplement:thawale-lodge.0",
         "assets/brand/subpage-ui.js:exactSupplement:zua-safari-lodge.0",
         "index.html:fmAreaEditorialV4:majete-wildlife-reserve.photoSources.10"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/macro-v14-8f6f428dacfca7.webp",
+      "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:africawildtruck-camp-lodge.1",
+        "index.html:fmAreaEditorialV4:mount-mulanje.photoSources.11"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -1530,10 +1570,28 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
+      "asset_key": "assets/images/quality-first/macro-v23-878abafb6b0cac.webp",
+      "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:africawildtruck-camp-lodge.0",
+        "index.html:fmAreaEditorialV4:mount-mulanje.photoSources.19"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
       "asset_key": "assets/images/quality-first/macro-v23-b0da59f666d00b.webp",
       "references": [
         "assets/brand/subpage-ui.js:exactSupplement:kara-o-mula-country-lodge.2",
         "index.html:fmAreaEditorialV4:mount-mulanje.photoSources.21"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/macro-v23-d064fe4d668b45.webp",
+      "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:hill-springs-lodge.1",
+        "index.html:fmAreaEditorialV4:zomba-plateau.photoSources.13"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -1548,12 +1606,10 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
-      "asset_key": "assets/images/quality-first/macro-v25-ce4ab377997438.webp",
+      "asset_key": "assets/images/quality-first/macro-v28-14bf4cee9a0a5c.webp",
       "references": [
-        "assets/brand/subpage-ui.js:exactSupplement:butterfly-space.1",
-        "assets/brand/subpage-ui.js:exactSupplement:mayoka-village.1",
-        "assets/brand/subpage-ui.js:exactSupplement:njaya-lodge.1",
-        "index.html:fmAreaEditorialV4:nkhata-bay.photoSources.16"
+        "assets/brand/subpage-ui.js:exactSupplement:hill-springs-lodge.0",
+        "index.html:fmAreaEditorialV4:zomba-plateau.photoSources.23"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -4871,15 +4927,45 @@
     "Rights requests and personal contact data must never be written to this public repository"
   ],
   "unparsed_maps": [],
-  "record_count": 2396,
+  "record_count": 2404,
   "counts_by_state": {
-    "RECORDED_LICENCE_RECHECK_TERMS": 870,
+    "RECORDED_LICENCE_RECHECK_TERMS": 878,
     "REVIEW_REQUIRED": 561,
     "RESTRICTED_REVIEW": 5,
     "OWNER_ARCHIVE_RELEASE_RECORDED": 140,
     "ACQUISITION_CANDIDATE_RECHECK": 820
   },
   "records": [
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:africawildtruck-camp-lodge.0",
+      "asset": "assets/images/quality-first/macro-v23-878abafb6b0cac.webp",
+      "title": "Mulanje seen from its green foothills, 2014 · regional context, not property facilities",
+      "credit": "David Davies from Birmingham, UK",
+      "source": "https://commons.wikimedia.org/wiki/File:Mount_Mulanje_(15695182882).jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modifications": "Resized if necessary and encoded WebP; no generated content or upscaling",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:africawildtruck-camp-lodge.1",
+      "asset": "assets/images/quality-first/macro-v14-8f6f428dacfca7.webp",
+      "title": "Western Mulanje at sunset, seen from Likhubula Falls · regional context, not property facilities",
+      "credit": "Felefuchs",
+      "source": "https://commons.wikimedia.org/wiki/File:Mulanje_Mountain_western_side.JPG",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modifications": "Resized and encoded WebP; no upscaling",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
     {
       "reference": "assets/brand/subpage-ui.js:exactSupplement:bua-river-lodge.0",
       "asset": "assets/images/quality-first/gm-v5-bua-river.webp",
@@ -4912,13 +4998,13 @@
     },
     {
       "reference": "assets/brand/subpage-ui.js:exactSupplement:butterfly-space.1",
-      "asset": "assets/images/quality-first/macro-v25-ce4ab377997438.webp",
-      "title": "Plank boats on the shore at Nkhata Bay · regional context, not property facilities",
-      "credit": "Dhumiwiki",
-      "source": "https://commons.wikimedia.org/wiki/File:20170116-Children_of_the_lake_-_Lake_Malawi,_Nkhata-Bay,_Malawi.jpg",
-      "licence": "CC BY-SA 4.0",
-      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "modifications": "Resized if necessary and encoded WebP; no generated content or upscaling; source license retained",
+      "asset": "assets/images/optimized-v1/1085d04660533cd8e2763c4538c9173798b2aba07fe0c7c6810730fedf418791-2400.webp",
+      "title": "Nkhata Bay (2014) · regional context, not property facilities",
+      "credit": "Avi Alpert",
+      "source": "https://commons.wikimedia.org/wiki/File:Nkhata_Bay_Lake_Malawi.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "Resized to 2400px and encoded as WebP",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "original_asset": "",
@@ -5054,6 +5140,66 @@
       "licence": "CC BY 2.0",
       "licence_url": "https://creativecommons.org/licenses/by/2.0/",
       "modifications": "Encoded WebP; no upscaling or generated content",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:hill-springs-lodge.0",
+      "asset": "assets/images/quality-first/macro-v28-14bf4cee9a0a5c.webp",
+      "title": "Mulunguzi Dam, Zomba Plateau, January 2023 · regional context, not property facilities",
+      "credit": "Nkolokosa",
+      "source": "https://commons.wikimedia.org/wiki/File:Mulunguzi_Dam.jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "Resized to fit 1440px and converted to WebP; license retained",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:hill-springs-lodge.1",
+      "asset": "assets/images/quality-first/macro-v23-d064fe4d668b45.webp",
+      "title": "View from Zomba Mountain, 2017 · regional context, not property facilities",
+      "credit": "Allan Nyasulu",
+      "source": "https://commons.wikimedia.org/wiki/File:View_from_Zomba_Mountain.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "Resized if necessary and encoded WebP; no generated content or upscaling",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:kachenga-bush-camp.0",
+      "asset": "assets/images/quality-first/macro-v14-41bd7384db7b2c.webp",
+      "title": "View across Nkhotakota Game Reserve · regional context, not property facilities",
+      "credit": "Geoff Gallice from Gainesville, FL, USA",
+      "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_ggallice_-_View_(1).jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "modifications": "Resized and encoded WebP; no upscaling",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:kachenga-bush-camp.1",
+      "asset": "assets/images/quality-first/gm-v5-bua-river.webp",
+      "title": "Bua River, Nkhotakota area (2008) · regional context, not property facilities",
+      "credit": "Dr. Thomas Wagner",
+      "source": "https://commons.wikimedia.org/wiki/File:Bua.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "Resized if needed; WebP conversion; same licence",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "original_asset": "",
@@ -5392,13 +5538,13 @@
     },
     {
       "reference": "assets/brand/subpage-ui.js:exactSupplement:mayoka-village.1",
-      "asset": "assets/images/quality-first/macro-v25-ce4ab377997438.webp",
-      "title": "Plank boats on the shore at Nkhata Bay · regional context, not property facilities",
-      "credit": "Dhumiwiki",
-      "source": "https://commons.wikimedia.org/wiki/File:20170116-Children_of_the_lake_-_Lake_Malawi,_Nkhata-Bay,_Malawi.jpg",
-      "licence": "CC BY-SA 4.0",
-      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "modifications": "Resized if necessary and encoded WebP; no generated content or upscaling; source license retained",
+      "asset": "assets/images/optimized-v1/1085d04660533cd8e2763c4538c9173798b2aba07fe0c7c6810730fedf418791-2400.webp",
+      "title": "Nkhata Bay (2014) · regional context, not property facilities",
+      "credit": "Avi Alpert",
+      "source": "https://commons.wikimedia.org/wiki/File:Nkhata_Bay_Lake_Malawi.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "Resized to 2400px and encoded as WebP",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "original_asset": "",
@@ -5437,13 +5583,13 @@
     },
     {
       "reference": "assets/brand/subpage-ui.js:exactSupplement:njaya-lodge.1",
-      "asset": "assets/images/quality-first/macro-v25-ce4ab377997438.webp",
-      "title": "Plank boats on the shore at Nkhata Bay · regional context, not property facilities",
-      "credit": "Dhumiwiki",
-      "source": "https://commons.wikimedia.org/wiki/File:20170116-Children_of_the_lake_-_Lake_Malawi,_Nkhata-Bay,_Malawi.jpg",
-      "licence": "CC BY-SA 4.0",
-      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "modifications": "Resized if necessary and encoded WebP; no generated content or upscaling; source license retained",
+      "asset": "assets/images/optimized-v1/1085d04660533cd8e2763c4538c9173798b2aba07fe0c7c6810730fedf418791-2400.webp",
+      "title": "Nkhata Bay (2014) · regional context, not property facilities",
+      "credit": "Avi Alpert",
+      "source": "https://commons.wikimedia.org/wiki/File:Nkhata_Bay_Lake_Malawi.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "Resized to 2400px and encoded as WebP",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "original_asset": "",
@@ -5459,6 +5605,36 @@
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "modifications": "Resized if needed; WebP conversion",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:rafiki-safari-camp.0",
+      "asset": "assets/images/quality-first/macro-v14-41bd7384db7b2c.webp",
+      "title": "View across Nkhotakota Game Reserve · regional context, not property facilities",
+      "credit": "Geoff Gallice from Gainesville, FL, USA",
+      "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_ggallice_-_View_(1).jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "modifications": "Resized and encoded WebP; no upscaling",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:rafiki-safari-camp.1",
+      "asset": "assets/images/quality-first/gm-v5-bua-river.webp",
+      "title": "Bua River, Nkhotakota area (2008) · regional context, not property facilities",
+      "credit": "Dr. Thomas Wagner",
+      "source": "https://commons.wikimedia.org/wiki/File:Bua.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "Resized if needed; WebP conversion; same licence",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "original_asset": "",
