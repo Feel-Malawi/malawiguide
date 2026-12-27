@@ -15,14 +15,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 709020a4498d63d2a54f3260494402ba76e7a8d8
+          ref: 69ce6ae2884662aa73fcbae5034002b34be6bdf6
           persist-credentials: false
           fetch-depth: 1
       - name: Fetch exact release baseline
         run: |
-          git fetch --depth=1 origin e6588b20a086bc8d853531ecda17e980866912f0
+          git fetch --depth=1 origin bf29dac476a465565906c665d0716d3828c182b8
           git show FETCH_HEAD:index.html > baseline-qa.html
-          test "$(git hash-object index.html)" = 6ae1fd311e1b87f8b7cd112de56fda8dd5dc6d30
+          test "$(git hash-object index.html)" = d6e789b57db968dcb736a8fda3e67a3ae5a4c9f4
       - name: Install official Playwright
         run: |
           npm install --no-save playwright
@@ -34,7 +34,7 @@ jobs:
           python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/fm-qa-server.log 2>&1 &
           cat > qa.cjs <<'JS'
           const {chromium,webkit,devices}=require('playwright');
-          const expected={"cards":{"liwonde-national-park":["Chimwala Bush Camp","The quieter river safari","Choose your camp before you travel"],"mount-mulanje":["Likhubula pools and Chambe","Plan at the foot of the mountain"],"satemwa-thyolo-tea-estates":["Explore Satemwa by bicycle","Afternoon tea at Huntingdon House"],"nyika-national-park":["Chisanga Falls","Lake Kaulime and the highlands"],"majete-wildlife-reserve":["A safari across different habitats","Kapichira: confirm the viewpoint"],"livingstonia":["Behind the waterfall","From the garden to the table"],"nkhata-bay":["Meet the makers at Butterfly Space","Paddle and meet a local honey maker","Makuzi Beach and Chintheche"],"zomba-plateau":["Williams Falls","A walk through the former capital"],"senga-bay":["Walk among Nankoma’s trees","Snorkel near Nakantenga","Dinner at the Bee-eater"],"nkhotakota-wildlife-reserve":["On the Bua with a guide","A different way to stay in the wilderness"],"dedza-mountain":["Make a pot in Dedza","Coffee and cheesecake in the pottery garden","The Kungoni Centre at Mua"]},"pins":{"mount-mulanje":["Likhubula Pools","Chambe Peak","Lichenya Hut"],"nyika-national-park":["Chisanga Falls","Nganda Hill","Lake Kaulime"],"majete-wildlife-reserve":["Kapichira Falls","Majete main entrance","Majete Camp Site"],"livingstonia":["Stone House Museum"],"nkhata-bay":["Chikale Beach"],"zomba-plateau":["Williams Falls","Emperor’s View"],"liwonde-national-park":["Chimwala Campsite"],"senga-bay":["Cool Runnings","Hanifa Restaurant"],"nkhotakota-wildlife-reserve":["Chisaka Falls"],"dedza-mountain":["Namzeze","Chentcherere shelter","Mphunzi rock art area"]}};
+          const expected={"cards":{"liwonde-national-park":["Chimwala Bush Camp","The quieter river safari","Choose your camp before you travel","Chinguni Campsite"],"mount-mulanje":["Likhubula pools and Chambe","Plan at the foot of the mountain"],"satemwa-thyolo-tea-estates":["Explore Satemwa by bicycle","Afternoon tea at Huntingdon House"],"nyika-national-park":["Chisanga Falls","Lake Kaulime and the highlands"],"majete-wildlife-reserve":["A safari across different habitats","Kapichira: confirm the viewpoint"],"livingstonia":["Behind the waterfall","From the garden to the table","Chitimba Camp"],"nkhata-bay":["Meet the makers at Butterfly Space","Paddle and meet a local honey maker","Makuzi Beach and Chintheche"],"zomba-plateau":["Williams Falls","A walk through the former capital"],"senga-bay":["Walk among Nankoma’s trees","Snorkel near Nakantenga","Dinner at the Bee-eater"],"nkhotakota-wildlife-reserve":["On the Bua with a guide","A different way to stay in the wilderness"],"dedza-mountain":["Make a pot in Dedza","Coffee and cheesecake in the pottery garden","The Kungoni Centre at Mua","Sleep in the highlands","Dedza Pottery & Lodge"]},"pins":{"mount-mulanje":["Likhubula Pools","Chambe Peak","Lichenya Hut"],"nyika-national-park":["Chisanga Falls","Nganda Hill","Lake Kaulime"],"majete-wildlife-reserve":["Kapichira Falls","Majete main entrance","Majete Camp Site"],"livingstonia":["Stone House Museum"],"nkhata-bay":["Chikale Beach"],"zomba-plateau":["Williams Falls","Emperor’s View"],"liwonde-national-park":["Chimwala Campsite"],"senga-bay":["Cool Runnings","Hanifa Restaurant"],"nkhotakota-wildlife-reserve":["Chisaka Falls"],"dedza-mountain":["Namzeze","Chentcherere shelter","Mphunzi rock art area"]}};
           const locked=['likoma-island','mangochi-boadzulu-island','cape-maclear'];
           const ids=[...locked,...Object.keys(expected.cards)];
           (async()=>{
