@@ -555,3 +555,12 @@ body[data-fm-gm-static] .fm-gm-legacy-page-header[data-fm-gm-empty-header] {disp
  body[data-fm-gm-static] .fm-gm-header-actions {gap:3px!important;font-size:10px}
  body[data-fm-gm-static] .fm-gm-static-header .fm-gm-brand img {width:70px}
 }
+
+/* National Top 10 only; no effect on existing locked routes or hero. */
+#app[data-fm-gm] .fm-gm-top10-card{display:flex;flex-direction:column;min-width:0;background:#fff;border:1px solid #e7e4dc}
+#app[data-fm-gm] .fm-gm-top10-card figure{margin:0;min-width:0}
+#app[data-fm-gm] .fm-gm-top10-card figure img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
+#app[data-fm-gm] .fm-gm-top10-card figcaption{font-size:10px;line-height:1.4;color:#686868;padding:6px 12px;overflow-wrap:anywhere}
+#app[data-fm-gm] .fm-gm-top10-card figcaption a{color:inherit}
+#app[data-fm-gm] .fm-gm-top10-card > a{flex:1;min-height:180px}
+#app[data-fm-gm] .fm-gm-top10-card .mg101-big{display:none}

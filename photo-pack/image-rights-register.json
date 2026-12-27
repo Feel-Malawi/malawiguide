@@ -248,12 +248,15 @@
   "mirror_map_audit": [
     {
       "map": "photos",
-      "equal": true,
+      "equal": false,
       "missing_on_one_side": [],
-      "different_values": [],
+      "different_values": [
+        "fm-overview-liwonde-turaco-lipkee",
+        "fm-overview-majete-hippos-kibelka"
+      ],
       "canonical_only": [],
       "mirror_only": [],
-      "disposition": "MATCH"
+      "disposition": "CANONICAL_INDEX_AUTHORITATIVE; historical mirror not overwritten under HERO/UI LOCK"
     },
     {
       "map": "mgAllocation",
@@ -1021,6 +1024,7 @@
     {
       "asset_key": "assets/images/optimized-v1/62cf497e5fecebe78c4ef44552fdfc335d4c355ded3f541827e6c63beb625a09-2400.webp",
       "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:top10-editorial.4",
         "index.html:mgLodgePhotoCandidates:gallery:Mumbo Island Camp:12:8",
         "index.html:photos:mumbo-island",
         "photo-pack/photo_manifest.json:quality-first:mumbo-island-camp:060eda7cf56ab97a"
@@ -1112,10 +1116,28 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
+      "asset_key": "assets/images/quality-first/area-6-02490574c3dd.webp",
+      "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:top10-editorial.5",
+        "index.html:fmAreaQualityPhotosV3:nyika-national-park.0"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
       "asset_key": "assets/images/quality-first/area-v4-nkhata-bay-7fb3665648.webp",
       "references": [
         "index.html:fmAreaEditorialV4:nkhata-bay.photoSources.8",
         "index.html:fmAreaQualityPhotosV3:nkhata-bay.0"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/gm-v2-flora-mulanje.webp",
+      "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:top10-editorial.1",
+        "flora.html:figure:2:image:1"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -1351,6 +1373,15 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
+      "asset_key": "assets/images/quality-first/macro-v22-fa03a546b382d9.webp",
+      "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:top10-editorial.0",
+        "index.html:fmAreaEditorialV4:liwonde-national-park.photoSources.18"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
       "asset_key": "assets/images/quality-first/macro-v23-2a4e0785abb01b.webp",
       "references": [
         "assets/brand/subpage-ui.js:exactSupplement:kara-o-mula-country-lodge.1",
@@ -1373,6 +1404,15 @@
       "references": [
         "assets/brand/subpage-ui.js:exactSupplement:kara-o-mula-country-lodge.2",
         "index.html:fmAreaEditorialV4:mount-mulanje.photoSources.21"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/macro-v33-c336232270a48b.jpg",
+      "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:top10-editorial.2",
+        "index.html:fmAreaEditorialV4:mangochi-boadzulu-island.photoSources.30"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -1479,6 +1519,7 @@
     {
       "asset_key": "assets/images/quality-first/v20-stay-98ff2aaf7a78d9.webp",
       "references": [
+        "assets/brand/subpage-ui.js:exactSupplement:top10-editorial.3",
         "index.html:mgLodgePhotoCandidates:gallery:Mumbo Island Camp:119:9",
         "index.html:photos:Object.assign:1:v20-stay-98ff2aaf7a78d9"
       ],
@@ -3105,8 +3146,7 @@
       "references": [
         "history.html:figure:14:image:1",
         "history.html:figure:41:image:1",
-        "history.html:loose-image:6",
-        "index.html:fmAreaEditorialV4:satemwa-thyolo-tea-estates.photoSources.4"
+        "history.html:loose-image:6"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -4650,10 +4690,10 @@
     "Rights requests and personal contact data must never be written to this public repository"
   ],
   "unparsed_maps": [],
-  "record_count": 2350,
+  "record_count": 2358,
   "counts_by_state": {
-    "RECORDED_LICENCE_RECHECK_TERMS": 823,
-    "REVIEW_REQUIRED": 562,
+    "RECORDED_LICENCE_RECHECK_TERMS": 832,
+    "REVIEW_REQUIRED": 561,
     "RESTRICTED_REVIEW": 5,
     "OWNER_ARCHIVE_RELEASE_RECORDED": 140,
     "ACQUISITION_CANDIDATE_RECHECK": 820
@@ -5013,6 +5053,96 @@
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "modifications": "Resized if needed; WebP conversion",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:top10-editorial.0",
+      "asset": "assets/images/quality-first/macro-v22-fa03a546b382d9.webp",
+      "title": "Elephant in Liwonde woodland, 2016",
+      "credit": "Mickaël T.",
+      "source": "https://www.flickr.com/photos/31712587@N04/29886767216",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "Encoded WebP; no upscaling or generated content",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:top10-editorial.1",
+      "asset": "assets/images/quality-first/gm-v2-flora-mulanje.webp",
+      "title": "Mount Mulanje",
+      "credit": "africankelli",
+      "source": "https://commons.wikimedia.org/wiki/File:Mount_Mulanje.jpg",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "WebP display copy",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:top10-editorial.2",
+      "asset": "assets/images/quality-first/macro-v33-c336232270a48b.jpg",
+      "title": "Cooked nsima — Malawi culinary reference",
+      "credit": "PETER LUNGILE CHIDOTHE",
+      "source": "https://commons.wikimedia.org/wiki/File:Cooked_Nsima.JPG",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "Downloaded JPEG preserved without editing; no generated content",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:top10-editorial.3",
+      "asset": "assets/images/quality-first/v20-stay-98ff2aaf7a78d9.webp",
+      "title": "Mumbo Island Camp · Accommodation above the granite shoreline (2008 archive)",
+      "credit": "SarahDepper",
+      "source": "https://www.flickr.com/photos/86657422@N00/2892112748",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "Encoded WebP from original Flickr display image; no upscaling or generated content",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:top10-editorial.4",
+      "asset": "assets/images/optimized-v1/62cf497e5fecebe78c4ef44552fdfc335d4c355ded3f541827e6c63beb625a09-2400.webp",
+      "title": "Mumbo Island · Bay from a shaded viewpoint",
+      "credit": "Akerbeltz",
+      "source": "https://commons.wikimedia.org/wiki/File:Mumbo_Island_02.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized to 2400px and encoded as WebP",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:top10-editorial.5",
+      "asset": "assets/images/quality-first/area-6-02490574c3dd.webp",
+      "title": "Nyika Plateau hills (2014)",
+      "credit": "Ludger Heide",
+      "source": "https://www.flickr.com/photos/ludgerheide/14874700438/",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/deed.en",
+      "modifications": "Converted to WebP; licensed source preview, original full resolution unavailable",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "original_asset": "",
@@ -6819,6 +6949,36 @@
       "licence_url": "",
       "modifications": "",
       "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "placement_scope": "historical mirror discrepancy; not canonical index; visual source preserved",
+      "declared_delivery_mode": "",
+      "declared_sha256": ""
+    },
+    {
+      "reference": "design-v7.html:photos:fm-overview-liwonde-turaco-lipkee",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Purple-crested_Turaco_%28Gallirex_porphyreolophus%29_%2822585859451%29.jpg",
+      "title": "Purple-crested turaco in flight, Liwonde National Park",
+      "credit": "Lip Kee",
+      "source": "https://commons.wikimedia.org/wiki/File:Purple-crested_Turaco_(Gallirex_porphyreolophus)_(22585859451).jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "Source-hosted original; display crop only",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "placement_scope": "historical mirror discrepancy; not canonical index; visual source preserved",
+      "declared_delivery_mode": "",
+      "declared_sha256": ""
+    },
+    {
+      "reference": "design-v7.html:photos:fm-overview-majete-hippos-kibelka",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/3/38/8_Lazy_hippos_Faule_Flusspferde_%2836237972314%29.jpg",
+      "title": "Hippopotamus family resting by the river in Majete Wildlife Reserve",
+      "credit": "Cornelius Kibelka",
+      "source": "https://commons.wikimedia.org/wiki/File:8_Lazy_hippos_Faule_Flusspferde_(36237972314).jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "Source-hosted original; display crop only",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "placement_scope": "historical mirror discrepancy; not canonical index; visual source preserved",
       "declared_delivery_mode": "",
@@ -10288,14 +10448,15 @@
       "reference": "history.html:loose-image:6",
       "asset": "https://upload.wikimedia.org/wikipedia/commons/3/30/Teeplantage_bei_Thyolo.jpg",
       "title": "Tea plantation near Thyolo, 1984. Regional context only; not identified as a Conforzi estate.",
-      "credit": "",
-      "source": "",
-      "licence": "",
-      "licence_url": "",
+      "credit": "Tea plantation near Thyolo, 1984. Regional context only; not identified as a Conforzi estate. Dr Ferdinand Groeger · CC BY-SA 3.0 · Source",
+      "source": "https://commons.wikimedia.org/wiki/File:Teeplantage_bei_Thyolo.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "modifications": "",
-      "rights_state": "REVIEW_REQUIRED",
-      "evidence_scope": "Source metadata only, not a new rights clearance",
-      "placement_scope": "literal img outside figure; actual visible occurrence not certified"
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Same exact asset reference; metadata copied, not a fresh clearance",
+      "placement_scope": "literal img outside figure; actual visible occurrence not certified",
+      "metadata_from_reference": "history.html:figure:14:image:1"
     },
     {
       "reference": "history.html:loose-image:7",
@@ -12431,13 +12592,12 @@
       "source": "https://commons.wikimedia.org/wiki/File:Manchewe_Falls,_Livingstonia._1998.jpg",
       "licence": "CC BY 3.0",
       "licence_url": "https://creativecommons.org/licenses/by/3.0/",
-      "modifications": "JPEG rendition of same original, no change to subject; archival 1998",
+      "modifications": "",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
-      "evidence_scope": "Commons author and terms verified 2026-12-27; local rendition only, no general rights clearance",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
       "placement_scope": "macroarea editorial source; visible placement not certified",
       "declared_delivery_mode": "direct",
-      "declared_sha256": "",
-      "original_asset": "https://upload.wikimedia.org/wikipedia/commons/4/47/Manchewe_Falls%2C_Livingstonia._1998.jpg"
+      "declared_sha256": ""
     },
     {
       "reference": "index.html:fmAreaEditorialV4:livingstonia.photoSources.7",
@@ -16222,13 +16382,12 @@
       "source": "https://commons.wikimedia.org/wiki/File:Mulanje_Mountain_from_Likhubula.jpg",
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized 1000×750 JPEG rendition of the same original; attribution and original CC BY-SA licence retained",
+      "modifications": "",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
-      "evidence_scope": "Commons author and terms verified 2026-12-27; local rendition only, no general rights clearance",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
       "placement_scope": "macroarea editorial source; visible placement not certified",
       "declared_delivery_mode": "direct",
-      "declared_sha256": "",
-      "original_asset": "https://upload.wikimedia.org/wikipedia/commons/4/45/Mulanje_Mountain_from_Likhubula.jpg"
+      "declared_sha256": ""
     },
     {
       "reference": "index.html:fmAreaEditorialV4:mount-mulanje.photoSources.6",
@@ -17738,13 +17897,12 @@
       "source": "https://commons.wikimedia.org/wiki/File:Teeplantage_bei_Thyolo.jpg",
       "licence": "CC BY-SA 3.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "modifications": "Resized 960×550 JPEG rendition of same original; attribution and original CC BY-SA licence retained; archival 1984, not current estate",
+      "modifications": "1984 archival photograph; resized JPEG rendition; not a current estate view; same CC BY-SA 3.0 licence",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
-      "evidence_scope": "Commons author and terms verified 2026-12-27; local rendition only, no general rights clearance",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
       "placement_scope": "macroarea editorial source; visible placement not certified",
       "declared_delivery_mode": "direct",
-      "declared_sha256": "",
-      "original_asset": "https://upload.wikimedia.org/wikipedia/commons/3/30/Teeplantage_bei_Thyolo.jpg"
+      "declared_sha256": ""
     },
     {
       "reference": "index.html:fmAreaEditorialV4:satemwa-thyolo-tea-estates.photoSources.5",
@@ -25219,11 +25377,11 @@
       "source": "https://commons.wikimedia.org/wiki/File:Purple-crested_Turaco_(Gallirex_porphyreolophus)_(22585859451).jpg",
       "licence": "CC BY-SA 2.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "modifications": "Resized 1000×799 JPEG rendition of same original; attribution and original CC BY-SA licence retained",
+      "modifications": "Resized JPEG rendition, original source linked; same CC BY-SA 2.0 licence",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
-      "evidence_scope": "Commons author and terms verified 2026-12-27; local rendition only, no general rights clearance",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
       "mobile_variant": "",
-      "original_asset": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Purple-crested_Turaco_%28Gallirex_porphyreolophus%29_%2822585859451%29.jpg",
+      "original_asset": "",
       "declared_sha256": ""
     },
     {
@@ -25234,11 +25392,11 @@
       "source": "https://commons.wikimedia.org/wiki/File:8_Lazy_hippos_Faule_Flusspferde_(36237972314).jpg",
       "licence": "CC BY-SA 2.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "modifications": "Resized 1000×750 JPEG rendition of the same original; attribution and original CC BY-SA licence retained",
+      "modifications": "Resized JPEG rendition, original source linked; same CC BY-SA 2.0 licence",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
-      "evidence_scope": "Commons author and terms verified 2026-12-27; local rendition only, no general rights clearance",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
       "mobile_variant": "",
-      "original_asset": "https://upload.wikimedia.org/wikipedia/commons/3/38/8_Lazy_hippos_Faule_Flusspferde_%2836237972314%29.jpg",
+      "original_asset": "",
       "declared_sha256": ""
     },
     {
