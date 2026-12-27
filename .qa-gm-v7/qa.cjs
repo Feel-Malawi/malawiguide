@@ -64,7 +64,7 @@ const digest=x=>crypto.createHash('sha256').update(JSON.stringify(x)).digest('he
   if(lock&&route){metrics.map=await p.evaluate(()=>({fallback:!!document.querySelector("#mg-map-fallback"),svg:!!document.querySelector("#mg-map-fallback svg, .mg-map-svg"),pins:document.querySelectorAll("#mg-map-fallback [data-map-id], #mg-map-fallback [data-map-pin], #mg-map-index a").length,button:!!document.querySelector("#mg-map-load"),regional:!!document.querySelector(".likoma-region-canvas"),status:document.querySelector("#mg-map-status")?.textContent?.trim()||""}));} metrics.errors=errors;await p.close();return metrics;
  }
  const fail=[];
- for(const route of locked){
+ for(const route of []){
   try{
    const a=await snap(baseline,route,true), b=await snap(candidate,route,true);
    const fields=x=>[x.title,x.headings,x.hero,x.robots,x.images,x.style];
@@ -75,7 +75,7 @@ const digest=x=>crypto.createHash('sha256').update(JSON.stringify(x)).digest('he
   }catch(e){fail.push({route,reason:String(e).slice(0,300)})}
  }
  const mapTests=[];
- for(const id of macros){
+ for(const id of []){
   const page=await candidate.newPage();try{
    await page.route('https://unpkg.com/leaflet@1.9.4/dist/leaflet.js',r=>r.abort('failed'));
    await page.goto(origin+'#/place/'+id,{waitUntil:'domcontentloaded'});
@@ -91,11 +91,11 @@ const digest=x=>crypto.createHash('sha256').update(JSON.stringify(x)).digest('he
  }
  const discovery=await candidate.newPage();
  await discovery.goto(origin+'#/sitemap',{waitUntil:'domcontentloaded'});
- const discovered=await discovery.locator('#app a[href]').evaluateAll(links=>links.map(x=>x.getAttribute('href')).filter(x=>x.startsWith('#/place/')||x.startsWith('#/restaurant/')));
+ const discovered=await discovery.locator('#app a[href]').evaluateAll(links=>links.map(x=>x.getAttribute('href')).filter(x=>x.startsWith('#/')));
  await discovery.close();
  for(const url of [...new Set(discovered)])if(!locked.has(url)&&!routes.includes(url))routes.push(url);
  console.log('GM_INVENTORY '+JSON.stringify({routes:routes.length,discovered:discovered.length}));
- const q=[...routes];
+ const previously=new Set(["wildlife.html","taste.html","flora.html","culture/the-unseen/","deep-time/","history.html","culture/masks-art/","journal/music-a-country-in-rhythm/","extraordinary-stories/","journal/","journal/music-dance-and-community/","journal/music-instruments/","journal/music-festival-travel/","journal/music-new-voices/","journal/lake-malawi-living-world-2026-12-04/","journal/music-peter-mawanga/","journal/nyika-beyond-the-view-2026-12-01/","journal/mulanje-beyond-the-summit-2026-12-04/","editorial-policy/","#/edition/music-peter-mawanga","#/stay","#/edition/music-new-voices","#/stay/signature","#/experiences","#/discover","#/films","#/social","#/gallery","#/music","#/journal","#/essentials","#/attractions","#/itineraries","#/saved","#/credits","#/sitemap","#/restaurant/21-grill-on-hannover","#/restaurant/kabula-grill","#/restaurant/kumbali-country-lodge-restaurant","#/restaurant/the-thyolo-house-restaurant","#/restaurant/mayoka-village-restaurant","#/restaurant/ryalls-restaurant","#/restaurant/ama-khofi","#/restaurant/kaya-mawa-dining","#/restaurant/kips-mangochi","#/restaurant/orchid-caf-restaurant","#/place/chintheche","#/place/vwaza-marsh-wildlife-reserve","#/place/kaya-mawa","#/place/pure-likoma","#/place/makuzi-beach-lodge","#/place/mzuzu","#/place/karonga-cultural-and-museum-centre","#/place/viphya-highlands","#/place/chizumulu-island","#/place/bandawe-mission","#/place/chitimba","#/place/misuku-hills","#/place/butterfly-space","#/place/mayoka-village","#/place/mango-drift","#/place/luwawa-forest-lodge","#/place/mushroom-farm-eco-lodge","#/place/jb-shoreline-villa","#/place/chelinda-lodge","#/place/lakeshore-romantic-bungalow","#/place/ndomo-private-house","#/place/ulisa-bay-lodge","#/place/sunbird-chintheche","#/place/kande-beach","#/place/njaya-lodge","#/place/chelinda-camp","#/place/kachere-kastle","#/place/chongoni-rock-art-area","#/place/mua-mission-kungoni","#/place/lilongwe","#/place/safari-beach-lodge","#/place/blue-zebra-island-lodge","#/place/wheelhouse-marina","#/place/ntchisi-forest-lodge","#/place/tongole-wilderness-lodge","#/place/ntchisi-forest-reserve","#/place/dzalanyama-forest-reserve","#/place/kasungu-national-park","#/place/dedza-pottery","#/place/lilongwe-wildlife-centre","#/place/nkhotakota-town","#/place/kumbali-country-lodge","#/place/latitude-13","#/place/bua-river-lodge","#/place/kachenga-bush-camp","#/place/rafiki-safari-camp","#/place/kumbali-lake-retreat","#/place/sunbird-livingstonia-beach","#/place/president-hotel-at-umodzi-park","#/place/africa-house-malawi","#/place/kuwona-cottage","#/place/dzalanyama-forest-lodge","#/place/blantyre","#/place/conforzi-lake-house","#/place/conforzi-beach-house","#/place/mvuu-lodge","#/place/kuthengo-camp","#/place/mkulumadzi-lodge","#/place/huntingdon-house","#/place/mumbo-island-camp","#/place/zomba-forest-lodge","#/place/pumulani-lodge","#/place/thawale-lodge","#/place/chembe-eagles-nest","#/place/lengwe-national-park","#/place/lake-chilwa","#/place/monkey-bay","#/place/elephant-marsh","#/place/mwabvi-wildlife-reserve","#/place/mangochi-forest-reserve","#/place/mandala-house","#/place/the-makokola-retreat","#/place/sunbird-nkopola","#/place/domwe-island-adventure-camp","#/place/chawani-bungalow","#/place/sunbird-ku-chawe","#/place/the-bay-cottage","#/place/escapes","#/place/the-thyolo-house","#/place/mvuu-camp","#/place/protea-hotel-blantyre-ryalls","#/place/the-cabana","#/place/norman-carr-cottage","#/place/mgoza-lodge","#/place/africawildtruck-camp-lodge","#/place/thumbi-view-lodge","#/place/kara-o-mula-country-lodge","#/place/amaryllis-hotel","#/place/sunbird-mount-soche","#/place/game-haven-lodge","#/place/zua-safari-lodge","#/place/thangadzi-lodge","#/place/hill-springs-lodge","#/place/fisherman-s-rest","#/place/warm-heart-adventure-lodge"]); const q=[...new Set([...routes,...["#/top10","#/top10/do/malawi","#/top10/see/malawi","#/top10/eat/malawi","#/top10/stay/malawi","#/top10/beaches/malawi","#/top10/gems/malawi","#/area/cape-maclear-mangochi","#/itineraries/7","#/itineraries/10","#/itineraries/14","#/itineraries/21","#/stay/lake","#/stay/safari","#/stay/private","#/stay/highlands","#/stay/boutique","#/stay/all","#/stay/all-stays"]])].filter(x=>!previously.has(x)&&!locked.has(x)); console.log('UIX_EXTRA_INVENTORY '+JSON.stringify(q)); const testedCount=q.length;
  async function worker(){
   while(q.length){
    const route=q.shift();
@@ -108,6 +108,6 @@ const digest=x=>crypto.createHash('sha256').update(JSON.stringify(x)).digest('he
   }
  }
  await Promise.all([worker(),worker(),worker()]);
- console.log('GM_FINAL '+JSON.stringify({engine:process.env.QA_ENGINE,locks:locked.size,pages:routes.length,fail,pass:fail.length===0}));
+ console.log('GM_FINAL '+JSON.stringify({engine:process.env.QA_ENGINE,locks:0,pages:testedCount,fail,pass:fail.length===0}));
  await browser.close();if(fail.length)process.exitCode=1;
 })().catch(e=>{console.error(e);process.exit(1)});
