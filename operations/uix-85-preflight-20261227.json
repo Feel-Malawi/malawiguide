@@ -1,0 +1,19 @@
+{
+  "event_id": "africa-guide-uix-85-preflight-20261227",
+  "project_id": "africa-guide",
+  "status": "CANDIDATE_ONLY",
+  "base_commit": "bf29dac476a465565906c665d0716d3828c182b8",
+  "candidate_commit": "54bec184684ee34c13d873041f40e212e0bf9b44",
+  "decision": "africa-guide-v7-subpage-ui-harmonization-owner-20261209",
+  "decision_gate": "PASS",
+  "budget": "EUR 0; GitHub organization Actions, Packages, Codespaces and Git LFS budget blocks verified USD 0",
+  "source_scope": [
+    "assets/brand/subpage-ui.css",
+    "assets/brand/subpage-ui.js"
+  ],
+  "project_gmail": "checked recent CI warnings; latest prior V7 failure superseded by run 52093079013",
+  "release": "HOLD_PENDING_BROWSER_REGRESSION",
+  "hq_projection": "NOT_VERIFIED",
+  "noindex": "existing source unchanged",
+  "timing_os": "HOLD unchanged"
+}
