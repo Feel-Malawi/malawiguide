@@ -1,0 +1,47 @@
+name: Golden Master V2 single-run regression
+on:
+  push:
+    branches: [qa/subpage-golden-master-v2-20261227]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+      - name: Verify and stage candidate
+        run: |
+          node .qa-gm-v2/apply-golden-master.mjs . /tmp/gm-candidate
+          node .qa-gm-v2/test-locks.mjs
+          python3 - <<'PY'
+          import json, pathlib, shutil
+          root=pathlib.Path('.')
+          stage=pathlib.Path('/tmp/gm-candidate')
+          manifest=json.loads((stage/'golden-master-source-check.json').read_text())
+          assert manifest['homeAndMacroSourceUnchanged']
+          for row in manifest['rows']:
+            if not row['changed']: continue
+            p=pathlib.Path(row['file'])
+            backup=pathlib.Path('/tmp/gm-baseline')/p
+            backup.parent.mkdir(parents=True,exist_ok=True)
+            shutil.copyfile(p,backup)
+            shutil.copyfile(stage/p,p)
+          PY
+      - name: Install official Playwright
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps ${{ matrix.browser }}
+      - name: Check committed source in desktop and iPhone profiles
+        env:
+          QA_ENGINE: ${{ matrix.browser }}
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/gm-server.log 2>&1 &
+          node .qa-gm-v2/qa.cjs

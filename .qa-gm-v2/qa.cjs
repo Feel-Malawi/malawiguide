@@ -1,0 +1,84 @@
+const {chromium,webkit,devices}=require('playwright');
+const fs=require('fs');
+const path=require('path');
+const crypto=require('crypto');
+const origin='http://127.0.0.1:8765/';
+const mobile=process.env.QA_ENGINE==='webkit';
+const profiles=mobile?{...devices['iPhone 16 Pro'],serviceWorkers:'block'}:{viewport:{width:1363,height:936},serviceWorkers:'block'};
+const macros=['likoma-island','nkhata-bay','nyika-national-park','livingstonia','senga-bay','nkhotakota-wildlife-reserve','dedza-mountain','cape-maclear','mangochi-boadzulu-island','liwonde-national-park','majete-wildlife-reserve','mount-mulanje','zomba-plateau','satemwa-thyolo-tea-estates'];
+const changed=Object.keys(JSON.parse(fs.readFileSync('.qa-gm-v2/baseline-shas.json','utf8'))).filter(x=>x!=='index.html');
+const sitemap=fs.readFileSync('sitemap.xml','utf8');
+const urls=[...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]).map(u=>{const x=new URL(u);return x.pathname.replace(/^\//,'')+x.hash;});
+const locked=new Set(['',...macros.map(id=>'#/place/'+id)]);
+const routes=[...new Set([...urls.filter(x=>!locked.has(x)),...changed.filter(x=>x.endsWith('.html')).map(x=>x.replace(/index\.html$/,'')),'#/stay','#/stay/signature','#/discover','#/experiences','#/gallery','#/films','#/social','#/music','#/journal','#/essentials','#/attractions','#/itineraries','#/saved','#/credits','#/sitemap'])].filter(Boolean);
+const digest=x=>crypto.createHash('sha256').update(JSON.stringify(x)).digest('hex');
+(async()=>{
+ const browser=await (mobile?webkit:chromium).launch({headless:true});
+ const candidate=await browser.newContext(profiles),baseline=await browser.newContext(profiles);
+ // Baseline receives exactly the original versions of the changed files; all other checkout assets are shared.
+ await baseline.route(origin+'**/*',async r=>{
+  const u=new URL(r.request().url()),p=u.pathname.replace(/^\//,'');
+  const actual=p.endsWith('/')?p+'index.html':p;
+  if(changed.includes(actual)){
+   const mime=actual.endsWith('.css')?'text/css':actual.endsWith('.js')?'application/javascript':'text/html';
+   return r.fulfill({path:path.join('/tmp/gm-baseline',actual),contentType:mime});
+  }
+  return r.continue();
+ });
+ async function snap(ctx,route,lock=false){
+  const p=await ctx.newPage(),errors=[];
+  p.on('pageerror',e=>errors.push(String(e.message)));
+  await p.goto(origin+route,{waitUntil:'domcontentloaded',timeout:30000});
+  if(route.startsWith('#/place/'))await p.locator('#app h1').first().waitFor({state:'attached',timeout:15000});
+  else if(route.startsWith('#/'))await p.locator('#app').waitFor({state:'attached',timeout:15000});
+  await p.waitForTimeout(140);if(lock)await p.evaluate(async()=>{await Promise.race([document.fonts.ready,new Promise(r=>setTimeout(r,1500))]);});
+  const metrics=await p.evaluate(({lock})=>{
+   const root=document.querySelector('#app')||document.querySelector('main')||document.body;
+   const box=(e)=>{const a=e.getBoundingClientRect(),s=getComputedStyle(e);return [Math.round(a.x),Math.round(a.y),Math.round(a.width),Math.round(a.height),s.fontFamily,s.fontSize,s.color,s.backgroundColor,s.display]};
+   const images=[...root.querySelectorAll('img[src]')].map(i=>[i.getAttribute('src'),i.getAttribute('alt')]);
+   const gal=[...root.querySelectorAll('.fm-gm-gallery')];
+   return {title:root.querySelector('h1')?.textContent.trim()??document.title,headings:[...root.querySelectorAll('h1,h2,h3')].map(x=>x.textContent.trim()),marker:root.dataset.fmGm||document.body.dataset.fmGmStatic||null,images,photoCount:images.length,galleries:gal.length,tiles:gal.reduce((n,g)=>n+g.children.length,0),multiImageTiles:gal.flatMap(g=>[...g.children]).filter(t=>t.querySelectorAll('.fm-gm-frame img').length!==1).length,robots:document.querySelector('meta[name=robots]')?.content||'',overflow:document.documentElement.scrollWidth>innerWidth+2,view:innerWidth,style:lock?[...root.querySelectorAll('h1,h2,h3,figure,img,section,p')].slice(0,120).map(e=>[e.tagName,e.textContent.trim().slice(0,100),box(e)]):[],hero:root.querySelector('.area-hero img,.mg7-home img,[data-placement$="/article-hero"] img')?.getAttribute('src')||null};
+  },{lock});
+  if(!lock&&metrics.galleries){
+   try {
+    const button=p.locator('.fm-gm-gallery .fm-gm-open').first();await button.click({timeout:3000});
+    const dialog=p.locator('dialog.fm-gm-dialog[open]');await dialog.waitFor({state:'visible',timeout:3000});
+    let before=await dialog.locator('[data-gm-count]').textContent();await dialog.locator('[data-gm-next]').click({timeout:3000});
+    let after=await dialog.locator('[data-gm-count]').textContent();await dialog.locator('[data-gm-close]').click({timeout:3000});
+    metrics.lightbox=before!==after&&await dialog.count()===0;
+   } catch(e){metrics.lightbox=false;metrics.lightboxError=String(e).slice(0,250)}
+  }
+  metrics.errors=errors;await p.close();return metrics;
+ }
+ const fail=[];
+ for(const route of locked){
+  try{
+   const a=await snap(baseline,route,true), b=await snap(candidate,route,true);
+   const fields=x=>[x.title,x.headings,x.hero,x.robots,x.images,x.style];
+   const same=digest(fields(a))===digest(fields(b))&&!b.marker;
+   console.log('GM_LOCK '+JSON.stringify({route:route||'home',same,baselineImages:a.photoCount,candidateImages:b.photoCount,baselineViewport:a.view,candidateViewport:b.view,baselineOverflow:a.overflow,candidateOverflow:b.overflow,baselineErrors:a.errors,candidateErrors:b.errors}));
+   if(!same)fail.push({route,reason:'locked visual/computed fingerprint changed'});
+  }catch(e){fail.push({route,reason:String(e).slice(0,300)})}
+ }
+ const discovery=await candidate.newPage();
+ await discovery.goto(origin+'#/sitemap',{waitUntil:'domcontentloaded'});
+ const discovered=await discovery.locator('#app a[href]').evaluateAll(links=>links.map(x=>x.getAttribute('href')).filter(x=>x.startsWith('#/place/')||x.startsWith('#/restaurant/')));
+ await discovery.close();
+ for(const url of [...new Set(discovered)])if(!locked.has(url)&&!routes.includes(url))routes.push(url);
+ console.log('GM_INVENTORY '+JSON.stringify({routes:routes.length,discovered:discovered.length}));
+ const q=[...routes];
+ async function worker(){
+  while(q.length){
+   const route=q.shift();
+   try {
+    const b=await snap(candidate,route);
+    const ok=!!b.title&&b.robots.includes('noindex')&&!b.overflow&&b.errors.length===0&&b.multiImageTiles===0&&b.lightbox!==false;
+    console.log('GM_PAGE '+JSON.stringify({route,title:b.title,marker:b.marker,photos:b.photoCount,galleries:b.galleries,tiles:b.tiles,overflow:b.overflow,robots:b.robots,view:b.view,errors:b.errors,lightbox:b.lightbox,lightboxError:b.lightboxError,pass:ok}));
+    if(!ok)fail.push({route,reason:'candidate check failed'});
+   }catch(e){fail.push({route,reason:String(e).slice(0,300)})}
+  }
+ }
+ await Promise.all([worker(),worker(),worker()]);
+ console.log('GM_FINAL '+JSON.stringify({engine:process.env.QA_ENGINE,locks:locked.size,pages:routes.length,fail,pass:fail.length===0}));
+ await browser.close();if(fail.length)process.exitCode=1;
+})().catch(e=>{console.error(e);process.exit(1)});
