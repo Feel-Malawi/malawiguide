@@ -1,0 +1,74 @@
+name: UIX 8.5 existing Golden Master regression — body image transport
+on:
+  push:
+    branches: [qa/uix85-body-local-20261228]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - name: Confirm exact source-only change and regenerate existing inventory
+        run: |
+          git diff --exit-code 14afce3e021900b0afa000796a090e51ada2e121 HEAD -- index.html design-v7.html assets/brand/ live/ journal/
+          python - <<'PY'
+          import json,re,subprocess,pathlib
+          mapping=json.loads("{\"deep-time/index.html\":{\"https://upload.wikimedia.org/wikipedia/commons/d/de/Nyika_typical.jpg\":\"assets/images/quality-first/macro-v14-1ec402028cea96.webp\",\"https://upload.wikimedia.org/wikipedia/commons/6/60/Mount_Mulanje.jpg\":\"assets/images/quality-first/gm-v2-flora-mulanje.webp\",\"https://upload.wikimedia.org/wikipedia/commons/2/2a/Chongoni_rock_art.jpg\":\"assets/images/quality-first/hybrid-v11-read-the-paintings-with-a-guide-1a210c10.webp\",\"https://upload.wikimedia.org/wikipedia/commons/1/1a/Chongoni_Rock-Art_Area-110124.jpg\":\"assets/images/quality-first/hybrid-the-paintings-and-the-living-landscape-4d61237d.webp\"},\"history.html\":{\"https://upload.wikimedia.org/wikipedia/commons/3/30/Teeplantage_bei_Thyolo.jpg\":\"assets/images/quality-first/thyolo-tea-groeger-cc-by-sa-3.jpg\",\"https://upload.wikimedia.org/wikipedia/commons/c/c6/%22Old_Mission_Station%2C_Bandawe%2C_Livingstonia%22%2C_Malawi%2C_ca.1910_%28imp-cswc-GB-237-CSWC47-LS4-1-003%29.jpg\":\"assets/images/optimized-v1/4df47850cf61113677d311be48304461608376f6e923f85b1d55c7bfcddd60e9-2400.webp\"},\"extraordinary-stories/index.html\":{\"https://upload.wikimedia.org/wikipedia/commons/c/ce/Mulanje_View_at_Phalombe_01.jpg\":\"assets/images/quality-first/macro-v15-abb72eceee268d.webp\",\"https://upload.wikimedia.org/wikipedia/commons/4/4b/Likoma_Island_Cathedral_-_Malawi.jpg\":\"assets/images/likoma-v3/likoma-island-cathedral-malawi.webp\",\"https://upload.wikimedia.org/wikipedia/commons/6/60/Mount_Mulanje.jpg\":\"assets/images/quality-first/gm-v2-flora-mulanje.webp\",\"https://upload.wikimedia.org/wikipedia/commons/f/fc/Elephant_at_Majete_wildlife_reserve.jpg\":\"assets/images/optimized-v1/f5d67302a0f938b378084387dcf1a0a9b6d5d00119ca470ff3a5c915ef4b3c09-1600.webp\",\"https://upload.wikimedia.org/wikipedia/commons/9/90/Ilala_on_malawi_lake.jpg\":\"assets/images/commons-originals/bf44360bab8a2f8c95c5034f29f718103d5e016afd2566027fc6b9021b6b6c10.jpg\"}}")
+          for path,repl in mapping.items():
+              baseline=subprocess.check_output(['git','show','14afce3e021900b0afa000796a090e51ada2e121:'+path]).decode()
+              actual=pathlib.Path(path).read_text()
+              restored=actual
+              for old,new in repl.items():
+                  assert pathlib.Path(new).is_file(), new
+                  restored=restored.replace('src="/'+new+'" data-original-src="'+old+'"','src="'+old+'"')
+              assert restored==baseline,path
+          PY
+          python tools/build_image_rights_registry.py --write
+          python tools/build_image_rights_registry.py --check
+      - name: Save regenerated canonical registry
+        if: matrix.browser == 'chromium'
+        uses: actions/upload-artifact@v4
+        with:
+          name: uix-body-local-rights-20261228
+          path: photo-pack/image-rights-register.json
+          retention-days: 1
+      - name: Install existing Playwright QA browser
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps ${{ matrix.browser }}
+      - name: Check three changed routes and actual first-party image decoding
+        env:
+          QA_ENGINE: ${{ matrix.browser }}
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/gm-server.log 2>&1 &
+          node <<'JS'
+          const {chromium,webkit}=require('playwright');
+          const routes={"deep-time/index.html":["/assets/images/quality-first/macro-v14-1ec402028cea96.webp","/assets/images/quality-first/gm-v2-flora-mulanje.webp","/assets/images/quality-first/hybrid-v11-read-the-paintings-with-a-guide-1a210c10.webp","/assets/images/quality-first/hybrid-the-paintings-and-the-living-landscape-4d61237d.webp"],"history.html":["/assets/images/quality-first/thyolo-tea-groeger-cc-by-sa-3.jpg","/assets/images/optimized-v1/4df47850cf61113677d311be48304461608376f6e923f85b1d55c7bfcddd60e9-2400.webp"],"extraordinary-stories/index.html":["/assets/images/quality-first/macro-v15-abb72eceee268d.webp","/assets/images/likoma-v3/likoma-island-cathedral-malawi.webp","/assets/images/quality-first/gm-v2-flora-mulanje.webp","/assets/images/optimized-v1/f5d67302a0f938b378084387dcf1a0a9b6d5d00119ca470ff3a5c915ef4b3c09-1600.webp","/assets/images/commons-originals/bf44360bab8a2f8c95c5034f29f718103d5e016afd2566027fc6b9021b6b6c10.jpg"]};
+          (async()=>{
+            const engine=process.env.QA_ENGINE;
+            const browser=await ({chromium,webkit})[engine].launch();
+            const ctx=await browser.newContext({viewport:engine==='webkit'?{width:402,height:874}:{width:1363,height:900},isMobile:engine==='webkit',hasTouch:engine==='webkit'});
+            for (const [file,assets] of Object.entries(routes)){
+              const page=await ctx.newPage();
+              const response=await page.goto('http://127.0.0.1:8765/'+file,{waitUntil:'domcontentloaded'});
+              if(response.status()!==200)throw Error(file+' status '+response.status());
+              const result=await page.evaluate(async assets=>{
+                const images=await Promise.all(assets.map(src=>new Promise(resolve=>{const img=new Image();img.onload=()=>resolve({src,ok:img.naturalWidth>0,width:img.naturalWidth});img.onerror=()=>resolve({src,ok:false});img.src=src;})));
+                return {images,robots:document.querySelector('meta[name=robots]')?.content,overflow:document.documentElement.scrollWidth>innerWidth};
+              },assets);
+              console.log(JSON.stringify({file,engine,...result}));
+              if(result.images.some(x=>!x.ok)||!result.robots?.includes('noindex')||result.overflow)throw Error(file+' failed');
+              await page.close();
+            }
+            await browser.close();
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
