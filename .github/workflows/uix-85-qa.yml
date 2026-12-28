@@ -1,0 +1,78 @@
+name: UIX 8.5 QA
+on:
+  push:
+    branches: [qa/uix85-single-gallery-20261228]
+permissions:
+  contents: read
+jobs:
+  gallery:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      matrix:
+        browser: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: |
+          node --check assets/brand/subpage-ui.js
+          git show e5cfcbf46e30dc4e31251520ae5c787a43b70f2b:assets/brand/subpage-ui.js > /tmp/old.js
+          git diff --stat e5cfcbf46e30dc4e31251520ae5c787a43b70f2b HEAD
+      - run: |
+          pip install playwright
+          playwright install --with-deps ${{ matrix.browser }}
+      - run: |
+          python -m http.server 8000 >/tmp/http.log 2>&1 &
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          import json, time
+          time.sleep(2)
+          browser_name = '${{ matrix.browser }}'
+          with sync_playwright() as p:
+              browser = getattr(p,browser_name).launch()
+              opts = {'viewport': {'width': 390 if browser_name=='webkit' else 1440, 'height': 844 if browser_name=='webkit' else 960}}
+              if browser_name=='webkit': opts.update({'is_mobile':True,'has_touch':True,'device_scale_factor':3})
+              old = browser.new_context(**opts)
+              old.route('**/assets/brand/subpage-ui.js*',lambda r:r.fulfill(path='/tmp/old.js',content_type='application/javascript'))
+              new = browser.new_context(**opts)
+              pages=[old.new_page(),new.new_page()]
+              for page in pages:
+                  page.goto('http://127.0.0.1:8000/extraordinary-stories/',wait_until='domcontentloaded')
+                  page.locator('.fm-gm-gallery').first.wait_for(state='attached',timeout=20000)
+              a,b=pages
+              selector='.photo-gallery'
+              data=lambda page:page.locator(selector).evaluate_all("(gs)=>gs.map(g=>({src:[...g.querySelectorAll('img')].map(i=>i.getAttribute('src')),caption:[...g.querySelectorAll('figcaption')].map(c=>c.textContent.trim()),links:[...g.querySelectorAll('figcaption a')].map(a=>a.getAttribute('href'))}))")
+              assert data(a)==data(b),'Photo/credits changed'
+              single=b.locator('.photo-gallery.fm-gm-gallery').evaluate_all("(gs)=>gs.filter(g=>g.querySelectorAll('img').length===1).length")
+              assert single==17,single
+              assert b.locator('.photo-gallery.fm-gm-gallery').count()==27
+              assert a.locator('.photo-gallery.fm-gm-gallery').count()==10
+              assert b.locator('meta[name=robots]').get_attribute('content').find('noindex')>=0
+              assert b.evaluate('document.documentElement.scrollWidth <= innerWidth+2')
+              clicked=False
+              for id in ['story-06','story-10','story-03','story-05','story-08']:
+                  g=b.locator('#'+id+' .photo-gallery')
+                  if not g.count(): continue
+                  img=g.locator('img').first
+                  img.scroll_into_view_if_needed()
+                  try: img.evaluate("(i)=>i.decode()",timeout=5000)
+                  except Exception: continue
+                  btn=g.locator('.fm-gm-open').first
+                  if not btn.is_visible(): continue
+                  src=img.evaluate('i=>i.currentSrc||i.src')
+                  btn.click()
+                  d=b.locator('dialog.fm-gm-dialog')
+                  assert d.evaluate('d=>d.open')
+                  assert d.locator('[data-gm-count]').inner_text()=='1 / 1'
+                  assert d.locator('[data-gm-prev]').is_disabled() and d.locator('[data-gm-next]').is_disabled()
+                  assert d.locator('[data-gm-image]').evaluate('i=>i.src')==src
+                  assert d.locator('.fm-gm-dialog-credit').inner_text().strip()
+                  d.locator('[data-gm-close]').click()
+                  assert not d.evaluate('d=>d.open')
+                  clicked=True
+                  break
+              assert clicked,'No usable singleton could be opened'
+              print(json.dumps({'browser':browser_name,'gallery_before':10,'gallery_after':27,'singleton':17,'source_and_credits_unchanged':True,'dialog_test':clicked,'noindex':True}))
+              browser.close()
+          PY
