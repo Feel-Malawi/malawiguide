@@ -1,0 +1,169 @@
+{
+  "project_id": "africa-guide",
+  "kind": "FINAL_SPRINT_1_1_INCREMENTAL_HYBRID_DETAIL_GALLERIES",
+  "state": "PARTIAL_PUBLISHED",
+  "release": "11739e002fb28539b0fdfea1c5890b8195168758",
+  "previous_checkpoint": "operations/2026-12-28-final-sprint-1-1-42cf7c13.json",
+  "publication": {
+    "url": "https://feelmalawi.com/",
+    "pr": 5,
+    "photo_merge": "a61ae33053a09526c8fe8332fafa8d576c9be51e",
+    "pages_run": 52359153001,
+    "conclusion": "success",
+    "cache_revision": "11739e002fb28539b0fdfea1c5890b8195168758",
+    "cache_pages_run": 52359552279,
+    "cache_conclusion": "success",
+    "live_route": "https://feelmalawi.com/#/restaurant/kaya-mawa-dining",
+    "live_manual": "After cache version change, live desktop displayed 8 gallery references, opened first 1500px photo with correct source and unresolved rights, next second 1498px photo, noindex retained."
+  },
+  "qa": {
+    "run": 52359332504,
+    "qa_commit": "33da3ac8c550a27befa35be7632bd36c96478c90",
+    "scope": "12 changed routes, 48 new references; previous 212-route full technical baseline remains historical, not re-certified for this release.",
+    "desktop": {
+      "engine": "Chromium",
+      "technical_pass": 12,
+      "total": 12,
+      "loaded": 48,
+      "lightbox_pass": 12,
+      "captioned": 48,
+      "source_linked": 48
+    },
+    "mobile": {
+      "engine": "WebKit iPhone 16 Pro emulation (not physical iPhone)",
+      "technical_pass": 12,
+      "total": 12,
+      "loaded": 48,
+      "lightbox_pass": 12,
+      "captioned": 48,
+      "source_linked": 48
+    },
+    "registry": {
+      "generator": "tools/build_image_rights_registry.py --write and --check; node --check",
+      "record_count": 2508,
+      "prior_stale_records_reconciled": 5,
+      "new_reference_records": 48,
+      "sha": "aefff143a9d4c4554b2aa2919f6230121d2b46b8",
+      "unparsed_maps": []
+    },
+    "visual_target": "8.5/10 per route NOT_CERTIFIED; technical pass is not aesthetic score."
+  },
+  "photography": {
+    "source_hosted_references": 48,
+    "updated_stays": 8,
+    "updated_restaurants": 4,
+    "body_gallery_only": true,
+    "remaining_zero_image_stays": [
+      "JB Shoreline Villa",
+      "Lakeshore Romantic Bungalow",
+      "Latitude 13",
+      "President Hotel at Umodzi Park",
+      "Norman Carr Cottage",
+      "Amaryllis Hotel"
+    ],
+    "remaining_zero_image_restaurants": [
+      "21 Grill on Hannover",
+      "The Thyolo House Restaurant",
+      "Ryalls Restaurant",
+      "Ama Khofi",
+      "Kips Mangochi",
+      "Orchid Café & Restaurant"
+    ],
+    "remaining_partial_coverage": "open",
+    "reason": "Original source availability, exact-venue proof or identified terms restrictions; no additional requests authorized. No new binaries; no third-party permissions inferred. Existing fallback remains for unavailable images.",
+    "routes": [
+      {
+        "id": "sunbird-chintheche",
+        "images": 4,
+        "source": "https://www.sunbirdmalawi.com/hotels/sunbird-chintheche.html"
+      },
+      {
+        "id": "sunbird-mount-soche",
+        "images": 5,
+        "source": "https://www.sunbirdmalawi.com/hotels/sunbird-mount-soche.html"
+      },
+      {
+        "id": "kachere-kastle",
+        "images": 5,
+        "source": "https://www.kacherekastle.com/rooms-rates"
+      },
+      {
+        "id": "kumbali-country-lodge",
+        "images": 3,
+        "source": "https://www.kumbali.com/kcl-accommodation"
+      },
+      {
+        "id": "africa-house-malawi",
+        "images": 3,
+        "source": "https://www.africahousemalawi.com/rooms"
+      },
+      {
+        "id": "game-haven-lodge",
+        "images": 4,
+        "source": "https://gamehavenmw.com/the-lodge/"
+      },
+      {
+        "id": "thangadzi-lodge",
+        "images": 1,
+        "source": "https://www.shirevalleyconservation.com/thangadzi-lodge-your-stay"
+      },
+      {
+        "id": "fisherman-s-rest",
+        "images": 5,
+        "source": "https://fishermansrest.net/accommodation/the-lodge/"
+      },
+      {
+        "id": "kabula-grill",
+        "images": 4,
+        "source": "https://www.casamiamw.com/restaurant"
+      },
+      {
+        "id": "kumbali-country-lodge-restaurant",
+        "images": 2,
+        "source": "https://www.kumbali.com/restaurant"
+      },
+      {
+        "id": "mayoka-village-restaurant",
+        "images": 4,
+        "source": "https://www.mayokavillagebeachlodge.com/restaurant-bar"
+      },
+      {
+        "id": "kaya-mawa-dining",
+        "images": 8,
+        "source": "https://greensafaris.com/galleries/kayamawa-lodge/kaya-mawa-dining"
+      }
+    ],
+    "blocked": [
+      "Airbnb-only villas and Marriott-only restaurant source restrictions",
+      "Thyolo House express source terms",
+      "Latitude 13 site robot challenge",
+      "President Hotel, Norman Carr, Amaryllis, Ama Khofi, Kips Mangochi exact reliable alternative not verified",
+      "Orchid identity/status not verified"
+    ]
+  },
+  "locks": {
+    "HERO_LOCK": "unchanged",
+    "UI_LOCK": "existing gallery component and styling reused, no CSS or hero changes",
+    "noindex": "confirmed on all 12 changed routes in both engines and manual live",
+    "timing_os": "HOLD unchanged",
+    "cape_maclear": "unchanged"
+  },
+  "budget": {
+    "reported_org_net_USD": 0,
+    "reported_personal_net_USD": 0,
+    "org_hard_stop_budgets_zero": 4,
+    "org_reported_linux_minutes": 2071,
+    "personal_reported_linux_minutes": 1060,
+    "paid_resources_created": 0
+  },
+  "gmail": {
+    "checked_correct_accounts": true,
+    "project_recent_technical_alert_matches": 0,
+    "hq_historical_alert": "Dec 26 historical run 9a1f734 failure superseded by successful reconciliation before sprint"
+  },
+  "next": [
+    "Recover remaining exact usable photos under unchanged scope; no new requests.",
+    "Complete visual scoring and partial-photo gaps while respecting locks.",
+    "Mirror checkpoint via canonical AI.HQ event and existing personal Neon workflow."
+  ]
+}
