@@ -15,14 +15,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 81f5ecfd75f8c9177535c39f326d9b15baf87d27
+          ref: c54a5db15896ae948afa77a8e76cff10e90fc356
           persist-credentials: false
           fetch-depth: 1
       - name: Fetch exact release baseline
         run: |
-          git fetch --depth=1 origin 71a27557e4e7abe0e8db3eb878bf651387a92cd6
+          git fetch --depth=1 origin 8a3ea8b9315cd8f49ff0b6437268f3939489e678
           git show FETCH_HEAD:index.html > baseline-qa.html
-          test "$(git hash-object index.html)" = f68593bf540df12a4e264d0d25edf018c02cccc5
+          test "$(git hash-object index.html)" = 9db813cfb7fe67573b20df4bb3537ea4f4ff846d
       - name: Install official Playwright
         run: |
           npm install --no-save playwright
