@@ -15,14 +15,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 668cc95cac40ac0d2cbcb44a3c58040471ca1d93
+          ref: 458611b0c88f29fab4a1464e9217580d034e13ce
           persist-credentials: false
           fetch-depth: 1
       - name: Fetch exact release baseline
         run: |
-          git fetch --depth=1 origin 9f3549d930f12e385e6309eac106c4c0015a28c9
+          git fetch --depth=1 origin 8227c9d66af2c5d1a61bb747244ecd7dcd394799
           git show FETCH_HEAD:index.html > baseline-qa.html
-          test "$(git hash-object index.html)" = 4dc098d8df1515c03fd6acdd2c60576f7007f213
+          test "$(git hash-object index.html)" = 232deaed21e724cb1646baf293121af3a491fe23
       - name: Install official Playwright
         run: |
           npm install --no-save playwright
@@ -34,7 +34,7 @@ jobs:
           python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/fm-qa-server.log 2>&1 &
           cat > qa.cjs <<'JS'
           const {chromium,webkit,devices}=require('playwright');
-          const expected={"cards":{"liwonde-national-park":["Hippos of the Shire","Chimwala Bush Camp","The quieter river safari","Choose your camp before you travel","Chinguni Campsite"],"mount-mulanje":["Likhubula pools and Chambe","Plan at the foot of the mountain"],"satemwa-thyolo-tea-estates":["Explore Satemwa by bicycle","Afternoon tea at Huntingdon House"],"nyika-national-park":["Chisanga Falls","Lake Kaulime and the highlands"],"majete-wildlife-reserve":["A safari across different habitats","Kapichira: confirm the viewpoint"],"livingstonia":["Behind the waterfall","From the garden to the table","Chitimba Camp"],"nkhata-bay":["Meet the makers at Butterfly Space","Paddle and meet a local honey maker","Makuzi Beach and Chintheche"],"zomba-plateau":["Williams Falls","A walk through the former capital"],"senga-bay":["Walk among Nankoma’s trees","Snorkel near Nakantenga","Dinner at the Bee-eater"],"nkhotakota-wildlife-reserve":["On the Bua with a guide","A different way to stay in the wilderness"],"dedza-mountain":["Make a pot in Dedza","Coffee and cheesecake in the pottery garden","The Kungoni Centre at Mua","Sleep in the highlands","Dedza Pottery & Lodge"]},"pins":{"mount-mulanje":["Likhubula Pools","Chambe Peak","Lichenya Hut"],"nyika-national-park":["Chisanga Falls","Nganda Hill","Lake Kaulime"],"majete-wildlife-reserve":["Kapichira Falls","Majete main entrance","Majete Camp Site"],"livingstonia":["Stone House Museum"],"nkhata-bay":["Chikale Beach"],"zomba-plateau":["Williams Falls","Emperor’s View"],"liwonde-national-park":["Chimwala Campsite"],"senga-bay":["Cool Runnings","Hanifa Restaurant"],"nkhotakota-wildlife-reserve":["Chisaka Falls"],"dedza-mountain":["Namzeze","Chentcherere shelter","Mphunzi rock art area"]}};
+          const expected={"cards":{"liwonde-national-park":["Hippos of the Shire","The architecture of Mvuu Camp","The people behind recovery","Chimwala Bush Camp","The quieter river safari","Choose your camp before you travel","Chinguni Campsite"],"mount-mulanje":["Likhubula pools and Chambe","Plan at the foot of the mountain"],"satemwa-thyolo-tea-estates":["Explore Satemwa by bicycle","Malawi’s specialty coffee","The importance of trees","Afternoon tea at Huntingdon House"],"nyika-national-park":["Chisanga Falls","Lake Kaulime and the highlands"],"majete-wildlife-reserve":["A safari across different habitats","Kapichira: confirm the viewpoint"],"livingstonia":["Behind the waterfall","From the garden to the table","Chitimba Camp"],"nkhata-bay":["Meet the makers at Butterfly Space","Paddle and meet a local honey maker","Makuzi Beach and Chintheche"],"zomba-plateau":["Williams Falls","A walk through the former capital"],"senga-bay":["Walk among Nankoma’s trees","Snorkel near Nakantenga","Dinner at the Bee-eater"],"nkhotakota-wildlife-reserve":["On the Bua with a guide","A different way to stay in the wilderness"],"dedza-mountain":["Make a pot in Dedza","Coffee and cheesecake in the pottery garden","The Kungoni Centre at Mua","Sleep in the highlands","Dedza Pottery & Lodge"]},"pins":{"mount-mulanje":["Likhubula Pools","Chambe Peak","Lichenya Hut"],"nyika-national-park":["Chisanga Falls","Nganda Hill","Lake Kaulime"],"majete-wildlife-reserve":["Kapichira Falls","Majete main entrance","Majete Camp Site"],"livingstonia":["Stone House Museum"],"nkhata-bay":["Chikale Beach"],"zomba-plateau":["Williams Falls","Emperor’s View"],"liwonde-national-park":["Chimwala Campsite"],"senga-bay":["Cool Runnings","Hanifa Restaurant"],"nkhotakota-wildlife-reserve":["Chisaka Falls"],"dedza-mountain":["Namzeze","Chentcherere shelter","Mphunzi rock art area"]}};
           const locked=['likoma-island','mangochi-boadzulu-island','cape-maclear'];
           const ids=['liwonde-national-park','satemwa-thyolo-tea-estates','mount-mulanje'];
           (async()=>{
@@ -59,7 +59,7 @@ jobs:
                 const root=id?document.querySelector('[data-area-id="'+id+'"]'):document.querySelector('#app')||document.body;
                 const g=root.querySelector('#area-overview .likoma-direct-gallery'),ims=[...g?.querySelectorAll('img')||[]];
                 const files=ims.map(i=>i.getAttribute('src')),all=[...root.querySelectorAll('img[src]')].filter(i=>i.getBoundingClientRect().width>0);
-                return {id,title:root.querySelector('h1')?.textContent.trim(),headings:[...root.querySelectorAll('h1,h2,h3')].map(e=>e.textContent.trim()),hero:root.querySelector('.area-hero img,[data-placement$="/article-hero"] img')?.getAttribute('src')||null,placements:[...root.querySelectorAll('figure[data-placement] img')].map(i=>[i.closest('figure').dataset.placement,i.getAttribute('src')]),gallery:ims.length,duplicates:files.length-new Set(files).size,galleryLoaded:ims.filter(i=>i.complete&&i.naturalWidth>0).length,images:all.length,loaded:all.filter(i=>i.complete&&i.naturalWidth>0).length,broken:all.filter(i=>i.complete&&!i.naturalWidth).map(i=>i.getAttribute('src')),pins:[...root.querySelectorAll('#mg-map-local-canvas a')].map(x=>x.getAttribute('aria-label')||x.textContent.trim()),robots:document.querySelector('meta[name=robots]')?.content,overflow:document.documentElement.scrollWidth>innerWidth+2,view:innerWidth};
+                return {id,title:root.querySelector('h1')?.textContent.trim(),headings:[...root.querySelectorAll('h1,h2,h3')].map(e=>e.textContent.trim()),hero:root.querySelector('.area-hero img,[data-placement$="/article-hero"] img')?.getAttribute('src')||null,placements:[...root.querySelectorAll('figure[data-placement] img')].map(i=>[i.closest('figure').dataset.placement,i.getAttribute('src')]),galleryFiles:files,gallery:ims.length,duplicates:files.length-new Set(files).size,galleryLoaded:ims.filter(i=>i.complete&&i.naturalWidth>0).length,images:all.length,loaded:all.filter(i=>i.complete&&i.naturalWidth>0).length,broken:all.filter(i=>i.complete&&!i.naturalWidth).map(i=>i.getAttribute('src')),pins:[...root.querySelectorAll('#mg-map-local-canvas a')].map(x=>x.getAttribute('aria-label')||x.textContent.trim()),robots:document.querySelector('meta[name=robots]')?.content,overflow:document.documentElement.scrollWidth>innerWidth+2,view:innerWidth};
               },id);
               if(id&&!baseline){
                 try{await p.locator('#area-overview .likoma-direct-gallery .area-gallery-item figure.photo img').first().click({timeout:5000});
@@ -78,9 +78,9 @@ jobs:
               if(!lockOK){failures.push('LOCK:'+id);console.log('QA_LOCK_DIFF '+JSON.stringify({id,removed:a.headings.filter(x=>!b.headings.includes(x)),added:b.headings.filter(x=>!a.headings.includes(x)),photoEqual:JSON.stringify(a.placements)===JSON.stringify(b.placements),heroEqual:a.hero===b.hero}));}
             }
             for(const id of ids){
-              const row=await snapshot(id);if(row.broken.length){const prior=await snapshot(id,true);console.log('QA_BASELINE_EXTERNAL '+JSON.stringify({id,baselineBroken:prior.broken,candidateBroken:row.broken}));}
+              const row=await snapshot(id);const prior=await snapshot(id,true);const preserved=prior.hero===row.hero&&JSON.stringify(prior.galleryFiles)===JSON.stringify(row.galleryFiles)&&prior.placements.every(v=>row.placements.some(x=>JSON.stringify(x)===JSON.stringify(v)));console.log('QA_TARGET_LOCK '+JSON.stringify({id,preserved}));if(row.broken.length){console.log('QA_BASELINE_EXTERNAL '+JSON.stringify({id,baselineBroken:prior.broken,candidateBroken:row.broken}));}
               const missingCards=(expected.cards[id]||[]).filter(s=>!row.headings.includes(s)),missingPins=(expected.pins[id]||[]).filter(s=>!row.pins.includes(s));
-              const pass=row.gallery===10&&row.galleryLoaded===10&&!row.duplicates&&!row.overflow&&row.robots?.includes('noindex')&&row.lightbox&&!missingCards.length&&!missingPins.length&&!row.errors.length&&!row.broken.length;
+              const pass=preserved&&row.gallery===10&&row.galleryLoaded===10&&!row.duplicates&&!row.overflow&&row.robots?.includes('noindex')&&row.lightbox&&!missingCards.length&&!missingPins.length&&!row.errors.length&&!row.broken.length;
               if(!pass)failures.push(id);
               const {headings,placements,...summary}=row;console.log('QA_AREA '+JSON.stringify({...summary,missingCards,missingPins,pass}));
             }
