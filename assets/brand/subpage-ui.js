@@ -121,7 +121,12 @@ function enhanceGallery(gallery){
  // images, interactive maps, or scientific profile grids.
  const tiles=[...gallery.children].filter(t=>t.nodeType===1);
  const records=tiles.map(tile=>({tile,images:[...tile.querySelectorAll('img')].filter(eligibleMedia)}));
- if(records.length<(gallery.hasAttribute('data-fm-gm-exact')?1:2)||records.some(r=>r.images.length!==1))return false;
+ // Editorial singleton galleries use the same accessible viewer, without
+ // introducing a new photo, asset source, or navigation layer.
+ const singleton=records.length===1&&gallery.matches('.photo-gallery,.landscape-gallery')&&
+   !!records[0].tile.querySelector('figcaption')&&
+   !gallery.closest('.hero,.hero-media,.mg7-article-photo,.fm-v3-cinematic,.fm-overview-gallery');
+ if(records.length<((gallery.hasAttribute('data-fm-gm-exact')||singleton)?1:2)||records.some(r=>r.images.length!==1))return false;
  gallery.classList.add('fm-gm-gallery');
  for(const {tile,images:[img]} of records){
    tile.classList.add('fm-gm-tile');

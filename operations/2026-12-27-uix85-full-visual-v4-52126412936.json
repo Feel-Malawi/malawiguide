@@ -6963,5 +6963,28 @@
     "registry_artifact": 18011590340,
     "registry_sha": "e61fee96dc61a49baeff402a50480c29d518a66c",
     "locks": "Exact reverse diff and locked source gates passed; no new images, no changed hero or UI; noindex checked."
+  },
+  "singleton_gallery_20261228": {
+    "state": "CANDIDATE_QA_PASS",
+    "source_before": "e5cfcbf46e30dc4e31251520ae5c787a43b70f2b",
+    "candidate": "685c48be143ea74ebf7ba9ed1a0119525d90d688",
+    "qa_run": 52263371399,
+    "desktop_chromium": "PASS",
+    "iphone_webkit_emulation": "PASS",
+    "physical_iphone": "NOT_VERIFIED",
+    "page": "/extraordinary-stories/",
+    "gallery_before": 10,
+    "gallery_after": 27,
+    "new_singleton_galleries": 17,
+    "existing_photo_sources_and_credits": "UNCHANGED",
+    "noindex": "PASS",
+    "no_overflow": "PASS",
+    "hero_and_ui": "Existing locked-route exclusion preserved; no HTML/CSS or image files modified. Full 211-route visual retest not performed.",
+    "photography": "No added photos or new rights claims; 34 stays and 10 restaurants still missing exact current venue imagery.",
+    "quality": "PARTIAL; no new all-page score certification",
+    "timing_os": "HOLD unchanged",
+    "budget": "Feel-Malawi budget limits checked, paid spend blocked; public hosted QA.",
+    "publication": "Publication requires separate Pages and live readback.",
+    "ai_hq": "New release requires canonical reconciliation."
   }
 }
