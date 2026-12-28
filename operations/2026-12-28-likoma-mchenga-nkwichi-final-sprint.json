@@ -1,0 +1,56 @@
+{
+  "project_id": "africa-guide",
+  "scope": "Likoma macroarea only",
+  "task": "Mchenga Nkwichi final sprint",
+  "owner_decision": "africa-guide-likoma-mchenga-nkwichi-final-sprint-owner-20261228",
+  "source_parent": "668cc95cac40ac0d2cbcb44a3c58040471ca1d93",
+  "occurred_at": "2026-12-28T12:33:24.436Z",
+  "status": "IMPLEMENTED_PENDING_LIVE_QA",
+  "constraints": {
+    "budget_eur": 0,
+    "hero_lock": true,
+    "ui_lock": true,
+    "noindex": true,
+    "timing_os": "HOLD",
+    "no_new_binary": true,
+    "no_new_workflow": true
+  },
+  "changes": [
+    "Second destination in places rail; dedicated chapter before Chizumulu",
+    "Nkwichi Lodge second signature stay",
+    "Standalone place/mchenga-nkwichi, native Golden Master layout and gallery/lightbox",
+    "Map location link, cross-border planning, itinerary, source links"
+  ],
+  "assets": {
+    "ids": [
+      "v20-stay-5dac164491993f",
+      "v20-stay-9c151754b17b5c",
+      "v20-stay-f39cf325dd0db7",
+      "v20-stay-451e5a229e1cd9",
+      "v20-stay-30283fae8727a5",
+      "v20-stay-75324556adc450",
+      "v20-stay-57289c2ff926f5",
+      "v20-stay-827c7516b8075b",
+      "v20-stay-cc41bd63c92470",
+      "nkwichi-lodge"
+    ],
+    "distinct": 10,
+    "license": "CC BY-SA 2.0",
+    "author": "TravelingOtter",
+    "all_existing": true,
+    "published_asset_verification": "Each existing WebP fetched from current live site, identified as native 1024px image",
+    "editorial_candidates_source_only": [
+      "https://www.nkwichi.com/gallery",
+      "https://www.nkwichi.com/experiences"
+    ],
+    "gap": "30–40 distinct published images not reached; preserve rights evidence; official gallery linked"
+  },
+  "checks": {
+    "syntax": "PASS all inline scripts",
+    "preexecution": "PASS current owner decision",
+    "browser_candidate": "Unavailable local executable, live QA pending",
+    "email_guardian": "Preflight mailbox checked; historical failed QA from Dec 27, no new notification",
+    "hq_mirror": "SYNC_PENDING; canonical Neon not exposed"
+  },
+  "next": "Verify actual Pages deployment and live desktop gallery/navigation; reconcile HQ compact checkpoint after QA"
+}
