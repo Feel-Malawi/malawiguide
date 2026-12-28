@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-28",
+  "scope": "Media reliability only; exact existing image preserved, no hero or UI layout change",
+  "reported_by": {
+    "workflow_run": 52311025705,
+    "job": 161781395330,
+    "route": "#/giving-back",
+    "failure": "repeated remote image failure"
+  },
+  "source": "https://commons.wikimedia.org/wiki/File:Dina_drinking_water.jpg",
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Dina_drinking_water.jpg",
+  "photographer": "Gcgreenev / Water Mission",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "asset": "assets/images/quality-first/giving-back-dina-water-cc-by-sa.jpg",
+  "git_blob": "fa450b2b7fff30cafee8a180ad458b85fe1cd42d",
+  "display_copy": "Same 1000x667 photograph, retrieved as JPEG display copy, existing crop unchanged; source and licence links unchanged",
+  "budget_eur": 0,
+  "publication_status": "pending deploy and readback verification"
+}
