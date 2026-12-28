@@ -1,0 +1,273 @@
+{
+  "project_id": "africa-guide",
+  "sprint": "Content Excellence National",
+  "state": "SYNC_OUT / PARTIAL_VERIFIED",
+  "occurred_at": "2026-12-28T21:55:05.076Z",
+  "decision_event_id": "africa-guide-content-excellence-national-owner-20261228",
+  "source_parent": "538dc078b9b8136cd7a677f8d5cd6c05454df435",
+  "content_release": "e473e19af9db35bcafab2cb405c6b5f36c873b2e",
+  "counter_fix": "538dc078b9b8136cd7a677f8d5cd6c05454df435",
+  "release_manifest": "operations/2026-12-28-content-excellence-national-release.json",
+  "verified_blobs": {
+    "index.html": "82fe512c7f5662a2ca507d0784e15af058ca5222",
+    "extraordinary-stories/index.html": "5983fbd889b2fed9c5fe19cd608361118bc97737",
+    "photo-pack/image-rights-register.json": "e762c859e718acc8b52dcad6895bd39772313a39"
+  },
+  "deploy": {
+    "initial": 52391975969,
+    "counter_fix": 52392633362,
+    "conclusion": "success",
+    "domain": "https://feelmalawi.com/",
+    "readback": "Initial index and extraordinary hashes matched exact production bytes; counter fix subsequently re-fetched production extraordinary bytes matching 5983fbd and 37 credits. noindex,nofollow."
+  },
+  "qa": {
+    "candidate": {
+      "run": 52390856827,
+      "chromium": "16/16",
+      "webkit": "16/16"
+    },
+    "full_live": {
+      "run": 52392354250,
+      "chromium": {
+        "job": 162059833125,
+        "captured": 212,
+        "technical": 210,
+        "content": 16,
+        "lightboxes": "86/86",
+        "exceptions": [
+          "Experiences rail image temporarily not found; actual cloud Chrome image loaded at 2048px and viewport intersection confirmed",
+          "Orchid old expected label; updated test passed in independent run 52391517531"
+        ]
+      },
+      "webkit": {
+        "job": 162059832668,
+        "captured": 212,
+        "technical": 210,
+        "content": 16,
+        "lightboxes": "85/86",
+        "exceptions": [
+          "Orchid old expected label",
+          "Mgoza Lodge intermittent lazy-gallery/lightbox loading"
+        ]
+      }
+    },
+    "targeted_live": {
+      "run": 52393315768,
+      "chromium": {
+        "job": 162063107604,
+        "technical": "19/19",
+        "content": "16/16",
+        "lightboxes": "3/3"
+      },
+      "webkit": {
+        "job": 162063107157,
+        "technical": "19/19",
+        "content": "16/16",
+        "lightboxes": "3/3"
+      },
+      "covered": "all changed editorial routes plus three observed exceptions; 37 photo-counter and 37 credit entries confirmed; original photo actual HTTP 200 / decoded 3696 pixels"
+    },
+    "qa_restore": "33a61f37fc31046d2ef14aec54f20250b4dd6598",
+    "physical_device": "iPhone 16 Pro emulation via WebKit; no physical iPhone test"
+  },
+  "scope_summary": {
+    "planned_records": 46,
+    "reconciled": 46,
+    "new_or_amended_content_records": 45,
+    "already_covered": 1,
+    "macroareas": 14,
+    "chapters": 116,
+    "items": 516,
+    "story_count": 36,
+    "story_notes_added": 9,
+    "photo_registry": 2528,
+    "new_reusable_photo": 1,
+    "source_only_notes": 8
+  },
+  "rights": {
+    "photo": "https://commons.wikimedia.org/wiki/File:Chisamba_women_performing_at_TF_2016_(Photo_Andrew_Datu).jpg",
+    "author": "Andrew Datu / Tumaini Letu",
+    "license": "CC BY-SA 4.0",
+    "eight_photos_remaining": [
+      "Legson Kayira",
+      "Jack Mapanje",
+      "Zomba Prison Project",
+      "Mchinji–Mwami bicycle ambulance",
+      "Steve Chimombo",
+      "Myck Mtika",
+      "Zomba City Festival",
+      "Mwala wa Mphini / Malape rock formations"
+    ],
+    "reason": "Exact source-hosted compatible photos not found. Sources retained; no misleading or unlicensed replacement. Additional Wikimedia Commons exact-name search returned no matching file."
+  },
+  "editorial_assessment": {
+    "method": "Documentary completeness proxy, not a visual or review rating: item text 4, item-level direct source field 2, mean words capped at 45 gives 2, facts 1, itineraries 1",
+    "areas": [
+      {
+        "slug": "mangochi-boadzulu-island",
+        "title": "Mangochi & Southern Lakeshore",
+        "chapters": 9,
+        "items": 61,
+        "text": 61,
+        "direct_source": 61,
+        "individual_photo_key": 45,
+        "mean_words": 43.4,
+        "score": 9.9
+      },
+      {
+        "slug": "likoma-island",
+        "title": "Likoma & Chizumulu",
+        "chapters": 10,
+        "items": 66,
+        "text": 66,
+        "direct_source": 66,
+        "individual_photo_key": 21,
+        "mean_words": 31,
+        "score": 9.4
+      },
+      {
+        "slug": "liwonde-national-park",
+        "title": "Liwonde & Shire River",
+        "chapters": 8,
+        "items": 35,
+        "text": 35,
+        "direct_source": 21,
+        "individual_photo_key": 34,
+        "mean_words": 51.8,
+        "score": 9.2
+      },
+      {
+        "slug": "cape-maclear",
+        "title": "Cape Maclear",
+        "chapters": 9,
+        "items": 48,
+        "text": 48,
+        "direct_source": 28,
+        "individual_photo_key": 28,
+        "mean_words": 42.5,
+        "score": 9.1
+      },
+      {
+        "slug": "satemwa-thyolo-tea-estates",
+        "title": "Thyolo & Satemwa",
+        "chapters": 8,
+        "items": 31,
+        "text": 31,
+        "direct_source": 15,
+        "individual_photo_key": 30,
+        "mean_words": 48.1,
+        "score": 9
+      },
+      {
+        "slug": "mount-mulanje",
+        "title": "Mount Mulanje",
+        "chapters": 8,
+        "items": 29,
+        "text": 29,
+        "direct_source": 13,
+        "individual_photo_key": 28,
+        "mean_words": 46.3,
+        "score": 8.9
+      },
+      {
+        "slug": "livingstonia",
+        "title": "Livingstonia & Chitimba",
+        "chapters": 8,
+        "items": 29,
+        "text": 29,
+        "direct_source": 9,
+        "individual_photo_key": 12,
+        "mean_words": 42.4,
+        "score": 8.5
+      },
+      {
+        "slug": "majete-wildlife-reserve",
+        "title": "Majete & Lower Shire Valley",
+        "chapters": 8,
+        "items": 28,
+        "text": 28,
+        "direct_source": 8,
+        "individual_photo_key": 12,
+        "mean_words": 40,
+        "score": 8.4
+      },
+      {
+        "slug": "senga-bay",
+        "title": "Senga Bay & Marelli Islands",
+        "chapters": 8,
+        "items": 34,
+        "text": 34,
+        "direct_source": 10,
+        "individual_photo_key": 15,
+        "mean_words": 39.9,
+        "score": 8.4
+      },
+      {
+        "slug": "dedza-mountain",
+        "title": "Dedza & Chongoni Highlands",
+        "chapters": 8,
+        "items": 33,
+        "text": 33,
+        "direct_source": 11,
+        "individual_photo_key": 13,
+        "mean_words": 39.4,
+        "score": 8.4
+      },
+      {
+        "slug": "nyika-national-park",
+        "title": "Nyika & Vwaza Marsh",
+        "chapters": 8,
+        "items": 32,
+        "text": 32,
+        "direct_source": 8,
+        "individual_photo_key": 17,
+        "mean_words": 40,
+        "score": 8.3
+      },
+      {
+        "slug": "zomba-plateau",
+        "title": "Zomba Plateau",
+        "chapters": 8,
+        "items": 28,
+        "text": 28,
+        "direct_source": 7,
+        "individual_photo_key": 17,
+        "mean_words": 38.3,
+        "score": 8.2
+      },
+      {
+        "slug": "nkhata-bay",
+        "title": "Nkhata Bay & Chintheche",
+        "chapters": 8,
+        "items": 31,
+        "text": 31,
+        "direct_source": 7,
+        "individual_photo_key": 13,
+        "mean_words": 35.9,
+        "score": 8
+      },
+      {
+        "slug": "nkhotakota-wildlife-reserve",
+        "title": "Nkhotakota & Ntchisi",
+        "chapters": 8,
+        "items": 31,
+        "text": 31,
+        "direct_source": 6,
+        "individual_photo_key": 13,
+        "mean_words": 36.4,
+        "score": 8
+      }
+    ],
+    "at_least_9": 5,
+    "below_9": 9,
+    "target": "Not achieved on all 14; more source-level enrichment needed."
+  },
+  "budget": {
+    "project_github": "Four zero budgets GitHub Actions, Git LFS, Packages, Codespaces verified live after QA; each $0.00/$0.00 spent, usage blocked.",
+    "no_new_service": true,
+    "private_ci": "No private workflow manually triggered; personal private quota not freshly verified."
+  },
+  "locks": "HERO/UI, Likoma and Cape Maclear protected; concurrent restaurant edits preserved; noindex, Timing OS HOLD; no new infrastructure, workflow, scheduler, outreach or social publication.",
+  "gmail": "Both project and HQ checked pre/post mutations; only superseded candidate failure a9fedd8, corrected by success; no new relevant alerts at source receipt.",
+  "next": "Canonical AI.HQ evidence receipt + existing personal Neon mirror readback. Close editorial release only; keep eight photo gaps, nine <9 proxy scores and recurring gallery network variability open."
+}
