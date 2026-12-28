@@ -175,7 +175,8 @@ function addExactGallery(root,route){
  const gallery=document.createElement('div');gallery.className='photo-gallery';gallery.dataset.fmGmExact='true';
  for(const item of exactSupplement[key]){
   const figure=document.createElement('figure');figure.className='photo';
-  const img=document.createElement('img');img.src=routeUrl(item.url);img.alt=item.title;img.loading='lazy';img.decoding='async';
+  // Preload only the first thumbnail on the 14 recovered detail galleries.
+  const img=document.createElement('img');img.loading=residual&&!gallery.children.length?'eager':'lazy';img.decoding='async';img.alt=item.title;img.src=routeUrl(item.url);
   const caption=document.createElement('figcaption');caption.textContent=item.title+' · ';
   const author=document.createElement('a');author.textContent=item.author;author.href=item.source;author.target='_blank';author.rel='noopener noreferrer';
   const license=document.createElement(item.licenseUrl?'a':'span');license.textContent=item.license;if(item.licenseUrl){license.href=item.licenseUrl;license.target='_blank';license.rel='noopener noreferrer';}
