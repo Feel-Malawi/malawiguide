@@ -21,6 +21,10 @@ The acquisition order below governs rights-compatible **release options**, not t
 
 Reuse the existing Likoma hybrid mechanism across the Signature Stay collection: local published master assets first, otherwise reference the existing selected public original image directly in the visitor's browser. The image remains at the source; do not download it into the production repository, proxy it, bypass source access controls, or generate a duplicate binary. This scoped display mode replaces the previous internal source-link-only fallback for these selected public references; it does not certify third-party permission or alter applicable law. Keep the original source and unresolved rights status visible and recorded, and immediately suspend a reference on an identified restriction, failure or removal request, using the existing source-link fallback. No other distribution channel or asset release is approved by this scope.
 
+## Residual detail-gallery hybrid references — owner confirmation 28 December 2026
+
+For the remaining 24 accommodation and restaurant detail routes in FINAL SPRINT 1.1 only, extend the identical Likoma source-hosted mechanism to supporting body galleries. Select exact operator-published photographs at publicly accessible original URLs, after checking for identified source restrictions. No new photo requests, copies, proxies, access-control bypass, other placements, Cape Maclear changes, HERO/UI alterations or social release. Keep linked original sources, rights not independently verified, and immediate source-link fallback on load failure or restriction. This scoped editorial decision is not a third-party licence or legal clearance; leave unresolved/restricted material as a link. Preserve noindex and Timing OS HOLD.
+
 ## Acquisition order
 
 1. Original/owner-contributed imagery with documented rights and any required releases.
