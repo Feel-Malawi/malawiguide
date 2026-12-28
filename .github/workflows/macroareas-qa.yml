@@ -15,14 +15,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 92f967645a2ca80425fc069673bc91e7f080513e
+          ref: 1c54e52ae1b787352c953444a2c945b91403553c
           persist-credentials: false
           fetch-depth: 1
       - name: Fetch exact release baseline
         run: |
-          git fetch --depth=1 origin 68198e998bb3bba52b5c32cf529bd4a769bacb02
+          git fetch --depth=1 origin f158f4690f1e8c5c1b7b3cb736687aaa39aceed2
           git show FETCH_HEAD:index.html > baseline-qa.html
-          test "$(git hash-object index.html)" = 9afb9b8bea39b60dd4caa18ed632ee881596eec3
+          test "$(git hash-object index.html)" = e742065078d7859ed859cc2fad7632612cfa46e2
       - name: Install official Playwright
         run: |
           npm install --no-save playwright
@@ -80,9 +80,9 @@ jobs:
             for(const id of ids){
               const row=await snapshot(id);const prior=await snapshot(id,true);const preserved=prior.hero===row.hero&&JSON.stringify(prior.galleryFiles)===JSON.stringify(row.galleryFiles)&&prior.placements.every(v=>row.placements.some(x=>JSON.stringify(x)===JSON.stringify(v)));console.log('QA_TARGET_LOCK '+JSON.stringify({id,preserved}));if(row.broken.length){console.log('QA_BASELINE_EXTERNAL '+JSON.stringify({id,baselineBroken:prior.broken,candidateBroken:row.broken}));}
               const missingCards=(expected.cards[id]||[]).filter(s=>!row.headings.includes(s)),missingPins=(expected.pins[id]||[]).filter(s=>!row.pins.includes(s));
-              const pass=preserved&&row.gallery===10&&row.galleryLoaded===10&&!row.duplicates&&!row.overflow&&row.robots?.includes('noindex')&&row.lightbox&&!missingCards.length&&!missingPins.length&&!row.errors.length&&!row.broken.length;
+              const newPhotoOK=id!=='liwonde-national-park'||row.placements.some(v=>v[1]?.includes('/27372717/'));const pass=newPhotoOK&&preserved&&row.gallery===10&&row.galleryLoaded===10&&!row.duplicates&&!row.overflow&&row.robots?.includes('noindex')&&row.lightbox&&!missingCards.length&&!missingPins.length&&!row.errors.length&&!row.broken.length;
               if(!pass)failures.push(id);
-              const {headings,placements,...summary}=row;console.log('QA_AREA '+JSON.stringify({...summary,missingCards,missingPins,pass}));
+              const {headings,placements,...summary}=row;console.log('QA_AREA '+JSON.stringify({...summary,newPhotoOK,missingCards,missingPins,pass}));
             }
             await ctx.close();await browser.close();console.log('QA_FINAL '+JSON.stringify({engine:process.env.QA_ENGINE,total:ids.length,failures,pass:!failures.length}));if(failures.length)process.exitCode=1;
           })().catch(e=>{console.error(e);process.exit(1)});
