@@ -1,0 +1,49 @@
+{
+  "project_id": "africa-guide",
+  "scope": "Likoma only: Nkwichi Lodge Signature Stay supporting gallery",
+  "task": "Mchenga Nkwichi FINAL SPRINT / hybrid gallery",
+  "owner_decision": "africa-guide-likoma-mchenga-nkwichi-final-sprint-owner-20261228",
+  "occurred_at": "2026-12-28T14:40:00.669Z",
+  "status": "PUBLISHED_DESKTOP_VERIFIED_MOBILE_AND_EDITORIAL_PENDING",
+  "source_commit": "f158f4690f1e8c5c1b7b3cb736687aaa39aceed2",
+  "decision_gate": "PASS",
+  "source": "https://www.nkwichi.com/gallery",
+  "constraints": {
+    "budget_eur": 0,
+    "hero_lock": true,
+    "ui_lock": true,
+    "noindex": true,
+    "timing_os": "HOLD",
+    "no_new_binary": true,
+    "no_new_workflow": true
+  },
+  "changes": {
+    "new_direct_hosted_references": 20,
+    "existing_gallery_references": 18,
+    "live_gallery_unique": 38,
+    "live_page_unique_including_hero": 39,
+    "local_cc_archive": 10,
+    "external_source_hosted": 29,
+    "rights_state_new": "REVIEW_REQUIRED; no licence inferred; source-hosted under existing scoped Signature Stay policy",
+    "registry_record_count": 2455,
+    "registry_check": "PASS; 20 new Nkwichi records vs regenerated base; existing base register stale by 31 records from concurrent source updates; projection refreshed without changes to other source content"
+  },
+  "verification": {
+    "pages_run": "https://github.com/Feel-Malawi/malawiguide/actions/runs/52316532851",
+    "pages": "success",
+    "live_desktop": "39 images all decoded, 38 unique gallery figures, one image per figure, credits plus source fallback present, no broken images, no horizontal overflow, lightbox open/next/close PASS",
+    "noindex": "noindex,nofollow",
+    "hero": "same existing local archive asset; removing scoped append yields byte-identical pinned prior index",
+    "syntax": "PASS JS and JSON-LD",
+    "iphone": "NOT_VERIFIED on updated property route: local browser binaries unavailable and existing 212-route CI inventory has no Nkwichi Lodge page; prior destination mobile evidence not reused as property proof",
+    "editorial_center": "Canonical source rights register refreshed; private runtime projection NOT_VERIFIED",
+    "email_guardian": "No new repository-specific failure/billing/deploy alerts in pre/post checks",
+    "budget": "Organization net $0; four $0 hard-stop budgets verified; no paid services",
+    "hq": "SYNC_OUT_RECEIPT_PENDING"
+  },
+  "next": [
+    "Verify updated Nkwichi Lodge on iPhone/WebKit touch lightbox",
+    "Verify private Editorial Center projection without changing owner approvals",
+    "Reconcile existing AI.HQ source-linked receipt and mirror parity"
+  ]
+}
