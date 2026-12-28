@@ -1,0 +1,40 @@
+{
+  "project_id": "africa-guide",
+  "scope": "National Content Excellence Sprint on all Feel Malawi; 14 macroareas and existing guides, experiences, stories and stays; incremental only",
+  "task": "Content Excellence Sprint national",
+  "occurred_at": "2026-12-28T21:14:56.529Z",
+  "status": "SYNC_IN / OWNER_APPROVED_SCOPE",
+  "owner_instruction": "Autorizzo il Content Excellence Sprint nazionale su tutto Feel Malawi. AAA + TTT, sistema ibrido di Likoma, budget €0, tutti i vincoli invariati. Completa, pubblica, verifica realmente e sincronizza AI.HQ.",
+  "source_parent": "b7ca6583f66db09a388cb7cb4249591cb80278e7",
+  "previous_canonical_decision": "africa-guide-final-sprint-national-repository-owner-20261228",
+  "conservative_valid_until": "2026-12-28T22:59:59Z",
+  "identity": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "repository": "Feel-Malawi/malawiguide",
+    "repository_id": 1478567027,
+    "branch": "main",
+    "storage_mode": "FEDERATED"
+  },
+  "constraints": {
+    "budget_eur": 0,
+    "hero_lock": true,
+    "ui_lock": true,
+    "cape_maclear_unchanged": true,
+    "likoma_golden_master_unchanged": true,
+    "noindex": true,
+    "timing_os": "HOLD",
+    "no_new_workflows": true,
+    "no_new_paid_service": true,
+    "no_unlicensed_photography": true,
+    "no_photo_outreach": true
+  },
+  "verification": {
+    "project_github": "account and repository verified, admin/push permission",
+    "budget": "authenticated four $0 hard-stop organization budgets; no billable spend in table; standard public Pages and existing public standard QA",
+    "gmail": "both project and HQ checked, historical failures from December 27; current Pages and visual baseline since succeeded",
+    "repository": "latest b7ca658, candidate rebase validated as gallery-script version-only index delta; extraordinary source identical",
+    "hq": "canonical link and task sync contract read; new decision receipt required; HQ private Actions current free quota not observed, so no new private workflow until verified"
+  },
+  "next": "Append compact owner decision receipt to HQ with [skip ci], read back and run canonical Decision Integrity gate; then test/publish eligible amendment and record results. No continuous sync assertion."
+}
