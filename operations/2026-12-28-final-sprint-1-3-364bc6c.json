@@ -1,0 +1,117 @@
+{
+  "project_id": "africa-guide",
+  "sprint": "FINAL SPRINT 1.3",
+  "recorded_at": "2026-12-28T21:09:05.684Z",
+  "state": "PARTIAL_PUBLISHED",
+  "prior_checkpoint": "434487b50fbafea11665030c90afd00642822d7d",
+  "release_commit": "364bc6c3713e051b67f7ecc3ab0de8c7cb953298",
+  "release_url": "https://feelmalawi.com",
+  "changes": [
+    {
+      "pr": 8,
+      "commit": "25114660b7a4d5f2050acacd3a2e886c2486158a",
+      "scope": "eager first existing hybrid gallery image on 14 detail routes; remaining lazy",
+      "pages_run": 52383950219
+    },
+    {
+      "pr": 9,
+      "commit": "364bc6c3713e051b67f7ecc3ab0de8c7cb953298",
+      "scope": "HTML query string only, cache bust for delivered gallery loader",
+      "pages_run": 52384508203
+    }
+  ],
+  "verification": {
+    "production": "Pages success; browser 14/14 detail routes: lead eager, rest lazy, noindex retained, lead image starts loading before scrolling; Amaryllis and President loaded 1134px/2560px; heritage story live 5 loaded visible images",
+    "qa": {
+      "final_run": 52385001724,
+      "desktop_artifact": 18088071022,
+      "mobile_artifact": 18087158841,
+      "desktop": {
+        "routes": 212,
+        "captures": 212,
+        "raw_technical_pass": 196,
+        "corrected_version_predicate_only": 210,
+        "gallery_decodes": 74,
+        "hybrid_routes_pass": 14,
+        "hybrid_images_loaded": 67,
+        "credit_tiles": 483,
+        "exceptions": [
+          "Extraordinary Stories intermittent lightbox",
+          "Experiences intermittent Chongoni rail locator"
+        ]
+      },
+      "webkit_iphone_emulation": {
+        "routes": 212,
+        "captures": 211,
+        "raw_technical_pass": 195,
+        "corrected_version_predicate_only": 206,
+        "gallery_decodes": 68,
+        "gallery_fail": 5,
+        "hybrid_routes_pass": 11,
+        "hybrid_images_loaded": 55,
+        "credit_tiles": 480,
+        "exceptions": [
+          "Africa House screenshot font timeout",
+          "Sunbird Chintheche and Mount Soche remote refs failed (fallback present)",
+          "Mgoza, Thumbi View and Warm Heart gallery load intermittency"
+        ]
+      },
+      "interim_run": 52384264024,
+      "interim": {
+        "desktop_captures": 212,
+        "mobile_captures": 212,
+        "desktop_gallery_decodes": 74,
+        "mobile_gallery_decodes": 74,
+        "hybrid_refs_loaded_each": 67,
+        "desktop_technical": 211,
+        "mobile_technical": 207,
+        "mobile_other_predicates": 212
+      },
+      "qa_assertion_fix": {
+        "branch": "qa/uix85-211-visual-v4-20261227",
+        "commit": "e53d6f267abc7cf2f5fa045c8c1606a993945c8e",
+        "syntax_checked": true,
+        "rerun": false,
+        "reason": "Obsolete cache marker falsely failed otherwise passing routes; no extra workflow. Corrected scores computed from recorded metrics; remaining actual failures not ignored."
+      }
+    },
+    "visual_review": "424 prior viewport captures and 132 gallery screenshots inspected; some original screenshots captured before lazy image decode; 197/212 routes with photos, five utility intentionally without, ten details without. Patterned title contrast and long titles noted on locked HERO; Cape Maclear excluded.",
+    "photo_registry": {
+      "records": 2527,
+      "blob": "157638bac34c42ae10065d192cdddb7c224ec393",
+      "new_photos": 0,
+      "cumulative_recovered": 14,
+      "initially_missing": 24,
+      "remaining": 10,
+      "residual": [
+        "JB Shoreline Villa",
+        "Lakeshore Romantic Bungalow",
+        "Latitude 13",
+        "Norman Carr Cottage",
+        "21 Grill on Hannover",
+        "The Thyolo House Restaurant",
+        "Ryalls Restaurant",
+        "Ama Khofi",
+        "Kips Mangochi",
+        "Orchid Café & Restaurant"
+      ],
+      "note": "Ten canonical profiles (4 stays, 6 restaurants): exact source alternatives retained and link presence checked live; no new publication-right clearance, no image additions, no outreach. Search of other sources and prior register did not identify an eligible exact new photo. Prior source-hosted references have rights not independently verified."
+    },
+    "budget": "Organization and personal actual net USD 0 checked before/after first release; four org hard-stop caps USD0; final recheck after HQ.",
+    "email_guardian": "Correct project and personal HQ mail searched after code changes: zero matching technical alerts; no matching recent photo replies."
+  },
+  "locks": {
+    "hero": "unchanged",
+    "ui": "unchanged as layout",
+    "noindex": "retained",
+    "timing_os": "HOLD",
+    "cape_maclear": "excluded from changes"
+  },
+  "score_8_5": "NOT_CERTIFIED",
+  "decision_gate": "Pre-execution CLI invocation not evidenced for this batch; do not assert gate pass.",
+  "next_actions": [
+    "Resolve ten uncovered profiles with exact eligible images or preserve clearly labelled source links; no new outreach.",
+    "Address intermittent external source loading and QA exceptions without altering locked design; retest only residual routes.",
+    "Complete criterion-based aesthetic score when eligible; do not equate technical pass to 8.5/10."
+  ]
+}
