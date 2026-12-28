@@ -1,0 +1,1203 @@
+{
+  "project": "africa-guide",
+  "scope": "AAA+TTT residual editorial and source-only story links within owner authorization 2026-12-28; preserve all locks",
+  "base_commit": "9a804526c2c0ebe89acf3346d7f5c4398e856cb7",
+  "created_at": "2026-12-28T22:52:50.210Z",
+  "status": "CANDIDATE_VERIFIED",
+  "files": {
+    "index": "c28e0c5d357d30b01afb982aa09a70dbb0b33483",
+    "stories": "96b371c844a8e98a220b0cf2665ed24125146e7f",
+    "unchanged_registry": "e762c859e718acc8b52dcad6895bd39772313a39"
+  },
+  "scores": {
+    "likoma-island": {
+      "before": {
+        "items": 66,
+        "sources": 66,
+        "avg_words": 31,
+        "score": 9.4
+      },
+      "after": {
+        "items": 66,
+        "sources": 66,
+        "avg_words": 31,
+        "score": 9.4
+      }
+    },
+    "mangochi-boadzulu-island": {
+      "before": {
+        "items": 61,
+        "sources": 61,
+        "avg_words": 43.43,
+        "score": 9.9
+      },
+      "after": {
+        "items": 61,
+        "sources": 61,
+        "avg_words": 43.43,
+        "score": 9.9
+      }
+    },
+    "cape-maclear": {
+      "before": {
+        "items": 48,
+        "sources": 28,
+        "avg_words": 42.46,
+        "score": 9.1
+      },
+      "after": {
+        "items": 48,
+        "sources": 28,
+        "avg_words": 42.46,
+        "score": 9.1
+      }
+    },
+    "liwonde-national-park": {
+      "before": {
+        "items": 35,
+        "sources": 21,
+        "avg_words": 51.77,
+        "score": 9.2
+      },
+      "after": {
+        "items": 35,
+        "sources": 21,
+        "avg_words": 51.77,
+        "score": 9.2
+      }
+    },
+    "mount-mulanje": {
+      "before": {
+        "items": 29,
+        "sources": 13,
+        "avg_words": 46.28,
+        "score": 8.9
+      },
+      "after": {
+        "items": 29,
+        "sources": 20,
+        "avg_words": 48.03,
+        "score": 9.4
+      }
+    },
+    "satemwa-thyolo-tea-estates": {
+      "before": {
+        "items": 31,
+        "sources": 15,
+        "avg_words": 48.06,
+        "score": 9
+      },
+      "after": {
+        "items": 31,
+        "sources": 15,
+        "avg_words": 48.06,
+        "score": 9
+      }
+    },
+    "nyika-national-park": {
+      "before": {
+        "items": 32,
+        "sources": 8,
+        "avg_words": 40.03,
+        "score": 8.3
+      },
+      "after": {
+        "items": 32,
+        "sources": 21,
+        "avg_words": 44.91,
+        "score": 9.3
+      }
+    },
+    "majete-wildlife-reserve": {
+      "before": {
+        "items": 28,
+        "sources": 8,
+        "avg_words": 40.04,
+        "score": 8.4
+      },
+      "after": {
+        "items": 28,
+        "sources": 21,
+        "avg_words": 43.96,
+        "score": 9.5
+      }
+    },
+    "livingstonia": {
+      "before": {
+        "items": 29,
+        "sources": 9,
+        "avg_words": 42.41,
+        "score": 8.5
+      },
+      "after": {
+        "items": 29,
+        "sources": 22,
+        "avg_words": 46.14,
+        "score": 9.5
+      }
+    },
+    "nkhata-bay": {
+      "before": {
+        "items": 31,
+        "sources": 7,
+        "avg_words": 35.87,
+        "score": 8
+      },
+      "after": {
+        "items": 31,
+        "sources": 25,
+        "avg_words": 44.94,
+        "score": 9.6
+      }
+    },
+    "zomba-plateau": {
+      "before": {
+        "items": 28,
+        "sources": 7,
+        "avg_words": 38.32,
+        "score": 8.2
+      },
+      "after": {
+        "items": 28,
+        "sources": 23,
+        "avg_words": 44.68,
+        "score": 9.6
+      }
+    },
+    "senga-bay": {
+      "before": {
+        "items": 34,
+        "sources": 10,
+        "avg_words": 39.91,
+        "score": 8.4
+      },
+      "after": {
+        "items": 34,
+        "sources": 25,
+        "avg_words": 42.79,
+        "score": 9.4
+      }
+    },
+    "nkhotakota-wildlife-reserve": {
+      "before": {
+        "items": 31,
+        "sources": 6,
+        "avg_words": 36.35,
+        "score": 8
+      },
+      "after": {
+        "items": 31,
+        "sources": 26,
+        "avg_words": 43.84,
+        "score": 9.6
+      }
+    },
+    "dedza-mountain": {
+      "before": {
+        "items": 33,
+        "sources": 11,
+        "avg_words": 39.36,
+        "score": 8.4
+      },
+      "after": {
+        "items": 33,
+        "sources": 27,
+        "avg_words": 45,
+        "score": 9.6
+      }
+    }
+  },
+  "score_method": "Documentary proxy only: 4*text coverage + 2*direct source field coverage + 2*min(mean word count/45,1) + 1 facts present + 1 itineraries present; not visual score or independent local review.",
+  "edits": {
+    "mount-mulanje": [
+      {
+        "chapter": "reasons",
+        "index": 0,
+        "title": "The island in the sky",
+        "source": "https://www.malawitourism.com/regions/south-malawi/mount-mulanje/",
+        "add": "The foothills are also worth a separate day: the scale of the exposed rock is most apparent when seen from the plains."
+      },
+      {
+        "chapter": "reasons",
+        "index": 2,
+        "title": "A sacred cultural landscape",
+        "source": "https://whc.unesco.org/en/list/1201/",
+        "add": ""
+      },
+      {
+        "chapter": "extraordinary",
+        "index": 1,
+        "title": "A night above the clouds",
+        "source": "https://www.malawitourism.com/tours-safaris-activities-operators/trek-mulanje/",
+        "add": "Local operators describe both self-catering and catered treks; clarify what is included before booking."
+      },
+      {
+        "chapter": "extraordinary",
+        "index": 2,
+        "title": "Water shaped the massif",
+        "source": "https://www.malawitourism.com/regions/south-malawi/mount-mulanje/",
+        "add": ""
+      },
+      {
+        "chapter": "local-life",
+        "index": 2,
+        "title": "Guides who know the terrain",
+        "source": "https://www.malawitourism.com/tours-safaris-activities-operators/trek-mulanje/",
+        "add": ""
+      },
+      {
+        "chapter": "nature",
+        "index": 0,
+        "title": "The highland habitat",
+        "source": "https://www.unesco.org/en/mab/mount-mulanje",
+        "add": ""
+      },
+      {
+        "chapter": "planning",
+        "index": 0,
+        "title": "Before you go",
+        "source": "https://www.malawitourism.com/tours-safaris-activities-operators/trek-mulanje/",
+        "add": "Ask about the relevant trailhead, the overnight hut and whether meals or porters are included."
+      }
+    ],
+    "nyika-national-park": [
+      {
+        "chapter": "reasons",
+        "index": 0,
+        "title": "The unexpected landscapes of Nyika",
+        "source": "https://www.malawitourism.com/regions/north-malawi/nyika-national-park/",
+        "add": "Nyika is a major watershed, so the streams and valleys are an essential part of understanding the plateau."
+      },
+      {
+        "chapter": "reasons",
+        "index": 1,
+        "title": "Safari among the clouds",
+        "source": "https://www.malawitourism.com/regions/north-malawi/nyika-national-park/",
+        "add": "Walks and mountain biking are also established ways of experiencing this landscape; confirm the options with park staff."
+      },
+      {
+        "chapter": "reasons",
+        "index": 2,
+        "title": "The roof of northern Malawi",
+        "source": "https://www.malawitourism.com/regions/north-malawi/nyika-national-park/",
+        "add": ""
+      },
+      {
+        "chapter": "reasons",
+        "index": 3,
+        "title": "The remote beauty of Chelinda",
+        "source": "https://www.malawitourism.com/regions/north-malawi/nyika-national-park/",
+        "add": "The camp and lodge provide different styles of accommodation near one another; check which activities your chosen base actually offers."
+      },
+      {
+        "chapter": "reasons",
+        "index": 4,
+        "title": "Vwaza's different world",
+        "source": "https://www.malawitourism.com/regions/north-malawi/vwaza-marsh-wildlife-reserve/",
+        "add": "Lake Kazuni is a useful focal point for the lowland visit, while the high plateau calls for a very different route."
+      },
+      {
+        "chapter": "hidden-gems",
+        "index": 0,
+        "title": "The wildlife of Lake Kazuni",
+        "source": "https://www.malawitourism.com/regions/north-malawi/vwaza-marsh-wildlife-reserve/",
+        "add": "The reserve is near the Zambian border, so build it into a northern circuit rather than a quick outing from Chelinda."
+      },
+      {
+        "chapter": "hidden-gems",
+        "index": 3,
+        "title": "Sheltered evergreen pockets",
+        "source": "https://www.malawitourism.com/regions/north-malawi/nyika-national-park/",
+        "add": ""
+      },
+      {
+        "chapter": "extraordinary",
+        "index": 0,
+        "title": "The season of wildflowers",
+        "source": "https://www.malawitourism.com/regions/north-malawi/nyika-national-park/",
+        "add": "The rainy months are particularly noted for orchids; other wildflowers appear outside this period as well."
+      },
+      {
+        "chapter": "extraordinary",
+        "index": 2,
+        "title": "Lake Kazuni at a slower pace",
+        "source": "https://www.malawitourism.com/regions/north-malawi/vwaza-marsh-wildlife-reserve/",
+        "add": ""
+      },
+      {
+        "chapter": "local-life",
+        "index": 1,
+        "title": "Conservation across two reserves",
+        "source": "https://www.peaceparks.org/news/securing-the-biodiversity-of-africas-warmest-heart/",
+        "add": ""
+      },
+      {
+        "chapter": "nature",
+        "index": 1,
+        "title": "Open-country birds",
+        "source": "https://www.malawitourism.com/regions/north-malawi/nyika-national-park/",
+        "add": ""
+      },
+      {
+        "chapter": "nature",
+        "index": 3,
+        "title": "Roan on the plateau",
+        "source": "https://www.malawitourism.com/regions/north-malawi/nyika-national-park/",
+        "add": "During the breeding season they may gather in substantial herds, though finding them is always a matter of chance."
+      },
+      {
+        "chapter": "nature",
+        "index": 4,
+        "title": "The great eland",
+        "source": "https://www.malawitourism.com/regions/north-malawi/nyika-national-park/",
+        "add": "The plateau is one of the places where these immense antelope can gather in groups; stop and watch rather than immediately moving on."
+      }
+    ],
+    "majete-wildlife-reserve": [
+      {
+        "chapter": "reasons",
+        "index": 0,
+        "title": "The remarkable rebirth of Majete",
+        "source": "https://www.africanparks.org/the-parks/majete",
+        "add": "The initial reintroductions began with rhinoceros in 2003, followed by elephants three years later."
+      },
+      {
+        "chapter": "reasons",
+        "index": 1,
+        "title": "The patient safari",
+        "source": "https://www.safaribookings.com/majete/expert-reviews",
+        "add": ""
+      },
+      {
+        "chapter": "reasons",
+        "index": 2,
+        "title": "The first African Parks mandate",
+        "source": "https://www.africanparks.org/sites/default/files/uploads/resources/2017-05/APN_AnnualReport_2010.pdf#page=15",
+        "add": "The original partnership included rehabilitation, development and long-term management, not just bringing animals back."
+      },
+      {
+        "chapter": "reasons",
+        "index": 3,
+        "title": "Home of the Big Five",
+        "source": "https://www.africanparks.org/the-parks/majete",
+        "add": "The park has also reintroduced giraffes, cheetahs and African wild dogs; each tells a different part of the restoration story."
+      },
+      {
+        "chapter": "hidden-gems",
+        "index": 0,
+        "title": "The waterways of Elephant Marsh",
+        "source": "https://www.malawitourism.com/regions/south-malawi/elephant-marsh/",
+        "add": "The wetland is not inside Majete, so ask separately about access, boat arrangements and the best local birding opportunities."
+      },
+      {
+        "chapter": "hidden-gems",
+        "index": 1,
+        "title": "The marsh beyond the reserve",
+        "source": "https://www.shirevalleyconservation.com/the-elephant-marsh",
+        "add": ""
+      },
+      {
+        "chapter": "hidden-gems",
+        "index": 2,
+        "title": "Mixed woodland",
+        "source": "https://www.africanparks.org/sites/default/files/uploads/resources/2017-05/APN_AnnualReport_2003.pdf#page=11",
+        "add": ""
+      },
+      {
+        "chapter": "extraordinary",
+        "index": 0,
+        "title": "Lengwe and the valley beyond",
+        "source": "https://www.malawitourism.com/regions/south-malawi/lower-shire-valley/",
+        "add": ""
+      },
+      {
+        "chapter": "extraordinary",
+        "index": 2,
+        "title": "From reserve to wetland",
+        "source": "https://www.shirevalleyconservation.com/the-elephant-marsh",
+        "add": ""
+      },
+      {
+        "chapter": "nature",
+        "index": 0,
+        "title": "Woodland species",
+        "source": "https://www.africanparks.org/the-parks/majete",
+        "add": ""
+      },
+      {
+        "chapter": "nature",
+        "index": 1,
+        "title": "Elephant Marsh birdlife",
+        "source": "https://www.shirevalleyconservation.com/the-elephant-marsh",
+        "add": "Bring binoculars and allow time for birds that may be concealed among vegetation, rather than expecting them in every channel."
+      },
+      {
+        "chapter": "nature",
+        "index": 2,
+        "title": "Different habitats in Lengwe",
+        "source": "https://www.malawitourism.com/regions/south-malawi/lower-shire-valley/",
+        "add": ""
+      },
+      {
+        "chapter": "planning",
+        "index": 1,
+        "title": "Base yourself thoughtfully",
+        "source": "https://www.malawitourism.com/regions/south-malawi/lower-shire-valley/",
+        "add": "A separate Lower Shire leg gives room for the different landscape and access arrangements, instead of treating every reserve as part of Majete."
+      }
+    ],
+    "livingstonia": [
+      {
+        "chapter": "reasons",
+        "index": 0,
+        "title": "The historical town above the lake",
+        "source": "https://www.malawitourism.com/regions/north-malawi/livingstonia-mission/",
+        "add": "The present settlement is the third location of the mission after its earlier ventures at Cape Maclear and Bandawe."
+      },
+      {
+        "chapter": "reasons",
+        "index": 1,
+        "title": "Learning on the plateau",
+        "source": "https://malawi-india.org/northern-lakeshore-lakes.html",
+        "add": ""
+      },
+      {
+        "chapter": "reasons",
+        "index": 3,
+        "title": "A church above the lake",
+        "source": "https://www.malawitourism.com/regions/north-malawi/livingstonia-mission/",
+        "add": ""
+      },
+      {
+        "chapter": "hidden-gems",
+        "index": 0,
+        "title": "The spectacular Manchewe Falls",
+        "source": "https://www.themushroomfarmmalawi.com/activities.html",
+        "add": "Combine the waterfall with a separate walk into town if the guide recommends it; do not assume the cave is accessible."
+      },
+      {
+        "chapter": "hidden-gems",
+        "index": 1,
+        "title": "A town with a complicated history",
+        "source": "https://www.malawitourism.com/regions/north-malawi/livingstonia-mission/",
+        "add": ""
+      },
+      {
+        "chapter": "hidden-gems",
+        "index": 2,
+        "title": "The streets of the old settlement",
+        "source": "https://www.malawitourism.com/regions/north-malawi/livingstonia-mission/",
+        "add": "The Stone House and church provide contrasting starting points for understanding the settlement, not merely viewpoints over the lake."
+      },
+      {
+        "chapter": "hidden-gems",
+        "index": 3,
+        "title": "Sunrise over the Rift Valley",
+        "source": "https://malawitravel.org/participants-malawi-travel/mushroom-farms-eco-lodge.html",
+        "add": "The cliffside accommodation above Chitimba provides a particularly direct perspective on the escarpment."
+      },
+      {
+        "chapter": "extraordinary",
+        "index": 0,
+        "title": "Back down to Chitimba",
+        "source": "https://malawi-india.org/northern-lakeshore-lakes.html",
+        "add": ""
+      },
+      {
+        "chapter": "extraordinary",
+        "index": 1,
+        "title": "An escarpment walking day",
+        "source": "https://www.themushroomfarmmalawi.com/activities.html",
+        "add": ""
+      },
+      {
+        "chapter": "local-life",
+        "index": 0,
+        "title": "Life on the edge at Mushroom Farm",
+        "source": "https://malawitravel.org/participants-malawi-travel/mushroom-farms-eco-lodge.html",
+        "add": "The lodge lists permaculture, cooking and wood-carving activities that can introduce visitors to work beyond the viewpoint."
+      },
+      {
+        "chapter": "local-life",
+        "index": 2,
+        "title": "Education across generations",
+        "source": "https://malawi-india.org/northern-lakeshore-lakes.html",
+        "add": ""
+      },
+      {
+        "chapter": "planning",
+        "index": 1,
+        "title": "Choose the road carefully",
+        "source": "https://www.themushroomfarmmalawi.com/directions.html",
+        "add": ""
+      },
+      {
+        "chapter": "planning",
+        "index": 3,
+        "title": "Continue to the north",
+        "source": "https://www.themushroomfarmmalawi.com/directions.html",
+        "add": "For the northern route or border connection, use the operator’s current directions and confirm the final escarpment transfer independently."
+      }
+    ],
+    "nkhata-bay": [
+      {
+        "chapter": "reasons",
+        "index": 0,
+        "title": "The colourful harbour of Nkhata Bay",
+        "source": "https://tourism.malawian.com/destinations/nkhata-bay/",
+        "add": "The harbour is also a transport link between the mainland and islands, giving the town a different atmosphere from a secluded beach resort."
+      },
+      {
+        "chapter": "reasons",
+        "index": 1,
+        "title": "A morning in the market",
+        "source": "https://muminmalawi.wordpress.com/2023/07/24/exploring-nkhata-bay/",
+        "add": "Choose produce with the vendors and give the market time before heading back to the lake; it is an everyday shopping place rather than a display for visitors."
+      },
+      {
+        "chapter": "reasons",
+        "index": 2,
+        "title": "Chikale Beach",
+        "source": "https://www.travelomalawi.com/places-to-visit/nkhata-bay/",
+        "add": "Chikale lies just outside the town centre and has simple accommodation, a useful alternative for travellers who prefer direct access to a sandy shore."
+      },
+      {
+        "chapter": "reasons",
+        "index": 3,
+        "title": "The beaches of Chintheche",
+        "source": "https://www.malawitourism.com/regions/north-malawi/chintheche/",
+        "add": "Chintheche is known for shorefront lodges; compare their access and beach setting instead of assuming they are within the harbour town."
+      },
+      {
+        "chapter": "reasons",
+        "index": 4,
+        "title": "The lake's travelling port",
+        "source": "https://tourism.malawian.com/destinations/nkhata-bay/",
+        "add": ""
+      },
+      {
+        "chapter": "hidden-gems",
+        "index": 0,
+        "title": "Chintheche beyond the harbour",
+        "source": "https://www.malawitourism.com/regions/north-malawi/chintheche/",
+        "add": ""
+      },
+      {
+        "chapter": "hidden-gems",
+        "index": 1,
+        "title": "From harbour to beach",
+        "source": "https://www.malawitourism.com/regions/north-malawi/chintheche/",
+        "add": "If your itinerary includes both Nkhata Bay and Chintheche, reserve a separate stretch of time for each rather than booking a single harbour-based afternoon."
+      },
+      {
+        "chapter": "hidden-gems",
+        "index": 2,
+        "title": "Secluded coves and lakeside retreats",
+        "source": "https://tourism.malawian.com/destinations/nkhata-bay/",
+        "add": "The steep, wooded hills around the harbour give way to small coves; check shore access with your local host rather than crossing private land."
+      },
+      {
+        "chapter": "extraordinary",
+        "index": 0,
+        "title": "The earlier Bandawe mission",
+        "source": "https://straylight.cs.st-andrews.ac.uk/malawi/galleries/contents.php?id=94&layerid=2&title=Malawi+-+Archaeological+Sites+Gallery",
+        "add": ""
+      },
+      {
+        "chapter": "extraordinary",
+        "index": 2,
+        "title": "Harbour to sandy shore",
+        "source": "https://www.malawitourism.com/regions/north-malawi/chintheche/",
+        "add": "A longer stay outside town makes sense if the long sandy beaches are your priority; keep the harbour day for travel and market life."
+      },
+      {
+        "chapter": "local-life",
+        "index": 2,
+        "title": "Bandawe's living heritage",
+        "source": "https://straylight.cs.st-andrews.ac.uk/malawi/galleries/contents.php?id=94&layerid=2&title=Malawi+-+Archaeological+Sites+Gallery",
+        "add": ""
+      },
+      {
+        "chapter": "local-life",
+        "index": 3,
+        "title": "The port in the historic record",
+        "source": "https://www.malawitourism.com/regions/north-malawi/nkhata-bay/",
+        "add": "Nkhata Bay is closely associated with the early lake voyages of David Livingstone; its contemporary role as a working port matters just as much."
+      },
+      {
+        "chapter": "nature",
+        "index": 0,
+        "title": "The underwater lake",
+        "source": "https://aquaafrica.co.uk/",
+        "add": ""
+      },
+      {
+        "chapter": "nature",
+        "index": 1,
+        "title": "Forested slopes meet water",
+        "source": "https://www.malawitourism.com/regions/north-malawi/nkhata-bay/",
+        "add": "Further north along the lakeshore, the escarpment can reach the water itself; notice that very different terrain from Chintheche’s sandier shore."
+      },
+      {
+        "chapter": "nature",
+        "index": 2,
+        "title": "The northern beach habitat",
+        "source": "https://www.malawitourism.com/regions/north-malawi/chintheche/",
+        "add": "Beach access varies with individual properties and local settlements. Ask where public or authorised access is available, particularly before choosing a walking route."
+      },
+      {
+        "chapter": "planning",
+        "index": 1,
+        "title": "Plan the harbour connection",
+        "source": "https://tourism.malawian.com/destinations/nkhata-bay/",
+        "add": "The Ilala links the port with other lakeshore stops and Likoma; verify the current sailing timetable directly."
+      },
+      {
+        "chapter": "planning",
+        "index": 2,
+        "title": "Choose town or beach",
+        "source": "https://www.malawitourism.com/regions/north-malawi/chintheche/",
+        "add": ""
+      },
+      {
+        "chapter": "planning",
+        "index": 3,
+        "title": "A responsible water day",
+        "source": "https://aquaafrica.co.uk/",
+        "add": "For diving or snorkelling, choose a qualified operator and discuss experience, equipment, weather and the site before entering the water; make a land-based alternative if conditions are unsuitable."
+      }
+    ],
+    "zomba-plateau": [
+      {
+        "chapter": "reasons",
+        "index": 0,
+        "title": "The mountain above the city",
+        "source": "https://www.malawitourism.com/regions/south-malawi/zomba-plateau/",
+        "add": "The massif belongs to the Shire Highlands and rises directly behind the city, so town and mountain can be explored from a single base."
+      },
+      {
+        "chapter": "reasons",
+        "index": 1,
+        "title": "Hidden waterfalls and forest trails",
+        "source": "https://www.zombatourguides.com/hikes",
+        "add": "The local guides describe a streamside nature trail connecting Mandala Falls, the trout farm, Williams Falls and the reservoir; ask which sections suit the day."
+      },
+      {
+        "chapter": "reasons",
+        "index": 2,
+        "title": "The waters of Mulunguzi",
+        "source": "https://www.zombatourguides.com/hikes",
+        "add": "The paths around the reservoir connect with waterfall and forest routes, making the dam a useful orientation point for a guided outing."
+      },
+      {
+        "chapter": "reasons",
+        "index": 3,
+        "title": "The heritage of Malawi’s former capital",
+        "source": "https://visitmalawi.mw/zomba/",
+        "add": "The city remained the capital of independent Malawi until the government moved to Lilongwe in 1975."
+      },
+      {
+        "chapter": "hidden-gems",
+        "index": 0,
+        "title": "Water in the forest",
+        "source": "https://www.zombatourguides.com/hikes",
+        "add": ""
+      },
+      {
+        "chapter": "hidden-gems",
+        "index": 1,
+        "title": "The panoramic viewpoints",
+        "source": "https://www.zombatourguides.com/hikes",
+        "add": "Emperor’s View and Queen’s View look over the city towards the surrounding plains; the two names commemorate visits by historical figures."
+      },
+      {
+        "chapter": "hidden-gems",
+        "index": 2,
+        "title": "The botanical garden",
+        "source": "https://www.malawitourism.com/regions/south-malawi/zomba-town/",
+        "add": ""
+      },
+      {
+        "chapter": "extraordinary",
+        "index": 0,
+        "title": "The city beneath the mountain",
+        "source": "https://www.malawitourism.com/regions/south-malawi/zomba-town/",
+        "add": "Allow time for the market, old government buildings and the botanical garden below the plateau rather than treating town as a road junction."
+      },
+      {
+        "chapter": "extraordinary",
+        "index": 1,
+        "title": "Forest trails and streams",
+        "source": "https://www.zombatourguides.com/hikes",
+        "add": "Ask about the short forest trail around the hotel if you prefer a modest walk; longer routes connect dams, waterfalls and the plateau ridge."
+      },
+      {
+        "chapter": "extraordinary",
+        "index": 2,
+        "title": "Town and mountain in one stay",
+        "source": "https://visitmalawi.mw/zomba/",
+        "add": ""
+      },
+      {
+        "chapter": "taste",
+        "index": 0,
+        "title": "A city market visit",
+        "source": "https://www.malawitourism.com/regions/south-malawi/zomba-town/",
+        "add": ""
+      },
+      {
+        "chapter": "local-life",
+        "index": 1,
+        "title": "A university city",
+        "source": "https://www.malawitourism.com/regions/south-malawi/zomba-town/",
+        "add": ""
+      },
+      {
+        "chapter": "nature",
+        "index": 0,
+        "title": "Water on the plateau",
+        "source": "https://www.zombatourguides.com/hikes",
+        "add": ""
+      },
+      {
+        "chapter": "nature",
+        "index": 1,
+        "title": "Forest and open viewpoints",
+        "source": "https://www.malawitourism.com/regions/south-malawi/zomba-plateau/",
+        "add": ""
+      },
+      {
+        "chapter": "nature",
+        "index": 2,
+        "title": "Birdwatching at a gentler pace",
+        "source": "https://www.zombatourguides.com/hikes",
+        "add": ""
+      },
+      {
+        "chapter": "planning",
+        "index": 2,
+        "title": "Verify paths and viewpoints",
+        "source": "https://www.zombatourguides.com/hikes",
+        "add": "The local guides describe several distinct circuits; plan around the route length and the group’s abilities rather than the number of landmarks covered."
+      }
+    ],
+    "senga-bay": [
+      {
+        "chapter": "reasons",
+        "index": 1,
+        "title": "The Blue Zebra experience",
+        "source": "https://bluezebra.mw/experience/",
+        "add": "Confirm which activities are included in the stay and which are dependent on lake conditions; the island is not an ordinary road-access resort."
+      },
+      {
+        "chapter": "reasons",
+        "index": 2,
+        "title": "The lake closest to Lilongwe",
+        "source": "https://www.malawitourism.com/regions/central-malawi/salima-senga-bay/",
+        "add": "Salima town lies inland on the junction of regional roads, with market and services distinct from the resort beach itself."
+      },
+      {
+        "chapter": "reasons",
+        "index": 3,
+        "title": "An island sanctuary",
+        "source": "https://www.malawitourism.com/regions/central-malawi/marelli-islands/",
+        "add": "The archipelago is part of the protected lake landscape, making the rules for landings and underwater activities important parts of trip planning."
+      },
+      {
+        "chapter": "hidden-gems",
+        "index": 0,
+        "title": "Life around the rocky shore",
+        "source": "https://bluezebra.mw/lake-activities-2/",
+        "add": ""
+      },
+      {
+        "chapter": "hidden-gems",
+        "index": 1,
+        "title": "A world of tiny colours",
+        "source": "https://www.malawitourism.com/regions/central-malawi/marelli-islands/",
+        "add": "The reefs and rocky shores support a diversity of cichlids; observe without touching fish or dislodging rocks."
+      },
+      {
+        "chapter": "extraordinary",
+        "index": 0,
+        "title": "A protected landscape from the mainland",
+        "source": "https://whc.unesco.org/en/list/289/",
+        "add": ""
+      },
+      {
+        "chapter": "extraordinary",
+        "index": 1,
+        "title": "Exploring the islands by water",
+        "source": "https://bluezebra.mw/lake-activities-2/",
+        "add": "Check which excursions are available from the specific operator and their return arrangements before setting out."
+      },
+      {
+        "chapter": "extraordinary",
+        "index": 2,
+        "title": "An island-focused birding outing",
+        "source": "https://bluezebra.mw/nature-trails-wildlife/",
+        "add": ""
+      },
+      {
+        "chapter": "local-life",
+        "index": 2,
+        "title": "The people protecting the islands",
+        "source": "https://whc.unesco.org/en/list/289/",
+        "add": ""
+      },
+      {
+        "chapter": "nature",
+        "index": 1,
+        "title": "Three different island shapes",
+        "source": "https://www.malawitourism.com/regions/central-malawi/marelli-islands/",
+        "add": ""
+      },
+      {
+        "chapter": "nature",
+        "index": 2,
+        "title": "Shoreline birdlife",
+        "source": "https://bluezebra.mw/nature-trails-wildlife/",
+        "add": ""
+      },
+      {
+        "chapter": "planning",
+        "index": 0,
+        "title": "Before you go",
+        "source": "https://bluezebra.mw/contact-us/",
+        "add": ""
+      },
+      {
+        "chapter": "planning",
+        "index": 1,
+        "title": "Plan island access separately",
+        "source": "https://bluezebra.mw/contact-us/",
+        "add": ""
+      },
+      {
+        "chapter": "planning",
+        "index": 2,
+        "title": "Choose the right base",
+        "source": "https://www.malawitourism.com/regions/central-malawi/salima-senga-bay/",
+        "add": ""
+      },
+      {
+        "chapter": "planning",
+        "index": 3,
+        "title": "Water safety comes first",
+        "source": "https://bluezebra.mw/lake-activities-2/",
+        "add": ""
+      }
+    ],
+    "nkhotakota-wildlife-reserve": [
+      {
+        "chapter": "reasons",
+        "index": 0,
+        "title": "The river wilderness",
+        "source": "https://www.africanparks.org/the-parks/nkhotakota",
+        "add": "The reserve stretches from the Rift escarpment towards the lake, covering an important catchment rather than a single river corridor."
+      },
+      {
+        "chapter": "reasons",
+        "index": 1,
+        "title": "The wilderness of the Bua River",
+        "source": "https://visitnkhotakota.org/day-visitors/",
+        "add": "The visitor programme describes a game-viewing hide on the Bua and a separate viewpoint on the Kaombe River; ask about current access."
+      },
+      {
+        "chapter": "reasons",
+        "index": 2,
+        "title": "A wilderness restored",
+        "source": "https://www.africanparks.org/the-parks/nkhotakota",
+        "add": "Recovery has involved restoring wildlife populations and supporting sustainable livelihoods around the reserve, not only moving animals."
+      },
+      {
+        "chapter": "reasons",
+        "index": 3,
+        "title": "The miombo hills",
+        "source": "https://www.africanparks.org/the-parks/nkhotakota",
+        "add": ""
+      },
+      {
+        "chapter": "reasons",
+        "index": 4,
+        "title": "Two different forests",
+        "source": "https://www.malawitourism.com/regions/central-malawi/ntchisi-forest-reserve/",
+        "add": ""
+      },
+      {
+        "chapter": "hidden-gems",
+        "index": 0,
+        "title": "Inside Ntchisi rainforest",
+        "source": "https://www.malawitourism.com/regions/central-malawi/ntchisi-forest-reserve/",
+        "add": "The reserve protects some of Malawi’s remnant indigenous rainforest, a worthwhile contrast with the surrounding cultivated and woodland landscapes."
+      },
+      {
+        "chapter": "hidden-gems",
+        "index": 1,
+        "title": "Coffee beneath the forest canopy",
+        "source": "https://www.thecommonage.mw/coffee",
+        "add": "The local coffee enterprise describes its connection with growers; ask what can be visited or tasted at the time of your stay."
+      },
+      {
+        "chapter": "hidden-gems",
+        "index": 2,
+        "title": "Chipata Mountain",
+        "source": "https://visitnkhotakota.org/day-visitors/",
+        "add": ""
+      },
+      {
+        "chapter": "hidden-gems",
+        "index": 3,
+        "title": "Remote riverside retreats",
+        "source": "https://visitnkhotakota.org/day-visitors/",
+        "add": "Ask the reserve about the hide, nature walks and scenic stops, then choose the programme that fits your base and time."
+      },
+      {
+        "chapter": "extraordinary",
+        "index": 0,
+        "title": "Wildlife returning to the woodland",
+        "source": "https://www.africanparks.org/the-parks/nkhotakota/biodiversity-conservation",
+        "add": ""
+      },
+      {
+        "chapter": "extraordinary",
+        "index": 1,
+        "title": "A landscape-led safari",
+        "source": "https://visitnkhotakota.org/day-visitors/",
+        "add": "The reserve offers guided nature walks, which can suit visitors interested in plants and river scenery rather than long drives alone."
+      },
+      {
+        "chapter": "extraordinary",
+        "index": 2,
+        "title": "A forest day at Ntchisi",
+        "source": "https://www.thecommonage.mw/activities",
+        "add": ""
+      },
+      {
+        "chapter": "taste",
+        "index": 1,
+        "title": "Local produce and conservation",
+        "source": "https://www.africanparks.org/the-parks/nkhotakota",
+        "add": "The park’s community programmes include beekeeping, chilli farming and mango processing; look for products through legitimate local outlets when available."
+      },
+      {
+        "chapter": "local-life",
+        "index": 1,
+        "title": "The extraordinary journey of 520 elephants",
+        "source": "https://www.africanparks.org/largest-elephant-translocation-history-concludes-malawi",
+        "add": ""
+      },
+      {
+        "chapter": "local-life",
+        "index": 2,
+        "title": "Life around a watershed",
+        "source": "https://www.africanparks.org/the-parks/nkhotakota",
+        "add": ""
+      },
+      {
+        "chapter": "nature",
+        "index": 0,
+        "title": "Rivers as lifelines",
+        "source": "https://www.africanparks.org/the-parks/nkhotakota",
+        "add": ""
+      },
+      {
+        "chapter": "nature",
+        "index": 2,
+        "title": "A birding wilderness",
+        "source": "https://www.africanparks.org/the-parks/nkhotakota/biodiversity-conservation",
+        "add": "Look for the contrast between birds associated with the woodland and waterways; agree an outing with a guide rather than relying only on incidental sightings."
+      },
+      {
+        "chapter": "planning",
+        "index": 1,
+        "title": "Treat Ntchisi as its own stop",
+        "source": "https://www.malawitourism.com/regions/central-malawi/ntchisi-forest-reserve/",
+        "add": ""
+      },
+      {
+        "chapter": "planning",
+        "index": 2,
+        "title": "Know your entry point",
+        "source": "https://visitnkhotakota.org/day-visitors/",
+        "add": "The day-visitor guidance points self-drivers to Bua Gate; check the current opening arrangements and route with the reserve before travel."
+      },
+      {
+        "chapter": "planning",
+        "index": 3,
+        "title": "No guaranteed animals",
+        "source": "https://www.africanparks.org/the-parks/nkhotakota",
+        "add": "Allow more than one outing if wildlife viewing matters to your stay; the recovery story does not mean that animals are visible on every route."
+      }
+    ],
+    "dedza-mountain": [
+      {
+        "chapter": "reasons",
+        "index": 0,
+        "title": "The ancient paintings of Chongoni",
+        "source": "https://whc.unesco.org/en/list/476/",
+        "add": "The World Heritage property includes paintings associated with both hunter-gatherer groups and later farmers, an unusual combination in central Africa."
+      },
+      {
+        "chapter": "reasons",
+        "index": 3,
+        "title": "The art of Dedza pottery",
+        "source": "https://www.dedza-pottery.com/pottery-factory-tour",
+        "add": "Ask about the guided factory visit and how it differs from the hands-on pot-making session, which is a separate activity."
+      },
+      {
+        "chapter": "reasons",
+        "index": 4,
+        "title": "The granite highlands",
+        "source": "https://www.malawitourism.com/regions/central-malawi/dedza/",
+        "add": "Dedza Mountain rises immediately outside the town, allowing highland scenery to complement a pottery or heritage visit without conflating the sites."
+      },
+      {
+        "chapter": "hidden-gems",
+        "index": 0,
+        "title": "Dedza Pottery",
+        "source": "https://www.dedza-pottery.com/about-us",
+        "add": ""
+      },
+      {
+        "chapter": "hidden-gems",
+        "index": 1,
+        "title": "Clay, colour and craft",
+        "source": "https://www.dedza-pottery.com/pottery-factory-tour",
+        "add": ""
+      },
+      {
+        "chapter": "hidden-gems",
+        "index": 2,
+        "title": "Granite hills around Chongoni",
+        "source": "https://www.malawitourism.com/regions/central-malawi/chongoni-rock-art/",
+        "add": ""
+      },
+      {
+        "chapter": "extraordinary",
+        "index": 0,
+        "title": "The mountain behind the town",
+        "source": "https://www.malawitourism.com/regions/central-malawi/dedza/",
+        "add": ""
+      },
+      {
+        "chapter": "extraordinary",
+        "index": 1,
+        "title": "Read the paintings with a guide",
+        "source": "https://www.malawitourism.com/regions/central-malawi/chongoni-rock-art/",
+        "add": "Some shelters remain places of cultural importance today, so the guide’s advice on photography and access is as important as finding the paintings."
+      },
+      {
+        "chapter": "extraordinary",
+        "index": 2,
+        "title": "From clay to a finished object",
+        "source": "https://www.dedza-pottery.com/pottery-factory-tour",
+        "add": ""
+      },
+      {
+        "chapter": "taste",
+        "index": 1,
+        "title": "Tea with a ceramic cup",
+        "source": "https://www.dedza-pottery.com/restaurant",
+        "add": ""
+      },
+      {
+        "chapter": "local-life",
+        "index": 1,
+        "title": "The living heritage of the Chewa",
+        "source": "https://whc.unesco.org/en/list/476/",
+        "add": "The paintings preserve connections to ceremonies and cultural knowledge; ask custodians what can be interpreted publicly without intruding on private traditions."
+      },
+      {
+        "chapter": "local-life",
+        "index": 2,
+        "title": "Meet the Malawian artisans",
+        "source": "https://www.dedza-pottery.com/pottery-factory-tour",
+        "add": "The factory visit offers a direct opportunity to appreciate how contemporary objects are made before choosing pieces from the workshop shop."
+      },
+      {
+        "chapter": "local-life",
+        "index": 3,
+        "title": "Beyond Dedza: Mua Mission",
+        "source": "https://kungoni.org/",
+        "add": "Allow a separate stop for the centre’s cultural interpretation and art, with its own local guides and visitor arrangements."
+      },
+      {
+        "chapter": "nature",
+        "index": 0,
+        "title": "Forested granite hills",
+        "source": "https://www.malawitourism.com/regions/central-malawi/chongoni-rock-art/",
+        "add": "The shelters are distributed among the wooded granite hills, so a walk between accessible sites can reveal the terrain as well as the paintings."
+      },
+      {
+        "chapter": "planning",
+        "index": 0,
+        "title": "Before you go",
+        "source": "https://www.dedza-pottery.com/rock-paintings",
+        "add": "The pottery provides an established place to enquire about local guidance before heading towards the rock shelters."
+      },
+      {
+        "chapter": "planning",
+        "index": 2,
+        "title": "Separate the two craft stories",
+        "source": "https://www.malawitourism.com/regions/central-malawi/chongoni-rock-art/",
+        "add": ""
+      }
+    ]
+  },
+  "story_source_links": {
+    "s01": [
+      "https://skagit.edu/currents-magazine/assets/Currents-Winter-2011.pdf#page=3",
+      "Archival portrait · Skagit Valley College, page 3"
+    ],
+    "s02": [
+      "https://blogs.ncl.ac.uk/speccoll/2020/10/23/black-history-month-oct-2020/",
+      "Archival portrait · Amnesty International via Newcastle University (CC BY-NC-SA 2.0)"
+    ],
+    "s03": [
+      "https://www.insidehook.com/music/grammy-nominated-prison-musicians-zomba-prison-project-release-second-album-will-not-stop-singing",
+      "Documentary group photograph · original report"
+    ],
+    "s05": [
+      "https://www.transaid.org/wp-content/uploads/2025/03/4-Transaid-Technical-Case-Study-The-MchinjiMwami-bicycle-ambulance-project.pdf#page=1",
+      "Original project technical case study · Transaid"
+    ],
+    "s06": [
+      "https://www.unima.ac.mw/images/bulletin/Volume2Issue2.pdf#page=9",
+      "Archival portrait · University of Malawi, page 9"
+    ],
+    "s07": [
+      "https://www.saatchiart.com/artmyck",
+      "Artist profile and work · Myck Mtika"
+    ],
+    "s08": [
+      "https://musicinafrica.net/node/390561",
+      "2026 festival report and photograph · Music In Africa"
+    ],
+    "s10": [
+      "https://www.flickr.com/photos/skipr/7761571342",
+      "Original photograph · Skip Russell (CC BY-NC-ND 2.0)"
+    ]
+  },
+  "photo_state": "Eight source-only notes remain; links are not displayed photographs or permission. Original images retain their licenses; no compatible reusable exact photo confirmed. Mchinji entry is a technical source rather than verified portrait. No outreach, no new photo embed.",
+  "qa": {
+    "candidate_run": 52402695258,
+    "candidate_commit": "40faae6ca2062718c0cd0c61af489780d30a92f9",
+    "desktop": {
+      "technical": 10,
+      "editorial": 10
+    },
+    "iphone_16_pro_webkit_emulation": {
+      "technical": 10,
+      "editorial": 10
+    },
+    "story_links": 29,
+    "photo_refs": 37,
+    "registry_check": "PASS records 2528; source links only; no photo registry change"
+  },
+  "locks": "HERO/UI/LIKOMA/CAPE MACLEAR untouched, noindex,nofollow, Timing OS HOLD, unchanged asset tags and gallery metadata",
+  "budget": "Feel Malawi organization four hard stops $0/$0 read back; no paid services or new infrastructure; private HQ billing not verified; no private workflow triggered",
+  "neon": "NOT VERIFIED; previous mirror 52392717555 not current; secure personal credential request declined.",
+  "release_parent": "dff5e1a24232479783d94cf177661dc5fe30c6a9",
+  "rebase_review": "Only added operations/2026-12-28-uix212-live-individual-audit.json; both candidate source blobs unchanged and all concurrent changes preserved."
+}
