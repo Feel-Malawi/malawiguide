@@ -1,0 +1,107 @@
+{
+  "project_id": "africa-guide",
+  "kind": "FINAL_SPRINT_1_WEBSITE_EXCELLENCE_INCREMENTAL_CHECKPOINT",
+  "state": "PARTIAL_PUBLISHED",
+  "occurred_at": "2026-12-28T17:34:31Z",
+  "scope": "Existing FINAL SPRINT 1, Likoma hybrid, P0–P2",
+  "previous_checkpoint": "operations/2026-12-28-final-sprint-1-website-excellence-09535d92.json",
+  "release": "862e35a3d07bd46c346dc08b39c5acb17fe6095b",
+  "change": {
+    "file": "index.html",
+    "pr": "https://github.com/Feel-Malawi/malawiguide/pull/3",
+    "type": "Four exact official provider gallery links; no photo additions",
+    "reverse_diff": "PASS; only mgLodgeGalleryOverrides changes",
+    "provider_links": {
+      "Africa House Malawi": "https://www.africahousemalawi.com/rooms",
+      "Thangadzi Lodge": "https://www.shirevalleyconservation.com/thangadzi-lodge-your-stay",
+      "Sunbird Chintheche": "https://www.sunbirdmalawi.com/hotels/sunbird-chintheche.html",
+      "Sunbird Mount Soche": "https://www.sunbirdmalawi.com/hotels/sunbird-mount-soche.html"
+    }
+  },
+  "verification": {
+    "pages_run": "https://github.com/Feel-Malawi/malawiguide/actions/runs/52348256978",
+    "pages": "SUCCESS; live readback of all four links",
+    "desktop": "Chromium live",
+    "responsive": "Existing 393px Chromium frame; document width and scroll width 378, four links PASS",
+    "physical_iphone": "NOT_VERIFIED",
+    "smoke_audit": {
+      "route_visits_including_aliases": 225,
+      "geographic_cards": 111,
+      "figures_with_source_links": 1346,
+      "scope": "DOM headings, source link presence, horizontal overflow, noindex; previous production baseline with subsequent four-link change separately verified; not visual score or rights approval"
+    },
+    "full_visual_qa": "https://github.com/Feel-Malawi/malawiguide/actions/runs/52313696738/attempts/2",
+    "full_visual_qa_state": "IN_PROGRESS at checkpoint; current target 8.5/10 NOT_CERTIFIED"
+  },
+  "gmail": {
+    "status": "RESTORED via authorized native connector",
+    "project": "Technical queries pre/during/post deployment; no matching Dec 28 alerts, older Dec 27 CI failures superseded by later successful runs",
+    "hq": "Scoped historical failure superseded by subsequent successful entanglement"
+  },
+  "budget": {
+    "currency": "USD",
+    "org_net": 0,
+    "personal_net": 0,
+    "org_linux_minutes": 2022,
+    "personal_linux_minutes": 1047,
+    "hard_stop_caps": [
+      "actions",
+      "packages",
+      "codespaces",
+      "git_lfs"
+    ],
+    "paid_resources_added": false
+  },
+  "photography": {
+    "source_register": "photo-pack/image-rights-register.json",
+    "records": 2455,
+    "added": 0,
+    "prior_missing_exact_stays": 34,
+    "prior_missing_exact_stays_current_recount": "NOT_VERIFIED",
+    "current_zero_rendered_image_stays": [
+      "JB Shoreline Villa",
+      "Lakeshore Romantic Bungalow",
+      "Sunbird Chintheche",
+      "Kachere Kastle",
+      "Kumbali Country Lodge",
+      "Latitude 13",
+      "President Hotel at Umodzi Park",
+      "Africa House Malawi",
+      "Norman Carr Cottage",
+      "Amaryllis Hotel",
+      "Sunbird Mount Soche",
+      "Game Haven Lodge",
+      "Thangadzi Lodge",
+      "Fisherman's Rest"
+    ],
+    "current_zero_rendered_image_restaurants": [
+      "21 Grill on Hannover",
+      "Ryalls Restaurant",
+      "Kabula Grill",
+      "Kumbali Country Lodge Restaurant",
+      "The Thyolo House Restaurant",
+      "Mayoka Village Restaurant",
+      "Kaya Mawa dining",
+      "Ama Khofi",
+      "Kips Mangochi",
+      "Orchid Café & Restaurant"
+    ],
+    "reason": "Exact source research and registry screening; no new verified reuse authorization established. Four provider links are not photos."
+  },
+  "locks": {
+    "hero": "UNCHANGED",
+    "ui": "UNCHANGED",
+    "noindex": "PASS",
+    "timing_os": "HOLD; unchanged"
+  },
+  "ai_hq": {
+    "previous_event_mirror": "https://github.com/mconforzi/HQ/actions/runs/52345883025",
+    "previous_event_parity": "1837 canonical IDs, 1839 DB events including 2 preserved DB-only",
+    "current_event": "SYNC_OUT_PENDING"
+  },
+  "next": [
+    "Recover exact authorized venue assets with existing Likoma hybrid method; no generic substitutes",
+    "Read current full QA logs and verify per-route visual quality and interactions",
+    "Verify current event through canonical HQ and existing personal Neon mirror and projection; no new engine"
+  ]
+}
