@@ -414,6 +414,16 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
+      "asset_key": "assets/images/commons-originals/bf44360bab8a2f8c95c5034f29f718103d5e016afd2566027fc6b9021b6b6c10.jpg",
+      "references": [
+        "extraordinary-stories/index.html:figure:38:image:1",
+        "extraordinary-stories/index.html:loose-image:27",
+        "index.html:photos:ilala"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
       "asset_key": "assets/images/commons-originals/d7331e499696b4af826c12e96d19f915a9d9565b5616e70a24990832b63413c8.jpg",
       "references": [
         "assets/brand/subpage-ui.js:exactSupplement:karonga-cultural-and-museum-centre.0",
@@ -1012,6 +1022,16 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
+      "asset_key": "assets/images/likoma-v3/likoma-island-cathedral-malawi.webp",
+      "references": [
+        "assets/images/likoma-v3/media-manifest.json:cathedral",
+        "extraordinary-stories/index.html:figure:12:image:1",
+        "extraordinary-stories/index.html:loose-image:7"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
       "asset_key": "assets/images/masks-art/chewa-mask-800.jpg",
       "references": [
         "culture/masks-art/index.html:figure:12:image:1",
@@ -1060,6 +1080,16 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
+      "asset_key": "assets/images/optimized-v1/4df47850cf61113677d311be48304461608376f6e923f85b1d55c7bfcddd60e9-2400.webp",
+      "references": [
+        "history.html:figure:11:image:1",
+        "history.html:figure:45:image:1",
+        "index.html:mgCoverageExactV7:bandawe-mission"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
       "asset_key": "assets/images/optimized-v1/62cf497e5fecebe78c4ef44552fdfc335d4c355ded3f541827e6c63beb625a09-2400.webp",
       "references": [
         "assets/brand/subpage-ui.js:exactSupplement:top10-editorial.4",
@@ -1091,6 +1121,9 @@
     {
       "asset_key": "assets/images/optimized-v1/f5d67302a0f938b378084387dcf1a0a9b6d5d00119ca470ff3a5c915ef4b3c09-1600.webp",
       "references": [
+        "extraordinary-stories/index.html:figure:33:image:1",
+        "extraordinary-stories/index.html:figure:8:image:1",
+        "extraordinary-stories/index.html:loose-image:24",
         "index.html:photos:majete",
         "index.html:photos:majete-portrait"
       ],
@@ -1209,6 +1242,12 @@
       "asset_key": "assets/images/quality-first/gm-v2-flora-mulanje.webp",
       "references": [
         "assets/brand/subpage-ui.js:exactSupplement:top10-editorial.1",
+        "deep-time/index.html:figure:7:image:1",
+        "extraordinary-stories/index.html:figure:18:image:1",
+        "extraordinary-stories/index.html:figure:19:image:1",
+        "extraordinary-stories/index.html:figure:21:image:1",
+        "extraordinary-stories/index.html:loose-image:11",
+        "extraordinary-stories/index.html:loose-image:12",
         "flora.html:figure:2:image:1"
       ],
       "candidate_references": 0,
@@ -1229,6 +1268,24 @@
         "assets/brand/subpage-ui.js:exactSupplement:bua-river-lodge.0",
         "assets/brand/subpage-ui.js:exactSupplement:kachenga-bush-camp.1",
         "assets/brand/subpage-ui.js:exactSupplement:rafiki-safari-camp.1"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/hybrid-the-paintings-and-the-living-landscape-4d61237d.webp",
+      "references": [
+        "deep-time/index.html:figure:19:image:1",
+        "index.html:fmAreaEditorialV4:dedza-mountain.photoSources.3"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/hybrid-v11-read-the-paintings-with-a-guide-1a210c10.webp",
+      "references": [
+        "deep-time/index.html:figure:18:image:1",
+        "index.html:fmAreaEditorialV4:dedza-mountain.photoSources.7"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -1449,6 +1506,15 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
+      "asset_key": "assets/images/quality-first/macro-v14-1ec402028cea96.webp",
+      "references": [
+        "deep-time/index.html:figure:2:image:1",
+        "index.html:fmAreaEditorialV4:nyika-national-park.photoSources.20"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
       "asset_key": "assets/images/quality-first/macro-v14-365b333fca2b31.webp",
       "references": [
         "index.html:fmAreaEditorialV4:cape-maclear.photoSources.9",
@@ -1482,6 +1548,17 @@
       "references": [
         "assets/brand/subpage-ui.js:exactSupplement:africawildtruck-camp-lodge.1",
         "index.html:fmAreaEditorialV4:mount-mulanje.photoSources.11"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/macro-v15-abb72eceee268d.webp",
+      "references": [
+        "extraordinary-stories/index.html:figure:1:image:1",
+        "extraordinary-stories/index.html:figure:20:image:1",
+        "extraordinary-stories/index.html:loose-image:13",
+        "index.html:fmAreaEditorialV4:mount-mulanje.photoSources.15"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -1659,6 +1736,17 @@
         "assets/brand/subpage-ui.js:exactSupplement:safari-beach-lodge.1",
         "assets/brand/subpage-ui.js:exactSupplement:wheelhouse-marina.1",
         "index.html:fmAreaEditorialV4:senga-bay.photoSources.9"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/thyolo-tea-groeger-cc-by-sa-3.jpg",
+      "references": [
+        "history.html:figure:14:image:1",
+        "history.html:figure:41:image:1",
+        "history.html:loose-image:6",
+        "index.html:fmAreaEditorialV4:satemwa-thyolo-tea-estates.photoSources.4"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -3379,16 +3467,6 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/3/30/Teeplantage_bei_Thyolo.jpg",
-      "references": [
-        "history.html:figure:14:image:1",
-        "history.html:figure:41:image:1",
-        "history.html:loose-image:6"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
       "asset_key": "https://upload.wikimedia.org/wikipedia/commons/3/33/Jungle_at_Mount_Mulanje_%2815073630254%29.jpg",
       "references": [
         "index.html:fmAreaEditorialV4:mount-mulanje.photoSources.2",
@@ -3501,15 +3579,6 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Likoma_Island_Cathedral_-_Malawi.jpg",
-      "references": [
-        "extraordinary-stories/index.html:figure:12:image:1",
-        "extraordinary-stories/index.html:loose-image:7"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
       "asset_key": "https://upload.wikimedia.org/wikipedia/commons/5/57/%22Taking_Loads_up_from_the_Lake%22%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-038%29.jpg",
       "references": [
         "history.html:figure:10:image:1",
@@ -3523,19 +3592,6 @@
       "references": [
         "wildlife.html:photos:alternative-11",
         "wildlife.html:rows:10.alternatePhoto"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/6/60/Mount_Mulanje.jpg",
-      "references": [
-        "deep-time/index.html:figure:7:image:1",
-        "extraordinary-stories/index.html:figure:18:image:1",
-        "extraordinary-stories/index.html:figure:19:image:1",
-        "extraordinary-stories/index.html:figure:21:image:1",
-        "extraordinary-stories/index.html:loose-image:11",
-        "extraordinary-stories/index.html:loose-image:12"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -3682,15 +3738,6 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/9/90/Ilala_on_malawi_lake.jpg",
-      "references": [
-        "extraordinary-stories/index.html:figure:38:image:1",
-        "extraordinary-stories/index.html:loose-image:27"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
       "asset_key": "https://upload.wikimedia.org/wikipedia/commons/9/92/Widdringtonia_whytei_Mulanje_Malawi.jpg",
       "references": [
         "flora.html:figure:6:image:1",
@@ -3830,15 +3877,6 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/c/c6/%22Old_Mission_Station%2C_Bandawe%2C_Livingstonia%22%2C_Malawi%2C_ca.1910_%28imp-cswc-GB-237-CSWC47-LS4-1-003%29.jpg",
-      "references": [
-        "history.html:figure:11:image:1",
-        "history.html:figure:45:image:1"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
       "asset_key": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Acinonyx_jubatus.jpg",
       "references": [
         "wildlife.html:photos:cheetah",
@@ -3854,17 +3892,6 @@
         "history.html:figure:29:image:1",
         "history.html:figure:49:image:1",
         "history.html:loose-image:13"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Mulanje_View_at_Phalombe_01.jpg",
-      "references": [
-        "extraordinary-stories/index.html:figure:1:image:1",
-        "extraordinary-stories/index.html:figure:20:image:1",
-        "extraordinary-stories/index.html:loose-image:1",
-        "extraordinary-stories/index.html:loose-image:13"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -4036,17 +4063,6 @@
       "references": [
         "history.html:figure:3:image:1",
         "history.html:figure:51:image:1"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Elephant_at_Majete_wildlife_reserve.jpg",
-      "references": [
-        "extraordinary-stories/index.html:figure:33:image:1",
-        "extraordinary-stories/index.html:figure:8:image:1",
-        "extraordinary-stories/index.html:loose-image:24",
-        "wildlife.html:photos:majete"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -4929,8 +4945,8 @@
   "unparsed_maps": [],
   "record_count": 2404,
   "counts_by_state": {
-    "RECORDED_LICENCE_RECHECK_TERMS": 878,
-    "REVIEW_REQUIRED": 561,
+    "RECORDED_LICENCE_RECHECK_TERMS": 875,
+    "REVIEW_REQUIRED": 564,
     "RESTRICTED_REVIEW": 5,
     "OWNER_ARCHIVE_RELEASE_RECORDED": 140,
     "ACQUISITION_CANDIDATE_RECHECK": 820
@@ -7311,7 +7327,7 @@
     },
     {
       "reference": "deep-time/index.html:figure:18:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Chongoni_rock_art.jpg",
+      "asset": "/assets/images/quality-first/hybrid-v11-read-the-paintings-with-a-guide-1a210c10.webp",
       "title": "Rock painting at Mphunzi, Chongoni",
       "credit": "Rock painting at Mphunzi, Chongoni · Malawi (Japanese Wikipedia) · Public domain · original image, displayed responsively",
       "source": "https://commons.wikimedia.org/wiki/File:Chongoni_rock_art.jpg",
@@ -7329,7 +7345,7 @@
     },
     {
       "reference": "deep-time/index.html:figure:19:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Chongoni_Rock-Art_Area-110124.jpg",
+      "asset": "/assets/images/quality-first/hybrid-the-paintings-and-the-living-landscape-4d61237d.webp",
       "title": "White-painted animal figures at Chongoni",
       "credit": "White-painted animal figures at Chongoni Photograph · Lazare Eloundou Assomo / UNESCO / Wikimedia Commons · Original source ↗ CC BY-SA 3.0 IGO",
       "source": "https://commons.wikimedia.org/wiki/File:Chongoni_Rock-Art_Area-110124.jpg",
@@ -7398,7 +7414,7 @@
     },
     {
       "reference": "deep-time/index.html:figure:2:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/d/de/Nyika_typical.jpg",
+      "asset": "/assets/images/quality-first/macro-v14-1ec402028cea96.webp",
       "title": "Grasslands and forest patches of Nyika Plateau",
       "credit": "Grasslands and forest patches of Nyika Plateau · Dr. Thomas Wagner · CC BY-SA 3.0 · original image, displayed responsively · Dr. Thomas Wagner, Environmental and Agricultural Consulting and Research",
       "source": "https://commons.wikimedia.org/wiki/File:Nyika_typical.jpg",
@@ -7485,7 +7501,7 @@
     },
     {
       "reference": "deep-time/index.html:figure:7:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/6/60/Mount_Mulanje.jpg",
+      "asset": "/assets/images/quality-first/gm-v2-flora-mulanje.webp",
       "title": "Mount Mulanje, Malawi",
       "credit": "Mount Mulanje, Malawi · africankelli · CC BY 2.0 · original image, displayed responsively",
       "source": "https://commons.wikimedia.org/wiki/File:Mount_Mulanje.jpg",
@@ -7948,7 +7964,7 @@
     },
     {
       "reference": "extraordinary-stories/index.html:figure:12:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Likoma_Island_Cathedral_-_Malawi.jpg",
+      "asset": "/assets/images/likoma-v3/likoma-island-cathedral-malawi.webp",
       "title": "St Peter’s Cathedral, Likoma Island, 2012.",
       "credit": "Photographic reference · St Peter’s Cathedral, Likoma Island, 2012. Credit: TravelingOtter ↗ · CC BY-SA 2.0 .",
       "source": "https://commons.wikimedia.org/wiki/File:Likoma_Island_Cathedral_-_Malawi.jpg",
@@ -8053,7 +8069,7 @@
     },
     {
       "reference": "extraordinary-stories/index.html:figure:18:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/6/60/Mount_Mulanje.jpg",
+      "asset": "/assets/images/quality-first/gm-v2-flora-mulanje.webp",
       "title": "Mount Mulanje, photographed in 2008. Not an image of the disappearance.",
       "credit": "Photographic reference · Mount Mulanje, photographed in 2008. Not an image of the disappearance. Credit: africankelli ↗ · CC BY 2.0 .",
       "source": "https://commons.wikimedia.org/wiki/File:Mount_Mulanje.jpg",
@@ -8071,7 +8087,7 @@
     },
     {
       "reference": "extraordinary-stories/index.html:figure:19:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/6/60/Mount_Mulanje.jpg",
+      "asset": "/assets/images/quality-first/gm-v2-flora-mulanje.webp",
       "title": "Mount Mulanje, photographed in 2008. Not an image of the disappearance.",
       "credit": "Photographic reference · Mount Mulanje, photographed in 2008. Not an image of the disappearance. Credit: africankelli ↗ · CC BY 2.0 .",
       "source": "https://commons.wikimedia.org/wiki/File:Mount_Mulanje.jpg",
@@ -8089,7 +8105,7 @@
     },
     {
       "reference": "extraordinary-stories/index.html:figure:1:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Mulanje_View_at_Phalombe_01.jpg",
+      "asset": "/assets/images/quality-first/macro-v15-abb72eceee268d.webp",
       "title": "The Mulanje massif seen from Phalombe in 2017, not a photograph of the 1991 disaster.",
       "credit": "Contextual photograph · The Mulanje massif seen from Phalombe in 2017, not a photograph of the 1991 disaster. Credit: Ebr1thil · CC BY-SA 4.0 . Display cropping only.",
       "source": "https://commons.wikimedia.org/wiki/File:Mulanje_View_at_Phalombe_01.jpg",
@@ -8107,7 +8123,7 @@
     },
     {
       "reference": "extraordinary-stories/index.html:figure:20:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Mulanje_View_at_Phalombe_01.jpg",
+      "asset": "/assets/images/quality-first/macro-v15-abb72eceee268d.webp",
       "title": "The Mulanje massif seen from Phalombe in 2017, not a photograph of the 1991 disaster.",
       "credit": "Contextual photograph · The Mulanje massif seen from Phalombe in 2017, not a photograph of the 1991 disaster. Credit: Ebr1thil ↗ · CC BY-SA 4.0 .",
       "source": "https://commons.wikimedia.org/wiki/File:Mulanje_View_at_Phalombe_01.jpg",
@@ -8125,7 +8141,7 @@
     },
     {
       "reference": "extraordinary-stories/index.html:figure:21:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/6/60/Mount_Mulanje.jpg",
+      "asset": "/assets/images/quality-first/gm-v2-flora-mulanje.webp",
       "title": "Mount Mulanje, photographed in 2008. Not an image of the disappearance.",
       "credit": "Photographic reference · Mount Mulanje, photographed in 2008. Not an image of the disappearance. Credit: africankelli ↗ · CC BY 2.0 .",
       "source": "https://commons.wikimedia.org/wiki/File:Mount_Mulanje.jpg",
@@ -8355,7 +8371,7 @@
     },
     {
       "reference": "extraordinary-stories/index.html:figure:33:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Elephant_at_Majete_wildlife_reserve.jpg",
+      "asset": "/assets/images/optimized-v1/f5d67302a0f938b378084387dcf1a0a9b6d5d00119ca470ff3a5c915ef4b3c09-1600.webp",
       "title": "Elephant at Majete, 2014; not a photograph of the translocation.",
       "credit": "Photographic reference · Elephant at Majete, 2014; not a photograph of the translocation. Credit: David Davies ↗ · CC BY-SA 2.0 .",
       "source": "https://commons.wikimedia.org/wiki/File:Elephant_at_Majete_wildlife_reserve.jpg",
@@ -8444,7 +8460,7 @@
     },
     {
       "reference": "extraordinary-stories/index.html:figure:38:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/9/90/Ilala_on_malawi_lake.jpg",
+      "asset": "/assets/images/commons-originals/bf44360bab8a2f8c95c5034f29f718103d5e016afd2566027fc6b9021b6b6c10.jpg",
       "title": "Small boats alongside the Ilala, 2018.",
       "credit": "Photographic reference · Small boats alongside the Ilala, 2018. Credit: Davidktorza ↗ · CC BY-SA 4.0 .",
       "source": "https://commons.wikimedia.org/wiki/File:Ilala_on_malawi_lake.jpg",
@@ -8602,7 +8618,7 @@
     },
     {
       "reference": "extraordinary-stories/index.html:figure:8:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Elephant_at_Majete_wildlife_reserve.jpg",
+      "asset": "/assets/images/optimized-v1/f5d67302a0f938b378084387dcf1a0a9b6d5d00119ca470ff3a5c915ef4b3c09-1600.webp",
       "title": "Elephant at Majete, 2014; not a photograph of the translocation.",
       "credit": "Photographic reference · Elephant at Majete, 2014; not a photograph of the translocation. Credit: David Davies ↗ · CC BY-SA 2.0 .",
       "source": "https://commons.wikimedia.org/wiki/File:Elephant_at_Majete_wildlife_reserve.jpg",
@@ -8664,7 +8680,7 @@
     },
     {
       "reference": "extraordinary-stories/index.html:loose-image:11",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/6/60/Mount_Mulanje.jpg",
+      "asset": "/assets/images/quality-first/gm-v2-flora-mulanje.webp",
       "title": "Mount Mulanje, photographed in 2008. Not an image of the disappearance.",
       "credit": "africankelli",
       "source": "https://commons.wikimedia.org/wiki/File:Mount_Mulanje.jpg",
@@ -8677,7 +8693,7 @@
     },
     {
       "reference": "extraordinary-stories/index.html:loose-image:12",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/6/60/Mount_Mulanje.jpg",
+      "asset": "/assets/images/quality-first/gm-v2-flora-mulanje.webp",
       "title": "Mount Mulanje, photographed in 2008. Not an image of the disappearance.",
       "credit": "africankelli",
       "source": "https://commons.wikimedia.org/wiki/File:Mount_Mulanje.jpg",
@@ -8690,7 +8706,7 @@
     },
     {
       "reference": "extraordinary-stories/index.html:loose-image:13",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Mulanje_View_at_Phalombe_01.jpg",
+      "asset": "/assets/images/quality-first/macro-v15-abb72eceee268d.webp",
       "title": "The Mulanje massif seen from Phalombe in 2017, not a photograph of the 1991 disaster.",
       "credit": "Ebr1thil",
       "source": "https://commons.wikimedia.org/wiki/File:Mulanje_View_at_Phalombe_01.jpg",
@@ -8857,7 +8873,7 @@
     },
     {
       "reference": "extraordinary-stories/index.html:loose-image:24",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Elephant_at_Majete_wildlife_reserve.jpg",
+      "asset": "/assets/images/optimized-v1/f5d67302a0f938b378084387dcf1a0a9b6d5d00119ca470ff3a5c915ef4b3c09-1600.webp",
       "title": "Elephant at Majete, 2014; not a photograph of the translocation.",
       "credit": "David Davies",
       "source": "https://commons.wikimedia.org/wiki/File:Elephant_at_Majete_wildlife_reserve.jpg",
@@ -8897,17 +8913,16 @@
     },
     {
       "reference": "extraordinary-stories/index.html:loose-image:27",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/9/90/Ilala_on_malawi_lake.jpg",
+      "asset": "/assets/images/commons-originals/bf44360bab8a2f8c95c5034f29f718103d5e016afd2566027fc6b9021b6b6c10.jpg",
       "title": "Small boats alongside the Ilala, 2018.",
-      "credit": "Photographic reference · Small boats alongside the Ilala, 2018. Credit: Davidktorza ↗ · CC BY-SA 4.0 .",
-      "source": "https://commons.wikimedia.org/wiki/File:Ilala_on_malawi_lake.jpg",
-      "licence": "CC BY-SA 4.0",
-      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
       "modifications": "",
-      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
-      "evidence_scope": "Same exact asset reference; metadata copied, not a fresh clearance",
-      "placement_scope": "literal img outside figure; actual visible occurrence not certified",
-      "metadata_from_reference": "extraordinary-stories/index.html:figure:38:image:1"
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "placement_scope": "literal img outside figure; actual visible occurrence not certified"
     },
     {
       "reference": "extraordinary-stories/index.html:loose-image:28",
@@ -8980,17 +8995,16 @@
     },
     {
       "reference": "extraordinary-stories/index.html:loose-image:7",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Likoma_Island_Cathedral_-_Malawi.jpg",
+      "asset": "/assets/images/likoma-v3/likoma-island-cathedral-malawi.webp",
       "title": "St Peter’s Cathedral, Likoma Island, 2012.",
-      "credit": "Photographic reference · St Peter’s Cathedral, Likoma Island, 2012. Credit: TravelingOtter ↗ · CC BY-SA 2.0 .",
-      "source": "https://commons.wikimedia.org/wiki/File:Likoma_Island_Cathedral_-_Malawi.jpg",
-      "licence": "CC BY-SA 2.0",
-      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "credit": "",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
       "modifications": "",
-      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
-      "evidence_scope": "Same exact asset reference; metadata copied, not a fresh clearance",
-      "placement_scope": "literal img outside figure; actual visible occurrence not certified",
-      "metadata_from_reference": "extraordinary-stories/index.html:figure:12:image:1"
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "placement_scope": "literal img outside figure; actual visible occurrence not certified"
     },
     {
       "reference": "extraordinary-stories/index.html:loose-image:8",
@@ -10221,7 +10235,7 @@
     },
     {
       "reference": "history.html:figure:11:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/c/c6/%22Old_Mission_Station%2C_Bandawe%2C_Livingstonia%22%2C_Malawi%2C_ca.1910_%28imp-cswc-GB-237-CSWC47-LS4-1-003%29.jpg",
+      "asset": "/assets/images/optimized-v1/4df47850cf61113677d311be48304461608376f6e923f85b1d55c7bfcddd60e9-2400.webp",
       "title": "The former mission at Bandawe, c. 1910",
       "credit": "The former mission at Bandawe, c. 1910 Historic lantern slide showing buildings at the former Livingstonia mission station. Unknown photographer / University of Edinburgh, CSWC / USC Libraries · Public Domain Mark · Archive record",
       "source": "https://commons.wikimedia.org/wiki/File:%22Old_Mission_Station%2C_Bandawe%2C_Livingstonia%22%2C_Malawi%2C_ca.1910_%28imp-cswc-GB-237-CSWC47-LS4-1-003%29.jpg",
@@ -10275,7 +10289,7 @@
     },
     {
       "reference": "history.html:figure:14:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/3/30/Teeplantage_bei_Thyolo.jpg",
+      "asset": "/assets/images/quality-first/thyolo-tea-groeger-cc-by-sa-3.jpg",
       "title": "Tea plantation near Thyolo, 1984. Regional context only; not identified as a Conforzi estate.",
       "credit": "Tea plantation near Thyolo, 1984. Regional context only; not identified as a Conforzi estate. Dr Ferdinand Groeger · CC BY-SA 3.0 · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Teeplantage_bei_Thyolo.jpg",
@@ -10779,7 +10793,7 @@
     },
     {
       "reference": "history.html:figure:41:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/3/30/Teeplantage_bei_Thyolo.jpg",
+      "asset": "/assets/images/quality-first/thyolo-tea-groeger-cc-by-sa-3.jpg",
       "title": "Tea plantation near Thyolo, 1984. Regional context only; not identified as a Conforzi estate.",
       "credit": "Tea plantation near Thyolo, 1984. Regional context only; not identified as a Conforzi estate. Dr Ferdinand Groeger · CC BY-SA 3.0 · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Teeplantage_bei_Thyolo.jpg",
@@ -10851,7 +10865,7 @@
     },
     {
       "reference": "history.html:figure:45:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/c/c6/%22Old_Mission_Station%2C_Bandawe%2C_Livingstonia%22%2C_Malawi%2C_ca.1910_%28imp-cswc-GB-237-CSWC47-LS4-1-003%29.jpg",
+      "asset": "/assets/images/optimized-v1/4df47850cf61113677d311be48304461608376f6e923f85b1d55c7bfcddd60e9-2400.webp",
       "title": "The former mission at Bandawe, c. 1910",
       "credit": "The former mission at Bandawe, c. 1910 Historic lantern slide showing buildings at the former Livingstonia mission station. Unknown photographer / University of Edinburgh, CSWC / USC Libraries · Public Domain Mark · Archive record",
       "source": "https://commons.wikimedia.org/wiki/File:%22Old_Mission_Station%2C_Bandawe%2C_Livingstonia%22%2C_Malawi%2C_ca.1910_%28imp-cswc-GB-237-CSWC47-LS4-1-003%29.jpg",
@@ -11373,17 +11387,16 @@
     },
     {
       "reference": "history.html:loose-image:6",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/3/30/Teeplantage_bei_Thyolo.jpg",
+      "asset": "/assets/images/quality-first/thyolo-tea-groeger-cc-by-sa-3.jpg",
       "title": "Tea plantation near Thyolo, 1984. Regional context only; not identified as a Conforzi estate.",
-      "credit": "Tea plantation near Thyolo, 1984. Regional context only; not identified as a Conforzi estate. Dr Ferdinand Groeger · CC BY-SA 3.0 · Source",
-      "source": "https://commons.wikimedia.org/wiki/File:Teeplantage_bei_Thyolo.jpg",
-      "licence": "CC BY-SA 3.0",
-      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "credit": "",
+      "source": "",
+      "licence": "",
+      "licence_url": "",
       "modifications": "",
-      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
-      "evidence_scope": "Same exact asset reference; metadata copied, not a fresh clearance",
-      "placement_scope": "literal img outside figure; actual visible occurrence not certified",
-      "metadata_from_reference": "history.html:figure:14:image:1"
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "placement_scope": "literal img outside figure; actual visible occurrence not certified"
     },
     {
       "reference": "history.html:loose-image:7",

@@ -5669,5 +5669,1299 @@
       "mobile_photos": 9,
       "mobile_multi_image_tiles": 0
     }
-  ]
+  ],
+  "mobile_first_view_assessment_20261228": {
+    "scope": "Subjective manual visual assessment of all 211 emulated iPhone first-viewport screenshots from existing audit; not full-page assessment, not on physical hardware, not production certification. Historical QA release unchanged except previously documented edits and weather updates.",
+    "summary": {
+      "pages": 211,
+      "at_least_8_5": 17,
+      "below_8_5": 194,
+      "mean": 7.24
+    },
+    "pages": [
+      {
+        "route": "wildlife.html",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "culture/the-unseen/",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "taste.html",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "deep-time/",
+        "score": 7,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "history.html",
+        "score": 7,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "flora.html",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "extraordinary-stories/",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "culture/masks-art/",
+        "score": 7,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "journal/music-a-country-in-rhythm/",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "journal/music-dance-and-community/",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "journal/",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "journal/music-instruments/",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "journal/music-festival-travel/",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "journal/music-new-voices/",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "journal/lake-malawi-living-world-2026-12-04/",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "journal/mulanje-beyond-the-summit-2026-12-04/",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "journal/music-peter-mawanga/",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "journal/nyika-beyond-the-view-2026-12-01/",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "editorial-policy/",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/edition/music-new-voices",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/edition/music-peter-mawanga",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/stay/signature",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/stay",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/experiences",
+        "score": 8.5,
+        "note": "First-screen hierarchy and photographic composition broadly align with benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/discover",
+        "score": 8.5,
+        "note": "First-screen hierarchy and photographic composition broadly align with benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/films",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/gallery",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/social",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/music",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/journal",
+        "score": 8.5,
+        "note": "First-screen hierarchy and photographic composition broadly align with benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/essentials",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/attractions",
+        "score": 8.5,
+        "note": "First-screen hierarchy and photographic composition broadly align with benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/itineraries",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/saved",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/credits",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/sitemap",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/restaurant/21-grill-on-hannover",
+        "score": 6.5,
+        "note": "Restaurant page lacks exact venue photography; locked text-led hero.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/restaurant/kabula-grill",
+        "score": 6.5,
+        "note": "Restaurant page lacks exact venue photography; locked text-led hero.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/restaurant/kumbali-country-lodge-restaurant",
+        "score": 6.5,
+        "note": "Restaurant page lacks exact venue photography; locked text-led hero.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/restaurant/mayoka-village-restaurant",
+        "score": 6.5,
+        "note": "Restaurant page lacks exact venue photography; locked text-led hero.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/restaurant/the-thyolo-house-restaurant",
+        "score": 6.5,
+        "note": "Restaurant page lacks exact venue photography; locked text-led hero.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/restaurant/ryalls-restaurant",
+        "score": 6.5,
+        "note": "Restaurant page lacks exact venue photography; locked text-led hero.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/restaurant/ama-khofi",
+        "score": 6.5,
+        "note": "Restaurant page lacks exact venue photography; locked text-led hero.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/restaurant/kaya-mawa-dining",
+        "score": 6.5,
+        "note": "Restaurant page lacks exact venue photography; locked text-led hero.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/restaurant/kips-mangochi",
+        "score": 6.5,
+        "note": "Restaurant page lacks exact venue photography; locked text-led hero.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/restaurant/orchid-caf-restaurant",
+        "score": 6,
+        "note": "Restaurant page lacks exact venue photography; locked text-led hero.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/top10",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/discover/Lake",
+        "score": 8.5,
+        "note": "First-screen hierarchy and photographic composition broadly align with benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/area/cape-maclear-mangochi",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/discover/Safari",
+        "score": 8.5,
+        "note": "First-screen hierarchy and photographic composition broadly align with benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/discover/Mountains",
+        "score": 8.5,
+        "note": "First-screen hierarchy and photographic composition broadly align with benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/discover/Tea & Coffee",
+        "score": 8.5,
+        "note": "First-screen hierarchy and photographic composition broadly align with benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/discover/Culture",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/stay/lake",
+        "score": 8.5,
+        "note": "First-screen hierarchy and photographic composition broadly align with benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/stay/safari",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/stay/private",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/stay/highlands",
+        "score": 8.5,
+        "note": "First-screen hierarchy and photographic composition broadly align with benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/stay/boutique",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/stay/all",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/stay/all-stays",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/itineraries/7",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/itineraries/10",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/itineraries/14",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/when-to-go",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/itineraries/21",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/food-culture",
+        "score": 7,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/conservation",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/giving-back",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/operators",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/getting-around",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/visas",
+        "score": 7,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/etiquette",
+        "score": 7,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/health",
+        "score": 7,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/news",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/thandi",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/thandi/news",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/thandi/features",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/thandi/video",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/curiosities",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/community",
+        "score": 8.5,
+        "note": "First-screen hierarchy and photographic composition broadly align with benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/chintheche",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/vwaza-marsh-wildlife-reserve",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/kaya-mawa",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/pure-likoma",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/karonga-cultural-and-museum-centre",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/makuzi-beach-lodge",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/mzuzu",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/viphya-highlands",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/chizumulu-island",
+        "score": 7,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/bandawe-mission",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/chitimba",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/butterfly-space",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/mayoka-village",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/misuku-hills",
+        "score": 6,
+        "note": "Destination lacks a photographic hero; locked.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/mango-drift",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/jb-shoreline-villa",
+        "score": 6,
+        "note": "No venue photograph; text-led locked hero.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/luwawa-forest-lodge",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/mushroom-farm-eco-lodge",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/chelinda-lodge",
+        "score": 8.5,
+        "note": "First-screen hierarchy and photographic composition broadly align with benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/lakeshore-romantic-bungalow",
+        "score": 6,
+        "note": "No venue photograph; text-led locked hero.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/ulisa-bay-lodge",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/ndomo-private-house",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/sunbird-chintheche",
+        "score": 6,
+        "note": "No venue photograph; text-led locked hero.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/kande-beach",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/njaya-lodge",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/kachere-kastle",
+        "score": 6,
+        "note": "No venue photograph; text-led locked hero.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/chelinda-camp",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/chongoni-rock-art-area",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/mua-mission-kungoni",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/lilongwe",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/safari-beach-lodge",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/wheelhouse-marina",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/blue-zebra-island-lodge",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/ntchisi-forest-lodge",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/tongole-wilderness-lodge",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/dzalanyama-forest-reserve",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/ntchisi-forest-reserve",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/kasungu-national-park",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/dedza-pottery",
+        "score": 6,
+        "note": "Destination lacks a photographic hero; locked.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/nkhotakota-town",
+        "score": 7,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/kumbali-country-lodge",
+        "score": 6,
+        "note": "No venue photograph; text-led locked hero.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/lilongwe-wildlife-centre",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/latitude-13",
+        "score": 6,
+        "note": "No venue photograph; text-led locked hero.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/kachenga-bush-camp",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/bua-river-lodge",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/rafiki-safari-camp",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/kumbali-lake-retreat",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/sunbird-livingstonia-beach",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/president-hotel-at-umodzi-park",
+        "score": 6,
+        "note": "No venue photograph; text-led locked hero.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/africa-house-malawi",
+        "score": 6,
+        "note": "No venue photograph; text-led locked hero.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/blantyre",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/kuwona-cottage",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/dzalanyama-forest-lodge",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/conforzi-lake-house",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/conforzi-beach-house",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/mvuu-lodge",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/kuthengo-camp",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/mkulumadzi-lodge",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/huntingdon-house",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/pumulani-lodge",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/mumbo-island-camp",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/zomba-forest-lodge",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/thawale-lodge",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/lengwe-national-park",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/chembe-eagles-nest",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/monkey-bay",
+        "score": 7,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/lake-chilwa",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/elephant-marsh",
+        "score": 6,
+        "note": "Destination lacks a photographic hero; locked.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/mwabvi-wildlife-reserve",
+        "score": 6,
+        "note": "Destination lacks a photographic hero; locked.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/mandala-house",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/mangochi-forest-reserve",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/the-makokola-retreat",
+        "score": 7.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/chawani-bungalow",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/sunbird-nkopola",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/domwe-island-adventure-camp",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/the-bay-cottage",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/escapes",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/sunbird-ku-chawe",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/the-thyolo-house",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/protea-hotel-blantyre-ryalls",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/the-cabana",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/norman-carr-cottage",
+        "score": 6,
+        "note": "No venue photograph; text-led locked hero.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/mvuu-camp",
+        "score": 7,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/africawildtruck-camp-lodge",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/mgoza-lodge",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/thumbi-view-lodge",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/kara-o-mula-country-lodge",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/sunbird-mount-soche",
+        "score": 6,
+        "note": "No venue photograph; text-led locked hero.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/amaryllis-hotel",
+        "score": 6,
+        "note": "No venue photograph; text-led locked hero.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/game-haven-lodge",
+        "score": 6,
+        "note": "No venue photograph; text-led locked hero.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/zua-safari-lodge",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/hill-springs-lodge",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/thangadzi-lodge",
+        "score": 6,
+        "note": "No venue photograph; text-led locked hero.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/fisherman-s-rest",
+        "score": 6,
+        "note": "No venue photograph; text-led locked hero.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/warm-heart-adventure-lodge",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/story/lake",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/story/wild",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/story/tea",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/story/north",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/story/first",
+        "score": 8.5,
+        "note": "First-screen hierarchy and photographic composition broadly align with benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/story/island",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/story/heritage",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/story/ilala-journey",
+        "score": 8.5,
+        "note": "First-screen hierarchy and photographic composition broadly align with benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/story/mandala-house",
+        "score": 7,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/story/nkhotakota-woodland",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/thandi-article/lake-islands",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/thandi-article/mulanje-tea",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/thandi-article/majete-honey",
+        "score": 8,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/thandi-article/mulanje-unesco",
+        "score": 8.5,
+        "note": "First-screen hierarchy and photographic composition broadly align with benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "",
+        "score": 9.5,
+        "note": "First-screen hierarchy and photographic composition broadly align with benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/likoma-island",
+        "score": 8.5,
+        "note": "First-screen hierarchy and photographic composition broadly align with benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/nkhata-bay",
+        "score": 6.5,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/nyika-national-park",
+        "score": 7,
+        "note": "First-screen visual hierarchy, imagery, spacing or template coherence below benchmark; full-page review still required.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/livingstonia",
+        "score": 5.5,
+        "note": "Macroarea first-screen composition, contrast or headline wrapping differs from benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/senga-bay",
+        "score": 6.5,
+        "note": "Macroarea first-screen composition, contrast or headline wrapping differs from benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/nkhotakota-wildlife-reserve",
+        "score": 7,
+        "note": "Macroarea first-screen composition, contrast or headline wrapping differs from benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/dedza-mountain",
+        "score": 6.5,
+        "note": "Macroarea first-screen composition, contrast or headline wrapping differs from benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/cape-maclear",
+        "score": 6.5,
+        "note": "Macroarea first-screen composition, contrast or headline wrapping differs from benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/majete-wildlife-reserve",
+        "score": 6,
+        "note": "Macroarea first-screen composition, contrast or headline wrapping differs from benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/liwonde-national-park",
+        "score": 7,
+        "note": "Macroarea first-screen composition, contrast or headline wrapping differs from benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/mangochi-boadzulu-island",
+        "score": 6.5,
+        "note": "Macroarea first-screen composition, contrast or headline wrapping differs from benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/mount-mulanje",
+        "score": 7,
+        "note": "Macroarea first-screen composition, contrast or headline wrapping differs from benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/satemwa-thyolo-tea-estates",
+        "score": 5.5,
+        "note": "Macroarea first-screen composition, contrast or headline wrapping differs from benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/place/zomba-plateau",
+        "score": 6.5,
+        "note": "Macroarea first-screen composition, contrast or headline wrapping differs from benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/top10/all/malawi",
+        "score": 7.5,
+        "note": "Macroarea first-screen composition, contrast or headline wrapping differs from benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/top10/do/malawi",
+        "score": 8,
+        "note": "Macroarea first-screen composition, contrast or headline wrapping differs from benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/top10/see/malawi",
+        "score": 8,
+        "note": "Macroarea first-screen composition, contrast or headline wrapping differs from benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/top10/beaches/malawi",
+        "score": 8,
+        "note": "Macroarea first-screen composition, contrast or headline wrapping differs from benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/top10/stay/malawi",
+        "score": 7.5,
+        "note": "Macroarea first-screen composition, contrast or headline wrapping differs from benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/top10/eat/malawi",
+        "score": 7,
+        "note": "Macroarea first-screen composition, contrast or headline wrapping differs from benchmark.",
+        "certification": "NOT_CERTIFIED"
+      },
+      {
+        "route": "#/top10/gems/malawi",
+        "score": 7.5,
+        "note": "Macroarea first-screen composition, contrast or headline wrapping differs from benchmark.",
+        "certification": "NOT_CERTIFIED"
+      }
+    ]
+  },
+  "editorial_body_transport_20261228": {
+    "status": "CANDIDATE_TESTED",
+    "candidate": "d7698c644cef7f3b2fa488db7724f197db81259a",
+    "run": 52196944128,
+    "chromium": "PASS",
+    "webkit": "PASS",
+    "refs": 24,
+    "unique_existing_images": 10,
+    "affected_files": [
+      "deep-time/index.html",
+      "history.html",
+      "extraordinary-stories/index.html"
+    ],
+    "registry_artifact": 18011590340,
+    "registry_sha": "e61fee96dc61a49baeff402a50480c29d518a66c",
+    "locks": "Exact reverse diff and locked source gates passed; no new images, no changed hero or UI; noindex checked."
+  }
 }
