@@ -1,0 +1,117 @@
+{
+  "project_id": "africa-guide",
+  "kind": "FINAL_SPRINT_1_WEBSITE_EXCELLENCE_INCREMENTAL_CHECKPOINT",
+  "state": "PARTIAL_PUBLISHED",
+  "scope": "Master Funnel P0-P2, existing Feel Malawi release",
+  "occurred_at": "2026-12-28T17:14:34Z",
+  "source_main_before": "e0e2b90f09795b66fc312b82c0507ab83820cb98",
+  "release": "09535d924f5916cea173113bcf49a9c9aa4ba0a9",
+  "production": "https://feelmalawi.com/#/place/nkwichi-lodge",
+  "authorisation": "Owner's explicit FINAL SPRINT 1 instruction preserving HERO LOCK, UI LOCK, noindex, Timing OS HOLD and budget €0; scoped functional link only",
+  "change": {
+    "target": "index.html",
+    "before": "Secondary View map CTA searched Nkwichi Lodge Malawi",
+    "after": "Secondary View map CTA searches Nkwichi Lodge Mozambique; exact coordinate CTA preserved",
+    "pr": "https://github.com/Feel-Malawi/malawiguide/pull/2",
+    "reverse_diff": "PASS; only two conditional URL expressions; all other IDs yield identical URL",
+    "files_changed": 1,
+    "additions": 2,
+    "deletions": 2
+  },
+  "verification": {
+    "pages_run": "https://github.com/Feel-Malawi/malawiguide/actions/runs/52344881662",
+    "pages": "SUCCESS",
+    "desktop": {
+      "engine": "Chromium",
+      "width": 1348,
+      "scroll_width": 1348,
+      "figure_count": 39,
+      "hero": "assets/images/commons-originals/nkwichi-lodge-travelingotter-13c5122ffc8e.webp",
+      "map": "Mozambique",
+      "lightbox": "Open / next changes image / close PASS"
+    },
+    "responsive": {
+      "engine": "Chromium existing responsive QA iframe",
+      "frame_width": 393,
+      "document_width": 378,
+      "scroll_width": 378,
+      "figure_count": 39,
+      "map": "Mozambique",
+      "lightbox": "Open / next changes image / close PASS; mouse input only"
+    },
+    "physical_iphone": "NOT_VERIFIED",
+    "current_webkit_property": "NOT_VERIFIED",
+    "noindex": "noindex,nofollow verified in both views",
+    "full_212_page_visual_retest": "NOT_VERIFIED; earlier existing baseline run 52313696738 succeeded on Chromium and WebKit but not this release",
+    "macroarea_baseline": "52317225710 success both Chromium and WebKit, earlier release"
+  },
+  "budget": {
+    "currency": "USD",
+    "net_org": 0,
+    "net_hq": 0,
+    "org_linux_minutes": 2019,
+    "hq_linux_minutes": 1043,
+    "zero_caps": [
+      "actions",
+      "packages",
+      "codespaces",
+      "git_lfs"
+    ],
+    "paid_resources_added": false
+  },
+  "gmail": {
+    "status": "PROJECT_BROWSER_RESTORED",
+    "scope": "Project technical alerts since 26 December; 15 matching historical failure notifications, correlated with later successful QA and production runs; no new matching alerts after publication",
+    "hq": "Scoped personal query: no new failure/billing alert; no message contents captured"
+  },
+  "photography": {
+    "source_register": "photo-pack/image-rights-register.json",
+    "source_counts": {
+      "RECORDED_LICENCE_RECHECK_TERMS": 883,
+      "REVIEW_REQUIRED": 607,
+      "RESTRICTED_REVIEW": 5,
+      "OWNER_ARCHIVE_RELEASE_RECORDED": 140,
+      "ACQUISITION_CANDIDATE_RECHECK": 820
+    },
+    "baseline_missing_exact_stays": 34,
+    "baseline_missing_exact_restaurants": 10,
+    "baseline_stays_zero_photos": 14,
+    "added": 0,
+    "reason": "Exact source research identified current operator galleries at Huntingdon, Mvuu Camp and Thyolo House; publication rights unresolved; no generic venue substitution or new unverified photo publication.",
+    "candidate_sources": [
+      "https://www.satemwalodges.com/dinning",
+      "https://www.satemwalodges.com/guest-rooms",
+      "https://cawsmw.com/places/liwonde-national-park/mvuu-camp/",
+      "https://thyolohouse.com/gallery/"
+    ],
+    "baseline_counts_scope": "Prior visual audit; current all-page gap recount pending"
+  },
+  "quality": {
+    "historic_first_view_mean": 7.24,
+    "historic_pages_at_least_8_5": 17,
+    "historic_below_8_5": 194,
+    "historic_coverage": 211,
+    "current_target": "NOT_CERTIFIED"
+  },
+  "locks": {
+    "hero": "UNCHANGED exact source diff",
+    "ui": "UNCHANGED exact source diff",
+    "timing_os": "HOLD; no changes",
+    "noindex": "PASS"
+  },
+  "weather": {
+    "workflow_active": true,
+    "last_observed_scheduled_success": "https://github.com/Feel-Malawi/malawiguide/actions/runs/52242019674",
+    "schedule_freshness": "NOT_VERIFIED since earlier successful run; weather-only runtime separate from Timing OS HOLD"
+  },
+  "ai_hq": {
+    "previous_mirror": "https://github.com/mconforzi/HQ/actions/runs/52334741041",
+    "current_delta": "SYNC_OUT_PENDING"
+  },
+  "next": [
+    "Recover actual venue assets with documented reuse; prioritize 14 zero-photo stays then outstanding exact facility and restaurant gaps",
+    "Perform full modern-release 212-route WebKit and desktop interaction/quality audit including credits, gallery, mobile touch; do not lower score gate",
+    "Resolve absolute-lock conflicts through owner decision instead of unauthorized template changes",
+    "Reconcile this compact checkpoint to canonical HQ and verify existing mirror and projection."
+  ]
+}
