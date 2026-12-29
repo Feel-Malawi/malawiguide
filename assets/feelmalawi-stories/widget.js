@@ -45,6 +45,8 @@
     const script=document.currentScript;
     if (!script) return;
     const base=new URL("./",script.src), rootUrl=new URL("../../",base);
+    const version=new URL(script.src).searchParams.get("v");
+    const resource=name=>{const url=new URL(name,base);if(version)url.searchParams.set("v",version);return url;};
     if(base.origin!==win.location.origin) return;
     const standalone=script.dataset.route||"";
     const mountRoot=()=>standalone?document.querySelector(script.dataset.mount||"main"):document.getElementById("app");
@@ -159,8 +161,8 @@
     function initialise(){
       const root=mountRoot();
       if(!root)return;
-      Promise.all([win.fetch(new URL("feed.json",base),{cache:"no-cache",credentials:"same-origin"}),
-        win.fetch(new URL("taxonomy.json",base),{cache:"no-cache",credentials:"same-origin"})])
+      Promise.all([win.fetch(resource("feed.json"),{cache:"no-cache",credentials:"same-origin"}),
+        win.fetch(resource("taxonomy.json"),{cache:"no-cache",credentials:"same-origin"})])
         .then(async responses=>{
           if(responses.some(r=>!r.ok))throw Error("Feed unavailable");
           const [feed,tax]=await Promise.all(responses.map(r=>r.json()));
