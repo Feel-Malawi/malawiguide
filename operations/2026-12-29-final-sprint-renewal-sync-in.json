@@ -1,0 +1,73 @@
+{
+  "project_id": "africa-guide",
+  "date": "2026-12-29",
+  "operation": "SYNC_IN / FINAL SPRINT renewed",
+  "canonical_decision": "africa-guide-final-sprint-renewal-owner-20261229",
+  "canonical_hq_commit": "802bfba17a6aaa378d2b6ec1a01840c47d334019",
+  "expires_at": "2026-12-29T22:59:59Z",
+  "gate": "PASS: canonical pre-execution-gate.mjs",
+  "base_commit": "3e79f9e8c1342b479f19e244cb73d7f4d79f6239",
+  "budget": {
+    "limit_eur": 0,
+    "organization_budget_guard": "prevent_further_usage",
+    "preflight_net_usd": 0,
+    "personal_net_usd": 0
+  },
+  "prior_verified": {
+    "technical_routes": 212,
+    "photo_gaps": 10,
+    "initial_gaps_resolved": 14,
+    "visual_certification": "NOT VERIFIED",
+    "prior_neon_run": 52437354737
+  },
+  "locks": [
+    "HERO LOCK",
+    "UI LOCK",
+    "Cape Maclear excluded",
+    "noindex,nofollow",
+    "Timing OS HOLD",
+    "no outreach",
+    "no new paid resources",
+    "source-only if rights unverified"
+  ],
+  "candidate_scope": [
+    {
+      "before": "Original editorial photos (2022) ↗",
+      "after": "Original editorial photos (2022)"
+    },
+    {
+      "before": "Chain food gallery · not Mangochi branch photos ↗",
+      "after": "Chain food gallery · not Mangochi branch photos"
+    },
+    {
+      "before": "\"galleryLabel\":\"Older venue reported closed · archived listing\",\"source\":\"https://www.tripadvisor.com/Restaurant_Review-g293811-d12188646-Reviews-Orchid_Cafe_Restaurant-Lilongwe_Central_Region.html\"",
+      "after": "\"galleryLabel\":\"Older venue reported closed · archived listing\",\"source\":\"https://malawiplus.com/orchid/\""
+    },
+    {
+      "before": "\"An everyday Mangochi stop\",\"Compare this option with a lodge restaurant or a locally arranged meal according to the time you have. Ask for the current outlet’s opening arrangements and menu rather than relying on another branch’s information.\",\"\"",
+      "after": "\"An everyday Mangochi stop\",\"The official Kips branch directory lists its Mangochi outlet next to Puma. Confirm opening hours and the current menu with the branch; the linked chain gallery is not a photograph of the Mangochi outlet.\",\"https://www.kipsrestaurants.com/branches.php\""
+    },
+    {
+      "before": "\"Confirm that this is the same venue\",\"The older Area 12 address and a newer listing at a different location cannot safely be treated as the same current operating address. Confirm the restaurant name, location and opening status directly before travelling; choose another confirmed restaurant if you cannot obtain an answer.\",\"https://www.myguidemalawi.com/restaurants/orchid\"",
+      "after": "\"Confirm that this is the same venue\",\"An archived listing reports the older Plot 194 venue closed. A separate 2023 editorial source identifies Plot 300, Area 12, at the corner of Chinula and Ring Road. These conflicting historical records do not establish whether the venue currently operates. Confirm name, location and opening status before travelling; choose another confirmed restaurant if you cannot obtain an answer.\",\"https://malawiplus.com/orchid/\""
+    },
+    {
+      "before": "ext(p.url,'Operator information & gallery ↗','link')",
+      "after": "ext(p.url,({'JB Shoreline Villa':'Airbnb listing & photos','Lakeshore Romantic Bungalow':'Airbnb listing & photos','Latitude 13':'Official hotel information','Norman Carr Cottage':'Tourism directory & photos'}[x.name]||'Operator information & gallery ↗'),'link')"
+    },
+    {
+      "before": "ext(f.url,'Official information / menu ↗','btn solid')",
+      "after": "ext(f.url,id==='orchid-caf-restaurant'?'Directory information / confirm directly':['ama-khofi','kips-mangochi','21-grill-on-hannover','ryalls-restaurant','the-thyolo-house-restaurant'].includes(id)?'Official information / menu':'Official information / menu ↗','btn solid')"
+    },
+    {
+      "before": "encodeURIComponent(f.name+' '+f.location+' Malawi'),'View map ↗','btn'",
+      "after": "encodeURIComponent(f.name+' '+f.location+' Malawi'),['ama-khofi','kips-mangochi','orchid-caf-restaurant','21-grill-on-hannover','ryalls-restaurant','the-thyolo-house-restaurant'].includes(id)?'View map':'View map ↗','btn'"
+    }
+  ],
+  "qa": {
+    "inline_js_syntax": "PASS",
+    "style_blocks_unchanged": 74
+  },
+  "photography": "No promotions without verified compatible rights; original external source links only. Ten profiles remain unfilled pending rights; no outreach.",
+  "status": "PRE_DEPLOY"
+}
