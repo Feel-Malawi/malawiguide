@@ -3623,7 +3623,7 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/4/49/Demolition_of_Chilembwe_church.jpg",
+      "asset_key": "assets/images/quality-first/history-chilembwe-church-cc-by-sa-4.jpg",
       "references": [
         "history.html:figure:21:image:1",
         "history.html:figure:40:image:1"
@@ -4084,7 +4084,7 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Plan_of_Livingstonia_Institiution%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-037%29.jpg",
+      "asset_key": "assets/images/quality-first/history-livingstonia-plan-public-domain.jpg",
       "references": [
         "history.html:figure:35:image:1",
         "history.html:figure:9:image:1",
@@ -11550,7 +11550,7 @@
     },
     {
       "reference": "history.html:figure:21:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/4/49/Demolition_of_Chilembwe_church.jpg",
+      "asset": "/assets/images/quality-first/history-chilembwe-church-cc-by-sa-4.jpg",
       "title": "Providence Industrial Mission church, demolished following the 1915 uprising.",
       "credit": "Providence Industrial Mission church, demolished following the 1915 uprising. National Archives of Malawi · CC BY-SA 4.0 · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Demolition_of_Chilembwe_church.jpg",
@@ -11563,7 +11563,7 @@
         "https://creativecommons.org/licenses/by-sa/4.0/",
         "https://commons.wikimedia.org/wiki/File:Demolition_of_Chilembwe_church.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/4/49/Demolition_of_Chilembwe_church.jpg",
       "figure_id": ""
     },
     {
@@ -11784,7 +11784,7 @@
     },
     {
       "reference": "history.html:figure:35:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Plan_of_Livingstonia_Institiution%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-037%29.jpg",
+      "asset": "/assets/images/quality-first/history-livingstonia-plan-public-domain.jpg",
       "title": "Plan of Livingstonia Institution, c. 1894–1904.",
       "credit": "Plan of Livingstonia Institution, c. 1894–1904. Unknown author / University of Edinburgh, CSWC / USC Libraries · Public domain · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Plan_of_Livingstonia_Institiution%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-037%29.jpg",
@@ -11797,7 +11797,7 @@
         "https://creativecommons.org/publicdomain/mark/1.0/",
         "https://commons.wikimedia.org/wiki/File:Plan_of_Livingstonia_Institiution%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-037%29.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Plan_of_Livingstonia_Institiution%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-037%29.jpg",
       "figure_id": ""
     },
     {
@@ -11892,7 +11892,7 @@
     },
     {
       "reference": "history.html:figure:40:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/4/49/Demolition_of_Chilembwe_church.jpg",
+      "asset": "/assets/images/quality-first/history-chilembwe-church-cc-by-sa-4.jpg",
       "title": "Providence Industrial Mission church, demolished following the 1915 uprising.",
       "credit": "Providence Industrial Mission church, demolished following the 1915 uprising. National Archives of Malawi · CC BY-SA 4.0 · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Demolition_of_Chilembwe_church.jpg",
@@ -11905,7 +11905,7 @@
         "https://creativecommons.org/licenses/by-sa/4.0/",
         "https://commons.wikimedia.org/wiki/File:Demolition_of_Chilembwe_church.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/4/49/Demolition_of_Chilembwe_church.jpg",
       "figure_id": ""
     },
     {
@@ -12360,7 +12360,7 @@
     },
     {
       "reference": "history.html:figure:9:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Plan_of_Livingstonia_Institiution%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-037%29.jpg",
+      "asset": "/assets/images/quality-first/history-livingstonia-plan-public-domain.jpg",
       "title": "Plan of Livingstonia Institution, c. 1894–1904.",
       "credit": "Plan of Livingstonia Institution, c. 1894–1904. Unknown author / University of Edinburgh, CSWC / USC Libraries · Public domain · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Plan_of_Livingstonia_Institiution%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-037%29.jpg",
@@ -12373,7 +12373,7 @@
         "https://creativecommons.org/publicdomain/mark/1.0/",
         "https://commons.wikimedia.org/wiki/File:Plan_of_Livingstonia_Institiution%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-037%29.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Plan_of_Livingstonia_Institiution%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-037%29.jpg",
       "figure_id": ""
     },
     {
@@ -12476,7 +12476,7 @@
     },
     {
       "reference": "history.html:loose-image:4",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Plan_of_Livingstonia_Institiution%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-037%29.jpg",
+      "asset": "/assets/images/quality-first/history-livingstonia-plan-public-domain.jpg",
       "title": "Plan of Livingstonia Institution, c. 1894–1904.",
       "credit": "Plan of Livingstonia Institution, c. 1894–1904. Unknown author / University of Edinburgh, CSWC / USC Libraries · Public domain · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Plan_of_Livingstonia_Institiution%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-037%29.jpg",
@@ -12486,7 +12486,8 @@
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Same exact asset reference; metadata copied, not a fresh clearance",
       "placement_scope": "literal img outside figure; actual visible occurrence not certified",
-      "metadata_from_reference": "history.html:figure:9:image:1"
+      "metadata_from_reference": "history.html:figure:9:image:1",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Plan_of_Livingstonia_Institiution%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-037%29.jpg"
     },
     {
       "reference": "history.html:loose-image:5",
