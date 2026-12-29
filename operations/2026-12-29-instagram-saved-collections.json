@@ -1,0 +1,36 @@
+{
+  "project_id": "africa-guide",
+  "operation": "instagram_saved_collections_media_gallery",
+  "date": "2026-12-29",
+  "authority": "AI.HQ canonical decision africa-guide-instagram-saved-collections-owner-20261229",
+  "repo_baseline": "b968bae451fdecf6a6b97f684bbf6205ffe56628",
+  "export_metadata": {
+    "source": "official Meta export \u2014 Feel Malawi",
+    "collections": 4,
+    "unique_reels": 5,
+    "category_memberships": 6,
+    "all_cross_checked_against_saved_posts": true,
+    "media_assets_downloaded": 0
+  },
+  "checks": {
+    "registry_taxonomy_categories": 26,
+    "context_page_entries": 7,
+    "route_inventory": 212,
+    "baseline_html_blob_matches": 7,
+    "offline_tests": 60,
+    "native_instagram_playback": "NOT_VERIFIED",
+    "physical_iphone": "NOT_VERIFIED",
+    "previous_ci_webkit": "KNOWN_FAILURE_BEFORE_CHANGE",
+    "unattended_drive_runtime": "NOT_CONFIGURED_OR_VERIFIED"
+  },
+  "constraints": {
+    "timing_os": "HOLD",
+    "noindex": "preserved",
+    "hero_ui": "additive adapter only",
+    "new_paid_services": 0,
+    "new_schedulers": 0,
+    "new_databases": 0,
+    "outreach": 0
+  },
+  "state": "SOURCE_RELEASE_CANDIDATE; production proof recorded separately"
+}
