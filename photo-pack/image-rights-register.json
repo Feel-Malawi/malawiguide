@@ -5049,10 +5049,10 @@
     "Rights requests and personal contact data must never be written to this public repository"
   ],
   "unparsed_maps": [],
-  "record_count": 2537,
+  "record_count": 2538,
   "counts_by_state": {
     "REVIEW_REQUIRED": 678,
-    "RECORDED_LICENCE_RECHECK_TERMS": 894,
+    "RECORDED_LICENCE_RECHECK_TERMS": 895,
     "RESTRICTED_REVIEW": 5,
     "OWNER_ARCHIVE_RELEASE_RECORDED": 140,
     "ACQUISITION_CANDIDATE_RECHECK": 820
@@ -5371,6 +5371,21 @@
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "original_asset": "",
       "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:dedza-pottery.0",
+      "asset": "assets/images/quality-first/dedza-pottery-coffee-service-2009-cc-by-3.jpg",
+      "title": "Dedza Pottery Coffee Shop ceramics · archival photograph, published 2009",
+      "credit": "Erling Berge",
+      "source": "https://www.erlingberge.no/MLTSCreport20190917.pdf#page=202",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "Original embedded JPEG from the cited 2009 report; no crop or upscaling",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "69780b22a201aae72f2347c4a027200b195c1fc512dca9004f19a0cbcac65ad3",
       "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
     },
     {
