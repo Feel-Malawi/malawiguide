@@ -1273,11 +1273,38 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
+      "asset_key": "assets/images/quality-first/history-banda-chiume-1960s-cc-by-sa-4.jpg",
+      "references": [
+        "history.html:figure:27:image:1",
+        "history.html:figure:48:image:1"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
       "asset_key": "assets/images/quality-first/history-blantyre-1930s-society-malawi-cc-by-sa-4.jpg",
       "references": [
         "history.html:figure:22:image:1",
         "history.html:figure:38:image:1",
         "history.html:loose-image:10"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/history-blantyre-first-train-1908-cc-by-sa-4.jpg",
+      "references": [
+        "history.html:figure:15:image:1",
+        "history.html:figure:46:image:1"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/history-chief-kapeni-cc-by-sa-4.jpg",
+      "references": [
+        "history.html:figure:3:image:1",
+        "history.html:figure:51:image:1"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -1311,10 +1338,29 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
+      "asset_key": "assets/images/quality-first/history-slave-dhow-lantern-public-domain.jpg",
+      "references": [
+        "history.html:figure:33:image:1",
+        "history.html:figure:5:image:1",
+        "history.html:loose-image:2"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
       "asset_key": "assets/images/quality-first/history-taking-loads-livingstonia-public-domain.jpg",
       "references": [
         "history.html:figure:10:image:1",
         "history.html:figure:36:image:1"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/history-wellcome-market-1911-cc-by-4.jpg",
+      "references": [
+        "history.html:figure:43:image:1",
+        "history.html:figure:6:image:1"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -3558,15 +3604,6 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/3/34/Dr_Banda_and_Kanyama_Chiume_on_an_official_visit%2C_early_1960s.jpg",
-      "references": [
-        "history.html:figure:27:image:1",
-        "history.html:figure:48:image:1"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
       "asset_key": "https://upload.wikimedia.org/wikipedia/commons/3/39/Panorama_Blick_auf_das_Zomba_Plateau_vom_Ndangopuma_H%C3%BCgel.jpg",
       "references": [
         "index.html:fmAreaEditorialV4:zomba-plateau.photoSources.3",
@@ -3690,15 +3727,6 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/6/6d/1908_first_train_arrives_in_Blantyre.jpg",
-      "references": [
-        "history.html:figure:15:image:1",
-        "history.html:figure:46:image:1"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
       "asset_key": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Chauncy_Maples1.jpg",
       "references": [
         "extraordinary-stories/index.html:figure:4:image:1",
@@ -3722,16 +3750,6 @@
       "references": [
         "extraordinary-stories/index.html:figure:25:image:1",
         "extraordinary-stories/index.html:loose-image:17"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/7/73/Slave_Dhow_or_sailing_ship%2C_Malawi%2C_%28s.d.%29_%28imp-cswc-GB-237-CSWC47-LS5-1-012%29.jpg",
-      "references": [
-        "history.html:figure:33:image:1",
-        "history.html:figure:5:image:1",
-        "history.html:loose-image:2"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -4028,15 +4046,6 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Royal_Society_of_Tropical_Medicine_Wellcome_L0032523.jpg",
-      "references": [
-        "history.html:figure:43:image:1",
-        "history.html:figure:6:image:1"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
       "asset_key": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Orycteropus_afer.jpg",
       "references": [
         "wildlife.html:photos:alternative-23",
@@ -4099,15 +4108,6 @@
         "wildlife.html:photos:profile-35",
         "wildlife.html:photos:species-35",
         "wildlife.html:rows:34.photo"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Chief_Kapeni%2C_Yao_Tribe.jpg",
-      "references": [
-        "history.html:figure:3:image:1",
-        "history.html:figure:51:image:1"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -11424,7 +11424,7 @@
     },
     {
       "reference": "history.html:figure:15:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/6/6d/1908_first_train_arrives_in_Blantyre.jpg",
+      "asset": "/assets/images/quality-first/history-blantyre-first-train-1908-cc-by-sa-4.jpg",
       "title": "The first train reaches Blantyre, 1908",
       "credit": "The first train reaches Blantyre, 1908 A milestone in the transport network that reshaped trade and agriculture. Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Archive record",
       "source": "https://commons.wikimedia.org/wiki/File:1908_first_train_arrives_in_Blantyre.jpg",
@@ -11437,7 +11437,7 @@
         "https://creativecommons.org/licenses/by-sa/4.0/",
         "https://commons.wikimedia.org/wiki/File:1908_first_train_arrives_in_Blantyre.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/6/6d/1908_first_train_arrives_in_Blantyre.jpg",
       "figure_id": ""
     },
     {
@@ -11658,7 +11658,7 @@
     },
     {
       "reference": "history.html:figure:27:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/3/34/Dr_Banda_and_Kanyama_Chiume_on_an_official_visit%2C_early_1960s.jpg",
+      "asset": "/assets/images/quality-first/history-banda-chiume-1960s-cc-by-sa-4.jpg",
       "title": "Banda and Kanyama Chiume, early 1960s",
       "credit": "Banda and Kanyama Chiume, early 1960s The National Archives of Malawi catalogue identifies both men on an official visit. National Archives of Malawi · CC BY-SA 4.0 · Archive record",
       "source": "https://commons.wikimedia.org/wiki/File:Dr_Banda_and_Kanyama_Chiume_on_an_official_visit%2C_early_1960s.jpg",
@@ -11671,7 +11671,7 @@
         "https://creativecommons.org/licenses/by-sa/4.0/",
         "https://commons.wikimedia.org/wiki/File:Dr_Banda_and_Kanyama_Chiume_on_an_official_visit%2C_early_1960s.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/3/34/Dr_Banda_and_Kanyama_Chiume_on_an_official_visit%2C_early_1960s.jpg",
       "figure_id": ""
     },
     {
@@ -11748,7 +11748,7 @@
     },
     {
       "reference": "history.html:figure:33:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/7/73/Slave_Dhow_or_sailing_ship%2C_Malawi%2C_%28s.d.%29_%28imp-cswc-GB-237-CSWC47-LS5-1-012%29.jpg",
+      "asset": "/assets/images/quality-first/history-slave-dhow-lantern-public-domain.jpg",
       "title": "Historic lantern slide catalogued as a slave dhow; exact date unknown.",
       "credit": "Historic lantern slide catalogued as a slave dhow; exact date unknown. Unknown photographer / University of Edinburgh, CSWC / USC Libraries · Public domain · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Slave_Dhow_or_sailing_ship%2C_Malawi%2C_%28s.d.%29_%28imp-cswc-GB-237-CSWC47-LS5-1-012%29.jpg",
@@ -11761,7 +11761,7 @@
         "https://creativecommons.org/publicdomain/mark/1.0/",
         "https://commons.wikimedia.org/wiki/File:Slave_Dhow_or_sailing_ship%2C_Malawi%2C_%28s.d.%29_%28imp-cswc-GB-237-CSWC47-LS5-1-012%29.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/7/73/Slave_Dhow_or_sailing_ship%2C_Malawi%2C_%28s.d.%29_%28imp-cswc-GB-237-CSWC47-LS5-1-012%29.jpg",
       "figure_id": ""
     },
     {
@@ -11874,7 +11874,7 @@
     },
     {
       "reference": "history.html:figure:3:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Chief_Kapeni%2C_Yao_Tribe.jpg",
+      "asset": "/assets/images/quality-first/history-chief-kapeni-cc-by-sa-4.jpg",
       "title": "Chief Kapeni, a Yao leader; date not established. Later archival portrait, not a depiction of the Maravi period.",
       "credit": "Chief Kapeni, a Yao leader; date not established. Later archival portrait, not a depiction of the Maravi period. Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Unaltered · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Chief_Kapeni%2C_Yao_Tribe.jpg",
@@ -11887,7 +11887,7 @@
         "https://creativecommons.org/licenses/by-sa/4.0/",
         "https://commons.wikimedia.org/wiki/File:Chief_Kapeni%2C_Yao_Tribe.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Chief_Kapeni%2C_Yao_Tribe.jpg",
       "figure_id": ""
     },
     {
@@ -11946,7 +11946,7 @@
     },
     {
       "reference": "history.html:figure:43:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Royal_Society_of_Tropical_Medicine_Wellcome_L0032523.jpg",
+      "asset": "/assets/images/quality-first/history-wellcome-market-1911-cc-by-4.jpg",
       "title": "A market on the water, Nyasaland, 1911",
       "credit": "A market on the water, Nyasaland, 1911 The archive identifies people arriving with dried bananas and clay pots. This later photograph illustrates everyday lake commerce, not the slave trade. Wellcome Library, London, L0032523 · CC BY 4.0 · Archive record",
       "source": "https://commons.wikimedia.org/wiki/File:Royal_Society_of_Tropical_Medicine_Wellcome_L0032523.jpg",
@@ -11959,7 +11959,7 @@
         "https://creativecommons.org/licenses/by/4.0/",
         "https://commons.wikimedia.org/wiki/File:Royal_Society_of_Tropical_Medicine_Wellcome_L0032523.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Royal_Society_of_Tropical_Medicine_Wellcome_L0032523.jpg",
       "figure_id": ""
     },
     {
@@ -12000,7 +12000,7 @@
     },
     {
       "reference": "history.html:figure:46:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/6/6d/1908_first_train_arrives_in_Blantyre.jpg",
+      "asset": "/assets/images/quality-first/history-blantyre-first-train-1908-cc-by-sa-4.jpg",
       "title": "The first train reaches Blantyre, 1908",
       "credit": "The first train reaches Blantyre, 1908 A milestone in the transport network that reshaped trade and agriculture. Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Archive record",
       "source": "https://commons.wikimedia.org/wiki/File:1908_first_train_arrives_in_Blantyre.jpg",
@@ -12013,7 +12013,7 @@
         "https://creativecommons.org/licenses/by-sa/4.0/",
         "https://commons.wikimedia.org/wiki/File:1908_first_train_arrives_in_Blantyre.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/6/6d/1908_first_train_arrives_in_Blantyre.jpg",
       "figure_id": ""
     },
     {
@@ -12036,7 +12036,7 @@
     },
     {
       "reference": "history.html:figure:48:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/3/34/Dr_Banda_and_Kanyama_Chiume_on_an_official_visit%2C_early_1960s.jpg",
+      "asset": "/assets/images/quality-first/history-banda-chiume-1960s-cc-by-sa-4.jpg",
       "title": "Banda and Kanyama Chiume, early 1960s",
       "credit": "Banda and Kanyama Chiume, early 1960s The National Archives of Malawi catalogue identifies both men on an official visit. National Archives of Malawi · CC BY-SA 4.0 · Archive record",
       "source": "https://commons.wikimedia.org/wiki/File:Dr_Banda_and_Kanyama_Chiume_on_an_official_visit%2C_early_1960s.jpg",
@@ -12049,7 +12049,7 @@
         "https://creativecommons.org/licenses/by-sa/4.0/",
         "https://commons.wikimedia.org/wiki/File:Dr_Banda_and_Kanyama_Chiume_on_an_official_visit%2C_early_1960s.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/3/34/Dr_Banda_and_Kanyama_Chiume_on_an_official_visit%2C_early_1960s.jpg",
       "figure_id": ""
     },
     {
@@ -12108,7 +12108,7 @@
     },
     {
       "reference": "history.html:figure:51:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Chief_Kapeni%2C_Yao_Tribe.jpg",
+      "asset": "/assets/images/quality-first/history-chief-kapeni-cc-by-sa-4.jpg",
       "title": "Chief Kapeni, a Yao leader; date not established. Later archival portrait, not a depiction of the Maravi period.",
       "credit": "Chief Kapeni, a Yao leader; date not established. Later archival portrait, not a depiction of the Maravi period. Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Unaltered · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Chief_Kapeni%2C_Yao_Tribe.jpg",
@@ -12121,7 +12121,7 @@
         "https://creativecommons.org/licenses/by-sa/4.0/",
         "https://commons.wikimedia.org/wiki/File:Chief_Kapeni%2C_Yao_Tribe.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Chief_Kapeni%2C_Yao_Tribe.jpg",
       "figure_id": ""
     },
     {
@@ -12270,7 +12270,7 @@
     },
     {
       "reference": "history.html:figure:5:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/7/73/Slave_Dhow_or_sailing_ship%2C_Malawi%2C_%28s.d.%29_%28imp-cswc-GB-237-CSWC47-LS5-1-012%29.jpg",
+      "asset": "/assets/images/quality-first/history-slave-dhow-lantern-public-domain.jpg",
       "title": "Historic lantern slide catalogued as a slave dhow; exact date unknown.",
       "credit": "Historic lantern slide catalogued as a slave dhow; exact date unknown. Unknown photographer / University of Edinburgh, CSWC / USC Libraries · Public domain · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Slave_Dhow_or_sailing_ship%2C_Malawi%2C_%28s.d.%29_%28imp-cswc-GB-237-CSWC47-LS5-1-012%29.jpg",
@@ -12283,7 +12283,7 @@
         "https://creativecommons.org/publicdomain/mark/1.0/",
         "https://commons.wikimedia.org/wiki/File:Slave_Dhow_or_sailing_ship%2C_Malawi%2C_%28s.d.%29_%28imp-cswc-GB-237-CSWC47-LS5-1-012%29.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/7/73/Slave_Dhow_or_sailing_ship%2C_Malawi%2C_%28s.d.%29_%28imp-cswc-GB-237-CSWC47-LS5-1-012%29.jpg",
       "figure_id": ""
     },
     {
@@ -12306,7 +12306,7 @@
     },
     {
       "reference": "history.html:figure:6:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Royal_Society_of_Tropical_Medicine_Wellcome_L0032523.jpg",
+      "asset": "/assets/images/quality-first/history-wellcome-market-1911-cc-by-4.jpg",
       "title": "A market on the water, Nyasaland, 1911",
       "credit": "A market on the water, Nyasaland, 1911 The archive identifies people arriving with dried bananas and clay pots. This later photograph illustrates everyday lake commerce, not the slave trade. Wellcome Library, London, L0032523 · CC BY 4.0 · Archive record",
       "source": "https://commons.wikimedia.org/wiki/File:Royal_Society_of_Tropical_Medicine_Wellcome_L0032523.jpg",
@@ -12319,7 +12319,7 @@
         "https://creativecommons.org/licenses/by/4.0/",
         "https://commons.wikimedia.org/wiki/File:Royal_Society_of_Tropical_Medicine_Wellcome_L0032523.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Royal_Society_of_Tropical_Medicine_Wellcome_L0032523.jpg",
       "figure_id": ""
     },
     {
@@ -12448,7 +12448,7 @@
     },
     {
       "reference": "history.html:loose-image:2",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/7/73/Slave_Dhow_or_sailing_ship%2C_Malawi%2C_%28s.d.%29_%28imp-cswc-GB-237-CSWC47-LS5-1-012%29.jpg",
+      "asset": "/assets/images/quality-first/history-slave-dhow-lantern-public-domain.jpg",
       "title": "Historic lantern slide catalogued as a slave dhow; exact date unknown.",
       "credit": "Historic lantern slide catalogued as a slave dhow; exact date unknown. Unknown photographer / University of Edinburgh, CSWC / USC Libraries · Public domain · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Slave_Dhow_or_sailing_ship%2C_Malawi%2C_%28s.d.%29_%28imp-cswc-GB-237-CSWC47-LS5-1-012%29.jpg",
