@@ -198,6 +198,18 @@ function refinePropertyPhotoSource(root,route){
  if(link)link.href=exactPropertyPhotoSources[id];
 }
 
+// Experiences: serve the byte-identical existing, registered UNESCO original locally.
+// This is a transport-only repair scoped to the existing non-hero culture rail tile.
+function stabilizeExperienceCulturePhoto(root,route){
+ if(route!=='experiences'||isLocked(route,root))return;
+ const img=root.querySelector('figure[data-placement="experiences/theme/culture"][data-media-role="photo"] img');
+ const original='https://upload.wikimedia.org/wikipedia/commons/c/cf/Chongoni_Rock-Art_Area-110126.jpg';
+ if(!img||img.getAttribute('src')!==original)return;
+ img.dataset.originalSrc=original;
+ img.addEventListener('load',()=>{img.style.removeProperty('display');img.closest('figure')?.classList.remove('photo-error')},{once:true});
+ img.src=routeUrl('assets/images/commons-originals/5244fe635397b3a3b4b4a5b6439542d5456cab4b992e6db398000e198d08f8fb.jpg');
+}
+
 // National Top 10: six authentic editorial images, not regional or venue substitutions.
 function enhanceTop10(root,route){
  const [kind,key,geo]=String(route).split('/');
@@ -363,7 +375,7 @@ if(typeof previous==='function'){
   root.dataset.fmGm=r==='place'?((places||[]).some(p=>p.id===id&&p.cat==='Stays')?'accommodation':'destination'):family[r]||'service';
   if(root.querySelector('.mg7-article')&&!root.querySelector('.mg7-article-photo img'))root.dataset.fmGmPhoto='missing';
   for(const label of root.querySelectorAll('.mg7-article-text .eyebrow'))if(/^CHAPTER\s+\d+$/i.test(label.textContent.trim()))label.dataset.fmGmDecorativeChapter='true';
-  addExactGallery(root,route);refinePropertyPhotoSource(root,route);enhanceTop10(root,route);enhance(root);syncEditionGallery(root,route);return result;
+  addExactGallery(root,route);refinePropertyPhotoSource(root,route);stabilizeExperienceCulturePhoto(root,route);enhanceTop10(root,route);enhance(root);syncEditionGallery(root,route);return result;
  };
  // Gallery topic filters rebuild app.innerHTML without the main route renderer.
  // The existing filter listener is kept; only enhance the freshly rendered grid.
