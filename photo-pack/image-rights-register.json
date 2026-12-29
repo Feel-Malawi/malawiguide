@@ -4835,15 +4835,6 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
-      "asset_key": "https://www.sunbirdmalawi.com/assets/hotels/Chinteche/Restuarant/Chintheche%20Inn_16.jpg",
-      "references": [
-        "assets/brand/subpage-ui.js:exactSupplement:sunbird-chintheche.3",
-        "photo-pack/photo_manifest.json:quality-first:sunbird-chintheche:873f884e323cd8e8"
-      ],
-      "candidate_references": 1,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
       "asset_key": "https://www.sunbirdmalawi.com/assets/hotels/mount-soche/deluxe-room/Mount-Soche-deluxe-room-1.jpg",
       "references": [
         "assets/brand/subpage-ui.js:exactSupplement:sunbird-mount-soche.0",
@@ -4875,15 +4866,6 @@
       "references": [
         "assets/brand/subpage-ui.js:exactSupplement:sunbird-mount-soche.1",
         "photo-pack/photo_manifest.json:quality-first:sunbird-mount-soche:afc97d353b98887f"
-      ],
-      "candidate_references": 1,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
-      "asset_key": "https://www.sunbirdmalawi.com/assets/mount-soche-picasso-restuarant-2.jpg",
-      "references": [
-        "assets/brand/subpage-ui.js:exactSupplement:sunbird-mount-soche.4",
-        "photo-pack/photo_manifest.json:quality-first:sunbird-mount-soche:4a7c67fe01e87a6a"
       ],
       "candidate_references": 1,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -6773,7 +6755,7 @@
       "asset": "https://www.sunbirdmalawi.com/assets/sci-lounge1.jpg",
       "title": "Sunbird Chintheche · Lounge",
       "credit": "Original source: sunbirdmalawi.com",
-      "source": "https://www.sunbirdmalawi.com/hotels/sunbird-chintheche.html",
+      "source": "https://www.sunbirdmalawi.com/hotels/sunbird-chintheche/accomodation.html",
       "licence": "Third-party hosted reference; reuse rights not independently verified",
       "licence_url": "",
       "modifications": "Direct source-hosted reference; no copied file",
@@ -6788,7 +6770,7 @@
       "asset": "https://www.sunbirdmalawi.com/assets/sci-family1.jpg",
       "title": "Sunbird Chintheche · Family accommodation",
       "credit": "Original source: sunbirdmalawi.com",
-      "source": "https://www.sunbirdmalawi.com/hotels/sunbird-chintheche.html",
+      "source": "https://www.sunbirdmalawi.com/hotels/sunbird-chintheche/accomodation.html",
       "licence": "Third-party hosted reference; reuse rights not independently verified",
       "licence_url": "",
       "modifications": "Direct source-hosted reference; no copied file",
@@ -6803,7 +6785,7 @@
       "asset": "https://www.sunbirdmalawi.com/assets/sci-family2.jpg",
       "title": "Sunbird Chintheche · Family accommodation",
       "credit": "Original source: sunbirdmalawi.com",
-      "source": "https://www.sunbirdmalawi.com/hotels/sunbird-chintheche.html",
+      "source": "https://www.sunbirdmalawi.com/hotels/sunbird-chintheche/accomodation.html",
       "licence": "Third-party hosted reference; reuse rights not independently verified",
       "licence_url": "",
       "modifications": "Direct source-hosted reference; no copied file",
@@ -6815,10 +6797,10 @@
     },
     {
       "reference": "assets/brand/subpage-ui.js:exactSupplement:sunbird-chintheche.3",
-      "asset": "https://www.sunbirdmalawi.com/assets/hotels/Chinteche/Restuarant/Chintheche%20Inn_16.jpg",
+      "asset": "https://www.sunbirdmalawi.com/assets/Chintheche%20Inn_16.jpg",
       "title": "Sunbird Chintheche · Restaurant",
       "credit": "Original source: sunbirdmalawi.com",
-      "source": "https://www.sunbirdmalawi.com/hotels/sunbird-chintheche.html",
+      "source": "https://www.sunbirdmalawi.com/hotels/sunbird-chintheche/restuarant-and-bars.html",
       "licence": "Third-party hosted reference; reuse rights not independently verified",
       "licence_url": "",
       "modifications": "Direct source-hosted reference; no copied file",
@@ -6893,7 +6875,7 @@
       "asset": "https://www.sunbirdmalawi.com/assets/hotels/mount-soche/deluxe-room/Mount-Soche-deluxe-room-1.jpg",
       "title": "Sunbird Mount Soche · Deluxe room",
       "credit": "Original source: sunbirdmalawi.com",
-      "source": "https://www.sunbirdmalawi.com/hotels/sunbird-mount-soche.html",
+      "source": "https://www.sunbirdmalawi.com/hotels/sunbird-mount-soche/accomodation.html",
       "licence": "Third-party hosted reference; reuse rights not independently verified",
       "licence_url": "",
       "modifications": "Direct source-hosted reference; no copied file",
@@ -6908,7 +6890,7 @@
       "asset": "https://www.sunbirdmalawi.com/assets/hotels/mount-soche/suite-room/Mount-Soche-suite-room-2.jpg",
       "title": "Sunbird Mount Soche · Suite",
       "credit": "Original source: sunbirdmalawi.com",
-      "source": "https://www.sunbirdmalawi.com/hotels/sunbird-mount-soche.html",
+      "source": "https://www.sunbirdmalawi.com/hotels/sunbird-mount-soche/accomodation.html",
       "licence": "Third-party hosted reference; reuse rights not independently verified",
       "licence_url": "",
       "modifications": "Direct source-hosted reference; no copied file",
@@ -6923,7 +6905,7 @@
       "asset": "https://www.sunbirdmalawi.com/assets/hotels/mount-soche/restuarant-bar/mount-soche-pablo-bar-3.jpg",
       "title": "Sunbird Mount Soche · Pablo Bar",
       "credit": "Original source: sunbirdmalawi.com",
-      "source": "https://www.sunbirdmalawi.com/hotels/sunbird-mount-soche.html",
+      "source": "https://www.sunbirdmalawi.com/hotels/sunbird-mount-soche/restuarant-and-bars.html",
       "licence": "Third-party hosted reference; reuse rights not independently verified",
       "licence_url": "",
       "modifications": "Direct source-hosted reference; no copied file",
@@ -6938,7 +6920,7 @@
       "asset": "https://www.sunbirdmalawi.com/assets/hotels/mount-soche/restuarant-bar/mount-soche-sportsman-bar-1.jpg",
       "title": "Sunbird Mount Soche · Sportsman Bar",
       "credit": "Original source: sunbirdmalawi.com",
-      "source": "https://www.sunbirdmalawi.com/hotels/sunbird-mount-soche.html",
+      "source": "https://www.sunbirdmalawi.com/hotels/sunbird-mount-soche/restuarant-and-bars.html",
       "licence": "Third-party hosted reference; reuse rights not independently verified",
       "licence_url": "",
       "modifications": "Direct source-hosted reference; no copied file",
@@ -6950,10 +6932,10 @@
     },
     {
       "reference": "assets/brand/subpage-ui.js:exactSupplement:sunbird-mount-soche.4",
-      "asset": "https://www.sunbirdmalawi.com/assets/mount-soche-picasso-restuarant-2.jpg",
+      "asset": "https://www.sunbirdmalawi.com/assets/hotels/mount-soche/restuarant-bar/mount-soche-picasso-restuarant-2.jpg",
       "title": "Sunbird Mount Soche · Picasso Restaurant",
       "credit": "Original source: sunbirdmalawi.com",
-      "source": "https://www.sunbirdmalawi.com/hotels/sunbird-mount-soche.html",
+      "source": "https://www.sunbirdmalawi.com/hotels/sunbird-mount-soche/restuarant-and-bars.html",
       "licence": "Third-party hosted reference; reuse rights not independently verified",
       "licence_url": "",
       "modifications": "Direct source-hosted reference; no copied file",
