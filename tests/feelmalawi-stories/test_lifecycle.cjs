@@ -122,6 +122,11 @@ test("gallery player supports vertical swipe, explicit previous/next, consent re
  assert.equal(x.mountCalls.at(-1),"https://www.instagram.com/reel/Fake_TWO/");
  assert.equal(x.doc.root.querySelectorAll(".fm-gallery-native").length,1);
  assert.equal(x.doc.root.querySelector(".fm-gallery-count").textContent,"2 / 2");
+ rail.fire("touchstart",{touches:[{clientX:12,clientY:60}]});rail.fire("touchend",{changedTouches:[{clientX:10,clientY:180}],cancelable:true});
+ assert.equal(x.doc.root.querySelector(".fm-gallery-count").textContent,"1 / 2");
+ rail.fire("wheel",{deltaY:90,deltaX:0,deltaMode:0,cancelable:true});
+ assert.equal(x.doc.root.querySelector(".fm-gallery-count").textContent,"2 / 2");
+ assert.equal(x.doc.root.querySelectorAll(".fm-gallery-native").length,1);
  const prev=x.doc.root.querySelectorAll("button").find(b=>b.getAttribute("aria-label")==="Previous video");prev.fire("click");
  assert.equal(x.mountCalls.at(-1),"https://www.instagram.com/reel/Fake_ONE/");
  assert.equal(x.doc.root.querySelectorAll(".fm-gallery-native").length,1);
@@ -159,4 +164,15 @@ test("gallery consent blocks player load, route change cleans active player",asy
  assert.equal(x.doc.root.querySelectorAll(".fm-gallery-dialog").length,0);
  assert.equal(x.doc.root.querySelectorAll(".fm-gallery-native").length,0);
  assert.equal(x.doc.body.style.overflow,"");
+});
+test("immersive UI hides nonessential text and wheel moves to previous video from second tile",async()=>{
+ const x=fake("#/gallery");await x.settle();x.consent(true);
+ const tiles=x.doc.root.querySelectorAll(".fm-gallery-tile");
+ tiles[1].querySelector("button").fire("click");
+ assert.equal(x.doc.root.querySelector(".fm-gallery-count").textContent,"2 / 2");
+ assert.ok(x.doc.root.querySelector(".fm-gallery-count").className.includes("fm-gallery-sr-only"));
+ assert.equal(x.doc.root.querySelector(".fm-gallery-dialog-original").textContent,"↗");
+ x.doc.root.querySelector(".fm-gallery-swipe-rail").fire("wheel",{deltaY:-90,deltaX:0,deltaMode:0,cancelable:true});
+ assert.equal(x.doc.root.querySelector(".fm-gallery-count").textContent,"1 / 2");
+ assert.equal(x.doc.root.querySelectorAll(".fm-gallery-native").length,1);
 });

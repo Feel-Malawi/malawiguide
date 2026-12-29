@@ -126,8 +126,8 @@
       const dialog=node("dialog");dialog.className="fm-gallery-dialog";dialog.setAttribute("aria-label","Video player");dialog.setAttribute("aria-modal","true");dialog.hidden=true;
       const top=node("div");top.className="fm-gallery-dialog-top";
       const back=node("button","←");back.type="button";back.setAttribute("aria-label","Back to video wall");back.className="fm-gallery-back";
-      const count=node("span");count.className="fm-gallery-count";count.setAttribute("aria-live","polite");
-      const original=originalLink(native[0]||result[0]||{url:"https://www.instagram.com/"},"Original ↗");original.className="fm-gallery-dialog-original";
+      const count=node("span");count.className="fm-gallery-count fm-gallery-sr-only";count.setAttribute("aria-live","polite");
+      const original=originalLink(native[0]||result[0]||{url:"https://www.instagram.com/"},"↗");original.className="fm-gallery-dialog-original";
       top.append(back,count,original);
       const stage=node("div");stage.className="fm-gallery-stage";
       const railLeft=node("div"),railRight=node("div");for(const rail of [railLeft,railRight]){rail.className="fm-gallery-swipe-rail";rail.setAttribute("aria-hidden","true");}
@@ -138,8 +138,8 @@
       content.append(status,allow,slot);stage.append(railLeft,content,railRight);
       const controls=node("div");controls.className="fm-gallery-dialog-controls";
       const prev=node("button","↑");prev.type="button";prev.setAttribute("aria-label","Previous video");
-      const hint=node("span","Swipe to explore");const next=node("button","↓");next.type="button";next.setAttribute("aria-label","Next video");
-      controls.append(prev,hint,next);dialog.append(top,stage,controls);section.append(dialog);
+      const next=node("button","↓");next.type="button";next.setAttribute("aria-label","Next video");
+      controls.append(prev,next);dialog.append(top,stage,controls);section.append(dialog);
       function unload(){
         generation++;mounted=false;attempted=false;slot.replaceChildren();
       }
@@ -186,7 +186,7 @@
       function open(item,button){
         if(current>=0)return;
         current=native.indexOf(item);if(current<0)return;
-        origin=button;scroll=win.scrollY||0;bodyOverflow=document.body?.style.overflow||"";
+        wheelLast=0;wheelDelta=0;wheelTimer=0;origin=button;scroll=win.scrollY||0;bodyOverflow=document.body?.style.overflow||"";
         if(document.body)document.body.style.overflow="hidden";
         root.classList.add("fm-gallery-player-open");dialog.hidden=false;
         if(typeof dialog.showModal==="function")dialog.showModal();
@@ -211,7 +211,24 @@
       prev.addEventListener("click",()=>choose(current-1));next.addEventListener("click",()=>choose(current+1));
       // Cross-origin Instagram owns its iframe. Swipes are handled on the surrounding rails and controls,
       // never by covering or intercepting the provider's playback controls.
+      // Each deliberate upward/downward gesture moves exactly one video.
+      // Provider-owned playback and credits remain interactive in the iframe.
+      let wheelLast=0,wheelDelta=0,wheelTimer=0;
+      function scrollVideo(e){
+        if(current<0||Math.abs(e.deltaY)<=Math.abs(e.deltaX))return;
+        if(e.cancelable)e.preventDefault();
+        const now=Date.now();
+        if(now-wheelLast<450)return;
+        if(now-wheelTimer>220)wheelDelta=0;
+        wheelTimer=now;
+        const unit=e.deltaMode===1?16:e.deltaMode===2?win.innerHeight||500:1;
+        wheelDelta+=e.deltaY*unit;
+        if(Math.abs(wheelDelta)<38)return;
+        const n=current+(wheelDelta>0?1:-1);
+        wheelDelta=0;wheelLast=now;choose(n);
+      }
       for(const surface of [railLeft,railRight,top,controls]){
+        surface.addEventListener("wheel",scrollVideo,{passive:false});
         let start=null;
         surface.addEventListener("touchstart",e=>{if(e.touches.length===1)start={x:e.touches[0].clientX,y:e.touches[0].clientY};},{passive:true});
         surface.addEventListener("touchend",e=>{
