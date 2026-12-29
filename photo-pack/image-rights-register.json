@@ -1273,6 +1273,24 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
+      "asset_key": "assets/images/quality-first/history-lake-nyasa-lantern-slide-public-domain.jpg",
+      "references": [
+        "history.html:figure:1:image:1",
+        "history.html:figure:31:image:1"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/history-taking-loads-livingstonia-public-domain.jpg",
+      "references": [
+        "history.html:figure:10:image:1",
+        "history.html:figure:36:image:1"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
       "asset_key": "assets/images/quality-first/hybrid-coffee-and-the-canopy-b12043a9.webp",
       "references": [
         "index.html:fmAreaEditorialV4:nkhotakota-wildlife-reserve.photoSources.4",
@@ -3624,15 +3642,6 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/5/57/%22Taking_Loads_up_from_the_Lake%22%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-038%29.jpg",
-      "references": [
-        "history.html:figure:10:image:1",
-        "history.html:figure:36:image:1"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
       "asset_key": "https://upload.wikimedia.org/wikipedia/commons/6/60/Crawshay%27s_Zebra.jpg",
       "references": [
         "wildlife.html:photos:alternative-11",
@@ -3646,15 +3655,6 @@
       "references": [
         "index.html:fmAreaEditorialV4:cape-maclear.photoSources.4",
         "index.html:fmAreaEditorialV4:mangochi-boadzulu-island.photoSources.114"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/6/64/Lake_Nyasa%2C_Malawi%2C_Africa%2C_ca.1860-ca.1900_%28imp-cswc-GB-237-CSWC47-LS16-042%29.jpg",
-      "references": [
-        "history.html:figure:1:image:1",
-        "history.html:figure:31:image:1"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -10044,7 +10044,7 @@
     },
     {
       "reference": "extraordinary-stories/index.html:loose-image:29",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/1/15/Chisamba_women_performing_at_TF_2016_%28Photo_Andrew_Datu%29.jpg",
+      "asset": "/assets/images/quality-first/stories-tumaini-andrew-datu-cc-by-sa-4.jpg",
       "title": "Chisamba women performing at Tumaini Festival, Dzaleka, 2016",
       "credit": "Andrew Datu / Tumaini Letu",
       "source": "https://commons.wikimedia.org/wiki/File:Chisamba_women_performing_at_TF_2016_(Photo_Andrew_Datu).jpg",
@@ -11334,7 +11334,7 @@
     },
     {
       "reference": "history.html:figure:10:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/5/57/%22Taking_Loads_up_from_the_Lake%22%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-038%29.jpg",
+      "asset": "/assets/images/quality-first/history-taking-loads-livingstonia-public-domain.jpg",
       "title": "Workers carrying materials uphill from the lake, c. 1894–1904.",
       "credit": "Workers carrying materials uphill from the lake, c. 1894–1904. Unknown photographer / University of Edinburgh, CSWC / USC Libraries · Public domain · Source",
       "source": "https://commons.wikimedia.org/wiki/File:%22Taking_Loads_up_from_the_Lake%22%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-038%29.jpg",
@@ -11347,7 +11347,7 @@
         "https://creativecommons.org/publicdomain/mark/1.0/",
         "https://commons.wikimedia.org/wiki/File:%22Taking_Loads_up_from_the_Lake%22%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-038%29.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/5/57/%22Taking_Loads_up_from_the_Lake%22%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-038%29.jpg",
       "figure_id": ""
     },
     {
@@ -11514,7 +11514,7 @@
     },
     {
       "reference": "history.html:figure:1:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/6/64/Lake_Nyasa%2C_Malawi%2C_Africa%2C_ca.1860-ca.1900_%28imp-cswc-GB-237-CSWC47-LS16-042%29.jpg",
+      "asset": "/assets/images/quality-first/history-lake-nyasa-lantern-slide-public-domain.jpg",
       "title": "Lake Nyasa, historic lantern slide; collection date range c. 1875–1940.",
       "credit": "Lake Nyasa, historic lantern slide; collection date range c. 1875–1940. Unknown photographer / University of Edinburgh, CSWC / USC Libraries · Public domain · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Lake_Nyasa%2C_Malawi%2C_Africa%2C_ca.1860-ca.1900_%28imp-cswc-GB-237-CSWC47-LS16-042%29.jpg",
@@ -11527,7 +11527,7 @@
         "https://creativecommons.org/publicdomain/mark/1.0/",
         "https://commons.wikimedia.org/wiki/File:Lake_Nyasa%2C_Malawi%2C_Africa%2C_ca.1860-ca.1900_%28imp-cswc-GB-237-CSWC47-LS16-042%29.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/6/64/Lake_Nyasa%2C_Malawi%2C_Africa%2C_ca.1860-ca.1900_%28imp-cswc-GB-237-CSWC47-LS16-042%29.jpg",
       "figure_id": ""
     },
     {
@@ -11730,7 +11730,7 @@
     },
     {
       "reference": "history.html:figure:31:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/6/64/Lake_Nyasa%2C_Malawi%2C_Africa%2C_ca.1860-ca.1900_%28imp-cswc-GB-237-CSWC47-LS16-042%29.jpg",
+      "asset": "/assets/images/quality-first/history-lake-nyasa-lantern-slide-public-domain.jpg",
       "title": "Lake Nyasa, historic lantern slide; collection date range c. 1875–1940.",
       "credit": "Lake Nyasa, historic lantern slide; collection date range c. 1875–1940. Unknown photographer / University of Edinburgh, CSWC / USC Libraries · Public domain · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Lake_Nyasa%2C_Malawi%2C_Africa%2C_ca.1860-ca.1900_%28imp-cswc-GB-237-CSWC47-LS16-042%29.jpg",
@@ -11743,7 +11743,7 @@
         "https://creativecommons.org/publicdomain/mark/1.0/",
         "https://commons.wikimedia.org/wiki/File:Lake_Nyasa%2C_Malawi%2C_Africa%2C_ca.1860-ca.1900_%28imp-cswc-GB-237-CSWC47-LS16-042%29.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/6/64/Lake_Nyasa%2C_Malawi%2C_Africa%2C_ca.1860-ca.1900_%28imp-cswc-GB-237-CSWC47-LS16-042%29.jpg",
       "figure_id": ""
     },
     {
@@ -11802,7 +11802,7 @@
     },
     {
       "reference": "history.html:figure:36:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/5/57/%22Taking_Loads_up_from_the_Lake%22%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-038%29.jpg",
+      "asset": "/assets/images/quality-first/history-taking-loads-livingstonia-public-domain.jpg",
       "title": "Workers carrying materials uphill from the lake, c. 1894–1904.",
       "credit": "Workers carrying materials uphill from the lake, c. 1894–1904. Unknown photographer / University of Edinburgh, CSWC / USC Libraries · Public domain · Source",
       "source": "https://commons.wikimedia.org/wiki/File:%22Taking_Loads_up_from_the_Lake%22%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-038%29.jpg",
@@ -11815,7 +11815,7 @@
         "https://creativecommons.org/publicdomain/mark/1.0/",
         "https://commons.wikimedia.org/wiki/File:%22Taking_Loads_up_from_the_Lake%22%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-038%29.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/5/57/%22Taking_Loads_up_from_the_Lake%22%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-038%29.jpg",
       "figure_id": ""
     },
     {
