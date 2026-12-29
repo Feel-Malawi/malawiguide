@@ -1,7 +1,7 @@
 name: UIX 212-route visual baseline (existing Golden Master QA)
 on:
   push:
-    branches: [qa/uix85-211-visual-v4-20261227]
+    branches: [qa/final-sprint-20261229-source-integrity]
 permissions:
   contents: read
 jobs:
