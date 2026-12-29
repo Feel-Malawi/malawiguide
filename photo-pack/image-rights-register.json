@@ -1348,6 +1348,15 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
+      "asset_key": "assets/images/quality-first/history-imperial-tobacco-offices-cc-by-sa-4.jpg",
+      "references": [
+        "history.html:figure:18:image:1",
+        "history.html:figure:56:image:1"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
       "asset_key": "assets/images/quality-first/history-lake-nyasa-lantern-slide-public-domain.jpg",
       "references": [
         "history.html:figure:1:image:1",
@@ -3572,15 +3581,6 @@
       "references": [
         "index.html:fmAreaEditorialV4:liwonde-national-park.photoSources.39",
         "index.html:mgAllocation:place/mvuu-camp/article-hero"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/1/10/Imperial_Tobacco_Company_offices_pre_1931.jpg",
-      "references": [
-        "history.html:figure:18:image:1",
-        "history.html:figure:56:image:1"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -11478,7 +11478,7 @@
     },
     {
       "reference": "history.html:figure:18:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/1/10/Imperial_Tobacco_Company_offices_pre_1931.jpg",
+      "asset": "/assets/images/quality-first/history-imperial-tobacco-offices-cc-by-sa-4.jpg",
       "title": "Imperial Tobacco Company offices before 1931. Commercial context for Conforzi’s early tobacco business; not a Conforzi property.",
       "credit": "Imperial Tobacco Company offices before 1931. Commercial context for Conforzi’s early tobacco business; not a Conforzi property. Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Unaltered · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Imperial_Tobacco_Company_offices_pre_1931.jpg",
@@ -11491,7 +11491,7 @@
         "https://creativecommons.org/licenses/by-sa/4.0/",
         "https://commons.wikimedia.org/wiki/File:Imperial_Tobacco_Company_offices_pre_1931.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/1/10/Imperial_Tobacco_Company_offices_pre_1931.jpg",
       "figure_id": ""
     },
     {
@@ -12198,7 +12198,7 @@
     },
     {
       "reference": "history.html:figure:56:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/1/10/Imperial_Tobacco_Company_offices_pre_1931.jpg",
+      "asset": "/assets/images/quality-first/history-imperial-tobacco-offices-cc-by-sa-4.jpg",
       "title": "Imperial Tobacco Company offices before 1931. Commercial context for Conforzi’s early tobacco business; not a Conforzi property.",
       "credit": "Imperial Tobacco Company offices before 1931. Commercial context for Conforzi’s early tobacco business; not a Conforzi property. Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Unaltered · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Imperial_Tobacco_Company_offices_pre_1931.jpg",
@@ -12211,7 +12211,7 @@
         "https://creativecommons.org/licenses/by-sa/4.0/",
         "https://commons.wikimedia.org/wiki/File:Imperial_Tobacco_Company_offices_pre_1931.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/1/10/Imperial_Tobacco_Company_offices_pre_1931.jpg",
       "figure_id": ""
     },
     {
