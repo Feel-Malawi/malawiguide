@@ -367,15 +367,6 @@
   ],
   "repeated_asset_groups": [
     {
-      "asset_key": "/assets/images/quality-first/stories-lake-sunset-martin-lopatka-cc-by-sa-2.jpg",
-      "references": [
-        "extraordinary-stories/index.html:figure:31:image:1",
-        "extraordinary-stories/index.html:figure:3:image:1"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
       "asset_key": "assets/images/commons-originals/0250424562e7e208e7a6abbe45c9c625ef6b7dd820092f224fa96b2cfeb9d7c1.jpg",
       "references": [
         "assets/brand/subpage-ui.js:exactSupplement:lilongwe-wildlife-centre.0",
@@ -1282,6 +1273,16 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
+      "asset_key": "assets/images/quality-first/history-bakili-muluzi-ec-dereymaeker-cc-by-4.jpg",
+      "references": [
+        "history.html:figure:30:image:1",
+        "history.html:figure:50:image:1",
+        "history.html:loose-image:14"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
       "asset_key": "assets/images/quality-first/history-banda-chiume-1960s-cc-by-sa-4.jpg",
       "references": [
         "history.html:figure:27:image:1",
@@ -1323,6 +1324,25 @@
       "references": [
         "history.html:figure:21:image:1",
         "history.html:figure:40:image:1"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/history-conforzi-building-society-malawi-cc-by-sa-4.jpg",
+      "references": [
+        "history.html:figure:17:image:1",
+        "history.html:figure:55:image:1",
+        "history.html:loose-image:7"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/history-david-livingstone-thomas-annan-public-domain.jpg",
+      "references": [
+        "history.html:figure:44:image:1",
+        "history.html:figure:8:image:1"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -1856,6 +1876,15 @@
         "assets/brand/subpage-ui.js:exactSupplement:safari-beach-lodge.1",
         "assets/brand/subpage-ui.js:exactSupplement:wheelhouse-marina.1",
         "index.html:fmAreaEditorialV4:senga-bay.photoSources.9"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/stories-lake-sunset-martin-lopatka-cc-by-sa-2.jpg",
+      "references": [
+        "extraordinary-stories/index.html:figure:31:image:1",
+        "extraordinary-stories/index.html:figure:3:image:1"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -3668,16 +3697,6 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/4/48/March_1980._Conforzi_Building_on_Victoria_Avenue%2C_Blantyre%2C_Malawi.jpg",
-      "references": [
-        "history.html:figure:17:image:1",
-        "history.html:figure:55:image:1",
-        "history.html:loose-image:7"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
       "asset_key": "https://upload.wikimedia.org/wikipedia/commons/4/48/Pseudotropheus_demasoni.jpg",
       "references": [
         "wildlife.html:photos:profile-42",
@@ -4069,25 +4088,6 @@
         "wildlife.html:photos:profile-3",
         "wildlife.html:photos:species-3",
         "wildlife.html:rows:2.photo"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/f/f2/David_Livingstone_by_Thomas_Annan.jpg",
-      "references": [
-        "history.html:figure:44:image:1",
-        "history.html:figure:8:image:1"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Visit_of_Bakili_Muluzi%2C_President_of_Malawi%2C_to_the_EC_-_2002.jpg",
-      "references": [
-        "history.html:figure:30:image:1",
-        "history.html:figure:50:image:1",
-        "history.html:loose-image:14"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -11460,7 +11460,7 @@
     },
     {
       "reference": "history.html:figure:17:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/4/48/March_1980._Conforzi_Building_on_Victoria_Avenue%2C_Blantyre%2C_Malawi.jpg",
+      "asset": "/assets/images/quality-first/history-conforzi-building-society-malawi-cc-by-sa-4.jpg",
       "title": "Conforzi Building on Victoria Avenue, Blantyre, March 1980; Plantation House visible behind it. This is a documented building, not a family portrait.",
       "credit": "Conforzi Building on Victoria Avenue, Blantyre, March 1980; Plantation House visible behind it. This is a documented building, not a family portrait. Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Unaltered · Source",
       "source": "https://commons.wikimedia.org/wiki/File:March_1980._Conforzi_Building_on_Victoria_Avenue%2C_Blantyre%2C_Malawi.jpg",
@@ -11473,7 +11473,7 @@
         "https://creativecommons.org/licenses/by-sa/4.0/",
         "https://commons.wikimedia.org/wiki/File:March_1980._Conforzi_Building_on_Victoria_Avenue%2C_Blantyre%2C_Malawi.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/4/48/March_1980._Conforzi_Building_on_Victoria_Avenue%2C_Blantyre%2C_Malawi.jpg",
       "figure_id": ""
     },
     {
@@ -11712,7 +11712,7 @@
     },
     {
       "reference": "history.html:figure:30:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Visit_of_Bakili_Muluzi%2C_President_of_Malawi%2C_to_the_EC_-_2002.jpg",
+      "asset": "/assets/images/quality-first/history-bakili-muluzi-ec-dereymaeker-cc-by-4.jpg",
       "title": "President Bakili Muluzi, 2002",
       "credit": "President Bakili Muluzi, 2002 A later image of Malawi’s first president elected in the multiparty era; not a photograph of the 1994 election. © European Communities, 2002 / EC, Photo: Alain Dereymaeker; © European Union, 2026 · CC BY 4.0 · Archive record",
       "source": "https://commons.wikimedia.org/wiki/File:Visit_of_Bakili_Muluzi%2C_President_of_Malawi%2C_to_the_EC_-_2002.jpg",
@@ -11725,7 +11725,7 @@
         "https://creativecommons.org/licenses/by/4.0/",
         "https://commons.wikimedia.org/wiki/File:Visit_of_Bakili_Muluzi%2C_President_of_Malawi%2C_to_the_EC_-_2002.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Visit_of_Bakili_Muluzi%2C_President_of_Malawi%2C_to_the_EC_-_2002.jpg",
       "figure_id": ""
     },
     {
@@ -11964,7 +11964,7 @@
     },
     {
       "reference": "history.html:figure:44:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/f2/David_Livingstone_by_Thomas_Annan.jpg",
+      "asset": "/assets/images/quality-first/history-david-livingstone-thomas-annan-public-domain.jpg",
       "title": "David Livingstone, 1864",
       "credit": "David Livingstone, 1864 A studio portrait by Scottish photographer Thomas Annan. Thomas Annan · Public Domain Mark · Archive record",
       "source": "https://commons.wikimedia.org/wiki/File:David_Livingstone_by_Thomas_Annan.jpg",
@@ -11977,7 +11977,7 @@
         "https://creativecommons.org/publicdomain/mark/1.0/",
         "https://commons.wikimedia.org/wiki/File:David_Livingstone_by_Thomas_Annan.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/f/f2/David_Livingstone_by_Thomas_Annan.jpg",
       "figure_id": ""
     },
     {
@@ -12090,7 +12090,7 @@
     },
     {
       "reference": "history.html:figure:50:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Visit_of_Bakili_Muluzi%2C_President_of_Malawi%2C_to_the_EC_-_2002.jpg",
+      "asset": "/assets/images/quality-first/history-bakili-muluzi-ec-dereymaeker-cc-by-4.jpg",
       "title": "President Bakili Muluzi, 2002",
       "credit": "President Bakili Muluzi, 2002 A later image of Malawi’s first president elected in the multiparty era; not a photograph of the 1994 election. © European Communities, 2002 / EC, Photo: Alain Dereymaeker; © European Union, 2026 · CC BY 4.0 · Archive record",
       "source": "https://commons.wikimedia.org/wiki/File:Visit_of_Bakili_Muluzi%2C_President_of_Malawi%2C_to_the_EC_-_2002.jpg",
@@ -12103,7 +12103,7 @@
         "https://creativecommons.org/licenses/by/4.0/",
         "https://commons.wikimedia.org/wiki/File:Visit_of_Bakili_Muluzi%2C_President_of_Malawi%2C_to_the_EC_-_2002.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Visit_of_Bakili_Muluzi%2C_President_of_Malawi%2C_to_the_EC_-_2002.jpg",
       "figure_id": ""
     },
     {
@@ -12180,7 +12180,7 @@
     },
     {
       "reference": "history.html:figure:55:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/4/48/March_1980._Conforzi_Building_on_Victoria_Avenue%2C_Blantyre%2C_Malawi.jpg",
+      "asset": "/assets/images/quality-first/history-conforzi-building-society-malawi-cc-by-sa-4.jpg",
       "title": "Conforzi Building on Victoria Avenue, Blantyre, March 1980; Plantation House visible behind it. This is a documented building, not a family portrait.",
       "credit": "Conforzi Building on Victoria Avenue, Blantyre, March 1980; Plantation House visible behind it. This is a documented building, not a family portrait. Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Unaltered · Source",
       "source": "https://commons.wikimedia.org/wiki/File:March_1980._Conforzi_Building_on_Victoria_Avenue%2C_Blantyre%2C_Malawi.jpg",
@@ -12193,7 +12193,7 @@
         "https://creativecommons.org/licenses/by-sa/4.0/",
         "https://commons.wikimedia.org/wiki/File:March_1980._Conforzi_Building_on_Victoria_Avenue%2C_Blantyre%2C_Malawi.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/4/48/March_1980._Conforzi_Building_on_Victoria_Avenue%2C_Blantyre%2C_Malawi.jpg",
       "figure_id": ""
     },
     {
@@ -12342,7 +12342,7 @@
     },
     {
       "reference": "history.html:figure:8:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/f2/David_Livingstone_by_Thomas_Annan.jpg",
+      "asset": "/assets/images/quality-first/history-david-livingstone-thomas-annan-public-domain.jpg",
       "title": "David Livingstone, 1864",
       "credit": "David Livingstone, 1864 A studio portrait by Scottish photographer Thomas Annan. Thomas Annan · Public Domain Mark · Archive record",
       "source": "https://commons.wikimedia.org/wiki/File:David_Livingstone_by_Thomas_Annan.jpg",
@@ -12355,7 +12355,7 @@
         "https://creativecommons.org/publicdomain/mark/1.0/",
         "https://commons.wikimedia.org/wiki/File:David_Livingstone_by_Thomas_Annan.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/f/f2/David_Livingstone_by_Thomas_Annan.jpg",
       "figure_id": ""
     },
     {
@@ -12434,7 +12434,7 @@
     },
     {
       "reference": "history.html:loose-image:14",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Visit_of_Bakili_Muluzi%2C_President_of_Malawi%2C_to_the_EC_-_2002.jpg",
+      "asset": "/assets/images/quality-first/history-bakili-muluzi-ec-dereymaeker-cc-by-4.jpg",
       "title": "President Bakili Muluzi, 2002",
       "credit": "President Bakili Muluzi, 2002 A later image of Malawi’s first president elected in the multiparty era; not a photograph of the 1994 election. © European Communities, 2002 / EC, Photo: Alain Dereymaeker; © European Union, 2026 · CC BY 4.0 · Archive record",
       "source": "https://commons.wikimedia.org/wiki/File:Visit_of_Bakili_Muluzi%2C_President_of_Malawi%2C_to_the_EC_-_2002.jpg",
@@ -12517,7 +12517,7 @@
     },
     {
       "reference": "history.html:loose-image:7",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/4/48/March_1980._Conforzi_Building_on_Victoria_Avenue%2C_Blantyre%2C_Malawi.jpg",
+      "asset": "/assets/images/quality-first/history-conforzi-building-society-malawi-cc-by-sa-4.jpg",
       "title": "Conforzi Building on Victoria Avenue, Blantyre, March 1980; Plantation House visible behind it. This is a documented building, not a family portrait.",
       "credit": "Conforzi Building on Victoria Avenue, Blantyre, March 1980; Plantation House visible behind it. This is a documented building, not a family portrait. Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Unaltered · Source",
       "source": "https://commons.wikimedia.org/wiki/File:March_1980._Conforzi_Building_on_Victoria_Avenue%2C_Blantyre%2C_Malawi.jpg",
