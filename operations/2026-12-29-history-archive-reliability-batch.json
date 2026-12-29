@@ -2,7 +2,7 @@
   "kind": "SCOPED_SOURCE_CHECKPOINT",
   "created_at": "2026-12-29T12:18:48Z",
   "project": "africa-guide",
-  "source_base": "80b548064a6d1f76339f744b9c07ab7968b87515",
+  "source_base": "1aca293531a654356a0247cb0c9c472514ca6005",
   "decision": "africa-guide-stories-history-owner-20261229",
   "state": "CANDIDATE_VERIFIED_PENDING_DEPLOY_AND_LIVE_QA",
   "scope": "Five exact already displayed historical original JPEGs moved from external transport to byte-identical local paths, eleven existing references; no layout or visual image identity change.",
@@ -106,10 +106,10 @@
     "remaining_chromium_image": "Imperial Tobacco Company offices pre 1931; original source fallback retained",
     "candidate_history_blob": "7a571460d2df8f3d2783ae20babec0c59477e134",
     "release_history_blob": "be2d836aa61d5eac861a0f26eb9113ff4e65e9ba",
-    "rebased": "Candidate patch copied exactly onto current production; only unrelated 5 loading=lazy to eager flags for previously published Livingstonia and Chilembwe were newer; verified all other source bytes identical."
+    "rebased": "Candidate patch copied exactly onto current production; only unrelated 5 loading=lazy to eager flags for previously published Livingstonia and Chilembwe were newer; verified all other source bytes identical. Current concurrent Stories sunset original preserved; registry regenerated from its latest source, only 11 exact History references changed."
   },
   "registry": {
-    "blob": "5f4aaa2ef8d18877cba9b16555d027e61a70de1f",
+    "blob": "13e67dde34980638012341b4394779033c73e96e",
     "records": 2528,
     "rights_states_changed": false
   },
