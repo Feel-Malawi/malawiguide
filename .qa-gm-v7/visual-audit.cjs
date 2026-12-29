@@ -5,8 +5,10 @@ const candidate=fs.existsSync(root+'/candidate.json');
 const storyAsset='/assets/images/quality-first/stories-tumaini-andrew-datu-cc-by-sa-4.jpg';
 const historyAsset='/assets/images/quality-first/history-lake-nyasa-lantern-slide-public-domain.jpg';
 const storyImage='https://upload.wikimedia.org/wikipedia/commons/1/15/Chisamba_women_performing_at_TF_2016_%28Photo_Andrew_Datu%29.jpg';
+const thirdAsset='/assets/images/quality-first/history-taking-loads-livingstonia-public-domain.jpg';
+const thirdImage='https://upload.wikimedia.org/wikipedia/commons/5/57/%22Taking_Loads_up_from_the_Lake%22%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-038%29.jpg';
 const historyImage='https://upload.wikimedia.org/wikipedia/commons/6/64/Lake_Nyasa%2C_Malawi%2C_Africa%2C_ca.1860-ca.1900_%28imp-cswc-GB-237-CSWC47-LS16-042%29.jpg';
-const files={'/extraordinary-stories/': ['extraordinary.html','text/html; charset=utf-8','82542a23f1fd4a6c390187525ecd427b79f4dc3f'],'/history.html':['history.html','text/html; charset=utf-8','963cb4d5bd5cdbb8b919371eaf5be4f04d04ccac'],[storyAsset]:['tumaini.jpg','image/jpeg','75b84518bfcae6b8b47e6d81438be4467abbada3'],[historyAsset]:['history.jpg','image/jpeg','4e634dfa92be59eb3fc92b7661602032e16bd944']};
+const files={'/extraordinary-stories/': ['extraordinary.html','text/html; charset=utf-8','82542a23f1fd4a6c390187525ecd427b79f4dc3f'],'/history.html':['history.html','text/html; charset=utf-8','35c0dc632d6818d32a766e2235fc4add12feb5e2'],[storyAsset]:['tumaini.jpg','image/jpeg','75b84518bfcae6b8b47e6d81438be4467abbada3'],[historyAsset]:['history.jpg','image/jpeg','4e634dfa92be59eb3fc92b7661602032e16bd944'],[thirdAsset]:['third.jpg','image/jpeg','b4b6151e84ad5ef14d9f0d41e9090e831dd8e740']};
 const gitBlob=b=>crypto.createHash('sha1').update(Buffer.from('blob '+b.length+'\0')).update(b).digest('hex');
 const engine=process.env.QA_ENGINE||'chromium',mobile=engine==='webkit';
 const assert=(ok,msg)=>{if(!ok)throw Error(msg)};
@@ -23,7 +25,7 @@ async function run(){
   for(const [path,hash] of [['/assets/brand/subpage-ui.css','88f7c16eead43d377f5f354dbb8b0d56100aeb88'],['/assets/brand/subpage-ui.js','4b79e26a0752128aa52b9cfe99dbefa13d2deb6f']]){const res=await ctx.request.get(origin+path+'?audit=stories-history-'+attempt);assert(res.ok()&&gitBlob(await res.body())===hash,'unchanged shared '+path);}
   if(candidate) await ctx.route(origin+'/**',async route=>{const path=new URL(route.request().url()).pathname;const f=files[path]; if(f)await route.fulfill({status:200,contentType:f[1],body:fs.readFileSync(root+'/'+f[0])}); else await route.continue();});
   for(const [i,path,title] of [[attempt*2,'/extraordinary-stories/','Extraordinary Stories'],[attempt*2+1,'/history.html','History']]){
-    let p=await ctx.newPage(),errors=[],network=[];p.on('pageerror',e=>errors.push(String(e.message)));p.on('requestfailed',r=>{if(r.url().includes('history-lake-nyasa')||r.url().includes('stories-tumaini'))network.push({url:r.url(),error:r.failure()?.errorText});});
+    let p=await ctx.newPage(),errors=[],network=[];p.on('pageerror',e=>errors.push(String(e.message)));p.on('requestfailed',r=>{if(r.url().includes('history-lake-nyasa')||r.url().includes('stories-tumaini')||r.url().includes('history-taking-loads'))network.push({url:r.url(),error:r.failure()?.errorText});});
     let result={i,title,route:path,engine,candidate,attempt,proof,technicalPass:false};
     try{
       const response=await p.goto(origin+path+'?audit=stories-history-'+attempt,{waitUntil:'domcontentloaded',timeout:45000});assert(response?.ok(),'page status');
@@ -45,6 +47,7 @@ async function run(){
         let hero=await decode(exact.first());assert(hero.width===4888&&hero.height===4874&&hero.visible&&hero.original===historyImage,'unchanged History cover decoded '+JSON.stringify(hero));
         await p.screenshot({path:out+'/'+String(i).padStart(3,'0')+'.jpg',type:'jpeg',quality:65,timeout:15000,animations:'disabled'});
         let tile=await decode(exact.nth(1));assert(tile.width===4888&&tile.height===4874&&tile.visible,'archive gallery tile loaded');
+        let third=p.locator('img[src="'+thirdAsset+'"]');assert(await third.count()===2,'two existing Livingstonia placements');const thirdPhotos=[];for(let n=0;n<2;n++){const q=await decode(third.nth(n));assert(q.width===4861&&q.height===4864&&q.visible&&q.original===thirdImage,'Livingstonia original '+JSON.stringify(q));thirdPhotos.push(q);}
         let open=p.locator('.fm-gm-gallery .fm-gm-open:visible:enabled').first();await open.scrollIntoViewIfNeeded({timeout:15000});
         const snapshot=await open.evaluate(b=>[...b.closest('.fm-gm-gallery').children].filter(t=>t.classList.contains('fm-gm-tile')).map(t=>{const i=t.querySelector('.fm-gm-frame img');return {src:i?.getAttribute('src'),alt:i?.alt,hidden:!!i?.closest('[hidden],.no-photo,.mg7-provisional,.mg-exact-photo-pending,[data-photo-integrity=missing]'),complete:i?.complete,width:i?.naturalWidth,source:t.querySelector('figcaption a[href]')?.href}}));
         const eligible=snapshot.filter(i=>i.src&&!i.hidden&&(!i.complete||i.width>0));assert(snapshot.length===30&&eligible.length>=2,'History gallery layout intact and eligible entries '+JSON.stringify(snapshot));
@@ -62,7 +65,7 @@ async function run(){
         let count=await dialog.locator('[data-gm-count]').innerText();
         assert(count!==initial&&next.width>0&&next.visible,'History second photo '+JSON.stringify({count,next}));
         await dialog.locator('[data-gm-prev]').click();await im.evaluate(i=>i.decode());assert(await im.evaluate(i=>i.naturalWidth===4888),'back navigation');await dialog.locator('[data-gm-close]').click();await dialog.waitFor({state:'hidden',timeout:8000});
-        result.history={hero,tile,first,initial,credit,sourceLinks,next,count,previous:true,closed:true,galleryTiles:snapshot.length,availableAtOpen:eligible.length,excludedAtOpen:snapshot.filter(i=>!eligible.includes(i))};
+        result.history={hero,tile,thirdPhotos,first,initial,credit,sourceLinks,next,count,previous:true,closed:true,galleryTiles:snapshot.length,availableAtOpen:eligible.length,excludedAtOpen:snapshot.filter(i=>!eligible.includes(i))};
       }
       result.errors=errors;result.network=network;result.overflow=await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2);assert(!result.overflow&&!errors.length&&!network.length,'overflow or page errors on target');
       result.technicalPass=true; if(path.includes('stories'))await p.screenshot({path:out+'/'+String(i).padStart(3,'0')+'.jpg',type:'jpeg',quality:65,timeout:15000,animations:'disabled'});
