@@ -189,6 +189,15 @@ function addExactGallery(root,route){
  section.append(heading);if(foodContext){const p=document.createElement('p');p.className='muted';p.textContent='Malawian food in context. These documentary photographs do not depict the listed restaurants.';section.append(p);}else if(regionalContext){const p=document.createElement('p');p.className='muted';p.textContent='Documentary photographs of the surrounding destination, not photographs of the accommodation. Follow the property photo link for the original venue gallery.';section.append(p);}section.append(gallery);(root.querySelector('.mg7-article')||root).append(section);
 }
 
+// Exact official gallery destinations for five unresolved supporting-photo profiles.
+const exactPropertyPhotoSources={"butterfly-space":"https://butterflyspacemalawi.com/accommodation/","mayoka-village":"https://www.mayokavillagebeachlodge.com/accommodation","makuzi-beach-lodge":"https://www.makuzibeachlodge.com/single-project","safari-beach-lodge":"https://sblmalawi.com/rooms-rates-2/","protea-hotel-blantyre-ryalls":"https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/photos/"};
+function refinePropertyPhotoSource(root,route){
+ const [kind,id]=String(route).split('/');
+ if(kind!=='place'||!Object.hasOwn(exactPropertyPhotoSources,id)||isLocked(route,root))return;
+ const link=root.querySelector('.mg-property-source a[data-ref-kind="provider"][data-ref="'+id+'"]');
+ if(link)link.href=exactPropertyPhotoSources[id];
+}
+
 // National Top 10: six authentic editorial images, not regional or venue substitutions.
 function enhanceTop10(root,route){
  const [kind,key,geo]=String(route).split('/');
@@ -354,7 +363,7 @@ if(typeof previous==='function'){
   root.dataset.fmGm=r==='place'?((places||[]).some(p=>p.id===id&&p.cat==='Stays')?'accommodation':'destination'):family[r]||'service';
   if(root.querySelector('.mg7-article')&&!root.querySelector('.mg7-article-photo img'))root.dataset.fmGmPhoto='missing';
   for(const label of root.querySelectorAll('.mg7-article-text .eyebrow'))if(/^CHAPTER\s+\d+$/i.test(label.textContent.trim()))label.dataset.fmGmDecorativeChapter='true';
-  addExactGallery(root,route);enhanceTop10(root,route);enhance(root);syncEditionGallery(root,route);return result;
+  addExactGallery(root,route);refinePropertyPhotoSource(root,route);enhanceTop10(root,route);enhance(root);syncEditionGallery(root,route);return result;
  };
  // Gallery topic filters rebuild app.innerHTML without the main route renderer.
  // The existing filter listener is kept; only enhance the freshly rendered grid.
