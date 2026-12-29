@@ -1273,10 +1273,39 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
+      "asset_key": "assets/images/quality-first/history-blantyre-1930s-society-malawi-cc-by-sa-4.jpg",
+      "references": [
+        "history.html:figure:22:image:1",
+        "history.html:figure:38:image:1",
+        "history.html:loose-image:10"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/history-chilembwe-church-cc-by-sa-4.jpg",
+      "references": [
+        "history.html:figure:21:image:1",
+        "history.html:figure:40:image:1"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
       "asset_key": "assets/images/quality-first/history-lake-nyasa-lantern-slide-public-domain.jpg",
       "references": [
         "history.html:figure:1:image:1",
         "history.html:figure:31:image:1"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/history-livingstonia-plan-public-domain.jpg",
+      "references": [
+        "history.html:figure:35:image:1",
+        "history.html:figure:9:image:1",
+        "history.html:loose-image:4"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -3501,16 +3530,6 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/2/27/Late_1930s._View_down_Haile_Selassie_Road%2C_Blantyre%2C_Malawi.jpg",
-      "references": [
-        "history.html:figure:22:image:1",
-        "history.html:figure:38:image:1",
-        "history.html:loose-image:10"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
       "asset_key": "https://upload.wikimedia.org/wikipedia/commons/2/27/Lilongwe%2C_Nyasaland..jpg",
       "references": [
         "history.html:figure:19:image:1",
@@ -3618,15 +3637,6 @@
         "wildlife.html:photos:profile-42",
         "wildlife.html:photos:species-42",
         "wildlife.html:rows:41.photo"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
-      "asset_key": "assets/images/quality-first/history-chilembwe-church-cc-by-sa-4.jpg",
-      "references": [
-        "history.html:figure:21:image:1",
-        "history.html:figure:40:image:1"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -4079,16 +4089,6 @@
         "wildlife.html:photos:profile-21",
         "wildlife.html:photos:species-21",
         "wildlife.html:rows:20.photo"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
-      "asset_key": "assets/images/quality-first/history-livingstonia-plan-public-domain.jpg",
-      "references": [
-        "history.html:figure:35:image:1",
-        "history.html:figure:9:image:1",
-        "history.html:loose-image:4"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -11563,12 +11563,12 @@
         "https://creativecommons.org/licenses/by-sa/4.0/",
         "https://commons.wikimedia.org/wiki/File:Demolition_of_Chilembwe_church.jpg"
       ],
-      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/4/49/Demolition_of_Chilembwe_church.jpg",
+      "alternate_asset": "",
       "figure_id": ""
     },
     {
       "reference": "history.html:figure:22:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/2/27/Late_1930s._View_down_Haile_Selassie_Road%2C_Blantyre%2C_Malawi.jpg",
+      "asset": "/assets/images/quality-first/history-blantyre-1930s-society-malawi-cc-by-sa-4.jpg",
       "title": "Blantyre street scene in the late 1930s.",
       "credit": "Blantyre street scene in the late 1930s. W. H. Stansfield / Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Late_1930s._View_down_Haile_Selassie_Road%2C_Blantyre%2C_Malawi.jpg",
@@ -11581,7 +11581,7 @@
         "https://creativecommons.org/licenses/by-sa/4.0/",
         "https://commons.wikimedia.org/wiki/File:Late_1930s._View_down_Haile_Selassie_Road%2C_Blantyre%2C_Malawi.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/2/27/Late_1930s._View_down_Haile_Selassie_Road%2C_Blantyre%2C_Malawi.jpg",
       "figure_id": ""
     },
     {
@@ -11797,7 +11797,7 @@
         "https://creativecommons.org/publicdomain/mark/1.0/",
         "https://commons.wikimedia.org/wiki/File:Plan_of_Livingstonia_Institiution%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-037%29.jpg"
       ],
-      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Plan_of_Livingstonia_Institiution%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-037%29.jpg",
+      "alternate_asset": "",
       "figure_id": ""
     },
     {
@@ -11838,7 +11838,7 @@
     },
     {
       "reference": "history.html:figure:38:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/2/27/Late_1930s._View_down_Haile_Selassie_Road%2C_Blantyre%2C_Malawi.jpg",
+      "asset": "/assets/images/quality-first/history-blantyre-1930s-society-malawi-cc-by-sa-4.jpg",
       "title": "Blantyre street scene in the late 1930s.",
       "credit": "Blantyre street scene in the late 1930s. W. H. Stansfield / Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Late_1930s._View_down_Haile_Selassie_Road%2C_Blantyre%2C_Malawi.jpg",
@@ -11851,7 +11851,7 @@
         "https://creativecommons.org/licenses/by-sa/4.0/",
         "https://commons.wikimedia.org/wiki/File:Late_1930s._View_down_Haile_Selassie_Road%2C_Blantyre%2C_Malawi.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/2/27/Late_1930s._View_down_Haile_Selassie_Road%2C_Blantyre%2C_Malawi.jpg",
       "figure_id": ""
     },
     {
@@ -11905,7 +11905,7 @@
         "https://creativecommons.org/licenses/by-sa/4.0/",
         "https://commons.wikimedia.org/wiki/File:Demolition_of_Chilembwe_church.jpg"
       ],
-      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/4/49/Demolition_of_Chilembwe_church.jpg",
+      "alternate_asset": "",
       "figure_id": ""
     },
     {
@@ -12373,12 +12373,12 @@
         "https://creativecommons.org/publicdomain/mark/1.0/",
         "https://commons.wikimedia.org/wiki/File:Plan_of_Livingstonia_Institiution%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-037%29.jpg"
       ],
-      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Plan_of_Livingstonia_Institiution%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-037%29.jpg",
+      "alternate_asset": "",
       "figure_id": ""
     },
     {
       "reference": "history.html:loose-image:10",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/2/27/Late_1930s._View_down_Haile_Selassie_Road%2C_Blantyre%2C_Malawi.jpg",
+      "asset": "/assets/images/quality-first/history-blantyre-1930s-society-malawi-cc-by-sa-4.jpg",
       "title": "Blantyre street scene in the late 1930s.",
       "credit": "Blantyre street scene in the late 1930s. W. H. Stansfield / Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Late_1930s._View_down_Haile_Selassie_Road%2C_Blantyre%2C_Malawi.jpg",
@@ -12486,8 +12486,7 @@
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Same exact asset reference; metadata copied, not a fresh clearance",
       "placement_scope": "literal img outside figure; actual visible occurrence not certified",
-      "metadata_from_reference": "history.html:figure:9:image:1",
-      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Plan_of_Livingstonia_Institiution%2C_Malawi%2C_ca._1894-1904_%28imp-cswc-GB-237-CSWC47-LS5-1-037%29.jpg"
+      "metadata_from_reference": "history.html:figure:9:image:1"
     },
     {
       "reference": "history.html:loose-image:5",

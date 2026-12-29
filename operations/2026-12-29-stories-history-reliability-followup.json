@@ -1,0 +1,229 @@
+{
+  "scope": "AAA+TTT Stories/History exact-photo follow-up",
+  "project_id": "africa-guide",
+  "status": "CANDIDATE_VERIFIED_RELEASE_PENDING",
+  "previous_release": "32e76778cfb2f2f5db617662ee9dee54e7020457",
+  "preserved_concurrent_release": "27c7221f95ba6743420f76876876d493922577a0",
+  "property_links_release": "1b3ca31cd749ad1da81b374df0a522d2b397c2af",
+  "candidate": {
+    "commit": "2afb369e8e76913f4e8d68a0dc1a5d11545dd2e9",
+    "run": 52515965390,
+    "result": "8/8 targeted checks",
+    "engines": [
+      {
+        "id": 162473140960,
+        "name": "verify (chromium)",
+        "conclusion": "success",
+        "final": "2026-12-29T12:01:06.8220085Z STORIES_HISTORY_FINAL {\"engine\":\"chromium\",\"candidate\":true,\"passed\":4,\"total\":4,\"failures\":[]}",
+        "pages": [
+          {
+            "route": "/extraordinary-stories/",
+            "attempt": 0,
+            "pass": true
+          },
+          {
+            "route": "/history.html",
+            "attempt": 0,
+            "pass": true,
+            "history": {
+              "eligible": 25,
+              "excluded": [
+                {
+                  "src": "https://upload.wikimedia.org/wikipedia/commons/7/73/Slave_Dhow_or_sailing_ship%2C_Malawi%2C_%28s.d.%29_%28imp-cswc-GB-237-CSWC47-LS5-1-012%29.jpg",
+                  "alt": "Historic lantern slide catalogued as a slave dhow; exact date unknown.",
+                  "hidden": true,
+                  "complete": true,
+                  "width": 0,
+                  "source": "https://creativecommons.org/publicdomain/mark/1.0/"
+                },
+                {
+                  "src": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Government_House_Zomba-Nyasaland.jpg",
+                  "alt": "Government House, Zomba, the former colonial capital. Historic postcard, date not established.",
+                  "hidden": true,
+                  "complete": true,
+                  "width": 0,
+                  "source": "https://creativecommons.org/licenses/by-sa/4.0/"
+                },
+                {
+                  "src": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Royal_Society_of_Tropical_Medicine_Wellcome_L0032523.jpg",
+                  "alt": "A market on the water, Nyasaland, 1911",
+                  "hidden": true,
+                  "complete": true,
+                  "width": 0,
+                  "source": "https://creativecommons.org/licenses/by/4.0/"
+                },
+                {
+                  "src": "https://upload.wikimedia.org/wikipedia/commons/f/f2/David_Livingstone_by_Thomas_Annan.jpg",
+                  "alt": "David Livingstone, 1864",
+                  "hidden": true,
+                  "complete": true,
+                  "width": 0,
+                  "source": "https://creativecommons.org/publicdomain/mark/1.0/"
+                },
+                {
+                  "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/1908_first_train_arrives_in_Blantyre.jpg",
+                  "alt": "The first train reaches Blantyre, 1908",
+                  "hidden": true,
+                  "complete": true,
+                  "width": 0,
+                  "source": "https://creativecommons.org/licenses/by-sa/4.0/"
+                }
+              ],
+              "local": 8
+            }
+          },
+          {
+            "route": "/extraordinary-stories/",
+            "attempt": 1,
+            "pass": true
+          },
+          {
+            "route": "/history.html",
+            "attempt": 1,
+            "pass": true,
+            "history": {
+              "eligible": 25,
+              "excluded": [
+                {
+                  "src": "https://upload.wikimedia.org/wikipedia/commons/7/73/Slave_Dhow_or_sailing_ship%2C_Malawi%2C_%28s.d.%29_%28imp-cswc-GB-237-CSWC47-LS5-1-012%29.jpg",
+                  "alt": "Historic lantern slide catalogued as a slave dhow; exact date unknown.",
+                  "hidden": true,
+                  "complete": true,
+                  "width": 0,
+                  "source": "https://creativecommons.org/publicdomain/mark/1.0/"
+                },
+                {
+                  "src": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Government_House_Zomba-Nyasaland.jpg",
+                  "alt": "Government House, Zomba, the former colonial capital. Historic postcard, date not established.",
+                  "hidden": true,
+                  "complete": true,
+                  "width": 0,
+                  "source": "https://creativecommons.org/licenses/by-sa/4.0/"
+                },
+                {
+                  "src": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Royal_Society_of_Tropical_Medicine_Wellcome_L0032523.jpg",
+                  "alt": "A market on the water, Nyasaland, 1911",
+                  "hidden": true,
+                  "complete": true,
+                  "width": 0,
+                  "source": "https://creativecommons.org/licenses/by/4.0/"
+                },
+                {
+                  "src": "https://upload.wikimedia.org/wikipedia/commons/f/f2/David_Livingstone_by_Thomas_Annan.jpg",
+                  "alt": "David Livingstone, 1864",
+                  "hidden": true,
+                  "complete": true,
+                  "width": 0,
+                  "source": "https://creativecommons.org/publicdomain/mark/1.0/"
+                },
+                {
+                  "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/1908_first_train_arrives_in_Blantyre.jpg",
+                  "alt": "The first train reaches Blantyre, 1908",
+                  "hidden": true,
+                  "complete": true,
+                  "width": 0,
+                  "source": "https://creativecommons.org/licenses/by-sa/4.0/"
+                }
+              ],
+              "local": 8
+            }
+          }
+        ]
+      },
+      {
+        "id": 162473141419,
+        "name": "verify (webkit)",
+        "conclusion": "success",
+        "final": "2026-12-29T12:01:21.3536105Z STORIES_HISTORY_FINAL {\"engine\":\"webkit\",\"candidate\":true,\"passed\":4,\"total\":4,\"failures\":[]}",
+        "pages": [
+          {
+            "route": "/extraordinary-stories/",
+            "attempt": 0,
+            "pass": true
+          },
+          {
+            "route": "/history.html",
+            "attempt": 0,
+            "pass": true,
+            "history": {
+              "eligible": 30,
+              "excluded": [],
+              "local": 8
+            }
+          },
+          {
+            "route": "/extraordinary-stories/",
+            "attempt": 1,
+            "pass": true
+          },
+          {
+            "route": "/history.html",
+            "attempt": 1,
+            "pass": true,
+            "history": {
+              "eligible": 30,
+              "excluded": [],
+              "local": 8
+            }
+          }
+        ]
+      }
+    ],
+    "note": "Eight exact placements decoded each history attempt; other remotely hosted gallery photos can remain unavailable, no full-gallery certification."
+  },
+  "assets": [
+    {
+      "path": "assets/images/quality-first/history-chilembwe-church-cc-by-sa-4.jpg",
+      "sha": "d5f3c0983a502dfd7572d46e3d34d7eb98ac8ccc",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Demolition_of_Chilembwe_church.jpg",
+      "placements": 2,
+      "already_in_parent": true
+    },
+    {
+      "path": "assets/images/quality-first/history-livingstonia-plan-public-domain.jpg",
+      "sha": "92b85ff883ac71db50fdcea072f70c5995061a0b",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Plan_of_Livingstonia_Institiution,_Malawi,_ca._1894-1904_(imp-cswc-GB-237-CSWC47-LS5-1-037).jpg",
+      "placements": 3,
+      "already_in_parent": true
+    },
+    {
+      "path": "assets/images/quality-first/history-blantyre-1930s-society-malawi-cc-by-sa-4.jpg",
+      "sha": "f12f6939c9bebc9ce3334ff7601d4d46abad5cdd",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Late_1930s._View_down_Haile_Selassie_Road,_Blantyre,_Malawi.jpg",
+      "placements": 3,
+      "already_in_parent": false
+    }
+  ],
+  "registry_blob": "c491c9ef2a99d57c6842cec1b14dd9d632283b5c",
+  "registry_count": 2528,
+  "no_rights_state_changed": true,
+  "stories": {
+    "new_photos": 0,
+    "source_only_count": 8,
+    "source_only_subjects": [
+      "Legson Kayira",
+      "Jack Mapanje",
+      "Zomba Prison Project",
+      "Mchinji–Mwami bicycle ambulance",
+      "Steve Chimombo",
+      "Myck Mtika",
+      "Zomba City Festival",
+      "Mwala wa Mphini"
+    ],
+    "reason": "Researched exact subject and Media Library; compatible publication rights not established; sources retained; no outreach.",
+    "credit_text": "Clarified original Tumaini photograph served locally, source and license retained."
+  },
+  "locks": {
+    "hero": true,
+    "ui": true,
+    "noindex_nofollow": true,
+    "timing_os_hold": true,
+    "cape_maclear_excluded": true,
+    "budget_eur": 0,
+    "new_engine": false
+  },
+  "budget": "Organization hard stop $0 verified earlier today; public existing runners; personal account gross 1134 minutes entirely discounted net USD 0."
+}
