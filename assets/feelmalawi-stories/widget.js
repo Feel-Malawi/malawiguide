@@ -52,7 +52,7 @@
     const mountRoot=()=>standalone?document.querySelector(script.dataset.mount||"main"):document.getElementById("app");
     const getRoute=()=>{try{return standalone||decodeURIComponent(win.location.hash)||"#/home";}catch{return "";}};
     let items=[],taxonomy, section, active=null, io, observer, signature="", enabled=true, lastRoute="";
-    let manual=false, visible=new Map();
+    let manual=false, visible=new Map(), gallery=null, galleryMode="videos";
     const mediaAllowed=()=>!standalone && hooks.allowed()===true && !document.hidden;
     const autoAllowed=()=>mediaAllowed() && !win.matchMedia?.("(prefers-reduced-motion: reduce)").matches && !win.navigator?.connection?.saveData;
     function cleanupPlayer(){
@@ -72,6 +72,7 @@
       }
     }
     function refresh(){
+      if(gallery){gallery.refresh();return;}
       if(!mediaAllowed()){cleanupPlayer();manual=false;return;}
       if(manual && active && !visible.has(active)) {cleanupPlayer();manual=false;}
       if(manual && active)return;
@@ -82,15 +83,123 @@
     }
     function node(tag,text){const el=document.createElement(tag);if(text)el.textContent=text;return el;}
     function clear(){
+      if(gallery){gallery.destroy();gallery=null;}
       cleanupPlayer();io?.disconnect();visible.clear();section?.remove();section=null;manual=false;
+    }
+    /* The main gallery is an internal, borderless media wall, not a second feed.
+       No captions requested; provider controls/attribution remain untouched. */
+    function drawGallery(root,route,result){
+      section=node("section");section.className="fm-story-section fm-video-gallery";
+      section.setAttribute("aria-label","Feel Malawi media gallery");
+      const toolbar=node("div");toolbar.className="fm-gallery-toolbar";
+      const modes=node("div");modes.className="fm-gallery-modes";modes.setAttribute("role","group");modes.setAttribute("aria-label","Media type");
+      const videos=node("button","Videos"),photos=node("button","Photos");
+      for(const b of [videos,photos]){b.type="button";modes.append(b);}
+      toolbar.append(modes);section.append(toolbar);
+      const nav=node("nav");nav.className="fm-gallery-categories";nav.setAttribute("aria-label","Video categories");
+      const all=node("a","All");all.href="#/gallery";if(route==="#/gallery")all.setAttribute("aria-current","page");nav.append(all);
+      for(const c of taxonomy.categories){
+        if(!select(items,[c.id]).length && route!=="#/gallery/"+c.id)continue;
+        const a=node("a",c.label);a.href="#/gallery/"+c.id;if(route===a.getAttribute("href"))a.setAttribute("aria-current","page");nav.append(a);
+      }
+      section.append(nav);
+      const gate=node("div");gate.className="fm-gallery-consent";gate.setAttribute("role","status");
+      const gateText=node("p","Enable external media to watch the original videos here.");
+      const consent=node("button","Enable external media");consent.type="button";gate.append(gateText,consent);section.append(gate);
+      consent.addEventListener("click",()=>{
+        // Explicit opt-in; use the existing site-wide external media preference, not a new cookie gate.
+        try{win.localStorage.setItem("mg4-external-media-consent","true");}catch(e){}
+        win.fmExternalMediaPreference=true;
+        win.dispatchEvent(new Event("fm-external-media-change"));
+      });
+      const pause=node("button","Ⅱ");pause.type="button";pause.className="fm-gallery-pause";pause.setAttribute("aria-label","Pause automatic preview loading");pause.title="Pause automatic preview loading";toolbar.append(pause);
+      const stream=node("div");stream.className="fm-story-stream fm-gallery-wall";section.append(stream);
+      const unavailable=node("div");unavailable.className="fm-gallery-source-links";unavailable.setAttribute("aria-label","Original videos without available preview");section.append(unavailable);
+      const more=node("button","More videos");more.type="button";more.className="fm-gallery-more";section.append(more);
+      const empty=node("p","No videos in this category yet.");empty.className="fm-gallery-empty";empty.hidden=result.length>0;section.append(empty);
+      const cards=[], near=new Map(), mounted=new Set();let mode=galleryMode,index=0,stopped=false,manualCard=null,dead=false;
+      const native=result.filter(i=>i.embed_mode!=="link_only"),fallbacks=result.filter(i=>i.embed_mode==="link_only");
+      // Direct links are available even if Instagram blocks an embed. No synthetic thumbnail.
+      function originalLink(item){const a=node("a","↗");a.href=item.url;a.target="_blank";a.rel="noopener noreferrer";a.setAttribute("aria-label","Open original video on Instagram");a.title="Open original video on Instagram";return a;}
+      for(const item of fallbacks){const a=originalLink(item);unavailable.append(a);}
+      unavailable.hidden=!fallbacks.length;
+      function unload(card){
+        if(!mounted.has(card))return;
+        card.resizer?.disconnect();card.resizer=null;
+        const h=card.slot.getBoundingClientRect?.().height;
+        if(h>0)card.slot.style.minHeight=Math.round(h)+"px";
+        card.slot.replaceChildren();card.article.removeAttribute("data-loaded");card.play.hidden=false;mounted.delete(card);
+      }
+      function mount(card){
+        if(mounted.has(card)||!mediaAllowed())return;
+        const reserved=card.slot.getBoundingClientRect?.().height;if(reserved>0)card.slot.style.minHeight=Math.round(reserved)+"px";
+        if(hooks.mountBare(card.slot,card.item.url,()=>{
+          if(dead||!mounted.has(card))return;unload(card);card.article.setAttribute("data-failed","");card.play.hidden=true;near.delete(card);if(manualCard===card)manualCard=null;
+        })){
+          mounted.add(card);card.article.setAttribute("data-loaded","");card.play.hidden=true;
+          const host=card.slot.querySelector(".fm-gallery-native");
+          if(host&&win.ResizeObserver){card.resizer=new win.ResizeObserver(()=>{const f=host.querySelector("iframe"),h=host.getBoundingClientRect().height;if(f&&h>100)card.slot.style.minHeight=Math.round(h)+"px";});card.resizer.observe(host);}
+        }
+      }
+      function refreshWall(){
+        if(dead)return;
+        const permitted=mediaAllowed(),show=mode==="videos";
+        gate.hidden=!show||permitted||!native.length;pause.hidden=!show||!permitted||!native.length;
+        stream.hidden=!show||!native.length||!permitted;nav.hidden=!show;unavailable.hidden=!show||!fallbacks.length;
+        more.hidden=!show||!permitted||index>=native.length;empty.hidden=!show||result.length>0;
+        if(!show||!permitted){for(const c of [...mounted])unload(c);manualCard=null;return;}
+        const max=win.matchMedia?.("(min-width: 860px)").matches?2:1;
+        const ranked=[...near].filter(([c,v])=>v>=.10&&!c.article.hasAttribute("data-failed")).sort((a,b)=>b[1]-a[1]);
+        const desired=new Set();
+        if(manualCard && (near.has(manualCard)||!io))desired.add(manualCard);
+        else manualCard=null;
+        if(!stopped&&autoAllowed())for(const [c] of ranked){if(desired.size>=max)break;desired.add(c);}
+        for(const c of [...mounted])if(!desired.has(c))unload(c);
+        for(const c of desired)mount(c);
+      }
+      function setMode(next){
+        mode=next;galleryMode=next;root.classList.toggle("fm-gallery-video-mode",next==="videos");
+        root.classList.toggle("fm-gallery-photo-mode",next==="photos");
+        videos.setAttribute("aria-pressed",String(next==="videos"));photos.setAttribute("aria-pressed",String(next==="photos"));
+        refreshWall();
+      }
+      videos.addEventListener("click",()=>setMode("videos"));photos.addEventListener("click",()=>setMode("photos"));
+      pause.addEventListener("click",()=>{stopped=!stopped;manualCard=null;pause.textContent=stopped?"▶":"Ⅱ";pause.setAttribute("aria-label",stopped?"Resume automatic preview loading":"Pause automatic preview loading");pause.title=stopped?"Resume automatic preview loading":"Pause automatic preview loading";refreshWall();});
+      if(win.IntersectionObserver)io=new win.IntersectionObserver(entries=>{
+        for(const e of entries){const c=cards.find(x=>x.article===e.target);if(!c)continue;
+          if(e.isIntersecting){const h=e.intersectionRect?.height,b=e.boundingClientRect?.height,v=e.rootBounds?.height;near.set(c,h&&b&&v?h/Math.max(1,Math.min(b,v)):e.intersectionRatio);}else near.delete(c);
+        }refreshWall();
+      },{threshold:[0,.05,.1,.25,.5,.75,1]});
+      function nextBatch(){
+        for(const item of native.slice(index,index+12)){
+          const article=node("article");article.className="fm-story-card fm-gallery-tile";
+          const slot=node("div");slot.className="fm-story-slot fm-gallery-player";
+          const play=node("button","▶");play.type="button";play.className="fm-gallery-play";play.setAttribute("aria-label","Load original video");
+          const source=originalLink(item);source.className="fm-gallery-original";
+          article.append(slot,play,source);stream.append(article);
+          const card={article,slot,item,play};cards.push(card);
+          play.addEventListener("click",()=>{
+            if(!mediaAllowed()){consent.focus();return;}
+            card.article.removeAttribute("data-failed");manualCard=card;if(!near.has(card))near.set(card,1);refreshWall();
+          });
+          io?.observe(article);
+        }
+        index+=12;refreshWall();
+      }
+      more.addEventListener("click",nextBatch);
+      // Place the media experience above the old photo essay. Photos remain available with credit.
+      root.insertBefore(section,root.firstChild);
+      gallery={refresh:refreshWall,destroy:()=>{dead=true;for(const c of [...mounted])unload(c);root.classList.remove("fm-gallery-video-mode","fm-gallery-photo-mode");near.clear();}};
+      setMode(galleryMode);nextBatch();
     }
     function draw(){
       if(!taxonomy)return;
       const root=mountRoot(),route=getRoute(),ids=scope(route,taxonomy), result=select(items,ids,route,taxonomy);
-      if(!root || !result.length){clear();signature="";return;}
+      if(!root || (!result.length && !route.startsWith("#/gallery"))){clear();signature="";return;}
       const next=route+"|"+result.map(i=>i.id).join(",");
       if(section?.isConnected && signature===next)return;
       clear();signature=next;lastRoute=route;
+      if(!standalone && (route==="#/gallery"||route.startsWith("#/gallery/"))){drawGallery(root,route,result);return;}
       section=node("section");section.className="wrap fm-story-section";section.setAttribute("aria-label","Feel Malawi stories");
       const heading=node("h2","Feel Malawi Stories");section.append(heading);
       if(standalone){
@@ -176,7 +285,7 @@
     }
     win.addEventListener("fm-external-media-change",refresh);
     win.addEventListener("storage",refresh);
-    win.addEventListener("hashchange",()=>{clear();requestDraw();});
+    win.addEventListener("hashchange",()=>{galleryMode="videos";clear();requestDraw();});
     document.addEventListener("visibilitychange",refresh);
     win.addEventListener("pagehide",clear);
     win.addEventListener("pageshow",()=>{if(taxonomy)requestDraw();});
@@ -185,6 +294,18 @@
   if(typeof module==="object"&&module.exports)module.exports={normalizeFeed,scope,select};
   else if(global.document)start(global.document,global,{
     allowed:()=>typeof fmExternalMediaAllowed==="function"&&fmExternalMediaAllowed(),
-    mount:(slot,url)=>{if(typeof fmWallMountInstagram!=="function")return false;fmWallMountInstagram(slot,url);return Boolean(slot.querySelector(".fm5-ig-host"));}
+    mount:(slot,url)=>{if(typeof fmWallMountInstagram!=="function")return false;fmWallMountInstagram(slot,url);return Boolean(slot.querySelector(".fm5-ig-host"));},
+    mountBare:(slot,url,onFailure)=>{
+      if(typeof fmWallInstagramProcess!=="function")return false;
+      const d=global.document, host=d.createElement("div"), q=d.createElement("blockquote"), a=d.createElement("a");
+      host.className="fm5-ig-host fm-gallery-native";q.className="instagram-media";
+      q.setAttribute("data-instgrm-permalink",url);q.setAttribute("data-instgrm-version","14");
+      // Deliberately omit the optional data-instgrm-captioned attribute. Do not mask the provider iframe.
+      a.href=url;a.target="_blank";a.rel="noopener noreferrer";a.textContent="View original video on Instagram";
+      q.append(a);host.append(q);slot.append(host);
+      Promise.resolve(fmWallInstagramProcess()).then(ok=>{if(!ok)onFailure();}).catch(onFailure);
+      return true;
+    }
   });
 })(typeof window==="undefined"?globalThis:window);
+
