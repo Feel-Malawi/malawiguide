@@ -64,7 +64,8 @@ def project_saved(report, taxonomy, previous=None, suppressed_ids=()):
             continue
         r=records.get(key,{})
         records[key]=validate({"id":key,"url":c["url"],
-            "categories":[*r.get("categories",[]),*cats],"routes":r.get("routes",[])},categories,routes)
+            "categories":[*r.get("categories",[]),*cats],"routes":r.get("routes",[]),
+            "embed_mode":r.get("embed_mode","native")},categories,routes)
     for key in suppressed: records.pop(key,None)
     return {"schema_version":1,"source":"feelmalawi","items":[records[k] for k in sorted(records)],
             "suppressed_ids":sorted(suppressed)}
@@ -81,6 +82,9 @@ def validate(r,categories,routes):
         raise ValueError("Unverified or held contextual route")
     record={"id":r["id"],"url":u,"categories":sorted(set(cats))}
     if assigned: record["routes"]=sorted(set(assigned))
+    mode=r.get("embed_mode","native")
+    if mode not in ("native","link_only"):raise ValueError("Invalid embed mode")
+    if mode=="link_only":record["embed_mode"]=mode
     return record
 
 def main():

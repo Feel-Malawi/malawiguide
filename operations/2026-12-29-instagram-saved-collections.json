@@ -17,11 +17,23 @@
     "context_page_entries": 7,
     "route_inventory": 212,
     "baseline_html_blob_matches": 7,
-    "offline_tests": 60,
+    "offline_tests": 62,
     "native_instagram_playback": "NOT_VERIFIED",
     "physical_iphone": "NOT_VERIFIED",
-    "previous_ci_webkit": "KNOWN_FAILURE_BEFORE_CHANGE",
-    "unattended_drive_runtime": "NOT_CONFIGURED_OR_VERIFIED"
+    "previous_ci_webkit": "KNOWN_FAILURE_BEFORE_CHANGE; later existing QA branch run 52623386479 successful, not this release",
+    "unattended_drive_runtime": "NOT_CONFIGURED_OR_VERIFIED",
+    "stored_repo_tests": 59,
+    "initial_production_commit": "c98aa89ac4b31335981b899068779b398304aa34",
+    "initial_pages_run": 52624095043,
+    "initial_pages_result": "SUCCESS",
+    "live_gallery_cards": 5,
+    "live_gallery_filters": 4,
+    "live_gallery_original_photos": 52,
+    "live_native_interface_available": 4,
+    "live_native_interface_unavailable": 1,
+    "live_native_playback": "NOT_TRIGGERED",
+    "desktop_browser_viewport": 1363,
+    "desktop_horizontal_overflow": false
   },
   "constraints": {
     "timing_os": "HOLD",
@@ -32,5 +44,5 @@
     "new_databases": 0,
     "outreach": 0
   },
-  "state": "SOURCE_RELEASE_CANDIDATE; production proof recorded separately"
+  "state": "INITIAL_RELEASE_VERIFIED; FOLLOWUP_UI_AND_LINK_ONLY_MODE_PREPARED"
 }

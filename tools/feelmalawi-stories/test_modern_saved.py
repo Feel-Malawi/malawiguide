@@ -34,3 +34,7 @@ class ModernTests(unittest.TestCase):
         with self.assertRaises(ValueError):project_saved(r,TAX)
     def test_unknown_collection(self):
         self.assertEqual(project_saved(self.report([row('NOT A REAL CATEGORY')]),TAX)['items'],[])
+    def test_link_only_retained_on_increment(self):
+        r=self.report([row('BIRDS')])
+        f=project_saved(r,TAX);f['items'][0]['embed_mode']='link_only'
+        self.assertEqual(project_saved(r,TAX,f)['items'][0]['embed_mode'],'link_only')

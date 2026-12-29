@@ -18,7 +18,11 @@
       seen.add(item.id);
       const assigned=item.routes||[];
       if(!Array.isArray(assigned)||assigned.some(r=>!routes.has(r)||held.has(r)))throw Error("Invalid contextual route");
-      return {id:item.id,url:item.url,categories:[...new Set(item.categories)],routes:[...new Set(assigned)]};
+      const mode=item.embed_mode||"native";
+      if(!["native","link_only"].includes(mode))throw Error("Invalid embed mode");
+      const normalized={id:item.id,url:item.url,categories:[...new Set(item.categories)],routes:[...new Set(assigned)]};
+      if(mode==="link_only")normalized.embed_mode=mode;
+      return normalized;
     });
   }
   function scope(route, taxonomy) {
@@ -58,7 +62,7 @@
       }
     }
     function activate(card, explicit=false){
-      if(!mediaAllowed() || (!explicit && (!autoAllowed()||!enabled))) return;
+      if(card.item.embed_mode==="link_only" || !mediaAllowed() || (!explicit && (!autoAllowed()||!enabled))) return;
       if(active===card) return;
       cleanupPlayer();
       if(hooks.mount(card.slot,card.item.url)){
@@ -70,8 +74,9 @@
       if(manual && active && !visible.has(active)) {cleanupPlayer();manual=false;}
       if(manual && active)return;
       if(!enabled || !autoAllowed()){if(!manual)cleanupPlayer();return;}
-      const best=[...visible].filter(([,ratio])=>ratio>=0.5).sort((a,b)=>b[1]-a[1])[0];
-      if(best) {manual=false;activate(best[0]);} else if(!manual)cleanupPlayer();
+      const best=[...visible].filter(([card,ratio])=>card.item.embed_mode!=="link_only"&&ratio>=0.5).sort((a,b)=>b[1]-a[1])[0];
+      if(best) {manual=false;activate(best[0]);}
+      else if(!manual && (!active || (visible.get(active)||0)<0.15))cleanupPlayer();
     }
     function node(tag,text){const el=document.createElement(tag);if(text)el.textContent=text;return el;}
     function clear(){
@@ -119,19 +124,28 @@
           const button=node("button","View original post here");button.type="button";button.className="btn";
           const original=node("a","Open on Instagram ↗");original.href=item.url;original.target="_blank";original.rel="noopener noreferrer";original.className="link";
           const slot=node("div");slot.className="fm-story-slot";
-          article.append(button,slot,original);stream.append(article);
+          if(item.embed_mode==="link_only"){
+            article.className+=" fm-story-link-only";
+            const unavailable=node("p","Instagram preview unavailable");unavailable.className="muted";
+            article.append(unavailable,original);
+          }else article.append(button,slot,original);
+          stream.append(article);
           const card={article,button,slot,item};cards.push(card);
           button.addEventListener("click",()=>{if(mediaAllowed()){manual=true;activate(card,true);}else original.focus();});
-          io?.observe(article);
+          if(item.embed_mode!=="link_only")io?.observe(article);
         });
       };
       if(win.IntersectionObserver)io=new win.IntersectionObserver(entries=>{
         for(const entry of entries){
           const card=cards.find(c=>c.article===entry.target);if(!card)continue;
-          if(entry.isIntersecting)visible.set(card,entry.intersectionRatio);
+          if(entry.isIntersecting){
+            const rect=entry.intersectionRect, cardRect=entry.boundingClientRect, viewport=entry.rootBounds;
+            const score=rect&&cardRect&&viewport?rect.height/Math.max(1,Math.min(cardRect.height,viewport.height)):entry.intersectionRatio;
+            visible.set(card,score);
+          }
           else visible.delete(card);
         }refresh();
-      },{threshold:[0,0.5,0.75,1]});
+      },{threshold:[0,0.1,0.25,0.5,0.75,1]});
       let shown=0;
       const more=node("button","Show more stories");more.type="button";more.className="btn";
       function nextBatch(){render(result.slice(shown,shown+12));shown+=12;more.hidden=shown>=result.length;}

@@ -82,3 +82,8 @@ test("route change removes irrelevant cards and active mount",async()=>{
  x.win.location.hash="#/gallery/birds";x.win.fire("hashchange");
  assert.equal(x.cards().length,1);assert.equal(x.doc.root.querySelectorAll(".fm5-ig-host").length,0);
 });
+test("link-only item never mounts or presents a misleading player button",async()=>{
+ const x=fake("#/gallery","",[{id:"Fake_ONE",url:"https://www.instagram.com/reel/Fake_ONE/",categories:["birds"],embed_mode:"link_only"}]);await x.settle();
+ x.consent(true);assert.equal(x.cards().length,1);assert.equal(x.cards()[0].querySelector("button"),null);
+ assert.ok(x.cards()[0].querySelector("a"));assert.equal(x.mountCalls.length,0);
+});
