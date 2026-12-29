@@ -4,7 +4,7 @@ const vm=require("node:vm");
 const fs=require("node:fs");
 const code=fs.readFileSync(require("node:path").join(__dirname,"../../assets/feelmalawi-stories/widget.js"),"utf8");
 const taxonomy=require("../../assets/feelmalawi-stories/taxonomy.json");
-function events(o={}){o.listeners={};o.addEventListener=(k,f)=>(o.listeners[k]??=[]).push(f);o.fire=k=>(o.listeners[k]||[]).forEach(f=>f({target:o}));return o;}
+function events(o={}){o.listeners={};o.addEventListener=(k,f)=>(o.listeners[k]??=[]).push(f);o.removeEventListener=(k,f)=>{o.listeners[k]=(o.listeners[k]||[]).filter(x=>x!==f);};o.fire=(k,event={})=>(o.listeners[k]||[]).slice().forEach(f=>f({target:o,preventDefault(){},...event}));return o;}
 class El{
  constructor(tag,doc){Object.assign(this,events({tagName:tag.toUpperCase(),children:[],textContent:"",className:"",attrs:{},hidden:false,parent:null,doc}));this.style={};this.classList={remove:(...rs)=>this.className=this.className.split(" ").filter(t=>!rs.includes(t)).join(" "),toggle:(s,on)=>{let a=this.className.split(" ").filter(t=>t&&t!==s);if(on)a.push(s);this.className=a.join(" ");},add:(s)=>{this.className+=" "+s;}};}
  append(...nodes){for(const c of nodes){if(c instanceof El)c.parent=this;this.children.push(c);}}
@@ -25,13 +25,14 @@ class El{
 }
 const fake=(route="#/place/likoma-island",standalone="",initialItems=[{id:"Fake_ONE",url:"https://www.instagram.com/reel/Fake_ONE/",categories:["likoma"]},{id:"Fake_TWO",url:"https://www.instagram.com/reel/Fake_TWO/",categories:["likoma","birds"]}])=>{
  const doc=events({readyState:"complete",hidden:false});
- doc.root=new El("main",doc);doc.createElement=t=>new El(t,doc);doc.createTextNode=t=>String(t);doc.getElementById=()=>doc.root;doc.querySelector=()=>doc.root;
+ doc.root=new El("main",doc);doc.body=new El("body",doc);doc.createElement=t=>new El(t,doc);doc.createTextNode=t=>String(t);doc.getElementById=()=>doc.root;doc.querySelector=()=>doc.root;
  doc.currentScript={src:"https://preview.invalid/assets/feelmalawi-stories/widget.js",dataset:{route:standalone,mount:standalone?"main":""}};
  const fetches=[], mountCalls=[], observers=[];
  let consent=false,reduced=false,desktop=false;
  const win=events({document:doc,location:{origin:"https://preview.invalid",hash:route},navigator:{},matchMedia:q=>({matches:q.includes("min-width")?desktop:reduced}),fetch:async u=>{
   fetches.push(u.href);return {ok:true,json:async()=>u.href.endsWith("feed.json")?{schema_version:1,source:"feelmalawi",items:initialItems}:taxonomy};
  }});
+ let states=[null];win.scrollY=247;win.scrollTo=(x,y)=>{win.scrollY=y;};win.history={get state(){return states.at(-1);},pushState(v){states.push(v);},back(){if(states.length>1)states.pop();win.fire("popstate");}};
  win.IntersectionObserver=class{constructor(cb){this.cb=cb;observers.push(this);}observe(){}disconnect(){}};
  win.MutationObserver=class{constructor(cb){this.cb=cb;}observe(){}};
  const context={window:win, URL, fmExternalMediaAllowed:()=>consent,
@@ -95,9 +96,67 @@ test("link-only item never mounts or presents a misleading player button",async(
  assert.ok(x.cards()[0].querySelector("a"));assert.equal(x.mountCalls.length,0);
 });
 
-test("gallery is a borderless internal wall, official embeds omit caption and no preview before consent",async()=>{
- const x=fake("#/gallery");await x.settle();assert.equal(x.cards().length,2);assert.equal(x.doc.root.querySelectorAll(".fm-video-gallery").length,1);assert.equal(x.doc.root.querySelectorAll(".fm-gallery-wall")[0].hidden,true);assert.equal(x.mountCalls.length,0);x.desktop(true);x.consent(true);x.observers[0].cb(x.cards().map(target=>({target,isIntersecting:true,intersectionRatio:.9})));await x.settle();assert.equal(x.doc.root.querySelectorAll(".fm-gallery-native").length,2);assert.equal(x.doc.root.querySelectorAll("blockquote").filter(q=>q.hasAttribute("data-instgrm-captioned")).length,0);assert.equal(x.cards().flatMap(c=>c.querySelectorAll("p")).length,0);x.consent(false);assert.equal(x.doc.root.querySelectorAll(".fm-gallery-native").length,0);
+test("main gallery opens one official embed only on explicit tap and consent; back restores wall",async()=>{
+ const x=fake("#/gallery");await x.settle();
+ const tiles=x.doc.root.querySelectorAll(".fm-gallery-tile");
+ assert.equal(tiles.length,2);assert.equal(x.mountCalls.length,0);
+ assert.equal(x.doc.root.querySelector(".fm-gallery-wall").hidden,false);
+ x.consent(true);assert.equal(x.mountCalls.length,0);
+ const tile=tiles[0].querySelector("button");tile.fire("click");
+ assert.equal(x.doc.root.querySelector(".fm-gallery-dialog").hidden,false);
+ assert.equal(x.doc.root.querySelectorAll(".fm-gallery-native").length,1);
+ assert.equal(x.doc.root.querySelectorAll("blockquote").filter(q=>q.hasAttribute("data-instgrm-captioned")).length,0);
+ assert.equal(x.win.history.state.fmGalleryPlayer.startsWith("fm-"),true);
+ x.win.scrollY=0;x.win.history.back();
+ assert.equal(x.doc.root.querySelector(".fm-gallery-dialog").hidden,true);
+ assert.equal(x.doc.root.querySelectorAll(".fm-gallery-native").length,0);
+ assert.equal(x.win.scrollY,247);assert.equal(x.doc.focused,tile);
+ assert.equal(x.doc.body.style.overflow,"");
 });
-test("mobile gallery mounts one visible item, switches safely and preserves photos",async()=>{
- const x=fake("#/gallery");await x.settle();x.consent(true);const [one,two]=x.cards(),obs=x.observers[0];obs.cb([{target:one,isIntersecting:true,intersectionRatio:.9},{target:two,isIntersecting:true,intersectionRatio:.2}]);assert.equal(x.doc.root.querySelectorAll(".fm-gallery-native").length,1);obs.cb([{target:one,isIntersecting:false,intersectionRatio:0},{target:two,isIntersecting:true,intersectionRatio:.9}]);assert.equal(x.doc.root.querySelectorAll(".fm-gallery-native").length,1);const photo=x.doc.root.querySelectorAll("button").find(b=>b.textContent==="Photos");photo.fire("click");assert.equal(x.doc.root.querySelectorAll(".fm-gallery-native").length,0);assert.ok(x.doc.root.className.includes("fm-gallery-photo-mode"));x.win.location.hash="#/gallery/birds";x.win.fire("hashchange");assert.equal(x.cards().length,1);assert.ok(x.doc.root.className.includes("fm-gallery-video-mode"));
+test("gallery player supports vertical swipe, explicit previous/next, consent revocation and photo mode",async()=>{
+ const x=fake("#/gallery");await x.settle();x.consent(true);
+ const tile=x.doc.root.querySelectorAll(".fm-gallery-tile")[0].querySelector("button");tile.fire("click");
+ const rail=x.doc.root.querySelector(".fm-gallery-swipe-rail");
+ rail.fire("touchstart",{touches:[{clientX:10,clientY:180}]});
+ rail.fire("touchend",{changedTouches:[{clientX:12,clientY:60}],cancelable:true});
+ assert.equal(x.mountCalls.at(-1),"https://www.instagram.com/reel/Fake_TWO/");
+ assert.equal(x.doc.root.querySelectorAll(".fm-gallery-native").length,1);
+ assert.equal(x.doc.root.querySelector(".fm-gallery-count").textContent,"2 / 2");
+ const prev=x.doc.root.querySelectorAll("button").find(b=>b.getAttribute("aria-label")==="Previous video");prev.fire("click");
+ assert.equal(x.mountCalls.at(-1),"https://www.instagram.com/reel/Fake_ONE/");
+ assert.equal(x.doc.root.querySelectorAll(".fm-gallery-native").length,1);
+ x.consent(false);assert.equal(x.doc.root.querySelectorAll(".fm-gallery-native").length,0);
+ x.consent(true);assert.equal(x.doc.root.querySelectorAll(".fm-gallery-native").length,1);
+ const photo=x.doc.root.querySelectorAll("button").find(b=>b.textContent==="Photos");photo.fire("click");
+ assert.equal(x.doc.root.querySelectorAll(".fm-gallery-native").length,0);
+ assert.ok(x.doc.root.className.includes("fm-gallery-photo-mode"));
+ x.win.location.hash="#/gallery/birds";x.win.fire("hashchange");
+ assert.equal(x.doc.root.querySelectorAll(".fm-gallery-tile").length,1);
+ assert.ok(x.doc.root.className.includes("fm-gallery-video-mode"));
+});
+test("gallery does not request optional provider thumbnails without consent, no unknown hosts or fabricated imagery",async()=>{
+ const x=fake("#/gallery","",[
+ {id:"Fake_ONE",url:"https://www.instagram.com/reel/Fake_ONE/",categories:["likoma"],thumbnail_url:"https://scontent.cdninstagram.com/example.jpg"},
+ {id:"Fake_TWO",url:"https://www.instagram.com/reel/Fake_TWO/",categories:["likoma"],thumbnail_url:"https://invalid.example/movie.jpg",embed_mode:"link_only"}
+ ]);
+ await x.settle();let tiles=x.doc.root.querySelectorAll(".fm-gallery-tile");
+ assert.equal(tiles.length,2);
+ assert.equal(tiles[0].querySelector("img").getAttribute("src"),null);
+ assert.equal(tiles[1].querySelector("button"),null);
+ x.consent(true);
+ assert.equal(tiles[0].querySelector("img").getAttribute("src"),"https://scontent.cdninstagram.com/example.jpg");
+ assert.equal(tiles[1].querySelector("img").getAttribute("src"),null);
+ assert.equal(x.mountCalls.length,0);
+ x.consent(false);assert.equal(tiles[0].querySelector("img").getAttribute("src"),null);
+});
+test("gallery consent blocks player load, route change cleans active player",async()=>{
+ const x=fake("#/gallery");await x.settle();
+ x.doc.root.querySelector(".fm-gallery-tile").querySelector("button").fire("click");
+ assert.equal(x.mountCalls.length,0);
+ assert.equal(x.doc.root.querySelector(".fm-gallery-dialog-allow").hidden,false);
+ x.consent(true);assert.equal(x.mountCalls.length,1);
+ x.win.location.hash="#/place/cape-maclear";x.win.fire("hashchange");
+ assert.equal(x.doc.root.querySelectorAll(".fm-gallery-dialog").length,0);
+ assert.equal(x.doc.root.querySelectorAll(".fm-gallery-native").length,0);
+ assert.equal(x.doc.body.style.overflow,"");
 });

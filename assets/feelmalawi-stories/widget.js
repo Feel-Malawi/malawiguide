@@ -22,6 +22,10 @@
       if(!["native","link_only"].includes(mode))throw Error("Invalid embed mode");
       const normalized={id:item.id,url:item.url,categories:[...new Set(item.categories)],routes:[...new Set(assigned)]};
       if(mode==="link_only")normalized.embed_mode=mode;
+      // Optional source-provided thumbnail only; never derive, scrape or copy a thumbnail.
+      if(typeof item.thumbnail_url==="string"){
+        try{const u=new URL(item.thumbnail_url);if(u.protocol==="https:"&&!u.port&&!u.username&&!u.password&&/(^|\.)(cdninstagram\.com|fbcdn\.net)$/i.test(u.hostname))normalized.thumbnail_url=u.href;}catch(e){}
+      }
       return normalized;
     });
   }
@@ -86,8 +90,8 @@
       if(gallery){gallery.destroy();gallery=null;}
       cleanupPlayer();io?.disconnect();visible.clear();section?.remove();section=null;manual=false;
     }
-    /* The main gallery is an internal, borderless media wall, not a second feed.
-       No captions requested; provider controls/attribution remain untouched. */
+    /* Main gallery only: a compact wall, with a single native player on demand.
+       A preview is used only when the feed provides the original provider thumbnail. */
     function drawGallery(root,route,result){
       section=node("section");section.className="fm-story-section fm-video-gallery";
       section.setAttribute("aria-label","Feel Malawi media gallery");
@@ -103,93 +107,157 @@
         const a=node("a",c.label);a.href="#/gallery/"+c.id;if(route===a.getAttribute("href"))a.setAttribute("aria-current","page");nav.append(a);
       }
       section.append(nav);
-      const gate=node("div");gate.className="fm-gallery-consent";gate.setAttribute("role","status");
-      const gateText=node("p","Enable external media to watch the original videos here.");
-      const consent=node("button","Enable external media");consent.type="button";gate.append(gateText,consent);section.append(gate);
-      consent.addEventListener("click",()=>{
-        // Explicit opt-in; use the existing site-wide external media preference, not a new cookie gate.
+      function grantConsent(){
         try{win.localStorage.setItem("mg4-external-media-consent","true");}catch(e){}
         win.fmExternalMediaPreference=true;
         win.dispatchEvent(new Event("fm-external-media-change"));
-      });
-      const pause=node("button","Ⅱ");pause.type="button";pause.className="fm-gallery-pause";pause.setAttribute("aria-label","Pause automatic preview loading");pause.title="Pause automatic preview loading";toolbar.append(pause);
+      }
+      const gate=node("div");gate.className="fm-gallery-consent";gate.setAttribute("role","status");
+      const gateText=node("p","Enable external media to watch the original videos.");
+      const consent=node("button","Enable external media");consent.type="button";gate.append(gateText,consent);section.append(gate);
+      consent.addEventListener("click",grantConsent);
       const stream=node("div");stream.className="fm-story-stream fm-gallery-wall";section.append(stream);
-      const unavailable=node("div");unavailable.className="fm-gallery-source-links";unavailable.setAttribute("aria-label","Original videos without available preview");section.append(unavailable);
       const more=node("button","More videos");more.type="button";more.className="fm-gallery-more";section.append(more);
       const empty=node("p","No videos in this category yet.");empty.className="fm-gallery-empty";empty.hidden=result.length>0;section.append(empty);
-      const cards=[], near=new Map(), mounted=new Set();let mode=galleryMode,index=0,stopped=false,manualCard=null,dead=false;
-      const native=result.filter(i=>i.embed_mode!=="link_only"),fallbacks=result.filter(i=>i.embed_mode==="link_only");
-      // Direct links are available even if Instagram blocks an embed. No synthetic thumbnail.
-      function originalLink(item){const a=node("a","↗");a.href=item.url;a.target="_blank";a.rel="noopener noreferrer";a.setAttribute("aria-label","Open original video on Instagram");a.title="Open original video on Instagram";return a;}
-      for(const item of fallbacks){const a=originalLink(item);unavailable.append(a);}
-      unavailable.hidden=!fallbacks.length;
-      function unload(card){
-        if(!mounted.has(card))return;
-        card.resizer?.disconnect();card.resizer=null;
-        const h=card.slot.getBoundingClientRect?.().height;
-        if(h>0)card.slot.style.minHeight=Math.round(h)+"px";
-        card.slot.replaceChildren();card.article.removeAttribute("data-loaded");card.play.hidden=false;mounted.delete(card);
+      const cards=[];let mode=galleryMode,shown=0,dead=false,current=-1,origin=null,entry=null,scroll=0,generation=0,mounted=false,attempted=false;
+      const native=result.filter(i=>i.embed_mode!=="link_only");
+      function originalLink(item,text){const a=node("a",text);a.href=item.url;a.target="_blank";a.rel="noopener noreferrer";a.setAttribute("aria-label","Open original video on Instagram");return a;}
+      function label(item){return item.categories.map(id=>taxonomy.categories.find(c=>c.id===id)?.label||id).join(" · ");}
+      const dialog=node("dialog");dialog.className="fm-gallery-dialog";dialog.setAttribute("aria-label","Video player");dialog.setAttribute("aria-modal","true");dialog.hidden=true;
+      const top=node("div");top.className="fm-gallery-dialog-top";
+      const back=node("button","←");back.type="button";back.setAttribute("aria-label","Back to video wall");back.className="fm-gallery-back";
+      const count=node("span");count.className="fm-gallery-count";count.setAttribute("aria-live","polite");
+      const original=originalLink(native[0]||result[0]||{url:"https://www.instagram.com/"},"Original ↗");original.className="fm-gallery-dialog-original";
+      top.append(back,count,original);
+      const stage=node("div");stage.className="fm-gallery-stage";
+      const railLeft=node("div"),railRight=node("div");for(const rail of [railLeft,railRight]){rail.className="fm-gallery-swipe-rail";rail.setAttribute("aria-hidden","true");}
+      const content=node("div");content.className="fm-gallery-dialog-content";
+      const status=node("p");status.className="fm-gallery-dialog-status";status.setAttribute("role","status");
+      const allow=node("button","Enable external media");allow.type="button";allow.className="fm-gallery-dialog-allow";allow.addEventListener("click",grantConsent);
+      const slot=node("div");slot.className="fm-gallery-dialog-player";
+      content.append(status,allow,slot);stage.append(railLeft,content,railRight);
+      const controls=node("div");controls.className="fm-gallery-dialog-controls";
+      const prev=node("button","↑");prev.type="button";prev.setAttribute("aria-label","Previous video");
+      const hint=node("span","Swipe to explore");const next=node("button","↓");next.type="button";next.setAttribute("aria-label","Next video");
+      controls.append(prev,hint,next);dialog.append(top,stage,controls);section.append(dialog);
+      function unload(){
+        generation++;mounted=false;attempted=false;slot.replaceChildren();
       }
-      function mount(card){
-        if(mounted.has(card)||!mediaAllowed())return;
-        const reserved=card.slot.getBoundingClientRect?.().height;if(reserved>0)card.slot.style.minHeight=Math.round(reserved)+"px";
-        if(hooks.mountBare(card.slot,card.item.url,()=>{
-          if(dead||!mounted.has(card))return;unload(card);card.article.setAttribute("data-failed","");card.play.hidden=true;near.delete(card);if(manualCard===card)manualCard=null;
-        })){
-          mounted.add(card);card.article.setAttribute("data-loaded","");card.play.hidden=true;
-          const host=card.slot.querySelector(".fm-gallery-native");
-          if(host&&win.ResizeObserver){card.resizer=new win.ResizeObserver(()=>{const f=host.querySelector("iframe"),h=host.getBoundingClientRect().height;if(f&&h>100)card.slot.style.minHeight=Math.round(h)+"px";});card.resizer.observe(host);}
+      function updatePlayer(){
+        if(dead||current<0)return;
+        const item=native[current],permitted=mediaAllowed();
+        count.textContent=(current+1)+" / "+native.length;original.href=item.url;
+        prev.disabled=current===0;next.disabled=current===native.length-1;
+        allow.hidden=permitted||document.hidden;
+        if(!permitted){
+          if(mounted||attempted)unload();
+          status.hidden=false;status.textContent=document.hidden?"Video paused":"Enable external media to watch here.";
+          return;
         }
+        if(mounted||attempted)return;
+        status.hidden=true;attempted=true;
+        const serial=++generation;
+        const fail=()=>{
+          if(dead||current<0||serial!==generation)return;
+          slot.replaceChildren();mounted=false;status.hidden=false;status.textContent="Preview unavailable. Open the original video.";
+        };
+        try{mounted=hooks.mountBare(slot,item.url,fail);if(!mounted)fail();}catch(e){fail();}
+      }
+      function choose(n){
+        if(current<0||n<0||n>=native.length||n===current)return;
+        unload();current=n;content.scrollTop=0;updatePlayer();
+      }
+      function closeNow(restore=true){
+        if(current<0)return;
+        current=-1;entry=null;unload();
+        if(dialog.open&&dialog.close)dialog.close();else dialog.removeAttribute("open");
+        dialog.hidden=true;root.classList.remove("fm-gallery-player-open");
+        if(document.body)document.body.style.overflow=bodyOverflow;
+        if(restore){win.scrollTo?.(0,scroll);origin?.focus?.({preventScroll:true});}
+        origin=null;
+      }
+      let bodyOverflow="";
+      function dismiss(){
+        if(current<0)return;
+        const token=entry;
+        if(token&&win.history?.state?.fmGalleryPlayer===token){win.history.back();if(current>=0)closeNow();}
+        else closeNow();
+      }
+      function open(item,button){
+        if(current>=0)return;
+        current=native.indexOf(item);if(current<0)return;
+        origin=button;scroll=win.scrollY||0;bodyOverflow=document.body?.style.overflow||"";
+        if(document.body)document.body.style.overflow="hidden";
+        root.classList.add("fm-gallery-player-open");dialog.hidden=false;
+        if(typeof dialog.showModal==="function")dialog.showModal();
+        else dialog.setAttribute("open","");
+        entry="fm-"+Date.now()+"-"+Math.random().toString(36).slice(2);
+        try{win.history?.pushState({...win.history.state,fmGalleryPlayer:entry},"",win.location.href);}catch(e){entry=null;}
+        updatePlayer();back.focus();
+      }
+      back.addEventListener("click",dismiss);
+      dialog.addEventListener("cancel",e=>{e.preventDefault();dismiss();});
+      dialog.addEventListener("keydown",e=>{
+        if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();choose(current+(e.key==="ArrowDown"?1:-1));}
+      });
+      const pop=()=>{if(current>=0&&win.history?.state?.fmGalleryPlayer!==entry)closeNow();};
+      win.addEventListener("popstate",pop);
+      prev.addEventListener("click",()=>choose(current-1));next.addEventListener("click",()=>choose(current+1));
+      // Cross-origin Instagram owns its iframe. Swipes are handled on the surrounding rails and controls,
+      // never by covering or intercepting the provider's playback controls.
+      for(const surface of [railLeft,railRight,top,controls]){
+        let start=null;
+        surface.addEventListener("touchstart",e=>{if(e.touches.length===1)start={x:e.touches[0].clientX,y:e.touches[0].clientY};},{passive:true});
+        surface.addEventListener("touchend",e=>{
+          if(!start||!e.changedTouches.length){start=null;return;}
+          const dx=e.changedTouches[0].clientX-start.x,dy=e.changedTouches[0].clientY-start.y;start=null;
+          if(Math.abs(dy)>=36&&Math.abs(dy)>Math.abs(dx)*1.3){if(e.cancelable)e.preventDefault();choose(current+(dy<0?1:-1));}
+        },{passive:false});
+        surface.addEventListener("touchcancel",()=>{start=null;});
       }
       function refreshWall(){
         if(dead)return;
         const permitted=mediaAllowed(),show=mode==="videos";
-        gate.hidden=!show||permitted||!native.length;pause.hidden=!show||!permitted||!native.length;
-        stream.hidden=!show||!native.length||!permitted;nav.hidden=!show;unavailable.hidden=!show||!fallbacks.length;
-        more.hidden=!show||!permitted||index>=native.length;empty.hidden=!show||result.length>0;
-        if(!show||!permitted){for(const c of [...mounted])unload(c);manualCard=null;return;}
-        const max=win.matchMedia?.("(min-width: 860px)").matches?2:1;
-        const ranked=[...near].filter(([c,v])=>v>=.10&&!c.article.hasAttribute("data-failed")).sort((a,b)=>b[1]-a[1]);
-        const desired=new Set();
-        if(manualCard && (near.has(manualCard)||!io))desired.add(manualCard);
-        else manualCard=null;
-        if(!stopped&&autoAllowed())for(const [c] of ranked){if(desired.size>=max)break;desired.add(c);}
-        for(const c of [...mounted])if(!desired.has(c))unload(c);
-        for(const c of desired)mount(c);
+        gate.hidden=!show||permitted||!native.length;
+        stream.hidden=!show||!result.length;nav.hidden=!show;
+        more.hidden=!show||shown>=result.length;empty.hidden=!show||result.length>0;
+        for(const c of cards){
+          if(c.item.thumbnail_url&&permitted&&!c.failed){
+            if(!c.img.getAttribute("src"))c.img.setAttribute("src",c.item.thumbnail_url);
+          }else{c.img.removeAttribute("src");c.img.hidden=true;c.tile.classList.remove("fm-gallery-has-preview");}
+        }
+        if(!show&&current>=0)dismiss();
+        else if(current>=0)updatePlayer();
       }
-      function setMode(next){
-        mode=next;galleryMode=next;root.classList.toggle("fm-gallery-video-mode",next==="videos");
-        root.classList.toggle("fm-gallery-photo-mode",next==="photos");
-        videos.setAttribute("aria-pressed",String(next==="videos"));photos.setAttribute("aria-pressed",String(next==="photos"));
+      function setMode(nextMode){
+        mode=nextMode;galleryMode=nextMode;root.classList.toggle("fm-gallery-video-mode",nextMode==="videos");
+        root.classList.toggle("fm-gallery-photo-mode",nextMode==="photos");
+        videos.setAttribute("aria-pressed",String(nextMode==="videos"));photos.setAttribute("aria-pressed",String(nextMode==="photos"));
         refreshWall();
       }
       videos.addEventListener("click",()=>setMode("videos"));photos.addEventListener("click",()=>setMode("photos"));
-      pause.addEventListener("click",()=>{stopped=!stopped;manualCard=null;pause.textContent=stopped?"▶":"Ⅱ";pause.setAttribute("aria-label",stopped?"Resume automatic preview loading":"Pause automatic preview loading");pause.title=stopped?"Resume automatic preview loading":"Pause automatic preview loading";refreshWall();});
-      if(win.IntersectionObserver)io=new win.IntersectionObserver(entries=>{
-        for(const e of entries){const c=cards.find(x=>x.article===e.target);if(!c)continue;
-          if(e.isIntersecting){const h=e.intersectionRect?.height,b=e.boundingClientRect?.height,v=e.rootBounds?.height;near.set(c,h&&b&&v?h/Math.max(1,Math.min(b,v)):e.intersectionRatio);}else near.delete(c);
-        }refreshWall();
-      },{threshold:[0,.05,.1,.25,.5,.75,1]});
       function nextBatch(){
-        for(const item of native.slice(index,index+12)){
-          const article=node("article");article.className="fm-story-card fm-gallery-tile";
-          const slot=node("div");slot.className="fm-story-slot fm-gallery-player";
-          const play=node("button","▶");play.type="button";play.className="fm-gallery-play";play.setAttribute("aria-label","Load original video");
-          const source=originalLink(item);source.className="fm-gallery-original";
-          article.append(slot,play,source);stream.append(article);
-          const card={article,slot,item,play};cards.push(card);
-          play.addEventListener("click",()=>{
-            if(!mediaAllowed()){consent.focus();return;}
-            card.article.removeAttribute("data-failed");manualCard=card;if(!near.has(card))near.set(card,1);refreshWall();
-          });
-          io?.observe(article);
+        for(const item of result.slice(shown,shown+24)){
+          const article=node("article");article.className="fm-gallery-tile";
+          const linkOnly=item.embed_mode==="link_only";
+          const tile=linkOnly?originalLink(item,""):node("button");
+          if(!linkOnly)tile.type="button";
+          tile.className="fm-gallery-tile-action";
+          tile.setAttribute("aria-label",(linkOnly?"Open original on Instagram: ":"Open video: ")+label(item)+(item.thumbnail_url?"":" — preview unavailable"));
+          const img=node("img");img.hidden=true;img.alt="";img.loading="lazy";img.referrerPolicy="no-referrer";
+          const glyph=node("span",linkOnly?"↗":"▶");glyph.className="fm-gallery-tile-glyph";glyph.setAttribute("aria-hidden","true");
+          const caption=node("span",label(item));caption.className="fm-gallery-tile-label";
+          const card={item,img,tile,failed:false};
+          img.addEventListener("load",()=>{if(mediaAllowed()&&img.getAttribute("src")){img.hidden=false;tile.classList.add("fm-gallery-has-preview");}});
+          img.addEventListener("error",()=>{card.failed=true;img.hidden=true;tile.classList.remove("fm-gallery-has-preview");});
+          tile.append(img,glyph,caption);article.append(tile);stream.append(article);cards.push(card);
+          if(!linkOnly)tile.addEventListener("click",()=>open(item,tile));
         }
-        index+=12;refreshWall();
+        shown+=24;refreshWall();
       }
       more.addEventListener("click",nextBatch);
-      // Place the media experience above the old photo essay. Photos remain available with credit.
       root.insertBefore(section,root.firstChild);
-      gallery={refresh:refreshWall,destroy:()=>{dead=true;for(const c of [...mounted])unload(c);root.classList.remove("fm-gallery-video-mode","fm-gallery-photo-mode");near.clear();}};
+      gallery={refresh:refreshWall,destroy:()=>{dead=true;closeNow(false);win.removeEventListener?.("popstate",pop);root.classList.remove("fm-gallery-video-mode","fm-gallery-photo-mode","fm-gallery-player-open");}};
       setMode(galleryMode);nextBatch();
     }
     function draw(){
@@ -308,4 +376,5 @@
     }
   });
 })(typeof window==="undefined"?globalThis:window);
+
 
