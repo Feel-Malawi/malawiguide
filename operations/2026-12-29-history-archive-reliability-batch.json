@@ -1,0 +1,137 @@
+{
+  "kind": "SCOPED_SOURCE_CHECKPOINT",
+  "created_at": "2026-12-29T12:18:48Z",
+  "project": "africa-guide",
+  "source_base": "1aca293531a654356a0247cb0c9c472514ca6005",
+  "decision": "africa-guide-stories-history-owner-20261229",
+  "state": "CANDIDATE_VERIFIED_PENDING_DEPLOY_AND_LIVE_QA",
+  "scope": "Five exact already displayed historical original JPEGs moved from external transport to byte-identical local paths, eleven existing references; no layout or visual image identity change.",
+  "rights": [
+    {
+      "asset": "/assets/images/quality-first/history-wellcome-market-1911-cc-by-4.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Royal_Society_of_Tropical_Medicine_Wellcome_L0032523.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Royal_Society_of_Tropical_Medicine_Wellcome_L0032523.jpg",
+      "license": "CC BY 4.0",
+      "credit": "A market on the water, Nyasaland, 1911 The archive identifies people arriving with dried bananas and clay pots. This later photograph illustrates everyday lake commerce, not the slave trade. Wellcome Library, London, L0032523 · CC BY 4.0 · Archive record",
+      "bytes": 6103760,
+      "sha1": "f540ed5eb688cbec05f880cbb789f9f10d31e360",
+      "git_blob": "c06113a6eb99959f8e7d00f0fac6f2f86110c757",
+      "dimensions": [
+        4838,
+        3692
+      ],
+      "placements": 2
+    },
+    {
+      "asset": "/assets/images/quality-first/history-blantyre-first-train-1908-cc-by-sa-4.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:1908_first_train_arrives_in_Blantyre.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6d/1908_first_train_arrives_in_Blantyre.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "The first train reaches Blantyre, 1908 A milestone in the transport network that reshaped trade and agriculture. Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Archive record",
+      "bytes": 699347,
+      "sha1": "1efd8a1af7e75d34478d2406f4201fab8d4e8b29",
+      "git_blob": "c7b58b2fbd332ff9fd30fce07e98fdd5e7d5e326",
+      "dimensions": [
+        1441,
+        937
+      ],
+      "placements": 2
+    },
+    {
+      "asset": "/assets/images/quality-first/history-banda-chiume-1960s-cc-by-sa-4.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Dr_Banda_and_Kanyama_Chiume_on_an_official_visit%2C_early_1960s.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/34/Dr_Banda_and_Kanyama_Chiume_on_an_official_visit%2C_early_1960s.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Banda and Kanyama Chiume, early 1960s The National Archives of Malawi catalogue identifies both men on an official visit. National Archives of Malawi · CC BY-SA 4.0 · Archive record",
+      "bytes": 466346,
+      "sha1": "3f5f78b59667497c7b46e4db2453196a20cd7a1e",
+      "git_blob": "0299e45bf4feddbf847d6d1be79f838257d4d9b5",
+      "dimensions": [
+        720,
+        973
+      ],
+      "placements": 2
+    },
+    {
+      "asset": "/assets/images/quality-first/history-chief-kapeni-cc-by-sa-4.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chief_Kapeni%2C_Yao_Tribe.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Chief_Kapeni%2C_Yao_Tribe.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Chief Kapeni, a Yao leader; date not established. Later archival portrait, not a depiction of the Maravi period. Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Unaltered · Source",
+      "bytes": 538934,
+      "sha1": "62cc2e9869515de8dba842e700473bdd4d3ff058",
+      "git_blob": "11ea29613e8bd67bb4ab80e0899ec5120f82b8c3",
+      "dimensions": [
+        922,
+        1346
+      ],
+      "placements": 2
+    },
+    {
+      "asset": "/assets/images/quality-first/history-slave-dhow-lantern-public-domain.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Slave_Dhow_or_sailing_ship%2C_Malawi%2C_%28s.d.%29_%28imp-cswc-GB-237-CSWC47-LS5-1-012%29.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/73/Slave_Dhow_or_sailing_ship%2C_Malawi%2C_%28s.d.%29_%28imp-cswc-GB-237-CSWC47-LS5-1-012%29.jpg",
+      "license": "Public domain",
+      "credit": "Historic lantern slide catalogued as a slave dhow; exact date unknown. Unknown photographer / University of Edinburgh, CSWC / USC Libraries · Public domain · Source",
+      "bytes": 1944551,
+      "sha1": "b517459d03fd187e6c3f64fdb3b655d91a5ee804",
+      "git_blob": "879bf2cd3399042f230340b16bb24dca00dbe034",
+      "dimensions": [
+        4863,
+        4866
+      ],
+      "placements": 3
+    }
+  ],
+  "source_verification": {
+    "download_run": 52517307433,
+    "retry_run": 52517850580,
+    "acquisition": "five original JPEGs verified by content and SHA1; six other source assets remained remote after HTTP 429; Retry-After/cooldown respected; no additional requests or alternative provider circumvention"
+  },
+  "candidate": {
+    "run": 52518598116,
+    "chromium_job": 162481993380,
+    "webkit_job": 162481992998,
+    "checks": "4/4 each browser, including all 19 tested placements of 8 same originals",
+    "gallery_decoded": {
+      "chromium": [
+        29,
+        29
+      ],
+      "webkit": [
+        30,
+        30
+      ]
+    },
+    "remaining_chromium_image": "Imperial Tobacco Company offices pre 1931; original source fallback retained",
+    "candidate_history_blob": "7a571460d2df8f3d2783ae20babec0c59477e134",
+    "release_history_blob": "be2d836aa61d5eac861a0f26eb9113ff4e65e9ba",
+    "rebased": "Candidate patch copied exactly onto current production; only unrelated 5 loading=lazy to eager flags for previously published Livingstonia and Chilembwe were newer; verified all other source bytes identical. Current concurrent Stories sunset original preserved; registry regenerated from its latest source, only 11 exact History references changed."
+  },
+  "registry": {
+    "blob": "13e67dde34980638012341b4394779033c73e96e",
+    "records": 2528,
+    "rights_states_changed": false
+  },
+  "constraints": {
+    "hero_lock": true,
+    "ui_lock": true,
+    "cape_maclear_excluded": true,
+    "noindex_nofollow": true,
+    "timing_os_hold": true,
+    "budget_eur": 0,
+    "new_engine": false
+  },
+  "national_status": {
+    "reference": "operations/2026-12-29-uix212-individual-screening.json",
+    "provisional_mean": 8.43,
+    "at_least_8_5": 147,
+    "below_8_5": 65,
+    "certified_final": 0,
+    "source_only_stories": 8,
+    "source_only_venues": 10,
+    "context_opening_stays": 26,
+    "archive_opening_stays": 5
+  },
+  "next_action": "Publish through existing Pages and actually verify exact production bytes, desktop and iPhone-emulated WebKit. Reconcile source-linked receipt into AI.HQ and existing Neon ledger. Do not mark national or all gallery complete."
+}
