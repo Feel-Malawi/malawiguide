@@ -1273,6 +1273,15 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
+      "asset_key": "assets/images/quality-first/history-angoni-zomba-1911-society-malawi-cc-by-sa-4.jpg",
+      "references": [
+        "history.html:figure:4:image:1",
+        "history.html:figure:52:image:1"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
       "asset_key": "assets/images/quality-first/history-bakili-muluzi-ec-dereymaeker-cc-by-4.jpg",
       "references": [
         "history.html:figure:30:image:1",
@@ -1287,6 +1296,15 @@
       "references": [
         "history.html:figure:27:image:1",
         "history.html:figure:48:image:1"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/history-bandawe-wedding-1913-society-malawi-cc-by-sa-4.jpg",
+      "references": [
+        "history.html:figure:12:image:1",
+        "history.html:figure:53:image:1"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -1348,10 +1366,58 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
+      "asset_key": "assets/images/quality-first/history-federation-map-howard61313-cc-by-sa-4.png",
+      "references": [
+        "history.html:figure:23:image:1",
+        "history.html:figure:47:image:1"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/history-government-house-zomba-national-archives-cc-by-sa-4.jpg",
+      "references": [
+        "history.html:figure:13:image:1",
+        "history.html:figure:37:image:1",
+        "history.html:loose-image:5"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/history-hanover-avenue-1964-society-malawi-cc-by-sa-4.jpg",
+      "references": [
+        "history.html:figure:28:image:1",
+        "history.html:figure:59:image:1"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/history-hk-banda-national-archives-cc-by-sa-4.jpg",
+      "references": [
+        "history.html:figure:26:image:1",
+        "history.html:figure:42:image:1",
+        "history.html:loose-image:12"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
       "asset_key": "assets/images/quality-first/history-imperial-tobacco-offices-cc-by-sa-4.jpg",
       "references": [
         "history.html:figure:18:image:1",
         "history.html:figure:56:image:1"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/history-john-chilembwe-government-public-domain.jpg",
+      "references": [
+        "history.html:figure:20:image:1",
+        "history.html:figure:39:image:1",
+        "history.html:loose-image:9"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -1366,11 +1432,40 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
+      "asset_key": "assets/images/quality-first/history-lilongwe-nyasaland-society-malawi-cc-by-3.jpg",
+      "references": [
+        "history.html:figure:19:image:1",
+        "history.html:figure:57:image:1",
+        "history.html:loose-image:8"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
       "asset_key": "assets/images/quality-first/history-livingstonia-plan-public-domain.jpg",
       "references": [
         "history.html:figure:35:image:1",
         "history.html:figure:9:image:1",
         "history.html:loose-image:4"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/history-rural-market-1960-society-malawi-cc-by-sa-4.jpg",
+      "references": [
+        "history.html:figure:24:image:1",
+        "history.html:figure:60:image:1"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/history-sanjika-1964-society-malawi-cc-by-sa-4.jpg",
+      "references": [
+        "history.html:figure:25:image:1",
+        "history.html:figure:58:image:1",
+        "history.html:loose-image:11"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -1390,6 +1485,15 @@
       "references": [
         "history.html:figure:10:image:1",
         "history.html:figure:36:image:1"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/history-tobacco-plantation-1928-national-archives-cc-by-3.jpg",
+      "references": [
+        "history.html:figure:16:image:1",
+        "history.html:figure:54:image:1"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -3540,15 +3644,6 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/0/05/Blantyre_looking_north_circa_1964_up_Hanover_Avenue.jpg",
-      "references": [
-        "history.html:figure:28:image:1",
-        "history.html:figure:59:image:1"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
       "asset_key": "https://upload.wikimedia.org/wikipedia/commons/0/05/Lilian%27s_Lovebird_%28Agapornis_lilianae%29_%2823164733604%29.jpg",
       "references": [
         "wildlife.html:photos:profile-65",
@@ -3614,16 +3709,6 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/2/27/Lilongwe%2C_Nyasaland..jpg",
-      "references": [
-        "history.html:figure:19:image:1",
-        "history.html:figure:57:image:1",
-        "history.html:loose-image:8"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
       "asset_key": "https://upload.wikimedia.org/wikipedia/commons/2/29/Cyrtocara_moorii.jpg",
       "references": [
         "wildlife.html:photos:profile-45",
@@ -3651,15 +3736,6 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Angoni_Warriors_at_King_George_Vs_Coronation_celebrations%2C_Zomba%2C_1911.jpg",
-      "references": [
-        "history.html:figure:4:image:1",
-        "history.html:figure:52:image:1"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
       "asset_key": "https://upload.wikimedia.org/wikipedia/commons/3/3b/The_river_Shire_safari_by_Kutchire_lodge.jpg",
       "references": [
         "index.html:fmAreaEditorialV4:liwonde-national-park.photoSources.2",
@@ -3674,15 +3750,6 @@
         "wildlife.html:photos:alternative-22",
         "wildlife.html:photos:pangolin",
         "wildlife.html:rows:21.alternatePhoto"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Malawian_rural_market%2C_c._1960.jpg",
-      "references": [
-        "history.html:figure:24:image:1",
-        "history.html:figure:60:image:1"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -3730,26 +3797,6 @@
       "references": [
         "index.html:fmAreaEditorialV4:cape-maclear.photoSources.4",
         "index.html:fmAreaEditorialV4:mangochi-boadzulu-island.photoSources.114"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/6/66/Dr_HK_Banda%2C_first_president_of_Malawi.jpg",
-      "references": [
-        "history.html:figure:26:image:1",
-        "history.html:figure:42:image:1",
-        "history.html:loose-image:12"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/6/67/Blantyre_circa_1964._Horizon_left%2C_Sanjika_before_the_Palace_was_built.jpg",
-      "references": [
-        "history.html:figure:25:image:1",
-        "history.html:figure:58:image:1",
-        "history.html:loose-image:11"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -3851,10 +3898,7 @@
       "asset_key": "https://upload.wikimedia.org/wikipedia/commons/9/93/John_Chilembwe.jpg",
       "references": [
         "extraordinary-stories/index.html:figure:36:image:1",
-        "extraordinary-stories/index.html:loose-image:26",
-        "history.html:figure:20:image:1",
-        "history.html:figure:39:image:1",
-        "history.html:loose-image:9"
+        "extraordinary-stories/index.html:loose-image:26"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -3941,15 +3985,6 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Map_of_Federation_of_Rhodesia_and_Nyasaland.png",
-      "references": [
-        "history.html:figure:23:image:1",
-        "history.html:figure:47:image:1"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
       "asset_key": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Nimbochromis_livingstonii_by_MKOliver.jpg",
       "references": [
         "wildlife.html:photos:livingstoni",
@@ -4008,25 +4043,6 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Government_House_Zomba-Nyasaland.jpg",
-      "references": [
-        "history.html:figure:13:image:1",
-        "history.html:figure:37:image:1",
-        "history.html:loose-image:5"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/d/d9/31_May_1913._Wedding_of_Lewis_and_Grace_Bandawe_at_St._Michaels_Church.jpg",
-      "references": [
-        "history.html:figure:12:image:1",
-        "history.html:figure:53:image:1"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
       "asset_key": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Roan_antelope%2C_Nyika_National_Park_%2814874729907%29.jpg",
       "references": [
         "wildlife.html:photos:profile-13",
@@ -4042,15 +4058,6 @@
         "wildlife.html:photos:lion",
         "wildlife.html:photos:profile-2",
         "wildlife.html:rows:1.photo"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/e/e4/The_National_Archives_UK_-_Tobacco_Plantation_in_Nyasaland.jpg",
-      "references": [
-        "history.html:figure:16:image:1",
-        "history.html:figure:54:image:1"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -11370,7 +11377,7 @@
     },
     {
       "reference": "history.html:figure:12:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/d/d9/31_May_1913._Wedding_of_Lewis_and_Grace_Bandawe_at_St._Michaels_Church.jpg",
+      "asset": "/assets/images/quality-first/history-bandawe-wedding-1913-society-malawi-cc-by-sa-4.jpg",
       "title": "Wedding of Lewis and Grace Bandawe at St Michael’s Church, 31 May 1913.",
       "credit": "Wedding of Lewis and Grace Bandawe at St Michael’s Church, 31 May 1913. Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Unaltered · Source",
       "source": "https://commons.wikimedia.org/wiki/File:31_May_1913._Wedding_of_Lewis_and_Grace_Bandawe_at_St._Michaels_Church.jpg",
@@ -11383,12 +11390,12 @@
         "https://creativecommons.org/licenses/by-sa/4.0/",
         "https://commons.wikimedia.org/wiki/File:31_May_1913._Wedding_of_Lewis_and_Grace_Bandawe_at_St._Michaels_Church.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/d/d9/31_May_1913._Wedding_of_Lewis_and_Grace_Bandawe_at_St._Michaels_Church.jpg",
       "figure_id": ""
     },
     {
       "reference": "history.html:figure:13:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Government_House_Zomba-Nyasaland.jpg",
+      "asset": "/assets/images/quality-first/history-government-house-zomba-national-archives-cc-by-sa-4.jpg",
       "title": "Government House, Zomba, the former colonial capital. Historic postcard, date not established.",
       "credit": "Government House, Zomba, the former colonial capital. Historic postcard, date not established. National Archives of Malawi · CC BY-SA 4.0 · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Government_House_Zomba-Nyasaland.jpg",
@@ -11401,7 +11408,7 @@
         "https://creativecommons.org/licenses/by-sa/4.0/",
         "https://commons.wikimedia.org/wiki/File:Government_House_Zomba-Nyasaland.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Government_House_Zomba-Nyasaland.jpg",
       "figure_id": ""
     },
     {
@@ -11442,7 +11449,7 @@
     },
     {
       "reference": "history.html:figure:16:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/e/e4/The_National_Archives_UK_-_Tobacco_Plantation_in_Nyasaland.jpg",
+      "asset": "/assets/images/quality-first/history-tobacco-plantation-1928-national-archives-cc-by-3.jpg",
       "title": "Tobacco Plantation in Nyasaland, 1928. Empire Marketing Board promotional artwork, not a photograph.",
       "credit": "Tobacco Plantation in Nyasaland, 1928. Empire Marketing Board promotional artwork, not a photograph. Frank C. Papé / The National Archives UK · CC BY 3.0 · Unaltered · Source",
       "source": "https://commons.wikimedia.org/wiki/File:The_National_Archives_UK_-_Tobacco_Plantation_in_Nyasaland.jpg",
@@ -11455,7 +11462,7 @@
         "https://creativecommons.org/licenses/by/3.0",
         "https://commons.wikimedia.org/wiki/File:The_National_Archives_UK_-_Tobacco_Plantation_in_Nyasaland.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/e/e4/The_National_Archives_UK_-_Tobacco_Plantation_in_Nyasaland.jpg",
       "figure_id": ""
     },
     {
@@ -11496,7 +11503,7 @@
     },
     {
       "reference": "history.html:figure:19:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/2/27/Lilongwe%2C_Nyasaland..jpg",
+      "asset": "/assets/images/quality-first/history-lilongwe-nyasaland-society-malawi-cc-by-3.jpg",
       "title": "Historic view of Lilongwe in Nyasaland; date not established. Urban context, not a photograph of the Italian community.",
       "credit": "Historic view of Lilongwe in Nyasaland; date not established. Urban context, not a photograph of the Italian community. Society of Malawi, Historical and Scientific · CC BY 3.0 · Unaltered · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Lilongwe%2C_Nyasaland..jpg",
@@ -11509,7 +11516,7 @@
         "https://creativecommons.org/licenses/by/3.0/",
         "https://commons.wikimedia.org/wiki/File:Lilongwe%2C_Nyasaland..jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/2/27/Lilongwe%2C_Nyasaland..jpg",
       "figure_id": ""
     },
     {
@@ -11532,7 +11539,7 @@
     },
     {
       "reference": "history.html:figure:20:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/9/93/John_Chilembwe.jpg",
+      "asset": "/assets/images/quality-first/history-john-chilembwe-government-public-domain.jpg",
       "title": "John Chilembwe (left), 1914.",
       "credit": "John Chilembwe (left), 1914. Unknown photographer, government source; reproduced in Shepperson & Price · Public domain · Source",
       "source": "https://commons.wikimedia.org/wiki/File:John_Chilembwe.jpg",
@@ -11545,7 +11552,7 @@
         "https://creativecommons.org/publicdomain/mark/1.0/",
         "https://commons.wikimedia.org/wiki/File:John_Chilembwe.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/9/93/John_Chilembwe.jpg",
       "figure_id": ""
     },
     {
@@ -11586,7 +11593,7 @@
     },
     {
       "reference": "history.html:figure:23:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Map_of_Federation_of_Rhodesia_and_Nyasaland.png",
+      "asset": "/assets/images/quality-first/history-federation-map-howard61313-cc-by-sa-4.png",
       "title": "The Central African Federation, 1953–1963",
       "credit": "The Central African Federation, 1953–1963 Modern map distinguishing the three former territories. Created in 2016, not a contemporary colonial document. Howard61313 · CC BY-SA 4.0 · Archive record",
       "source": "https://commons.wikimedia.org/wiki/File:Map_of_Federation_of_Rhodesia_and_Nyasaland.png",
@@ -11599,12 +11606,12 @@
         "https://creativecommons.org/licenses/by-sa/4.0/",
         "https://commons.wikimedia.org/wiki/File:Map_of_Federation_of_Rhodesia_and_Nyasaland.png"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Map_of_Federation_of_Rhodesia_and_Nyasaland.png",
       "figure_id": ""
     },
     {
       "reference": "history.html:figure:24:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Malawian_rural_market%2C_c._1960.jpg",
+      "asset": "/assets/images/quality-first/history-rural-market-1960-society-malawi-cc-by-sa-4.jpg",
       "title": "A Malawian rural market around 1960, during the federation era. The archive notes a Roman Catholic priest as the source.",
       "credit": "A Malawian rural market around 1960, during the federation era. The archive notes a Roman Catholic priest as the source. Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Unaltered · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Malawian_rural_market%2C_c._1960.jpg",
@@ -11617,12 +11624,12 @@
         "https://creativecommons.org/licenses/by-sa/4.0/",
         "https://commons.wikimedia.org/wiki/File:Malawian_rural_market%2C_c._1960.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Malawian_rural_market%2C_c._1960.jpg",
       "figure_id": ""
     },
     {
       "reference": "history.html:figure:25:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/6/67/Blantyre_circa_1964._Horizon_left%2C_Sanjika_before_the_Palace_was_built.jpg",
+      "asset": "/assets/images/quality-first/history-sanjika-1964-society-malawi-cc-by-sa-4.jpg",
       "title": "Blantyre around 1964, with Sanjika on the horizon before the palace was built. Context for the construction era; no project attribution to Bizzaro.",
       "credit": "Blantyre around 1964, with Sanjika on the horizon before the palace was built. Context for the construction era; no project attribution to Bizzaro. Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Unaltered · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Blantyre_circa_1964._Horizon_left%2C_Sanjika_before_the_Palace_was_built.jpg",
@@ -11635,12 +11642,12 @@
         "https://creativecommons.org/licenses/by-sa/4.0/",
         "https://commons.wikimedia.org/wiki/File:Blantyre_circa_1964._Horizon_left%2C_Sanjika_before_the_Palace_was_built.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/6/67/Blantyre_circa_1964._Horizon_left%2C_Sanjika_before_the_Palace_was_built.jpg",
       "figure_id": ""
     },
     {
       "reference": "history.html:figure:26:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/6/66/Dr_HK_Banda%2C_first_president_of_Malawi.jpg",
+      "asset": "/assets/images/quality-first/history-hk-banda-national-archives-cc-by-sa-4.jpg",
       "title": "Hastings Kamuzu Banda, Malawi’s first president. Original date not established.",
       "credit": "Hastings Kamuzu Banda, Malawi’s first president. Original date not established. National Archives of Malawi · CC BY-SA 4.0 · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Dr_HK_Banda%2C_first_president_of_Malawi.jpg",
@@ -11653,7 +11660,7 @@
         "https://creativecommons.org/licenses/by-sa/4.0/",
         "https://commons.wikimedia.org/wiki/File:Dr_HK_Banda%2C_first_president_of_Malawi.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/6/66/Dr_HK_Banda%2C_first_president_of_Malawi.jpg",
       "figure_id": ""
     },
     {
@@ -11676,7 +11683,7 @@
     },
     {
       "reference": "history.html:figure:28:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/0/05/Blantyre_looking_north_circa_1964_up_Hanover_Avenue.jpg",
+      "asset": "/assets/images/quality-first/history-hanover-avenue-1964-society-malawi-cc-by-sa-4.jpg",
       "title": "Blantyre looking north up Hanover Avenue, circa 1964. A city at the time of independence; not a photograph of the ceremony.",
       "credit": "Blantyre looking north up Hanover Avenue, circa 1964. A city at the time of independence; not a photograph of the ceremony. Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Unaltered · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Blantyre_looking_north_circa_1964_up_Hanover_Avenue.jpg",
@@ -11689,7 +11696,7 @@
         "https://creativecommons.org/licenses/by-sa/4.0/",
         "https://commons.wikimedia.org/wiki/File:Blantyre_looking_north_circa_1964_up_Hanover_Avenue.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/0/05/Blantyre_looking_north_circa_1964_up_Hanover_Avenue.jpg",
       "figure_id": ""
     },
     {
@@ -11820,7 +11827,7 @@
     },
     {
       "reference": "history.html:figure:37:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Government_House_Zomba-Nyasaland.jpg",
+      "asset": "/assets/images/quality-first/history-government-house-zomba-national-archives-cc-by-sa-4.jpg",
       "title": "Government House, Zomba, the former colonial capital. Historic postcard, date not established.",
       "credit": "Government House, Zomba, the former colonial capital. Historic postcard, date not established. National Archives of Malawi · CC BY-SA 4.0 · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Government_House_Zomba-Nyasaland.jpg",
@@ -11833,7 +11840,7 @@
         "https://creativecommons.org/licenses/by-sa/4.0/",
         "https://commons.wikimedia.org/wiki/File:Government_House_Zomba-Nyasaland.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Government_House_Zomba-Nyasaland.jpg",
       "figure_id": ""
     },
     {
@@ -11856,7 +11863,7 @@
     },
     {
       "reference": "history.html:figure:39:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/9/93/John_Chilembwe.jpg",
+      "asset": "/assets/images/quality-first/history-john-chilembwe-government-public-domain.jpg",
       "title": "John Chilembwe (left), 1914.",
       "credit": "John Chilembwe (left), 1914. Unknown photographer, government source; reproduced in Shepperson & Price · Public domain · Source",
       "source": "https://commons.wikimedia.org/wiki/File:John_Chilembwe.jpg",
@@ -11869,7 +11876,7 @@
         "https://creativecommons.org/publicdomain/mark/1.0/",
         "https://commons.wikimedia.org/wiki/File:John_Chilembwe.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/9/93/John_Chilembwe.jpg",
       "figure_id": ""
     },
     {
@@ -11928,7 +11935,7 @@
     },
     {
       "reference": "history.html:figure:42:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/6/66/Dr_HK_Banda%2C_first_president_of_Malawi.jpg",
+      "asset": "/assets/images/quality-first/history-hk-banda-national-archives-cc-by-sa-4.jpg",
       "title": "Hastings Kamuzu Banda, Malawi’s first president. Original date not established.",
       "credit": "Hastings Kamuzu Banda, Malawi’s first president. Original date not established. National Archives of Malawi · CC BY-SA 4.0 · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Dr_HK_Banda%2C_first_president_of_Malawi.jpg",
@@ -11941,7 +11948,7 @@
         "https://creativecommons.org/licenses/by-sa/4.0/",
         "https://commons.wikimedia.org/wiki/File:Dr_HK_Banda%2C_first_president_of_Malawi.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/6/66/Dr_HK_Banda%2C_first_president_of_Malawi.jpg",
       "figure_id": ""
     },
     {
@@ -12018,7 +12025,7 @@
     },
     {
       "reference": "history.html:figure:47:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Map_of_Federation_of_Rhodesia_and_Nyasaland.png",
+      "asset": "/assets/images/quality-first/history-federation-map-howard61313-cc-by-sa-4.png",
       "title": "The Central African Federation, 1953–1963",
       "credit": "The Central African Federation, 1953–1963 Modern map distinguishing the three former territories. Created in 2016, not a contemporary colonial document. Howard61313 · CC BY-SA 4.0 · Archive record",
       "source": "https://commons.wikimedia.org/wiki/File:Map_of_Federation_of_Rhodesia_and_Nyasaland.png",
@@ -12031,7 +12038,7 @@
         "https://creativecommons.org/licenses/by-sa/4.0/",
         "https://commons.wikimedia.org/wiki/File:Map_of_Federation_of_Rhodesia_and_Nyasaland.png"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Map_of_Federation_of_Rhodesia_and_Nyasaland.png",
       "figure_id": ""
     },
     {
@@ -12072,7 +12079,7 @@
     },
     {
       "reference": "history.html:figure:4:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Angoni_Warriors_at_King_George_Vs_Coronation_celebrations%2C_Zomba%2C_1911.jpg",
+      "asset": "/assets/images/quality-first/history-angoni-zomba-1911-society-malawi-cc-by-sa-4.jpg",
       "title": "Ngoni participants at the coronation celebrations in Zomba, 1911. Historical context for Ngoni identity.",
       "credit": "Ngoni participants at the coronation celebrations in Zomba, 1911. Historical context for Ngoni identity. Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Unaltered · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Angoni_Warriors_at_King_George_Vs_Coronation_celebrations%2C_Zomba%2C_1911.jpg",
@@ -12085,7 +12092,7 @@
         "https://creativecommons.org/licenses/by-sa/4.0/",
         "https://commons.wikimedia.org/wiki/File:Angoni_Warriors_at_King_George_Vs_Coronation_celebrations%2C_Zomba%2C_1911.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Angoni_Warriors_at_King_George_Vs_Coronation_celebrations%2C_Zomba%2C_1911.jpg",
       "figure_id": ""
     },
     {
@@ -12126,7 +12133,7 @@
     },
     {
       "reference": "history.html:figure:52:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Angoni_Warriors_at_King_George_Vs_Coronation_celebrations%2C_Zomba%2C_1911.jpg",
+      "asset": "/assets/images/quality-first/history-angoni-zomba-1911-society-malawi-cc-by-sa-4.jpg",
       "title": "Ngoni participants at the coronation celebrations in Zomba, 1911. Historical context for Ngoni identity.",
       "credit": "Ngoni participants at the coronation celebrations in Zomba, 1911. Historical context for Ngoni identity. Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Unaltered · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Angoni_Warriors_at_King_George_Vs_Coronation_celebrations%2C_Zomba%2C_1911.jpg",
@@ -12139,12 +12146,12 @@
         "https://creativecommons.org/licenses/by-sa/4.0/",
         "https://commons.wikimedia.org/wiki/File:Angoni_Warriors_at_King_George_Vs_Coronation_celebrations%2C_Zomba%2C_1911.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Angoni_Warriors_at_King_George_Vs_Coronation_celebrations%2C_Zomba%2C_1911.jpg",
       "figure_id": ""
     },
     {
       "reference": "history.html:figure:53:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/d/d9/31_May_1913._Wedding_of_Lewis_and_Grace_Bandawe_at_St._Michaels_Church.jpg",
+      "asset": "/assets/images/quality-first/history-bandawe-wedding-1913-society-malawi-cc-by-sa-4.jpg",
       "title": "Wedding of Lewis and Grace Bandawe at St Michael’s Church, 31 May 1913.",
       "credit": "Wedding of Lewis and Grace Bandawe at St Michael’s Church, 31 May 1913. Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Unaltered · Source",
       "source": "https://commons.wikimedia.org/wiki/File:31_May_1913._Wedding_of_Lewis_and_Grace_Bandawe_at_St._Michaels_Church.jpg",
@@ -12157,12 +12164,12 @@
         "https://creativecommons.org/licenses/by-sa/4.0/",
         "https://commons.wikimedia.org/wiki/File:31_May_1913._Wedding_of_Lewis_and_Grace_Bandawe_at_St._Michaels_Church.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/d/d9/31_May_1913._Wedding_of_Lewis_and_Grace_Bandawe_at_St._Michaels_Church.jpg",
       "figure_id": ""
     },
     {
       "reference": "history.html:figure:54:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/e/e4/The_National_Archives_UK_-_Tobacco_Plantation_in_Nyasaland.jpg",
+      "asset": "/assets/images/quality-first/history-tobacco-plantation-1928-national-archives-cc-by-3.jpg",
       "title": "Tobacco Plantation in Nyasaland, 1928. Empire Marketing Board promotional artwork, not a photograph.",
       "credit": "Tobacco Plantation in Nyasaland, 1928. Empire Marketing Board promotional artwork, not a photograph. Frank C. Papé / The National Archives UK · CC BY 3.0 · Unaltered · Source",
       "source": "https://commons.wikimedia.org/wiki/File:The_National_Archives_UK_-_Tobacco_Plantation_in_Nyasaland.jpg",
@@ -12175,7 +12182,7 @@
         "https://creativecommons.org/licenses/by/3.0",
         "https://commons.wikimedia.org/wiki/File:The_National_Archives_UK_-_Tobacco_Plantation_in_Nyasaland.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/e/e4/The_National_Archives_UK_-_Tobacco_Plantation_in_Nyasaland.jpg",
       "figure_id": ""
     },
     {
@@ -12216,7 +12223,7 @@
     },
     {
       "reference": "history.html:figure:57:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/2/27/Lilongwe%2C_Nyasaland..jpg",
+      "asset": "/assets/images/quality-first/history-lilongwe-nyasaland-society-malawi-cc-by-3.jpg",
       "title": "Historic view of Lilongwe in Nyasaland; date not established. Urban context, not a photograph of the Italian community.",
       "credit": "Historic view of Lilongwe in Nyasaland; date not established. Urban context, not a photograph of the Italian community. Society of Malawi, Historical and Scientific · CC BY 3.0 · Unaltered · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Lilongwe%2C_Nyasaland..jpg",
@@ -12229,12 +12236,12 @@
         "https://creativecommons.org/licenses/by/3.0/",
         "https://commons.wikimedia.org/wiki/File:Lilongwe%2C_Nyasaland..jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/2/27/Lilongwe%2C_Nyasaland..jpg",
       "figure_id": ""
     },
     {
       "reference": "history.html:figure:58:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/6/67/Blantyre_circa_1964._Horizon_left%2C_Sanjika_before_the_Palace_was_built.jpg",
+      "asset": "/assets/images/quality-first/history-sanjika-1964-society-malawi-cc-by-sa-4.jpg",
       "title": "Blantyre around 1964, with Sanjika on the horizon before the palace was built. Context for the construction era; no project attribution to Bizzaro.",
       "credit": "Blantyre around 1964, with Sanjika on the horizon before the palace was built. Context for the construction era; no project attribution to Bizzaro. Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Unaltered · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Blantyre_circa_1964._Horizon_left%2C_Sanjika_before_the_Palace_was_built.jpg",
@@ -12247,12 +12254,12 @@
         "https://creativecommons.org/licenses/by-sa/4.0/",
         "https://commons.wikimedia.org/wiki/File:Blantyre_circa_1964._Horizon_left%2C_Sanjika_before_the_Palace_was_built.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/6/67/Blantyre_circa_1964._Horizon_left%2C_Sanjika_before_the_Palace_was_built.jpg",
       "figure_id": ""
     },
     {
       "reference": "history.html:figure:59:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/0/05/Blantyre_looking_north_circa_1964_up_Hanover_Avenue.jpg",
+      "asset": "/assets/images/quality-first/history-hanover-avenue-1964-society-malawi-cc-by-sa-4.jpg",
       "title": "Blantyre looking north up Hanover Avenue, circa 1964. A city at the time of independence; not a photograph of the ceremony.",
       "credit": "Blantyre looking north up Hanover Avenue, circa 1964. A city at the time of independence; not a photograph of the ceremony. Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Unaltered · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Blantyre_looking_north_circa_1964_up_Hanover_Avenue.jpg",
@@ -12265,7 +12272,7 @@
         "https://creativecommons.org/licenses/by-sa/4.0/",
         "https://commons.wikimedia.org/wiki/File:Blantyre_looking_north_circa_1964_up_Hanover_Avenue.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/0/05/Blantyre_looking_north_circa_1964_up_Hanover_Avenue.jpg",
       "figure_id": ""
     },
     {
@@ -12288,7 +12295,7 @@
     },
     {
       "reference": "history.html:figure:60:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Malawian_rural_market%2C_c._1960.jpg",
+      "asset": "/assets/images/quality-first/history-rural-market-1960-society-malawi-cc-by-sa-4.jpg",
       "title": "A Malawian rural market around 1960, during the federation era. The archive notes a Roman Catholic priest as the source.",
       "credit": "A Malawian rural market around 1960, during the federation era. The archive notes a Roman Catholic priest as the source. Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Unaltered · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Malawian_rural_market%2C_c._1960.jpg",
@@ -12301,7 +12308,7 @@
         "https://creativecommons.org/licenses/by-sa/4.0/",
         "https://commons.wikimedia.org/wiki/File:Malawian_rural_market%2C_c._1960.jpg"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Malawian_rural_market%2C_c._1960.jpg",
       "figure_id": ""
     },
     {
@@ -12392,7 +12399,7 @@
     },
     {
       "reference": "history.html:loose-image:11",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/6/67/Blantyre_circa_1964._Horizon_left%2C_Sanjika_before_the_Palace_was_built.jpg",
+      "asset": "/assets/images/quality-first/history-sanjika-1964-society-malawi-cc-by-sa-4.jpg",
       "title": "Blantyre around 1964, with Sanjika on the horizon before the palace was built. Context for the construction era; no project attribution to Bizzaro.",
       "credit": "Blantyre around 1964, with Sanjika on the horizon before the palace was built. Context for the construction era; no project attribution to Bizzaro. Society of Malawi, Historical and Scientific · CC BY-SA 4.0 · Unaltered · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Blantyre_circa_1964._Horizon_left%2C_Sanjika_before_the_Palace_was_built.jpg",
@@ -12406,7 +12413,7 @@
     },
     {
       "reference": "history.html:loose-image:12",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/6/66/Dr_HK_Banda%2C_first_president_of_Malawi.jpg",
+      "asset": "/assets/images/quality-first/history-hk-banda-national-archives-cc-by-sa-4.jpg",
       "title": "Hastings Kamuzu Banda, Malawi’s first president. Original date not established.",
       "credit": "Hastings Kamuzu Banda, Malawi’s first president. Original date not established. National Archives of Malawi · CC BY-SA 4.0 · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Dr_HK_Banda%2C_first_president_of_Malawi.jpg",
@@ -12490,7 +12497,7 @@
     },
     {
       "reference": "history.html:loose-image:5",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Government_House_Zomba-Nyasaland.jpg",
+      "asset": "/assets/images/quality-first/history-government-house-zomba-national-archives-cc-by-sa-4.jpg",
       "title": "Government House, Zomba, the former colonial capital. Historic postcard, date not established.",
       "credit": "Government House, Zomba, the former colonial capital. Historic postcard, date not established. National Archives of Malawi · CC BY-SA 4.0 · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Government_House_Zomba-Nyasaland.jpg",
@@ -12531,7 +12538,7 @@
     },
     {
       "reference": "history.html:loose-image:8",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/2/27/Lilongwe%2C_Nyasaland..jpg",
+      "asset": "/assets/images/quality-first/history-lilongwe-nyasaland-society-malawi-cc-by-3.jpg",
       "title": "Historic view of Lilongwe in Nyasaland; date not established. Urban context, not a photograph of the Italian community.",
       "credit": "Historic view of Lilongwe in Nyasaland; date not established. Urban context, not a photograph of the Italian community. Society of Malawi, Historical and Scientific · CC BY 3.0 · Unaltered · Source",
       "source": "https://commons.wikimedia.org/wiki/File:Lilongwe%2C_Nyasaland..jpg",
@@ -12545,7 +12552,7 @@
     },
     {
       "reference": "history.html:loose-image:9",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/9/93/John_Chilembwe.jpg",
+      "asset": "/assets/images/quality-first/history-john-chilembwe-government-public-domain.jpg",
       "title": "John Chilembwe (left), 1914.",
       "credit": "Unknown photographer / government source; Shepperson & Price",
       "source": "https://commons.wikimedia.org/wiki/File:John_Chilembwe.jpg",
