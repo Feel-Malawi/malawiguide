@@ -3875,7 +3875,7 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Sun_setting_over_Lake_Malawi.jpg",
+      "asset_key": "/assets/images/quality-first/stories-lake-sunset-martin-lopatka-cc-by-sa-2.jpg",
       "references": [
         "extraordinary-stories/index.html:figure:31:image:1",
         "extraordinary-stories/index.html:figure:3:image:1"
@@ -9439,7 +9439,7 @@
     },
     {
       "reference": "extraordinary-stories/index.html:figure:31:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Sun_setting_over_Lake_Malawi.jpg",
+      "asset": "/assets/images/quality-first/stories-lake-sunset-martin-lopatka-cc-by-sa-2.jpg",
       "title": "Lake Malawi at sunset, 2010; contextual landscape.",
       "credit": "Photographic reference · Lake Malawi at sunset, 2010; contextual landscape. Credit: Martin Lopatka ↗ · CC BY-SA 2.0 .",
       "source": "https://commons.wikimedia.org/wiki/File:Sun_setting_over_Lake_Malawi.jpg",
@@ -9452,7 +9452,7 @@
         "https://commons.wikimedia.org/wiki/File:Sun_setting_over_Lake_Malawi.jpg",
         "https://creativecommons.org/licenses/by-sa/2.0"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Sun_setting_over_Lake_Malawi.jpg",
       "figure_id": ""
     },
     {
@@ -9599,7 +9599,7 @@
     },
     {
       "reference": "extraordinary-stories/index.html:figure:3:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Sun_setting_over_Lake_Malawi.jpg",
+      "asset": "/assets/images/quality-first/stories-lake-sunset-martin-lopatka-cc-by-sa-2.jpg",
       "title": "Lake Malawi at sunset, 2010; contextual landscape.",
       "credit": "Photographic reference · Lake Malawi at sunset, 2010; contextual landscape. Credit: Martin Lopatka ↗ · CC BY-SA 2.0 .",
       "source": "https://commons.wikimedia.org/wiki/File:Sun_setting_over_Lake_Malawi.jpg",
@@ -9612,7 +9612,7 @@
         "https://commons.wikimedia.org/wiki/File:Sun_setting_over_Lake_Malawi.jpg",
         "https://creativecommons.org/licenses/by-sa/2.0"
       ],
-      "alternate_asset": "",
+      "alternate_asset": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Sun_setting_over_Lake_Malawi.jpg",
       "figure_id": ""
     },
     {
