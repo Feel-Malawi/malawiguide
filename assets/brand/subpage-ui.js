@@ -176,12 +176,13 @@ function addExactGallery(root,route){
  for(const item of exactSupplement[key]){
   const figure=document.createElement('figure');figure.className='photo';
   // Preload only the first thumbnail on the 14 recovered detail galleries.
-  const img=document.createElement('img');img.loading=residual&&!gallery.children.length?'eager':'lazy';img.decoding='async';img.alt=item.title;img.src=routeUrl(item.url);
+  const img=document.createElement('img');img.loading=residual&&!gallery.children.length?'eager':'lazy';img.decoding='async';img.alt=item.title;if(!residual)img.src=routeUrl(item.url);
   const caption=document.createElement('figcaption');caption.textContent=item.title+' · ';
   const author=document.createElement('a');author.textContent=item.author;author.href=item.source;author.target='_blank';author.rel='noopener noreferrer';
   const license=document.createElement(item.licenseUrl?'a':'span');license.textContent=item.license;if(item.licenseUrl){license.href=item.licenseUrl;license.target='_blank';license.rel='noopener noreferrer';}
   caption.append(author,document.createTextNode(' · '),license);
-  if(residual){figure.dataset.fmHybridReference='true';const fallback=document.createElement('a');fallback.href=item.source;fallback.target='_blank';fallback.rel='noopener noreferrer';fallback.textContent='Original source ↗';fallback.hidden=true;img.addEventListener('error',()=>{img.hidden=true;fallback.hidden=false;});figure.append(fallback);}
+  if(residual){figure.dataset.fmHybridReference='true';const fallback=document.createElement('a');fallback.href=item.source;fallback.target='_blank';fallback.rel='noopener noreferrer';fallback.textContent='Original source ↗';fallback.hidden=true;const setReferenceAvailable=ok=>{img.hidden=!ok;fallback.hidden=ok;const frame=img.closest('.fm-gm-frame');if(ok){img.style.removeProperty('display');frame?.style.removeProperty('display');}else{img.style.setProperty('display','none','important');frame?.style.setProperty('display','none','important');}};img.addEventListener('error',()=>setReferenceAvailable(false));img.addEventListener('load',()=>setReferenceAvailable(true));figure.append(fallback);}
+  if(residual)img.src=routeUrl(item.url);
   if(item.displayDerivative)caption.append(document.createTextNode(' · '+item.displayDerivative));
   figure.append(img,caption);gallery.append(figure);
  }
