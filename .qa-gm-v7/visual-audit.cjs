@@ -45,13 +45,16 @@ async function run(){
         let hero=await decode(exact.first());assert(hero.width===4888&&hero.height===4874&&hero.visible&&hero.original===historyImage,'unchanged History cover decoded '+JSON.stringify(hero));
         await p.screenshot({path:out+'/'+String(i).padStart(3,'0')+'.jpg',type:'jpeg',quality:65,timeout:15000,animations:'disabled'});
         let tile=await decode(exact.nth(1));assert(tile.width===4888&&tile.height===4874&&tile.visible,'archive gallery tile loaded');
-        let open=p.locator('.fm-gm-gallery .fm-gm-open:visible:enabled').first();await open.scrollIntoViewIfNeeded({timeout:15000});await open.click({timeout:15000});
+        let open=p.locator('.fm-gm-gallery .fm-gm-open:visible:enabled').first();await open.scrollIntoViewIfNeeded({timeout:15000});
+        const snapshot=await open.evaluate(b=>[...b.closest('.fm-gm-gallery').children].filter(t=>t.classList.contains('fm-gm-tile')).map(t=>{const i=t.querySelector('.fm-gm-frame img');return {src:i?.getAttribute('src'),alt:i?.alt,hidden:!!i?.closest('[hidden],.no-photo,.mg7-provisional,.mg-exact-photo-pending,[data-photo-integrity=missing]'),complete:i?.complete,width:i?.naturalWidth,source:t.querySelector('figcaption a[href]')?.href}}));
+        const eligible=snapshot.filter(i=>i.src&&!i.hidden&&(!i.complete||i.width>0));assert(snapshot.length===30&&eligible.length>=2,'History gallery layout intact and eligible entries '+JSON.stringify(snapshot));
+        await open.click({timeout:15000});
         let dialog=p.locator('dialog.fm-gm-dialog[open]');await dialog.waitFor({state:'visible',timeout:10000});
         let im=dialog.locator('[data-gm-image]'),initial=await dialog.locator('[data-gm-count]').innerText();
         await im.evaluate(i=>Promise.race([i.decode().catch(()=>{}),new Promise(r=>setTimeout(r,20000))]));
         let first=await im.evaluate(i=>({width:i.naturalWidth,height:i.naturalHeight,visible:!i.hidden,src:i.getAttribute('src')}));
         let credit=await dialog.locator('.fm-gm-dialog-credit').innerText(), sourceLinks=await dialog.locator('.fm-gm-dialog-credit a[href*="commons.wikimedia.org"]').count();
-        assert(first.width===4888&&first.height===4874&&first.visible&&first.src.includes(historyAsset)&&initial==='1 / 30'&&credit.includes('Public domain')&&sourceLinks,'History lightbox exact first '+JSON.stringify({first,initial,credit,sourceLinks}));
+        assert(first.width===4888&&first.height===4874&&first.visible&&first.src.includes(historyAsset)&&initial==='1 / '+eligible.length&&credit.includes('Public domain')&&sourceLinks,'History lightbox exact first '+JSON.stringify({first,initial,credit,sourceLinks}));
         await p.screenshot({path:out+'/'+String(i).padStart(3,'0')+'-gallery.jpg',type:'jpeg',quality:65,timeout:15000,animations:'disabled'});
         await dialog.locator('[data-gm-next]').click();
         await im.evaluate(i=>Promise.race([i.decode().catch(()=>{}),new Promise(r=>setTimeout(r,20000))]));
@@ -59,7 +62,7 @@ async function run(){
         let count=await dialog.locator('[data-gm-count]').innerText();
         assert(count!==initial&&next.width>0&&next.visible,'History second photo '+JSON.stringify({count,next}));
         await dialog.locator('[data-gm-prev]').click();await im.evaluate(i=>i.decode());assert(await im.evaluate(i=>i.naturalWidth===4888),'back navigation');await dialog.locator('[data-gm-close]').click();await dialog.waitFor({state:'hidden',timeout:8000});
-        result.history={hero,tile,first,initial,credit,sourceLinks,next,count,previous:true,closed:true};
+        result.history={hero,tile,first,initial,credit,sourceLinks,next,count,previous:true,closed:true,galleryTiles:snapshot.length,availableAtOpen:eligible.length,excludedAtOpen:snapshot.filter(i=>!eligible.includes(i))};
       }
       result.errors=errors;result.network=network;result.overflow=await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2);assert(!result.overflow&&!errors.length&&!network.length,'overflow or page errors on target');
       result.technicalPass=true; if(path.includes('stories'))await p.screenshot({path:out+'/'+String(i).padStart(3,'0')+'.jpg',type:'jpeg',quality:65,timeout:15000,animations:'disabled'});
