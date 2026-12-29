@@ -192,7 +192,13 @@
         if(typeof dialog.showModal==="function")dialog.showModal();
         else dialog.setAttribute("open","");
         entry="fm-"+Date.now()+"-"+Math.random().toString(36).slice(2);
-        try{win.history?.pushState({...win.history.state,fmGalleryPlayer:entry},"",win.location.href);}catch(e){entry=null;}
+        try{
+          // A distinct same-document URL makes browser Back reliable even on clients
+          // that collapse navigation entries with identical URLs. The hash stays scoped.
+          const playerUrl=new URL(win.location.href);
+          playerUrl.searchParams.set("fm-player",entry);
+          win.history?.pushState({...win.history.state,fmGalleryPlayer:entry},"",playerUrl.href);
+        }catch(e){entry=null;}
         updatePlayer();back.focus();
       }
       back.addEventListener("click",dismiss);

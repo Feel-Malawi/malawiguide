@@ -29,10 +29,10 @@ const fake=(route="#/place/likoma-island",standalone="",initialItems=[{id:"Fake_
  doc.currentScript={src:"https://preview.invalid/assets/feelmalawi-stories/widget.js",dataset:{route:standalone,mount:standalone?"main":""}};
  const fetches=[], mountCalls=[], observers=[];
  let consent=false,reduced=false,desktop=false;
- const win=events({document:doc,location:{origin:"https://preview.invalid",hash:route},navigator:{},matchMedia:q=>({matches:q.includes("min-width")?desktop:reduced}),fetch:async u=>{
+ const win=events({document:doc,location:{origin:"https://preview.invalid",href:"https://preview.invalid/"+route,hash:route},navigator:{},matchMedia:q=>({matches:q.includes("min-width")?desktop:reduced}),fetch:async u=>{
   fetches.push(u.href);return {ok:true,json:async()=>u.href.endsWith("feed.json")?{schema_version:1,source:"feelmalawi",items:initialItems}:taxonomy};
  }});
- let states=[null];win.scrollY=247;win.scrollTo=(x,y)=>{win.scrollY=y;};win.history={get state(){return states.at(-1);},pushState(v){states.push(v);},back(){if(states.length>1)states.pop();win.fire("popstate");}};
+ let states=[{state:null,url:win.location.href}];win.scrollY=247;win.scrollTo=(x,y)=>{win.scrollY=y;};win.history={get state(){return states.at(-1).state;},pushState(v,title,url){states.push({state:v,url});win.location.href=url;},back(){if(states.length>1)states.pop();win.location.href=states.at(-1).url;win.fire("popstate");}};
  win.IntersectionObserver=class{constructor(cb){this.cb=cb;observers.push(this);}observe(){}disconnect(){}};
  win.MutationObserver=class{constructor(cb){this.cb=cb;}observe(){}};
  const context={window:win, URL, fmExternalMediaAllowed:()=>consent,
@@ -106,11 +106,11 @@ test("main gallery opens one official embed only on explicit tap and consent; ba
  assert.equal(x.doc.root.querySelector(".fm-gallery-dialog").hidden,false);
  assert.equal(x.doc.root.querySelectorAll(".fm-gallery-native").length,1);
  assert.equal(x.doc.root.querySelectorAll("blockquote").filter(q=>q.hasAttribute("data-instgrm-captioned")).length,0);
- assert.equal(x.win.history.state.fmGalleryPlayer.startsWith("fm-"),true);
+ assert.equal(x.win.history.state.fmGalleryPlayer.startsWith("fm-"),true);assert.ok(x.win.location.href.includes("?fm-player="));
  x.win.scrollY=0;x.win.history.back();
  assert.equal(x.doc.root.querySelector(".fm-gallery-dialog").hidden,true);
  assert.equal(x.doc.root.querySelectorAll(".fm-gallery-native").length,0);
- assert.equal(x.win.scrollY,247);assert.equal(x.doc.focused,tile);
+ assert.equal(x.win.scrollY,247);assert.equal(x.doc.focused,tile);assert.equal(x.win.location.href,"https://preview.invalid/#/gallery");
  assert.equal(x.doc.body.style.overflow,"");
 });
 test("gallery player supports vertical swipe, explicit previous/next, consent revocation and photo mode",async()=>{
