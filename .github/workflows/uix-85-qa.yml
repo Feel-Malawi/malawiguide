@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        browser: [chromium]
+        browser: [chromium, webkit]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -20,17 +20,17 @@ jobs:
           npm install --no-save playwright
           npx playwright install --with-deps ${{ matrix.browser }}
           python -m pip install Pillow
-      - name: Recover exact licensed existing historical originals
+      - name: Capture actual production pages and visual evidence
         env:
           QA_ENGINE: ${{ matrix.browser }}
         run: |
           node .qa-gm-v7/visual-audit.cjs
-
+          python .qa-gm-v7/contact-sheets.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: visual-v5-${{ matrix.browser }}
           path: |
             visual-qa/results.json
-            visual-qa/originals/*.jpg
+            visual-qa/sheet*.jpg
           retention-days: 1
