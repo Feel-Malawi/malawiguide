@@ -5,9 +5,12 @@
     "assets/brand/subpage-ui.js": "3994e17ffdcc042f1bc9322b41eadcaa3d010d2c",
     "assets/brand/subpage-ui.css": "88f7c16eead43d377f5f354dbb8b0d56100aeb88"
   },
-  "candidateSHA": "41fb38c5d15d786940ffffd8d3f4add72bff6d38",
+  "candidateSHA": "01457f6baa84c75391f520df79bee8eca146bbb2",
   "routes": {
     "latitude-13": "https://13.thelatitudehotels.com/garden-suites",
     "africawildtruck-camp-lodge": "https://www.africawildtruck.com/en/lodge-camp/"
-  }
+  },
+  "controlRoutes": [
+    "africawildtruck-camp-lodge"
+  ]
 }
