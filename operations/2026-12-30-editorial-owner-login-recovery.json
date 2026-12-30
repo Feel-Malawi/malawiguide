@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "project_id": "africa-guide",
+  "date": "2026-12-30",
+  "occurred_at": "2026-12-30T10:09:39.412Z",
+  "scope": "Aggregate source-bound diagnostic and reproducible candidate test evidence; no private data, credentials, or live runtime changes.",
+  "parent_checkpoint": "operations/2026-12-30-editorial-crosswalk-stage-v7.json",
+  "source_analysis_commit": "8abf969ec77dc5ed0398789580abb57d5a1fffdb",
+  "website_head_observed": "26759a0449253ad9954828a52fc431f09d12ecb9",
+  "page_revision_observed": 194,
+  "reconciliation": {
+    "master_total": 208,
+    "review": 185,
+    "exclusive": 17,
+    "hold": 5,
+    "source_gap": 1,
+    "connections": 305,
+    "unique_urls": 119,
+    "semantics": "review-only; no approval or publication; source drift since analysis not reconciled"
+  },
+  "runtime": {
+    "live_version": 6,
+    "staged_version": 7,
+    "crosslinks": "NOT_INITIALIZED",
+    "records": 742,
+    "approval_rows": 3018,
+    "assets": 99,
+    "decision_events": 0,
+    "production_unchanged": true
+  },
+  "diagnostic": {
+    "real_owner_browser_submission": "HTTP 403 Cross-origin request rejected; authenticated session not established",
+    "hypothesis": "Referrer-Policy no-referrer on login response may cause form navigation Origin null; actual browser origin not observed",
+    "candidate_scope": "Override login HTML response only with Referrer-Policy same-origin; all request Origin checks, session handling, noindex and CSP retained",
+    "baseline_sha256": "d34e79fb685feff08bff13ad55f0e554e70bf80a6eaca268d46221aca3814f03",
+    "candidate_sha256": "812c2b4e4a352a5568275f295605a21ed6e60b406d5f3e62c90900457ca809be",
+    "candidate_status": "LOCAL_TESTED_ONLY_NOT_UPLOADED_NOT_DEPLOYED",
+    "fixture_tests": {
+      "passed": 16,
+      "syntax_check": "PASS",
+      "real_browser_auth": "NOT_VERIFIED",
+      "production_writes": 0,
+      "checks": [
+        "login HTML identical",
+        "login response same-origin policy",
+        "CSP/cache/noindex preserved",
+        "missing/null/foreign Origin rejected",
+        "blocked requests no DB access",
+        "unauthenticated crosslinks denied",
+        "invalid credential rejected",
+        "synthetic same-origin credential creates one secure mock session"
+      ]
+    }
+  },
+  "verification": {
+    "decision_gate": "PASS private-access-menu staged diagnostic/evidence plan; real authentication release prerequisite still unsatisfied",
+    "cloudflare": "Existing D1, two auth secrets, V6 live, V7 staged; no new resources",
+    "neon": "Existing personal project; free plan; previous two receipts each present once; 391 project-only unique rows observed before current receipt",
+    "mail": "Project and HQ Gmail checked before receipt; latest source-integrity UIX failures and unrelated subsequent success observed. No matching editorial deployment failure. UIX source work remains independent.",
+    "budget": "EUR 0; four organization hard-stop caps, no Cloudflare subscription, existing Neon free; no paid resources created",
+    "pages": "Production Pages run 52724266997 success for observed website head"
+  },
+  "constraints": "No duplicate engine/database/scheduler; HOLD distribution, existing HERO/UI/noindex/Cape HOLD, no external contacts, no private release, no credential rotation or exposure.",
+  "state": "PARTIAL_BLOCKED_REAL_OWNER_AUTHENTICATION",
+  "next": "Test the isolated login fix in a protected authorized environment; real Owner session verification before V7 runtime activation; then import review-only crosslinks with existing revision guard; verify reverse lookup and export, reconcile one gap and source drift, verify existing Timing OS source-change trigger without releasing HOLD."
+}
