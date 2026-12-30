@@ -47,6 +47,30 @@
     }
     return out;
   }
+  // Native URLs are accepted only from a separately vetted, repository-owned registry.
+  // Feed imports never discover or infer a stream. Empty registry = original-link fallback.
+  function normalizePlayback(registry,items,now=Date.now()){
+    const out=new Map(), seen=new Set(), canonical=new Map(items.map(i=>[i.id,i.url]));
+    if(registry?.schema_version!==1||registry?.source!=="feelmalawi"||!Array.isArray(registry.items))return out;
+    function publicHttps(value){
+      try{const u=new URL(value);if(u.protocol!=="https:"||u.username||u.password||u.port||u.hash||!u.hostname.includes(".")||/^(?:localhost|127\.|10\.|192\.168\.|169\.254\.|172\.(?:1[6-9]|2[0-9]|3[01])\.)/i.test(u.hostname))return null;
+        if([...u.searchParams.keys()].some(k=>/^(?:access[_-]?token|api[_-]?key|authorization|password|credential|secret)$/i.test(k)))return null;return u.href;
+      }catch(e){return null;}
+    }
+    for(const entry of registry.items){
+      if(!entry||seen.has(entry.id)){if(entry)out.delete(entry.id);continue;}seen.add(entry.id);
+      if(canonical.get(entry.id)!==entry.source_url||entry.rights_status!=="verified"||!(["owner_provided","open_license","official_api_authorized"].includes(entry.authority))||!(["silent","cleared_audio"].includes(entry.audio_rights))||!(["video/mp4","video/webm","application/vnd.apple.mpegurl"].includes(entry.mime_type)))continue;
+      const stream=publicHttps(entry.stream_url),source=publicHttps(entry.source_page),proof=publicHttps(entry.rights_ref);
+      if(!stream||!source||!proof||typeof entry.credit!=="string"||!entry.credit.trim()||entry.credit.length>150||typeof entry.license!=="string"||!entry.license.trim())continue;
+      const verified=Date.parse(entry.verified_at),expiry=entry.expires_at?Date.parse(entry.expires_at):Infinity;
+      if(!Number.isFinite(verified)||verified>now||!(expiry>now))continue;
+      // Do not infer native playback from social-provider media URLs. Those must
+      // be official API results explicitly authorized for the exact use.
+      if(/(^|\.)(instagram\.com|cdninstagram\.com|facebook\.com|fbcdn\.net)$/i.test(new URL(stream).hostname)&&entry.authority!=="official_api_authorized")continue;
+      out.set(entry.id,{url:stream,mime:entry.mime_type,credit:entry.credit,license:entry.license,source,proof,expires:expiry});
+    }
+    return out;
+  }
   function scope(route, taxonomy) {
     const categories=taxonomy.categories;
     if((taxonomy.held_routes||[]).includes(route))return [];
@@ -73,7 +97,8 @@
     const standalone=script.dataset.route||"";
     const mountRoot=()=>standalone?document.querySelector(script.dataset.mount||"main"):document.getElementById("app");
     const getRoute=()=>{try{return standalone||decodeURIComponent(win.location.hash)||"#/home";}catch{return "";}};
-    let items=[],previews=new Map(),taxonomy, section, active=null, io, observer, signature="", enabled=true, lastRoute="";
+    const nativePilot=!standalone&&new URL(win.location.href).searchParams.get("fm-gallery")==="v10";
+    let items=[],previews=new Map(),playback=new Map(),taxonomy, section, active=null, io, observer, signature="", enabled=true, lastRoute="";
     let manual=false, visible=new Map(), gallery=null, galleryMode="videos";
     const mediaAllowed=()=>!standalone && hooks.allowed()===true && !document.hidden;
     const autoAllowed=()=>mediaAllowed() && !win.matchMedia?.("(prefers-reduced-motion: reduce)").matches && !win.navigator?.connection?.saveData;
@@ -111,7 +136,7 @@
     /* Main gallery only: a compact wall, with a single native player on demand.
        A preview is used only when the feed provides the original provider thumbnail. */
     function drawGallery(root,route,result){
-      section=node("section");section.className="fm-story-section fm-video-gallery";
+      section=node("section");section.className="fm-story-section fm-video-gallery"+(nativePilot?" fm-gallery-v10":"");
       section.setAttribute("aria-label","Feel Malawi media gallery");
       const toolbar=node("div");toolbar.className="fm-gallery-toolbar";
       const modes=node("div");modes.className="fm-gallery-modes";modes.setAttribute("role","group");modes.setAttribute("aria-label","Media type");
@@ -137,7 +162,7 @@
       const stream=node("div");stream.className="fm-story-stream fm-gallery-wall";section.append(stream);
       const more=node("button","More videos");more.type="button";more.className="fm-gallery-more";section.append(more);
       const empty=node("p","No videos in this category yet.");empty.className="fm-gallery-empty";empty.hidden=result.length>0;section.append(empty);
-      const cards=[];let mode=galleryMode,shown=0,dead=false,current=-1,origin=null,entry=null,scroll=0,generation=0,mounted=false,attempted=false,backPending=false;
+      const cards=[];let mode=galleryMode,shown=0,dead=false,current=-1,origin=null,entry=null,scroll=0,generation=0,mounted=false,attempted=false,backPending=false,playerVideo=null,suppressClickUntil=0;
       const native=result; // Keep source-only entries in the same swipe sequence, honestly labelled.
       function originalLink(item,text){const a=node("a",text);a.href=item.url;a.target="_blank";a.rel="noopener noreferrer";a.setAttribute("aria-label","Open original video on Instagram");return a;}
       function label(item){return item.categories.map(id=>taxonomy.categories.find(c=>c.id===id)?.label||id).join(" · ");}
@@ -159,7 +184,9 @@
       const next=node("button","↓");next.type="button";next.setAttribute("aria-label","Next video");
       controls.append(prev,next);dialog.append(top,stage,controls);section.append(dialog);
       function unload(){
-        generation++;mounted=false;attempted=false;slot.replaceChildren();
+        generation++;mounted=false;attempted=false;
+        if(playerVideo){const v=playerVideo;playerVideo=null;try{v.pause();v.removeAttribute("src");v.load();}catch(e){}}
+        slot.replaceChildren();dialog.removeAttribute("data-fm-playback");
       }
       function updatePlayer(){
         if(dead||current<0)return;
@@ -181,8 +208,32 @@
             const image=node("img");image.alt="Original share cover — "+(item.preview_credit||"Instagram");image.referrerPolicy="no-referrer";
             image.src=item.thumbnail_url;image.addEventListener("error",()=>source.remove());source.append(image);panel.append(source);
           }
-          panel.append(originalLink(item,"Watch original on Instagram"));
+          const call=originalLink(item,nativePilot?"Watch on Instagram ↗":"Watch original on Instagram");
+          if(nativePilot){call.className="fm-gallery-v10-open-source";dialog.setAttribute("data-fm-playback","source");}
+          panel.append(call);
           slot.replaceChildren(panel);mounted=true;
+        }
+        if(nativePilot){
+          const permission=playback.get(item.id);
+          if(!permission||permission.expires<=Date.now()){showSource();return;}
+          const serial=++generation;
+          const v=node("video");v.className="fm-gallery-v10-video";
+          v.setAttribute("playsinline","");v.setAttribute("webkit-playsinline","");v.setAttribute("aria-label","Video — "+permission.credit);
+          v.playsInline=true;v.muted=true;v.loop=true;v.preload="metadata";v.controls=false;v.disablePictureInPicture=true;
+          if(item.thumbnail_url&&(!item.preview_expires||item.preview_expires>Date.now()))v.poster=item.thumbnail_url;
+          const play=node("button","▶");play.type="button";play.className="fm-gallery-v10-play";play.setAttribute("aria-label","Play video");
+          const mute=node("button","🔇");mute.type="button";mute.className="fm-gallery-v10-mute";mute.setAttribute("aria-label","Unmute video");
+          const credit=node("a",permission.credit+" · "+permission.license);credit.href=permission.proof;credit.target="_blank";credit.rel="noopener noreferrer";credit.className="fm-gallery-v10-credit";credit.setAttribute("aria-label","Video credit and license: "+permission.credit);
+          const valid=()=>!dead&&current>=0&&serial===generation&&playerVideo===v;
+          const playNow=()=>{if(!valid())return;try{Promise.resolve(v.play()).catch(()=>{if(valid())play.hidden=false;});}catch(e){play.hidden=false;}};
+          const toggle=()=>{if(!valid()||Date.now()<suppressClickUntil)return;if(v.paused)playNow();else v.pause();};
+          v.addEventListener("playing",()=>{if(valid())play.hidden=true;});v.addEventListener("pause",()=>{if(valid())play.hidden=false;});
+          v.addEventListener("error",()=>{if(valid()){unload();attempted=true;showSource();}});
+          play.addEventListener("click",playNow);v.addEventListener("click",toggle);
+          mute.addEventListener("click",()=>{if(!valid())return;v.muted=!v.muted;mute.textContent=v.muted?"🔇":"🔊";mute.setAttribute("aria-label",v.muted?"Unmute video":"Mute video");});
+          playerVideo=v;slot.replaceChildren(v,play,mute,credit);mounted=true;dialog.setAttribute("data-fm-playback","native");
+          v.setAttribute("src",permission.url);
+          if(autoAllowed())playNow();return;
         }
         if(item.embed_mode==="link_only"){showSource();return;}
         const serial=++generation;
@@ -266,10 +317,8 @@
       const pop=()=>{backPending=false;if(current>=0&&!ownsEntry(entry))closeNow();};
       win.addEventListener("popstate",pop);
       prev.addEventListener("click",()=>choose(current-1));next.addEventListener("click",()=>choose(current+1));
-      // Cross-origin Instagram owns its iframe. Swipes are handled on the surrounding rails and controls,
-      // never by covering or intercepting the provider's playback controls.
-      // Each deliberate upward/downward gesture moves exactly one video.
-      // Provider-owned playback and credits remain interactive in the iframe.
+      // V10 owns the whole stage; V9 retains the original cross-origin provider
+      // surfaces. Each deliberate vertical gesture advances one item.
       let wheelLast=0,wheelDelta=0,wheelTimer=0;
       function scrollVideo(e){
         if(current<0||Math.abs(e.deltaY)<=Math.abs(e.deltaX))return;
@@ -284,14 +333,15 @@
         const n=current+(wheelDelta>0?1:-1);
         wheelDelta=0;wheelLast=now;choose(n);
       }
-      for(const surface of [railLeft,railRight,top,controls,slot]){
+      if(nativePilot)stage.addEventListener("click",e=>{if(Date.now()<suppressClickUntil){e.preventDefault();e.stopPropagation?.();}},{capture:true});
+      for(const surface of nativePilot?[stage,top,controls]:[railLeft,railRight,top,controls,slot]){
         surface.addEventListener("wheel",scrollVideo,{passive:false});
         let start=null;
         surface.addEventListener("touchstart",e=>{if(e.touches.length===1)start={x:e.touches[0].clientX,y:e.touches[0].clientY};},{passive:true});
         surface.addEventListener("touchend",e=>{
           if(!start||!e.changedTouches.length){start=null;return;}
           const dx=e.changedTouches[0].clientX-start.x,dy=e.changedTouches[0].clientY-start.y;start=null;
-          if(Math.abs(dy)>=36&&Math.abs(dy)>Math.abs(dx)*1.3){if(e.cancelable)e.preventDefault();choose(current+(dy<0?1:-1));}
+          if(Math.abs(dy)>=36&&Math.abs(dy)>Math.abs(dx)*1.3){if(e.cancelable)e.preventDefault();if(nativePilot)suppressClickUntil=Date.now()+400;choose(current+(dy<0?1:-1));}
         },{passive:false});
         surface.addEventListener("touchcancel",()=>{start=null;});
       }
@@ -324,7 +374,7 @@
       function nextBatch(){
         for(const item of result.slice(shown,shown+24)){
           const article=node("article");article.className="fm-gallery-tile";
-          const linkOnly=item.embed_mode==="link_only";
+          const linkOnly=nativePilot?!playback.has(item.id):item.embed_mode==="link_only";
           const tile=node("button");
           tile.type="button";
           tile.className="fm-gallery-tile-action"+(linkOnly?" fm-gallery-tile-source":"");
@@ -426,11 +476,12 @@
       if(!root)return;
       Promise.all([win.fetch(resource("feed.json"),{cache:"no-cache",credentials:"same-origin"}),
         win.fetch(resource("taxonomy.json"),{cache:"no-cache",credentials:"same-origin"}),
-        standalone?Promise.resolve(null):win.fetch(resource("previews.json"),{cache:"no-cache",credentials:"same-origin"}).then(r=>r.ok?r.json():null).catch(()=>null)])
+        standalone?Promise.resolve(null):win.fetch(resource("previews.json"),{cache:"no-cache",credentials:"same-origin"}).then(r=>r.ok?r.json():null).catch(()=>null),
+        nativePilot?win.fetch(resource("playback.json"),{cache:"no-cache",credentials:"same-origin"}).then(r=>r.ok?r.json():null).catch(()=>null):Promise.resolve(null)])
         .then(async responses=>{
           if(responses.slice(0,2).some(r=>!r.ok))throw Error("Feed unavailable");
           const [feed,tax]=await Promise.all(responses.slice(0,2).map(r=>r.json()));
-          items=normalizeFeed(feed,tax);taxonomy=tax;previews=normalizePreviews(responses[2],items);
+          items=normalizeFeed(feed,tax);taxonomy=tax;previews=normalizePreviews(responses[2],items);playback=normalizePlayback(responses[3],items);
           requestDraw();
           if(!standalone && win.MutationObserver){
             observer=new win.MutationObserver(()=>{if(!section?.isConnected||getRoute()!==lastRoute)requestDraw();});
@@ -446,7 +497,7 @@
     win.addEventListener("pageshow",()=>{if(taxonomy)requestDraw();});
     if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",initialise,{once:true});else initialise();
   }
-  if(typeof module==="object"&&module.exports)module.exports={normalizeFeed,normalizePreviews,scope,select};
+  if(typeof module==="object"&&module.exports)module.exports={normalizeFeed,normalizePreviews,normalizePlayback,scope,select};
   else if(global.document)start(global.document,global,{
     allowed:()=>typeof fmExternalMediaAllowed==="function"&&fmExternalMediaAllowed(),
     mount:(slot,url)=>{if(typeof fmWallMountInstagram!=="function")return false;fmWallMountInstagram(slot,url);return Boolean(slot.querySelector(".fm5-ig-host"));},
