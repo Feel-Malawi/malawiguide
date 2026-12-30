@@ -1,0 +1,2021 @@
+{
+  "schema_version": 1,
+  "project_id": "africa-guide",
+  "kind": "FINAL_SPRINT_NATIONAL_TECHNICAL_READBACK_AND_SATELLITE_CONTEXT",
+  "state": "PARTIAL_VERIFIED_CANDIDATE_PASSED",
+  "date": "2026-12-30",
+  "production_base_before_satellite": "2322de4a8c0021d545b8cc1d8266ac35786ca9b9",
+  "candidate_index_git_blob": "959eff6fd40479c36a2159526a23c0b1f1b746aa",
+  "national_qa": {
+    "scope": 212,
+    "baseline_run": 52719478218,
+    "baseline_hashes": {
+      "index.html": "d7ca96b94a3137151717bead8914638b7c0eef53",
+      "assets/brand/subpage-ui.js": "01457f6baa84c75391f520df79bee8eca146bbb2",
+      "assets/brand/subpage-ui.css": "88f7c16eead43d377f5f354dbb8b0d56100aeb88"
+    },
+    "chromium": {
+      "routes": 212,
+      "captured": 212,
+      "first_viewport": 212,
+      "technical_sample": 207
+    },
+    "webkit": {
+      "routes": 212,
+      "captured": 211,
+      "first_viewport": 211,
+      "technical_sample": 201
+    },
+    "retest_run": 52721239566,
+    "retest_hashes": {
+      "index.html": "89ff094dec47eedc01bccf7ac94eccff1807b416",
+      "assets/brand/subpage-ui.js": "01457f6baa84c75391f520df79bee8eca146bbb2",
+      "assets/brand/subpage-ui.css": "88f7c16eead43d377f5f354dbb8b0d56100aeb88"
+    },
+    "retest_routes": 15,
+    "retest_chromium": 15,
+    "retest_webkit": 15,
+    "combined_technical_routes_chromium": 212,
+    "combined_technical_routes_webkit": 212,
+    "scope_limit": "Combined baseline and retest across two source hashes; intervening changes are existing Stories widget CSS/JS cache-version strings. WebKit iPhone 16 Pro emulation, no physical iPhone test. No visual score or exact validation of every gallery photo inferred.",
+    "rows": [
+      {
+        "route": "wildlife.html",
+        "title": "Wild bynature.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "culture/the-unseen/",
+        "title": "The unseen Malawi.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "taste.html",
+        "title": "A taste of Malawi.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "deep-time/",
+        "title": "Before timehad a name.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "history.html",
+        "title": "Every land has a story.This is ours.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "flora.html",
+        "title": "Rooted in wonder.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "extraordinary-stories/",
+        "title": "Extraordinary Stories | Feel Malawi",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "culture/masks-art/",
+        "title": "Many faces.Living art.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "journal/music-a-country-in-rhythm/",
+        "title": "A country in rhythm: a short history of Malawian music",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "journal/music-dance-and-community/",
+        "title": "When music becomes movement: dance and community",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "journal/",
+        "title": "The Malawi Journal",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "journal/music-instruments/",
+        "title": "The instruments that give Malawi its voice",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "journal/music-festival-travel/",
+        "title": "Follow the music: a guide to Malawi's festivals",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "journal/music-new-voices/",
+        "title": "Beyond the familiar: Malawi's new musical voices",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "journal/lake-malawi-living-world-2026-12-04/",
+        "title": "The living world beneath Lake Malawi",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "journal/mulanje-beyond-the-summit-2026-12-04/",
+        "title": "Mulanje beyond the summit: a mountain with a living heritage",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "journal/music-peter-mawanga/",
+        "title": "Peter Mawanga: a Malawian sound in motion",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "journal/nyika-beyond-the-view-2026-12-01/",
+        "title": "Nyika beyond the view: why the northern highlands matter",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "editorial-policy/",
+        "title": "Legal & editorial policy",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/edition/music-new-voices",
+        "title": "Beyond the familiar: Malawi's new musical voices",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/edition/music-peter-mawanga",
+        "title": "Peter Mawanga: a Malawian sound in motion",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/stay/signature",
+        "title": "Signature Stays.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/stay",
+        "title": "Explore all 70 stays.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/experiences",
+        "title": "Follow your curiosity.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/discover",
+        "title": "Explore Malawi.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/films",
+        "title": "Films from Malawi",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/gallery",
+        "title": "Through the lens.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/social",
+        "title": "The Malawi Social.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/music",
+        "title": "Music from Malawi.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/journal",
+        "title": "The Malawi edit.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/essentials",
+        "title": "Know before you go",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/attractions",
+        "title": "Major attractions map",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/itineraries",
+        "title": "Plan your journey through Malawi",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/saved",
+        "title": "Your saved places.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/credits",
+        "title": "Photography & sources.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/sitemap",
+        "title": "Explore the entire guide",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/restaurant/21-grill-on-hannover",
+        "title": "21 Grill on Hannover",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/restaurant/kabula-grill",
+        "title": "Kabula Grill",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/restaurant/kumbali-country-lodge-restaurant",
+        "title": "Kumbali Country Lodge Restaurant",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/restaurant/mayoka-village-restaurant",
+        "title": "Mayoka Village Restaurant",
+        "chromium_initial": false,
+        "webkit_initial": true,
+        "chromium_retest": true,
+        "webkit_retest": true,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/restaurant/the-thyolo-house-restaurant",
+        "title": "The Thyolo House Restaurant",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/restaurant/ryalls-restaurant",
+        "title": "Ryalls Restaurant",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/restaurant/ama-khofi",
+        "title": "Ama Khofi",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/restaurant/kaya-mawa-dining",
+        "title": "Kaya Mawa dining",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/restaurant/kips-mangochi",
+        "title": "Kips Mangochi",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/restaurant/orchid-caf-restaurant",
+        "title": "Orchid Café & Restaurant",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/top10",
+        "title": "TOP 10.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/discover/Lake",
+        "title": "Explore Malawi.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/area/cape-maclear-mangochi",
+        "title": "Cape Maclear & Mangochi.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/discover/Safari",
+        "title": "Explore Malawi.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/discover/Mountains",
+        "title": "Explore Malawi.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/discover/Tea & Coffee",
+        "title": "Explore Malawi.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/discover/Culture",
+        "title": "Explore Malawi.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/stay/lake",
+        "title": "Lake & Islands.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/stay/safari",
+        "title": "Safari.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/stay/private",
+        "title": "Private Villas.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/stay/highlands",
+        "title": "Highlands & Forests.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/stay/boutique",
+        "title": "Boutique Hotels.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/stay/all",
+        "title": "Explore all 70 stays.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/stay/all-stays",
+        "title": "Where to stay.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/itineraries/7",
+        "title": "Plan your journey through Malawi",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/itineraries/10",
+        "title": "Plan your journey through Malawi",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/itineraries/14",
+        "title": "Plan your journey through Malawi",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/when-to-go",
+        "title": "When to visit Malawi",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/itineraries/21",
+        "title": "Plan your journey through Malawi",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/food-culture",
+        "title": "Food, people & living culture",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/conservation",
+        "title": "Wildlife & conservation",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/giving-back",
+        "title": "Giving Back | Feel Malawi",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/operators",
+        "title": "Plan your dream trip.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/getting-around",
+        "title": "Getting around",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/visas",
+        "title": "Immigration & visas",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/etiquette",
+        "title": "Do’s & don’ts",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/health",
+        "title": "Health, medicines & malaria",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/news",
+        "title": "News from Malawi",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/thandi",
+        "title": "ThroughThandiwe’s eyes.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/thandi/news",
+        "title": "ThroughThandiwe’s eyes.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/thandi/features",
+        "title": "ThroughThandiwe’s eyes.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/thandi/video",
+        "title": "ThroughThandiwe’s eyes.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/curiosities",
+        "title": "Small stories. Big discoveries.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/community",
+        "title": "Share your Malawi.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/chintheche",
+        "title": "Chintheche.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/vwaza-marsh-wildlife-reserve",
+        "title": "Vwaza Marsh Wildlife Reserve.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/kaya-mawa",
+        "title": "Kaya Mawa",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/pure-likoma",
+        "title": "Pure Likoma",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/karonga-cultural-and-museum-centre",
+        "title": "Karonga Cultural and Museum Centre.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/makuzi-beach-lodge",
+        "title": "Makuzi Beach Lodge",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/mzuzu",
+        "title": "Mzuzu.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/viphya-highlands",
+        "title": "Viphya Highlands.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/chizumulu-island",
+        "title": "Chizumulu Island.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/bandawe-mission",
+        "title": "Bandawe Mission.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/chitimba",
+        "title": "Chitimba.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/butterfly-space",
+        "title": "Butterfly Space",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/mayoka-village",
+        "title": "Mayoka Village",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/misuku-hills",
+        "title": "Misuku Hills.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/mango-drift",
+        "title": "Mango Drift",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/jb-shoreline-villa",
+        "title": "JB Shoreline Villa",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/luwawa-forest-lodge",
+        "title": "Luwawa Forest Lodge",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/mushroom-farm-eco-lodge",
+        "title": "Mushroom Farm Eco-Lodge",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/chelinda-lodge",
+        "title": "Chelinda Lodge",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/lakeshore-romantic-bungalow",
+        "title": "Lakeshore Romantic Bungalow",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/ulisa-bay-lodge",
+        "title": "Ulisa Bay Lodge",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/ndomo-private-house",
+        "title": "Ndomo Private House",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/sunbird-chintheche",
+        "title": "Sunbird Chintheche",
+        "chromium_initial": true,
+        "webkit_initial": false,
+        "chromium_retest": true,
+        "webkit_retest": true,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/kande-beach",
+        "title": "Kande Beach",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/njaya-lodge",
+        "title": "Njaya Lodge",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/kachere-kastle",
+        "title": "Kachere Kastle",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/chelinda-camp",
+        "title": "Chelinda Camp",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/chongoni-rock-art-area",
+        "title": "Chongoni Rock-Art Area.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/mua-mission-kungoni",
+        "title": "Mua Mission & Kungoni.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/lilongwe",
+        "title": "Lilongwe.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/safari-beach-lodge",
+        "title": "Safari Beach Lodge",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/wheelhouse-marina",
+        "title": "Wheelhouse Marina",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/blue-zebra-island-lodge",
+        "title": "Blue Zebra Island Lodge",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/ntchisi-forest-lodge",
+        "title": "Ntchisi Forest Lodge",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/tongole-wilderness-lodge",
+        "title": "Tongole Wilderness Lodge",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/dzalanyama-forest-reserve",
+        "title": "Dzalanyama Forest Reserve.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/ntchisi-forest-reserve",
+        "title": "Ntchisi Forest Reserve.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/kasungu-national-park",
+        "title": "Kasungu National Park.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/dedza-pottery",
+        "title": "Dedza Pottery.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/nkhotakota-town",
+        "title": "Nkhotakota Town.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/kumbali-country-lodge",
+        "title": "Kumbali Country Lodge",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/lilongwe-wildlife-centre",
+        "title": "Lilongwe Wildlife Centre.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/latitude-13",
+        "title": "Latitude 13",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/kachenga-bush-camp",
+        "title": "Kachenga Bush Camp",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/bua-river-lodge",
+        "title": "Bua River Lodge",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/rafiki-safari-camp",
+        "title": "Rafiki Safari Camp",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/kumbali-lake-retreat",
+        "title": "Kumbali Lake Retreat",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/sunbird-livingstonia-beach",
+        "title": "Sunbird Livingstonia Beach",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/president-hotel-at-umodzi-park",
+        "title": "President Hotel at Umodzi Park",
+        "chromium_initial": false,
+        "webkit_initial": true,
+        "chromium_retest": true,
+        "webkit_retest": true,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/africa-house-malawi",
+        "title": "Africa House Malawi",
+        "chromium_initial": true,
+        "webkit_initial": false,
+        "chromium_retest": true,
+        "webkit_retest": true,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/blantyre",
+        "title": "Blantyre.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/kuwona-cottage",
+        "title": "Kuwona Cottage",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/dzalanyama-forest-lodge",
+        "title": "Dzalanyama Forest Lodge",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/conforzi-lake-house",
+        "title": "Conforzi Lake House",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/conforzi-beach-house",
+        "title": "Conforzi Beach House",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/mvuu-lodge",
+        "title": "Mvuu Lodge",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/kuthengo-camp",
+        "title": "Kuthengo Camp",
+        "chromium_initial": true,
+        "webkit_initial": false,
+        "chromium_retest": true,
+        "webkit_retest": true,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/mkulumadzi-lodge",
+        "title": "Mkulumadzi Lodge",
+        "chromium_initial": true,
+        "webkit_initial": false,
+        "chromium_retest": true,
+        "webkit_retest": true,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/huntingdon-house",
+        "title": "Huntingdon House",
+        "chromium_initial": false,
+        "webkit_initial": false,
+        "chromium_retest": true,
+        "webkit_retest": true,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/pumulani-lodge",
+        "title": "Pumulani Lodge",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/mumbo-island-camp",
+        "title": "Mumbo Island Camp",
+        "chromium_initial": false,
+        "webkit_initial": true,
+        "chromium_retest": true,
+        "webkit_retest": true,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/zomba-forest-lodge",
+        "title": "Zomba Forest Lodge",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/thawale-lodge",
+        "title": "Thawale Lodge",
+        "chromium_initial": false,
+        "webkit_initial": true,
+        "chromium_retest": true,
+        "webkit_retest": true,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/lengwe-national-park",
+        "title": "Lengwe National Park.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/chembe-eagles-nest",
+        "title": "Chembe Eagles Nest",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/monkey-bay",
+        "title": "Monkey Bay.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/lake-chilwa",
+        "title": "Lake Chilwa.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/elephant-marsh",
+        "title": "Elephant Marsh.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/mwabvi-wildlife-reserve",
+        "title": "Mwabvi Wildlife Reserve.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/mandala-house",
+        "title": "Mandala House.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/mangochi-forest-reserve",
+        "title": "Mangochi Forest Reserve.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/the-makokola-retreat",
+        "title": "The Makokola Retreat",
+        "chromium_initial": true,
+        "webkit_initial": false,
+        "chromium_retest": true,
+        "webkit_retest": true,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/chawani-bungalow",
+        "title": "Chawani Bungalow",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/sunbird-nkopola",
+        "title": "Sunbird Nkopola",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/domwe-island-adventure-camp",
+        "title": "Domwe Island Adventure Camp",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/the-bay-cottage",
+        "title": "The Bay Cottage",
+        "chromium_initial": true,
+        "webkit_initial": false,
+        "chromium_retest": true,
+        "webkit_retest": true,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/escapes",
+        "title": "Escapes",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/sunbird-ku-chawe",
+        "title": "Sunbird Ku Chawe",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/the-thyolo-house",
+        "title": "The Thyolo House",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/protea-hotel-blantyre-ryalls",
+        "title": "Protea Hotel Blantyre Ryalls",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/the-cabana",
+        "title": "The Cabana",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/norman-carr-cottage",
+        "title": "Norman Carr Cottage",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/mvuu-camp",
+        "title": "Mvuu Camp",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/africawildtruck-camp-lodge",
+        "title": "AfricaWildTruck Camp & Lodge",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/mgoza-lodge",
+        "title": "Mgoza Lodge",
+        "chromium_initial": true,
+        "webkit_initial": false,
+        "chromium_retest": true,
+        "webkit_retest": true,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/thumbi-view-lodge",
+        "title": "Thumbi View Lodge",
+        "chromium_initial": true,
+        "webkit_initial": false,
+        "chromium_retest": true,
+        "webkit_retest": true,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/kara-o-mula-country-lodge",
+        "title": "Kara O’Mula Country Lodge",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/sunbird-mount-soche",
+        "title": "Sunbird Mount Soche",
+        "chromium_initial": true,
+        "webkit_initial": false,
+        "chromium_retest": true,
+        "webkit_retest": true,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/amaryllis-hotel",
+        "title": "Amaryllis Hotel",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/game-haven-lodge",
+        "title": "Game Haven Lodge",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/zua-safari-lodge",
+        "title": "Zua Safari Lodge",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/hill-springs-lodge",
+        "title": "Hill Springs Lodge",
+        "chromium_initial": true,
+        "webkit_initial": false,
+        "chromium_retest": true,
+        "webkit_retest": true,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/thangadzi-lodge",
+        "title": "Thangadzi Lodge",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/fisherman-s-rest",
+        "title": "Fisherman's Rest",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/warm-heart-adventure-lodge",
+        "title": "Warm Heart Adventure Lodge",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/story/lake",
+        "title": "The lake that feels like an ocean",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/story/wild",
+        "title": "How Malawi rebuilt its wildlife reserves",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/story/tea",
+        "title": "Beyond the tea fields",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/story/north",
+        "title": "The north, at its own pace",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/story/first",
+        "title": "Your first journey through Malawi",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/story/island",
+        "title": "Likoma: an island apart",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/story/heritage",
+        "title": "Reading a landscape through history",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/story/ilala-journey",
+        "title": "The long way across the lake",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/story/mandala-house",
+        "title": "The archives behind the city",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/story/nkhotakota-woodland",
+        "title": "Into the woodland",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/thandi-article/lake-islands",
+        "title": "The islands of Lake Malawi, beyond the beach",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/thandi-article/mulanje-tea",
+        "title": "From the tea estates to Mount Mulanje",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/thandi-article/majete-honey",
+        "title": "Honey and livelihoods around Majete",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/thandi-article/mulanje-unesco",
+        "title": "Mount Mulanje and its World Heritage designation",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "",
+        "title": "Malawi | Feel Malawi",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/likoma-island",
+        "title": "Likoma & Chizumulu.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/nkhata-bay",
+        "title": "Nkhata Bay & Chintheche.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/nyika-national-park",
+        "title": "Nyika & Vwaza Marsh.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/livingstonia",
+        "title": "Livingstonia & Chitimba.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/senga-bay",
+        "title": "Senga Bay & Marelli Islands.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/nkhotakota-wildlife-reserve",
+        "title": "Nkhotakota & Ntchisi.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/dedza-mountain",
+        "title": "Dedza & Chongoni Highlands.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/cape-maclear",
+        "title": "Cape Maclear.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/majete-wildlife-reserve",
+        "title": "Majete & Lower Shire Valley.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/liwonde-national-park",
+        "title": "Liwonde & Shire River.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/mangochi-boadzulu-island",
+        "title": "Mangochi & Southern Lakeshore.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/mount-mulanje",
+        "title": "Mount Mulanje.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/satemwa-thyolo-tea-estates",
+        "title": "Thyolo & Satemwa.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/zomba-plateau",
+        "title": "Zomba Plateau.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/top10/all/malawi",
+        "title": "TOP 10.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/top10/do/malawi",
+        "title": "Top 10 Things to Do in Malawi",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/top10/see/malawi",
+        "title": "Top 10 Places to See in Malawi",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/top10/beaches/malawi",
+        "title": "Top 10 Beaches & Islands in Malawi",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/top10/stay/malawi",
+        "title": "Top 10 Places to Stay in Malawi",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/top10/eat/malawi",
+        "title": "Top 10 Places to Eat in Malawi",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/top10/gems/malawi",
+        "title": "Top 10 Hidden Gems in Malawi",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      },
+      {
+        "route": "#/place/mchenga-nkwichi",
+        "title": "Mchenga Nkwichi.",
+        "chromium_initial": true,
+        "webkit_initial": true,
+        "chromium_retest": null,
+        "webkit_retest": null,
+        "certification": "TECHNICAL_SAMPLE_ONLY_NOT_VISUAL_SCORE"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "asset": "assets/images/quality-first/misuku-sentinel-true-colour-2026-09-17.jpg",
+      "sha": "a624de2f8a618b25289d91b67846ef2bd222c11f9a3cf8c9d40f44c8a42eee88",
+      "width": 1450,
+      "height": 1287,
+      "filename": "misuku-sentinel-true-colour-2026-09-17.jpg",
+      "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_36LWQ_20260917_0_L2A",
+      "licence": "https://cds.climate.copernicus.eu/licences/ec-sentinel",
+      "title": "Misuku Hills area and surrounding landscape · Sentinel-2 true-colour satellite imagery, 2026-09-17 · not ground-level photography or mapped protected-area boundary",
+      "route": "misuku-hills",
+      "source_type": "True-colour Sentinel-2 L2A optical acquisition, geographic crop of area and surroundings, not ground-level photography or mapped protected-area boundary.",
+      "terms": "https://cds.climate.copernicus.eu/licences/ec-sentinel",
+      "author": "Contains modified Copernicus Sentinel data [2026]",
+      "rights_registry_classifier": "REVIEW_REQUIRED (generic compiler does not classify the specific Copernicus licence; independently recorded public open data reuse terms)."
+    },
+    {
+      "asset": "assets/images/quality-first/mwabvi-sentinel-true-colour-2026-09-16.jpg",
+      "sha": "04e62072d2232b9c29d42e68aaf6ae179db8eed2d49566ec6589857699ad2358",
+      "width": 1600,
+      "height": 1610,
+      "filename": "mwabvi-sentinel-true-colour-2026-09-16.jpg",
+      "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_36KYG_20260916_0_L2A",
+      "licence": "https://cds.climate.copernicus.eu/licences/ec-sentinel",
+      "title": "Mwabvi Wildlife Reserve area and surrounding landscape · Sentinel-2 true-colour satellite imagery, 2026-09-16 · not ground-level photography or mapped protected-area boundary",
+      "route": "mwabvi-wildlife-reserve",
+      "source_type": "True-colour Sentinel-2 L2A optical acquisition, geographic crop of area and surroundings, not ground-level photography or mapped protected-area boundary.",
+      "terms": "https://cds.climate.copernicus.eu/licences/ec-sentinel",
+      "author": "Contains modified Copernicus Sentinel data [2026]",
+      "rights_registry_classifier": "REVIEW_REQUIRED (generic compiler does not classify the specific Copernicus licence; independently recorded public open data reuse terms)."
+    }
+  ],
+  "candidate_qa_run": 52722560263,
+  "acquisition": {
+    "results": "KartaView 5 territory samples returned no images; Openverse 16 exact queries returned no items before rate limit; source-only fallback remains. No outreach."
+  },
+  "locked_constraints": [
+    "HERO LOCK",
+    "UI LOCK",
+    "Cape Maclear read-only",
+    "Likoma Golden Master untouched",
+    "noindex",
+    "Timing OS HOLD",
+    "no external contacts",
+    "no user name in public project"
+  ],
+  "visual_screening": {
+    "at_least_8_5": 150,
+    "below_8_5": 62,
+    "certified_final": 0,
+    "status": "Provisional carry-forward from previous sprint evidence, not recalculated; new satellite context does not certify target."
+  },
+  "budget": {
+    "new_services": 0,
+    "github_net_cost": 0,
+    "hard_stop_budgets": 4,
+    "neon_billing": "Direct provider data unavailable; existing canonical parity workflow only; no new DB resources."
+  },
+  "candidate_qa": {
+    "chromium": "2/2 pass",
+    "webkit_iphone_emulation": "2/2 pass",
+    "checks": "exact candidate and live hashes, protected hero and sources unchanged, +1 gallery asset per route, source/licence links and disclosure, decoded dimensions, lightbox open/close, no horizontal overflow, noindex,nofollow",
+    "earlier_test_failures": [
+      52721513752,
+      52722170126
+    ],
+    "root_cause": "Test selected [data-area-full] although first route opens existing .fm-gm-dialog with [data-gm-image]; diagnostic confirms modal, corrected both supported selectors.",
+    "visual_limit": "Initial Mwabvi desktop gallery contact sheet showed blank placeholder although image decode and lightbox passed; live verification must settle decode and repaint before screenshot."
+  }
+}
