@@ -139,3 +139,8 @@
 .fm-gallery-v11 .fm-gallery-native{pointer-events:auto;max-width:min(660px,calc(100% - 44px));max-height:calc(100% - 72px);overflow:auto;margin:auto}
 .fm-gallery-v11 .fm-gallery-dialog-top{touch-action:pan-y}
 .fm-gallery-v11 .fm-gallery-dialog-original,.fm-gallery-v11 .fm-gallery-dialog-controls{display:none!important}
+
+
+/* Opt-in native-source technical pilot: no impact on the ordinary site. */
+.fm-gallery-direct-demo-note{margin:4px 0 14px;padding:0 12px;color:#666;font:500 12px/1.35 system-ui}
+.fm-gallery-direct-demo-credit{display:block;color:#777;font:400 9px/1.35 system-ui;text-decoration:none;padding:4px 2px}

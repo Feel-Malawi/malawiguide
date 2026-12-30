@@ -1,0 +1,9 @@
+# Direct-source gallery pilot — 2026-12-30
+Route: `https://feelmalawi.com/?fm-gallery=native-demo#/gallery`.
+This opt-in technical pilot uses the existing V12 playback registry and V11 native scroll stage.
+It contains two independently licensed authentic Malawi wildlife videos (juvenile giraffe and chameleon), not the five Instagram Reels or replacements for them. The original Instagram feed, other routes, default gallery, homepage, editorial, and noindex remain unchanged.
+- Source records: `playback.json.demo_items`. Original `items` stays empty. Both are author Nesnad / Wikimedia Commons, CC BY-SA 4.0, confirmed via file page + imageinfo metadata (video track present, audio absent; no video resource read by service). Both original video sources and timestamp-zero JPEG thumbnail URLs answered HEAD 200 and Accept-Ranges: bytes, Access-Control-Allow-Origin: *.
+- Frame: official imageinfo thumbnail requested with `iiurlparam=720px-seek=0`. No screenshots from Instagram, no saved media files, no proxy, no additional API or scheduler. Browser streams only selected video; all other items use source thumbnails. Source credit is visible on the tile and active player and links to the Commons description and license.
+- Player: native inline muted video, no provider iframe, native vertical scroll-snap, active-only mounting, no external-media request before consent, return restores wall. Reduced-motion/Data Saver can disable autoplay.
+- 25/25 Node lifecycle tests passed. Real browser playback and physical iPhone test must be recorded separately; do not infer them from mock tests or HTTP metadata. No rollout or claim that the five Instagram Reels are natively playable.
+- No new paid resources. Future direct-source registry entries must be exact source and rights verified, including audio; unavailable sources stay quarantined or preview-only.

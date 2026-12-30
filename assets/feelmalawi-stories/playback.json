@@ -1,5 +1,49 @@
 {
   "schema_version": 1,
   "source": "feelmalawi",
-  "items": []
+  "items": [],
+  "demo_items": [
+    {
+      "id": "demo-giraffe",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Juvenile_Giraffe_-_walking_-_Malawi_-_2018_Aug.webm",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Juvenile_Giraffe_-_walking_-_Malawi_-_2018_Aug.webm",
+      "rights_ref": "https://commons.wikimedia.org/wiki/File:Juvenile_Giraffe_-_walking_-_Malawi_-_2018_Aug.webm",
+      "stream_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Juvenile_Giraffe_-_walking_-_Malawi_-_2018_Aug.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime_type": "video/webm",
+      "poster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Juvenile_Giraffe_-_walking_-_Malawi_-_2018_Aug.webm/960px-seek%3D0-Juvenile_Giraffe_-_walking_-_Malawi_-_2018_Aug.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "poster_kind": "first_frame",
+      "poster_rights_status": "verified",
+      "rights_status": "verified",
+      "authority": "open_license",
+      "audio_rights": "silent",
+      "credit": "Nesnad / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "verified_at": "2026-12-30T10:14:00Z",
+      "title": "Juvenile giraffe in Malawi",
+      "categories": [
+        "wildlife"
+      ]
+    },
+    {
+      "id": "demo-chameleon",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chameleon_in_malawi_2018-6.webm",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Chameleon_in_malawi_2018-6.webm",
+      "rights_ref": "https://commons.wikimedia.org/wiki/File:Chameleon_in_malawi_2018-6.webm",
+      "stream_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Chameleon_in_malawi_2018-6.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime_type": "video/webm",
+      "poster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Chameleon_in_malawi_2018-6.webm/330px-seek%3D0-Chameleon_in_malawi_2018-6.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "poster_kind": "first_frame",
+      "poster_rights_status": "verified",
+      "rights_status": "verified",
+      "authority": "open_license",
+      "audio_rights": "silent",
+      "credit": "Nesnad / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "verified_at": "2026-12-30T10:14:00Z",
+      "title": "Chameleon in Malawi",
+      "categories": [
+        "wildlife"
+      ]
+    }
+  ]
 }
