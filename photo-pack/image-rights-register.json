@@ -3900,15 +3900,6 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/9/92/Widdringtonia_whytei_Mulanje_Malawi.jpg",
-      "references": [
-        "flora.html:figure:6:image:1",
-        "index.html:fmAreaEditorialV4:mount-mulanje.photoSources.7"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
       "asset_key": "https://upload.wikimedia.org/wikipedia/commons/9/93/John_Chilembwe.jpg",
       "references": [
         "extraordinary-stories/index.html:figure:36:image:1",
@@ -5047,11 +5038,11 @@
   "unparsed_maps": [],
   "record_count": 2544,
   "counts_by_state": {
-    "REVIEW_REQUIRED": 680,
-    "RECORDED_LICENCE_RECHECK_TERMS": 899,
-    "RESTRICTED_REVIEW": 5,
+    "ACQUISITION_CANDIDATE_RECHECK": 820,
     "OWNER_ARCHIVE_RELEASE_RECORDED": 140,
-    "ACQUISITION_CANDIDATE_RECHECK": 820
+    "RECORDED_LICENCE_RECHECK_TERMS": 900,
+    "RESTRICTED_REVIEW": 5,
+    "REVIEW_REQUIRED": 679
   },
   "records": [
     {
@@ -10358,10 +10349,10 @@
     },
     {
       "reference": "flora.html:figure:13:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Pterocarpus_angolensis_20D_2954.jpg",
-      "title": "Pterocarpus angolensis 20D 2954",
-      "credit": "Developing and mature pods · South Africa · SAplants · CC BY-SA 4.0 · Original",
-      "source": "https://commons.wikimedia.org/wiki/File:Pterocarpus_angolensis_20D_2954.jpg",
+      "asset": "/assets/images/quality-first/field-flora-432069263.webp",
+      "title": "African teak, seed pods · Pterocarpus angolensis · Malawi, 2024-09-04",
+      "credit": "African teak, seed pods · Pterocarpus angolensis · Malawi, 2024-09-04 · Tony Rebelo / iNaturalist · CC BY-SA 4.0 · Resized WebP · Original observation",
+      "source": "https://www.inaturalist.org/observations/242360893",
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "modifications": "",
@@ -10369,17 +10360,17 @@
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "all_caption_links": [
         "https://creativecommons.org/licenses/by-sa/4.0/",
-        "https://commons.wikimedia.org/wiki/File:Pterocarpus_angolensis_20D_2954.jpg"
+        "https://www.inaturalist.org/observations/242360893"
       ],
       "alternate_asset": "",
       "figure_id": ""
     },
     {
       "reference": "flora.html:figure:15:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/b/be/Encephalartos_gratus_specimen.jpg",
-      "title": "Species reference, cultivated specimen: Encephalartos gratus specimen.jpg",
-      "credit": "Species reference, cultivated specimen · KATHERINE WAGNER-REISS · CC BY-SA 4.0 · Original",
-      "source": "https://commons.wikimedia.org/wiki/File:Encephalartos_gratus_specimen.jpg",
+      "asset": "/assets/images/quality-first/field-flora-432045462.webp",
+      "title": "Mulanje cycad · Encephalartos gratus · Malawi, 2024-09-03",
+      "credit": "Mulanje cycad · Encephalartos gratus · Malawi, 2024-09-03 · Tony Rebelo / iNaturalist · CC BY-SA 4.0 · Resized WebP · Original observation",
+      "source": "https://www.inaturalist.org/observations/242349167",
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "modifications": "",
@@ -10387,7 +10378,7 @@
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "all_caption_links": [
         "https://creativecommons.org/licenses/by-sa/4.0/",
-        "https://commons.wikimedia.org/wiki/File:Encephalartos_gratus_specimen.jpg"
+        "https://www.inaturalist.org/observations/242349167"
       ],
       "alternate_asset": "",
       "figure_id": ""
@@ -10483,36 +10474,36 @@
     },
     {
       "reference": "flora.html:figure:20:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Adenium_multiflorum.jpg",
-      "title": "Adenium multiflorum",
-      "credit": "Species reference · Hans Hillewaert · CC BY-SA 3.0 · Original",
-      "source": "https://commons.wikimedia.org/wiki/File:Adenium_multiflorum.jpg",
-      "licence": "CC BY-SA 3.0",
-      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "asset": "/assets/images/quality-first/field-flora-57607136.webp",
+      "title": "Impala lily flower · Adenium multiflorum · Malawi, 2019-08-11",
+      "credit": "Impala lily flower · Adenium multiflorum · Malawi, 2019-08-11 · Klaus Wehrlin (iNaturalist uploader) · CC0 1.0 · Resized WebP · Original observation",
+      "source": "https://www.inaturalist.org/observations/36443753",
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "modifications": "",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "all_caption_links": [
-        "https://creativecommons.org/licenses/by-sa/3.0/",
-        "https://commons.wikimedia.org/wiki/File:Adenium_multiflorum.jpg"
+        "https://creativecommons.org/publicdomain/zero/1.0/",
+        "https://www.inaturalist.org/observations/36443753"
       ],
       "alternate_asset": "",
       "figure_id": ""
     },
     {
       "reference": "flora.html:figure:21:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Gloriosa_superba_en_fleur.jpg",
-      "title": "Species reference, outside Malawi: Gloriosa superba en fleur.jpg",
-      "credit": "Species reference, outside Malawi · Farid AMADOU BAHLEMAN · CC BY-SA 4.0 · Original",
-      "source": "https://commons.wikimedia.org/wiki/File:Gloriosa_superba_en_fleur.jpg",
-      "licence": "CC BY-SA 4.0",
-      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "asset": "/assets/images/quality-first/field-flora-79315923.webp",
+      "title": "Flame lily flower · Gloriosa superba · Malawi, 1965-03-15",
+      "credit": "Flame lily flower · Gloriosa superba · Malawi, 1965-03-15 · William Stephens / iNaturalist · CC BY 4.0 · Resized WebP · Original observation",
+      "source": "https://www.inaturalist.org/observations/49956862",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
       "modifications": "",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "all_caption_links": [
-        "https://creativecommons.org/licenses/by-sa/4.0/",
-        "https://commons.wikimedia.org/wiki/File:Gloriosa_superba_en_fleur.jpg"
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://www.inaturalist.org/observations/49956862"
       ],
       "alternate_asset": "",
       "figure_id": ""
@@ -10697,18 +10688,18 @@
     },
     {
       "reference": "flora.html:figure:31:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Uapaca_kirkiana_%284732308006%29.jpg",
-      "title": "Species reference: Uapaca kirkiana (4732308006).jpg",
-      "credit": "Species reference · Ton Rulkens · CC BY-SA 2.0 · Original",
-      "source": "https://commons.wikimedia.org/wiki/File:Uapaca_kirkiana_%284732308006%29.jpg",
-      "licence": "CC BY-SA 2.0",
-      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "asset": "/assets/images/quality-first/field-flora-432079398.webp",
+      "title": "Masuku foliage · Uapaca kirkiana · Malawi, 2024-09-04",
+      "credit": "Masuku foliage · Uapaca kirkiana · Malawi, 2024-09-04 · Tony Rebelo / iNaturalist · CC BY-SA 4.0 · Resized WebP · Original observation",
+      "source": "https://www.inaturalist.org/observations/242372745",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "modifications": "",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "all_caption_links": [
-        "https://creativecommons.org/licenses/by-sa/2.0/",
-        "https://commons.wikimedia.org/wiki/File:Uapaca_kirkiana_%284732308006%29.jpg"
+        "https://creativecommons.org/licenses/by-sa/4.0/",
+        "https://www.inaturalist.org/observations/242372745"
       ],
       "alternate_asset": "",
       "figure_id": ""
@@ -11416,17 +11407,18 @@
     },
     {
       "reference": "flora.html:figure:6:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/9/92/Widdringtonia_whytei_Mulanje_Malawi.jpg",
-      "title": "Living Mulanje cedar · Malawi · archival photograph",
-      "credit": "Living Mulanje cedar · Malawi · archival photograph · Rights not individually verified · Wikimedia Commons / original",
-      "source": "https://commons.wikimedia.org/wiki/File:Widdringtonia_whytei_Mulanje_Malawi.jpg",
-      "licence": "",
-      "licence_url": "",
+      "asset": "/assets/images/quality-first/field-flora-433054282.webp",
+      "title": "Living Mulanje cedar · Widdringtonia whytei · Malawi, 2024-09-05",
+      "credit": "Living Mulanje cedar · Widdringtonia whytei · Malawi, 2024-09-05 · Tony Rebelo / iNaturalist · CC BY-SA 4.0 · Resized WebP · Original observation",
+      "source": "https://www.inaturalist.org/observations/242901369",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "modifications": "",
-      "rights_state": "REVIEW_REQUIRED",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "all_caption_links": [
-        "https://commons.wikimedia.org/wiki/File:Widdringtonia_whytei_Mulanje_Malawi.jpg"
+        "https://creativecommons.org/licenses/by-sa/4.0/",
+        "https://www.inaturalist.org/observations/242901369"
       ],
       "alternate_asset": "",
       "figure_id": ""
@@ -11451,36 +11443,36 @@
     },
     {
       "reference": "flora.html:figure:8:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/1/14/Kigelia-Africana-Fruit.JPG",
-      "title": "Species reference, Tanzania: Kigelia-Africana-Fruit.JPG",
-      "credit": "Species reference, Tanzania · Bjørn Christian Tørrissen · CC BY-SA 3.0 · Original",
-      "source": "https://commons.wikimedia.org/wiki/File:Kigelia-Africana-Fruit.JPG",
-      "licence": "CC BY-SA 3.0",
-      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "asset": "/assets/images/quality-first/field-flora-75336554.webp",
+      "title": "Sausage tree · Kigelia africana · Malawi, 2009-11-14",
+      "credit": "Sausage tree · Kigelia africana · Malawi, 2009-11-14 · Simon Tonge (iNaturalist uploader) · CC0 1.0 · Resized WebP · Original observation",
+      "source": "https://www.inaturalist.org/observations/47497889",
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "modifications": "",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "all_caption_links": [
-        "https://creativecommons.org/licenses/by-sa/3.0/",
-        "https://commons.wikimedia.org/wiki/File:Kigelia-Africana-Fruit.JPG"
+        "https://creativecommons.org/publicdomain/zero/1.0/",
+        "https://www.inaturalist.org/observations/47497889"
       ],
       "alternate_asset": "",
       "figure_id": ""
     },
     {
       "reference": "flora.html:figure:9:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Mopane_seed_and_leaves.JPG",
-      "title": "Species reference, Namibia: Mopane seed and leaves.JPG",
-      "credit": "Species reference, Namibia · falcodigiada · CC BY 4.0 · Original",
-      "source": "https://commons.wikimedia.org/wiki/File:Mopane_seed_and_leaves.JPG",
-      "licence": "CC BY 4.0",
-      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "asset": "/assets/images/quality-first/field-flora-612164590.webp",
+      "title": "Mopane leaves · Colophospermum mopane · Malawi, 2026-01-31",
+      "credit": "Mopane leaves · Colophospermum mopane · Malawi, 2026-01-31 · Andy Wallace (iNaturalist uploader) · CC0 1.0 · Resized WebP · Original observation",
+      "source": "https://www.inaturalist.org/observations/336823535",
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "modifications": "",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "all_caption_links": [
-        "https://creativecommons.org/licenses/by/4.0/",
-        "https://commons.wikimedia.org/wiki/File:Mopane_seed_and_leaves.JPG"
+        "https://creativecommons.org/publicdomain/zero/1.0/",
+        "https://www.inaturalist.org/observations/336823535"
       ],
       "alternate_asset": "",
       "figure_id": ""
