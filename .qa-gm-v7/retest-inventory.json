@@ -62,5 +62,27 @@
     "priorPhotos": 33,
     "docTitle": "Liwonde & Shire River. | Feel Malawi",
     "forbidNewAsset": "assets/images/quality-first/makuzi-beach-2012-chris-freiburg-cc-by.jpg"
+  },
+  {
+    "i": 6,
+    "route": "deep-time/",
+    "title": "Before timehad a name.",
+    "type": "true",
+    "priorPhotos": 21,
+    "docTitle": "Deep Time — Feel Malawi",
+    "staticImages": [
+      {
+        "asset": "assets/images/quality-first/deep-time-viphya-barge-2005.webp",
+        "source": "https://sd.copernicus.org/articles/2/17/2006/"
+      },
+      {
+        "asset": "assets/images/quality-first/deep-time-mulanje-landsat8-usgs.webp",
+        "source": "https://www.usgs.gov/media/images/mulanje-massif"
+      },
+      {
+        "asset": "assets/images/quality-first/deep-time-kangankunde-chikanda-2019.webp",
+        "source": "https://www.mdpi.com/2075-163X/9/7/442"
+      }
+    ]
   }
 ]
