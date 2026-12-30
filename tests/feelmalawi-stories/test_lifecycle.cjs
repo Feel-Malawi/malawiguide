@@ -196,6 +196,11 @@ test("Hybrid V9 accepts only exact signed unexpired original cover, including li
  const tiles=x.doc.root.querySelectorAll(".fm-gallery-tile");
  assert.equal(tiles[0].querySelector("img").getAttribute("src"),null);
  x.consent(true);assert.equal(tiles[0].querySelector("img").getAttribute("src"),poster);
+ assert.equal(tiles[0].querySelector("img").loading,"eager");
+ assert.equal(tiles[0].querySelector("img").hidden,false);
+ tiles[0].querySelector("img").naturalWidth=640;
+ tiles[0].querySelector("img").fire("load");
+ assert.ok(tiles[0].querySelector("button").className.includes("fm-gallery-has-preview"));
  assert.equal(tiles[1].querySelector("img").getAttribute("src"),null);
  tiles[0].querySelector("button").fire("click");
  assert.ok(x.doc.root.querySelector(".fm-gallery-source-only"));

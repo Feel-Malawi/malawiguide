@@ -264,7 +264,7 @@
         const n=current+(wheelDelta>0?1:-1);
         wheelDelta=0;wheelLast=now;choose(n);
       }
-      for(const surface of [railLeft,railRight,top,controls]){
+      for(const surface of [railLeft,railRight,top,controls,slot]){
         surface.addEventListener("wheel",scrollVideo,{passive:false});
         let start=null;
         surface.addEventListener("touchstart",e=>{if(e.touches.length===1)start={x:e.touches[0].clientX,y:e.touches[0].clientY};},{passive:true});
@@ -283,7 +283,12 @@
         more.hidden=!show||shown>=result.length;empty.hidden=!show||result.length>0;
         for(const c of cards){
           if(c.item.thumbnail_url&&(!c.item.preview_expires||c.item.preview_expires>Date.now())&&permitted&&!c.failed){
-            if(!c.img.getAttribute("src"))c.img.setAttribute("src",c.item.thumbnail_url);
+            if(!c.img.getAttribute("src")){
+              // Lazy + display:none never starts loading in Chrome/Safari.
+              // Keep the image laid out but invisible until the load event.
+              c.img.hidden=false;
+              c.img.setAttribute("src",c.item.thumbnail_url);
+            }
           }else{c.img.removeAttribute("src");c.img.hidden=true;c.tile.classList.remove("fm-gallery-has-preview");c.tile.classList.add("fm-gallery-no-preview");}
         }
         if(!show&&current>=0)dismiss();
@@ -304,12 +309,12 @@
           tile.type="button";
           tile.className="fm-gallery-tile-action";
           tile.setAttribute("aria-label",(linkOnly?"View original source: ":"Open video: ")+label(item)+(item.preview_credit?" — cover: "+item.preview_credit:"")+(item.thumbnail_url?"":" — preview unavailable"));
-          const img=node("img");img.hidden=true;img.alt="";img.loading="lazy";img.referrerPolicy="no-referrer";if(item.preview_credit)img.title="Original share cover · "+item.preview_credit;
+          const img=node("img");img.hidden=true;img.alt="";img.loading="eager";img.decoding="async";img.referrerPolicy="no-referrer";if(item.preview_credit)img.title="Original share cover · "+item.preview_credit;
           const glyph=node("span",linkOnly?"↗":"▶");glyph.className="fm-gallery-tile-glyph";glyph.setAttribute("aria-hidden","true");
           const caption=node("span",label(item));caption.className="fm-gallery-tile-label";
           const card={item,img,tile,failed:false};
           tile.classList.add("fm-gallery-no-preview");
-          img.addEventListener("load",()=>{if(mediaAllowed()&&img.getAttribute("src")){img.hidden=false;tile.classList.add("fm-gallery-has-preview");tile.classList.remove("fm-gallery-no-preview");}});
+          img.addEventListener("load",()=>{if(mediaAllowed()&&img.getAttribute("src")&&img.naturalWidth>0){img.hidden=false;tile.classList.add("fm-gallery-has-preview");tile.classList.remove("fm-gallery-no-preview");}});
           img.addEventListener("error",()=>{card.failed=true;img.hidden=true;tile.classList.remove("fm-gallery-has-preview");tile.classList.add("fm-gallery-no-preview");});
           tile.append(img,glyph,caption);article.append(tile);stream.append(article);cards.push(card);
           tile.addEventListener("click",()=>open(item,tile));
