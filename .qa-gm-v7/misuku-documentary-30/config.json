@@ -1,0 +1,35 @@
+{
+  "mode": "candidate",
+  "liveHashes": {
+    "index.html": "10985e3c35982e7a94fa84c20cf8ee5a35730bd3",
+    "assets/brand/subpage-ui.js": "01457f6baa84c75391f520df79bee8eca146bbb2",
+    "assets/brand/subpage-ui.css": "88f7c16eead43d377f5f354dbb8b0d56100aeb88"
+  },
+  "candidateSHA": "d7ca96b94a3137151717bead8914638b7c0eef53",
+  "patches": [
+    [
+      "\"Misuku Hills\":{\"sources\":[\"https://visitmalawi.mw/northern-region/\",\"https://visitmalawi.mw/northern-region/\",\"https://www.bradtguides.com/destinations/africa-travel-guides/malawi/\",\"https://misuku-eco-lodge.org/about.php\",\"https://malawiplus.com/misukuhills/\"]",
+      "\"Misuku Hills\":{\"sources\":[\"https://visitmalawi.mw/northern-region/\",\"https://www.keybiodiversityareas.org/en/site/factsheet/6663\",\"https://www.bradtguides.com/destinations/africa-travel-guides/malawi/\",\"https://misuku-eco-lodge.org/about.php\",\"https://malawiplus.com/misukuhills/\",\"https://www.malawiflora.com/speciesdata/utilities/utility-location-query.php?location_id=214\"]"
+    ],
+    [
+      "\"Mwabvi Wildlife Reserve\":{\"sources\":[\"https://www.malawitourism.com/regions/south-malawi/mwabvi-wildlife-reserve/\",\"https://www.malawitourism.com/regions/south-malawi/mwabvi-wildlife-reserve/\",\"https://www.malawitourism.com/regions/south-malawi/lower-shire-valley/\"]",
+      "\"Mwabvi Wildlife Reserve\":{\"sources\":[\"https://www.malawitourism.com/regions/south-malawi/mwabvi-wildlife-reserve/\",\"https://malawi-national-key-biodiversity-area-resource-rcmrd.hub.arcgis.com/maps/rcmrd%3A%3Amwabvi-wildlife-reserve-1/about\",\"https://www.malawitourism.com/regions/south-malawi/lower-shire-valley/\",\"https://www.malawiflora.com/speciesdata/utilities/utility-location-query.php?location_id=191\"]"
+    ],
+    [
+      "const fmAreaQualityPhotosV3={",
+      "const fmAreaQualityPhotosV3={\"misuku-hills\":[{\"id\":\"misuku-chikutu-forest-goods-figure5\",\"entity\":\"misuku-hills\",\"author\":\"C. Coutts, T. Holmes & A. Jackson (article authors; individual photographers not identified)\",\"title\":\"Forest foods documented in Chikutu, Misuku Hills \u00b7 field study published 2019; Figure 5: nut, mushroom and wild avocado\",\"source\":\"https://www.researchgate.net/figure/Selected-forest-goods-in-Chikutu-a-Ndilolo-cashew-like-nut-b-Chiwowa-mushroom_fig5_337449362\",\"download\":\"https://www.researchgate.net/publication/337449362/figure/fig5/AS:11431281386512681@1745071203203/Selected-forest-goods-in-Chikutu-a-Ndilolo-cashew-like-nut-b-Chiwowa-mushroom.tif\",\"license\":\"CC BY 4.0\",\"licenseUrl\":\"https://creativecommons.org/licenses/by/4.0/\",\"deliveredDimensions\":[850,271],\"file\":\"misuku-chikutu-fieldwork-figure5-2019-cc-by.png\",\"width\":850,\"height\":271,\"sha256\":\"928e1d349fc7c961f421dfd21c8f55906893885526fc7778e7744381e31c9681\",\"bytes\":421635,\"url\":\"assets/images/quality-first/misuku-chikutu-fieldwork-figure5-2019-cc-by.png\",\"modification\":\"Uncropped published figure rendition (850 \u00d7 271 px); individual photograph dates not independently established\",\"sourceDescription\":\"Figure 5, Coutts, Holmes and Jackson, Forestry Policy, Conservation Activities, and Ecosystem Services in the Remote Misuku Hills of Malawi, Forests 10(12), 1056 (2019), DOI 10.3390/f10121056. Crossref confirms publication CC BY 4.0; source page and visual rendition verified. Documentary detail, not a landscape photograph. Source rendition bytes, not original camera files.\",\"publication_state\":\"APPROVED_FOR_RELEASE\"}],"
+    ]
+  ],
+  "asset": "assets/images/quality-first/misuku-chikutu-fieldwork-figure5-2019-cc-by.png",
+  "assetSHA256": "928e1d349fc7c961f421dfd21c8f55906893885526fc7778e7744381e31c9681",
+  "routes": {
+    "misuku-hills": [
+      "https://www.keybiodiversityareas.org/en/site/factsheet/6663",
+      "https://www.malawiflora.com/speciesdata/utilities/utility-location-query.php?location_id=214"
+    ],
+    "mwabvi-wildlife-reserve": [
+      "https://malawi-national-key-biodiversity-area-resource-rcmrd.hub.arcgis.com/maps/rcmrd%3A%3Amwabvi-wildlife-reserve-1/about",
+      "https://www.malawiflora.com/speciesdata/utilities/utility-location-query.php?location_id=191"
+    ]
+  }
+}
