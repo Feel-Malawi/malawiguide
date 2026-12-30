@@ -217,6 +217,13 @@ def modern_collection_rows(payload):
 
 def probe(source, taxonomy):
     known={x["label"].casefold():x["id"] for x in taxonomy["categories"]}
+    # Meta Saved collections on 30 Dec used the explicit MA/ namespace for
+    # macroareas. Resolve only exact taxonomy matches, never infer a destination
+    # from captions or arbitrary prefixes, and never broaden a held route.
+    held=set(taxonomy.get("held_routes",[]))
+    for c in taxonomy["categories"]:
+        if c.get("group")=="macroarea" and not held.intersection(c.get("routes",[])):
+            known["ma/"+c["label"].casefold()]=c["id"]
     candidates={}
     owner_evidence={}
     files=[]
