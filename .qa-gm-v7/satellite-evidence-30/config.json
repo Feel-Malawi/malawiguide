@@ -1,32 +1,46 @@
 {
   "mode": "live",
   "liveHashes": {
-    "index.html": "959eff6fd40479c36a2159526a23c0b1f1b746aa",
+    "index.html": "e05a09ab6b16d3c7b92bae0b6205506350e2c4f1",
     "assets/brand/subpage-ui.js": "01457f6baa84c75391f520df79bee8eca146bbb2",
-    "assets/brand/subpage-ui.css": "88f7c16eead43d377f5f354dbb8b0d56100aeb88"
+    "assets/brand/subpage-ui.css": "88f7c16eead43d377f5f354dbb8b0d56100aeb88",
+    "photo-pack/image-rights-register.json": "c7a5b2e6aaf3e583203db38df54ce82d81442fc3"
   },
-  "candidateSHA": "959eff6fd40479c36a2159526a23c0b1f1b746aa",
+  "candidateSHA": "e05a09ab6b16d3c7b92bae0b6205506350e2c4f1",
   "patches": [],
   "assets": {
-    "misuku-hills": {
-      "asset": "assets/images/quality-first/misuku-sentinel-true-colour-2026-09-17.jpg",
-      "sha": "a624de2f8a618b25289d91b67846ef2bd222c11f9a3cf8c9d40f44c8a42eee88",
-      "width": 1450,
-      "height": 1287,
-      "filename": "misuku-sentinel-true-colour-2026-09-17.jpg",
-      "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_36LWQ_20260917_0_L2A",
-      "licence": "https://cds.climate.copernicus.eu/licences/ec-sentinel",
-      "title": "Misuku Hills area and surrounding landscape \u00b7 Sentinel-2 true-colour satellite imagery, 2026-09-17 \u00b7 not ground-level photography or mapped protected-area boundary"
+    "mwabvi-forest": {
+      "route": "mwabvi-wildlife-reserve",
+      "asset": "assets/images/quality-first/mwabvi-forest-2018-kakna-cc-by-sa.jpg",
+      "sha": "3a70055c5c65e5222d0838c0995ac54dca9a4a75037cfd392eec25c5024a364e",
+      "width": 1024,
+      "height": 768,
+      "source": "https://www.flickr.com/photos/kakna/39850322985/",
+      "licence": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "credit": "kakna's world",
+      "context": "archival field photograph"
     },
-    "mwabvi-wildlife-reserve": {
-      "asset": "assets/images/quality-first/mwabvi-sentinel-true-colour-2026-09-16.jpg",
-      "sha": "04e62072d2232b9c29d42e68aaf6ae179db8eed2d49566ec6589857699ad2358",
+    "mwabvi-walk": {
+      "route": "mwabvi-wildlife-reserve",
+      "asset": "assets/images/quality-first/mwabvi-walk-2018-kakna-cc-by-sa.jpg",
+      "sha": "9c71c93d3a1d6387d39ca504998c6d6619de276a0e0258cd5f6c9878dc3053df",
+      "width": 1024,
+      "height": 768,
+      "source": "https://www.flickr.com/photos/kakna/40702603392/",
+      "licence": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "credit": "kakna's world",
+      "context": "archival field photograph"
+    },
+    "misuku-specimen": {
+      "route": "misuku-hills",
+      "asset": "assets/images/quality-first/misuku-polyptychus-marshalli-nhm-cc-by.jpg",
+      "sha": "16ce7a1164707a76958891dc4a955e243db14d7b39e5b85be2cf23dd4cfbb89e",
       "width": 1600,
-      "height": 1610,
-      "filename": "mwabvi-sentinel-true-colour-2026-09-16.jpg",
-      "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_36KYG_20260916_0_L2A",
-      "licence": "https://cds.climate.copernicus.eu/licences/ec-sentinel",
-      "title": "Mwabvi Wildlife Reserve area and surrounding landscape \u00b7 Sentinel-2 true-colour satellite imagery, 2026-09-16 \u00b7 not ground-level photography or mapped protected-area boundary"
+      "height": 1067,
+      "source": "https://commons.wikimedia.org/wiki/File:Polyptychus_marshalli,_male,_upperside._Malawi,_N.,_Misuku_Hills.jpg",
+      "licence": "https://creativecommons.org/licenses/by/3.0/",
+      "credit": "The Trustees of the Natural History Museum, London",
+      "context": "not a field photograph"
     }
   }
 }
