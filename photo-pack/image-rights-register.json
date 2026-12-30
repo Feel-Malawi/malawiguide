@@ -5037,10 +5037,10 @@
     "Rights requests and personal contact data must never be written to this public repository"
   ],
   "unparsed_maps": [],
-  "record_count": 2541,
+  "record_count": 2544,
   "counts_by_state": {
     "REVIEW_REQUIRED": 680,
-    "RECORDED_LICENCE_RECHECK_TERMS": 896,
+    "RECORDED_LICENCE_RECHECK_TERMS": 899,
     "RESTRICTED_REVIEW": 5,
     "OWNER_ARCHIVE_RELEASE_RECORDED": 140,
     "ACQUISITION_CANDIDATE_RECHECK": 820
@@ -22237,6 +22237,21 @@
       "declared_sha256": "a624de2f8a618b25289d91b67846ef2bd222c11f9a3cf8c9d40f44c8a42eee88"
     },
     {
+      "reference": "index.html:fmAreaQualityPhotosV3:misuku-hills.2",
+      "asset": "assets/images/quality-first/misuku-polyptychus-marshalli-nhm-cc-by.jpg",
+      "title": "Polyptychus marshalli, male · museum specimen from Misuku Hills, northern Malawi · not a field photograph",
+      "credit": "The Trustees of the Natural History Museum, London",
+      "source": "https://commons.wikimedia.org/wiki/File:Polyptychus_marshalli,_male,_upperside._Malawi,_N.,_Misuku_Hills.jpg",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "Original published museum specimen photograph (file published 2017; specimen collection date not verified). Location and licence verified from Commons source. Unmodified original file; display crop only.",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Primary source licence, attribution and exact described location checked; original file bytes verified",
+      "mobile_variant": "",
+      "original_asset": "https://upload.wikimedia.org/wikipedia/commons/1/13/Polyptychus_marshalli%2C_male%2C_upperside._Malawi%2C_N.%2C_Misuku_Hills.jpg",
+      "declared_sha256": "16ce7a1164707a76958891dc4a955e243db14d7b39e5b85be2cf23dd4cfbb89e"
+    },
+    {
       "reference": "index.html:fmAreaQualityPhotosV3:mount-mulanje.0",
       "asset": "assets/images/quality-first/area-1-50fa2ea77f12.webp",
       "title": "Forest at Mount Mulanje (2014)",
@@ -22268,6 +22283,36 @@
     },
     {
       "reference": "index.html:fmAreaQualityPhotosV3:mwabvi-wildlife-reserve.0",
+      "asset": "assets/images/quality-first/mwabvi-forest-2018-kakna-cc-by-sa.jpg",
+      "title": "Mwabvi woodland, 4 March 2018 · archival field photograph",
+      "credit": "kakna's world",
+      "source": "https://www.flickr.com/photos/kakna/39850322985/",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "Original Flickr published photograph; date, named reserve and licence identified on photographer’s page. 1024px published rendition, unmodified file; display crop only.",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Primary source licence, attribution and exact described location checked; original file bytes verified",
+      "mobile_variant": "",
+      "original_asset": "https://live.staticflickr.com/4780/39850322985_b344f084ce_b.jpg",
+      "declared_sha256": "3a70055c5c65e5222d0838c0995ac54dca9a4a75037cfd392eec25c5024a364e"
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:mwabvi-wildlife-reserve.1",
+      "asset": "assets/images/quality-first/mwabvi-walk-2018-kakna-cc-by-sa.jpg",
+      "title": "Walking through Mwabvi grassland, 4 March 2018 · archival field photograph",
+      "credit": "kakna's world",
+      "source": "https://www.flickr.com/photos/kakna/40702603392/",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "Original Flickr published photograph; date, named reserve and licence identified on photographer’s page. 1024px published rendition, unmodified file; display crop only.",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Primary source licence, attribution and exact described location checked; original file bytes verified",
+      "mobile_variant": "",
+      "original_asset": "https://live.staticflickr.com/4802/40702603392_d5ef003172_b.jpg",
+      "declared_sha256": "9c71c93d3a1d6387d39ca504998c6d6619de276a0e0258cd5f6c9878dc3053df"
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:mwabvi-wildlife-reserve.2",
       "asset": "assets/images/quality-first/mwabvi-sentinel-true-colour-2026-09-16.jpg",
       "title": "Mwabvi Wildlife Reserve area and surrounding landscape · Sentinel-2 true-colour satellite imagery, 2026-09-16 · not ground-level photography or mapped protected-area boundary",
       "credit": "Contains modified Copernicus Sentinel data [2026]",
@@ -41415,3 +41460,4 @@
     }
   ]
 }
+
