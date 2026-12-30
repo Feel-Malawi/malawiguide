@@ -1,88 +1,84 @@
 [
   {
     "i": 0,
-    "route": "#/place/makuzi-beach-lodge",
-    "title": "Makuzi Beach Lodge",
-    "type": "accommodation",
-    "priorPhotos": 2,
-    "docTitle": "Makuzi Beach Lodge | Feel Malawi",
-    "expectedText": "The operator distinguishes standard and superior chalets, a two-bedroom family cottage, a self-catering cottage and a lakeside campsite",
-    "expectedSource": "https://www.makuzibeachlodge.com/chalets",
-    "staticImages": [
-      {
-        "asset": "assets/images/quality-first/makuzi-beach-2012-chris-freiburg-cc-by.jpg",
-        "source": "https://www.flickr.com/photos/10419171@N02/7997008092",
-        "galleryPhoto": true
-      }
-    ]
+    "route": "#/essentials",
+    "title": "Know before you go",
+    "type": "service",
+    "priorPhotos": 1,
+    "docTitle": "Know before you go | Feel Malawi",
+    "forbidOldDomain": "misuku-eco-lodge.org"
   },
   {
     "i": 1,
-    "route": "#/place/mvuu-camp",
-    "title": "Mvuu Camp",
-    "type": "accommodation",
-    "priorPhotos": 2,
-    "docTitle": "Mvuu Camp | Feel Malawi",
-    "expectedText": "Central African Wilderness Safaris describes riverside chalets and communal dining areas at Mvuu Camp, including a two-bedroom family chalet in its accommodation information",
-    "expectedSource": "https://cawsmw.com/places/liwonde-national-park/mvuu-camp/",
-    "forbidNewAsset": "assets/images/quality-first/makuzi-beach-2012-chris-freiburg-cc-by.jpg"
-  },
-  {
-    "i": 2,
     "route": "#/area/cape-maclear-mangochi",
     "title": "Cape Maclear & Mangochi.",
     "type": "locked",
     "priorPhotos": 9,
-    "docTitle": "Cape Maclear & Mangochi. | Feel Malawi",
-    "forbidNewAsset": "assets/images/quality-first/makuzi-beach-2012-chris-freiburg-cc-by.jpg"
+    "docTitle": "Cape Maclear & Mangochi. | Feel Malawi"
+  },
+  {
+    "i": 2,
+    "route": "#/place/misuku-hills",
+    "title": "Misuku Hills.",
+    "type": "destination",
+    "priorPhotos": 2,
+    "docTitle": "Misuku Hills. | Feel Malawi",
+    "researchCheck": [
+      "The previously listed eco-lodge website is no longer an operational property source",
+      "https://www.keybiodiversityareas.org/en/site/factsheet/6663"
+    ],
+    "forbidOldDomain": "misuku-eco-lodge.org"
   },
   {
     "i": 3,
+    "route": "#/place/dedza-pottery",
+    "title": "Dedza Pottery.",
+    "type": "destination",
+    "priorPhotos": 3,
+    "docTitle": "Dedza Pottery. | Feel Malawi",
+    "researchCheck": [
+      "The pottery offers a guided factory visit",
+      "https://www.dedza-pottery.com/pottery-factory-tour"
+    ]
+  },
+  {
+    "i": 4,
+    "route": "#/place/elephant-marsh",
+    "title": "Elephant Marsh.",
+    "type": "destination",
+    "priorPhotos": 4,
+    "docTitle": "Elephant Marsh. | Feel Malawi",
+    "researchCheck": [
+      "Ramsar site 2308 was designated in 2017",
+      "https://rsis.ramsar.org/RISapp/files/RISrep/MW2308RIS_1707_en.pdf"
+    ]
+  },
+  {
+    "i": 5,
+    "route": "#/place/mwabvi-wildlife-reserve",
+    "title": "Mwabvi Wildlife Reserve.",
+    "type": "destination",
+    "priorPhotos": 1,
+    "docTitle": "Mwabvi Wildlife Reserve. | Feel Malawi",
+    "researchCheck": [
+      "The organisation describes restoration as a philanthropic investment opportunity",
+      "https://rewildingafrica.org.uk/investments/mwabvi-national-park-southern-malawi/"
+    ]
+  },
+  {
+    "i": 6,
     "route": "",
     "title": "Malawi | Feel Malawi",
     "type": "locked",
     "priorPhotos": 58,
-    "docTitle": "Malawi | Feel Malawi",
-    "forbidNewAsset": "assets/images/quality-first/makuzi-beach-2012-chris-freiburg-cc-by.jpg"
+    "docTitle": "Malawi | Feel Malawi"
   },
   {
-    "i": 4,
+    "i": 7,
     "route": "#/place/likoma-island",
     "title": "Likoma & Chizumulu.",
     "type": "locked",
     "priorPhotos": 149,
-    "docTitle": "Likoma & Chizumulu. | Feel Malawi",
-    "forbidNewAsset": "assets/images/quality-first/makuzi-beach-2012-chris-freiburg-cc-by.jpg"
-  },
-  {
-    "i": 5,
-    "route": "#/place/liwonde-national-park",
-    "title": "Liwonde & Shire River.",
-    "type": "locked",
-    "priorPhotos": 33,
-    "docTitle": "Liwonde & Shire River. | Feel Malawi",
-    "forbidNewAsset": "assets/images/quality-first/makuzi-beach-2012-chris-freiburg-cc-by.jpg"
-  },
-  {
-    "i": 6,
-    "route": "deep-time/",
-    "title": "Before timehad a name.",
-    "type": "true",
-    "priorPhotos": 21,
-    "docTitle": "Deep Time — Feel Malawi",
-    "staticImages": [
-      {
-        "asset": "assets/images/quality-first/deep-time-viphya-barge-2005.webp",
-        "source": "https://sd.copernicus.org/articles/2/17/2006/"
-      },
-      {
-        "asset": "assets/images/quality-first/deep-time-mulanje-landsat8-usgs.webp",
-        "source": "https://www.usgs.gov/media/images/mulanje-massif"
-      },
-      {
-        "asset": "assets/images/quality-first/deep-time-kangankunde-chikanda-2019.webp",
-        "source": "https://www.mdpi.com/2075-163X/9/7/442"
-      }
-    ]
+    "docTitle": "Likoma & Chizumulu. | Feel Malawi"
   }
 ]
