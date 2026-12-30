@@ -1,61 +1,5 @@
 [
   {
-    "i": 2,
-    "route": "taste.html",
-    "title": "A taste of Malawi.",
-    "type": "true",
-    "priorPhotos": 12,
-    "docTitle": "Food & Taste | Feel Malawi",
-    "staticImages": [
-      {
-        "asset": "/assets/images/quality-first/uix-static-f8bdf464b85f507f.webp",
-        "source": "https://commons.wikimedia.org/wiki/File:Cup_of_thobwa%2C_Malawi.JPG"
-      },
-      {
-        "asset": "/assets/images/quality-first/uix-static-0760482c3b3d371d.webp",
-        "source": "https://commons.wikimedia.org/wiki/File:Nsima_being_cooked.JPG"
-      },
-      {
-        "asset": "/assets/images/optimized-v1/0cacf474422c2e52a3912cc66318e4b30ae7896daa88ca2ad3b178d42d4efd76-2400.webp",
-        "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_ggallice_-_Nsima_%5E_chambo.jpg"
-      },
-      {
-        "asset": "/assets/images/quality-first/uix-static-1f6f119e4543778c.webp",
-        "source": "https://commons.wikimedia.org/wiki/File:Friends_at_Chikondi_Malawi_eating_nsima%2C_ndiwo_and_masamba.jpg"
-      },
-      {
-        "asset": "/assets/images/quality-first/uix-static-8c8ac2729fcbe2e0.webp",
-        "source": "https://commons.wikimedia.org/wiki/File:Chambo_%28tilapia%29_fish%2C_Blantyre_market%2C_Malawi.jpg"
-      }
-    ]
-  },
-  {
-    "i": 3,
-    "route": "deep-time/",
-    "title": "Before timehad a name.",
-    "type": "true",
-    "priorPhotos": 21,
-    "docTitle": "Deep Time \u2014 Feel Malawi",
-    "staticImages": [
-      {
-        "asset": "/assets/images/quality-first/uix-static-d0c1b0bfcee865d0.webp",
-        "source": "https://commons.wikimedia.org/wiki/File:Malawisaurus_01.jpg"
-      },
-      {
-        "asset": "/assets/images/quality-first/uix-static-1fed4c8835df8983.webp",
-        "source": "https://commons.wikimedia.org/wiki/File:HPCR-UR_501-03.jpg"
-      },
-      {
-        "asset": "/assets/images/quality-first/uix-static-c1cd8948a973be06.webp",
-        "source": "https://commons.wikimedia.org/wiki/File:Lake_Malawi_seen_from_orbit.jpg"
-      },
-      {
-        "asset": "/assets/images/quality-first/macro-v14-b8ecb677684bfb.webp",
-        "source": "https://commons.wikimedia.org/wiki/File:Zomba_Plateau_seen_from_south.jpg"
-      }
-    ]
-  },
-  {
     "i": 5,
     "route": "flora.html",
     "title": "Rooted in wonder.",
@@ -64,12 +8,36 @@
     "docTitle": "Flora & Nature | Rooted in Wonder | Feel Malawi",
     "staticImages": [
       {
-        "asset": "/assets/images/optimized-v1/baobab-malawi-e0c10b2e-1440.webp",
-        "source": "https://commons.wikimedia.org/wiki/File:Baobab%2C_Malawi.jpg"
+        "asset": "/assets/images/quality-first/field-flora-433054282.webp",
+        "source": "https://www.inaturalist.org/observations/242901369"
       },
       {
-        "asset": "/assets/images/quality-first/uix-static-flora-baobab-cooperazione.webp",
-        "source": "https://commons.wikimedia.org/wiki/File:Malawi._Maestoso_albero_di_Baobab.jpg"
+        "asset": "/assets/images/quality-first/field-flora-75336554.webp",
+        "source": "https://www.inaturalist.org/observations/47497889"
+      },
+      {
+        "asset": "/assets/images/quality-first/field-flora-612164590.webp",
+        "source": "https://www.inaturalist.org/observations/336823535"
+      },
+      {
+        "asset": "/assets/images/quality-first/field-flora-432069263.webp",
+        "source": "https://www.inaturalist.org/observations/242360893"
+      },
+      {
+        "asset": "/assets/images/quality-first/field-flora-432045462.webp",
+        "source": "https://www.inaturalist.org/observations/242349167"
+      },
+      {
+        "asset": "/assets/images/quality-first/field-flora-57607136.webp",
+        "source": "https://www.inaturalist.org/observations/36443753"
+      },
+      {
+        "asset": "/assets/images/quality-first/field-flora-79315923.webp",
+        "source": "https://www.inaturalist.org/observations/49956862"
+      },
+      {
+        "asset": "/assets/images/quality-first/field-flora-432079398.webp",
+        "source": "https://www.inaturalist.org/observations/242372745"
       }
     ]
   }
