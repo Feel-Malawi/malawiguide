@@ -23,14 +23,14 @@ class El{
  querySelector(s){return this.querySelectorAll(s)[0]||null;}
  focus(){this.doc.focused=this;}
 }
-const fake=(route="#/place/likoma-island",standalone="",initialItems=[{id:"Fake_ONE",url:"https://www.instagram.com/reel/Fake_ONE/",categories:["likoma"]},{id:"Fake_TWO",url:"https://www.instagram.com/reel/Fake_TWO/",categories:["likoma","birds"]}])=>{
+const fake=(route="#/place/likoma-island",standalone="",initialItems=[{id:"Fake_ONE",url:"https://www.instagram.com/reel/Fake_ONE/",categories:["likoma"]},{id:"Fake_TWO",url:"https://www.instagram.com/reel/Fake_TWO/",categories:["likoma","birds"]}],previews=null)=>{
  const doc=events({readyState:"complete",hidden:false});
  doc.root=new El("main",doc);doc.body=new El("body",doc);doc.createElement=t=>new El(t,doc);doc.createTextNode=t=>String(t);doc.getElementById=()=>doc.root;doc.querySelector=()=>doc.root;
  doc.currentScript={src:"https://preview.invalid/assets/feelmalawi-stories/widget.js",dataset:{route:standalone,mount:standalone?"main":""}};
  const fetches=[], mountCalls=[], observers=[];
  let consent=false,reduced=false,desktop=false;
  const win=events({document:doc,location:{origin:"https://preview.invalid",href:"https://preview.invalid/"+route,hash:route},navigator:{},matchMedia:q=>({matches:q.includes("min-width")?desktop:reduced}),fetch:async u=>{
-  fetches.push(u.href);return {ok:true,json:async()=>u.href.endsWith("feed.json")?{schema_version:1,source:"feelmalawi",items:initialItems}:taxonomy};
+  fetches.push(u.href);return {ok:true,json:async()=>u.href.endsWith("feed.json")?{schema_version:1,source:"feelmalawi",items:initialItems}:u.href.endsWith("previews.json")?previews:taxonomy};
  }});
  let states=[{state:null,url:win.location.href}];win.scrollY=247;win.scrollTo=(x,y)=>{win.scrollY=y;};win.history={get state(){return states.at(-1).state;},pushState(v,title,url){states.push({state:v,url});win.location.href=url;},back(){if(states.length>1)states.pop();win.location.href=states.at(-1).url;win.fire("popstate");}};
  win.IntersectionObserver=class{constructor(cb){this.cb=cb;observers.push(this);}observe(){}disconnect(){}};
@@ -45,7 +45,7 @@ test("no external mount before consent; same-origin JSON only",async()=>{
  const x=fake();await x.settle();
  assert.equal(x.cards().length,2);
  x.cards()[0].querySelector("button").fire("click");
- assert.equal(x.mountCalls.length,0);assert.equal(x.fetches.length,2);
+ assert.equal(x.mountCalls.length,0);assert.equal(x.fetches.length,3);
  assert.ok(x.fetches.every(u=>u.startsWith("https://preview.invalid/")));
 });
 test("manual switch preserves only one native embed; revoke unmounts",async()=>{
@@ -147,7 +147,7 @@ test("gallery does not request optional provider thumbnails without consent, no 
  await x.settle();let tiles=x.doc.root.querySelectorAll(".fm-gallery-tile");
  assert.equal(tiles.length,2);
  assert.equal(tiles[0].querySelector("img").getAttribute("src"),null);
- assert.equal(tiles[1].querySelector("button"),null);
+ assert.ok(tiles[1].querySelector("button"));
  x.consent(true);
  assert.equal(tiles[0].querySelector("img").getAttribute("src"),"https://scontent.cdninstagram.com/example.jpg");
  assert.equal(tiles[1].querySelector("img").getAttribute("src"),null);
@@ -185,3 +185,34 @@ test("immersive UI hides nonessential text and wheel moves to previous video fro
  assert.equal(x.doc.focused,x.doc.root.querySelector(".fm-gallery-dialog"));
  x.win.history.back();assert.equal(x.doc.body.style.position,"relative");assert.equal(x.doc.body.style.top,"2px");assert.equal(x.doc.body.style.overflow,"auto");assert.equal(x.win.scrollY,247);assert.equal(x.doc.focused,tile);
  });
+
+test("Hybrid V9 accepts only exact signed unexpired original cover, including link-only entries",async()=>{
+ const expiry=Math.floor(Date.now()/1000)+86400*3, signed=expiry.toString(16);
+ const items=[{id:"Fake_ONE",url:"https://www.instagram.com/reel/Fake_ONE/",categories:["likoma"],embed_mode:"link_only"},{id:"Fake_TWO",url:"https://www.instagram.com/reel/Fake_TWO/",categories:["likoma"]}];
+ const poster="https://scontent.cdninstagram.com/example.jpg?oe="+signed;
+ const rec={id:items[0].id,source_url:items[0].url,poster_kind:"provider_share_cover",poster_url:poster,credit:"Original creator",expires_at:new Date(expiry*1000).toISOString()};
+ const x=fake("#/gallery","",items,{schema_version:1,source:"feelmalawi",items:[rec,{...rec,id:items[1].id,source_url:"https://www.instagram.com/reel/Other/"}]});
+ await x.settle();
+ const tiles=x.doc.root.querySelectorAll(".fm-gallery-tile");
+ assert.equal(tiles[0].querySelector("img").getAttribute("src"),null);
+ x.consent(true);assert.equal(tiles[0].querySelector("img").getAttribute("src"),poster);
+ assert.equal(tiles[1].querySelector("img").getAttribute("src"),null);
+ tiles[0].querySelector("button").fire("click");
+ assert.ok(x.doc.root.querySelector(".fm-gallery-source-only"));
+ assert.equal(x.mountCalls.length,0);
+ x.doc.root.querySelector(".fm-gallery-swipe-rail").fire("wheel",{deltaY:90,deltaX:0,deltaMode:0,cancelable:true});
+ assert.equal(x.doc.root.querySelector(".fm-gallery-source-only"),null);
+ assert.equal(x.mountCalls.length,1);
+ x.win.history.back();assert.equal(x.doc.root.querySelector(".fm-gallery-dialog").hidden,true);
+});
+test("reject expired cover and mismatched or duplicate source metadata",()=>{
+ const {normalizePreviews}=require("../../assets/feelmalawi-stories/widget.js");
+ const item={id:"Fake_ONE",url:"https://www.instagram.com/reel/Fake_ONE/"};
+ const expiry=1800000000;
+ const p={id:item.id,source_url:item.url,poster_kind:"provider_share_cover",poster_url:"https://scontent.cdninstagram.com/example.jpg?oe="+expiry.toString(16),credit:"Creator",expires_at:new Date(expiry*1000).toISOString()};
+ const wrap=items=>({schema_version:1,source:"feelmalawi",items});
+ assert.equal(normalizePreviews(wrap([p]),[item],expiry*1000-1).size,1);
+ assert.equal(normalizePreviews(wrap([p]),[item],expiry*1000).size,0);
+ assert.equal(normalizePreviews(wrap([p,p]),[item],expiry*1000-1).size,0);
+ assert.equal(normalizePreviews(wrap([{...p,poster_url:p.poster_url.replace("cdninstagram.com","evil.example")}]),[item],expiry*1000-1).size,0);
+});

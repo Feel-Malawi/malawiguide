@@ -29,6 +29,24 @@
       return normalized;
     });
   }
+  // Only public, source-matched, expiring share cover URLs; no direct video discovery.
+  function normalizePreviews(sidecar,items,now=Date.now()){
+    const out=new Map();
+    if(sidecar?.schema_version!==1||sidecar?.source!=="feelmalawi"||!Array.isArray(sidecar.items))return out;
+    const canonical=new Map(items.map(i=>[i.id,i.url]));
+    const seen=new Set();
+    for(const p of sidecar.items){
+      if(!p||seen.has(p.id)){if(p)out.delete(p.id);continue;}
+      seen.add(p.id);
+      if(canonical.get(p.id)!==p.source_url||p.poster_kind!=="provider_share_cover"||typeof p.credit!=="string"||!p.credit.trim()||p.credit.length>150)continue;
+      try{
+        const u=new URL(p.poster_url),expiry=Date.parse(p.expires_at),signed=u.searchParams.get("oe")||"";
+        if(u.protocol!=="https:"||u.port||u.username||u.password||!/(^|\.)(cdninstagram\.com|fbcdn\.net)$/i.test(u.hostname)||!/^[a-f0-9]{8}$/i.test(signed)||expiry!==parseInt(signed,16)*1000||expiry<=now)continue;
+        out.set(p.id,{thumbnail_url:u.href,preview_credit:p.credit,preview_expires:expiry});
+      }catch(e){}
+    }
+    return out;
+  }
   function scope(route, taxonomy) {
     const categories=taxonomy.categories;
     if((taxonomy.held_routes||[]).includes(route))return [];
@@ -55,7 +73,7 @@
     const standalone=script.dataset.route||"";
     const mountRoot=()=>standalone?document.querySelector(script.dataset.mount||"main"):document.getElementById("app");
     const getRoute=()=>{try{return standalone||decodeURIComponent(win.location.hash)||"#/home";}catch{return "";}};
-    let items=[],taxonomy, section, active=null, io, observer, signature="", enabled=true, lastRoute="";
+    let items=[],previews=new Map(),taxonomy, section, active=null, io, observer, signature="", enabled=true, lastRoute="";
     let manual=false, visible=new Map(), gallery=null, galleryMode="videos";
     const mediaAllowed=()=>!standalone && hooks.allowed()===true && !document.hidden;
     const autoAllowed=()=>mediaAllowed() && !win.matchMedia?.("(prefers-reduced-motion: reduce)").matches && !win.navigator?.connection?.saveData;
@@ -120,7 +138,7 @@
       const more=node("button","More videos");more.type="button";more.className="fm-gallery-more";section.append(more);
       const empty=node("p","No videos in this category yet.");empty.className="fm-gallery-empty";empty.hidden=result.length>0;section.append(empty);
       const cards=[];let mode=galleryMode,shown=0,dead=false,current=-1,origin=null,entry=null,scroll=0,generation=0,mounted=false,attempted=false;
-      const native=result.filter(i=>i.embed_mode!=="link_only");
+      const native=result; // Keep source-only entries in the same swipe sequence, honestly labelled.
       function originalLink(item,text){const a=node("a",text);a.href=item.url;a.target="_blank";a.rel="noopener noreferrer";a.setAttribute("aria-label","Open original video on Instagram");return a;}
       function label(item){return item.categories.map(id=>taxonomy.categories.find(c=>c.id===id)?.label||id).join(" · ");}
       const dialog=node("dialog");dialog.className="fm-gallery-dialog";dialog.setAttribute("aria-label","Video player");dialog.setAttribute("aria-modal","true");dialog.hidden=true;
@@ -156,6 +174,15 @@
         }
         if(mounted||attempted)return;
         status.hidden=true;attempted=true;
+        if(item.embed_mode==="link_only"){
+          const panel=node("div");panel.className="fm-gallery-source-only";
+          if(item.thumbnail_url&&(!item.preview_expires||item.preview_expires>Date.now())){
+            const image=node("img");image.alt="Original share cover — "+(item.preview_credit||"Instagram");image.referrerPolicy="no-referrer";
+            image.src=item.thumbnail_url;image.addEventListener("error",()=>image.remove());panel.append(image);
+          }
+          panel.append(originalLink(item,"Watch original on Instagram"));
+          slot.append(panel);mounted=true;return;
+        }
         const serial=++generation;
         const fail=()=>{
           if(dead||current<0||serial!==generation)return;
@@ -251,11 +278,11 @@
       function refreshWall(){
         if(dead)return;
         const permitted=mediaAllowed(),show=mode==="videos";
-        gate.hidden=!show||permitted||!native.length;
+        gate.hidden=!show||permitted||!result.length;
         stream.hidden=!show||!result.length;nav.hidden=!show;
         more.hidden=!show||shown>=result.length;empty.hidden=!show||result.length>0;
         for(const c of cards){
-          if(c.item.thumbnail_url&&permitted&&!c.failed){
+          if(c.item.thumbnail_url&&(!c.item.preview_expires||c.item.preview_expires>Date.now())&&permitted&&!c.failed){
             if(!c.img.getAttribute("src"))c.img.setAttribute("src",c.item.thumbnail_url);
           }else{c.img.removeAttribute("src");c.img.hidden=true;c.tile.classList.remove("fm-gallery-has-preview");c.tile.classList.add("fm-gallery-no-preview");}
         }
@@ -273,11 +300,11 @@
         for(const item of result.slice(shown,shown+24)){
           const article=node("article");article.className="fm-gallery-tile";
           const linkOnly=item.embed_mode==="link_only";
-          const tile=linkOnly?originalLink(item,""):node("button");
-          if(!linkOnly)tile.type="button";
+          const tile=node("button");
+          tile.type="button";
           tile.className="fm-gallery-tile-action";
-          tile.setAttribute("aria-label",(linkOnly?"Open original on Instagram: ":"Open video: ")+label(item)+(item.thumbnail_url?"":" — preview unavailable"));
-          const img=node("img");img.hidden=true;img.alt="";img.loading="lazy";img.referrerPolicy="no-referrer";
+          tile.setAttribute("aria-label",(linkOnly?"View original source: ":"Open video: ")+label(item)+(item.preview_credit?" — cover: "+item.preview_credit:"")+(item.thumbnail_url?"":" — preview unavailable"));
+          const img=node("img");img.hidden=true;img.alt="";img.loading="lazy";img.referrerPolicy="no-referrer";if(item.preview_credit)img.title="Original share cover · "+item.preview_credit;
           const glyph=node("span",linkOnly?"↗":"▶");glyph.className="fm-gallery-tile-glyph";glyph.setAttribute("aria-hidden","true");
           const caption=node("span",label(item));caption.className="fm-gallery-tile-label";
           const card={item,img,tile,failed:false};
@@ -285,7 +312,7 @@
           img.addEventListener("load",()=>{if(mediaAllowed()&&img.getAttribute("src")){img.hidden=false;tile.classList.add("fm-gallery-has-preview");tile.classList.remove("fm-gallery-no-preview");}});
           img.addEventListener("error",()=>{card.failed=true;img.hidden=true;tile.classList.remove("fm-gallery-has-preview");tile.classList.add("fm-gallery-no-preview");});
           tile.append(img,glyph,caption);article.append(tile);stream.append(article);cards.push(card);
-          if(!linkOnly)tile.addEventListener("click",()=>open(item,tile));
+          tile.addEventListener("click",()=>open(item,tile));
         }
         shown+=24;refreshWall();
       }
@@ -301,7 +328,7 @@
       const next=route+"|"+result.map(i=>i.id).join(",");
       if(section?.isConnected && signature===next)return;
       clear();signature=next;lastRoute=route;
-      if(!standalone && (route==="#/gallery"||route.startsWith("#/gallery/"))){drawGallery(root,route,result);return;}
+      if(!standalone && (route==="#/gallery"||route.startsWith("#/gallery/"))){drawGallery(root,route,result.map(i=>({...i,...previews.get(i.id)})));return;}
       section=node("section");section.className="wrap fm-story-section";section.setAttribute("aria-label","Feel Malawi stories");
       const heading=node("h2","Feel Malawi Stories");section.append(heading);
       if(standalone){
@@ -373,11 +400,12 @@
       const root=mountRoot();
       if(!root)return;
       Promise.all([win.fetch(resource("feed.json"),{cache:"no-cache",credentials:"same-origin"}),
-        win.fetch(resource("taxonomy.json"),{cache:"no-cache",credentials:"same-origin"})])
+        win.fetch(resource("taxonomy.json"),{cache:"no-cache",credentials:"same-origin"}),
+        standalone?Promise.resolve(null):win.fetch(resource("previews.json"),{cache:"no-cache",credentials:"same-origin"}).then(r=>r.ok?r.json():null).catch(()=>null)])
         .then(async responses=>{
-          if(responses.some(r=>!r.ok))throw Error("Feed unavailable");
-          const [feed,tax]=await Promise.all(responses.map(r=>r.json()));
-          items=normalizeFeed(feed,tax);taxonomy=tax;
+          if(responses.slice(0,2).some(r=>!r.ok))throw Error("Feed unavailable");
+          const [feed,tax]=await Promise.all(responses.slice(0,2).map(r=>r.json()));
+          items=normalizeFeed(feed,tax);taxonomy=tax;previews=normalizePreviews(responses[2],items);
           requestDraw();
           if(!standalone && win.MutationObserver){
             observer=new win.MutationObserver(()=>{if(!section?.isConnected||getRoute()!==lastRoute)requestDraw();});
@@ -393,7 +421,7 @@
     win.addEventListener("pageshow",()=>{if(taxonomy)requestDraw();});
     if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",initialise,{once:true});else initialise();
   }
-  if(typeof module==="object"&&module.exports)module.exports={normalizeFeed,scope,select};
+  if(typeof module==="object"&&module.exports)module.exports={normalizeFeed,normalizePreviews,scope,select};
   else if(global.document)start(global.document,global,{
     allowed:()=>typeof fmExternalMediaAllowed==="function"&&fmExternalMediaAllowed(),
     mount:(slot,url)=>{if(typeof fmWallMountInstagram!=="function")return false;fmWallMountInstagram(slot,url);return Boolean(slot.querySelector(".fm5-ig-host"));},

@@ -77,3 +77,9 @@
   .fm-gallery-stage{grid-template-columns:16px minmax(0,1fr) 16px}
   .fm-gallery-swipe-rail{min-width:16px}
 }
+
+/* Hybrid V9: all five source entries remain in the swipe sequence. A source
+   which blocks embedding has its genuine cover and an honest external link. */
+.fm-gallery-source-only{display:grid;justify-items:center;gap:12px;padding:12px;color:#fff}
+.fm-gallery-source-only img{display:block;width:auto;max-width:100%;height:auto;max-height:calc(100dvh - 180px);object-fit:contain}
+.fm-gallery-source-only a{color:white;font:600 14px/1.3 system-ui;text-decoration:underline;text-underline-offset:4px;padding:10px}
