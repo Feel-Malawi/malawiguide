@@ -1313,7 +1313,6 @@
       "asset_key": "assets/images/quality-first/gm-v2-flora-mulanje.webp",
       "references": [
         "assets/brand/subpage-ui.js:exactSupplement:top10-editorial.1",
-        "deep-time/index.html:figure:7:image:1",
         "extraordinary-stories/index.html:figure:18:image:1",
         "extraordinary-stories/index.html:figure:19:image:1",
         "extraordinary-stories/index.html:figure:21:image:1",
@@ -5040,9 +5039,9 @@
   "counts_by_state": {
     "ACQUISITION_CANDIDATE_RECHECK": 820,
     "OWNER_ARCHIVE_RELEASE_RECORDED": 140,
-    "RECORDED_LICENCE_RECHECK_TERMS": 918,
+    "RECORDED_LICENCE_RECHECK_TERMS": 920,
     "RESTRICTED_REVIEW": 5,
-    "REVIEW_REQUIRED": 665
+    "REVIEW_REQUIRED": 663
   },
   "records": [
     {
@@ -8730,20 +8729,24 @@
     },
     {
       "reference": "deep-time/index.html:figure:5:image:1",
-      "asset": "https://scx2.b-cdn.net/gfx/news/hires/2015/5666d525a04a4.jpg",
-      "title": "Scientific drilling platform on Lake Malawi",
-      "credit": "Scientific drilling platform on Lake Malawi Photograph · Jason Agnich / University of Minnesota Duluth, via Phys.org · Original source ↗ Reuse permission not verified",
-      "source": "https://phys.org/news/2015-12-sediment-african-lake-huge-fish.html",
-      "licence": "",
-      "licence_url": "",
-      "modifications": "",
-      "rights_state": "REVIEW_REQUIRED",
-      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "asset": "/assets/images/quality-first/deep-time-viphya-barge-2005.webp",
+      "title": "Viphya scientific drilling barge in central Lake Malawi, 2005",
+      "credit": "Scholz, Cohen, Johnson, King and Moran (2006), Scientific Drilling, fig. 3",
+      "source": "https://sd.copernicus.org/articles/2/17/2006/",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modifications": "Archival photograph extracted from the original journal PDF (fig. 3), converted to WebP; native 493 × 367, no upscaling or retouching",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Original figure caption and author attribution checked; University of Rhode Island repository explicitly confirms CC BY 3.0; no third-party credit in figure.",
       "all_caption_links": [
-        "https://phys.org/news/2015-12-sediment-african-lake-huge-fish.html"
+        "https://sd.copernicus.org/articles/2/17/2006/",
+        "https://creativecommons.org/licenses/by/3.0/"
       ],
       "alternate_asset": "",
-      "figure_id": ""
+      "figure_id": "",
+      "original_asset": "https://sd.copernicus.org/articles/2/17/2006/sd-2-17-2006.pdf",
+      "declared_sha256": "66c23ea5334d93e90d6a1f2d7e7ba6a9ee69a68c9ce1ecc6690bd8ff0cecfbed",
+      "placement_scope": "One literal Deep Time figure; production browser verification required"
     },
     {
       "reference": "deep-time/index.html:figure:6:image:1",
@@ -8764,21 +8767,23 @@
     },
     {
       "reference": "deep-time/index.html:figure:7:image:1",
-      "asset": "/assets/images/quality-first/gm-v2-flora-mulanje.webp",
-      "title": "Mount Mulanje, Malawi",
-      "credit": "Mount Mulanje, Malawi · africankelli · CC BY 2.0 · original image, displayed responsively",
-      "source": "https://commons.wikimedia.org/wiki/File:Mount_Mulanje.jpg",
-      "licence": "CC BY 2.0",
-      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
-      "modifications": "",
+      "asset": "/assets/images/quality-first/deep-time-mulanje-landsat8-usgs.webp",
+      "title": "Mulanje Massif and Lake Chilwa — Landsat 8 false-colour satellite imagery, 2014",
+      "credit": "USGS / NASA, Earth as Art 4",
+      "source": "https://www.usgs.gov/media/images/mulanje-massif",
+      "licence": "Public domain",
+      "licence_url": "https://www.usgs.gov/media/images/mulanje-massif",
+      "modifications": "Complete original satellite presentation including source marks, resized WebP; no crop or retouching",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
-      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "evidence_scope": "Official USGS EROS source explicitly marks public domain; original 7801 × 8400. False-colour satellite imagery, not ground-level photography; replaces repeated editorial photo.",
       "all_caption_links": [
-        "https://commons.wikimedia.org/wiki/File:Mount_Mulanje.jpg",
-        "https://creativecommons.org/licenses/by/2.0/"
+        "https://www.usgs.gov/media/images/mulanje-massif"
       ],
       "alternate_asset": "",
-      "figure_id": ""
+      "figure_id": "",
+      "original_asset": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/AF-Mulanje-Massif.jpg",
+      "declared_sha256": "e5aab27dcf68a63109593f6fdf834e66b1ab361a163488a3569a7ccebc54dd50",
+      "placement_scope": "One literal Deep Time figure; production browser verification required"
     },
     {
       "reference": "deep-time/index.html:figure:8:image:1",
@@ -8800,20 +8805,24 @@
     },
     {
       "reference": "deep-time/index.html:figure:9:image:1",
-      "asset": "https://images.squarespace-cdn.com/content/v1/58a516a859cc689ad6303dc4/19d7fdcf-e32e-4782-9a53-5017085a6318/carbonatite%2Bbreccia%2Bzone.JPG",
-      "title": "Carbonatite intrusion and altered surrounding rock at Kangankunde",
-      "credit": "Carbonatite intrusion and altered surrounding rock at Kangankunde Field photograph / annotated figure · previously attributed to Lindian Resources · photographer and original photo page not reverified · Current project source ↗ Reuse permission not verified",
-      "source": "https://lindianresources.com.au/projects/kangankunde/",
-      "licence": "",
-      "licence_url": "",
-      "modifications": "",
-      "rights_state": "REVIEW_REQUIRED",
-      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "asset": "/assets/images/quality-first/deep-time-kangankunde-chikanda-2019.webp",
+      "title": "Carbonatite intrusions, mineral veins and weathered breccia at Kangankunde",
+      "credit": "Chikanda et al. (2019), Minerals 9, 442, fig. 2",
+      "source": "https://www.mdpi.com/2075-163X/9/7/442",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "Original four-panel geological field figure, resized WebP; annotations retained, no crop or retouching",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Primary publication figure 2 explicitly identifies all four photographs as Kangankunde; Hokkaido University archival PDF explicitly confirms CC BY 4.0; no third-party credit in figure.",
       "all_caption_links": [
-        "https://lindianresources.com.au/projects/kangankunde/"
+        "https://www.mdpi.com/2075-163X/9/7/442",
+        "https://creativecommons.org/licenses/by/4.0/"
       ],
       "alternate_asset": "",
-      "figure_id": ""
+      "figure_id": "",
+      "original_asset": "https://mdpi-res.com/minerals/minerals-09-00442/article_deploy/html/images/minerals-09-00442-g002.png",
+      "declared_sha256": "04895165e017f4a254ee3f24d0eabbdbef0a6235b4b63a3196b1d5593728a54c",
+      "placement_scope": "One literal Deep Time figure; production browser verification required"
     },
     {
       "reference": "design-v7.html:fmAreaQualityPhotosV3:likoma-island.0",
