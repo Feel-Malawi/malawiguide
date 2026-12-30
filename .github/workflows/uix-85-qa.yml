@@ -6,33 +6,28 @@ permissions:
   contents: read
 jobs:
   verify:
-    runs-on: ${{ matrix.runner }}
-    timeout-minutes: 18
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - browser: chromium
-            runner: ubuntu-22.04
-          - browser: webkit
-            runner: macos-15
+        browser: [chromium, webkit]
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Confirm alternative free runner allocated
-        run: |
-          echo "Runner allocated: $RUNNER_OS / $RUNNER_ARCH"
       - run: |
           npm install --no-save playwright
-          if [ "$RUNNER_OS" = Linux ]; then npx playwright install --with-deps ${{ matrix.browser }}; else npx playwright install ${{ matrix.browser }}; fi
+          npx playwright install --with-deps ${{ matrix.browser }}
           python -m pip install Pillow
       - name: Capture actual production pages and visual evidence
         env:
           QA_ENGINE: ${{ matrix.browser }}
         run: |
-          node .qa-gm-v7/visual-audit.cjs
-          python .qa-gm-v7/contact-sheets.py
+          rc=0
+          node .qa-gm-v7/visual-audit.cjs || rc=$?
+          if [ -f visual-qa/results.json ]; then python .qa-gm-v7/contact-sheets.py; fi
+          exit "$rc"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

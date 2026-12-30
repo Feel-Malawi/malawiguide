@@ -1,45 +1,293 @@
 [
   {
-    "i": 5,
-    "route": "flora.html",
-    "title": "Rooted in wonder.",
-    "type": "true",
-    "priorPhotos": 66,
-    "docTitle": "Flora & Nature | Rooted in Wonder | Feel Malawi",
-    "staticImages": [
-      {
-        "asset": "/assets/images/quality-first/field-flora-433054282.webp",
-        "source": "https://www.inaturalist.org/observations/242901369"
-      },
-      {
-        "asset": "/assets/images/quality-first/field-flora-75336554.webp",
-        "source": "https://www.inaturalist.org/observations/47497889"
-      },
-      {
-        "asset": "/assets/images/quality-first/field-flora-612164590.webp",
-        "source": "https://www.inaturalist.org/observations/336823535"
-      },
-      {
-        "asset": "/assets/images/quality-first/field-flora-432069263.webp",
-        "source": "https://www.inaturalist.org/observations/242360893"
-      },
-      {
-        "asset": "/assets/images/quality-first/field-flora-432045462.webp",
-        "source": "https://www.inaturalist.org/observations/242349167"
-      },
-      {
-        "asset": "/assets/images/quality-first/field-flora-57607136.webp",
-        "source": "https://www.inaturalist.org/observations/36443753"
-      },
-      {
-        "asset": "/assets/images/quality-first/field-flora-79315923.webp",
-        "source": "https://www.inaturalist.org/observations/49956862"
-      },
-      {
-        "asset": "/assets/images/quality-first/field-flora-432079398.webp",
-        "source": "https://www.inaturalist.org/observations/242372745"
-      }
-    ]
+    "i": 85,
+    "route": "#/place/makuzi-beach-lodge",
+    "title": "Makuzi Beach Lodge",
+    "type": "accommodation",
+    "priorPhotos": 2,
+    "docTitle": "Makuzi Beach Lodge | Feel Malawi",
+    "expectedText": "The operator distinguishes standard and superior chalets, a two-bedroom family cottage, a self-catering cottage and a lakeside campsite",
+    "expectedSource": "https://www.makuzibeachlodge.com/chalets"
+  },
+  {
+    "i": 91,
+    "route": "#/place/butterfly-space",
+    "title": "Butterfly Space",
+    "type": "accommodation",
+    "priorPhotos": 2,
+    "docTitle": "Butterfly Space | Feel Malawi",
+    "expectedText": "The non-profit lodge lists en-suite double chalets, a family room, dormitories and camping, including space for rooftop tents",
+    "expectedSource": "https://butterflyspacemalawi.com/accommodation/"
+  },
+  {
+    "i": 92,
+    "route": "#/place/mayoka-village",
+    "title": "Mayoka Village",
+    "type": "accommodation",
+    "priorPhotos": 2,
+    "docTitle": "Mayoka Village | Feel Malawi",
+    "expectedText": "The lodge describes accommodation from shared dormitories to family cottages and lakeside chalets",
+    "expectedSource": "https://www.mayokavillagebeachlodge.com/"
+  },
+  {
+    "i": 96,
+    "route": "#/place/luwawa-forest-lodge",
+    "title": "Luwawa Forest Lodge",
+    "type": "accommodation",
+    "priorPhotos": 1,
+    "docTitle": "Luwawa Forest Lodge | Feel Malawi",
+    "expectedText": "The accommodation page distinguishes self-contained cottages for self-catering, four-person family chalets, budget rooms and camping",
+    "expectedSource": "https://luwawalodge.com/accommodation/"
+  },
+  {
+    "i": 103,
+    "route": "#/place/kande-beach",
+    "title": "Kande Beach",
+    "type": "accommodation",
+    "priorPhotos": 1,
+    "docTitle": "Kande Beach | Feel Malawi",
+    "expectedText": "Kande's accommodation page lists camping, dormitories, beach chalets, en-suite rooms and self-catering family cottages",
+    "expectedSource": "https://www.kandebeach.com/sleep/"
+  },
+  {
+    "i": 104,
+    "route": "#/place/njaya-lodge",
+    "title": "Njaya Lodge",
+    "type": "accommodation",
+    "priorPhotos": 2,
+    "docTitle": "Njaya Lodge | Feel Malawi",
+    "expectedText": "The two published beach cottage layouts differ: one offers a main double room and smaller second bedroom; the other has two rooms with a shared adjoining bathroom",
+    "expectedSource": "https://www.njayalodge.com/cottages"
+  },
+  {
+    "i": 106,
+    "route": "#/place/chelinda-camp",
+    "title": "Chelinda Camp",
+    "type": "accommodation",
+    "priorPhotos": 2,
+    "docTitle": "Chelinda Camp | Feel Malawi",
+    "expectedText": "The operator describes two accommodation formats overlooking a dam: two-bedroom chalets with a small kitchen and fireplace, and en-suite twin rooms sharing lounge and dining space",
+    "expectedSource": "https://cawsmw.com/lodges/chelinda-camp/"
+  },
+  {
+    "i": 110,
+    "route": "#/place/safari-beach-lodge",
+    "title": "Safari Beach Lodge",
+    "type": "accommodation",
+    "priorPhotos": 2,
+    "docTitle": "Safari Beach Lodge | Feel Malawi",
+    "expectedText": "The lodge lists six chalets and two rooms in the main building",
+    "expectedSource": "https://sblmalawi.com/rooms-rates-2/"
+  },
+  {
+    "i": 120,
+    "route": "#/place/kumbali-country-lodge",
+    "title": "Kumbali Country Lodge",
+    "type": "accommodation",
+    "priorPhotos": 0,
+    "docTitle": "Kumbali Country Lodge | Feel Malawi",
+    "expectedText": "Kumbali's accommodation page distinguishes standard rooms with a private veranda from executive twin accommodation with two separate single rooms",
+    "expectedSource": "https://www.kumbali.com/kcl-accommodation"
+  },
+  {
+    "i": 123,
+    "route": "#/place/kachenga-bush-camp",
+    "title": "Kachenga Bush Camp",
+    "type": "accommodation",
+    "priorPhotos": 2,
+    "docTitle": "Kachenga Bush Camp | Feel Malawi",
+    "expectedText": "The property distinguishes its lodge and bush camp experiences and describes a shared barbecue area, meal ordering and self-catering facilities in the lodge kitchen",
+    "expectedSource": "https://kachengabushcamp.mw/experience"
+  },
+  {
+    "i": 124,
+    "route": "#/place/bua-river-lodge",
+    "title": "Bua River Lodge",
+    "type": "accommodation",
+    "priorPhotos": 1,
+    "docTitle": "Bua River Lodge | Feel Malawi",
+    "expectedText": "The operator describes individually designed forest tents with private verandas and open-air en-suite bathrooms",
+    "expectedSource": "https://buariverlodge.com/rooms-rates/"
+  },
+  {
+    "i": 125,
+    "route": "#/place/rafiki-safari-camp",
+    "title": "Rafiki Safari Camp",
+    "type": "accommodation",
+    "priorPhotos": 2,
+    "docTitle": "Rafiki Safari Camp | Feel Malawi",
+    "expectedText": "The camp publishes separate options for safari packages, camping and basic campsite rooms",
+    "expectedSource": "https://rafikicamp.com/rates/"
+  },
+  {
+    "i": 126,
+    "route": "#/place/kumbali-lake-retreat",
+    "title": "Kumbali Lake Retreat",
+    "type": "accommodation",
+    "priorPhotos": 2,
+    "docTitle": "Kumbali Lake Retreat | Feel Malawi",
+    "expectedText": "The operator places its lake retreat on a hillside in Salima, distinct from Kumbali Country Lodge near the capital",
+    "expectedSource": "https://www.kumbali.com/lake-retreat"
+  },
+  {
+    "i": 127,
+    "route": "#/place/sunbird-livingstonia-beach",
+    "title": "Sunbird Livingstonia Beach",
+    "type": "accommodation",
+    "priorPhotos": 2,
+    "docTitle": "Sunbird Livingstonia Beach | Feel Malawi",
+    "expectedText": "Sunbird places the hotel on the Salima shoreline opposite Bird Island, beside a long beach and campsite",
+    "expectedSource": "https://www.sunbirdmalawi.com/hotels/sunbird-livingstonia.html"
+  },
+  {
+    "i": 129,
+    "route": "#/place/africa-house-malawi",
+    "title": "Africa House Malawi",
+    "type": "accommodation",
+    "priorPhotos": 0,
+    "docTitle": "Africa House Malawi | Feel Malawi",
+    "expectedText": "The operator publishes standard rooms, guestrooms, suites, executive apartments and studios",
+    "expectedSource": "https://www.africahousemalawi.com/rooms"
+  },
+  {
+    "i": 131,
+    "route": "#/place/kuwona-cottage",
+    "title": "Kuwona Cottage",
+    "type": "accommodation",
+    "priorPhotos": 2,
+    "docTitle": "Kuwona Cottage | Feel Malawi",
+    "expectedText": "Kiboko Safaris describes a self-catering Senga Bay house with four air-conditioned bedrooms, two bathrooms and a fitted kitchen, accommodating up to eight guests",
+    "expectedSource": "https://www.kiboko-safaris.com/lodges/lodges/kuwona-cottage"
+  },
+  {
+    "i": 132,
+    "route": "#/place/dzalanyama-forest-lodge",
+    "title": "Dzalanyama Forest Lodge",
+    "type": "accommodation",
+    "priorPhotos": 2,
+    "docTitle": "Dzalanyama Forest Lodge | Feel Malawi",
+    "expectedText": "The operator lists three chalets and four bedrooms in the main property, plus a separate campsite beside Mataka stream",
+    "expectedSource": "https://www.dzalanyama.net/services-6"
+  },
+  {
+    "i": 142,
+    "route": "#/place/thawale-lodge",
+    "title": "Thawale Lodge",
+    "type": "accommodation",
+    "priorPhotos": 2,
+    "docTitle": "Thawale Lodge | Feel Malawi",
+    "expectedText": "The reserve's accommodation page lists eight tented chalets and two air-conditioned family chalets with two bedrooms",
+    "expectedSource": "https://visitmajete.org/thawale-lodge"
+  },
+  {
+    "i": 152,
+    "route": "#/place/chawani-bungalow",
+    "title": "Chawani Bungalow",
+    "type": "accommodation",
+    "priorPhotos": 2,
+    "docTitle": "Chawani Bungalow | Feel Malawi",
+    "expectedText": "The Satemwa operator lists a four-bedroom historic bungalow for up to eight guests on the slopes of Thyolo Mountain",
+    "expectedSource": "https://www.satemwalodges.com/chawani-bungalow"
+  },
+  {
+    "i": 153,
+    "route": "#/place/sunbird-nkopola",
+    "title": "Sunbird Nkopola",
+    "type": "accommodation",
+    "priorPhotos": 2,
+    "docTitle": "Sunbird Nkopola | Feel Malawi",
+    "expectedText": "Sunbird places Nkopola on the southern lake shore about 24 kilometres north of Mangochi",
+    "expectedSource": "https://www.sunbirdmalawi.com/hotels/sunbird-nkopola.html"
+  },
+  {
+    "i": 157,
+    "route": "#/place/sunbird-ku-chawe",
+    "title": "Sunbird Ku Chawe",
+    "type": "accommodation",
+    "priorPhotos": 2,
+    "docTitle": "Sunbird Ku Chawe | Feel Malawi",
+    "expectedText": "The operator describes its hotel on the rim of the Zomba Plateau, with dining and arranged airport transport",
+    "expectedSource": "https://www.sunbirdmalawi.com/hotels/sunbird-ku-chawe.html"
+  },
+  {
+    "i": 159,
+    "route": "#/place/protea-hotel-blantyre-ryalls",
+    "title": "Protea Hotel Blantyre Ryalls",
+    "type": "accommodation",
+    "priorPhotos": 1,
+    "docTitle": "Protea Hotel Blantyre Ryalls | Feel Malawi",
+    "expectedText": "Marriott describes a central business district hotel with air-conditioned en-suite rooms, a pool, fitness centre and conference facilities",
+    "expectedSource": "https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/overview/"
+  },
+  {
+    "i": 161,
+    "route": "#/place/norman-carr-cottage",
+    "title": "Norman Carr Cottage",
+    "type": "accommodation",
+    "priorPhotos": 0,
+    "docTitle": "Norman Carr Cottage | Feel Malawi",
+    "expectedText": "The Malawi Tourism directory describes an early-1970s lakeside retreat associated with safari pioneer Norman Carr, with catered meals served in a beach dining area",
+    "expectedSource": "https://www.malawitourism.com/regions/south-malawi/monkey-bay/norman-carr-cottage/"
+  },
+  {
+    "i": 162,
+    "route": "#/place/mvuu-camp",
+    "title": "Mvuu Camp",
+    "type": "accommodation",
+    "priorPhotos": 2,
+    "docTitle": "Mvuu Camp | Feel Malawi",
+    "expectedText": "Central African Wilderness Safaris describes riverside chalets and communal dining areas at Mvuu Camp, including a two-bedroom family chalet in its accommodation information",
+    "expectedSource": "https://cawsmw.com/places/liwonde-national-park/mvuu-camp/"
+  },
+  {
+    "i": 163,
+    "route": "#/place/africawildtruck-camp-lodge",
+    "title": "AfricaWildTruck Camp & Lodge",
+    "type": "accommodation",
+    "priorPhotos": 2,
+    "docTitle": "AfricaWildTruck Camp & Lodge | Feel Malawi",
+    "expectedText": "The operator describes a lodge and campsite at the foot of Mount Mulanje, with rooms in a restored red-brick building dating to 1912",
+    "expectedSource": "https://www.africawildtruck.com/en/lodge-camp/"
+  },
+  {
+    "i": 166,
+    "route": "#/place/kara-o-mula-country-lodge",
+    "title": "Kara O’Mula Country Lodge",
+    "type": "accommodation",
+    "priorPhotos": 3,
+    "docTitle": "Kara O’Mula Country Lodge | Feel Malawi",
+    "expectedText": "Serendib Hotels presents Kara O'Mula as a mountain lodge near Mulanje's hiking routes and waterfalls",
+    "expectedSource": "https://www.serendibhotels.mw/our-collection/kara-omula"
+  },
+  {
+    "i": 170,
+    "route": "#/place/zua-safari-lodge",
+    "title": "Zua Safari Lodge",
+    "type": "accommodation",
+    "priorPhotos": 2,
+    "docTitle": "Zua Safari Lodge | Feel Malawi",
+    "expectedText": "The accommodation page lists Shire River-facing units, shared dormitories with lockers and a camping area for tents or overland vehicles",
+    "expectedSource": "https://www.zuasafari.com/accommodation"
+  },
+  {
+    "i": 171,
+    "route": "#/place/hill-springs-lodge",
+    "title": "Hill Springs Lodge",
+    "type": "accommodation",
+    "priorPhotos": 2,
+    "docTitle": "Hill Springs Lodge | Feel Malawi",
+    "expectedText": "The lodge gives its location along the M1 about 5.5 miles southwest of Zomba, towards Blantyre, and lists lodging, dining and conference services",
+    "expectedSource": "https://www.hill-springs.com/contact/"
+  },
+  {
+    "i": 172,
+    "route": "#/place/thangadzi-lodge",
+    "title": "Thangadzi Lodge",
+    "type": "accommodation",
+    "priorPhotos": 0,
+    "docTitle": "Thangadzi Lodge | Feel Malawi",
+    "expectedText": "The conservancy lists five thatched, solar-powered chalets with private verandas and full board, plus camping",
+    "expectedSource": "https://www.shirevalleyconservation.com/thangadzi-lodge-your-stay"
   },
   {
     "i": 0,
@@ -47,7 +295,7 @@
     "title": "Wild bynature.",
     "type": "true",
     "priorPhotos": 132,
-    "docTitle": "Wild by nature | Feel Malawi \u00b7 Wildlife Atlas",
+    "docTitle": "Wild by nature | Feel Malawi · Wildlife Atlas",
     "expectedCoverage": "89 / 92",
     "staticImages": [
       {
@@ -96,5 +344,1495 @@
         "profileId": 91
       }
     ]
+  },
+  {
+    "i": 1,
+    "route": "culture/the-unseen/",
+    "title": "The unseen Malawi.",
+    "type": "true",
+    "priorPhotos": 29,
+    "docTitle": "The Unseen Malawi — Photographic edition | Feel Malawi"
+  },
+  {
+    "i": 2,
+    "route": "taste.html",
+    "title": "A taste of Malawi.",
+    "type": "true",
+    "priorPhotos": 12,
+    "docTitle": "Food & Taste | Feel Malawi"
+  },
+  {
+    "i": 3,
+    "route": "deep-time/",
+    "title": "Before timehad a name.",
+    "type": "true",
+    "priorPhotos": 21,
+    "docTitle": "Deep Time — Feel Malawi"
+  },
+  {
+    "i": 4,
+    "route": "history.html",
+    "title": "Every land has a story.This is ours.",
+    "type": "true",
+    "priorPhotos": 74,
+    "docTitle": "Our History — Feel Malawi | History & Heritage"
+  },
+  {
+    "i": 5,
+    "route": "flora.html",
+    "title": "Rooted in wonder.",
+    "type": "true",
+    "priorPhotos": 66,
+    "docTitle": "Flora & Nature | Rooted in Wonder | Feel Malawi",
+    "staticImages": [
+      {
+        "asset": "/assets/images/quality-first/field-flora-433054282.webp",
+        "source": "https://www.inaturalist.org/observations/242901369"
+      },
+      {
+        "asset": "/assets/images/quality-first/field-flora-75336554.webp",
+        "source": "https://www.inaturalist.org/observations/47497889"
+      },
+      {
+        "asset": "/assets/images/quality-first/field-flora-612164590.webp",
+        "source": "https://www.inaturalist.org/observations/336823535"
+      },
+      {
+        "asset": "/assets/images/quality-first/field-flora-432069263.webp",
+        "source": "https://www.inaturalist.org/observations/242360893"
+      },
+      {
+        "asset": "/assets/images/quality-first/field-flora-432045462.webp",
+        "source": "https://www.inaturalist.org/observations/242349167"
+      },
+      {
+        "asset": "/assets/images/quality-first/field-flora-57607136.webp",
+        "source": "https://www.inaturalist.org/observations/36443753"
+      },
+      {
+        "asset": "/assets/images/quality-first/field-flora-79315923.webp",
+        "source": "https://www.inaturalist.org/observations/49956862"
+      },
+      {
+        "asset": "/assets/images/quality-first/field-flora-432079398.webp",
+        "source": "https://www.inaturalist.org/observations/242372745"
+      }
+    ]
+  },
+  {
+    "i": 6,
+    "route": "extraordinary-stories/",
+    "title": "Extraordinary Stories | Feel Malawi",
+    "type": "true",
+    "priorPhotos": 68,
+    "docTitle": "Extraordinary Stories | Feel Malawi"
+  },
+  {
+    "i": 7,
+    "route": "culture/masks-art/",
+    "title": "Many faces.Living art.",
+    "type": "true",
+    "priorPhotos": 26,
+    "docTitle": "Malawian Masks & Costumes | Feel Malawi"
+  },
+  {
+    "i": 8,
+    "route": "journal/music-a-country-in-rhythm/",
+    "title": "A country in rhythm: a short history of Malawian music",
+    "type": "true",
+    "priorPhotos": 1,
+    "docTitle": "A country in rhythm: a short history of Malawian music | Feel Malawi"
+  },
+  {
+    "i": 9,
+    "route": "journal/music-dance-and-community/",
+    "title": "When music becomes movement: dance and community",
+    "type": "true",
+    "priorPhotos": 1,
+    "docTitle": "When music becomes movement: dance and community | Feel Malawi"
+  },
+  {
+    "i": 10,
+    "route": "journal/",
+    "title": "The Malawi Journal",
+    "type": "true",
+    "priorPhotos": 3,
+    "docTitle": "The Malawi Journal | Feel Malawi"
+  },
+  {
+    "i": 11,
+    "route": "journal/music-instruments/",
+    "title": "The instruments that give Malawi its voice",
+    "type": "true",
+    "priorPhotos": 1,
+    "docTitle": "The instruments that give Malawi its voice | Feel Malawi"
+  },
+  {
+    "i": 12,
+    "route": "journal/music-festival-travel/",
+    "title": "Follow the music: a guide to Malawi's festivals",
+    "type": "true",
+    "priorPhotos": 2,
+    "docTitle": "Follow the music: a guide to Malawi's festivals | Feel Malawi"
+  },
+  {
+    "i": 13,
+    "route": "journal/music-new-voices/",
+    "title": "Beyond the familiar: Malawi's new musical voices",
+    "type": "true",
+    "priorPhotos": 3,
+    "docTitle": "Beyond the familiar: Malawi's new musical voices | Feel Malawi"
+  },
+  {
+    "i": 14,
+    "route": "journal/lake-malawi-living-world-2026-12-04/",
+    "title": "The living world beneath Lake Malawi",
+    "type": "true",
+    "priorPhotos": 1,
+    "docTitle": "The living world beneath Lake Malawi | Feel Malawi"
+  },
+  {
+    "i": 15,
+    "route": "journal/mulanje-beyond-the-summit-2026-12-04/",
+    "title": "Mulanje beyond the summit: a mountain with a living heritage",
+    "type": "true",
+    "priorPhotos": 1,
+    "docTitle": "Mulanje beyond the summit: a mountain with a living heritage | Feel Malawi"
+  },
+  {
+    "i": 16,
+    "route": "journal/music-peter-mawanga/",
+    "title": "Peter Mawanga: a Malawian sound in motion",
+    "type": "true",
+    "priorPhotos": 1,
+    "docTitle": "Peter Mawanga: a Malawian sound in motion | Feel Malawi"
+  },
+  {
+    "i": 17,
+    "route": "journal/nyika-beyond-the-view-2026-12-01/",
+    "title": "Nyika beyond the view: why the northern highlands matter",
+    "type": "true",
+    "priorPhotos": 1,
+    "docTitle": "Nyika beyond the view: why the northern highlands matter | Feel Malawi"
+  },
+  {
+    "i": 18,
+    "route": "editorial-policy/",
+    "title": "Legal & editorial policy",
+    "type": "true",
+    "priorPhotos": 0,
+    "docTitle": "Legal and editorial policy | Feel Malawi"
+  },
+  {
+    "i": 19,
+    "route": "#/edition/music-new-voices",
+    "title": "Beyond the familiar: Malawi's new musical voices",
+    "type": "editorial",
+    "priorPhotos": 3,
+    "docTitle": "Explore | Feel Malawi"
+  },
+  {
+    "i": 20,
+    "route": "#/edition/music-peter-mawanga",
+    "title": "Peter Mawanga: a Malawian sound in motion",
+    "type": "editorial",
+    "priorPhotos": 1,
+    "docTitle": "Peter Mawanga: a Malawian sound in motion | Feel Malawi"
+  },
+  {
+    "i": 21,
+    "route": "#/stay/signature",
+    "title": "Signature Stays.",
+    "type": "collection",
+    "priorPhotos": 21,
+    "docTitle": "Signature Stays. | Feel Malawi"
+  },
+  {
+    "i": 22,
+    "route": "#/stay",
+    "title": "Explore all 70 stays.",
+    "type": "collection",
+    "priorPhotos": 26,
+    "docTitle": "Explore all 70 stays. | Feel Malawi"
+  },
+  {
+    "i": 23,
+    "route": "#/experiences",
+    "title": "Follow your curiosity.",
+    "type": "collection",
+    "priorPhotos": 11,
+    "docTitle": "Follow your curiosity. | Feel Malawi"
+  },
+  {
+    "i": 24,
+    "route": "#/discover",
+    "title": "Explore Malawi.",
+    "type": "collection",
+    "priorPhotos": 58,
+    "docTitle": "Explore Malawi. | Feel Malawi"
+  },
+  {
+    "i": 25,
+    "route": "#/films",
+    "title": "Films from Malawi",
+    "type": "media",
+    "priorPhotos": 9,
+    "docTitle": "Films from Malawi | Feel Malawi"
+  },
+  {
+    "i": 26,
+    "route": "#/gallery",
+    "title": "Through the lens.",
+    "type": "media",
+    "priorPhotos": 72,
+    "docTitle": "Through the lens. | Feel Malawi"
+  },
+  {
+    "i": 27,
+    "route": "#/social",
+    "title": "The Malawi Social.",
+    "type": "media",
+    "priorPhotos": 6,
+    "docTitle": "The Malawi Social. | Feel Malawi"
+  },
+  {
+    "i": 28,
+    "route": "#/music",
+    "title": "Music from Malawi.",
+    "type": "media",
+    "priorPhotos": 7,
+    "docTitle": "Music from Malawi. | Feel Malawi"
+  },
+  {
+    "i": 29,
+    "route": "#/journal",
+    "title": "The Malawi edit.",
+    "type": "editorial",
+    "priorPhotos": 24,
+    "docTitle": "The Malawi edit. | Feel Malawi"
+  },
+  {
+    "i": 30,
+    "route": "#/essentials",
+    "title": "Know before you go",
+    "type": "service",
+    "priorPhotos": 1,
+    "docTitle": "Know before you go | Feel Malawi"
+  },
+  {
+    "i": 31,
+    "route": "#/attractions",
+    "title": "Major attractions map",
+    "type": "planner",
+    "priorPhotos": 1,
+    "docTitle": "Major attractions map | Feel Malawi"
+  },
+  {
+    "i": 32,
+    "route": "#/itineraries",
+    "title": "Plan your journey through Malawi",
+    "type": "planner",
+    "priorPhotos": 1,
+    "docTitle": "Plan your journey through Malawi | Feel Malawi"
+  },
+  {
+    "i": 33,
+    "route": "#/saved",
+    "title": "Your saved places.",
+    "type": "service",
+    "priorPhotos": 0,
+    "docTitle": "Your saved places. | Feel Malawi"
+  },
+  {
+    "i": 34,
+    "route": "#/credits",
+    "title": "Photography & sources.",
+    "type": "service",
+    "priorPhotos": 0,
+    "docTitle": "Photography & sources. | Feel Malawi"
+  },
+  {
+    "i": 35,
+    "route": "#/sitemap",
+    "title": "Explore the entire guide",
+    "type": "service",
+    "priorPhotos": 0,
+    "docTitle": "Explore the entire guide | Feel Malawi"
+  },
+  {
+    "i": 36,
+    "route": "#/restaurant/21-grill-on-hannover",
+    "title": "21 Grill on Hannover",
+    "type": "restaurant",
+    "priorPhotos": 0,
+    "docTitle": "21 Grill on Hannover | Feel Malawi"
+  },
+  {
+    "i": 37,
+    "route": "#/restaurant/kabula-grill",
+    "title": "Kabula Grill",
+    "type": "restaurant",
+    "priorPhotos": 0,
+    "docTitle": "Kabula Grill | Feel Malawi"
+  },
+  {
+    "i": 38,
+    "route": "#/restaurant/kumbali-country-lodge-restaurant",
+    "title": "Kumbali Country Lodge Restaurant",
+    "type": "restaurant",
+    "priorPhotos": 0,
+    "docTitle": "Kumbali Country Lodge Restaurant | Feel Malawi"
+  },
+  {
+    "i": 39,
+    "route": "#/restaurant/mayoka-village-restaurant",
+    "title": "Mayoka Village Restaurant",
+    "type": "restaurant",
+    "priorPhotos": 0,
+    "docTitle": "Mayoka Village Restaurant | Feel Malawi"
+  },
+  {
+    "i": 40,
+    "route": "#/restaurant/the-thyolo-house-restaurant",
+    "title": "The Thyolo House Restaurant",
+    "type": "restaurant",
+    "priorPhotos": 0,
+    "docTitle": "The Thyolo House Restaurant | Feel Malawi"
+  },
+  {
+    "i": 41,
+    "route": "#/restaurant/ryalls-restaurant",
+    "title": "Ryalls Restaurant",
+    "type": "restaurant",
+    "priorPhotos": 0,
+    "docTitle": "Ryalls Restaurant | Feel Malawi"
+  },
+  {
+    "i": 42,
+    "route": "#/restaurant/ama-khofi",
+    "title": "Ama Khofi",
+    "type": "restaurant",
+    "priorPhotos": 0,
+    "docTitle": "Ama Khofi | Feel Malawi"
+  },
+  {
+    "i": 43,
+    "route": "#/restaurant/kaya-mawa-dining",
+    "title": "Kaya Mawa dining",
+    "type": "restaurant",
+    "priorPhotos": 0,
+    "docTitle": "Kaya Mawa dining | Feel Malawi"
+  },
+  {
+    "i": 44,
+    "route": "#/restaurant/kips-mangochi",
+    "title": "Kips Mangochi",
+    "type": "restaurant",
+    "priorPhotos": 0,
+    "docTitle": "Kips Mangochi | Feel Malawi"
+  },
+  {
+    "i": 45,
+    "route": "#/restaurant/orchid-caf-restaurant",
+    "title": "Orchid Café & Restaurant",
+    "type": "restaurant",
+    "priorPhotos": 0,
+    "docTitle": "Orchid Café & Restaurant | Feel Malawi"
+  },
+  {
+    "i": 46,
+    "route": "#/top10",
+    "title": "TOP 10.",
+    "type": "collection",
+    "priorPhotos": 6,
+    "docTitle": "TOP 10. | Feel Malawi"
+  },
+  {
+    "i": 47,
+    "route": "#/discover/Lake",
+    "title": "Explore Malawi.",
+    "type": "collection",
+    "priorPhotos": 11,
+    "docTitle": "Explore Malawi. | Feel Malawi"
+  },
+  {
+    "i": 48,
+    "route": "#/area/cape-maclear-mangochi",
+    "title": "Cape Maclear & Mangochi.",
+    "type": "locked",
+    "priorPhotos": 9,
+    "docTitle": "Cape Maclear & Mangochi. | Feel Malawi"
+  },
+  {
+    "i": 49,
+    "route": "#/discover/Safari",
+    "title": "Explore Malawi.",
+    "type": "collection",
+    "priorPhotos": 9,
+    "docTitle": "Explore Malawi. | Feel Malawi"
+  },
+  {
+    "i": 50,
+    "route": "#/discover/Mountains",
+    "title": "Explore Malawi.",
+    "type": "collection",
+    "priorPhotos": 7,
+    "docTitle": "Explore Malawi. | Feel Malawi"
+  },
+  {
+    "i": 51,
+    "route": "#/discover/Tea & Coffee",
+    "title": "Explore Malawi.",
+    "type": "collection",
+    "priorPhotos": 2,
+    "docTitle": "Explore Malawi. | Feel Malawi"
+  },
+  {
+    "i": 52,
+    "route": "#/discover/Culture",
+    "title": "Explore Malawi.",
+    "type": "collection",
+    "priorPhotos": 12,
+    "docTitle": "Explore Malawi. | Feel Malawi"
+  },
+  {
+    "i": 53,
+    "route": "#/stay/lake",
+    "title": "Lake & Islands.",
+    "type": "collection",
+    "priorPhotos": 8,
+    "docTitle": "Lake & Islands. | Feel Malawi"
+  },
+  {
+    "i": 54,
+    "route": "#/stay/safari",
+    "title": "Safari.",
+    "type": "collection",
+    "priorPhotos": 7,
+    "docTitle": "Safari. | Feel Malawi"
+  },
+  {
+    "i": 55,
+    "route": "#/stay/private",
+    "title": "Private Villas.",
+    "type": "collection",
+    "priorPhotos": 4,
+    "docTitle": "Private Villas. | Feel Malawi"
+  },
+  {
+    "i": 56,
+    "route": "#/stay/highlands",
+    "title": "Highlands & Forests.",
+    "type": "collection",
+    "priorPhotos": 6,
+    "docTitle": "Highlands & Forests. | Feel Malawi"
+  },
+  {
+    "i": 57,
+    "route": "#/stay/boutique",
+    "title": "Boutique Hotels.",
+    "type": "collection",
+    "priorPhotos": 1,
+    "docTitle": "Boutique Hotels. | Feel Malawi"
+  },
+  {
+    "i": 58,
+    "route": "#/stay/all",
+    "title": "Explore all 70 stays.",
+    "type": "collection",
+    "priorPhotos": 26,
+    "docTitle": "Explore all 70 stays. | Feel Malawi"
+  },
+  {
+    "i": 59,
+    "route": "#/stay/all-stays",
+    "title": "Where to stay.",
+    "type": "collection",
+    "priorPhotos": 1,
+    "docTitle": "Where to stay. | Feel Malawi"
+  },
+  {
+    "i": 60,
+    "route": "#/itineraries/7",
+    "title": "Plan your journey through Malawi",
+    "type": "planner",
+    "priorPhotos": 1,
+    "docTitle": "Plan your journey through Malawi | Feel Malawi"
+  },
+  {
+    "i": 61,
+    "route": "#/itineraries/10",
+    "title": "Plan your journey through Malawi",
+    "type": "planner",
+    "priorPhotos": 1,
+    "docTitle": "Plan your journey through Malawi | Feel Malawi"
+  },
+  {
+    "i": 62,
+    "route": "#/itineraries/14",
+    "title": "Plan your journey through Malawi",
+    "type": "planner",
+    "priorPhotos": 2,
+    "docTitle": "Plan your journey through Malawi | Feel Malawi"
+  },
+  {
+    "i": 63,
+    "route": "#/when-to-go",
+    "title": "When to visit Malawi",
+    "type": "service",
+    "priorPhotos": 1,
+    "docTitle": "When to visit Malawi | Feel Malawi"
+  },
+  {
+    "i": 64,
+    "route": "#/itineraries/21",
+    "title": "Plan your journey through Malawi",
+    "type": "planner",
+    "priorPhotos": 2,
+    "docTitle": "Plan your journey through Malawi | Feel Malawi"
+  },
+  {
+    "i": 65,
+    "route": "#/food-culture",
+    "title": "Food, people & living culture",
+    "type": "service",
+    "priorPhotos": 1,
+    "docTitle": "Food, people & living culture | Feel Malawi"
+  },
+  {
+    "i": 66,
+    "route": "#/conservation",
+    "title": "Wildlife & conservation",
+    "type": "service",
+    "priorPhotos": 1,
+    "docTitle": "Wildlife & conservation | Feel Malawi"
+  },
+  {
+    "i": 67,
+    "route": "#/giving-back",
+    "title": "Giving Back | Feel Malawi",
+    "type": "editorial",
+    "priorPhotos": 4,
+    "docTitle": "Giving Back | Feel Malawi"
+  },
+  {
+    "i": 68,
+    "route": "#/operators",
+    "title": "Plan your dream trip.",
+    "type": "planner",
+    "priorPhotos": 0,
+    "docTitle": "Plan your dream trip. | Feel Malawi"
+  },
+  {
+    "i": 69,
+    "route": "#/getting-around",
+    "title": "Getting around",
+    "type": "service",
+    "priorPhotos": 1,
+    "docTitle": "Getting around | Feel Malawi"
+  },
+  {
+    "i": 70,
+    "route": "#/visas",
+    "title": "Immigration & visas",
+    "type": "service",
+    "priorPhotos": 1,
+    "docTitle": "Immigration & visas | Feel Malawi"
+  },
+  {
+    "i": 71,
+    "route": "#/etiquette",
+    "title": "Do’s & don’ts",
+    "type": "service",
+    "priorPhotos": 1,
+    "docTitle": "Do’s & don’ts | Feel Malawi"
+  },
+  {
+    "i": 72,
+    "route": "#/health",
+    "title": "Health, medicines & malaria",
+    "type": "service",
+    "priorPhotos": 1,
+    "docTitle": "Health, medicines & malaria | Feel Malawi"
+  },
+  {
+    "i": 73,
+    "route": "#/news",
+    "title": "News from Malawi",
+    "type": "editorial",
+    "priorPhotos": 5,
+    "docTitle": "News from Malawi | Feel Malawi"
+  },
+  {
+    "i": 74,
+    "route": "#/thandi",
+    "title": "ThroughThandiwe’s eyes.",
+    "type": "editorial",
+    "priorPhotos": 11,
+    "docTitle": "ThroughThandiwe’s eyes. | Feel Malawi"
+  },
+  {
+    "i": 75,
+    "route": "#/thandi/news",
+    "title": "ThroughThandiwe’s eyes.",
+    "type": "editorial",
+    "priorPhotos": 3,
+    "docTitle": "ThroughThandiwe’s eyes. | Feel Malawi"
+  },
+  {
+    "i": 76,
+    "route": "#/thandi/features",
+    "title": "ThroughThandiwe’s eyes.",
+    "type": "editorial",
+    "priorPhotos": 9,
+    "docTitle": "ThroughThandiwe’s eyes. | Feel Malawi"
+  },
+  {
+    "i": 77,
+    "route": "#/thandi/video",
+    "title": "ThroughThandiwe’s eyes.",
+    "type": "editorial",
+    "priorPhotos": 1,
+    "docTitle": "ThroughThandiwe’s eyes. | Feel Malawi"
+  },
+  {
+    "i": 78,
+    "route": "#/curiosities",
+    "title": "Small stories. Big discoveries.",
+    "type": "service",
+    "priorPhotos": 7,
+    "docTitle": "Small stories. Big discoveries. | Feel Malawi"
+  },
+  {
+    "i": 79,
+    "route": "#/community",
+    "title": "Share your Malawi.",
+    "type": "service",
+    "priorPhotos": 1,
+    "docTitle": "Share your Malawi. | Feel Malawi"
+  },
+  {
+    "i": 80,
+    "route": "#/place/chintheche",
+    "title": "Chintheche.",
+    "type": "destination",
+    "priorPhotos": 4,
+    "docTitle": "Chintheche. | Feel Malawi"
+  },
+  {
+    "i": 81,
+    "route": "#/place/vwaza-marsh-wildlife-reserve",
+    "title": "Vwaza Marsh Wildlife Reserve.",
+    "type": "destination",
+    "priorPhotos": 4,
+    "docTitle": "Vwaza Marsh Wildlife Reserve. | Feel Malawi"
+  },
+  {
+    "i": 82,
+    "route": "#/place/kaya-mawa",
+    "title": "Kaya Mawa",
+    "type": "accommodation",
+    "priorPhotos": 16,
+    "docTitle": "Kaya Mawa | Feel Malawi"
+  },
+  {
+    "i": 83,
+    "route": "#/place/pure-likoma",
+    "title": "Pure Likoma",
+    "type": "accommodation",
+    "priorPhotos": 10,
+    "docTitle": "Pure Likoma | Feel Malawi"
+  },
+  {
+    "i": 84,
+    "route": "#/place/karonga-cultural-and-museum-centre",
+    "title": "Karonga Cultural and Museum Centre.",
+    "type": "destination",
+    "priorPhotos": 5,
+    "docTitle": "Karonga Cultural and Museum Centre. | Feel Malawi"
+  },
+  {
+    "i": 86,
+    "route": "#/place/mzuzu",
+    "title": "Mzuzu.",
+    "type": "destination",
+    "priorPhotos": 4,
+    "docTitle": "Mzuzu. | Feel Malawi"
+  },
+  {
+    "i": 87,
+    "route": "#/place/viphya-highlands",
+    "title": "Viphya Highlands.",
+    "type": "destination",
+    "priorPhotos": 3,
+    "docTitle": "Viphya Highlands. | Feel Malawi"
+  },
+  {
+    "i": 88,
+    "route": "#/place/chizumulu-island",
+    "title": "Chizumulu Island.",
+    "type": "destination",
+    "priorPhotos": 6,
+    "docTitle": "Chizumulu Island. | Feel Malawi"
+  },
+  {
+    "i": 89,
+    "route": "#/place/bandawe-mission",
+    "title": "Bandawe Mission.",
+    "type": "destination",
+    "priorPhotos": 4,
+    "docTitle": "Bandawe Mission. | Feel Malawi"
+  },
+  {
+    "i": 90,
+    "route": "#/place/chitimba",
+    "title": "Chitimba.",
+    "type": "destination",
+    "priorPhotos": 4,
+    "docTitle": "Chitimba. | Feel Malawi"
+  },
+  {
+    "i": 93,
+    "route": "#/place/misuku-hills",
+    "title": "Misuku Hills.",
+    "type": "destination",
+    "priorPhotos": 2,
+    "docTitle": "Misuku Hills. | Feel Malawi"
+  },
+  {
+    "i": 94,
+    "route": "#/place/mango-drift",
+    "title": "Mango Drift",
+    "type": "accommodation",
+    "priorPhotos": 2,
+    "docTitle": "Mango Drift | Feel Malawi"
+  },
+  {
+    "i": 95,
+    "route": "#/place/jb-shoreline-villa",
+    "title": "JB Shoreline Villa",
+    "type": "accommodation",
+    "priorPhotos": 0,
+    "docTitle": "JB Shoreline Villa | Feel Malawi"
+  },
+  {
+    "i": 97,
+    "route": "#/place/mushroom-farm-eco-lodge",
+    "title": "Mushroom Farm Eco-Lodge",
+    "type": "accommodation",
+    "priorPhotos": 10,
+    "docTitle": "Mushroom Farm Eco-Lodge | Feel Malawi"
+  },
+  {
+    "i": 98,
+    "route": "#/place/chelinda-lodge",
+    "title": "Chelinda Lodge",
+    "type": "accommodation",
+    "priorPhotos": 10,
+    "docTitle": "Chelinda Lodge | Feel Malawi"
+  },
+  {
+    "i": 99,
+    "route": "#/place/lakeshore-romantic-bungalow",
+    "title": "Lakeshore Romantic Bungalow",
+    "type": "accommodation",
+    "priorPhotos": 0,
+    "docTitle": "Lakeshore Romantic Bungalow | Feel Malawi"
+  },
+  {
+    "i": 100,
+    "route": "#/place/ulisa-bay-lodge",
+    "title": "Ulisa Bay Lodge",
+    "type": "accommodation",
+    "priorPhotos": 2,
+    "docTitle": "Ulisa Bay Lodge | Feel Malawi"
+  },
+  {
+    "i": 101,
+    "route": "#/place/ndomo-private-house",
+    "title": "Ndomo Private House",
+    "type": "accommodation",
+    "priorPhotos": 10,
+    "docTitle": "Ndomo Private House | Feel Malawi"
+  },
+  {
+    "i": 102,
+    "route": "#/place/sunbird-chintheche",
+    "title": "Sunbird Chintheche",
+    "type": "accommodation",
+    "priorPhotos": 0,
+    "docTitle": "Sunbird Chintheche | Feel Malawi"
+  },
+  {
+    "i": 105,
+    "route": "#/place/kachere-kastle",
+    "title": "Kachere Kastle",
+    "type": "accommodation",
+    "priorPhotos": 0,
+    "docTitle": "Kachere Kastle | Feel Malawi"
+  },
+  {
+    "i": 107,
+    "route": "#/place/chongoni-rock-art-area",
+    "title": "Chongoni Rock-Art Area.",
+    "type": "destination",
+    "priorPhotos": 5,
+    "docTitle": "Chongoni Rock-Art Area. | Feel Malawi"
+  },
+  {
+    "i": 108,
+    "route": "#/place/mua-mission-kungoni",
+    "title": "Mua Mission & Kungoni.",
+    "type": "destination",
+    "priorPhotos": 3,
+    "docTitle": "Mua Mission & Kungoni. | Feel Malawi"
+  },
+  {
+    "i": 109,
+    "route": "#/place/lilongwe",
+    "title": "Lilongwe.",
+    "type": "destination",
+    "priorPhotos": 4,
+    "docTitle": "Lilongwe. | Feel Malawi"
+  },
+  {
+    "i": 111,
+    "route": "#/place/wheelhouse-marina",
+    "title": "Wheelhouse Marina",
+    "type": "accommodation",
+    "priorPhotos": 2,
+    "docTitle": "Wheelhouse Marina | Feel Malawi"
+  },
+  {
+    "i": 112,
+    "route": "#/place/blue-zebra-island-lodge",
+    "title": "Blue Zebra Island Lodge",
+    "type": "accommodation",
+    "priorPhotos": 10,
+    "docTitle": "Blue Zebra Island Lodge | Feel Malawi"
+  },
+  {
+    "i": 113,
+    "route": "#/place/ntchisi-forest-lodge",
+    "title": "Ntchisi Forest Lodge",
+    "type": "accommodation",
+    "priorPhotos": 10,
+    "docTitle": "Ntchisi Forest Lodge | Feel Malawi"
+  },
+  {
+    "i": 114,
+    "route": "#/place/tongole-wilderness-lodge",
+    "title": "Tongole Wilderness Lodge",
+    "type": "accommodation",
+    "priorPhotos": 10,
+    "docTitle": "Tongole Wilderness Lodge | Feel Malawi"
+  },
+  {
+    "i": 115,
+    "route": "#/place/dzalanyama-forest-reserve",
+    "title": "Dzalanyama Forest Reserve.",
+    "type": "destination",
+    "priorPhotos": 3,
+    "docTitle": "Dzalanyama Forest Reserve. | Feel Malawi"
+  },
+  {
+    "i": 116,
+    "route": "#/place/ntchisi-forest-reserve",
+    "title": "Ntchisi Forest Reserve.",
+    "type": "destination",
+    "priorPhotos": 5,
+    "docTitle": "Ntchisi Forest Reserve. | Feel Malawi"
+  },
+  {
+    "i": 117,
+    "route": "#/place/kasungu-national-park",
+    "title": "Kasungu National Park.",
+    "type": "destination",
+    "priorPhotos": 5,
+    "docTitle": "Kasungu National Park. | Feel Malawi"
+  },
+  {
+    "i": 118,
+    "route": "#/place/dedza-pottery",
+    "title": "Dedza Pottery.",
+    "type": "destination",
+    "priorPhotos": 3,
+    "docTitle": "Dedza Pottery. | Feel Malawi"
+  },
+  {
+    "i": 119,
+    "route": "#/place/nkhotakota-town",
+    "title": "Nkhotakota Town.",
+    "type": "destination",
+    "priorPhotos": 3,
+    "docTitle": "Nkhotakota Town. | Feel Malawi"
+  },
+  {
+    "i": 121,
+    "route": "#/place/lilongwe-wildlife-centre",
+    "title": "Lilongwe Wildlife Centre.",
+    "type": "destination",
+    "priorPhotos": 5,
+    "docTitle": "Lilongwe Wildlife Centre. | Feel Malawi"
+  },
+  {
+    "i": 122,
+    "route": "#/place/latitude-13",
+    "title": "Latitude 13",
+    "type": "accommodation",
+    "priorPhotos": 0,
+    "docTitle": "Latitude 13 | Feel Malawi"
+  },
+  {
+    "i": 128,
+    "route": "#/place/president-hotel-at-umodzi-park",
+    "title": "President Hotel at Umodzi Park",
+    "type": "accommodation",
+    "priorPhotos": 0,
+    "docTitle": "President Hotel at Umodzi Park | Feel Malawi"
+  },
+  {
+    "i": 130,
+    "route": "#/place/blantyre",
+    "title": "Blantyre.",
+    "type": "destination",
+    "priorPhotos": 8,
+    "docTitle": "Blantyre. | Feel Malawi"
+  },
+  {
+    "i": 133,
+    "route": "#/place/conforzi-lake-house",
+    "title": "Conforzi Lake House",
+    "type": "accommodation",
+    "priorPhotos": 14,
+    "docTitle": "Conforzi Lake House | Feel Malawi"
+  },
+  {
+    "i": 134,
+    "route": "#/place/conforzi-beach-house",
+    "title": "Conforzi Beach House",
+    "type": "accommodation",
+    "priorPhotos": 25,
+    "docTitle": "Conforzi Beach House | Feel Malawi"
+  },
+  {
+    "i": 135,
+    "route": "#/place/mvuu-lodge",
+    "title": "Mvuu Lodge",
+    "type": "accommodation",
+    "priorPhotos": 10,
+    "docTitle": "Mvuu Lodge | Feel Malawi"
+  },
+  {
+    "i": 136,
+    "route": "#/place/kuthengo-camp",
+    "title": "Kuthengo Camp",
+    "type": "accommodation",
+    "priorPhotos": 10,
+    "docTitle": "Kuthengo Camp | Feel Malawi"
+  },
+  {
+    "i": 137,
+    "route": "#/place/mkulumadzi-lodge",
+    "title": "Mkulumadzi Lodge",
+    "type": "accommodation",
+    "priorPhotos": 10,
+    "docTitle": "Mkulumadzi Lodge | Feel Malawi"
+  },
+  {
+    "i": 138,
+    "route": "#/place/huntingdon-house",
+    "title": "Huntingdon House",
+    "type": "accommodation",
+    "priorPhotos": 10,
+    "docTitle": "Huntingdon House | Feel Malawi"
+  },
+  {
+    "i": 139,
+    "route": "#/place/pumulani-lodge",
+    "title": "Pumulani Lodge",
+    "type": "accommodation",
+    "priorPhotos": 14,
+    "docTitle": "Pumulani Lodge | Feel Malawi"
+  },
+  {
+    "i": 140,
+    "route": "#/place/mumbo-island-camp",
+    "title": "Mumbo Island Camp",
+    "type": "accommodation",
+    "priorPhotos": 16,
+    "docTitle": "Mumbo Island Camp | Feel Malawi"
+  },
+  {
+    "i": 141,
+    "route": "#/place/zomba-forest-lodge",
+    "title": "Zomba Forest Lodge",
+    "type": "accommodation",
+    "priorPhotos": 10,
+    "docTitle": "Zomba Forest Lodge | Feel Malawi"
+  },
+  {
+    "i": 143,
+    "route": "#/place/lengwe-national-park",
+    "title": "Lengwe National Park.",
+    "type": "destination",
+    "priorPhotos": 3,
+    "docTitle": "Lengwe National Park. | Feel Malawi"
+  },
+  {
+    "i": 144,
+    "route": "#/place/chembe-eagles-nest",
+    "title": "Chembe Eagles Nest",
+    "type": "accommodation",
+    "priorPhotos": 6,
+    "docTitle": "Chembe Eagles Nest | Feel Malawi"
+  },
+  {
+    "i": 145,
+    "route": "#/place/monkey-bay",
+    "title": "Monkey Bay.",
+    "type": "destination",
+    "priorPhotos": 8,
+    "docTitle": "Monkey Bay. | Feel Malawi"
+  },
+  {
+    "i": 146,
+    "route": "#/place/lake-chilwa",
+    "title": "Lake Chilwa.",
+    "type": "destination",
+    "priorPhotos": 6,
+    "docTitle": "Lake Chilwa. | Feel Malawi"
+  },
+  {
+    "i": 147,
+    "route": "#/place/elephant-marsh",
+    "title": "Elephant Marsh.",
+    "type": "destination",
+    "priorPhotos": 4,
+    "docTitle": "Elephant Marsh. | Feel Malawi"
+  },
+  {
+    "i": 148,
+    "route": "#/place/mwabvi-wildlife-reserve",
+    "title": "Mwabvi Wildlife Reserve.",
+    "type": "destination",
+    "priorPhotos": 1,
+    "docTitle": "Mwabvi Wildlife Reserve. | Feel Malawi"
+  },
+  {
+    "i": 149,
+    "route": "#/place/mandala-house",
+    "title": "Mandala House.",
+    "type": "destination",
+    "priorPhotos": 3,
+    "docTitle": "Mandala House. | Feel Malawi"
+  },
+  {
+    "i": 150,
+    "route": "#/place/mangochi-forest-reserve",
+    "title": "Mangochi Forest Reserve.",
+    "type": "destination",
+    "priorPhotos": 3,
+    "docTitle": "Mangochi Forest Reserve. | Feel Malawi"
+  },
+  {
+    "i": 151,
+    "route": "#/place/the-makokola-retreat",
+    "title": "The Makokola Retreat",
+    "type": "accommodation",
+    "priorPhotos": 10,
+    "docTitle": "The Makokola Retreat | Feel Malawi"
+  },
+  {
+    "i": 154,
+    "route": "#/place/domwe-island-adventure-camp",
+    "title": "Domwe Island Adventure Camp",
+    "type": "accommodation",
+    "priorPhotos": 7,
+    "docTitle": "Domwe Island Adventure Camp | Feel Malawi"
+  },
+  {
+    "i": 155,
+    "route": "#/place/the-bay-cottage",
+    "title": "The Bay Cottage",
+    "type": "accommodation",
+    "priorPhotos": 2,
+    "docTitle": "The Bay Cottage | Feel Malawi"
+  },
+  {
+    "i": 156,
+    "route": "#/place/escapes",
+    "title": "Escapes",
+    "type": "accommodation",
+    "priorPhotos": 2,
+    "docTitle": "Escapes | Feel Malawi"
+  },
+  {
+    "i": 158,
+    "route": "#/place/the-thyolo-house",
+    "title": "The Thyolo House",
+    "type": "accommodation",
+    "priorPhotos": 10,
+    "docTitle": "The Thyolo House | Feel Malawi"
+  },
+  {
+    "i": 160,
+    "route": "#/place/the-cabana",
+    "title": "The Cabana",
+    "type": "accommodation",
+    "priorPhotos": 2,
+    "docTitle": "The Cabana | Feel Malawi"
+  },
+  {
+    "i": 164,
+    "route": "#/place/mgoza-lodge",
+    "title": "Mgoza Lodge",
+    "type": "accommodation",
+    "priorPhotos": 4,
+    "docTitle": "Mgoza Lodge | Feel Malawi"
+  },
+  {
+    "i": 165,
+    "route": "#/place/thumbi-view-lodge",
+    "title": "Thumbi View Lodge",
+    "type": "accommodation",
+    "priorPhotos": 10,
+    "docTitle": "Thumbi View Lodge | Feel Malawi"
+  },
+  {
+    "i": 167,
+    "route": "#/place/sunbird-mount-soche",
+    "title": "Sunbird Mount Soche",
+    "type": "accommodation",
+    "priorPhotos": 0,
+    "docTitle": "Sunbird Mount Soche | Feel Malawi"
+  },
+  {
+    "i": 168,
+    "route": "#/place/amaryllis-hotel",
+    "title": "Amaryllis Hotel",
+    "type": "accommodation",
+    "priorPhotos": 0,
+    "docTitle": "Amaryllis Hotel | Feel Malawi"
+  },
+  {
+    "i": 169,
+    "route": "#/place/game-haven-lodge",
+    "title": "Game Haven Lodge",
+    "type": "accommodation",
+    "priorPhotos": 0,
+    "docTitle": "Game Haven Lodge | Feel Malawi"
+  },
+  {
+    "i": 173,
+    "route": "#/place/fisherman-s-rest",
+    "title": "Fisherman's Rest",
+    "type": "accommodation",
+    "priorPhotos": 0,
+    "docTitle": "Fisherman's Rest | Feel Malawi"
+  },
+  {
+    "i": 174,
+    "route": "#/place/warm-heart-adventure-lodge",
+    "title": "Warm Heart Adventure Lodge",
+    "type": "accommodation",
+    "priorPhotos": 5,
+    "docTitle": "Warm Heart Adventure Lodge | Feel Malawi"
+  },
+  {
+    "i": 175,
+    "route": "#/story/lake",
+    "title": "The lake that feels like an ocean",
+    "type": "editorial",
+    "priorPhotos": 1,
+    "docTitle": "The lake that feels like an ocean | Feel Malawi"
+  },
+  {
+    "i": 176,
+    "route": "#/story/wild",
+    "title": "How Malawi rebuilt its wildlife reserves",
+    "type": "editorial",
+    "priorPhotos": 1,
+    "docTitle": "How Malawi rebuilt its wildlife reserves | Feel Malawi"
+  },
+  {
+    "i": 177,
+    "route": "#/story/tea",
+    "title": "Beyond the tea fields",
+    "type": "editorial",
+    "priorPhotos": 1,
+    "docTitle": "Beyond the tea fields | Feel Malawi"
+  },
+  {
+    "i": 178,
+    "route": "#/story/north",
+    "title": "The north, at its own pace",
+    "type": "editorial",
+    "priorPhotos": 1,
+    "docTitle": "The north, at its own pace | Feel Malawi"
+  },
+  {
+    "i": 179,
+    "route": "#/story/first",
+    "title": "Your first journey through Malawi",
+    "type": "editorial",
+    "priorPhotos": 1,
+    "docTitle": "Your first journey through Malawi | Feel Malawi"
+  },
+  {
+    "i": 180,
+    "route": "#/story/island",
+    "title": "Likoma: an island apart",
+    "type": "editorial",
+    "priorPhotos": 1,
+    "docTitle": "Likoma: an island apart | Feel Malawi"
+  },
+  {
+    "i": 181,
+    "route": "#/story/heritage",
+    "title": "Reading a landscape through history",
+    "type": "editorial",
+    "priorPhotos": 1,
+    "docTitle": "Reading a landscape through history | Feel Malawi"
+  },
+  {
+    "i": 182,
+    "route": "#/story/ilala-journey",
+    "title": "The long way across the lake",
+    "type": "editorial",
+    "priorPhotos": 1,
+    "docTitle": "The long way across the lake | Feel Malawi"
+  },
+  {
+    "i": 183,
+    "route": "#/story/mandala-house",
+    "title": "The archives behind the city",
+    "type": "editorial",
+    "priorPhotos": 1,
+    "docTitle": "The archives behind the city | Feel Malawi"
+  },
+  {
+    "i": 184,
+    "route": "#/story/nkhotakota-woodland",
+    "title": "Into the woodland",
+    "type": "editorial",
+    "priorPhotos": 1,
+    "docTitle": "Into the woodland | Feel Malawi"
+  },
+  {
+    "i": 185,
+    "route": "#/thandi-article/lake-islands",
+    "title": "The islands of Lake Malawi, beyond the beach",
+    "type": "editorial",
+    "priorPhotos": 1,
+    "docTitle": "The islands of Lake Malawi, beyond the beach | Feel Malawi"
+  },
+  {
+    "i": 186,
+    "route": "#/thandi-article/mulanje-tea",
+    "title": "From the tea estates to Mount Mulanje",
+    "type": "editorial",
+    "priorPhotos": 1,
+    "docTitle": "From the tea estates to Mount Mulanje | Feel Malawi"
+  },
+  {
+    "i": 187,
+    "route": "#/thandi-article/majete-honey",
+    "title": "Honey and livelihoods around Majete",
+    "type": "editorial",
+    "priorPhotos": 1,
+    "docTitle": "Honey and livelihoods around Majete | Feel Malawi"
+  },
+  {
+    "i": 188,
+    "route": "#/thandi-article/mulanje-unesco",
+    "title": "Mount Mulanje and its World Heritage designation",
+    "type": "editorial",
+    "priorPhotos": 1,
+    "docTitle": "Mount Mulanje and its World Heritage designation | Feel Malawi"
+  },
+  {
+    "i": 189,
+    "route": "",
+    "title": "Malawi | Feel Malawi",
+    "type": "locked",
+    "priorPhotos": 58,
+    "docTitle": "Malawi | Feel Malawi"
+  },
+  {
+    "i": 190,
+    "route": "#/place/likoma-island",
+    "title": "Likoma & Chizumulu.",
+    "type": "locked",
+    "priorPhotos": 149,
+    "docTitle": "Likoma & Chizumulu. | Feel Malawi"
+  },
+  {
+    "i": 191,
+    "route": "#/place/nkhata-bay",
+    "title": "Nkhata Bay & Chintheche.",
+    "type": "locked",
+    "priorPhotos": 28,
+    "docTitle": "Nkhata Bay & Chintheche. | Feel Malawi"
+  },
+  {
+    "i": 192,
+    "route": "#/place/nyika-national-park",
+    "title": "Nyika & Vwaza Marsh.",
+    "type": "locked",
+    "priorPhotos": 34,
+    "docTitle": "Nyika & Vwaza Marsh. | Feel Malawi"
+  },
+  {
+    "i": 193,
+    "route": "#/place/livingstonia",
+    "title": "Livingstonia & Chitimba.",
+    "type": "locked",
+    "priorPhotos": 27,
+    "docTitle": "Livingstonia & Chitimba. | Feel Malawi"
+  },
+  {
+    "i": 194,
+    "route": "#/place/senga-bay",
+    "title": "Senga Bay & Marelli Islands.",
+    "type": "locked",
+    "priorPhotos": 36,
+    "docTitle": "Senga Bay & Marelli Islands. | Feel Malawi"
+  },
+  {
+    "i": 195,
+    "route": "#/place/nkhotakota-wildlife-reserve",
+    "title": "Nkhotakota & Ntchisi.",
+    "type": "locked",
+    "priorPhotos": 28,
+    "docTitle": "Nkhotakota & Ntchisi. | Feel Malawi"
+  },
+  {
+    "i": 196,
+    "route": "#/place/dedza-mountain",
+    "title": "Dedza & Chongoni Highlands.",
+    "type": "locked",
+    "priorPhotos": 27,
+    "docTitle": "Dedza & Chongoni Highlands. | Feel Malawi"
+  },
+  {
+    "i": 197,
+    "route": "#/place/cape-maclear",
+    "title": "Cape Maclear.",
+    "type": "locked",
+    "priorPhotos": 101,
+    "docTitle": "Cape Maclear. | Feel Malawi"
+  },
+  {
+    "i": 198,
+    "route": "#/place/majete-wildlife-reserve",
+    "title": "Majete & Lower Shire Valley.",
+    "type": "locked",
+    "priorPhotos": 27,
+    "docTitle": "Majete & Lower Shire Valley. | Feel Malawi"
+  },
+  {
+    "i": 199,
+    "route": "#/place/liwonde-national-park",
+    "title": "Liwonde & Shire River.",
+    "type": "locked",
+    "priorPhotos": 33,
+    "docTitle": "Liwonde & Shire River. | Feel Malawi"
+  },
+  {
+    "i": 200,
+    "route": "#/place/mangochi-boadzulu-island",
+    "title": "Mangochi & Southern Lakeshore.",
+    "type": "locked",
+    "priorPhotos": 177,
+    "docTitle": "Mangochi & Southern Lakeshore. | Feel Malawi"
+  },
+  {
+    "i": 201,
+    "route": "#/place/mount-mulanje",
+    "title": "Mount Mulanje.",
+    "type": "locked",
+    "priorPhotos": 35,
+    "docTitle": "Mount Mulanje. | Feel Malawi"
+  },
+  {
+    "i": 202,
+    "route": "#/place/satemwa-thyolo-tea-estates",
+    "title": "Thyolo & Satemwa.",
+    "type": "locked",
+    "priorPhotos": 23,
+    "docTitle": "Thyolo & Satemwa. | Feel Malawi"
+  },
+  {
+    "i": 203,
+    "route": "#/place/zomba-plateau",
+    "title": "Zomba Plateau.",
+    "type": "locked",
+    "priorPhotos": 33,
+    "docTitle": "Zomba Plateau. | Feel Malawi"
+  },
+  {
+    "i": 204,
+    "route": "#/top10/all/malawi",
+    "title": "TOP 10.",
+    "type": "collection",
+    "priorPhotos": 6,
+    "docTitle": "TOP 10. | Feel Malawi"
+  },
+  {
+    "i": 205,
+    "route": "#/top10/do/malawi",
+    "title": "Top 10 Things to Do in Malawi",
+    "type": "collection",
+    "priorPhotos": 11,
+    "docTitle": "Top 10 Things to Do in Malawi | Feel Malawi"
+  },
+  {
+    "i": 206,
+    "route": "#/top10/see/malawi",
+    "title": "Top 10 Places to See in Malawi",
+    "type": "collection",
+    "priorPhotos": 11,
+    "docTitle": "Top 10 Places to See in Malawi | Feel Malawi"
+  },
+  {
+    "i": 207,
+    "route": "#/top10/beaches/malawi",
+    "title": "Top 10 Beaches & Islands in Malawi",
+    "type": "collection",
+    "priorPhotos": 10,
+    "docTitle": "Top 10 Beaches & Islands in Malawi | Feel Malawi"
+  },
+  {
+    "i": 208,
+    "route": "#/top10/stay/malawi",
+    "title": "Top 10 Places to Stay in Malawi",
+    "type": "collection",
+    "priorPhotos": 11,
+    "docTitle": "Top 10 Places to Stay in Malawi | Feel Malawi"
+  },
+  {
+    "i": 209,
+    "route": "#/top10/eat/malawi",
+    "title": "Top 10 Places to Eat in Malawi",
+    "type": "collection",
+    "priorPhotos": 4,
+    "docTitle": "Top 10 Places to Eat in Malawi | Feel Malawi"
+  },
+  {
+    "i": 210,
+    "route": "#/top10/gems/malawi",
+    "title": "Top 10 Hidden Gems in Malawi",
+    "type": "collection",
+    "priorPhotos": 9,
+    "docTitle": "Top 10 Hidden Gems in Malawi | Feel Malawi"
+  },
+  {
+    "i": 211,
+    "route": "#/place/mchenga-nkwichi",
+    "title": "Mchenga Nkwichi.",
+    "type": "destination",
+    "priorPhotos": 10,
+    "docTitle": "Mchenga Nkwichi. | Feel Malawi"
   }
 ]
