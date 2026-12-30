@@ -67,19 +67,58 @@ function reconcile({feed,registry,discovery,now=Date.now(),scope='pilot'}){
   for(const id of catalog.keys())if(!registry.items.some(e=>e.id===id))events.push({id,status:'NO_AUTOMATIC_INITIAL_RELEASE'});
   return {draft_registry:{...registry,items:draft},events};
 }
+// Source availability is an independent, redacted negative cache. A definitive
+// absent stream is preview-only until its exact catalog identity changes or an
+// operator explicitly clears the cache. Transient API failures never qualify.
+const NO_STREAM=new Set(['PROVIDER_NO_STREAM','NOT_REEL_VIDEO','PROVIDER_ACCOUNT_UNSUPPORTED']);
+// Exact original Reel metadata checks from the Make history on 30 Dec 2026.
+// The corresponding canonical HQ event is africa-guide-gallery-stream-scheduled-20261230-b36f8806.
+// A seed is only effective if the verified Saved export confirms the same owner.
+const initialAvailability=Object.freeze(Object.fromEntries([
+  ['De9L58jRu2w','debsandidge','PROVIDER_NO_STREAM','2026-12-30T17:22:31Z'],
+  ['DgyTJvnAJ6I','natgeo','PROVIDER_NO_STREAM','2026-12-30T17:26:24Z'],
+  ['Dhh-SzmtvAx','nana_worldwide','PROVIDER_NO_STREAM','2026-12-30T17:23:31Z'],
+  ['DhiRpzSgpeu','ole_shukur_','PROVIDER_ACCOUNT_UNSUPPORTED','2026-12-30T17:19:09Z']
+].map(([id,handle,status,checked_at])=>[id,Object.freeze({id,url:`https://www.instagram.com/reel/${id}/`,handle,status,checked_at})])));
+function cachedUnavailable(item,creatorIndex,previousAvailability){
+  const past=previousAvailability?.[item.id],owner=creatorIndex[item.id];
+  return !!past&&NO_STREAM.has(past.status)&&past.url===item.url&&owner?.state==='VERIFIED_SAVED_EXPORT_OWNER'&&past.handle===owner.handle&&validTime(past.checked_at);
+}
+function updateAvailability({feed,creatorIndex,previousAvailability={},discovery,now=Date.now()}){
+  const catalog=catalogContract(feed),index=Object.create(null);
+  for(const [id,item] of catalog){
+    const old=previousAvailability[id],owner=creatorIndex[id];
+    if(old&&old.url===item.url&&owner?.state==='VERIFIED_SAVED_EXPORT_OWNER'&&old.handle===owner.handle&&validTime(old.checked_at)&&typeof old.status==='string'){
+      index[id]={id,url:item.url,handle:owner.handle,status:old.status,checked_at:old.checked_at};
+    }
+  }
+  for(const result of discovery.items||[]){
+    const item=catalog.get(result.id),owner=creatorIndex[result.id];
+    if(!item||owner?.state!=='VERIFIED_SAVED_EXPORT_OWNER'||result.handle!==owner.handle)continue;
+    if(NO_STREAM.has(result.status)||result.exact_match){
+      index[result.id]={id:result.id,url:item.url,handle:owner.handle,status:result.status,checked_at:iso(now)};
+    }
+  }
+  return index;
+}
 // Reuses the existing playback registry, rights gate and feed. This computes a
 // private daily discovery/renewal draft; it does not fetch any media bytes.
-async function dailyCatalog({feed,registry,report,previousCreatorIndex={},rights={},get,maxRequests=200,maxPagesPerCreator=10,now=Date.now(),dailyDiscovery=true}){
+async function dailyCatalog({feed,registry,report,previousCreatorIndex={},previousAvailability=initialAvailability,rights={},get,maxRequests=200,maxPagesPerCreator=10,now=Date.now(),dailyDiscovery=true}){
   const creatorIndex=mergeCreatorIndex(report,previousCreatorIndex), p=plan({feed,registry,scope:'catalog',now});
   // Renew due existing releases first, then discover new saved records once per day.
   // Grouping by author means the same provider page services many saved Reels.
   const due=p.items.filter(x=>x.due).sort((a,b)=>(a.expires_at||'').localeCompare(b.expires_at||''));
-  const selectedIds=[...due.map(x=>x.id),...p.items.filter(x=>dailyDiscovery&&['NO_RELEASED_ORIGINAL','RELEASE_OR_RIGHTS_GATE_REQUIRED'].includes(x.status)).map(x=>x.id)];
+  const catalog=catalogContract(feed);
+  const undiscovered=p.items.filter(x=>dailyDiscovery&&['NO_RELEASED_ORIGINAL','RELEASE_OR_RIGHTS_GATE_REQUIRED'].includes(x.status));
+  const skipped=undiscovered.filter(x=>cachedUnavailable(catalog.get(x.id),creatorIndex,previousAvailability));
+  const skipIds=new Set(skipped.map(x=>x.id));
+  const selectedIds=[...due.map(x=>x.id),...undiscovered.filter(x=>!skipIds.has(x.id)).map(x=>x.id)];
   const ranks=new Map(selectedIds.map((id,i)=>[id,i]));
   const orderedFeed={...feed,items:[...feed.items].sort((a,b)=>(ranks.get(a.id)??Infinity)-(ranks.get(b.id)??Infinity))};
   const discovery=await resolveCatalog({feed:orderedFeed,creatorIndex,get,rights,selectedIds,maxRequests,maxPagesPerCreator,now});
   const renewal=reconcile({feed,registry,discovery,scope:'catalog',now});
-  return {creatorIndex,plan:p,discovery,renewal};
+  const availability=updateAvailability({feed,creatorIndex,previousAvailability,discovery,now});
+  return {creatorIndex,availability,previewOnlySkipped:skipped.map(x=>x.id),plan:p,discovery,renewal};
 }
 async function main(){
   if(process.argv.includes('--catalog')){
@@ -92,16 +131,16 @@ async function main(){
     if(insideRepo(dir))throw Error('Private directory must be outside the repository');
     mkdirSync(dir,{recursive:true,mode:0o700});
     if(insideRepo(realpathSync(dir)))throw Error('Private directory cannot resolve into repository');
-    const indexPath=path.join(dir,'creator-index.json'),read=p=>JSON.parse(readFileSync(p,'utf8'));
+    const indexPath=path.join(dir,'creator-index.json'),availabilityPath=path.join(dir,'availability-index.json'),read=p=>JSON.parse(readFileSync(p,'utf8'));
     const feed=read(process.env.FM_CATALOG_FEED||'assets/feelmalawi-stories/feed.json');
     const registry=read(process.env.FM_CATALOG_REGISTRY||'assets/feelmalawi-stories/playback.json');
-    const report=read(reportPath),previousCreatorIndex=existsSync(indexPath)?read(indexPath):{};
+    const report=read(reportPath),previousCreatorIndex=existsSync(indexPath)?read(indexPath):{},previousAvailability=existsSync(availabilityPath)?read(availabilityPath):initialAvailability;
     const rights=process.env.FM_META_RIGHTS_MAP?read(process.env.FM_META_RIGHTS_MAP):{};
-    const r=await dailyCatalog({feed,registry,report,previousCreatorIndex,rights,get:makeRequest(token),maxRequests:Number(process.env.FM_META_MAX_REQUESTS||200),maxPagesPerCreator:Number(process.env.FM_META_MAX_PAGES_PER_CREATOR||10),dailyDiscovery:!process.argv.includes('--renew-only')});
+    const r=await dailyCatalog({feed,registry,report,previousCreatorIndex,previousAvailability,rights,get:makeRequest(token),maxRequests:Number(process.env.FM_META_MAX_REQUESTS||200),maxPagesPerCreator:Number(process.env.FM_META_MAX_PAGES_PER_CREATOR||10),dailyDiscovery:!process.argv.includes('--renew-only')});
     const save=(file,data)=>{const target=path.join(dir,file),tmp=target+'.'+process.pid+'.tmp';writeFileSync(tmp,JSON.stringify(data,null,2)+'\n',{mode:0o600,flag:'wx'});renameSync(tmp,target);};
-    save('creator-index.json',r.creatorIndex);save('playback-draft.json',r.renewal.draft_registry);
-    const redacted={...r.discovery,items:r.discovery.items.map(({candidate,preview_candidate,...item})=>item),events:r.renewal.events,status:'PRIVATE_DRAFT_NO_RELEASE'};
-    save('last-run.json',redacted);console.log(JSON.stringify({status:redacted.status,catalog_count:redacted.catalog_count,processed:redacted.processed,creators:redacted.creators,requests:redacted.requests,qualified:redacted.qualified}));return;
+    save('creator-index.json',r.creatorIndex);save('availability-index.json',r.availability);save('playback-draft.json',r.renewal.draft_registry);
+    const redacted={...r.discovery,items:r.discovery.items.map(({candidate,preview_candidate,...item})=>item),events:r.renewal.events,preview_only_skipped:r.previewOnlySkipped.length,status:'PRIVATE_DRAFT_NO_RELEASE'};
+    save('last-run.json',redacted);console.log(JSON.stringify({status:redacted.status,catalog_count:redacted.catalog_count,processed:redacted.processed,creators:redacted.creators,requests:redacted.requests,qualified:redacted.qualified,preview_only_skipped:redacted.preview_only_skipped}));return;
   }
   const feed=JSON.parse(readFileSync('assets/feelmalawi-stories/feed.json','utf8')),registry=JSON.parse(readFileSync('assets/feelmalawi-stories/playback.json','utf8'));
   const p=plan({feed,registry});
@@ -115,4 +154,4 @@ async function main(){
   console.log(JSON.stringify({...p,probe_status:'METADATA_PROBE_ONLY',qualified:d.qualified,discovery:d.items.map(({candidate,preview_candidate,...v})=>v),events:candidate.events},null,2));
 }
 if(require.main===module)main().catch(()=>{console.error('BLOCKED: renewal metadata probe failed');process.exitCode=1;});
-module.exports={AHEAD,CADENCE,plan,reconcile,dailyCatalog};
+module.exports={AHEAD,CADENCE,plan,reconcile,dailyCatalog,cachedUnavailable,updateAvailability,initialAvailability};
