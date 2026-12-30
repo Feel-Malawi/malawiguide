@@ -1254,6 +1254,62 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
+      "asset_key": "assets/images/quality-first/field-wildlife-413531437.webp",
+      "references": [
+        "wildlife.html:photos:profile-17",
+        "wildlife.html:rows:16.photo"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/field-wildlife-444013655.webp",
+      "references": [
+        "wildlife.html:photos:editorial-56",
+        "wildlife.html:photos:profile-56",
+        "wildlife.html:rows:55.photo"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/field-wildlife-445036338.webp",
+      "references": [
+        "wildlife.html:photos:profile-60",
+        "wildlife.html:rows:59.photo"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/field-wildlife-445484256.webp",
+      "references": [
+        "wildlife.html:photos:editorial-14",
+        "wildlife.html:photos:profile-14",
+        "wildlife.html:rows:13.photo"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/field-wildlife-447443830.webp",
+      "references": [
+        "wildlife.html:photos:profile-57",
+        "wildlife.html:rows:56.photo"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/field-wildlife-613854012.webp",
+      "references": [
+        "wildlife.html:photos:profile-73",
+        "wildlife.html:rows:72.photo"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
       "asset_key": "assets/images/quality-first/gm-v2-flora-mulanje.webp",
       "references": [
         "assets/brand/subpage-ui.js:exactSupplement:top10-editorial.1",
@@ -2183,25 +2239,6 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
-      "asset_key": "https://2.bp.blogspot.com/-VEp-zB67UF8/WTUyyPboKlI/AAAAAAAARAQ/lBySx5obyyg2zEPYpyjrZsz6xuoqnSGYACLcB/s1600/Pied%2Bkingfisher%2B-%2BCeryle%2Brudis8.jpg",
-      "references": [
-        "wildlife.html:photos:profile-57",
-        "wildlife.html:rows:56.photo"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
-      "asset_key": "https://afbid.africanbirdclub.org/public/imgdata/photos/1567/15671547188631.jpg",
-      "references": [
-        "wildlife.html:photos:editorial-56",
-        "wildlife.html:photos:profile-56",
-        "wildlife.html:rows:55.photo"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
       "asset_key": "https://africanotternetwork.org/wp-content/uploads/2018/03/banner_seanbraine1.jpg",
       "references": [
         "wildlife.html:photos:profile-39",
@@ -2584,16 +2621,6 @@
       "references": [
         "wildlife.html:photos:profile-64",
         "wildlife.html:rows:63.photo"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
-      "asset_key": "https://cdn.fstoppers.com/styles/xlarge/s3/photos/124581/08/30/0bf6b639823372b10b7b59e4fde9a871.jpg?itok=p0Z3a1GL",
-      "references": [
-        "wildlife.html:photos:editorial-14",
-        "wildlife.html:photos:profile-14",
-        "wildlife.html:rows:13.photo"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -3029,15 +3056,6 @@
       "references": [
         "wildlife.html:photos:profile-81",
         "wildlife.html:rows:80.photo"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
-      "asset_key": "https://inaturalist-open-data.s3.amazonaws.com/photos/72428489/large.jpg",
-      "references": [
-        "wildlife.html:photos:profile-17",
-        "wildlife.html:rows:16.photo"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -4161,24 +4179,6 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
-      "asset_key": "https://warwicktarboton.co.za/images/BIRD%20jpgs/resized/710-African-Paradise-Flycatcher-Kokanje-K14204.jpg",
-      "references": [
-        "wildlife.html:photos:profile-60",
-        "wildlife.html:rows:59.photo"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
-      "asset_key": "https://welcometozambia.com/wp-content/uploads/2022/08/nile-monitor-1.jpg",
-      "references": [
-        "wildlife.html:photos:profile-73",
-        "wildlife.html:rows:72.photo"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
       "asset_key": "https://welcometozambia.com/wp-content/uploads/2022/08/side-striped-jackal-2.jpg",
       "references": [
         "wildlife.html:photos:profile-40",
@@ -5036,13 +5036,13 @@
     "Rights requests and personal contact data must never be written to this public repository"
   ],
   "unparsed_maps": [],
-  "record_count": 2544,
+  "record_count": 2547,
   "counts_by_state": {
     "ACQUISITION_CANDIDATE_RECHECK": 820,
     "OWNER_ARCHIVE_RELEASE_RECORDED": 140,
-    "RECORDED_LICENCE_RECHECK_TERMS": 900,
+    "RECORDED_LICENCE_RECHECK_TERMS": 917,
     "RESTRICTED_REVIEW": 5,
-    "REVIEW_REQUIRED": 679
+    "REVIEW_REQUIRED": 665
   },
   "records": [
     {
@@ -39336,14 +39336,14 @@
     },
     {
       "reference": "wildlife.html:photos:editorial-14",
-      "asset": "https://cdn.fstoppers.com/styles/xlarge/s3/photos/124581/08/30/0bf6b639823372b10b7b59e4fde9a871.jpg?itok=p0Z3a1GL",
-      "title": "Male sable antelope; location unconfirmed",
-      "credit": "Kobus Schoeman",
-      "source": "https://fstoppers.com/media/252328",
-      "licence": "Rights not cleared",
-      "licence_url": "",
-      "modifications": "",
-      "rights_state": "REVIEW_REQUIRED",
+      "asset": "/assets/images/quality-first/field-wildlife-445484256.webp",
+      "title": "Sable antelope · Hippotragus niger · Malawi, 2024-09-26",
+      "credit": "William Stephens / iNaturalist",
+      "source": "https://www.inaturalist.org/observations/249233968",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "Resized WebP; display crop",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance"
     },
     {
@@ -39396,14 +39396,14 @@
     },
     {
       "reference": "wildlife.html:photos:editorial-56",
-      "asset": "https://afbid.africanbirdclub.org/public/imgdata/photos/1567/15671547188631.jpg",
-      "title": "Malachite kingfisher; location unconfirmed",
-      "credit": "African Bird Club (publisher; photographer unconfirmed)",
-      "source": "https://afbid.africanbirdclub.org/search/birddetails/species/925/35378",
-      "licence": "Rights not cleared",
-      "licence_url": "",
-      "modifications": "",
-      "rights_state": "REVIEW_REQUIRED",
+      "asset": "/assets/images/quality-first/field-wildlife-444013655.webp",
+      "title": "Malachite kingfisher · Corythornis cristatus · Malawi, 2024-09-25",
+      "credit": "William Stephens / iNaturalist",
+      "source": "https://www.inaturalist.org/observations/248493158",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "Resized WebP; display crop",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance"
     },
     {
@@ -39624,14 +39624,14 @@
     },
     {
       "reference": "wildlife.html:photos:profile-14",
-      "asset": "https://cdn.fstoppers.com/styles/xlarge/s3/photos/124581/08/30/0bf6b639823372b10b7b59e4fde9a871.jpg?itok=p0Z3a1GL",
-      "title": "Male sable antelope; location unconfirmed",
-      "credit": "Kobus Schoeman",
-      "source": "https://fstoppers.com/media/252328",
-      "licence": "Rights not cleared",
-      "licence_url": "",
-      "modifications": "",
-      "rights_state": "REVIEW_REQUIRED",
+      "asset": "/assets/images/quality-first/field-wildlife-445484256.webp",
+      "title": "Sable antelope · Hippotragus niger · Malawi, 2024-09-26",
+      "credit": "William Stephens / iNaturalist",
+      "source": "https://www.inaturalist.org/observations/249233968",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "Resized WebP; display crop",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance"
     },
     {
@@ -39660,14 +39660,14 @@
     },
     {
       "reference": "wildlife.html:photos:profile-17",
-      "asset": "https://inaturalist-open-data.s3.amazonaws.com/photos/72428489/large.jpg",
-      "title": "Male waterbuck; location unverified",
-      "credit": "iNaturalist contributor (name and licence to verify)",
-      "source": "https://www.inaturalist.org/photos/72428489",
-      "licence": "Rights not cleared",
-      "licence_url": "",
-      "modifications": "",
-      "rights_state": "REVIEW_REQUIRED",
+      "asset": "/assets/images/quality-first/field-wildlife-413531437.webp",
+      "title": "Waterbuck · Kobus ellipsiprymnus · Malawi, 2024-07-26",
+      "credit": "Josiah Londerée / iNaturalist",
+      "source": "https://www.inaturalist.org/observations/232747031",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "Resized WebP; display crop",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance"
     },
     {
@@ -40020,26 +40020,26 @@
     },
     {
       "reference": "wildlife.html:photos:profile-56",
-      "asset": "https://afbid.africanbirdclub.org/public/imgdata/photos/1567/15671547188631.jpg",
-      "title": "Malachite kingfisher; location unconfirmed",
-      "credit": "African Bird Club (publisher; photographer unconfirmed)",
-      "source": "https://afbid.africanbirdclub.org/search/birddetails/species/925/35378",
-      "licence": "Rights not cleared",
-      "licence_url": "",
-      "modifications": "",
-      "rights_state": "REVIEW_REQUIRED",
+      "asset": "/assets/images/quality-first/field-wildlife-444013655.webp",
+      "title": "Malachite kingfisher · Corythornis cristatus · Malawi, 2024-09-25",
+      "credit": "William Stephens / iNaturalist",
+      "source": "https://www.inaturalist.org/observations/248493158",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "Resized WebP; display crop",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance"
     },
     {
       "reference": "wildlife.html:photos:profile-57",
-      "asset": "https://2.bp.blogspot.com/-VEp-zB67UF8/WTUyyPboKlI/AAAAAAAARAQ/lBySx5obyyg2zEPYpyjrZsz6xuoqnSGYACLcB/s1600/Pied%2Bkingfisher%2B-%2BCeryle%2Brudis8.jpg",
-      "title": "Pied kingfisher in flight; locality unverified",
-      "credit": "Bird World (publisher; original photographer unconfirmed)",
-      "source": "https://indianbirds.thedynamicnature.com/2017/05/pied-kingfisher-photos.html",
-      "licence": "Rights not cleared",
-      "licence_url": "",
-      "modifications": "",
-      "rights_state": "REVIEW_REQUIRED",
+      "asset": "/assets/images/quality-first/field-wildlife-447443830.webp",
+      "title": "Pied kingfisher · Ceryle rudis · Malawi, 2024-10-01",
+      "credit": "William Stephens / iNaturalist",
+      "source": "https://www.inaturalist.org/observations/250214164",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "Resized WebP; display crop",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance"
     },
     {
@@ -40056,14 +40056,14 @@
     },
     {
       "reference": "wildlife.html:photos:profile-60",
-      "asset": "https://warwicktarboton.co.za/images/BIRD%20jpgs/resized/710-African-Paradise-Flycatcher-Kokanje-K14204.jpg",
-      "title": "African paradise flycatcher; Kokanje reference",
-      "credit": "Warwick Tarboton (photographer website; individual credit to verify)",
-      "source": "https://warwicktarboton.co.za/birdpgs/710PaFly.html",
-      "licence": "Rights not cleared",
-      "licence_url": "",
-      "modifications": "",
-      "rights_state": "REVIEW_REQUIRED",
+      "asset": "/assets/images/quality-first/field-wildlife-445036338.webp",
+      "title": "African paradise flycatcher · Terpsiphone viridis · Malawi, 2024-10-07",
+      "credit": "William Stephens / iNaturalist",
+      "source": "https://www.inaturalist.org/observations/249007141",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "Resized WebP; display crop",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance"
     },
     {
@@ -40128,14 +40128,14 @@
     },
     {
       "reference": "wildlife.html:photos:profile-73",
-      "asset": "https://welcometozambia.com/wp-content/uploads/2022/08/nile-monitor-1.jpg",
-      "title": "Nile monitor; locality unverified",
-      "credit": "Welcome to Zambia (publisher; photographer unconfirmed)",
-      "source": "https://welcometozambia.com/reptiles_amphibians/monitor-lizards/nile-monitor/",
-      "licence": "Rights not cleared",
-      "licence_url": "",
-      "modifications": "",
-      "rights_state": "REVIEW_REQUIRED",
+      "asset": "/assets/images/quality-first/field-wildlife-613854012.webp",
+      "title": "Nile monitor · Varanus niloticus · Malawi, 2025-09-22",
+      "credit": "Andy Wallace (iNaturalist uploader)",
+      "source": "https://www.inaturalist.org/observations/337649043",
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "Resized WebP; display crop",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance"
     },
     {
@@ -40464,14 +40464,14 @@
     },
     {
       "reference": "wildlife.html:rows:13.photo",
-      "asset": "https://cdn.fstoppers.com/styles/xlarge/s3/photos/124581/08/30/0bf6b639823372b10b7b59e4fde9a871.jpg?itok=p0Z3a1GL",
-      "title": "Male sable antelope; location unconfirmed",
-      "credit": "Kobus Schoeman",
-      "source": "https://fstoppers.com/media/252328",
-      "licence": "Rights not cleared",
-      "licence_url": "",
-      "modifications": "",
-      "rights_state": "REVIEW_REQUIRED",
+      "asset": "/assets/images/quality-first/field-wildlife-445484256.webp",
+      "title": "Sable antelope · Hippotragus niger · Malawi, 2024-09-26",
+      "credit": "William Stephens / iNaturalist",
+      "source": "https://www.inaturalist.org/observations/249233968",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "Resized WebP; display crop",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance"
     },
     {
@@ -40500,14 +40500,14 @@
     },
     {
       "reference": "wildlife.html:rows:16.photo",
-      "asset": "https://inaturalist-open-data.s3.amazonaws.com/photos/72428489/large.jpg",
-      "title": "Male waterbuck; location unverified",
-      "credit": "iNaturalist contributor (name and licence to verify)",
-      "source": "https://www.inaturalist.org/photos/72428489",
-      "licence": "Rights not cleared",
-      "licence_url": "",
-      "modifications": "",
-      "rights_state": "REVIEW_REQUIRED",
+      "asset": "/assets/images/quality-first/field-wildlife-413531437.webp",
+      "title": "Waterbuck · Kobus ellipsiprymnus · Malawi, 2024-07-26",
+      "credit": "Josiah Londerée / iNaturalist",
+      "source": "https://www.inaturalist.org/observations/232747031",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "Resized WebP; display crop",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance"
     },
     {
@@ -41040,26 +41040,26 @@
     },
     {
       "reference": "wildlife.html:rows:55.photo",
-      "asset": "https://afbid.africanbirdclub.org/public/imgdata/photos/1567/15671547188631.jpg",
-      "title": "Malachite kingfisher; location unconfirmed",
-      "credit": "African Bird Club (publisher; photographer unconfirmed)",
-      "source": "https://afbid.africanbirdclub.org/search/birddetails/species/925/35378",
-      "licence": "Rights not cleared",
-      "licence_url": "",
-      "modifications": "",
-      "rights_state": "REVIEW_REQUIRED",
+      "asset": "/assets/images/quality-first/field-wildlife-444013655.webp",
+      "title": "Malachite kingfisher · Corythornis cristatus · Malawi, 2024-09-25",
+      "credit": "William Stephens / iNaturalist",
+      "source": "https://www.inaturalist.org/observations/248493158",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "Resized WebP; display crop",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance"
     },
     {
       "reference": "wildlife.html:rows:56.photo",
-      "asset": "https://2.bp.blogspot.com/-VEp-zB67UF8/WTUyyPboKlI/AAAAAAAARAQ/lBySx5obyyg2zEPYpyjrZsz6xuoqnSGYACLcB/s1600/Pied%2Bkingfisher%2B-%2BCeryle%2Brudis8.jpg",
-      "title": "Pied kingfisher in flight; locality unverified",
-      "credit": "Bird World (publisher; original photographer unconfirmed)",
-      "source": "https://indianbirds.thedynamicnature.com/2017/05/pied-kingfisher-photos.html",
-      "licence": "Rights not cleared",
-      "licence_url": "",
-      "modifications": "",
-      "rights_state": "REVIEW_REQUIRED",
+      "asset": "/assets/images/quality-first/field-wildlife-447443830.webp",
+      "title": "Pied kingfisher · Ceryle rudis · Malawi, 2024-10-01",
+      "credit": "William Stephens / iNaturalist",
+      "source": "https://www.inaturalist.org/observations/250214164",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "Resized WebP; display crop",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance"
     },
     {
@@ -41088,14 +41088,14 @@
     },
     {
       "reference": "wildlife.html:rows:59.photo",
-      "asset": "https://warwicktarboton.co.za/images/BIRD%20jpgs/resized/710-African-Paradise-Flycatcher-Kokanje-K14204.jpg",
-      "title": "African paradise flycatcher; Kokanje reference",
-      "credit": "Warwick Tarboton (photographer website; individual credit to verify)",
-      "source": "https://warwicktarboton.co.za/birdpgs/710PaFly.html",
-      "licence": "Rights not cleared",
-      "licence_url": "",
-      "modifications": "",
-      "rights_state": "REVIEW_REQUIRED",
+      "asset": "/assets/images/quality-first/field-wildlife-445036338.webp",
+      "title": "African paradise flycatcher · Terpsiphone viridis · Malawi, 2024-10-07",
+      "credit": "William Stephens / iNaturalist",
+      "source": "https://www.inaturalist.org/observations/249007141",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "Resized WebP; display crop",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance"
     },
     {
@@ -41268,14 +41268,14 @@
     },
     {
       "reference": "wildlife.html:rows:72.photo",
-      "asset": "https://welcometozambia.com/wp-content/uploads/2022/08/nile-monitor-1.jpg",
-      "title": "Nile monitor; locality unverified",
-      "credit": "Welcome to Zambia (publisher; photographer unconfirmed)",
-      "source": "https://welcometozambia.com/reptiles_amphibians/monitor-lizards/nile-monitor/",
-      "licence": "Rights not cleared",
-      "licence_url": "",
-      "modifications": "",
-      "rights_state": "REVIEW_REQUIRED",
+      "asset": "/assets/images/quality-first/field-wildlife-613854012.webp",
+      "title": "Nile monitor · Varanus niloticus · Malawi, 2025-09-22",
+      "credit": "Andy Wallace (iNaturalist uploader)",
+      "source": "https://www.inaturalist.org/observations/337649043",
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "Resized WebP; display crop",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance"
     },
     {
@@ -41387,6 +41387,30 @@
       "evidence_scope": "Source metadata only, not a new rights clearance"
     },
     {
+      "reference": "wildlife.html:rows:81.photo",
+      "asset": "/assets/images/quality-first/field-wildlife-378247818.webp",
+      "title": "Mulanje pygmy chameleon · Rhampholeon platyceps · Malawi, 2024-04-28 · field record (held by observer; do not handle wildlife)",
+      "credit": "Suhei Castro / iNaturalist",
+      "source": "https://www.inaturalist.org/observations/214018141",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "Resized WebP; display crop",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance"
+    },
+    {
+      "reference": "wildlife.html:rows:82.photo",
+      "asset": "/assets/images/quality-first/field-wildlife-gecko-paratype.webp",
+      "title": "Lygodactylus rex · museum paratype specimen; not a field photograph; locality not asserted",
+      "credit": "Donald G. Broadley · Museum of Comparative Zoology, Harvard University",
+      "source": "https://commons.wikimedia.org/wiki/File:Lygodactylus_rex_BROADLEY_1963_Paratype.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP conversion at original dimensions",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance"
+    },
+    {
       "reference": "wildlife.html:rows:83.photo",
       "asset": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Platysaurus_mitchelli_-_Tony_Rebelo_-_443313379.jpeg",
       "title": "Mitchell’s flat lizard photographed in Malawi, 2024",
@@ -41443,6 +41467,18 @@
       "licence": "CC BY 4.0",
       "licence_url": "https://creativecommons.org/licenses/by/4.0/",
       "modifications": "",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance"
+    },
+    {
+      "reference": "wildlife.html:rows:90.photo",
+      "asset": "/assets/images/quality-first/field-wildlife-damselfly-usnment00827155.webp",
+      "title": "Oreocnemis phoenix · preserved museum specimen from Malawi, 2004 · crop to specimen (locality label withheld)",
+      "credit": "Picturae · Smithsonian NMNH, Entomology",
+      "source": "https://collections.nmnh.si.edu/search/ento/?ark=ark:/65665/33bba0c26dcd7468eb4c1eec1a4149fb8",
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "Cropped to specimen; resized WebP",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance"
     },
