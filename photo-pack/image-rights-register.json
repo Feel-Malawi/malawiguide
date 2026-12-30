@@ -5036,11 +5036,11 @@
     "Rights requests and personal contact data must never be written to this public repository"
   ],
   "unparsed_maps": [],
-  "record_count": 2547,
+  "record_count": 2548,
   "counts_by_state": {
     "ACQUISITION_CANDIDATE_RECHECK": 820,
     "OWNER_ARCHIVE_RELEASE_RECORDED": 140,
-    "RECORDED_LICENCE_RECHECK_TERMS": 917,
+    "RECORDED_LICENCE_RECHECK_TERMS": 918,
     "RESTRICTED_REVIEW": 5,
     "REVIEW_REQUIRED": 665
   },
@@ -6394,6 +6394,21 @@
       "original_asset": "",
       "declared_sha256": "",
       "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:makuzi-beach-lodge.2",
+      "asset": "assets/images/quality-first/makuzi-beach-2012-chris-freiburg-cc-by.jpg",
+      "title": "Makuzi Beach, 15 August 2012 · archival shoreline photograph, not current accommodation facilities",
+      "credit": "chris_freiburg",
+      "source": "https://www.flickr.com/photos/10419171@N02/7997008092",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "Published source JPEG preserved without editing; display crop only",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Primary Flickr page CC BY 2.0 and photo date checked; album tag makuzibeachlodge and adjacent photos reception and bar confirm beach location; original 1024x768 JPEG inspected; archival shoreline, not current facilities",
+      "original_asset": "https://live.staticflickr.com/8033/7997008092_71e20d1844_b.jpg",
+      "declared_sha256": "ae529f08a164740840ff227c9c29651f5fff30e00b322d649b6ab66f10510e51",
+      "placement_scope": "One route-scoped supplemental gallery; dynamic browser verification required"
     },
     {
       "reference": "assets/brand/subpage-ui.js:exactSupplement:mango-drift.0",
@@ -41496,3 +41511,4 @@
     }
   ]
 }
+
