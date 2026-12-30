@@ -32,7 +32,7 @@ const fake=(route="#/place/likoma-island",standalone="",initialItems=[{id:"Fake_
  const win=events({document:doc,location:{origin:"https://preview.invalid",href:"https://preview.invalid/"+route,hash:route},navigator:{},matchMedia:q=>({matches:q.includes("min-width")?desktop:reduced}),fetch:async u=>{
   fetches.push(u.href);return {ok:true,json:async()=>u.href.endsWith("feed.json")?{schema_version:1,source:"feelmalawi",items:initialItems}:u.href.endsWith("previews.json")?previews:taxonomy};
  }});
- let states=[{state:null,url:win.location.href}];win.scrollY=247;win.scrollTo=(x,y)=>{win.scrollY=y;};win.history={get state(){return states.at(-1).state;},pushState(v,title,url){states.push({state:v,url});win.location.href=url;},back(){if(states.length>1)states.pop();win.location.href=states.at(-1).url;win.fire("popstate");}};
+ let states=[{state:null,url:win.location.href}];win.scrollY=247;win.scrollTo=(x,y)=>{win.scrollY=y;};win.history={get state(){return states.at(-1).state;},pushState(v,title,url){url=new URL(url,win.location.href).href;states.push({state:v,url});win.location.href=url;},back(){if(states.length>1)states.pop();win.location.href=states.at(-1).url;win.fire("popstate");}};
  win.IntersectionObserver=class{constructor(cb){this.cb=cb;observers.push(this);}observe(){}disconnect(){}};
  win.MutationObserver=class{constructor(cb){this.cb=cb;}observe(){}};
  const context={window:win, URL, fmExternalMediaAllowed:()=>consent,
@@ -220,4 +220,25 @@ test("reject expired cover and mismatched or duplicate source metadata",()=>{
  assert.equal(normalizePreviews(wrap([p]),[item],expiry*1000).size,0);
  assert.equal(normalizePreviews(wrap([p,p]),[item],expiry*1000-1).size,0);
  assert.equal(normalizePreviews(wrap([{...p,poster_url:p.poster_url.replace("cdninstagram.com","evil.example")}]),[item],expiry*1000-1).size,0);
+});
+
+test("history registration precedes provider mount, and failed registration never navigates away",async()=>{
+ const x=fake("#/gallery");await x.settle();x.consent(true);
+ const first=x.doc.root.querySelector(".fm-gallery-tile").querySelector("button");
+ x.win.history.pushState=()=>{throw new Error("blocked history");};
+ let back=0;x.win.history.back=()=>{back++;};
+ first.fire("click");
+ assert.equal(x.doc.root.querySelector(".fm-gallery-dialog").getAttribute("data-fm-history"),"unavailable");
+ x.doc.root.querySelectorAll("button").find(b=>b.getAttribute("aria-label")==="Back to video wall").fire("click");
+ assert.equal(back,0);assert.equal(x.doc.root.querySelector(".fm-gallery-dialog").hidden,true);
+});
+test("source cover itself is a clickable original link",async()=>{
+ const expiry=Math.floor(Date.now()/1000)+86400*3, signed=expiry.toString(16);
+ const item={id:"Fake_ONE",url:"https://www.instagram.com/reel/Fake_ONE/",categories:["likoma"],embed_mode:"link_only"};
+ const rec={id:item.id,source_url:item.url,poster_kind:"provider_share_cover",poster_url:"https://scontent.cdninstagram.com/example.jpg?oe="+signed,credit:"Creator",expires_at:new Date(expiry*1000).toISOString()};
+ const x=fake("#/gallery","",[item],{schema_version:1,source:"feelmalawi",items:[rec]});await x.settle();x.consent(true);
+ x.doc.root.querySelector(".fm-gallery-tile").querySelector("button").fire("click");
+ const cover=x.doc.root.querySelector(".fm-gallery-source-cover");
+ assert.ok(cover);assert.equal(cover.href,item.url);assert.ok(cover.querySelector("img"));
+ assert.equal(x.doc.root.querySelector(".fm-gallery-dialog").getAttribute("data-fm-history"),"registered");
 });

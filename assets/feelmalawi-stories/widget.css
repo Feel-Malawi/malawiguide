@@ -89,3 +89,13 @@
 .fm-gallery-no-preview img{visibility:hidden}
 .fm-gallery-has-preview img{visibility:visible}
 .fm-gallery-source-only{touch-action:pan-x}
+
+/* Pilot V9.2: provider share covers already contain the original play glyph.
+   Remove duplicate decorative UI; keep arrow on source-only cards. */
+.fm-gallery-has-preview:not(.fm-gallery-tile-source) .fm-gallery-tile-glyph{display:none}
+.fm-gallery-source-only .fm-gallery-source-cover{display:block;padding:0;max-width:100%;text-decoration:none}
+.fm-gallery-source-cover img{cursor:pointer}
+@media(max-width:859px){
+  .fm-gallery-stage{grid-template-columns:20px minmax(0,1fr) 20px}
+  .fm-gallery-swipe-rail{min-width:20px}
+}

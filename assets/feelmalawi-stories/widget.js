@@ -137,7 +137,7 @@
       const stream=node("div");stream.className="fm-story-stream fm-gallery-wall";section.append(stream);
       const more=node("button","More videos");more.type="button";more.className="fm-gallery-more";section.append(more);
       const empty=node("p","No videos in this category yet.");empty.className="fm-gallery-empty";empty.hidden=result.length>0;section.append(empty);
-      const cards=[];let mode=galleryMode,shown=0,dead=false,current=-1,origin=null,entry=null,scroll=0,generation=0,mounted=false,attempted=false;
+      const cards=[];let mode=galleryMode,shown=0,dead=false,current=-1,origin=null,entry=null,scroll=0,generation=0,mounted=false,attempted=false,backPending=false;
       const native=result; // Keep source-only entries in the same swipe sequence, honestly labelled.
       function originalLink(item,text){const a=node("a",text);a.href=item.url;a.target="_blank";a.rel="noopener noreferrer";a.setAttribute("aria-label","Open original video on Instagram");return a;}
       function label(item){return item.categories.map(id=>taxonomy.categories.find(c=>c.id===id)?.label||id).join(" · ");}
@@ -174,19 +174,21 @@
         }
         if(mounted||attempted)return;
         status.hidden=true;attempted=true;
-        if(item.embed_mode==="link_only"){
+        function showSource(){
           const panel=node("div");panel.className="fm-gallery-source-only";
+          const source=originalLink(item,"");source.className="fm-gallery-source-cover";
           if(item.thumbnail_url&&(!item.preview_expires||item.preview_expires>Date.now())){
             const image=node("img");image.alt="Original share cover — "+(item.preview_credit||"Instagram");image.referrerPolicy="no-referrer";
-            image.src=item.thumbnail_url;image.addEventListener("error",()=>image.remove());panel.append(image);
+            image.src=item.thumbnail_url;image.addEventListener("error",()=>source.remove());source.append(image);panel.append(source);
           }
           panel.append(originalLink(item,"Watch original on Instagram"));
-          slot.append(panel);mounted=true;return;
+          slot.replaceChildren(panel);mounted=true;
         }
+        if(item.embed_mode==="link_only"){showSource();return;}
         const serial=++generation;
         const fail=()=>{
           if(dead||current<0||serial!==generation)return;
-          slot.replaceChildren();mounted=false;status.hidden=false;status.textContent="Preview unavailable. Open the original video.";
+          showSource();status.hidden=true;
         };
         try{mounted=hooks.mountBare(slot,item.url,fail);if(!mounted)fail();}catch(e){fail();}
       }
@@ -206,16 +208,42 @@
         origin=null;
       }
       let bodyStyle={};
+      function ownsEntry(token){
+        try{return Boolean(token&&win.history?.state?.fmGalleryPlayer===token);}catch(e){return false;}
+      }
+      function registerEntry(){
+        // Register while the tap still owns the navigation, before opening the
+        // modal or mounting a cross-origin frame. A relative URL keeps the
+        // existing gallery route and avoids origin aliases in embedded browsers.
+        const token="fm-"+Date.now()+"-"+Math.random().toString(36).slice(2);
+        try{
+          const playerUrl=new URL(win.location.href);
+          playerUrl.searchParams.set("fm-player",token);
+          const state={...win.history.state,fmGalleryPlayer:token};
+          win.history.pushState(state,"",playerUrl.pathname+playerUrl.search+playerUrl.hash);
+          if(ownsEntry(token)){dialog.setAttribute("data-fm-history","registered");return token;}
+        }catch(e){}
+        dialog.setAttribute("data-fm-history","unavailable");
+        return null;
+      }
       function dismiss(){
         if(current<0)return;
-        const token=entry;
-        if(token&&win.history?.state?.fmGalleryPlayer===token){win.history.back();if(current>=0)closeNow();}
-        else closeNow();
+        const token=entry,owns=ownsEntry(token);
+        // Release the player immediately even if the native history navigation
+        // is asynchronous. Do not send Back to an unrelated page.
+        backPending=owns;
+        closeNow();
+        if(owns){
+          try{win.history.back();}catch(e){backPending=false;}
+          // Release the tap guard if the host browser never emits popstate.
+          win.setTimeout?.(()=>{backPending=false;},800);
+        }
       }
       function open(item,button){
-        if(current>=0)return;
+        if(current>=0||backPending)return;
         current=native.indexOf(item);if(current<0)return;
         wheelLast=0;wheelDelta=0;wheelTimer=0;origin=button;scroll=win.scrollY||0;
+        entry=registerEntry();
         if(document.body){
           // iOS Safari can scroll an overflow:hidden body behind a modal. Lock its
           // visual position without changing the existing photo/contextual layouts.
@@ -226,14 +254,6 @@
         root.classList.add("fm-gallery-player-open");dialog.hidden=false;
         if(typeof dialog.showModal==="function")dialog.showModal();
         else dialog.setAttribute("open","");
-        entry="fm-"+Date.now()+"-"+Math.random().toString(36).slice(2);
-        try{
-          // A distinct same-document URL makes browser Back reliable even on clients
-          // that collapse navigation entries with identical URLs. The hash stays scoped.
-          const playerUrl=new URL(win.location.href);
-          playerUrl.searchParams.set("fm-player",entry);
-          win.history?.pushState({...win.history.state,fmGalleryPlayer:entry},"",playerUrl.href);
-        }catch(e){entry=null;}
         updatePlayer();
         // Focus the dialog rather than drawing a keyboard outline around Back on touch.
         dialog.setAttribute("tabindex","-1");dialog.focus({preventScroll:true});
@@ -243,7 +263,7 @@
       dialog.addEventListener("keydown",e=>{
         if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();choose(current+(e.key==="ArrowDown"?1:-1));}
       });
-      const pop=()=>{if(current>=0&&win.history?.state?.fmGalleryPlayer!==entry)closeNow();};
+      const pop=()=>{backPending=false;if(current>=0&&!ownsEntry(entry))closeNow();};
       win.addEventListener("popstate",pop);
       prev.addEventListener("click",()=>choose(current-1));next.addEventListener("click",()=>choose(current+1));
       // Cross-origin Instagram owns its iframe. Swipes are handled on the surrounding rails and controls,
@@ -307,7 +327,7 @@
           const linkOnly=item.embed_mode==="link_only";
           const tile=node("button");
           tile.type="button";
-          tile.className="fm-gallery-tile-action";
+          tile.className="fm-gallery-tile-action"+(linkOnly?" fm-gallery-tile-source":"");
           tile.setAttribute("aria-label",(linkOnly?"View original source: ":"Open video: ")+label(item)+(item.preview_credit?" — cover: "+item.preview_credit:"")+(item.thumbnail_url?"":" — preview unavailable"));
           const img=node("img");img.hidden=true;img.alt="";img.loading="eager";img.decoding="async";img.referrerPolicy="no-referrer";if(item.preview_credit)img.title="Original share cover · "+item.preview_credit;
           const glyph=node("span",linkOnly?"↗":"▶");glyph.className="fm-gallery-tile-glyph";glyph.setAttribute("aria-hidden","true");
