@@ -1066,6 +1066,15 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
+      "asset_key": "assets/images/optimized-v1/0cacf474422c2e52a3912cc66318e4b30ae7896daa88ca2ad3b178d42d4efd76-2400.webp",
+      "references": [
+        "index.html:mgCoverageExactV7:malawi-food",
+        "taste.html:figure:1:image:1"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
       "asset_key": "assets/images/optimized-v1/1085d04660533cd8e2763c4538c9173798b2aba07fe0c7c6810730fedf418791-2400.webp",
       "references": [
         "assets/brand/subpage-ui.js:exactSupplement:butterfly-space.1",
@@ -1798,6 +1807,15 @@
       "references": [
         "assets/brand/subpage-ui.js:exactSupplement:africawildtruck-camp-lodge.1",
         "index.html:fmAreaEditorialV4:mount-mulanje.photoSources.11"
+      ],
+      "candidate_references": 0,
+      "scope": "repeated reference, not confirmed duplicate editorial placement"
+    },
+    {
+      "asset_key": "assets/images/quality-first/macro-v14-b8ecb677684bfb.webp",
+      "references": [
+        "deep-time/index.html:figure:8:image:1",
+        "index.html:fmAreaEditorialV4:zomba-plateau.photoSources.7"
       ],
       "candidate_references": 0,
       "scope": "repeated reference, not confirmed duplicate editorial placement"
@@ -3706,15 +3724,6 @@
       "scope": "repeated reference, not confirmed duplicate editorial placement"
     },
     {
-      "asset_key": "https://upload.wikimedia.org/wikipedia/commons/2/21/Baobab%2C_Malawi.jpg",
-      "references": [
-        "flora.html:figure:1:image:1",
-        "flora.html:figure:5:image:1"
-      ],
-      "candidate_references": 0,
-      "scope": "repeated reference, not confirmed duplicate editorial placement"
-    },
-    {
       "asset_key": "https://upload.wikimedia.org/wikipedia/commons/2/29/Cyrtocara_moorii.jpg",
       "references": [
         "wildlife.html:photos:profile-45",
@@ -3782,7 +3791,6 @@
     {
       "asset_key": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Malawisaurus_01.jpg",
       "references": [
-        "deep-time/index.html:figure:10:image:1",
         "extraordinary-stories/index.html:figure:11:image:1",
         "extraordinary-stories/index.html:loose-image:6"
       ],
@@ -8438,9 +8446,9 @@
     },
     {
       "reference": "deep-time/index.html:figure:10:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Malawisaurus_01.jpg",
+      "asset": "/assets/images/quality-first/uix-static-d0c1b0bfcee865d0.webp",
       "title": "Malawisaurus exhibit, Karonga museum",
-      "credit": "Malawisaurus exhibit, Karonga museum · Alexander Leisser · CC BY-SA 4.0 · original image, displayed responsively",
+      "credit": "Malawisaurus exhibit, Karonga museum · Alexander Leisser · CC BY-SA 4.0 · display copy: resized WebP, not retouched",
       "source": "https://commons.wikimedia.org/wiki/File:Malawisaurus_01.jpg",
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -8507,9 +8515,9 @@
     },
     {
       "reference": "deep-time/index.html:figure:14:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/2/2d/HPCR-UR_501-03.jpg",
+      "asset": "/assets/images/quality-first/uix-static-1fed4c8835df8983.webp",
       "title": "Original UR 501 mandible, photographed at Senckenberg Museum",
-      "credit": "Original UR 501 mandible, photographed at Senckenberg Museum · Gerbil · CC BY-SA 3.0 · original image, displayed responsively",
+      "credit": "Original UR 501 mandible, photographed at Senckenberg Museum · Gerbil · CC BY-SA 3.0 · display copy: resized WebP, not retouched",
       "source": "https://commons.wikimedia.org/wiki/File:HPCR-UR_501-03.jpg",
       "licence": "CC BY-SA 3.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
@@ -8681,9 +8689,9 @@
     },
     {
       "reference": "deep-time/index.html:figure:3:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/0/05/Lake_Malawi_seen_from_orbit.jpg",
+      "asset": "/assets/images/quality-first/uix-static-c1cd8948a973be06.webp",
       "title": "Lake Malawi photographed from orbit",
-      "credit": "Lake Malawi photographed from orbit · NASA / Johnson Space Center · Public domain (US) · original image, displayed responsively",
+      "credit": "Lake Malawi photographed from orbit · NASA / Johnson Space Center · Public domain (US) · display copy: resized WebP, not retouched",
       "source": "https://commons.wikimedia.org/wiki/File:Lake_Malawi_seen_from_orbit.jpg",
       "licence": "Public domain",
       "licence_url": "",
@@ -8768,9 +8776,9 @@
     },
     {
       "reference": "deep-time/index.html:figure:8:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/8/85/Zomba_Plateau_seen_from_south.jpg",
+      "asset": "/assets/images/quality-first/macro-v14-b8ecb677684bfb.webp",
       "title": "Zomba Plateau viewed from the south",
-      "credit": "Zomba Plateau viewed from the south · Felefuchs · CC BY-SA 3.0 · original image, displayed responsively",
+      "credit": "Zomba Plateau viewed from the south · Felefuchs · CC BY-SA 3.0 · display copy: resized WebP, not retouched",
       "source": "https://commons.wikimedia.org/wiki/File:Zomba_Plateau_seen_from_south.jpg",
       "licence": "CC BY-SA 3.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
@@ -10457,9 +10465,9 @@
     },
     {
       "reference": "flora.html:figure:1:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/2/21/Baobab%2C_Malawi.jpg",
+      "asset": "/assets/images/optimized-v1/baobab-malawi-e0c10b2e-1440.webp",
       "title": "Photographed in Malawi: Baobab, Malawi.jpg",
-      "credit": "Photographed in Malawi · Dr. Ondřej Havelka (cestovatel) · CC BY-SA 4.0 · Original",
+      "credit": "Photographed in Malawi · Dr. Ondřej Havelka (cestovatel) · CC BY-SA 4.0 · Resized WebP · Original",
       "source": "https://commons.wikimedia.org/wiki/File:Baobab%2C_Malawi.jpg",
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -11228,10 +11236,10 @@
     },
     {
       "reference": "flora.html:figure:5:image:1",
-      "asset": "https://upload.wikimedia.org/wikipedia/commons/2/21/Baobab%2C_Malawi.jpg",
-      "title": "Photographed in Malawi: Baobab, Malawi.jpg",
-      "credit": "Photographed in Malawi · Dr. Ondřej Havelka (cestovatel) · CC BY-SA 4.0 · Original",
-      "source": "https://commons.wikimedia.org/wiki/File:Baobab%2C_Malawi.jpg",
+      "asset": "/assets/images/quality-first/uix-static-flora-baobab-cooperazione.webp",
+      "title": "Baobab at sunset in Malawi, 29 April 2016",
+      "credit": "Baobab at sunset in Malawi, 2016 · Cooperazione · CC BY-SA 4.0 · Resized WebP · Original",
+      "source": "https://commons.wikimedia.org/wiki/File:Malawi._Maestoso_albero_di_Baobab.jpg",
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "modifications": "",
@@ -11239,7 +11247,7 @@
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "all_caption_links": [
         "https://creativecommons.org/licenses/by-sa/4.0/",
-        "https://commons.wikimedia.org/wiki/File:Baobab%2C_Malawi.jpg"
+        "https://commons.wikimedia.org/wiki/File:Malawi._Maestoso_albero_di_Baobab.jpg"
       ],
       "alternate_asset": "",
       "figure_id": ""
@@ -39018,7 +39026,7 @@
     },
     {
       "reference": "taste.html:figure:10:image:1",
-      "asset": "https://commons.wikimedia.org/wiki/Special:FilePath/Cup_of_thobwa%2C_Malawi.JPG?width=1280",
+      "asset": "/assets/images/quality-first/uix-static-f8bdf464b85f507f.webp",
       "title": "Thobwa in Champiti village",
       "credit": "Thobwa in Champiti village · 2013 · Photo: David Atherton / Wikimedia Commons · CC BY-SA 4.0 · No creative alterations. · Original photo · License",
       "source": "https://commons.wikimedia.org/wiki/File:Cup_of_thobwa%2C_Malawi.JPG",
@@ -39036,9 +39044,9 @@
     },
     {
       "reference": "taste.html:figure:11:image:1",
-      "asset": "https://commons.wikimedia.org/wiki/Special:FilePath/Nsima_being_cooked.JPG?width=1280",
+      "asset": "/assets/images/quality-first/uix-static-0760482c3b3d371d.webp",
       "title": "Nsima being prepared in Malawi",
-      "credit": "Photo: Peter Lungile Chidothe / Wikimedia Commons · CC BY-SA 4.0 · Original photo, displayed within layout. · Original photo · License",
+      "credit": "Photo: Peter Lungile Chidothe / Wikimedia Commons · CC BY-SA 4.0 · Display copy: resized WebP, not retouched. · Original photo · License",
       "source": "https://commons.wikimedia.org/wiki/File:Nsima_being_cooked.JPG",
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -39054,9 +39062,9 @@
     },
     {
       "reference": "taste.html:figure:1:image:1",
-      "asset": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr_-_ggallice_-_Nsima_%5E_chambo.jpg?width=1280",
+      "asset": "/assets/images/optimized-v1/0cacf474422c2e52a3912cc66318e4b30ae7896daa88ca2ad3b178d42d4efd76-2400.webp",
       "title": "Nsima and chambo, Lilongwe",
-      "credit": "Photo: Geoff Gallice / Wikimedia Commons · CC BY 2.0 · Original photo, displayed within layout. · Original photo · License",
+      "credit": "Photo: Geoff Gallice / Wikimedia Commons · CC BY 2.0 · Display copy: resized WebP, not retouched. · Original photo · License",
       "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_ggallice_-_Nsima_%5E_chambo.jpg",
       "licence": "CC BY 2.0",
       "licence_url": "https://creativecommons.org/licenses/by/2.0/",
@@ -39072,9 +39080,9 @@
     },
     {
       "reference": "taste.html:figure:2:image:1",
-      "asset": "https://commons.wikimedia.org/wiki/Special:FilePath/Friends_at_Chikondi_Malawi_eating_nsima%2C_ndiwo_and_masamba.jpg?width=1280",
+      "asset": "/assets/images/quality-first/uix-static-1f6f119e4543778c.webp",
       "title": "A shared meal at Chikondi",
-      "credit": "Photo: Lars Plougmann / Wikimedia Commons · CC BY-SA 2.0 · Original photo, displayed within layout. · Original photo · License",
+      "credit": "Photo: Lars Plougmann / Wikimedia Commons · CC BY-SA 2.0 · Display copy: resized WebP, not retouched. · Original photo · License",
       "source": "https://commons.wikimedia.org/wiki/File:Friends_at_Chikondi_Malawi_eating_nsima%2C_ndiwo_and_masamba.jpg",
       "licence": "CC BY-SA 2.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
@@ -39090,7 +39098,7 @@
     },
     {
       "reference": "taste.html:figure:3:image:1",
-      "asset": "https://commons.wikimedia.org/wiki/Special:FilePath/Chambo_%28tilapia%29_fish%2C_Blantyre_market%2C_Malawi.jpg?width=1280",
+      "asset": "/assets/images/quality-first/uix-static-8c8ac2729fcbe2e0.webp",
       "title": "Chambo at Blantyre market",
       "credit": "Chambo at Blantyre market · 2014 · Photo: Michaelphoya / Wikimedia Commons · CC BY-SA 4.0 · No creative alterations. · Original photo · License",
       "source": "https://commons.wikimedia.org/wiki/File:Chambo_%28tilapia%29_fish%2C_Blantyre_market%2C_Malawi.jpg",
@@ -41460,4 +41468,3 @@
     }
   ]
 }
-

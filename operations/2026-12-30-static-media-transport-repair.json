@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-30",
+  "kind": "STATIC_MEDIA_TRANSPORT_REPAIR",
+  "status": "RELEASE_CANDIDATE_PENDING_LIVE_READBACK",
+  "transport_repairs": [
+    {
+      "reference": "deep-time/index.html:figure:10:image:1",
+      "source": "https://commons.wikimedia.org/wiki/File:Malawisaurus_01.jpg",
+      "licence": "CC BY-SA 4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Malawisaurus_01.jpg",
+      "old": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Malawisaurus_01.jpg",
+      "asset": "assets/images/quality-first/uix-static-d0c1b0bfcee865d0.webp",
+      "original_sha256": "06d74cfa64cbbb29edfbb6e81ba2202dc94c5505471e6325bd05a3266c30db91",
+      "display_sha256": "f8a1e52ad6cd2f0ac02e2546905600f357dfe87d28a22c7ef717b081e6e91f13",
+      "size": 277608,
+      "dimensions": "1064x1600"
+    },
+    {
+      "reference": "deep-time/index.html:figure:14:image:1",
+      "source": "https://commons.wikimedia.org/wiki/File:HPCR-UR_501-03.jpg",
+      "licence": "CC BY-SA 3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2d/HPCR-UR_501-03.jpg",
+      "old": "https://upload.wikimedia.org/wikipedia/commons/2/2d/HPCR-UR_501-03.jpg",
+      "asset": "assets/images/quality-first/uix-static-1fed4c8835df8983.webp",
+      "original_sha256": "8d0af0a414e753875a732fa5387504ca211f737e97e4ac3384353cbf2cd80b07",
+      "display_sha256": "73aef40ca8deaf74e08bc385d7791b56d06ad1ce8bc9adcefc7e0a92b1f03394",
+      "size": 342530,
+      "dimensions": "1600x1094"
+    },
+    {
+      "reference": "deep-time/index.html:figure:3:image:1",
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_Malawi_seen_from_orbit.jpg",
+      "licence": "Public domain",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/05/Lake_Malawi_seen_from_orbit.jpg",
+      "old": "https://upload.wikimedia.org/wikipedia/commons/0/05/Lake_Malawi_seen_from_orbit.jpg",
+      "asset": "assets/images/quality-first/uix-static-c1cd8948a973be06.webp",
+      "original_sha256": "ae971c284ff0dc4f7c72413c9da21b177261402a819dbdfa207bf3ea4d402f6c",
+      "display_sha256": "efd5b1dcf629ac537ef471fd0f7486df25daf23aa75f2e8465367e7fa3c5a3a2",
+      "size": 380202,
+      "dimensions": "1225x1600"
+    },
+    {
+      "reference": "deep-time/index.html:figure:8:image:1",
+      "source": "https://commons.wikimedia.org/wiki/File:Zomba_Plateau_seen_from_south.jpg",
+      "licence": "CC BY-SA 3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/85/Zomba_Plateau_seen_from_south.jpg",
+      "old": "https://upload.wikimedia.org/wikipedia/commons/8/85/Zomba_Plateau_seen_from_south.jpg",
+      "asset": "assets/images/quality-first/macro-v14-b8ecb677684bfb.webp",
+      "original_sha256": "fb032f5bc360e5f7ad7493432d5ff4587a549a1efedccc1ec95c2c7211100b76",
+      "display_sha256": "e8925b458d570d85430b96a733769ec76b343e41196203ccec43463a3e2b201d",
+      "size": 156754,
+      "dimensions": "1440x1080",
+      "reused_existing": true
+    },
+    {
+      "reference": "flora.html:figure:1:image:1",
+      "source": "https://commons.wikimedia.org/wiki/File:Baobab%2C_Malawi.jpg",
+      "licence": "CC BY-SA 4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/21/Baobab%2C_Malawi.jpg",
+      "old": "https://upload.wikimedia.org/wikipedia/commons/2/21/Baobab%2C_Malawi.jpg",
+      "asset": "assets/images/optimized-v1/baobab-malawi-e0c10b2e-1440.webp",
+      "original_sha256": "af308072ab8d63c62dec406cd753495299c5e27dbf4653696bc45b6fb8c71905",
+      "display_sha256": "e0c10b2eeede57e9b09cba3166ad409547d7abf66e0cf3f78da748a6a614f0fa",
+      "size": 296340,
+      "dimensions": "1440x720",
+      "reused_existing": true
+    },
+    {
+      "reference": "taste.html:figure:10:image:1",
+      "source": "https://commons.wikimedia.org/wiki/File:Cup_of_thobwa%2C_Malawi.JPG",
+      "licence": "CC BY-SA 4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/42/Cup_of_thobwa%2C_Malawi.JPG",
+      "old": "https://commons.wikimedia.org/wiki/Special:FilePath/Cup_of_thobwa%2C_Malawi.JPG?width=1280",
+      "asset": "assets/images/quality-first/uix-static-f8bdf464b85f507f.webp",
+      "original_sha256": "55b6951573093edea85c6a9cc6ea61e66e3573803a3979b2b0af3e94212ad02e",
+      "display_sha256": "7777a607149ea40e4479f1b6eeef09ce84c953554dff60cc1208b07ead778c7c",
+      "size": 82632,
+      "dimensions": "1600x1200"
+    },
+    {
+      "reference": "taste.html:figure:11:image:1",
+      "source": "https://commons.wikimedia.org/wiki/File:Nsima_being_cooked.JPG",
+      "licence": "CC BY-SA 4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/84/Nsima_being_cooked.JPG",
+      "old": "https://commons.wikimedia.org/wiki/Special:FilePath/Nsima_being_cooked.JPG?width=1280",
+      "asset": "assets/images/quality-first/uix-static-0760482c3b3d371d.webp",
+      "original_sha256": "f3577f641db7dcec0c36b2d0e1f3b742ebeeb606baa748bac7f8536e3a6e0ca5",
+      "display_sha256": "d5adfe856d3997c24b475ada6c0d77715930c04cbbdcd15d886b1882226c568a",
+      "size": 29906,
+      "dimensions": "640x480"
+    },
+    {
+      "reference": "taste.html:figure:1:image:1",
+      "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_ggallice_-_Nsima_%5E_chambo.jpg",
+      "licence": "CC BY 2.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Flickr_-_ggallice_-_Nsima_%5E_chambo.jpg",
+      "old": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr_-_ggallice_-_Nsima_%5E_chambo.jpg?width=1280",
+      "asset": "assets/images/optimized-v1/0cacf474422c2e52a3912cc66318e4b30ae7896daa88ca2ad3b178d42d4efd76-2400.webp",
+      "original_sha256": "0cacf474422c2e52a3912cc66318e4b30ae7896daa88ca2ad3b178d42d4efd76",
+      "display_sha256": "276154b40e2ce1eed61617083f9ba3b2d76c701b24ebf45c948cefacc08513ca",
+      "size": 1070092,
+      "dimensions": "2400x1600",
+      "reused_existing": true
+    },
+    {
+      "reference": "taste.html:figure:2:image:1",
+      "source": "https://commons.wikimedia.org/wiki/File:Friends_at_Chikondi_Malawi_eating_nsima%2C_ndiwo_and_masamba.jpg",
+      "licence": "CC BY-SA 2.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/64/Friends_at_Chikondi_Malawi_eating_nsima%2C_ndiwo_and_masamba.jpg",
+      "old": "https://commons.wikimedia.org/wiki/Special:FilePath/Friends_at_Chikondi_Malawi_eating_nsima%2C_ndiwo_and_masamba.jpg?width=1280",
+      "asset": "assets/images/quality-first/uix-static-1f6f119e4543778c.webp",
+      "original_sha256": "9955804b68af9daf9c2f11c876f0b2523be0183915d2819b756a5660aab14dff",
+      "display_sha256": "7b66b4795367329d4ac16d5163ffd27d51a0c7de8a8159f937bb950059688e4b",
+      "size": 444990,
+      "dimensions": "1600x1129"
+    },
+    {
+      "reference": "taste.html:figure:3:image:1",
+      "source": "https://commons.wikimedia.org/wiki/File:Chambo_%28tilapia%29_fish%2C_Blantyre_market%2C_Malawi.jpg",
+      "licence": "CC BY-SA 4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/86/Chambo_%28tilapia%29_fish%2C_Blantyre_market%2C_Malawi.jpg",
+      "old": "https://commons.wikimedia.org/wiki/Special:FilePath/Chambo_%28tilapia%29_fish%2C_Blantyre_market%2C_Malawi.jpg?width=1280",
+      "asset": "assets/images/quality-first/uix-static-8c8ac2729fcbe2e0.webp",
+      "original_sha256": "1b739c3a7ed1ccdd55b89de56a82ddb8611da9ad2ced568bdcdb103b9dec8697",
+      "display_sha256": "3a92c577abef85e4dcd205a16ab3721b6327bdbc23f2571b0d522e7dc2515947",
+      "size": 358916,
+      "dimensions": "1600x1200"
+    }
+  ],
+  "new_photo": {
+    "reference": "flora.html:figure:5:image:1",
+    "source": "https://commons.wikimedia.org/wiki/File:Malawi._Maestoso_albero_di_Baobab.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Malawi._Maestoso_albero_di_Baobab.jpg",
+    "asset": "assets/images/quality-first/uix-static-flora-baobab-cooperazione.webp",
+    "licence": "CC BY-SA 4.0",
+    "author": "Cooperazione",
+    "original_sha256": "521bd49a2ac52960b295fdb2ab195596aad2ce2c9284bed68e74371aba5d31ea",
+    "display_sha256": "4495826480325ce6d7c2cd14acb879a7e7709a81521aeab84460aa01b593a364",
+    "change": "Replaced repeated hero image in article; no hero change"
+  },
+  "unchanged_remote_due_to_429": [
+    {
+      "reference": "taste.html:figure:4:image:1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "reference": "taste.html:figure:5:image:1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "reference": "taste.html:figure:6:image:1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "reference": "taste.html:figure:7:image:1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "reference": "taste.html:figure:8:image:1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "reference": "taste.html:figure:9:image:1",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "constraints": {
+    "hero_identity_unchanged": true,
+    "layout_unchanged_except_new_photo_contain": true,
+    "no_new_placement_reuse": true,
+    "homepage_unchanged": true,
+    "likoma_unchanged": true,
+    "no_outreach": true,
+    "no_new_paid_resource": true
+  }
+}
