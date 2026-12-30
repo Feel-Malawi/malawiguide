@@ -1,7 +1,7 @@
 {
-  "mode": "candidate",
+  "mode": "live",
   "liveHashes": {
-    "index.html": "10985e3c35982e7a94fa84c20cf8ee5a35730bd3",
+    "index.html": "d7ca96b94a3137151717bead8914638b7c0eef53",
     "assets/brand/subpage-ui.js": "01457f6baa84c75391f520df79bee8eca146bbb2",
     "assets/brand/subpage-ui.css": "88f7c16eead43d377f5f354dbb8b0d56100aeb88"
   },
