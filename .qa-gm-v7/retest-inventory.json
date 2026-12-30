@@ -40,5 +40,61 @@
         "source": "https://www.inaturalist.org/observations/242372745"
       }
     ]
+  },
+  {
+    "i": 0,
+    "route": "wildlife.html",
+    "title": "Wild bynature.",
+    "type": "true",
+    "priorPhotos": 132,
+    "docTitle": "Wild by nature | Feel Malawi \u00b7 Wildlife Atlas",
+    "expectedCoverage": "89 / 92",
+    "staticImages": [
+      {
+        "asset": "/assets/images/quality-first/field-wildlife-445484256.webp",
+        "source": "https://www.inaturalist.org/observations/249233968",
+        "profileId": 14
+      },
+      {
+        "asset": "/assets/images/quality-first/field-wildlife-413531437.webp",
+        "source": "https://www.inaturalist.org/observations/232747031",
+        "profileId": 17
+      },
+      {
+        "asset": "/assets/images/quality-first/field-wildlife-444013655.webp",
+        "source": "https://www.inaturalist.org/observations/248493158",
+        "profileId": 56
+      },
+      {
+        "asset": "/assets/images/quality-first/field-wildlife-447443830.webp",
+        "source": "https://www.inaturalist.org/observations/250214164",
+        "profileId": 57
+      },
+      {
+        "asset": "/assets/images/quality-first/field-wildlife-445036338.webp",
+        "source": "https://www.inaturalist.org/observations/249007141",
+        "profileId": 60
+      },
+      {
+        "asset": "/assets/images/quality-first/field-wildlife-613854012.webp",
+        "source": "https://www.inaturalist.org/observations/337649043",
+        "profileId": 73
+      },
+      {
+        "asset": "/assets/images/quality-first/field-wildlife-378247818.webp",
+        "source": "https://www.inaturalist.org/observations/214018141",
+        "profileId": 82
+      },
+      {
+        "asset": "/assets/images/quality-first/field-wildlife-gecko-paratype.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Lygodactylus_rex_BROADLEY_1963_Paratype.jpg",
+        "profileId": 83
+      },
+      {
+        "asset": "/assets/images/quality-first/field-wildlife-damselfly-usnment00827155.webp",
+        "source": "https://collections.nmnh.si.edu/search/ento/?ark=ark:/65665/33bba0c26dcd7468eb4c1eec1a4149fb8",
+        "profileId": 91
+      }
+    ]
   }
 ]
