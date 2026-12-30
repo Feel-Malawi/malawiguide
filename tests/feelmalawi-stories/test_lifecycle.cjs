@@ -28,9 +28,9 @@ const fake=(route="#/place/likoma-island",standalone="",initialItems=[{id:"Fake_
  doc.root=new El("main",doc);doc.body=new El("body",doc);doc.createElement=t=>{const el=new El(t,doc);if(t==="div"){el.clientHeight=600;el.scrollTop=0;el.scrollTo=({top})=>{el.scrollTop=top;el.fire("scroll");};}if(t==="video"){el.paused=true;el.play=()=>{el.paused=false;el.fire("playing");return Promise.resolve()};el.pause=()=>{el.paused=true;el.fire("pause")};el.load=()=>{};}return el;};doc.createTextNode=t=>String(t);doc.getElementById=()=>doc.root;doc.querySelector=()=>doc.root;
  doc.currentScript={src:"https://preview.invalid/assets/feelmalawi-stories/widget.js",dataset:{route:standalone,mount:standalone?"main":""}};
  const fetches=[], mountCalls=[], observers=[];
- let consent=false,reduced=false,desktop=false;
+ let consent=false,reduced=false,desktop=false,playbackFailure=false;
  const win=events({document:doc,location:{origin:"https://preview.invalid",href:"https://preview.invalid/"+(nativePilot?"?fm-gallery="+(typeof nativePilot==="string"?nativePilot:"v10"):"")+route,hash:route},navigator:{},matchMedia:q=>({matches:q.includes("min-width")?desktop:reduced}),fetch:async u=>{
-  fetches.push(u.href);return {ok:true,json:async()=>u.href.endsWith("feed.json")?{schema_version:1,source:"feelmalawi",items:initialItems}:u.href.endsWith("previews.json")?previews:u.href.endsWith("playback.json")?playback:taxonomy};
+  fetches.push(u.href);if(playbackFailure&&u.href.endsWith("playback.json"))throw Error("fixture registry network failure");return {ok:true,json:async()=>u.href.endsWith("feed.json")?{schema_version:1,source:"feelmalawi",items:initialItems}:u.href.endsWith("previews.json")?previews:u.href.endsWith("playback.json")?playback:taxonomy};
  }});
  let states=[{state:null,url:win.location.href}];win.scrollY=247;win.scrollTo=(x,y)=>{win.scrollY=y;};win.history={get state(){return states.at(-1).state;},pushState(v,title,url){url=new URL(url,win.location.href).href;states.push({state:v,url});win.location.href=url;},back(){if(states.length>1)states.pop();win.location.href=states.at(-1).url;win.fire("popstate");}};
  win.requestAnimationFrame=f=>{const t=setTimeout(f,0);return t;};win.cancelAnimationFrame=clearTimeout;win.setTimeout=(f,ms)=>{const t=setTimeout(f,ms);t.unref();return t;};win.clearTimeout=clearTimeout;
@@ -40,7 +40,7 @@ const fake=(route="#/place/likoma-island",standalone="",initialItems=[{id:"Fake_
   fmWallMountInstagram:(slot,url)=>{mountCalls.push(url);const host=doc.createElement("div");host.className="fm5-ig-host";slot.append(host);},
   fmWallInstagramProcess:()=>{const q=doc.root.querySelectorAll("blockquote");q.forEach(v=>{if(!v.hasAttribute("data-processed")){v.setAttribute("data-processed","");mountCalls.push(v.getAttribute("data-instgrm-permalink"));}});return Promise.resolve(true);}};
  vm.runInNewContext(code,context);
- return {doc,win,fetches,mountCalls,observers,consent:v=>{consent=v;win.fire("fm-external-media-change");},reduced:v=>{reduced=v;},desktop:v=>{desktop=v;},settle:()=>new Promise(r=>setImmediate(r)),cards:()=>doc.root.querySelectorAll(".fm-story-card")};
+ return {doc,win,fetches,mountCalls,observers,consent:v=>{consent=v;win.fire("fm-external-media-change");},reduced:v=>{reduced=v;},desktop:v=>{desktop=v;},setPlayback:v=>{playback=v;},failPlayback:v=>{playbackFailure=v;},settle:()=>new Promise(r=>setImmediate(r)),cards:()=>doc.root.querySelectorAll(".fm-story-card")};
 };
 test("no external mount before consent; same-origin JSON only",async()=>{
  const x=fake();await x.settle();
@@ -339,4 +339,75 @@ test("native-demo scrolls between two separate native sources with exclusive pla
  assert.equal(x.doc.root.querySelector(".fm-gallery-dialog").hidden,true);
  const normal=fake("#/gallery","",v12items,null,registry);await normal.settle();
  assert.equal(normal.doc.root.querySelectorAll(".fm-gallery-tile").length,3);assert.equal(normal.doc.root.querySelector(".fm-gallery-direct-demo-note"),null);
+});
+
+test("Catalog V12 keeps all 600 original IDs, their covers, a bounded poster window, and one native video",async()=>{
+ const items=Array.from({length:600},(_,n)=>({id:"Reel_"+n,url:"https://www.instagram.com/reel/Reel_"+n+"/",categories:["birds"],thumbnail_url:"https://scontent.cdninstagram.com/cover_"+n+".jpg"}));
+ const entry=n=>({...v10Entry,id:items[n].id,source_url:items[n].url,stream_url:"https://media.example.test/fixture_"+n+".mp4",poster_kind:"first_frame",poster_rights_status:"verified",poster_url:"https://media.example.test/different_poster.jpg"});
+ const x=fake("#/gallery","",items,null,v10Registry([entry(0),entry(599)]),"v12-catalog");await x.settle();
+ const root=x.doc.root,stage=root.querySelector(".fm-gallery-stage");
+ const posters=()=>stage.querySelectorAll(".fm-gallery-v11-poster").filter(p=>p.getAttribute("src"));
+ assert.equal(root.querySelectorAll(".fm-gallery-tile").length,24);
+ assert.equal(stage.querySelectorAll(".fm-gallery-v11-slide").length,600);
+ assert.equal(posters().length,0);
+ x.consent(true);const first=root.querySelector(".fm-gallery-tile");
+ assert.equal(first.querySelector("img").getAttribute("src"),items[0].thumbnail_url);
+ first.querySelector("button").fire("click");await x.settle();
+ assert.equal(posters().length,3);let v=root.querySelector("video");
+ assert.equal(v.getAttribute("src"),entry(0).stream_url);assert.equal(v.paused,false);
+ assert.equal(root.querySelector(".fm-gallery-count").textContent,"1 / 600");
+ stage.scrollTop=350*600;stage.fire("scroll");await new Promise(r=>setTimeout(r,20));
+ assert.equal(root.querySelector(".fm-gallery-count").textContent,"351 / 600");
+ assert.equal(posters().length,5);assert.equal(v.paused,true);assert.equal(v.getAttribute("src"),null);
+ assert.equal(root.querySelectorAll("video").length,0);assert.equal(root.querySelectorAll(".fm-gallery-v11-embed-button").length,0);
+ assert.equal(root.querySelector(".fm-gallery-dialog").getAttribute("data-fm-playback"),"source");
+ stage.scrollTop=599*600;stage.fire("scroll");await new Promise(r=>setTimeout(r,20));
+ assert.equal(root.querySelector(".fm-gallery-count").textContent,"600 / 600");assert.equal(posters().length,3);
+ assert.equal(root.querySelectorAll("video").length,1);assert.equal(root.querySelector("video").getAttribute("src"),entry(599).stream_url);
+ x.win.history.back();assert.equal(posters().length,0);assert.equal(root.querySelectorAll("video").length,0);
+ const count=x.fetches.length;x.win.fire("online");await x.settle();assert.equal(x.fetches.length,count);
+ assert.equal(x.mountCalls.length,0);
+});
+
+test("Catalog V12 consumes a refreshed same-origin manifest without replacing existing covers or retrying failed URLs",async()=>{
+ const item={...v10Items[0],thumbnail_url:"https://scontent.cdninstagram.com/current.jpg"};
+ const x=fake("#/gallery","",[item],null,v10Registry([v10Entry]),"v12-catalog");await x.settle();
+ const root=x.doc.root,tile=root.querySelector(".fm-gallery-tile"),click=tile.querySelector("button");
+ click.fire("click");await x.settle();assert.equal(root.querySelectorAll("video").length,0);
+ x.consent(true);await x.settle();let initial=root.querySelector("video");
+ assert.equal(initial.getAttribute("src"),v10Entry.stream_url);
+ const renewed={...v10Entry,stream_url:"https://media.example.test/renewed.mp4",poster_kind:"first_frame",poster_rights_status:"verified",poster_url:"https://media.example.test/different.jpg"};
+ x.setPlayback(v10Registry([renewed]));x.win.fire("online");await x.settle();await x.settle();
+ const replacement=root.querySelector("video");
+ assert.notEqual(replacement,initial);assert.equal(initial.paused,true);assert.equal(initial.getAttribute("src"),null);
+ assert.equal(replacement.getAttribute("src"),renewed.stream_url);
+ assert.equal(replacement.paused,false);assert.equal(root.querySelectorAll("video").length,1);
+ assert.equal(tile.querySelector("img").getAttribute("src"),item.thumbnail_url);
+ x.failPlayback(true);x.win.fire("online");await x.settle();assert.equal(root.querySelector("video"),replacement);
+ x.failPlayback(false);replacement.fire("error");assert.equal(root.querySelector("video"),null);
+ x.win.fire("online");await x.settle();assert.equal(root.querySelector("video"),null);
+ const renewedAgain={...renewed,stream_url:"https://media.example.test/renewed-again.mp4"};
+ x.setPlayback(v10Registry([renewedAgain]));x.win.fire("online");await x.settle();assert.equal(root.querySelector("video").getAttribute("src"),renewedAgain.stream_url);
+ x.setPlayback(v10Registry([]));x.win.fire("online");await x.settle();
+ assert.equal(root.querySelector("video"),null);assert.equal(root.querySelector(".fm-gallery-v11-embed-button"),null);
+ assert.equal(root.querySelector(".fm-gallery-dialog").getAttribute("data-fm-playback"),"source");
+ assert.match(click.getAttribute("aria-label"),/^Preview only:/);
+ assert.equal(tile.querySelector("img").getAttribute("src"),item.thumbnail_url);
+ x.setPlayback(v10Registry([renewedAgain]));x.win.fire("online");await x.settle();
+ assert.equal(root.querySelectorAll("video").length,1);x.consent(false);assert.equal(root.querySelectorAll("video").length,0);
+ assert.ok(x.fetches.every(url=>url.startsWith("https://preview.invalid/")));assert.equal(x.mountCalls.length,0);
+ x.win.history.back();
+});
+
+test("official Instagram playback refuses missing or mismatched signed expiry",()=>{
+ const {normalizePlayback}=require("../../assets/feelmalawi-stories/widget.js");
+ const now=Date.now(),expiry=Math.floor(now/1000)+3600;
+ const signed={...v10Entry,authority:"official_api_authorized",stream_url:"https://scontent.cdninstagram.com/fixture.mp4?oe="+expiry.toString(16),expires_at:new Date(expiry*1000).toISOString()};
+ const get=entry=>normalizePlayback(v10Registry([entry]),v10Items,now);
+ assert.equal(get(signed).size,1);
+ assert.equal(get({...signed,expires_at:undefined}).size,0);
+ assert.equal(get({...signed,stream_url:"https://scontent.cdninstagram.com/fixture.mp4"}).size,0);
+ assert.equal(get({...signed,expires_at:new Date((expiry+1)*1000).toISOString()}).size,0);
+ const expired=Math.floor(now/1000)-1;
+ assert.equal(get({...signed,stream_url:"https://scontent.cdninstagram.com/fixture.mp4?oe="+expired.toString(16),expires_at:new Date(expired*1000).toISOString()}).size,0);
 });
