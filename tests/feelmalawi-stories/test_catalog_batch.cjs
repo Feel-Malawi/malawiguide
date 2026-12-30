@@ -44,3 +44,35 @@ test('missing owner does not trigger an API lookup',async()=>{
     const r=await resolveCatalog({feed:{...feed,items:[feed.items[0]]},creatorIndex:{},get:()=>{throw Error('must not call')},now});
     assert.equal(r.requests,0);assert.equal(r.items[0].status,'CREATOR_HANDLE_REQUIRED');
 });
+test('terminal no-stream results are preview-only on later daily runs; no repeated queries',async()=>{
+    const first=await dailyCatalog({feed,registry,report,get:mkGet(),now,maxRequests:50});
+    assert.equal(Object.keys(first.availability).length,600);
+    const second=await dailyCatalog({feed,registry,report,previousAvailability:first.availability,previousCreatorIndex:first.creatorIndex,get:()=>{throw Error('must not query known absent streams')},now:now+86400000});
+    assert.equal(second.discovery.requests,0);assert.equal(second.previewOnlySkipped.length,600);assert.equal(second.renewal.draft_registry.items.length,0);
+    assert.deepEqual(second.renewal.draft_registry.demo_items,registry.demo_items);
+});
+test('cache ignores changed identity, transient errors, invalid timestamp and never persists URLs from provider',async()=>{
+    const {cachedUnavailable,updateAvailability}=require('../../tools/feelmalawi-stories/refresh-plan.cjs');
+    const index=mergeCreatorIndex(report),item=feed.items[0],owner=index[item.id];
+    const base={id:item.id,url:item.url,handle:owner.handle,status:'PROVIDER_NO_STREAM',checked_at:new Date(now).toISOString(),stream_url:'not retained'};
+    assert.equal(cachedUnavailable(item,index,{[item.id]:base}),true);
+    for(const bad of [{...base,handle:'other'},{...base,status:'OFFICIAL_API_ERROR'},{...base,checked_at:'no'}])assert.equal(cachedUnavailable(item,index,{[item.id]:bad}),false);
+    const cleaned=updateAvailability({feed,creatorIndex:index,previousAvailability:{[item.id]:base},discovery:{items:[]},now});
+    assert.equal(cleaned[item.id].stream_url,undefined);
+});
+test('new Reel is checked without reopening old absent streams; preserve source metadata and identities',async()=>{
+    const first=await dailyCatalog({feed,registry,report,get:mkGet(),now,maxRequests:50});
+    const cache={...first.availability};delete cache.Synthetic_599;
+    const r=await dailyCatalog({feed,registry,report,previousAvailability:cache,previousCreatorIndex:first.creatorIndex,get:mkGet(),now:now+86400000});
+    assert.equal(r.previewOnlySkipped.length,599);assert.equal(r.discovery.processed,1);assert.equal(r.discovery.requests,3);
+    assert.equal(r.discovery.items[0].id,'Synthetic_599');
+});
+test('four original failed sources are seeded from exact historical evidence and skipped only for matching owners',()=>{
+    const {initialAvailability,cachedUnavailable}=require('../../tools/feelmalawi-stories/refresh-plan.cjs');
+    const {HANDLES}=require('../../tools/feelmalawi-stories/meta-discovery.cjs');
+    assert.equal(Object.keys(initialAvailability).length,4);assert.equal(initialAvailability['DfbT2-FNV6X'],undefined);
+    for(const [id,p] of Object.entries(initialAvailability)){
+       assert.equal(p.handle,HANDLES[id]);assert.equal(cachedUnavailable({id,url:p.url},{[id]:{state:'VERIFIED_SAVED_EXPORT_OWNER',handle:p.handle}},initialAvailability),true);
+       assert.equal(cachedUnavailable({id,url:p.url},{[id]:{state:'CONFLICTING_OWNER',handle:p.handle}},initialAvailability),false);
+    }
+});
