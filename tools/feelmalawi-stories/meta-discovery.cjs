@@ -5,14 +5,17 @@ const {readFileSync} = require('node:fs');
 const GRAPH = 'https://graph.facebook.com/v27.0/';
 const EXPECTED = 'feelmalawi';
 const PILOT = Object.freeze(['De9L58jRu2w','DfbT2-FNV6X','DgyTJvnAJ6I','Dhh-SzmtvAx','DhiRpzSgpeu']);
-// Candidate creator handles, not proof of authorship. An exact reel permalink
-// returned by the official field expansion is required. Unresolved are null.
-const HANDLES = Object.freeze({De9L58jRu2w:'debsandidge','DfbT2-FNV6X':null,DgyTJvnAJ6I:'natgeo','Dhh-SzmtvAx':null,DhiRpzSgpeu:'ole_shukur_'});
+// All five handles verified from public source page canonical og:url (2026-12-30).
+// Still require exact permalink returned by official field expansion.
+const HANDLES = Object.freeze({De9L58jRu2w:'debsandidge','DfbT2-FNV6X':'zandergalli',DgyTJvnAJ6I:'natgeo','Dhh-SzmtvAx':'nana_worldwide',DhiRpzSgpeu:'ole_shukur_'});
 const validHandle = s => typeof s === 'string' && /^[a-z0-9._]{1,30}$/i.test(s);
 function reelId(url) {
   try {const u = new URL(url); if(u.protocol!=='https:'||u.port||u.username||u.password||!['www.instagram.com','instagram.com'].includes(u.hostname))return null;
-    return /^\/(?:reel|p)\/([A-Za-z0-9_-]+)\/?$/.exec(u.pathname)?.[1]||null;
+    return /^\/(?:(?:[A-Za-z0-9._]{1,30})\/)?(?:reel|p)\/([A-Za-z0-9_-]+)\/?$/.exec(u.pathname)?.[1]||null;
   } catch {return null;}
+}
+function reelOwner(url){
+  try {const u=new URL(url);if(!reelId(url))return null;return /^\/([A-Za-z0-9._]{1,30})\/(?:reel|p)\//.exec(u.pathname)?.[1]||null;}catch{return null;}
 }
 function mediaRef(value, now=Date.now()) {
   try {const u=new URL(value); if(u.protocol!=='https:'||u.port||u.username||u.password||u.hash||!/(^|\.)(cdninstagram\.com|fbcdn\.net)$/i.test(u.hostname))return null;
@@ -57,7 +60,7 @@ async function findReel(get,account,handle,id){
     const projection=`business_discovery.username(${handle}){${fields}${cursor?`.after(${cursor})`:''}{id,media_type,media_product_type,permalink,shortcode,media_url,thumbnail_url}}`;
     const response=await get(account.id,projection);
     const profile=response.business_discovery;if(profile?.username?.toLowerCase()!==handle.toLowerCase())return {status:'CREATOR_NOT_VERIFIED'};
-    const matches=(profile.media?.data||[]).filter(m=>reelId(m.permalink)===id&&(!m.shortcode||m.shortcode===id));
+    const matches=(profile.media?.data||[]).filter(m=>reelId(m.permalink)===id&&(!m.shortcode||m.shortcode===id)&&(!reelOwner(m.permalink)||reelOwner(m.permalink).toLowerCase()===handle.toLowerCase()));
     if(matches.length>1)return {status:'AMBIGUOUS_MATCH'};
     if(matches.length===1)return {status:'MATCHED',media:matches[0]};
     cursor=profile.media?.paging?.cursors?.after;if(!cursor)return {status:'NOT_FOUND'};
@@ -98,4 +101,4 @@ async function main(){
   console.log(JSON.stringify({...result,items:result.items.map(({candidate,preview_candidate,...item})=>item)},null,2));
 }
 if(require.main===module)main().catch(e=>{console.error(/^(?:BLOCKED:|Graph HTTP|Graph error)/.test(e.message)?e.message:'Meta discovery failed');process.exitCode=1;});
-module.exports={PILOT,HANDLES,reelId,mediaRef,makeRequest,assignedAccount,feedContract,findReel,entryFor,resolve};
+module.exports={PILOT,HANDLES,reelId,reelOwner,mediaRef,makeRequest,assignedAccount,feedContract,findReel,entryFor,resolve};
