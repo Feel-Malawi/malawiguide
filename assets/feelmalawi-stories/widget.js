@@ -172,11 +172,13 @@
         current=-1;entry=null;unload();
         if(dialog.open&&dialog.close)dialog.close();else dialog.removeAttribute("open");
         dialog.hidden=true;root.classList.remove("fm-gallery-player-open");
-        if(document.body)document.body.style.overflow=bodyOverflow;
+        if(document.body){
+          for(const [key,value] of Object.entries(bodyStyle))document.body.style[key]=value;
+        }
         if(restore){win.scrollTo?.(0,scroll);origin?.focus?.({preventScroll:true});}
         origin=null;
       }
-      let bodyOverflow="";
+      let bodyStyle={};
       function dismiss(){
         if(current<0)return;
         const token=entry;
@@ -186,8 +188,14 @@
       function open(item,button){
         if(current>=0)return;
         current=native.indexOf(item);if(current<0)return;
-        wheelLast=0;wheelDelta=0;wheelTimer=0;origin=button;scroll=win.scrollY||0;bodyOverflow=document.body?.style.overflow||"";
-        if(document.body)document.body.style.overflow="hidden";
+        wheelLast=0;wheelDelta=0;wheelTimer=0;origin=button;scroll=win.scrollY||0;
+        if(document.body){
+          // iOS Safari can scroll an overflow:hidden body behind a modal. Lock its
+          // visual position without changing the existing photo/contextual layouts.
+          const style=document.body.style;
+          bodyStyle=Object.fromEntries(["overflow","position","top","left","right","width"].map(key=>[key,style[key]||""]));
+          Object.assign(style,{overflow:"hidden",position:"fixed",top:`-${scroll}px`,left:"0",right:"0",width:"100%"});
+        }
         root.classList.add("fm-gallery-player-open");dialog.hidden=false;
         if(typeof dialog.showModal==="function")dialog.showModal();
         else dialog.setAttribute("open","");
@@ -199,7 +207,9 @@
           playerUrl.searchParams.set("fm-player",entry);
           win.history?.pushState({...win.history.state,fmGalleryPlayer:entry},"",playerUrl.href);
         }catch(e){entry=null;}
-        updatePlayer();back.focus();
+        updatePlayer();
+        // Focus the dialog rather than drawing a keyboard outline around Back on touch.
+        dialog.setAttribute("tabindex","-1");dialog.focus({preventScroll:true});
       }
       back.addEventListener("click",dismiss);
       dialog.addEventListener("cancel",e=>{e.preventDefault();dismiss();});
@@ -247,7 +257,7 @@
         for(const c of cards){
           if(c.item.thumbnail_url&&permitted&&!c.failed){
             if(!c.img.getAttribute("src"))c.img.setAttribute("src",c.item.thumbnail_url);
-          }else{c.img.removeAttribute("src");c.img.hidden=true;c.tile.classList.remove("fm-gallery-has-preview");}
+          }else{c.img.removeAttribute("src");c.img.hidden=true;c.tile.classList.remove("fm-gallery-has-preview");c.tile.classList.add("fm-gallery-no-preview");}
         }
         if(!show&&current>=0)dismiss();
         else if(current>=0)updatePlayer();
@@ -271,8 +281,9 @@
           const glyph=node("span",linkOnly?"↗":"▶");glyph.className="fm-gallery-tile-glyph";glyph.setAttribute("aria-hidden","true");
           const caption=node("span",label(item));caption.className="fm-gallery-tile-label";
           const card={item,img,tile,failed:false};
-          img.addEventListener("load",()=>{if(mediaAllowed()&&img.getAttribute("src")){img.hidden=false;tile.classList.add("fm-gallery-has-preview");}});
-          img.addEventListener("error",()=>{card.failed=true;img.hidden=true;tile.classList.remove("fm-gallery-has-preview");});
+          tile.classList.add("fm-gallery-no-preview");
+          img.addEventListener("load",()=>{if(mediaAllowed()&&img.getAttribute("src")){img.hidden=false;tile.classList.add("fm-gallery-has-preview");tile.classList.remove("fm-gallery-no-preview");}});
+          img.addEventListener("error",()=>{card.failed=true;img.hidden=true;tile.classList.remove("fm-gallery-has-preview");tile.classList.add("fm-gallery-no-preview");});
           tile.append(img,glyph,caption);article.append(tile);stream.append(article);cards.push(card);
           if(!linkOnly)tile.addEventListener("click",()=>open(item,tile));
         }

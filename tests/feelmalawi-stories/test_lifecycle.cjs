@@ -176,3 +176,12 @@ test("immersive UI hides nonessential text and wheel moves to previous video fro
  assert.equal(x.doc.root.querySelector(".fm-gallery-count").textContent,"1 / 2");
  assert.equal(x.doc.root.querySelectorAll(".fm-gallery-native").length,1);
 });
+
+ test("pilot body position is locked while video is open and restored on close",async()=>{
+ const x=fake("#/gallery");await x.settle();x.consent(true);
+ Object.assign(x.doc.body.style,{position:"relative",top:"2px",overflow:"auto"});
+ const tile=x.doc.root.querySelector(".fm-gallery-tile").querySelector("button");tile.fire("click");
+ assert.equal(x.doc.body.style.position,"fixed");assert.equal(x.doc.body.style.top,"-247px");
+ assert.equal(x.doc.focused,x.doc.root.querySelector(".fm-gallery-dialog"));
+ x.win.history.back();assert.equal(x.doc.body.style.position,"relative");assert.equal(x.doc.body.style.top,"2px");assert.equal(x.doc.body.style.overflow,"auto");assert.equal(x.win.scrollY,247);assert.equal(x.doc.focused,tile);
+ });

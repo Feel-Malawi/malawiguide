@@ -61,3 +61,19 @@
 @media(max-width:859px){.fm-video-gallery.fm-story-section{max-width:658px;padding-left:4px;padding-right:4px}.fm-video-gallery .fm-gallery-wall{grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}.fm-gallery-toolbar,.fm-video-gallery .fm-gallery-categories,.fm-gallery-consent{padding-inline:8px}.fm-gallery-categories{gap:20px}.fm-gallery-stage{grid-template-columns:20px minmax(0,1fr) 20px}.fm-gallery-swipe-rail{min-width:20px}}
 @media(prefers-reduced-motion:reduce){.fm-gallery-categories{scroll-behavior:auto}}
 
+
+/* Pilot mobile refinement: compact wall, keep keyboard focus and the intact provider. */
+.fm-gallery-dialog:focus{outline:none}
+.fm-gallery-dialog-top,.fm-gallery-dialog-controls{gap:4px}
+.fm-gallery-no-preview .fm-gallery-tile-glyph{top:50%;right:50%;transform:translate(50%,-50%);font-size:24px}
+.fm-gallery-no-preview .fm-gallery-tile-label{position:absolute;bottom:8px;left:4px;right:4px;padding:4px;font-size:10px;font-weight:600;letter-spacing:0;opacity:.8}
+@media(max-width:859px){
+  .fm-video-gallery.fm-story-section{padding:10px 0 24px;max-width:none}
+  .fm-gallery-toolbar{margin-bottom:5px;padding-inline:12px}
+  .fm-video-gallery .fm-gallery-categories{margin-bottom:8px;padding:4px 12px 6px;gap:18px}
+  .fm-video-gallery .fm-gallery-wall{gap:1px}
+  .fm-gallery-dialog-top,.fm-gallery-dialog-controls{padding-inline:max(4px,env(safe-area-inset-left)) max(4px,env(safe-area-inset-right))}
+  .fm-gallery-dialog button,.fm-gallery-dialog-original{min-width:44px;min-height:44px}
+  .fm-gallery-stage{grid-template-columns:16px minmax(0,1fr) 16px}
+  .fm-gallery-swipe-rail{min-width:16px}
+}
