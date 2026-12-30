@@ -38,3 +38,14 @@ class ModernTests(unittest.TestCase):
         r=self.report([row('BIRDS')])
         f=project_saved(r,TAX);f['items'][0]['embed_mode']='link_only'
         self.assertEqual(project_saved(r,TAX,f)['items'][0]['embed_mode'],'link_only')
+    def test_owner_requires_exact_agreement_between_both_exports(self):
+        def owner(handle):
+            return {'title':'Titolare','dict':[{'title':'','dict':[{'label':'Nome utente','value':handle}]}]}
+        for handle,expected in [('creator_a','VERIFIED_SAVED_EXPORT_OWNER'),('creator_b','CONFLICTING_OWNER')]:
+            with tempfile.TemporaryDirectory() as d:
+                root=Path(d); col=row('BIRDS');col['label_values'][1]['dict'][0]['dict'].append(owner('creator_a'))
+                (root/'saved_collections.json').write_text(json.dumps([col]))
+                (root/'saved_posts.json').write_text(json.dumps([{'label_values':[{'label':'URL','href':URL},owner(handle)]}]))
+                item=probe(root,TAX)['candidates'][0]
+                self.assertEqual(item['creator_state'],expected)
+                self.assertEqual(item.get('creator_handle'),'creator_a' if expected=='VERIFIED_SAVED_EXPORT_OWNER' else None)

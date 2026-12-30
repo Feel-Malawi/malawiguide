@@ -53,6 +53,76 @@ function feedContract(feed){
   const out=new Map();for(const item of feed.items){if(!PILOT.includes(item.id))continue;if(out.has(item.id)||reelId(item.url)!==item.id)throw Error('Invalid/duplicate pilot permalink');out.set(item.id,item);}
   if(out.size!==PILOT.length)throw Error('Pilot feed mismatch');return out;
 }
+// Whole-catalog mode uses the identical official metadata and rights gates as
+// the five-item pilot. The daily Saved export identifies owners, not a crawler.
+function catalogContract(feed){
+  if(feed?.schema_version!==1||feed?.source!==EXPECTED||!Array.isArray(feed.items))throw Error('Invalid site feed');
+  const suppressed=new Set(feed.suppressed_ids||[]),out=new Map(),seen=new Set();
+  for(const item of feed.items){
+    if(!item||typeof item.id!=='string'||seen.has(item.id)||reelId(item.url)!==item.id)throw Error('Invalid/duplicate catalog permalink');
+    seen.add(item.id);if(!suppressed.has(item.id))out.set(item.id,item);
+  }return out;
+}
+function mergeCreatorIndex(report,previous={}){
+  if(report?.verified_drive_account!=='feelmalawi@gmail.com'||report?.drive_source_state!=='REVIEW_REQUIRED'||!Array.isArray(report.candidates))throw Error('Unverified Saved export');
+  const out=Object.create(null),seen=new Set();
+  for(const [id,rec] of Object.entries(previous)){
+    if(!rec||reelId(rec.url)!==id||!['VERIFIED_SAVED_EXPORT_OWNER','CONFLICTING_OWNER'].includes(rec.state)||rec.state==='VERIFIED_SAVED_EXPORT_OWNER'&&!validHandle(rec.handle))throw Error('Invalid saved creator index');
+    out[id]={...rec};
+  }
+  for(const rec of report.candidates){
+    if(!rec||reelId(rec.url)!==rec.id||seen.has(rec.id))throw Error('Invalid Saved candidate');seen.add(rec.id);
+    if(rec.creator_state==='CONFLICTING_OWNER'){out[rec.id]={url:rec.url,state:'CONFLICTING_OWNER'};continue;}
+    if(rec.creator_state!=='VERIFIED_SAVED_EXPORT_OWNER'||!validHandle(rec.creator_handle)||!Array.isArray(rec.sources)||!rec.sources.includes('saved_posts.json')||!rec.sources.includes('saved_collections.json'))continue;
+    const handle=rec.creator_handle.toLowerCase(),old=out[rec.id];
+    if(old&&(old.state==='CONFLICTING_OWNER'||old.handle!==handle||old.url!==rec.url))out[rec.id]={url:rec.url,state:'CONFLICTING_OWNER'};
+    else out[rec.id]={url:rec.url,state:'VERIFIED_SAVED_EXPORT_OWNER',handle};
+  }return out;
+}
+async function findCreatorReels(get,account,handle,targets,maxPages){
+  const matches=new Map(),ambiguous=new Set(),cursors=new Set();let cursor,terminal='PAGE_LIMIT',scanned=0;
+  for(let page=0;page<maxPages;page++){
+    if(cursor&&(!/^[A-Za-z0-9_+=/.-]{1,512}$/.test(cursor)||cursors.has(cursor))){terminal='INVALID_CURSOR';break;}
+    if(cursor)cursors.add(cursor);
+    const projection=`business_discovery.username(${handle}){id,username,media.limit(50)${cursor?`.after(${cursor})`:''}{id,media_type,media_product_type,permalink,shortcode,media_url,thumbnail_url}}`;
+    let response;try{response=await get(account.id,projection);}catch(e){terminal=e?.message==='REQUEST_BUDGET_EXHAUSTED'?'REQUEST_BUDGET_EXHAUSTED':'OFFICIAL_API_ERROR';break;}
+    const p=response?.business_discovery;
+    if(p?.username?.toLowerCase()!==handle){terminal='CREATOR_NOT_VERIFIED';break;}
+    if(!Array.isArray(p.media?.data)){terminal='INVALID_PROVIDER_RESPONSE';break;}
+    for(const m of p.media.data){
+      const id=reelId(m?.permalink);if(!targets.has(id)||m.shortcode&&m.shortcode!==id||reelOwner(m.permalink)&&reelOwner(m.permalink).toLowerCase()!==handle)continue;
+      if(matches.has(id)&&matches.get(id).id!==m.id)ambiguous.add(id);else matches.set(id,m);
+    }
+    scanned+=p.media.data.length;
+    if(matches.size===targets.size){terminal='ALL_MATCHED';break;}
+    cursor=p.media.paging?.cursors?.after;
+    if(!cursor){terminal='NOT_FOUND';break;}
+  }
+  return {matches,ambiguous,terminal,scanned};
+}
+async function resolveCatalog({feed,creatorIndex,get,rights={},selectedIds=null,maxRequests=200,maxPagesPerCreator=10,now=Date.now()}){
+  if(!Number.isInteger(maxRequests)||maxRequests<1||maxRequests>1000||!Number.isInteger(maxPagesPerCreator)||maxPagesPerCreator<1||maxPagesPerCreator>50)throw Error('Invalid request budget');
+  const catalog=catalogContract(feed),selected=selectedIds===null?null:new Set(selectedIds),items=[],groups=new Map();let calls=0,scanned=0;
+  const bounded=async(...args)=>{if(calls>=maxRequests)throw Error('REQUEST_BUDGET_EXHAUSTED');calls++;return get(...args);};
+  for(const [id,item] of catalog){
+    if(selected&&!selected.has(id))continue;
+    const rec=creatorIndex?.[id];
+    if(rec?.state!=='VERIFIED_SAVED_EXPORT_OWNER'||rec.url!==item.url||!validHandle(rec.handle)){items.push({id,status:rec?.state==='CONFLICTING_OWNER'?'CONFLICTING_OWNER':'CREATOR_HANDLE_REQUIRED'});continue;}
+    const handle=rec.handle.toLowerCase();if(!groups.has(handle))groups.set(handle,new Map());groups.get(handle).set(id,item);
+  }
+  if(groups.size){
+    const account=await assignedAccount(bounded);
+    for(const [handle,targets] of groups){
+      const r=await findCreatorReels(bounded,account,handle,targets,maxPagesPerCreator);scanned+=r.scanned;
+      for(const [id,item] of targets){
+        if(r.ambiguous.has(id))items.push({id,handle,status:'AMBIGUOUS_MATCH'});
+        else if(r.matches.has(id))items.push(entryFor(r.matches.get(id),item,handle,rights[id],now));
+        else items.push({id,handle,status:r.terminal==='ALL_MATCHED'?'NOT_FOUND':r.terminal});
+      }
+    }
+  }
+  return {schema_version:1,source:EXPECTED,account_username:EXPECTED,catalog_count:catalog.size,processed:items.length,creators:groups.size,requests:calls,request_budget:maxRequests,provider_records_scanned:scanned,qualified:items.filter(i=>i.status==='CANDIDATE_REQUIRES_LIVE_QA').length,items};
+}
 async function findReel(get,account,handle,id){
   let cursor;const fields='id,username,media'+'.limit(50)';
   for(let page=0;page<10;page++){
@@ -101,4 +171,4 @@ async function main(){
   console.log(JSON.stringify({...result,items:result.items.map(({candidate,preview_candidate,...item})=>item)},null,2));
 }
 if(require.main===module)main().catch(e=>{console.error(/^(?:BLOCKED:|Graph HTTP|Graph error)/.test(e.message)?e.message:'Meta discovery failed');process.exitCode=1;});
-module.exports={PILOT,HANDLES,reelId,reelOwner,mediaRef,makeRequest,assignedAccount,feedContract,findReel,entryFor,resolve};
+module.exports={PILOT,HANDLES,reelId,reelOwner,mediaRef,makeRequest,assignedAccount,feedContract,findReel,entryFor,resolve,catalogContract,mergeCreatorIndex,resolveCatalog};
