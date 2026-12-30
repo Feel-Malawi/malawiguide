@@ -347,11 +347,15 @@
     {
       "map": "fmAreaQualityPhotosV3",
       "equal": false,
-      "missing_on_one_side": [],
+      "missing_on_one_side": [
+        "misuku-hills"
+      ],
       "different_values": [
         "likoma-island"
       ],
-      "canonical_only": [],
+      "canonical_only": [
+        "misuku-hills"
+      ],
       "mirror_only": [],
       "disposition": "CANONICAL_INDEX_AUTHORITATIVE; historical mirror not overwritten under HERO/UI LOCK"
     },
@@ -5031,10 +5035,10 @@
     "Rights requests and personal contact data must never be written to this public repository"
   ],
   "unparsed_maps": [],
-  "record_count": 2538,
+  "record_count": 2539,
   "counts_by_state": {
     "REVIEW_REQUIRED": 678,
-    "RECORDED_LICENCE_RECHECK_TERMS": 895,
+    "RECORDED_LICENCE_RECHECK_TERMS": 896,
     "RESTRICTED_REVIEW": 5,
     "OWNER_ARCHIVE_RELEASE_RECORDED": 140,
     "ACQUISITION_CANDIDATE_RECHECK": 820
@@ -22199,6 +22203,21 @@
       "mobile_variant": "",
       "original_asset": "",
       "declared_sha256": "be8400a433ac1b15a2acaa5e82d431457090f658d6f11a330e404e82c6d3ee80"
+    },
+    {
+      "reference": "index.html:fmAreaQualityPhotosV3:misuku-hills.0",
+      "asset": "assets/images/quality-first/misuku-chikutu-fieldwork-figure5-2019-cc-by.png",
+      "title": "Forest foods documented in Chikutu, Misuku Hills · field study published 2019; Figure 5: nut, mushroom and wild avocado",
+      "credit": "C. Coutts, T. Holmes & A. Jackson (article authors; individual photographers not identified)",
+      "source": "https://www.researchgate.net/figure/Selected-forest-goods-in-Chikutu-a-Ndilolo-cashew-like-nut-b-Chiwowa-mushroom_fig5_337449362",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "Uncropped published figure rendition (850 × 271 px); individual photograph dates not independently established",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "mobile_variant": "",
+      "original_asset": "",
+      "declared_sha256": "928e1d349fc7c961f421dfd21c8f55906893885526fc7778e7744381e31c9681"
     },
     {
       "reference": "index.html:fmAreaQualityPhotosV3:mount-mulanje.0",
