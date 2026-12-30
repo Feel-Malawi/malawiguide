@@ -21,7 +21,8 @@ jobs:
         with:
           persist-credentials: false
       - name: Confirm alternative free runner allocated
-        run: echo "Runner allocated: $RUNNER_OS / $RUNNER_ARCH"
+        run: |
+          echo "Runner allocated: $RUNNER_OS / $RUNNER_ARCH"
       - run: |
           npm install --no-save playwright
           if [ "$RUNNER_OS" = Linux ]; then npx playwright install --with-deps ${{ matrix.browser }}; else npx playwright install ${{ matrix.browser }}; fi
