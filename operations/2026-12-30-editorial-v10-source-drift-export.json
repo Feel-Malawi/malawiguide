@@ -1,0 +1,42 @@
+{
+  "project_id": "africa-guide",
+  "checkpoint": "editorial-v10-source-drift-export",
+  "occurred_at": "2026-12-30T13:03:46.175Z",
+  "state": "PARTIAL",
+  "worker_version": 10,
+  "version_id": "5985515b-cd63-415d-b366-f583358db394",
+  "deployment_id": "f80610ca-9323-467a-89bd-fe796f849b19",
+  "module_sha256": "b000a21dcc5828d145d90a35e88ce376e49985fcfb2c4966207bf20db7ed1c61",
+  "website_source_sha": "d4628db789c8eaec6edd93a4e64618b1745f6aaa",
+  "observed_concurrent_head": "d04ad20e05dfa3471baa6e08b7e3cdc9cd49fb54",
+  "crosswalk": {
+    "revision": "1667b8c6725d1941e4d493167d668528bf8ebc42d514c52c970a547114cbdd79",
+    "digest": "41b23dc852e586e887851821c387666d4de62469992e09aecf320a72c283a83c",
+    "records": 208,
+    "review": 185,
+    "exclusive": 17,
+    "hold": 5,
+    "source_gap": 1,
+    "prior_links": 206,
+    "added": 70,
+    "links": 276,
+    "unique_urls": 210,
+    "recovered_audit_references": 34,
+    "new_source_references": 36,
+    "historical_candidate_count": 305,
+    "historical_gap": 99,
+    "remaining_aggregate_difference": 29,
+    "original_305_manifest": "NOT_RECOVERED; no equivalence claim"
+  },
+  "verification": {
+    "source": "Pinned source exact anchored/route references; newer commit changed three HTML files, same IDs, text changed; not re-pinned",
+    "runtime": "CAS 200, independent exact order-insensitive readback, ZIP CRC and exact records/digest, anonymous endpoints 401, no approval or publication",
+    "iphone": "Actual HTTPS iPhone user-agent and viewport checks 200; no native iPhone Safari interaction verified",
+    "drift": "Protected automatic on-access endpoint works fail-closed, GitHub anonymous API unavailable (rate limit confirmed remotely); V11 Atom fallback unavailable in Worker and rolled back",
+    "automation": "On access only; no continuous scheduler or distribution activation",
+    "mail": "Project and HQ post-deployment searches returned no new matching alerts",
+    "budget": "EUR0 incremental; existing free resources only, no paid resources, no new engine/database/scheduler"
+  },
+  "distribution": "HOLD; publication_authorized=false; noindex retained",
+  "next_action": "Recover original 305 manifest or independently substantiate remaining 29 difference; resolve V3-A077 source gap; verify actual iPhone Safari; establish free authorized source drift path and continuous sync under unchanged gates."
+}
