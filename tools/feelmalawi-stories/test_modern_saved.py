@@ -49,3 +49,8 @@ class ModernTests(unittest.TestCase):
                 item=probe(root,TAX)['candidates'][0]
                 self.assertEqual(item['creator_state'],expected)
                 self.assertEqual(item.get('creator_handle'),'creator_a' if expected=='VERIFIED_SAVED_EXPORT_OWNER' else None)
+
+    def test_explicit_macroarea_namespace_exact_only_and_held(self):
+        r=self.report([row('MA/MULANJE'),row('MA/MANGOCHI'),row('MA/CAPE MACLEAR'),row('MA/BIRDS'),row('TRIBAL'),row('CLH')])
+        self.assertEqual(set(r['candidates'][0]['confirmed_collection_ids']),{'mulanje','mangochi'})
+        self.assertEqual(project_saved(r,TAX)['items'][0]['categories'],['mangochi','mulanje'])
