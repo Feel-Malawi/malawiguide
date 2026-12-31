@@ -20,6 +20,7 @@ function applyMakeEvidence({feed,creatorIndex={},availability={},evidence,now=Da
       owners[item.id]={state:'CONFLICTING_OWNER',url:item.url};delete states[item.id];checks.push({id:item.id,status:'CONFLICTING_OWNER'});continue;
     }
     if(past&&past.url===item.url&&past.handle===handle&&validTime(past.checked_at)&&Date.parse(past.checked_at)>Date.parse(obs.checked_at))continue;
+    if(past?.provider_run_id===obs.run_id&&past.checked_at===obs.checked_at)continue;
     if(past?.provider_media_id&&past.provider_media_id!==obs.provider_media_id){delete states[item.id];checks.push({id:item.id,status:'CONFLICTING_PROVIDER_MEDIA_ID'});continue;}
     if(!verifiedOwner(oldOwner))owners[item.id]={url:item.url,handle,state:'VERIFIED_OFFICIAL_PROVIDER_OWNER'};
     let status='PROVIDER_NO_STREAM',expires=null;

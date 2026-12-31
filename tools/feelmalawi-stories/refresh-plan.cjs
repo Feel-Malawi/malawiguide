@@ -89,12 +89,26 @@ function cachedUnavailable(item,creatorIndex,previousAvailability,now=Date.now()
   const age=now-Date.parse(past.checked_at),ttl=HISTORICAL_UNAVAILABLE.has(past.status)?DAY:past.status==='PROVIDER_ACCOUNT_UNSUPPORTED'?30*DAY:7*DAY;
   return age>=0&&age<ttl;
 }
+function cachedFreshMetadata(item,creatorIndex,availability,now=Date.now()){
+  const past=availability?.[item.id],owner=creatorIndex[item.id];
+  return !!(past&&verifiedOwner(owner)&&owner.url===item.url&&past.url===item.url&&past.handle===owner.handle&&past.status==='RIGHTS_REVIEW_REQUIRED'&&/^[0-9]+$/.test(past.provider_media_id||'')&&validTime(past.checked_at)&&Date.parse(past.checked_at)<=now&&validTime(past.metadata_expires_at)&&Date.parse(past.metadata_expires_at)>now+AHEAD);
+}
 function updateAvailability({feed,creatorIndex,previousAvailability={},discovery,now=Date.now()}){
   const catalog=catalogContract(feed),index=Object.create(null);
   for(const [id,item] of catalog){
     const old=previousAvailability[id],owner=creatorIndex[id];
     if(old&&old.url===item.url&&verifiedOwner(owner)&&owner.url===item.url&&old.handle===owner.handle&&validTime(old.checked_at)&&typeof old.status==='string'){
-      index[id]={id,url:item.url,handle:owner.handle,status:old.status,checked_at:old.checked_at};
+      const restored={id,url:item.url,handle:owner.handle,status:old.status,checked_at:old.checked_at};
+      // Allowlist redacted fields; a catalog run must not erase the exact Make
+      // observation merely because it was not due for another provider query.
+      if(/^[0-9]+$/.test(old.provider_media_id||''))restored.provider_media_id=old.provider_media_id;
+      if(/^[a-f0-9]{32}$/.test(old.provider_run_id||''))restored.provider_run_id=old.provider_run_id;
+      if(restored.provider_media_id&&validTime(old.metadata_expires_at)&&Date.parse(old.metadata_expires_at)>Date.parse(old.checked_at)){
+        restored.metadata_expires_at=old.metadata_expires_at;
+        if(validTime(old.metadata_renewed_at)&&Date.parse(old.metadata_renewed_at)<=Date.parse(old.checked_at))restored.metadata_renewed_at=old.metadata_renewed_at;
+      }
+      if(validTime(old.last_attempt_at)&&typeof old.last_attempt_status==='string'){restored.last_attempt_at=old.last_attempt_at;restored.last_attempt_status=old.last_attempt_status;}
+      index[id]=restored;
     }
   }
   for(const result of discovery.items||[]){
@@ -103,7 +117,24 @@ function updateAvailability({feed,creatorIndex,previousAvailability={},discovery
     // Track attempted groups for fair rotation. Budget-skipped items have not
     // been checked; never mark them as attempted or unavailable.
     if(NO_STREAM.has(result.status)||result.exact_match||['OFFICIAL_API_ERROR','NOT_FOUND','PAGE_LIMIT','INVALID_CURSOR','INVALID_PROVIDER_RESPONSE','CREATOR_NOT_VERIFIED','AMBIGUOUS_MATCH'].includes(result.status)){
-      index[result.id]={id:result.id,url:item.url,handle:owner.handle,status:result.status,checked_at:iso(now)};
+      const old=index[result.id],exact=result.exact_match===true&&/^[0-9]+$/.test(result.provider_media_id||'');
+      if(!exact&&old?.provider_media_id&&!NO_STREAM.has(result.status)){
+        // A failed lookup is not evidence that an earlier exact observation
+        // changed. Record the attempt for fair scheduling without erasing it.
+        index[result.id]={...old,last_attempt_at:iso(now),last_attempt_status:result.status};continue;
+      }
+      const next={id:result.id,url:item.url,handle:owner.handle,status:result.status,checked_at:iso(now)};
+      if(exact){
+        next.provider_media_id=result.provider_media_id;
+        if(result.valid_stream_ref&&validTime(result.metadata_expires_at)&&Date.parse(result.metadata_expires_at)>now&&['RIGHTS_REVIEW_REQUIRED','CANDIDATE_REQUIRES_LIVE_QA'].includes(result.status)){
+          next.metadata_expires_at=result.metadata_expires_at;
+          if(old?.provider_media_id===next.provider_media_id&&validTime(old.metadata_expires_at)){
+            if(Date.parse(next.metadata_expires_at)>Date.parse(old.metadata_expires_at)&&Date.parse(next.checked_at)>Date.parse(old.checked_at))next.metadata_renewed_at=next.checked_at;
+            else if(validTime(old.metadata_renewed_at))next.metadata_renewed_at=old.metadata_renewed_at;
+          }
+        }
+      }
+      index[result.id]=next;
     }
   }
   return index;
@@ -116,17 +147,18 @@ async function dailyCatalog({feed,registry,report,previousCreatorIndex={},previo
   // Grouping by author means the same provider page services many saved Reels.
   const due=p.items.filter(x=>x.due).sort((a,b)=>(a.expires_at||'').localeCompare(b.expires_at||''));
   const catalog=catalogContract(feed);
-  const lastManaged=x=>{const old=previousAvailability[x.id],item=catalog.get(x.id),owner=creatorIndex[x.id];return old&&old.url===item.url&&verifiedOwner(owner)&&old.handle===owner.handle&&validTime(old.checked_at)?Date.parse(old.checked_at):0;};
+  const lastManaged=x=>{const old=previousAvailability[x.id],item=catalog.get(x.id),owner=creatorIndex[x.id];return old&&old.url===item.url&&verifiedOwner(owner)&&old.handle===owner.handle&&validTime(old.checked_at)?Math.max(Date.parse(old.checked_at),validTime(old.last_attempt_at)?Date.parse(old.last_attempt_at):0):0;};
   const undiscovered=p.items.filter(x=>dailyDiscovery&&['NO_RELEASED_ORIGINAL','RELEASE_OR_RIGHTS_GATE_REQUIRED'].includes(x.status)).sort((a,b)=>lastManaged(a)-lastManaged(b));
   const skipped=undiscovered.filter(x=>cachedUnavailable(catalog.get(x.id),creatorIndex,previousAvailability,now));
-  const skipIds=new Set(skipped.map(x=>x.id));
+  const fresh=undiscovered.filter(x=>!rights[x.id]&&cachedFreshMetadata(catalog.get(x.id),creatorIndex,previousAvailability,now));
+  const skipIds=new Set([...skipped,...fresh].map(x=>x.id));
   const selectedIds=[...due.map(x=>x.id),...undiscovered.filter(x=>!skipIds.has(x.id)).map(x=>x.id)];
   const ranks=new Map(selectedIds.map((id,i)=>[id,i]));
   const orderedFeed={...feed,items:[...feed.items].sort((a,b)=>(ranks.get(a.id)??Infinity)-(ranks.get(b.id)??Infinity))};
   const discovery=await resolveCatalog({feed:orderedFeed,creatorIndex,get,rights,selectedIds,maxRequests,maxPagesPerCreator,now});
   const renewal=reconcile({feed,registry,discovery,scope:'catalog',now});
   const availability=updateAvailability({feed,creatorIndex,previousAvailability,discovery,now});
-  return {creatorIndex,availability,previewOnlySkipped:skipped.map(x=>x.id),plan:p,discovery,renewal};
+  return {creatorIndex,availability,previewOnlySkipped:skipped.map(x=>x.id),freshMetadataSkipped:fresh.map(x=>x.id),plan:p,discovery,renewal};
 }
 // Report exact inventory without a credential, provider/media requests or URL
 // exposure. Distinguish release record, live provider evidence and physical QA.
@@ -175,8 +207,8 @@ async function main(){
     const r=await dailyCatalog({feed,registry,report,previousCreatorIndex,previousAvailability,rights,get:makeRequest(token),maxRequests:Number(process.env.FM_META_MAX_REQUESTS||200),maxPagesPerCreator:Number(process.env.FM_META_MAX_PAGES_PER_CREATOR||10),dailyDiscovery:!process.argv.includes('--renew-only')});
     const save=(file,data)=>{const target=path.join(dir,file),tmp=target+'.'+process.pid+'.tmp';writeFileSync(tmp,JSON.stringify(data,null,2)+'\n',{mode:0o600,flag:'wx'});renameSync(tmp,target);};
     save('creator-index.json',r.creatorIndex);save('availability-index.json',r.availability);save('playback-draft.json',r.renewal.draft_registry);
-    const redacted={...r.discovery,items:r.discovery.items.map(({candidate,preview_candidate,...item})=>item),events:r.renewal.events,preview_only_skipped:r.previewOnlySkipped.length,status:'PRIVATE_DRAFT_NO_RELEASE'};
-    save('last-run.json',redacted);console.log(JSON.stringify({status:redacted.status,catalog_count:redacted.catalog_count,processed:redacted.processed,creators:redacted.creators,requests:redacted.requests,qualified:redacted.qualified,preview_only_skipped:redacted.preview_only_skipped}));return;
+    const redacted={...r.discovery,items:r.discovery.items.map(({candidate,preview_candidate,...item})=>item),events:r.renewal.events,preview_only_skipped:r.previewOnlySkipped.length,fresh_metadata_skipped:r.freshMetadataSkipped.length,status:'PRIVATE_DRAFT_NO_RELEASE'};
+    save('last-run.json',redacted);console.log(JSON.stringify({status:redacted.status,catalog_count:redacted.catalog_count,processed:redacted.processed,creators:redacted.creators,requests:redacted.requests,qualified:redacted.qualified,preview_only_skipped:redacted.preview_only_skipped,fresh_metadata_skipped:redacted.fresh_metadata_skipped}));return;
   }
   const feed=JSON.parse(readFileSync('assets/feelmalawi-stories/feed.json','utf8')),registry=JSON.parse(readFileSync('assets/feelmalawi-stories/playback.json','utf8'));
   const p=plan({feed,registry});

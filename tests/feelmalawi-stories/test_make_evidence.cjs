@@ -1,7 +1,7 @@
 'use strict';
 const test=require('node:test'),assert=require('node:assert/strict');
 const {applyMakeEvidence}=require('../../tools/feelmalawi-stories/make-evidence.cjs');
-const {catalogInventory,cachedUnavailable}=require('../../tools/feelmalawi-stories/refresh-plan.cjs');
+const {catalogInventory,cachedUnavailable,dailyCatalog,updateAvailability}=require('../../tools/feelmalawi-stories/refresh-plan.cjs');
 const id='abcde12345',other='abcdef56789',url='https://www.instagram.com/p/'+id+'/',p=(id)=>'https://www.instagram.com/reel/'+id+'/';
 const feed={schema_version:1,source:'feelmalawi',items:[{id,url},{id:other,url:p(other)}]},registry={schema_version:1,source:'feelmalawi',items:[]};
 const now=Date.parse('2026-12-31T06:00:00Z');
@@ -33,4 +33,29 @@ test('conflicting saved grid owner is quarantined; old reports cannot regress la
   const fresh=applyMakeEvidence({feed,evidence:evidence([a,b]),now});
   const older=applyMakeEvidence({feed,...fresh,evidence:evidence([a]),now});
   assert.equal(older.availability[id].metadata_expires_at,b.expires_at);
+});
+test('scheduled catalog preserves exact redacted Make evidence and makes no redundant provider request while fresh',async()=>{
+  const first=applyMakeEvidence({feed,evidence:evidence([a,b,c]),now});
+  const report={verified_drive_account:'feelmalawi@gmail.com',drive_source_state:'REVIEW_REQUIRED',candidates:[]};
+  const next=await dailyCatalog({feed,registry,report,previousCreatorIndex:first.creatorIndex,previousAvailability:first.availability,get:()=>{throw Error('fresh or omitted metadata must not be re-queried')},now});
+  assert.equal(next.discovery.requests,0);assert.deepEqual(next.freshMetadataSkipped,[id]);assert.deepEqual(next.previewOnlySkipped,[other]);
+  assert.equal(next.availability[id].provider_run_id,b.run_id);assert.equal(next.availability[id].metadata_renewed_at,b.checked_at);
+  assert.equal(catalogInventory({feed,registry,creatorIndex:next.creatorIndex,availability:next.availability,now}).metadata_renewals_verified,1);
+  assert.equal(next.renewal.draft_registry.items.length,0);
+});
+test('transient provider problems do not erase exact metadata; a later exact omission invalidates it',()=>{
+  const first=applyMakeEvidence({feed,evidence:evidence([a,b]),now});
+  const attempt=now+1000,base={feed,creatorIndex:first.creatorIndex,previousAvailability:first.availability,now:attempt};
+  const failed=updateAvailability({...base,discovery:{items:[{id,handle:a.handle,status:'OFFICIAL_API_ERROR'}]}});
+  assert.equal(failed[id].metadata_expires_at,b.expires_at);assert.equal(failed[id].checked_at,b.checked_at);assert.equal(failed[id].last_attempt_at,new Date(attempt).toISOString());
+  const replay=applyMakeEvidence({feed,creatorIndex:first.creatorIndex,availability:failed,evidence:evidence([a,b]),now:attempt});
+  assert.equal(replay.availability[id].last_attempt_at,failed[id].last_attempt_at);
+  const gone=updateAvailability({...base,previousAvailability:failed,discovery:{items:[{id,handle:a.handle,status:'PROVIDER_NO_STREAM',exact_match:true,provider_media_id:a.provider_media_id}]}});
+  assert.equal(gone[id].status,'PROVIDER_NO_STREAM');assert.equal(gone[id].metadata_expires_at,undefined);assert.equal(gone[id].metadata_renewed_at,undefined);
+});
+test('a later exact Graph observation advances expiry without producing or storing a media URL',()=>{
+  const first=applyMakeEvidence({feed,evidence:evidence([a,b]),now});
+  const expiry='2027-01-02T03:12:52Z',attempt=now+1000;
+  const next=updateAvailability({feed,creatorIndex:first.creatorIndex,previousAvailability:first.availability,now:attempt,discovery:{items:[{id,handle:a.handle,status:'RIGHTS_REVIEW_REQUIRED',exact_match:true,provider_media_id:a.provider_media_id,valid_stream_ref:true,metadata_expires_at:expiry,stream_url:'must-not-persist'}]}});
+  assert.equal(next[id].metadata_expires_at,expiry);assert.equal(next[id].metadata_renewed_at,new Date(attempt).toISOString());assert.ok(!JSON.stringify(next).includes('must-not-persist'));
 });

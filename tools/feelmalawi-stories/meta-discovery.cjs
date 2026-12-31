@@ -162,6 +162,9 @@ function entryFor(media,item,handle,rights,now){
   if(!base.media_url_present)return {...base,status:'PROVIDER_NO_STREAM'};
   if(!stream)return {...base,status:'UNVERIFIED_OR_EXPIRED_STREAM'};
   if(!base.provider_media_id)return {...base,status:'INVALID_PROVIDER_MEDIA_ID'};
+  // Keep the expiry separately from the URL even when rights prevent playback.
+  // This is availability evidence only, not a released stream.
+  base.metadata_expires_at=stream.expires_at;
   // API availability is not permission for off-platform public playback or audio.
   if(!rights||rights.id!==item.id||rights.source_url!==item.url||rights.rights_status!=='verified'||rights.authority!=='official_api_authorized'||!['silent','cleared_audio'].includes(rights.audio_rights)||!safeProof(rights.rights_ref)||typeof rights.credit!=='string'||!rights.credit.trim()||rights.credit.length>150||typeof rights.license!=='string'||!rights.license.trim())return {...base,status:'RIGHTS_REVIEW_REQUIRED'};
   const candidate={id:item.id,provider_media_id:base.provider_media_id,source_url:item.url,source_page:item.url,rights_ref:rights.rights_ref,stream_url:stream.url,mime_type:'video/mp4',rights_status:'verified',authority:'official_api_authorized',audio_rights:rights.audio_rights,credit:rights.credit,license:rights.license,verified_at:new Date(now).toISOString(),expires_at:stream.expires_at};
