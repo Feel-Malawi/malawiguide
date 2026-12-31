@@ -59,8 +59,8 @@
       if(!entry||typeof entry.id!=="string")continue;
       if(seen.has(entry.id)){out.delete(entry.id);continue;}seen.add(entry.id);
       const source=urlPattern.exec(entry.source_url),provider=urlPattern.exec(entry.provider_permalink);
-      const checked=Date.parse(entry.checked_at);
-      if(entry.status!=="official_embed_available"||canonical.get(entry.id)!==entry.source_url||source?.[2]!==entry.id||provider?.[2]!==entry.id||!Number.isFinite(checked)||checked>now)continue;
+      const checked=Date.parse(entry.checked_at),qa=Date.parse(entry.qa_checked_at);
+      if(entry.status!=="official_embed_available"||canonical.get(entry.id)!==entry.source_url||source?.[2]!==entry.id||provider?.[2]!==entry.id||!Number.isFinite(checked)||checked>now||entry.player_qa!=="in_site_play_control_observed"||!Number.isFinite(qa)||qa>now||!["original_audio_label","no_named_music_shown"].includes(entry.audio_observation))continue;
       out.set(entry.id,entry.provider_permalink);
     }
     return out;

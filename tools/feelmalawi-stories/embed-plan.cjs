@@ -15,7 +15,12 @@ function validated(feed,registry,now){
     if(!entry||typeof entry.id!=='string'||seen.has(entry.id))throw Error('Duplicate or malformed embed entry');seen.add(entry.id);
     const item=source.get(entry.id),t=Date.parse(entry.checked_at);
     if(!item||item.url!==entry.source_url||!Number.isFinite(t)||t>now)continue;
-    if(entry.status==='official_embed_available'&&exact(entry.provider_permalink,entry.id))out.set(entry.id,{id:entry.id,source_url:item.url,status:entry.status,provider_permalink:entry.provider_permalink,checked_at:entry.checked_at});
+    if(['official_embed_available','requires_player_qa','provider_link_only','audio_review_required'].includes(entry.status)&&exact(entry.provider_permalink,entry.id)){
+      const qa=Date.parse(entry.qa_checked_at),qvalid=Number.isFinite(qa)&&qa<=now;
+      const eligible=qvalid&&entry.player_qa==='in_site_play_control_observed'&&['original_audio_label','no_named_music_shown'].includes(entry.audio_observation);
+      const status=entry.status==='official_embed_available'&&!eligible?'requires_player_qa':entry.status;
+      out.set(entry.id,{id:entry.id,source_url:item.url,status,provider_permalink:entry.provider_permalink,checked_at:entry.checked_at,...(qvalid&&['in_site_play_control_observed','external_link_only'].includes(entry.player_qa)&&['original_audio_label','no_named_music_shown','named_audio_unverified'].includes(entry.audio_observation)?{player_qa:entry.player_qa,qa_checked_at:entry.qa_checked_at,audio_observation:entry.audio_observation}:{})});
+    }
     else if(entry.status==='permission_denied')out.set(entry.id,{id:entry.id,source_url:item.url,status:entry.status,checked_at:entry.checked_at});
   }return out;
 }
@@ -28,7 +33,7 @@ function observation(item,response,now){
   try{
     const u=new URL(matches[0][1].replace(/&amp;/g,'&')),clean=u.origin+u.pathname;
     if(u.username||u.password||u.port||u.hash||!exact(clean,item.id)||[...u.searchParams.keys()].some(k=>!['utm_source','utm_campaign'].includes(k)))return null;
-    return {...rec,status:'official_embed_available',provider_permalink:clean};
+    return {...rec,status:'requires_player_qa',provider_permalink:clean};
   }catch{return null;}
 }
 async function officialGet(item,fetcher=globalThis.fetch){
@@ -45,7 +50,7 @@ async function check({feed,registry,get=officialGet,now=Date.now(),limit=MAX}){
   due.sort((a,b)=>(Date.parse(out.get(a.id)?.checked_at)||0)-(Date.parse(out.get(b.id)?.checked_at)||0));
   let requests=0,transient=0;
   for(const item of due.slice(0,limit)){
-    requests++;try{const next=observation(item,await get(item),now);if(next)out.set(item.id,next);else transient++;}catch{transient++;break;}
+    requests++;try{const next=observation(item,await get(item),now);if(next){const old=out.get(item.id);out.set(item.id,next.status==='requires_player_qa'&&old?.provider_permalink===next.provider_permalink?{...old,checked_at:next.checked_at}:next);}else transient++;}catch{transient++;break;}
   }
   return {catalog_count:rows.size,requests,transient,remaining_due:due.length-requests,draft:{schema_version:1,source:'feelmalawi',provider:'instagram_oembed',items:[...rows.keys()].map(id=>out.get(id)).filter(Boolean)}};
 }

@@ -437,11 +437,12 @@ test("Public default gallery: exact original covers, preview-only without a rele
  assert.equal(x.mountCalls.length,0);
  x.win.history.back();
 });
-const embedRecord=item=>({id:item.id,source_url:item.url,provider_permalink:item.url,status:"official_embed_available",checked_at:"2026-01-01T00:00:00Z"});
+const embedRecord=item=>({id:item.id,source_url:item.url,provider_permalink:item.url,status:"official_embed_available",checked_at:"2026-01-01T00:00:00Z",qa_checked_at:"2026-01-01T00:00:00Z",player_qa:"in_site_play_control_observed",audio_observation:"original_audio_label"});
 const embedFixture=entries=>({schema_version:1,source:"feelmalawi",items:entries});
 test("Official embed evidence is exact, fail closed, and accepts a verified post alias of the same shortcode",()=>{
  const {normalizeEmbeds}=require("../../assets/feelmalawi-stories/widget.js"),a=embedRecord(v10Items[0]);
  const get=entries=>normalizeEmbeds(embedFixture(entries),v10Items);
+ for(const fields of [{status:"requires_player_qa"},{status:"provider_link_only"},{status:"audio_review_required"},{player_qa:undefined},{audio_observation:"named_audio_unverified"},{qa_checked_at:undefined}])assert.equal(get([{...a,...fields}]).size,0);
  assert.equal(get([a]).get(a.id),a.provider_permalink);
  assert.equal(get([{...a,provider_permalink:a.provider_permalink.replace("/reel/","/p/")}]).size,1);
  for(const wrong of [{...a,provider_permalink:v10Items[1].url},{...a,source_url:v10Items[1].url},{...a,status:"permission_denied"},{...a,provider_permalink:"https://untrusted.example/reel/Fake_ONE/"},{...a,checked_at:"2999-01-01T00:00:00Z"}])assert.equal(get([wrong]).size,0);

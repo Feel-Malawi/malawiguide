@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "feelmalawi",
   "provider": "instagram_oembed",
-  "evidence_ref": "africa-guide-gallery-instagram-oembed-20261231",
+  "evidence_ref": "africa-guide-gallery-embed-trial-20261231",
   "items": [
     {
       "id": "De9L58jRu2w",
@@ -15,126 +15,180 @@
       "source_url": "https://www.instagram.com/reel/DfbT2-FNV6X/",
       "status": "official_embed_available",
       "checked_at": "2026-12-31T08:22:27.547Z",
-      "provider_permalink": "https://www.instagram.com/reel/DfbT2-FNV6X/"
+      "provider_permalink": "https://www.instagram.com/reel/DfbT2-FNV6X/",
+      "qa_checked_at": "2026-12-31T09:27:47.215Z",
+      "player_qa": "in_site_play_control_observed",
+      "audio_observation": "original_audio_label"
     },
     {
       "id": "DgyTJvnAJ6I",
       "source_url": "https://www.instagram.com/reel/DgyTJvnAJ6I/",
       "status": "official_embed_available",
       "checked_at": "2026-12-31T08:22:27.547Z",
-      "provider_permalink": "https://www.instagram.com/reel/DgyTJvnAJ6I/"
+      "provider_permalink": "https://www.instagram.com/reel/DgyTJvnAJ6I/",
+      "qa_checked_at": "2026-12-31T09:27:47.215Z",
+      "player_qa": "in_site_play_control_observed",
+      "audio_observation": "original_audio_label"
     },
     {
       "id": "Dhh-SzmtvAx",
       "source_url": "https://www.instagram.com/reel/Dhh-SzmtvAx/",
-      "status": "official_embed_available",
+      "status": "provider_link_only",
       "checked_at": "2026-12-31T08:22:27.547Z",
-      "provider_permalink": "https://www.instagram.com/reel/Dhh-SzmtvAx/"
+      "provider_permalink": "https://www.instagram.com/reel/Dhh-SzmtvAx/",
+      "qa_checked_at": "2026-12-31T09:27:47.215Z",
+      "player_qa": "external_link_only",
+      "audio_observation": "named_audio_unverified"
     },
     {
       "id": "DhiRpzSgpeu",
       "source_url": "https://www.instagram.com/reel/DhiRpzSgpeu/",
       "status": "official_embed_available",
       "checked_at": "2026-12-31T08:22:27.547Z",
-      "provider_permalink": "https://www.instagram.com/reel/DhiRpzSgpeu/"
+      "provider_permalink": "https://www.instagram.com/reel/DhiRpzSgpeu/",
+      "qa_checked_at": "2026-12-31T09:27:47.215Z",
+      "player_qa": "in_site_play_control_observed",
+      "audio_observation": "no_named_music_shown"
     },
     {
       "id": "DhL29yPT8TB",
       "source_url": "https://www.instagram.com/p/DhL29yPT8TB/",
-      "status": "official_embed_available",
+      "status": "provider_link_only",
       "checked_at": "2026-12-31T09:17:42.740Z",
-      "provider_permalink": "https://www.instagram.com/reel/DhL29yPT8TB/"
+      "provider_permalink": "https://www.instagram.com/reel/DhL29yPT8TB/",
+      "qa_checked_at": "2026-12-31T09:27:47.215Z",
+      "player_qa": "external_link_only",
+      "audio_observation": "named_audio_unverified"
     },
     {
       "id": "BoinxXVnZGK",
       "source_url": "https://www.instagram.com/p/BoinxXVnZGK/",
       "status": "official_embed_available",
       "checked_at": "2026-12-31T09:17:42.740Z",
-      "provider_permalink": "https://www.instagram.com/p/BoinxXVnZGK/"
+      "provider_permalink": "https://www.instagram.com/p/BoinxXVnZGK/",
+      "qa_checked_at": "2026-12-31T09:27:47.215Z",
+      "player_qa": "in_site_play_control_observed",
+      "audio_observation": "no_named_music_shown"
     },
     {
       "id": "CHNIjSajbwK",
       "source_url": "https://www.instagram.com/p/CHNIjSajbwK/",
       "status": "official_embed_available",
       "checked_at": "2026-12-31T09:17:42.740Z",
-      "provider_permalink": "https://www.instagram.com/p/CHNIjSajbwK/"
+      "provider_permalink": "https://www.instagram.com/p/CHNIjSajbwK/",
+      "qa_checked_at": "2026-12-31T09:27:47.215Z",
+      "player_qa": "in_site_play_control_observed",
+      "audio_observation": "no_named_music_shown"
     },
     {
       "id": "DhXS8v0ImZ2",
       "source_url": "https://www.instagram.com/p/DhXS8v0ImZ2/",
       "status": "official_embed_available",
       "checked_at": "2026-12-31T09:17:42.740Z",
-      "provider_permalink": "https://www.instagram.com/reel/DhXS8v0ImZ2/"
+      "provider_permalink": "https://www.instagram.com/reel/DhXS8v0ImZ2/",
+      "qa_checked_at": "2026-12-31T09:27:47.215Z",
+      "player_qa": "in_site_play_control_observed",
+      "audio_observation": "original_audio_label"
     },
     {
       "id": "DfnB42uo6cy",
       "source_url": "https://www.instagram.com/p/DfnB42uo6cy/",
-      "status": "official_embed_available",
+      "status": "audio_review_required",
       "checked_at": "2026-12-31T09:17:42.740Z",
-      "provider_permalink": "https://www.instagram.com/reel/DfnB42uo6cy/"
+      "provider_permalink": "https://www.instagram.com/reel/DfnB42uo6cy/",
+      "qa_checked_at": "2026-12-31T09:27:47.215Z",
+      "player_qa": "in_site_play_control_observed",
+      "audio_observation": "named_audio_unverified"
     },
     {
       "id": "DgAGZIdTXqE",
       "source_url": "https://www.instagram.com/p/DgAGZIdTXqE/",
-      "status": "official_embed_available",
+      "status": "provider_link_only",
       "checked_at": "2026-12-31T09:17:42.740Z",
-      "provider_permalink": "https://www.instagram.com/reel/DgAGZIdTXqE/"
+      "provider_permalink": "https://www.instagram.com/reel/DgAGZIdTXqE/",
+      "qa_checked_at": "2026-12-31T09:27:47.215Z",
+      "player_qa": "external_link_only",
+      "audio_observation": "named_audio_unverified"
     },
     {
       "id": "Df0MHL3RQtW",
       "source_url": "https://www.instagram.com/p/Df0MHL3RQtW/",
-      "status": "official_embed_available",
+      "status": "provider_link_only",
       "checked_at": "2026-12-31T09:17:42.740Z",
-      "provider_permalink": "https://www.instagram.com/reel/Df0MHL3RQtW/"
+      "provider_permalink": "https://www.instagram.com/reel/Df0MHL3RQtW/",
+      "qa_checked_at": "2026-12-31T09:27:47.215Z",
+      "player_qa": "external_link_only",
+      "audio_observation": "no_named_music_shown"
     },
     {
       "id": "DgR0bEOu7tf",
       "source_url": "https://www.instagram.com/p/DgR0bEOu7tf/",
       "status": "official_embed_available",
       "checked_at": "2026-12-31T09:17:42.740Z",
-      "provider_permalink": "https://www.instagram.com/reel/DgR0bEOu7tf/"
+      "provider_permalink": "https://www.instagram.com/reel/DgR0bEOu7tf/",
+      "qa_checked_at": "2026-12-31T09:27:47.215Z",
+      "player_qa": "in_site_play_control_observed",
+      "audio_observation": "original_audio_label"
     },
     {
       "id": "DhILJppzlJI",
       "source_url": "https://www.instagram.com/p/DhILJppzlJI/",
-      "status": "official_embed_available",
+      "status": "provider_link_only",
       "checked_at": "2026-12-31T09:17:42.740Z",
-      "provider_permalink": "https://www.instagram.com/reel/DhILJppzlJI/"
+      "provider_permalink": "https://www.instagram.com/reel/DhILJppzlJI/",
+      "qa_checked_at": "2026-12-31T09:27:47.215Z",
+      "player_qa": "external_link_only",
+      "audio_observation": "named_audio_unverified"
     },
     {
       "id": "DCzZOXnMOtD",
       "source_url": "https://www.instagram.com/p/DCzZOXnMOtD/",
-      "status": "official_embed_available",
+      "status": "audio_review_required",
       "checked_at": "2026-12-31T09:17:42.740Z",
-      "provider_permalink": "https://www.instagram.com/reel/DCzZOXnMOtD/"
+      "provider_permalink": "https://www.instagram.com/reel/DCzZOXnMOtD/",
+      "qa_checked_at": "2026-12-31T09:27:47.215Z",
+      "player_qa": "in_site_play_control_observed",
+      "audio_observation": "named_audio_unverified"
     },
     {
       "id": "CGasTqbFKQq",
       "source_url": "https://www.instagram.com/p/CGasTqbFKQq/",
       "status": "official_embed_available",
       "checked_at": "2026-12-31T09:17:42.740Z",
-      "provider_permalink": "https://www.instagram.com/p/CGasTqbFKQq/"
+      "provider_permalink": "https://www.instagram.com/p/CGasTqbFKQq/",
+      "qa_checked_at": "2026-12-31T09:27:47.215Z",
+      "player_qa": "in_site_play_control_observed",
+      "audio_observation": "no_named_music_shown"
     },
     {
       "id": "DI0fViMtLxi",
       "source_url": "https://www.instagram.com/p/DI0fViMtLxi/",
-      "status": "official_embed_available",
+      "status": "audio_review_required",
       "checked_at": "2026-12-31T09:17:42.740Z",
-      "provider_permalink": "https://www.instagram.com/reel/DI0fViMtLxi/"
+      "provider_permalink": "https://www.instagram.com/reel/DI0fViMtLxi/",
+      "qa_checked_at": "2026-12-31T09:27:47.215Z",
+      "player_qa": "in_site_play_control_observed",
+      "audio_observation": "named_audio_unverified"
     },
     {
       "id": "DdblnxoKFVn",
       "source_url": "https://www.instagram.com/p/DdblnxoKFVn/",
       "status": "official_embed_available",
       "checked_at": "2026-12-31T09:17:42.740Z",
-      "provider_permalink": "https://www.instagram.com/reel/DdblnxoKFVn/"
+      "provider_permalink": "https://www.instagram.com/reel/DdblnxoKFVn/",
+      "qa_checked_at": "2026-12-31T09:27:47.215Z",
+      "player_qa": "in_site_play_control_observed",
+      "audio_observation": "original_audio_label"
     },
     {
       "id": "Dgh-5HxhDgE",
       "source_url": "https://www.instagram.com/p/Dgh-5HxhDgE/",
-      "status": "official_embed_available",
+      "status": "audio_review_required",
       "checked_at": "2026-12-31T09:17:42.740Z",
-      "provider_permalink": "https://www.instagram.com/reel/Dgh-5HxhDgE/"
+      "provider_permalink": "https://www.instagram.com/reel/Dgh-5HxhDgE/",
+      "qa_checked_at": "2026-12-31T09:27:47.215Z",
+      "player_qa": "in_site_play_control_observed",
+      "audio_observation": "named_audio_unverified"
     },
     {
       "id": "DhK_JD3RB8U",
@@ -147,28 +201,40 @@
       "source_url": "https://www.instagram.com/p/DhizaG-ogZz/",
       "status": "official_embed_available",
       "checked_at": "2026-12-31T09:17:42.740Z",
-      "provider_permalink": "https://www.instagram.com/reel/DhizaG-ogZz/"
+      "provider_permalink": "https://www.instagram.com/reel/DhizaG-ogZz/",
+      "qa_checked_at": "2026-12-31T09:27:47.215Z",
+      "player_qa": "in_site_play_control_observed",
+      "audio_observation": "original_audio_label"
     },
     {
       "id": "DhizPWlIgFG",
       "source_url": "https://www.instagram.com/p/DhizPWlIgFG/",
       "status": "official_embed_available",
       "checked_at": "2026-12-31T09:17:42.740Z",
-      "provider_permalink": "https://www.instagram.com/reel/DhizPWlIgFG/"
+      "provider_permalink": "https://www.instagram.com/reel/DhizPWlIgFG/",
+      "qa_checked_at": "2026-12-31T09:27:47.215Z",
+      "player_qa": "in_site_play_control_observed",
+      "audio_observation": "no_named_music_shown"
     },
     {
       "id": "DhNeRdKTMeM",
       "source_url": "https://www.instagram.com/p/DhNeRdKTMeM/",
-      "status": "official_embed_available",
+      "status": "provider_link_only",
       "checked_at": "2026-12-31T09:17:42.740Z",
-      "provider_permalink": "https://www.instagram.com/reel/DhNeRdKTMeM/"
+      "provider_permalink": "https://www.instagram.com/reel/DhNeRdKTMeM/",
+      "qa_checked_at": "2026-12-31T09:27:47.215Z",
+      "player_qa": "external_link_only",
+      "audio_observation": "named_audio_unverified"
     },
     {
       "id": "Dhj9Wp7gRWB",
       "source_url": "https://www.instagram.com/p/Dhj9Wp7gRWB/",
       "status": "official_embed_available",
       "checked_at": "2026-12-31T09:17:42.740Z",
-      "provider_permalink": "https://www.instagram.com/reel/Dhj9Wp7gRWB/"
+      "provider_permalink": "https://www.instagram.com/reel/Dhj9Wp7gRWB/",
+      "qa_checked_at": "2026-12-31T09:27:47.215Z",
+      "player_qa": "in_site_play_control_observed",
+      "audio_observation": "original_audio_label"
     }
   ]
 }
