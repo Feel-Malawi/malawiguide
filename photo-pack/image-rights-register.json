@@ -5035,11 +5035,11 @@
     "Rights requests and personal contact data must never be written to this public repository"
   ],
   "unparsed_maps": [],
-  "record_count": 2548,
+  "record_count": 2554,
   "counts_by_state": {
     "ACQUISITION_CANDIDATE_RECHECK": 820,
     "OWNER_ARCHIVE_RELEASE_RECORDED": 140,
-    "RECORDED_LICENCE_RECHECK_TERMS": 920,
+    "RECORDED_LICENCE_RECHECK_TERMS": 926,
     "RESTRICTED_REVIEW": 5,
     "REVIEW_REQUIRED": 663
   },
@@ -41517,6 +41517,144 @@
       "modifications": "",
       "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
       "evidence_scope": "Source metadata only, not a new rights clearance"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:top10HeroSources:do",
+      "asset": "assets/images/quality-first/top10-hero-do.webp",
+      "title": "Canoe and sailboat on Lake Malawi, 2010",
+      "credit": "Sébastien Bureau",
+      "source": "https://commons.wikimedia.org/wiki/File:Crossroads_on_Malawi_Lake.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized WebP; display crop; archival editorial context",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Commons source page and licence reviewed; unique source checked against current register; source illustration, not current property or ranked recommendation.",
+      "original_asset": "https://upload.wikimedia.org/wikipedia/commons/7/77/Crossroads_on_Malawi_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "declared_sha256": "4368a1409bbdacccf5919b5abdb637454ea985d7b42fa9e66829d2a33393476d",
+      "placement_scope": "top10/do/malawi/hero only",
+      "source_dimensions": [
+        2848,
+        1602
+      ],
+      "display_dimensions": [
+        1800,
+        1013
+      ]
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:top10HeroSources:see",
+      "asset": "assets/images/quality-first/top10-hero-see.webp",
+      "title": "Nyika National Park, 2007",
+      "credit": "Joachim Huber",
+      "source": "https://commons.wikimedia.org/wiki/File:Nyika_National_Park%2C_Malawi_%282489516573%29.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "Resized WebP; display crop; archival editorial context",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Commons source page and licence reviewed; unique source checked against current register; source illustration, not current property or ranked recommendation.",
+      "original_asset": "https://upload.wikimedia.org/wikipedia/commons/5/53/Nyika_National_Park%2C_Malawi_%282489516573%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "declared_sha256": "dd044f7c08f9d46b61f3f71c398c48451296df56cd032b4ad7ea8700c70d4682",
+      "placement_scope": "top10/see/malawi/hero only",
+      "source_dimensions": [
+        3008,
+        2000
+      ],
+      "display_dimensions": [
+        1800,
+        1197
+      ]
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:top10HeroSources:beaches",
+      "asset": "assets/images/quality-first/top10-hero-beaches.webp",
+      "title": "Sandy shore of Lake Malawi, 2004",
+      "credit": "i_pinz",
+      "source": "https://commons.wikimedia.org/wiki/File:Shore_at_malawi_lake.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "Resized WebP; display crop; archival editorial context",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Commons source page and licence reviewed; unique source checked against current register; source illustration, not current property or ranked recommendation.",
+      "original_asset": "https://upload.wikimedia.org/wikipedia/commons/2/20/Shore_at_malawi_lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "declared_sha256": "f93b02c5fd4aeac16cf2700d8e61446df64a6afcc888c826d179e4e080cbcaa3",
+      "placement_scope": "top10/beaches/malawi/hero only",
+      "source_dimensions": [
+        3072,
+        2048
+      ],
+      "display_dimensions": [
+        1800,
+        1200
+      ]
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:top10HeroSources:stay",
+      "asset": "assets/images/quality-first/top10-hero-stay.webp",
+      "title": "Pacific Hotel, Lilongwe, 2011 — archive illustration, not a ranked recommendation",
+      "credit": "David Davies",
+      "source": "https://commons.wikimedia.org/wiki/File:Pacific_Hotel%2C_Lilongwe_-_Flickr.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "Resized WebP; display crop; archival editorial context",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Commons source page and licence reviewed; unique source checked against current register; source illustration, not current property or ranked recommendation.",
+      "original_asset": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Pacific_Hotel%2C_Lilongwe_-_Flickr.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "declared_sha256": "b3ed97d320c3abea37aeebb7e3a003e30af6404d54250ef929917bd8eeeb20c5",
+      "placement_scope": "top10/stay/malawi/hero only",
+      "source_dimensions": [
+        3264,
+        2448
+      ],
+      "display_dimensions": [
+        1800,
+        1350
+      ]
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:top10HeroSources:eat",
+      "asset": "assets/images/quality-first/top10-hero-eat.webp",
+      "title": "Preparing Malawian chips at a rural street-food stall — culinary illustration",
+      "credit": "Loes van der Pluijm",
+      "source": "https://commons.wikimedia.org/wiki/File:Malawian_Chips.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized WebP; display crop; archival editorial context",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Commons source page and licence reviewed; unique source checked against current register; source illustration, not current property or ranked recommendation.",
+      "original_asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Malawian_Chips.jpg/1920px-Malawian_Chips.jpg",
+      "declared_sha256": "a053eb1daadf636159c89322c38c4e41047a6aa73aacc16b664c74450d6f57a7",
+      "placement_scope": "top10/eat/malawi/hero only",
+      "source_dimensions": [
+        1920,
+        1440
+      ],
+      "display_dimensions": [
+        1800,
+        1350
+      ]
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:top10HeroSources:gems",
+      "asset": "assets/images/quality-first/top10-hero-gems.webp",
+      "title": "Mafinga Hills near Chisenga, 2014 — landscape context",
+      "credit": "Mark Horrell",
+      "source": "https://commons.wikimedia.org/wiki/File:Mafinga_Hills.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "Resized WebP; display crop; archival editorial context",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Commons source page and licence reviewed; unique source checked against current register; source illustration, not current property or ranked recommendation.",
+      "original_asset": "https://upload.wikimedia.org/wikipedia/commons/1/12/Mafinga_Hills.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "declared_sha256": "24aec32df2f0068a90d360288c26bed1d424c3afdd7829817d1e6aff1ea8873e",
+      "placement_scope": "top10/gems/malawi/hero only",
+      "source_dimensions": [
+        4864,
+        3648
+      ],
+      "display_dimensions": [
+        1800,
+        1350
+      ]
     }
   ],
   "source_hyperlink_audit": {

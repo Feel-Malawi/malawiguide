@@ -5,11 +5,22 @@ const themes={Lake:'lake',Safari:'safari',Mountains:'mountains',Islands:'lake',C
 const routes={stay:'stay',discover:'lake',experiences:'safari',itineraries:'plan',essentials:'plan',attractions:'map',sitemap:'map',journal:'journal',news:'news',edition:'journal',story:'journal',thandi:'journal','thandi-article':'journal',social:'journal',restaurant:'food','food-culture':'food',food:'food','giving-back':'giving',music:'music',history:'history',curiosities:'culture',films:'film',community:'giving',credits:'news',gallery:'lake',saved:'stay',top10:'top10',live:'live',weather:'live',area:'lake'};
 const heroKeys={lake:['home/v7/lake','likoma'],safari:['home/v7/wild','elephant'],mountains:['home/v7/high','mulanje-wide'],culture:['home/v7/culture','cathedral'],food:['experiences/theme/tea-coffee','tea-landscape'],plan:['home/v7/reasons/top10','elephant'],journal:['home/v7/lake','likoma'],top10:['home/v7/reasons/experiences','cichlids'],map:['home/v7/high','mulanje-wide'],film:['home/v7/lake','likoma'],giving:['home/v7/wild','elephant'],stay:['home/stay-feature','lake-sunset']};
 function themeFor(route,category,places,staySelection){const [r,id]=String(route).split('/');if(r==='discover')return themes[category&&category!=='All'?category:id]||'lake';if(r==='place'){const p=places.find(x=>x.id===id);if(!p)return 'journal';if(p.cat==='Stays'){const c=staySelection?.[p.name]?.collection||'';return c==='Lake & island lodges'?'lake':c==='Safari lodges & camps'?'safari':c==='Highlands & boutique hotels'?'mountains':'stay';}return themes[p.cat]||'journal';}if(r==='stay')return ({lake:'lake',safari:'safari',highlands:'mountains',private:'stay'})[id]||'stay';return routes[r]||'news';}
+// Six national Top 10 category heroes: authentic, distinct, source-attributed.
+const top10HeroSources=Object.freeze({"do":{"asset":"assets/images/quality-first/top10-hero-do.webp","title":"Canoe and sailboat on Lake Malawi, 2010","author":"Sébastien Bureau","source":"https://commons.wikimedia.org/wiki/File:Crossroads_on_Malawi_Lake.jpg","licence":"CC BY-SA 4.0","licenceUrl":"https://creativecommons.org/licenses/by-sa/4.0/","modifications":"Resized WebP; display crop; archival editorial context"},"see":{"asset":"assets/images/quality-first/top10-hero-see.webp","title":"Nyika National Park, 2007","author":"Joachim Huber","source":"https://commons.wikimedia.org/wiki/File:Nyika_National_Park%2C_Malawi_%282489516573%29.jpg","licence":"CC BY-SA 2.0","licenceUrl":"https://creativecommons.org/licenses/by-sa/2.0/","modifications":"Resized WebP; display crop; archival editorial context"},"beaches":{"asset":"assets/images/quality-first/top10-hero-beaches.webp","title":"Sandy shore of Lake Malawi, 2004","author":"i_pinz","source":"https://commons.wikimedia.org/wiki/File:Shore_at_malawi_lake.jpg","licence":"CC BY-SA 2.0","licenceUrl":"https://creativecommons.org/licenses/by-sa/2.0/","modifications":"Resized WebP; display crop; archival editorial context"},"stay":{"asset":"assets/images/quality-first/top10-hero-stay.webp","title":"Pacific Hotel, Lilongwe, 2011 — archive illustration, not a ranked recommendation","author":"David Davies","source":"https://commons.wikimedia.org/wiki/File:Pacific_Hotel%2C_Lilongwe_-_Flickr.jpg","licence":"CC BY-SA 2.0","licenceUrl":"https://creativecommons.org/licenses/by-sa/2.0/","modifications":"Resized WebP; display crop; archival editorial context"},"eat":{"asset":"assets/images/quality-first/top10-hero-eat.webp","title":"Preparing Malawian chips at a rural street-food stall — culinary illustration","author":"Loes van der Pluijm","source":"https://commons.wikimedia.org/wiki/File:Malawian_Chips.jpg","licence":"CC BY-SA 4.0","licenceUrl":"https://creativecommons.org/licenses/by-sa/4.0/","modifications":"Resized WebP; display crop; archival editorial context"},"gems":{"asset":"assets/images/quality-first/top10-hero-gems.webp","title":"Mafinga Hills near Chisenga, 2014 — landscape context","author":"Mark Horrell","source":"https://commons.wikimedia.org/wiki/File:Mafinga_Hills.jpg","licence":"CC BY-SA 3.0","licenceUrl":"https://creativecommons.org/licenses/by-sa/3.0/","modifications":"Resized WebP; display crop; archival editorial context"}});
+function nationalTop10Hero(route){
+ const match=/^top10\/(do|see|beaches|stay|eat|gems)\/malawi$/.exec(String(route));
+ if(!match)return null;const item=top10HeroSources[match[1]],frag=document.createDocumentFragment(),figure=document.createElement('figure'),img=document.createElement('img'),caption=document.createElement('figcaption');
+ figure.className='photo';figure.dataset.placement=route+'/hero';figure.dataset.mediaRole='photo';figure.dataset.fmNationalTop10Hero=match[1];
+ img.src=new URL(item.asset,document.baseURI).href;img.alt=item.title;img.loading='eager';img.decoding='async';img.fetchPriority='high';
+ caption.className='credit';caption.append(document.createTextNode(item.title+' · '));
+ for(const [label,url] of [[item.author,item.source],[item.licence,item.licenceUrl]]){const a=document.createElement('a');a.textContent=label;a.href=url;a.target='_blank';a.rel='noopener noreferrer';if(caption.lastChild?.nodeType===1)caption.append(' · ');caption.append(a);}
+ caption.append(' · '+item.modifications);figure.append(img,caption);frag.append(figure);return frag;
+}
 function safePhoto(slot,source,label,photoSlot){if(!source||typeof photoSlot!=='function')return null;const [sourceSlot,key]=source;const t=document.createElement('template');try{t.innerHTML=photoSlot(sourceSlot,key,label);}catch{return null;}if(!t.content.querySelector('img')||t.content.querySelector('.no-photo,.mg7-provisional,[data-photo-integrity="missing"],.mg-exact-photo-pending'))return null;for(const figure of t.content.querySelectorAll('[data-placement]')){figure.dataset.fmSourcePlacement=figure.dataset.placement;figure.dataset.placement=slot;}return t.content;}
 document.addEventListener('error',function(event){const image=event.target;if(!(image instanceof HTMLImageElement))return;const cover=image.closest('.fm-sp-cover');if(cover){cover.remove();return;}const photo=image.closest('.fm-sp-collection > .photo');if(photo)photo.remove();},true);
 window.fmApplySubpageUI=function(route,category,places,photoSlot,routePath,staySelection){const root=document.getElementById('app');if(!root)return;const [r,id]=String(route||'home').split('/');if(r==='home'){delete root.dataset.fmSubpage;delete root.dataset.fmUiPalette;return;}root.dataset.fmSubpage=r;const theme=themeFor(route,category,places||[],staySelection);root.dataset.fmUiPalette=theme;
 // Preserve all existing content; only use the original registry for editorial category imagery.
-const heading=root.querySelector('.subhead');if(heading&&!root.querySelector('.fm-sp-cover')&&!['saved','sitemap','credits','news','live','weather'].includes(r)){const content=safePhoto('home/ui/subpage/'+theme,heroKeys[theme],heading.querySelector('h1')?.textContent||'Malawi',photoSlot);if(content){const cover=document.createElement('div');cover.className='fm-sp-cover';cover.append(content);heading.before(cover);}}
+const heading=root.querySelector('.subhead');if(heading&&!root.querySelector('.fm-sp-cover')&&!['saved','sitemap','credits','news','live','weather'].includes(r)){const content=nationalTop10Hero(route)||safePhoto('home/ui/subpage/'+theme,heroKeys[theme],heading.querySelector('h1')?.textContent||'Malawi',photoSlot);if(content){const cover=document.createElement('div');cover.className='fm-sp-cover';cover.append(content);heading.before(cover);}}
 // Existing accommodation route filters; no new listings, categories or prices are invented.
 if(r==='stay'&&(!id||id==='all')&&heading&&!root.querySelector('.fm-sp-collections')&&typeof routePath==='function'){
 const visuals={private:['place/conforzi-lake-house/article-hero','mangochi'],lake:['place/mumbo-island-camp/article-hero','mumbo-island'],safari:['home/v7/wild','elephant'],highlands:['home/v7/high','mulanje-wide']};const items=typeof mgStayTabsV7!=='undefined'?mgStayTabsV7.map(([k,l])=>[k,l,visuals[k]||null]):[['private','Private homes & villas',visuals.private],['lake','Lake & island lodges',visuals.lake],['safari','Safari lodges & camps',visuals.safari],['highlands','Highlands & boutique hotels',visuals.highlands]];const sec=document.createElement('section');sec.className='fm-sp-collections';const h=document.createElement('h2');h.textContent='Find your kind of escape.';sec.append(h);const grid=document.createElement('div');grid.className='fm-sp-collection-grid';for(const [slug,label,key] of items){const a=document.createElement('a');a.className='fm-sp-collection';a.href=routePath('stay/'+slug);const content=safePhoto('home/ui/stay/'+slug,key,label+' · regional illustration',photoSlot);if(content)a.append(content);const strong=document.createElement('strong');strong.textContent=label;a.append(strong);grid.append(a);}sec.append(grid);heading.after(sec);}
@@ -385,6 +396,29 @@ if(typeof previous==='function'){
   const root=document.getElementById('app');if(!root)return previous.apply(this,arguments);
   delete root.dataset.fmGm;delete root.dataset.fmGmPhoto;closeGallery();stopEditionGallery();
   const result=previous.apply(this,arguments);
+  // Owner-authorised title-only repair; excludes home, Likoma and all other macroareas.
+  const titleRepair={
+   'area/cape-maclear-mangochi':'wrap',
+   'place/livingstonia':'contrast',
+   'place/satemwa-thyolo-tea-estates':'contrast'
+  }[route];
+  if(titleRepair){
+   const h=root.querySelector('.area-hero-copy h1');
+   if(h){h.dataset.fmTitleRepair=titleRepair;
+    if(titleRepair==='wrap'&&innerWidth>680){
+     h.style.setProperty('font-size','clamp(2.6rem,4.2vw,4.8rem)','important');
+     for(const el of [h,...h.querySelectorAll('.fm-accent-word')]){
+      el.style.setProperty('overflow-wrap','normal','important');el.style.setProperty('word-break','normal','important');el.style.setProperty('hyphens','none','important');el.style.setProperty('white-space','normal','important');
+     }
+    }
+    if(titleRepair==='contrast'){
+     for(const span of h.querySelectorAll('.fm-accent-word')){
+      span.style.setProperty('-webkit-text-stroke','1.65px rgba(255,255,255,.9)','important');
+      span.style.setProperty('filter','drop-shadow(0 1px 2px #071a12)','important');span.style.setProperty('text-shadow','none','important');
+     }
+    }
+   }
+  }
   if(isLocked(route,root))return result;
   const [r,id]=String(route).split('/');
   root.dataset.fmGm=r==='place'?((places||[]).some(p=>p.id===id&&p.cat==='Stays')?'accommodation':'destination'):family[r]||'service';
