@@ -641,7 +641,7 @@ test("Max cinema uses measured portrait layout and keeps provider attribution an
  assert.equal(host.getAttribute("data-fm-cinema-focus"),"true");assert.equal(frame.style.width,"658px");assert.equal(frame.style.height,"1200px");
  assert.equal(credit.textContent,"@Creator · Instagram");assert.equal(credit.hidden,false);assert.equal(toggle.hidden,false);
  assert.equal(toggle.textContent,"Full player");assert.equal(frame.getAttribute("allow"),"fullscreen");
- toggle.fire("click");assert.equal(host.getAttribute("data-fm-cinema-focus"),null);assert.equal(frame.style.transform,"scale(0.75)");assert.equal(root.querySelector("iframe"),frame);assert.equal(x.mountCalls.length,1);
+ host.scrollTop=108;host.scrollLeft=15;toggle.fire("click");assert.equal(host.scrollTop,0);assert.equal(host.scrollLeft,0);assert.equal(host.getAttribute("data-fm-cinema-focus"),null);assert.equal(frame.style.transform,"scale(0.75)");assert.equal(root.querySelector("iframe"),frame);assert.equal(x.mountCalls.length,1);
  toggle.fire("click");assert.equal(host.getAttribute("data-fm-cinema-focus"),"true");assert.equal(root.querySelector("iframe"),frame);
  const stage=root.querySelector(".fm-gallery-stage");stage.scrollTop=stage.clientHeight;stage.fire("scroll");await new Promise(r=>setTimeout(r,10));
  assert.equal(root.querySelectorAll("iframe").length,1);assert.equal(root.querySelector(".fm-gallery-contained").getAttribute("data-fm-cinema-focus"),null);assert.equal(toggle.hidden,true);assert.equal(credit.hidden,true);

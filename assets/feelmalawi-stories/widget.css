@@ -172,3 +172,7 @@
 .fm-gallery-v11[data-fm-gallery-max="trial"] .fm-gallery-cinema-credit{color:#fff;font:500 11px/1.2 system-ui;max-width:calc(100% - 148px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;pointer-events:none}
 .fm-gallery-v11[data-fm-gallery-max="trial"] .fm-gallery-dialog-top .fm-gallery-cinema-toggle{font:600 11px/1.2 system-ui;min-width:82px;min-height:44px;padding:5px 9px;border-radius:20px;white-space:nowrap}
 .fm-gallery-v11[data-fm-gallery-max="trial"] .fm-gallery-cinema-toggle[hidden],.fm-gallery-v11[data-fm-gallery-max="trial"] .fm-gallery-cinema-credit[hidden]{display:none!important}
+
+/* A transformed cross-origin frame must not create a scrollable host. Browser
+   focus otherwise pans the crop away from the verified video geometry. */
+.fm-gallery-v11[data-fm-gallery-max="trial"] .fm-gallery-contained[data-fm-cinema-focus="true"]{overflow:clip}

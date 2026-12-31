@@ -451,12 +451,14 @@
           }
           if(z){
             host.setAttribute("data-fm-scaled","true");host.setAttribute("data-fm-cinema-focus","true");
+            host.scrollTop=0;host.scrollLeft=0;
             frame.style.width=z.logicalWidth+"px";
             frame.style.height=z.logicalHeight+"px";
             frame.style.transform="translate("+z.x+"px,"+z.y+"px) scale("+z.scale+")";
             return;
           }
           host.removeAttribute("data-fm-cinema-focus");
+          host.scrollTop=0;host.scrollLeft=0;
           // Never scale a normal fit view below 75 percent.
           if(!w||!h||w>=658){host.removeAttribute("data-fm-scaled");frame.style.width="";frame.style.height="";frame.style.transform="";return;}
           const logicalWidth=Math.min(658,w/0.75),scale=w/logicalWidth;
