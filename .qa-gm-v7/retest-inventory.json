@@ -1,604 +1,12 @@
 [
   {
-    "i": 92,
-    "route": "#/place/mayoka-village",
-    "title": "Mayoka Village",
-    "type": "accommodation",
-    "priorPhotos": 2,
-    "docTitle": "Mayoka Village | Feel Malawi",
-    "expectedText": "The lodge describes accommodation from shared dormitories to family cottages and lakeside chalets",
-    "expectedSource": "https://www.mayokavillagebeachlodge.com/",
-    "originalRefs": [
-      {
-        "title": "Lakeside setting from the water",
-        "asset": "https://images.squarespace-cdn.com/content/v1/5e44dee49af3d06a675e00a4/898f3d2a-5ad1-40c0-9381-13e247c6995b/tempImager7pygD.jpg",
-        "source": "https://www.mayokavillagebeachlodge.com/"
-      },
-      {
-        "title": "Lake-view dining terrace",
-        "asset": "https://images.squarespace-cdn.com/content/v1/5e44dee49af3d06a675e00a4/979dd64e-1fd5-4dc9-b101-860b7090e833/5.png",
-        "source": "https://www.mayokavillagebeachlodge.com/"
-      }
-    ]
-  },
-  {
-    "i": 104,
-    "route": "#/place/njaya-lodge",
-    "title": "Njaya Lodge",
-    "type": "accommodation",
-    "priorPhotos": 2,
-    "docTitle": "Njaya Lodge | Feel Malawi",
-    "expectedText": "The two published beach cottage layouts differ: one offers a main double room and smaller second bedroom; the other has two rooms with a shared adjoining bathroom",
-    "expectedSource": "https://www.njayalodge.com/cottages",
-    "originalRefs": [
-      {
-        "title": "Beach cottage and terrace",
-        "asset": "https://static.wixstatic.com/media/33d44d_16701f17e769488ea1a0ef69540f2e1d~mv2.jpg/v1/fill/w_444,h_287,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Beach%20Cottage%202%26beach.jpg",
-        "source": "https://www.njayalodge.com/cottages"
-      }
-    ]
-  },
-  {
-    "i": 106,
-    "route": "#/place/chelinda-camp",
-    "title": "Chelinda Camp",
-    "type": "accommodation",
-    "priorPhotos": 2,
-    "docTitle": "Chelinda Camp | Feel Malawi",
-    "expectedText": "The operator describes two accommodation formats overlooking a dam: two-bedroom chalets with a small kitchen and fireplace, and en-suite twin rooms sharing lounge and dining space",
-    "expectedSource": "https://cawsmw.com/lodges/chelinda-camp/",
-    "originalRefs": [
-      {
-        "title": "Lounge and fireplace",
-        "asset": "https://cawsmw.com/media/final-pass/chelinda-camp-lounge-1f7f06b0ab-2200.jpg",
-        "source": "https://cawsmw.com/places/nyika-national-park/chelinda-camp/"
-      },
-      {
-        "title": "Dinner beside the fireplace",
-        "asset": "https://cawsmw.com/responsive/chelinda-camp-dining-3f842ae6cc-2400.jpg",
-        "source": "https://cawsmw.com/places/nyika-national-park/chelinda-camp/"
-      },
-      {
-        "title": "Camp buildings in the green season",
-        "asset": "https://cawsmw.com/media/october/campGreen-8dad0235-2200.jpg",
-        "source": "https://cawsmw.com/places/nyika-national-park/chelinda-camp/"
-      }
-    ]
-  },
-  {
-    "i": 110,
-    "route": "#/place/safari-beach-lodge",
-    "title": "Safari Beach Lodge",
-    "type": "accommodation",
-    "priorPhotos": 2,
-    "docTitle": "Safari Beach Lodge | Feel Malawi",
-    "expectedText": "The lodge lists six chalets and two rooms in the main building",
-    "expectedSource": "https://sblmalawi.com/rooms-rates-2/",
-    "originalRefs": [
-      {
-        "title": "Lake-view veranda",
-        "asset": "https://sblmalawi.com/wp-content/uploads/2020/05/Room-11-view-1-768x513.jpg",
-        "source": "https://sblmalawi.com/"
-      },
-      {
-        "title": "Dining on the lakeshore",
-        "asset": "https://sblmalawi.com/wp-content/uploads/2020/05/SBLwetfeet-1-768x513.jpg",
-        "source": "https://sblmalawi.com/"
-      },
-      {
-        "title": "Kayaking at sunset",
-        "asset": "https://sblmalawi.com/wp-content/uploads/2020/05/canoesunset-1-768x512.jpg",
-        "source": "https://sblmalawi.com/"
-      }
-    ]
-  },
-  {
-    "i": 120,
-    "route": "#/place/kumbali-country-lodge",
-    "title": "Kumbali Country Lodge",
-    "type": "accommodation",
-    "priorPhotos": 0,
-    "docTitle": "Kumbali Country Lodge | Feel Malawi",
-    "expectedText": "Kumbali's accommodation page distinguishes standard rooms with a private veranda from executive twin accommodation with two separate single rooms",
-    "expectedSource": "https://www.kumbali.com/kcl-accommodation",
-    "originalRefs": [
-      {
-        "title": "Deluxe room",
-        "asset": "https://static.wixstatic.com/media/5d0bd9_5c89d5996b054c47bb4752c6e7282f18~mv2.jpg/v1/crop/x_164,y_0,w_2356,h_1749/fill/w_765,h_568,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Satellite%20Ent%20Photo-154_edited.jpg",
-        "source": "https://www.kumbali.com/kcl-accommodation"
-      },
-      {
-        "title": "Guest room with mosquito nets",
-        "asset": "https://static.wixstatic.com/media/5d0bd9_a88c24e747924d179eedbdc617826824~mv2.jpg/v1/fill/w_2500,h_1666,al_c/5d0bd9_a88c24e747924d179eedbdc617826824~mv2.jpg",
-        "source": "https://www.kumbali.com/kcl-accommodation"
-      }
-    ]
-  },
-  {
-    "i": 123,
-    "route": "#/place/kachenga-bush-camp",
-    "title": "Kachenga Bush Camp",
-    "type": "accommodation",
-    "priorPhotos": 2,
-    "docTitle": "Kachenga Bush Camp | Feel Malawi",
-    "expectedText": "The property distinguishes its lodge and bush camp experiences and describes a shared barbecue area, meal ordering and self-catering facilities in the lodge kitchen",
-    "expectedSource": "https://kachengabushcamp.mw/experience",
-    "originalRefs": [
-      {
-        "title": "Camp chalet exterior",
-        "asset": "https://kachengabushcamp.mw/images/home.jpg",
-        "source": "https://kachengabushcamp.mw/gallery"
-      },
-      {
-        "title": "Chalet in the green season",
-        "asset": "https://kachengabushcamp.mw/images/greenseason.jpeg",
-        "source": "https://kachengabushcamp.mw/gallery"
-      },
-      {
-        "title": "Chalet veranda",
-        "asset": "https://kachengabushcamp.mw/images/gallery/chaletporch2.jpg",
-        "source": "https://kachengabushcamp.mw/gallery"
-      }
-    ]
-  },
-  {
-    "i": 124,
-    "route": "#/place/bua-river-lodge",
-    "title": "Bua River Lodge",
-    "type": "accommodation",
-    "priorPhotos": 1,
-    "docTitle": "Bua River Lodge | Feel Malawi",
-    "expectedText": "The operator describes individually designed forest tents with private verandas and open-air en-suite bathrooms",
-    "expectedSource": "https://buariverlodge.com/rooms-rates/",
-    "originalRefs": [
-      {
-        "title": "Riverside deck",
-        "asset": "https://i0.wp.com/25-south.com/wp-content/uploads/2026/07/img_5520.jpg?ssl=1",
-        "source": "https://25-south.com/2026/07/22/a-new-chapter-on-the-bua-river-bua-river-lodge-reopens-in-malawi/"
-      },
-      {
-        "title": "Open-sided thatched lounge",
-        "asset": "https://25-south.com/wp-content/uploads/2026/07/972c78dd24e1be878ea7c288cba199e398ec9bb1-1600x933-1.jpg",
-        "source": "https://25-south.com/2026/07/22/a-new-chapter-on-the-bua-river-bua-river-lodge-reopens-in-malawi/"
-      }
-    ]
-  },
-  {
-    "i": 125,
-    "route": "#/place/rafiki-safari-camp",
-    "title": "Rafiki Safari Camp",
-    "type": "accommodation",
-    "priorPhotos": 2,
-    "docTitle": "Rafiki Safari Camp | Feel Malawi",
-    "expectedText": "The camp publishes separate options for safari packages, camping and basic campsite rooms",
-    "expectedSource": "https://rafikicamp.com/rates/",
-    "originalRefs": [
-      {
-        "title": "Swimming pool",
-        "asset": "https://i1.wp.com/rafikicamp.com/wp-content/uploads/2021/05/picc.jpg",
-        "source": "https://rafikicamp.com/"
-      },
-      {
-        "title": "Open-sided lounge",
-        "asset": "https://i1.wp.com/rafikicamp.com/wp-content/uploads/2021/04/pic1.jpg",
-        "source": "https://rafikicamp.com/"
-      }
-    ]
-  },
-  {
-    "i": 126,
-    "route": "#/place/kumbali-lake-retreat",
-    "title": "Kumbali Lake Retreat",
-    "type": "accommodation",
-    "priorPhotos": 2,
-    "docTitle": "Kumbali Lake Retreat | Feel Malawi",
-    "expectedText": "The operator places its lake retreat on a hillside in Salima, distinct from Kumbali Country Lodge near the capital",
-    "expectedSource": "https://www.kumbali.com/lake-retreat",
-    "originalRefs": [
-      {
-        "title": "Baobab in the grounds",
-        "asset": "https://static.wixstatic.com/media/5d0bd9_b6564d8de74542309afa1b3ec37e3d5a~mv2.jpg/v1/fit/w_542,h_481,q_90,enc_avif,quality_auto/5d0bd9_b6564d8de74542309afa1b3ec37e3d5a~mv2.jpg",
-        "source": "https://www.kumbali.com/lake-retreat"
-      },
-      {
-        "title": "Retreat buildings",
-        "asset": "https://static.wixstatic.com/media/5d0bd9_0438723da884451db1ac24761932c128~mv2.jpg/v1/fill/w_2500,h_1875,al_c/5d0bd9_0438723da884451db1ac24761932c128~mv2.jpg",
-        "source": "https://www.kumbali.com/lake-retreat"
-      },
-      {
-        "title": "Lakeside building",
-        "asset": "https://static.wixstatic.com/media/5d0bd9_3cab24ad68f949f1b607e78895c3144b~mv2.jpg/v1/fit/w_722,h_481,q_90,enc_avif,quality_auto/5d0bd9_3cab24ad68f949f1b607e78895c3144b~mv2.jpg",
-        "source": "https://www.kumbali.com/lake-retreat"
-      }
-    ]
-  },
-  {
-    "i": 127,
-    "route": "#/place/sunbird-livingstonia-beach",
-    "title": "Sunbird Livingstonia Beach",
-    "type": "accommodation",
-    "priorPhotos": 2,
-    "docTitle": "Sunbird Livingstonia Beach | Feel Malawi",
-    "expectedText": "Sunbird places the hotel on the Salima shoreline opposite Bird Island, beside a long beach and campsite",
-    "expectedSource": "https://www.sunbirdmalawi.com/hotels/sunbird-livingstonia.html",
-    "originalRefs": [
-      {
-        "title": "Jet skiing",
-        "asset": "https://www.sunbirdmalawi.com/assets/hotels/livingstonia/activities/livingstonia-activity-1.jpg",
-        "source": "https://www.sunbirdmalawi.com/hotels/sunbird-livingstonia.html"
-      },
-      {
-        "title": "Sailing boats by the rocks",
-        "asset": "https://www.sunbirdmalawi.com/assets/hotels/livingstonia/activities/livingstonia-activity-2.jpg",
-        "source": "https://www.sunbirdmalawi.com/hotels/sunbird-livingstonia.html"
-      },
-      {
-        "title": "Paddling by the rocks",
-        "asset": "https://www.sunbirdmalawi.com/assets/hotels/livingstonia/activities/livingstonia-activity-4.jpg",
-        "source": "https://www.sunbirdmalawi.com/hotels/sunbird-livingstonia.html"
-      }
-    ]
-  },
-  {
-    "i": 129,
-    "route": "#/place/africa-house-malawi",
-    "title": "Africa House Malawi",
-    "type": "accommodation",
-    "priorPhotos": 0,
-    "docTitle": "Africa House Malawi | Feel Malawi",
-    "expectedText": "The operator publishes standard rooms, guestrooms, suites, executive apartments and studios",
-    "expectedSource": "https://www.africahousemalawi.com/rooms",
-    "originalRefs": [
-      {
-        "title": "Standard room",
-        "asset": "https://africahousemalawi.com/storage/rooms/fq7JMk48cfuyZnYgl3HJ3AEDAbYft56fmiNmfMnf.jpg",
-        "source": "https://africahousemalawi.com/"
-      },
-      {
-        "title": "Suite",
-        "asset": "https://africahousemalawi.com/storage/rooms/9GrrizAYWLu3VIxbKY7I2H4Z2gAYPaxCMT6RVE4u.jpg",
-        "source": "https://africahousemalawi.com/"
-      }
-    ]
-  },
-  {
-    "i": 142,
-    "route": "#/place/thawale-lodge",
-    "title": "Thawale Lodge",
-    "type": "accommodation",
-    "priorPhotos": 2,
-    "docTitle": "Thawale Lodge | Feel Malawi",
-    "expectedText": "The reserve's accommodation page lists eight tented chalets and two air-conditioned family chalets with two bedrooms",
-    "expectedSource": "https://visitmajete.org/thawale-lodge",
-    "originalRefs": [
-      {
-        "title": "Elephants seen from the lodge deck",
-        "asset": "https://visitmajete.org/sites/default/files/styles/hero_1280/public/majete/images/Thawale.jpg.webp?itok=31idTKXT",
-        "source": "https://visitmajete.org/thawale-lodge"
-      }
-    ]
-  },
-  {
-    "i": 157,
-    "route": "#/place/sunbird-ku-chawe",
-    "title": "Sunbird Ku Chawe",
-    "type": "accommodation",
-    "priorPhotos": 2,
-    "docTitle": "Sunbird Ku Chawe | Feel Malawi",
-    "expectedText": "The operator describes its hotel on the rim of the Zomba Plateau, with dining and arranged airport transport",
-    "expectedSource": "https://www.sunbirdmalawi.com/hotels/sunbird-ku-chawe.html",
-    "originalRefs": [
-      {
-        "title": "Hotel guest room",
-        "asset": "https://www.sunbirdmalawi.com/assets/hotels/ku-chawe/deluxe-room/Kuchawe-deluxe-room-1.jpg",
-        "source": "https://www.sunbirdmalawi.com/hotels/sunbird-ku-chawe.html"
-      }
-    ]
-  },
-  {
-    "i": 159,
-    "route": "#/place/protea-hotel-blantyre-ryalls",
-    "title": "Protea Hotel Blantyre Ryalls",
-    "type": "accommodation",
-    "priorPhotos": 1,
-    "docTitle": "Protea Hotel Blantyre Ryalls | Feel Malawi",
-    "expectedText": "Marriott describes a central business district hotel with air-conditioned en-suite rooms, a pool, fitness centre and conference facilities",
-    "expectedSource": "https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/overview/",
-    "originalRefs": [
-      {
-        "title": "Hotel garden and Ryalls sign",
-        "asset": "https://marriott.scene7.com/is/image/marriotts7prod/pr-blzry-ph-blzry-deck-restaurant1-16039:Classic-Hor?wid=1336&fit=constrain",
-        "source": "https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/photos/"
-      },
-      {
-        "title": "Pool deck garden",
-        "asset": "https://marriott.scene7.com/is/image/marriotts7prod/pr-blzry-ph-blzry-deck-restaurant5-30602:Classic-Hor?wid=1336&fit=constrain",
-        "source": "https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/photos/"
-      }
-    ]
-  },
-  {
-    "i": 162,
-    "route": "#/place/mvuu-camp",
-    "title": "Mvuu Camp",
-    "type": "accommodation",
-    "priorPhotos": 2,
-    "docTitle": "Mvuu Camp | Feel Malawi",
-    "expectedText": "Central African Wilderness Safaris describes riverside chalets and communal dining areas at Mvuu Camp, including a two-bedroom family chalet in its accommodation information",
-    "expectedSource": "https://cawsmw.com/places/liwonde-national-park/mvuu-camp/",
-    "originalRefs": [
-      {
-        "title": "Double chalet bedroom",
-        "asset": "https://cawsmw.com/media/review-oct06/chalet_interior_7_by_juliet_lemon-1600.jpg",
-        "source": "https://cawsmw.com/places/liwonde-national-park/mvuu-camp/"
-      },
-      {
-        "title": "Twin chalet bedroom",
-        "asset": "https://cawsmw.com/media/review-oct06/chalet_interior_by_juliet_lemon-2200.jpg",
-        "source": "https://cawsmw.com/places/liwonde-national-park/mvuu-camp/"
-      },
-      {
-        "title": "River-view chalet",
-        "asset": "https://cawsmw.com/media/review-oct06/camp_interior_by_mike_dexter-2000.jpg",
-        "source": "https://cawsmw.com/places/liwonde-national-park/mvuu-camp/"
-      }
-    ]
-  },
-  {
-    "i": 163,
-    "route": "#/place/africawildtruck-camp-lodge",
-    "title": "AfricaWildTruck Camp & Lodge",
-    "type": "accommodation",
-    "priorPhotos": 2,
-    "docTitle": "AfricaWildTruck Camp & Lodge | Feel Malawi",
-    "expectedText": "The operator describes a lodge and campsite at the foot of Mount Mulanje, with rooms in a restored red-brick building dating to 1912",
-    "expectedSource": "https://www.africawildtruck.com/en/lodge-camp/",
-    "originalRefs": [
-      {
-        "title": "Lodge and tea-growing landscape",
-        "asset": "https://www.africawildtruck.com/wp-content/uploads/2025/11/awt-istituz-ospitalita-alloggi-cover.jpg",
-        "source": "https://www.africawildtruck.com/en/lodge-camp/"
-      },
-      {
-        "title": "Guest living area",
-        "asset": "https://www.africawildtruck.com/wp-content/uploads/2025/11/awt-istituz-ospitalita-alloggi-camera.jpg",
-        "source": "https://www.africawildtruck.com/en/lodge-camp/"
-      },
-      {
-        "title": "Outdoor firepit",
-        "asset": "https://www.africawildtruck.com/wp-content/uploads/2025/11/awt-istituz-ospitalita-alloggi-camp.jpg",
-        "source": "https://www.africawildtruck.com/en/lodge-camp/"
-      },
-      {
-        "title": "Swimming pool",
-        "asset": "https://www.africawildtruck.com/wp-content/uploads/2025/11/awt-istituz-ospitalita-alloggi-piscina.jpg",
-        "source": "https://www.africawildtruck.com/en/lodge-camp/"
-      }
-    ]
-  },
-  {
-    "i": 166,
-    "route": "#/place/kara-o-mula-country-lodge",
-    "title": "Kara O’Mula Country Lodge",
-    "type": "accommodation",
-    "priorPhotos": 3,
-    "docTitle": "Kara O’Mula Country Lodge | Feel Malawi",
-    "expectedText": "Serendib Hotels presents Kara O'Mula as a mountain lodge near Mulanje's hiking routes and waterfalls",
-    "expectedSource": "https://www.serendibhotels.mw/our-collection/kara-omula",
-    "originalRefs": [
-      {
-        "title": "Rock pool — as shown by the hotel",
-        "asset": "https://www.serendibhotels.mw/_next/image?url=https%3A%2F%2Fserendib.serendibhotels.mw%2Fapi%2Fuploads%2Fexperience%2F1790075906652-1761296788207-waterfall_sight.jpg&w=3840&q=75",
-        "source": "https://www.serendibhotels.mw/our-collection/kara-omula"
-      }
-    ]
-  },
-  {
-    "i": 170,
-    "route": "#/place/zua-safari-lodge",
-    "title": "Zua Safari Lodge",
-    "type": "accommodation",
-    "priorPhotos": 2,
-    "docTitle": "Zua Safari Lodge | Feel Malawi",
-    "expectedText": "The accommodation page lists Shire River-facing units, shared dormitories with lockers and a camping area for tents or overland vehicles",
-    "expectedSource": "https://www.zuasafari.com/accommodation",
-    "originalRefs": [
-      {
-        "title": "Private chalet",
-        "asset": "https://static.wixstatic.com/media/0f359d_b03b72ff14924757b5f89ae974037dc2~mv2.jpeg",
-        "source": "https://www.zuasafari.com/accommodation"
-      },
-      {
-        "title": "Family chalet",
-        "asset": "https://static.wixstatic.com/media/0f359d_31be641f22a24537a26c244f30b6b29c~mv2.jpg",
-        "source": "https://www.zuasafari.com/accommodation"
-      }
-    ]
-  },
-  {
-    "i": 172,
-    "route": "#/place/thangadzi-lodge",
-    "title": "Thangadzi Lodge",
-    "type": "accommodation",
-    "priorPhotos": 0,
-    "docTitle": "Thangadzi Lodge | Feel Malawi",
-    "expectedText": "The conservancy lists five thatched, solar-powered chalets with private verandas and full board, plus camping",
-    "expectedSource": "https://www.shirevalleyconservation.com/thangadzi-lodge-your-stay",
-    "originalRefs": [
-      {
-        "title": "Thatched lodge and swimming pool",
-        "asset": "https://static.wixstatic.com/media/316df1_b9582565ebf841c69c77dc3eae70f145~mv2.jpg",
-        "source": "https://www.shirevalleyconservation.com/thangadzi-lodge"
-      }
-    ]
-  },
-  {
-    "i": 40,
-    "route": "#/restaurant/the-thyolo-house-restaurant",
-    "title": "The Thyolo House Restaurant",
-    "type": "restaurant",
-    "priorPhotos": 0,
-    "docTitle": "The Thyolo House Restaurant | Feel Malawi",
-    "originalRefs": [
-      {
-        "title": "Cotoletta and garden salad",
-        "asset": "https://thyolohouse.com/images/food/cotoletta-salad.jpg",
-        "source": "https://thyolohouse.com/restaurant/"
-      },
-      {
-        "title": "Restaurant entrance at night",
-        "asset": "https://thyolohouse.com/images/estate/restaurant-night.jpg",
-        "source": "https://thyolohouse.com/restaurant/"
-      },
-      {
-        "title": "Outdoor dining",
-        "asset": "https://thyolohouse.com/images/food/outdoor-dining.jpg",
-        "source": "https://thyolohouse.com/restaurant/"
-      },
-      {
-        "title": "Grilled pork chops",
-        "asset": "https://thyolohouse.com/images/food/pork-chops.jpg",
-        "source": "https://thyolohouse.com/restaurant/"
-      },
-      {
-        "title": "Restaurant garden and exterior",
-        "asset": "https://thyolohouse.com/images/estate/restaurant-exterior.jpg",
-        "source": "https://thyolohouse.com/restaurant/"
-      }
-    ]
-  },
-  {
-    "i": 41,
-    "route": "#/restaurant/ryalls-restaurant",
-    "title": "Ryalls Restaurant",
-    "type": "restaurant",
-    "priorPhotos": 0,
-    "docTitle": "Ryalls Restaurant | Feel Malawi",
-    "originalRefs": [
-      {
-        "title": "Ryalls dining room",
-        "asset": "https://marriott.scene7.com/is/image/marriotts7prod/pr-blzry-ph-blzry-restaurant-42321:Wide-Hor?wid=1336&fit=constrain",
-        "source": "https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/dining/"
-      }
-    ]
-  },
-  {
-    "i": 42,
-    "route": "#/restaurant/ama-khofi",
-    "title": "Ama Khofi",
-    "type": "restaurant",
-    "priorPhotos": 0,
-    "docTitle": "Ama Khofi | Feel Malawi",
-    "originalRefs": [
-      {
-        "title": "Garden seating (2021 archive)",
-        "asset": "https://malawiplus.com/wp-content/uploads/2021/07/amakhofi2.jpg",
-        "source": "https://malawiplus.com/amakhofi/"
-      }
-    ]
-  },
-  {
     "i": 48,
     "route": "#/area/cape-maclear-mangochi",
     "title": "Cape Maclear & Mangochi.",
     "type": "locked",
     "priorPhotos": 9,
-    "docTitle": "Cape Maclear & Mangochi. | Feel Malawi"
-  },
-  {
-    "i": 93,
-    "route": "#/place/misuku-hills",
-    "title": "Misuku Hills.",
-    "type": "destination",
-    "priorPhotos": 2,
-    "docTitle": "Misuku Hills. | Feel Malawi",
-    "originalRefs": [
-      {
-        "title": "Hillside landscape (2021 archive)",
-        "asset": "https://malawiplus.com/wp-content/uploads/2021/12/misuku.jpg",
-        "source": "https://malawiplus.com/misukuhills/"
-      }
-    ]
-  },
-  {
-    "i": 118,
-    "route": "#/place/dedza-pottery",
-    "title": "Dedza Pottery.",
-    "type": "destination",
-    "priorPhotos": 3,
-    "docTitle": "Dedza Pottery. | Feel Malawi",
-    "originalRefs": [
-      {
-        "title": "Handmade pottery tea service",
-        "asset": "https://static.wixstatic.com/media/3d0ab4_4a09197cc3fb4e668700bce1e500b5de~mv2.jpg/v1/fill/w_2500,h_1550,al_c/3d0ab4_4a09197cc3fb4e668700bce1e500b5de~mv2.jpg",
-        "source": "https://www.dedza-pottery.com/"
-      },
-      {
-        "title": "Pottery workshop",
-        "asset": "https://static.wixstatic.com/media/3d0ab4_7fcd7d2e626448bd970cb6a2be64fcb3~mv2.jpg/v1/fill/w_805%2Ch_533%2Cq_90%2Cenc_avif%2Cquality_auto/3d0ab4_7fcd7d2e626448bd970cb6a2be64fcb3~mv2.jpg",
-        "source": "https://www.dedza-pottery.com/pottery-factory-tour"
-      }
-    ]
-  },
-  {
-    "i": 122,
-    "route": "#/place/latitude-13",
-    "title": "Latitude 13",
-    "type": "accommodation",
-    "priorPhotos": 0,
-    "docTitle": "Latitude 13 | Feel Malawi",
-    "originalRefs": [
-      {
-        "title": "Pool courtyard",
-        "asset": "https://www.expertafrica.com/images/background-image/03ce4d7cb3f14c73b78fe4f29ba461a2.jpg",
-        "source": "https://www.expertafrica.com/malawi/lilongwe/latitude-13/our-pictures"
-      },
-      {
-        "title": "Dining room",
-        "asset": "https://www.expertafrica.com/images/background-image/19ebdc42e0744604b878cf144f307f61.jpg",
-        "source": "https://www.expertafrica.com/malawi/lilongwe/latitude-13/our-pictures"
-      },
-      {
-        "title": "Suite living area",
-        "asset": "https://www.expertafrica.com/images/background-image/4c666df3a4e14237ac2b5fd118c38591.jpg",
-        "source": "https://www.expertafrica.com/malawi/lilongwe/latitude-13/our-pictures"
-      },
-      {
-        "title": "Guest bedroom",
-        "asset": "https://www.expertafrica.com/images/background-image/4f38347be071434ab3dcc6c96557206b.jpg",
-        "source": "https://www.expertafrica.com/malawi/lilongwe/latitude-13/our-pictures"
-      }
-    ]
-  },
-  {
-    "i": 147,
-    "route": "#/place/elephant-marsh",
-    "title": "Elephant Marsh.",
-    "type": "destination",
-    "priorPhotos": 4,
-    "docTitle": "Elephant Marsh. | Feel Malawi",
-    "originalRefs": [
-      {
-        "title": "Pink-backed pelican landing",
-        "asset": "https://static.wixstatic.com/media/4111cf_e7d7ee05bebd4221ab31f089cd046938~mv2.jpg/v1/fit/w_480,h_480,q_90,enc_avif,quality_auto/4111cf_e7d7ee05bebd4221ab31f089cd046938~mv2.jpg",
-        "source": "https://www.shirevalleyconservation.com/the-elephant-marsh"
-      },
-      {
-        "title": "Egret in flight",
-        "asset": "https://static.wixstatic.com/media/4111cf_649cf83f759a4a0fb75d1c062c570ee2~mv2.png/v1/fit/w_480,h_480,q_90,enc_avif,quality_auto/4111cf_649cf83f759a4a0fb75d1c062c570ee2~mv2.png",
-        "source": "https://www.shirevalleyconservation.com/the-elephant-marsh"
-      },
-      {
-        "title": "Lesser flamingo",
-        "asset": "https://static.wixstatic.com/media/4111cf_0fb9ce1b8be64b5ab8f666f7c7a1b320~mv2.png/v1/fit/w_480,h_480,q_90,enc_avif,quality_auto/4111cf_0fb9ce1b8be64b5ab8f666f7c7a1b320~mv2.png",
-        "source": "https://www.shirevalleyconservation.com/the-elephant-marsh"
-      },
-      {
-        "title": "Red-billed teal in flight",
-        "asset": "https://static.wixstatic.com/media/4111cf_70e0d14372564c53994ac557310d3a4f~mv2.jpg/v1/fit/w_480,h_480,q_90,enc_avif,quality_auto/4111cf_70e0d14372564c53994ac557310d3a4f~mv2.jpg",
-        "source": "https://www.shirevalleyconservation.com/the-elephant-marsh"
-      }
-    ]
+    "docTitle": "Cape Maclear & Mangochi. | Feel Malawi",
+    "titleRepair": "wrap"
   },
   {
     "i": 189,
@@ -606,7 +14,8 @@
     "title": "Malawi | Feel Malawi",
     "type": "locked",
     "priorPhotos": 58,
-    "docTitle": "Malawi | Feel Malawi"
+    "docTitle": "Malawi | Feel Malawi",
+    "protected": true
   },
   {
     "i": 190,
@@ -614,6 +23,127 @@
     "title": "Likoma & Chizumulu.",
     "type": "locked",
     "priorPhotos": 149,
-    "docTitle": "Likoma & Chizumulu. | Feel Malawi"
+    "docTitle": "Likoma & Chizumulu. | Feel Malawi",
+    "protected": true
+  },
+  {
+    "i": 193,
+    "route": "#/place/livingstonia",
+    "title": "Livingstonia & Chitimba.",
+    "type": "locked",
+    "priorPhotos": 27,
+    "docTitle": "Livingstonia & Chitimba. | Feel Malawi",
+    "titleRepair": "contrast"
+  },
+  {
+    "i": 202,
+    "route": "#/place/satemwa-thyolo-tea-estates",
+    "title": "Thyolo & Satemwa.",
+    "type": "locked",
+    "priorPhotos": 23,
+    "docTitle": "Thyolo & Satemwa. | Feel Malawi",
+    "titleRepair": "contrast"
+  },
+  {
+    "i": 205,
+    "route": "#/top10/do/malawi",
+    "title": "Top 10 Things to Do in Malawi",
+    "type": "collection",
+    "priorPhotos": 11,
+    "docTitle": "Top 10 Things to Do in Malawi | Feel Malawi",
+    "newHero": {
+      "asset": "assets/images/quality-first/top10-hero-do.webp",
+      "title": "Canoe and sailboat on Lake Malawi, 2010",
+      "author": "Sébastien Bureau",
+      "source": "https://commons.wikimedia.org/wiki/File:Crossroads_on_Malawi_Lake.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized WebP; display crop; archival editorial context"
+    }
+  },
+  {
+    "i": 206,
+    "route": "#/top10/see/malawi",
+    "title": "Top 10 Places to See in Malawi",
+    "type": "collection",
+    "priorPhotos": 11,
+    "docTitle": "Top 10 Places to See in Malawi | Feel Malawi",
+    "newHero": {
+      "asset": "assets/images/quality-first/top10-hero-see.webp",
+      "title": "Nyika National Park, 2007",
+      "author": "Joachim Huber",
+      "source": "https://commons.wikimedia.org/wiki/File:Nyika_National_Park%2C_Malawi_%282489516573%29.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "Resized WebP; display crop; archival editorial context"
+    }
+  },
+  {
+    "i": 207,
+    "route": "#/top10/beaches/malawi",
+    "title": "Top 10 Beaches & Islands in Malawi",
+    "type": "collection",
+    "priorPhotos": 10,
+    "docTitle": "Top 10 Beaches & Islands in Malawi | Feel Malawi",
+    "newHero": {
+      "asset": "assets/images/quality-first/top10-hero-beaches.webp",
+      "title": "Sandy shore of Lake Malawi, 2004",
+      "author": "i_pinz",
+      "source": "https://commons.wikimedia.org/wiki/File:Shore_at_malawi_lake.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "Resized WebP; display crop; archival editorial context"
+    }
+  },
+  {
+    "i": 208,
+    "route": "#/top10/stay/malawi",
+    "title": "Top 10 Places to Stay in Malawi",
+    "type": "collection",
+    "priorPhotos": 11,
+    "docTitle": "Top 10 Places to Stay in Malawi | Feel Malawi",
+    "newHero": {
+      "asset": "assets/images/quality-first/top10-hero-stay.webp",
+      "title": "Pacific Hotel, Lilongwe, 2011 — archive illustration, not a ranked recommendation",
+      "author": "David Davies",
+      "source": "https://commons.wikimedia.org/wiki/File:Pacific_Hotel%2C_Lilongwe_-_Flickr.jpg",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modifications": "Resized WebP; display crop; archival editorial context"
+    }
+  },
+  {
+    "i": 209,
+    "route": "#/top10/eat/malawi",
+    "title": "Top 10 Places to Eat in Malawi",
+    "type": "collection",
+    "priorPhotos": 4,
+    "docTitle": "Top 10 Places to Eat in Malawi | Feel Malawi",
+    "newHero": {
+      "asset": "assets/images/quality-first/top10-hero-eat.webp",
+      "title": "Preparing Malawian chips at a rural street-food stall — culinary illustration",
+      "author": "Loes van der Pluijm",
+      "source": "https://commons.wikimedia.org/wiki/File:Malawian_Chips.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized WebP; display crop; archival editorial context"
+    }
+  },
+  {
+    "i": 210,
+    "route": "#/top10/gems/malawi",
+    "title": "Top 10 Hidden Gems in Malawi",
+    "type": "collection",
+    "priorPhotos": 9,
+    "docTitle": "Top 10 Hidden Gems in Malawi | Feel Malawi",
+    "newHero": {
+      "asset": "assets/images/quality-first/top10-hero-gems.webp",
+      "title": "Mafinga Hills near Chisenga, 2014 — landscape context",
+      "author": "Mark Horrell",
+      "source": "https://commons.wikimedia.org/wiki/File:Mafinga_Hills.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "Resized WebP; display crop; archival editorial context"
+    }
   }
 ]
