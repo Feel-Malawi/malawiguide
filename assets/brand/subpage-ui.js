@@ -347,15 +347,16 @@ function buildResidualVenueLead(root,route){
  }
  pending.hidden=true;pending.setAttribute('aria-hidden','true');
  intro.before(wrap);wrap.append(intro);
+ const title= intro.querySelector('h1');if(title&&title.textContent.trim().split(/\s+/).some(t=>t.length>=15))title.dataset.fmVenueLongWord='true';
  if(figure){
   wrap.dataset.fmVenueVisual='photo';
   // Reuse the same figure node and gallery viewer; leave its original title,
   // alt text, attribution and rights untouched. Never clone the photograph.
-  note.remove();intro.append(panel);
+  note.remove();
   const visual=document.createElement('section');visual.className='fm-venue-visual';visual.setAttribute('aria-label',policy.mode==='archive'?'Archival photograph':'Local setting');
   const h=document.createElement('h2');h.textContent=policy.mode==='archive'?'From the archives':'The local setting';visual.append(h);
   const disclaimer=document.createElement('p');disclaimer.className='fm-venue-documentary-note';disclaimer.textContent=policy.mode==='archive'?'Historic photograph · not a current view of the facilities':'Regional or wildlife context · not a photograph of the accommodation';visual.append(disclaimer);
-  const newGallery=document.createElement('div');newGallery.className='photo-gallery fm-venue-documentary-gallery';newGallery.append(figure);visual.append(newGallery);wrap.append(visual);
+  const newGallery=document.createElement('div');newGallery.className='photo-gallery fm-venue-documentary-gallery';newGallery.append(figure);visual.append(newGallery);wrap.append(visual,panel);
   if(!gallery.querySelector('img'))gallery.closest('.fm-gm-exact-section')?.remove();
  }else{
   wrap.dataset.fmVenueVisual='source';

@@ -640,3 +640,16 @@ body[data-fm-gm-static] .fm-gm-legacy-page-header[data-fm-gm-empty-header] {disp
 #app[data-fm-gm] .mg7-article:has(>.fm-venue-lead)>.mg7-article-photo[hidden]{display:none!important}
 #app[data-fm-gm] .fm-venue-lead[data-fm-venue-visual="photo"] .fm-venue-source-panel{padding:0;border:0;background:transparent}
 #app[data-fm-gm] .fm-venue-lead[data-fm-venue-visual="photo"] .fm-venue-source-panel h2{font-size:15px!important;letter-spacing:0!important;margin-bottom:8px!important}
+
+/* Venue photographic leads: the full contextual / archive label precedes the
+   actual image on mobile, while official sources remain alongside on desktop. */
+#app[data-fm-gm] .fm-venue-lead[data-fm-venue-visual="photo"]{grid-template-areas:"intro visual" "sources visual";grid-template-rows:min-content 1fr;row-gap:0}
+#app[data-fm-gm] .fm-venue-lead[data-fm-venue-visual="photo"]>.mg7-article-intro{grid-area:intro}
+#app[data-fm-gm] .fm-venue-lead[data-fm-venue-visual="photo"]>.fm-venue-visual{grid-area:visual}
+#app[data-fm-gm] .fm-venue-lead[data-fm-venue-visual="photo"]>.fm-venue-source-panel{grid-area:sources;margin-top:16px;align-self:start}
+#app[data-fm-gm] .fm-venue-lead>.mg7-article-intro h1[data-fm-venue-long-word]{font-size:clamp(34px,3.55vw,47px)!important;letter-spacing:-.048em!important}
+@media(max-width:680px){
+ #app[data-fm-gm] .fm-venue-lead[data-fm-venue-visual="photo"]{grid-template-areas:"intro" "visual" "sources";grid-template-rows:auto auto auto;gap:12px}
+ #app[data-fm-gm] .fm-venue-lead[data-fm-venue-visual="photo"]>.fm-venue-source-panel{margin-top:0}
+ #app[data-fm-gm] .fm-venue-lead>.mg7-article-intro h1[data-fm-venue-long-word]{font-size:clamp(30px,8.0vw,38px)!important}
+}
