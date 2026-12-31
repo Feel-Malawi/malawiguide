@@ -1,149 +1,35 @@
 [
   {
-    "i": 48,
-    "route": "#/area/cape-maclear-mangochi",
-    "title": "Cape Maclear & Mangochi.",
-    "type": "locked",
-    "priorPhotos": 9,
-    "docTitle": "Cape Maclear & Mangochi. | Feel Malawi",
-    "titleRepair": "wrap"
+    "i": 1,
+    "route": "#/place/elephant-marsh",
+    "title": "Elephant Marsh",
+    "file": "elephant-marsh-2024-canoe-cc-by-4.webp",
+    "mode": "photo"
   },
   {
-    "i": 189,
-    "route": "",
-    "title": "Malawi | Feel Malawi",
-    "type": "locked",
-    "priorPhotos": 58,
-    "docTitle": "Malawi | Feel Malawi",
-    "protected": true
+    "i": 2,
+    "route": "#/place/mwabvi-wildlife-reserve",
+    "title": "Mwabvi Wildlife Reserve",
+    "file": "mwabvi-forest-2018-kakna-cc-by-sa.jpg",
+    "mode": "photo"
   },
   {
-    "i": 190,
+    "i": 3,
+    "route": "#/place/dedza-pottery",
+    "title": "Dedza Pottery",
+    "file": "dedza-pottery-coffee-service-2009-cc-by-3.jpg",
+    "mode": "archive"
+  },
+  {
+    "i": 4,
     "route": "#/place/likoma-island",
-    "title": "Likoma & Chizumulu.",
-    "type": "locked",
-    "priorPhotos": 149,
-    "docTitle": "Likoma & Chizumulu. | Feel Malawi",
+    "title": "Likoma",
     "protected": true
   },
   {
-    "i": 193,
-    "route": "#/place/livingstonia",
-    "title": "Livingstonia & Chitimba.",
-    "type": "locked",
-    "priorPhotos": 27,
-    "docTitle": "Livingstonia & Chitimba. | Feel Malawi",
-    "titleRepair": "contrast"
-  },
-  {
-    "i": 202,
-    "route": "#/place/satemwa-thyolo-tea-estates",
-    "title": "Thyolo & Satemwa.",
-    "type": "locked",
-    "priorPhotos": 23,
-    "docTitle": "Thyolo & Satemwa. | Feel Malawi",
-    "titleRepair": "contrast"
-  },
-  {
-    "i": 205,
-    "route": "#/top10/do/malawi",
-    "title": "Top 10 Things to Do in Malawi",
-    "type": "collection",
-    "priorPhotos": 11,
-    "docTitle": "Top 10 Things to Do in Malawi | Feel Malawi",
-    "newHero": {
-      "asset": "assets/images/quality-first/top10-hero-do.webp",
-      "title": "Canoe and sailboat on Lake Malawi, 2010",
-      "author": "Sébastien Bureau",
-      "source": "https://commons.wikimedia.org/wiki/File:Crossroads_on_Malawi_Lake.jpg",
-      "licence": "CC BY-SA 4.0",
-      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized WebP; display crop; archival editorial context"
-    }
-  },
-  {
-    "i": 206,
-    "route": "#/top10/see/malawi",
-    "title": "Top 10 Places to See in Malawi",
-    "type": "collection",
-    "priorPhotos": 11,
-    "docTitle": "Top 10 Places to See in Malawi | Feel Malawi",
-    "newHero": {
-      "asset": "assets/images/quality-first/top10-hero-see.webp",
-      "title": "Nyika National Park, 2007",
-      "author": "Joachim Huber",
-      "source": "https://commons.wikimedia.org/wiki/File:Nyika_National_Park%2C_Malawi_%282489516573%29.jpg",
-      "licence": "CC BY-SA 2.0",
-      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "modifications": "Resized WebP; display crop; archival editorial context"
-    }
-  },
-  {
-    "i": 207,
-    "route": "#/top10/beaches/malawi",
-    "title": "Top 10 Beaches & Islands in Malawi",
-    "type": "collection",
-    "priorPhotos": 10,
-    "docTitle": "Top 10 Beaches & Islands in Malawi | Feel Malawi",
-    "newHero": {
-      "asset": "assets/images/quality-first/top10-hero-beaches.webp",
-      "title": "Sandy shore of Lake Malawi, 2004",
-      "author": "i_pinz",
-      "source": "https://commons.wikimedia.org/wiki/File:Shore_at_malawi_lake.jpg",
-      "licence": "CC BY-SA 2.0",
-      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "modifications": "Resized WebP; display crop; archival editorial context"
-    }
-  },
-  {
-    "i": 208,
-    "route": "#/top10/stay/malawi",
-    "title": "Top 10 Places to Stay in Malawi",
-    "type": "collection",
-    "priorPhotos": 11,
-    "docTitle": "Top 10 Places to Stay in Malawi | Feel Malawi",
-    "newHero": {
-      "asset": "assets/images/quality-first/top10-hero-stay.webp",
-      "title": "Pacific Hotel, Lilongwe, 2011 — archive illustration, not a ranked recommendation",
-      "author": "David Davies",
-      "source": "https://commons.wikimedia.org/wiki/File:Pacific_Hotel%2C_Lilongwe_-_Flickr.jpg",
-      "licence": "CC BY-SA 2.0",
-      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "modifications": "Resized WebP; display crop; archival editorial context"
-    }
-  },
-  {
-    "i": 209,
-    "route": "#/top10/eat/malawi",
-    "title": "Top 10 Places to Eat in Malawi",
-    "type": "collection",
-    "priorPhotos": 4,
-    "docTitle": "Top 10 Places to Eat in Malawi | Feel Malawi",
-    "newHero": {
-      "asset": "assets/images/quality-first/top10-hero-eat.webp",
-      "title": "Preparing Malawian chips at a rural street-food stall — culinary illustration",
-      "author": "Loes van der Pluijm",
-      "source": "https://commons.wikimedia.org/wiki/File:Malawian_Chips.jpg",
-      "licence": "CC BY-SA 4.0",
-      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "modifications": "Resized WebP; display crop; archival editorial context"
-    }
-  },
-  {
-    "i": 210,
-    "route": "#/top10/gems/malawi",
-    "title": "Top 10 Hidden Gems in Malawi",
-    "type": "collection",
-    "priorPhotos": 9,
-    "docTitle": "Top 10 Hidden Gems in Malawi | Feel Malawi",
-    "newHero": {
-      "asset": "assets/images/quality-first/top10-hero-gems.webp",
-      "title": "Mafinga Hills near Chisenga, 2014 — landscape context",
-      "author": "Mark Horrell",
-      "source": "https://commons.wikimedia.org/wiki/File:Mafinga_Hills.jpg",
-      "licence": "CC BY-SA 3.0",
-      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "modifications": "Resized WebP; display crop; archival editorial context"
-    }
+    "i": 5,
+    "route": "",
+    "title": "Malawi",
+    "protected": true
   }
 ]
