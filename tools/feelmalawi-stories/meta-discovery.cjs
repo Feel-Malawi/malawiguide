@@ -21,6 +21,8 @@ function reelOwner(url){
 function mediaRef(value, now=Date.now()) {
   try {const u=new URL(value); if(u.protocol!=='https:'||u.port||u.username||u.password||u.hash||!/(^|\.)(cdninstagram\.com|fbcdn\.net)$/i.test(u.hostname))return null;
     if([...u.searchParams.keys()].some(k=>/^(?:access[_-]?token|api[_-]?key|authorization|password|credential|secret)$/i.test(k)))return null;
+    const expiryKeys=[...u.searchParams.keys()].filter(k=>k.toLowerCase()==='oe');
+    if(expiryKeys.length!==1||expiryKeys[0]!=='oe')return null;
     const oe=u.searchParams.get('oe'); if(!oe||!/^[a-f0-9]{8}$/i.test(oe))return null;
     const expiry=parseInt(oe,16)*1000; if(expiry<=now+60_000)return null;
     return {url:u.href,expires_at:new Date(expiry).toISOString()};
@@ -152,16 +154,17 @@ async function findReel(get,account,handle,id){
 }
 function entryFor(media,item,handle,rights,now){
   const stream=mediaRef(media.media_url,now), poster=mediaRef(media.thumbnail_url,now);
-  const base={id:item.id,handle,provider_media_id:/^[0-9]+$/.test(media.id)?media.id:null,exact_match:true,media_url_present:typeof media.media_url==='string'&&!!media.media_url,valid_stream_ref:!!stream,provider_cover_present:!!poster,first_frame_verified:false};
+  const base={id:item.id,handle,provider_media_id:typeof media.id==='string'&&/^[0-9]+$/.test(media.id)?media.id:null,exact_match:true,media_url_present:typeof media.media_url==='string'&&!!media.media_url,valid_stream_ref:!!stream,provider_cover_present:!!poster,first_frame_verified:false};
   // Saved /p/ entries can be verified feed videos as well as Reels. A Story
   // or non-video must not be admitted. Exact permalink/identity still applies.
   const product=media.media_product_type,feedVideo=product==='FEED'&&new URL(item.url).pathname.includes('/p/');
   if(media.media_type!=='VIDEO'||product&&product!=='REELS'&&!feedVideo)return {...base,status:'NOT_REEL_VIDEO'};
   if(!base.media_url_present)return {...base,status:'PROVIDER_NO_STREAM'};
   if(!stream)return {...base,status:'UNVERIFIED_OR_EXPIRED_STREAM'};
+  if(!base.provider_media_id)return {...base,status:'INVALID_PROVIDER_MEDIA_ID'};
   // API availability is not permission for off-platform public playback or audio.
   if(!rights||rights.id!==item.id||rights.source_url!==item.url||rights.rights_status!=='verified'||rights.authority!=='official_api_authorized'||!['silent','cleared_audio'].includes(rights.audio_rights)||!safeProof(rights.rights_ref)||typeof rights.credit!=='string'||!rights.credit.trim()||rights.credit.length>150||typeof rights.license!=='string'||!rights.license.trim())return {...base,status:'RIGHTS_REVIEW_REQUIRED'};
-  const candidate={id:item.id,source_url:item.url,source_page:item.url,rights_ref:rights.rights_ref,stream_url:stream.url,mime_type:'video/mp4',rights_status:'verified',authority:'official_api_authorized',audio_rights:rights.audio_rights,credit:rights.credit,license:rights.license,verified_at:new Date(now).toISOString(),expires_at:stream.expires_at};
+  const candidate={id:item.id,provider_media_id:base.provider_media_id,source_url:item.url,source_page:item.url,rights_ref:rights.rights_ref,stream_url:stream.url,mime_type:'video/mp4',rights_status:'verified',authority:'official_api_authorized',audio_rights:rights.audio_rights,credit:rights.credit,license:rights.license,verified_at:new Date(now).toISOString(),expires_at:stream.expires_at};
   // Provider thumbnail is never represented as exact first frame. No frame
   // extraction is attempted by this script and no capture rights are inferred.
   return {...base,status:'CANDIDATE_REQUIRES_LIVE_QA',candidate,preview_candidate:poster?{id:item.id,source_url:item.url,poster_url:poster.url,poster_kind:'provider_share_cover',credit:rights.credit,expires_at:poster.expires_at}:null};
@@ -189,3 +192,4 @@ async function main(){
 }
 if(require.main===module)main().catch(e=>{console.error(/^(?:BLOCKED:|Graph HTTP|Graph error)/.test(e.message)?e.message:'Meta discovery failed');process.exitCode=1;});
 module.exports={PILOT,HANDLES,reelId,reelOwner,mediaRef,makeRequest,assignedAccount,feedContract,findReel,entryFor,resolve,catalogContract,verifiedOwner,mergeCreatorIndex,mergeGridOwners,resolveCatalog};
+

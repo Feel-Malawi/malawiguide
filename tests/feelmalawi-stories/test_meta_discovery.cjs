@@ -28,3 +28,17 @@ test('exact verified Saved /p/ video is eligible for candidate checks, never a S
   assert.equal(entryFor({...matching,media_product_type:'STORY'},post,'ole_shukur_',proof,NOW).status,'NOT_REEL_VIDEO');
   assert.equal(entryFor({...matching,media_type:'IMAGE'},post,'ole_shukur_',proof,NOW).status,'NOT_REEL_VIDEO');
 });
+
+test('a stream candidate must have an unambiguous numeric provider identity',()=>{
+  for(const providerId of [undefined,null,'','abc','123x',123456789]){
+    const r=entryFor({...m,id:providerId},item,'ole_shukur_',rights,NOW);
+    assert.equal(r.status,'INVALID_PROVIDER_MEDIA_ID');
+    assert.equal(r.candidate,undefined);
+  }
+  const r=entryFor(m,item,'ole_shukur_',rights,NOW);
+  assert.equal(r.candidate.provider_media_id,m.id);
+});
+test('reject ambiguous expiry parameters, including mixed-case aliases',()=>{
+  for(const suffix of ['&oe='+exp,'&oe=00000000','&OE=00000000','&%6fe=00000000'])
+    assert.equal(mediaRef(url+suffix,NOW),null);
+});
