@@ -448,7 +448,6 @@
                   frame.setAttribute("src",frameUrl);
                   host.append(frame);slot.append(host);
                   if(serial!==generation)return;
-                  const hint=node("p","Instagram player · tap Play");hint.className="fm-gallery-provider-hint";slot.append(hint);
                   embedTimer=win.setTimeout(()=>{embedTimer=0;if(serial===generation&&!slot.querySelector("iframe"))failed();},15000);
                 }catch(e){failed();}
               };

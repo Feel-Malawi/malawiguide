@@ -518,6 +518,8 @@ test("Public hybrid sorts current authorized native streams first, then manual e
  root.querySelectorAll(".fm-gallery-tile")[2].querySelector("button").fire("click");await x.settle();
  const f=root.querySelector("iframe");assert.ok(f);assert.equal(f.getAttribute("src"),items[1].url+"embed/?cr=1&v=14&wp=658");
  assert.equal(f.getAttribute("sandbox"),"allow-scripts allow-same-origin allow-presentation");assert.equal(f.getAttribute("allow"),"fullscreen");
+ assert.equal(root.querySelector(".fm-gallery-provider-hint"),null);assert.ok(root.querySelector(".fm-gallery-contained"));
+ assert.equal(root.querySelector(".fm-gallery-dialog").getAttribute("data-fm-playback"),"embed");
  assert.equal(root.querySelector(".fm-gallery-dialog-original"),null);
  x.setPlayback(v10Registry([e(0),e(3)]));x.win.fire("online");await x.settle();await x.settle();
  assert.deepEqual(slides().slice(0,4),["Clip 3","Clip 29","Clip 1","Clip 5"]);
