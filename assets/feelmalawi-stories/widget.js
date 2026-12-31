@@ -159,6 +159,9 @@
     // embeds only where exact oEmbed eligibility is recorded. Keep the prior
     // native-only diagnostic accessible without changing any other gallery.
     const hybridCatalog=!standalone&&(!pilotVersion||pilotVersion==="v12-embed");
+    // Opt-in comparison only: delegate browser autoplay permission, not playback.
+    // Without a documented provider command the parent cannot assert that Play occurred.
+    const providerPermissionTrial=hybridCatalog&&new URL(win.location.href).searchParams.get("fm-gallery-autoplay")==="1";
     const catalogPilot=!standalone&&(hybridCatalog||pilotVersion==="v12"||pilotVersion==="v12-catalog");
     const v12Pilot=!standalone&&(pilotVersion==="v12-legacy"||directPilot||catalogPilot);
     const scrollPilot=!standalone&&(pilotVersion==="v11"||v12Pilot);
@@ -218,6 +221,7 @@
       section=node("section");section.className="fm-story-section fm-video-gallery"+(scrollPilot?" fm-gallery-v10 fm-gallery-v11":nativePilot?" fm-gallery-v10":"")+(v12Pilot?" fm-gallery-v12":"");
       section.setAttribute("aria-label","Feel Malawi media gallery");
       if(catalogPilot)section.setAttribute("data-fm-gallery-release",hybridCatalog?"v12-embed":"v12-catalog");
+      if(providerPermissionTrial)section.setAttribute("data-fm-gallery-autoplay-trial","permission-only");
       const toolbar=node("div");toolbar.className="fm-gallery-toolbar";
       const modes=node("div");modes.className="fm-gallery-modes";modes.setAttribute("role","group");modes.setAttribute("aria-label","Media type");
       const videos=node("button","Videos"),photos=node("button","Photos");
@@ -429,7 +433,9 @@
               const openProvider=()=>{
                 if(!mediaAllowed()||current<0||native[current]!==item||scrollActive!==current)return;
                 const serial=++generation,failedKey=attemptedKey;
-                slot.replaceChildren();dialog.setAttribute("data-fm-playback","embed");dialog.setAttribute("data-fm-autoplay","provider-controlled");
+                const trialAllowed=providerPermissionTrial&&autoAllowed();
+                slot.replaceChildren();dialog.setAttribute("data-fm-playback","embed");
+                dialog.setAttribute("data-fm-autoplay",trialAllowed?"provider-permitted-unverified":"provider-controlled");
                 const failed=()=>{if(serial===generation&&current>=0){unload();attempted=true;attemptedKey=failedKey;showSource(false);}};
                 try{
                   // Constrain the official provider frame BEFORE navigating it:
@@ -441,7 +447,7 @@
                   const frame=node("iframe");
                   frame.setAttribute("title","Instagram video player");
                   frame.setAttribute("sandbox","allow-scripts allow-same-origin allow-presentation");
-                  frame.setAttribute("allow","fullscreen");
+                  frame.setAttribute("allow",trialAllowed?"autoplay; fullscreen":"fullscreen");
                   frame.setAttribute("allowfullscreen","");
                   frame.setAttribute("referrerpolicy","strict-origin-when-cross-origin");
                   frame.addEventListener("error",failed,{once:true});

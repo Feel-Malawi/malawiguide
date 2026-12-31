@@ -531,3 +531,34 @@ test("Contained provider URLs accept exact official public permalinks only",()=>
  assert.equal(containedEmbedUrl("https://www.instagram.com/p/Test_abc/"),"https://www.instagram.com/p/Test_abc/embed/?cr=1&v=14&wp=658");
  for(const bad of ["https://example.test/reel/Test_abc/","https://www.instagram.com/reel/Test_abc/?x=1","https://www.instagram.com/reel/Test_abc/embed/","https://instagram.com/reel/Test_abc/"])assert.equal(containedEmbedUrl(bad),null);
 });
+
+test("Opt-in provider permission trial delegates autoplay only to eligible active frames, never reports playing, and preserves default",async()=>{
+ const items=Array.from({length:24},(_,i)=>({id:"Trial_"+i,url:"https://www.instagram.com/reel/Trial_"+i+"/",categories:["birds"],title:"Trial "+i,thumbnail_url:"https://scontent.cdninstagram.com/"+i+".jpg"}));
+ const registry=embedFixture(items.map((item,i)=>i<12?embedRecord(item):{...embedRecord(item),status:i<14?"permission_denied":i<20?"provider_link_only":"audio_review_required"}));
+ const trial=fake("#/gallery","",items,null,v10Registry([]),"v12-embed&fm-gallery-autoplay=1",registry);await trial.settle();
+ const root=trial.doc.root,dialog=root.querySelector(".fm-gallery-dialog"),stage=root.querySelector(".fm-gallery-stage");
+ assert.equal(root.querySelector(".fm-video-gallery").getAttribute("data-fm-gallery-autoplay-trial"),"permission-only");
+ assert.equal(root.querySelectorAll(".fm-gallery-tile").length,24);
+ root.querySelector(".fm-gallery-tile").querySelector("button").fire("click");assert.equal(trial.mountCalls.length,0);
+ trial.consent(true);await trial.settle();
+ for(let i=0;i<24;i++){
+   if(i){stage.scrollTop=i*stage.clientHeight;stage.fire("scroll");await new Promise(r=>setTimeout(r,5));}
+   const frames=root.querySelectorAll("iframe");
+   if(i<12){assert.equal(frames.length,1);assert.equal(frames[0].getAttribute("allow"),"autoplay; fullscreen");assert.equal(frames[0].getAttribute("src"),items[i].url+"embed/?cr=1&v=14&wp=658");assert.equal(dialog.getAttribute("data-fm-autoplay"),"provider-permitted-unverified");}
+   else{assert.equal(frames.length,0);assert.equal(dialog.getAttribute("data-fm-autoplay"),null);assert.ok(root.querySelector(".fm-gallery-stay-hint"));}
+   assert.equal(root.querySelectorAll("video").length,0);
+ }
+ trial.consent(false);trial.win.history.back();assert.equal(root.querySelectorAll("iframe").length,0);
+ const control=fake("#/gallery","",items,null,v10Registry([]),"production",registry);await control.settle();control.consent(true);control.doc.root.querySelector(".fm-gallery-tile").querySelector("button").fire("click");await control.settle();
+ assert.equal(control.doc.root.querySelector("iframe").getAttribute("allow"),"fullscreen");
+ assert.equal(control.doc.root.querySelector(".fm-gallery-dialog").getAttribute("data-fm-autoplay"),"provider-controlled");control.win.history.back();
+});
+test("Permission experiment respects reduced motion and manual load never delegates autoplay",async()=>{
+ const x=fake("#/gallery","",v10Items,null,v10Registry([]),"v12-embed&fm-gallery-autoplay=1",embedFixture([embedRecord(v10Items[0])]));
+ await x.settle();x.consent(true);x.reduced(true);
+ const root=x.doc.root;root.querySelector(".fm-gallery-tile").querySelector("button").fire("click");await x.settle();
+ assert.equal(root.querySelector("iframe"),null);
+ root.querySelector(".fm-gallery-v11-embed-button").fire("click");await x.settle();
+ assert.equal(root.querySelector("iframe").getAttribute("allow"),"fullscreen");
+ assert.equal(root.querySelector(".fm-gallery-dialog").getAttribute("data-fm-autoplay"),"provider-controlled");x.win.history.back();
+});
