@@ -9,7 +9,7 @@ const PILOT = Object.freeze(['De9L58jRu2w','DfbT2-FNV6X','DgyTJvnAJ6I','Dhh-Szmt
 // Still require exact permalink returned by official field expansion.
 const HANDLES = Object.freeze({De9L58jRu2w:'debsandidge','DfbT2-FNV6X':'zandergalli',DgyTJvnAJ6I:'natgeo','Dhh-SzmtvAx':'nana_worldwide',DhiRpzSgpeu:'ole_shukur_'});
 const validHandle = s => typeof s === 'string' && /^[a-z0-9._]{1,30}$/i.test(s);
-const verifiedOwner = rec => !!rec && ['VERIFIED_SAVED_EXPORT_OWNER','VERIFIED_SAVED_GRID_OWNER'].includes(rec.state) && validHandle(rec.handle);
+const verifiedOwner = rec => !!rec && ['VERIFIED_SAVED_EXPORT_OWNER','VERIFIED_SAVED_GRID_OWNER','VERIFIED_OFFICIAL_PROVIDER_OWNER'].includes(rec.state) && validHandle(rec.handle);
 function reelId(url) {
   try {const u = new URL(url); if(u.protocol!=='https:'||u.port||u.username||u.password||!['www.instagram.com','instagram.com'].includes(u.hostname))return null;
     return /^\/(?:(?:[A-Za-z0-9._]{1,30})\/)?(?:reel|p)\/([A-Za-z0-9_-]+)\/?$/.exec(u.pathname)?.[1]||null;
@@ -192,4 +192,5 @@ async function main(){
 }
 if(require.main===module)main().catch(e=>{console.error(/^(?:BLOCKED:|Graph HTTP|Graph error)/.test(e.message)?e.message:'Meta discovery failed');process.exitCode=1;});
 module.exports={PILOT,HANDLES,reelId,reelOwner,mediaRef,makeRequest,assignedAccount,feedContract,findReel,entryFor,resolve,catalogContract,verifiedOwner,mergeCreatorIndex,mergeGridOwners,resolveCatalog};
+
 

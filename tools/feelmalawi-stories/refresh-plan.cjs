@@ -4,6 +4,7 @@
 const {readFileSync,writeFileSync,mkdirSync,renameSync,realpathSync,existsSync}=require('node:fs');
 const path=require('node:path');
 const {PILOT,feedContract,catalogContract,verifiedOwner,mergeCreatorIndex,mergeGridOwners,resolveCatalog,mediaRef,resolve,makeRequest}=require('./meta-discovery.cjs');
+const {applyMakeEvidence}=require('./make-evidence.cjs');
 const AHEAD=6*60*60*1000, CADENCE=60*60*1000, DAY=24*60*60*1000;
 const iso=t=>new Date(t).toISOString();
 const validTime=v=>typeof v==='string'&&Number.isFinite(Date.parse(v));
@@ -136,9 +137,11 @@ function catalogInventory({feed,registry,creatorIndex={},availability={},now=Dat
     if(known)groups.add(owner.handle.toLowerCase());
     const old=availability[id],status=known&&old?.url===item.url&&old.handle===owner.handle&&validTime(old.checked_at)?old.status:'NO_PROVIDER_RESULT';
     const release=records.get(id),valid=approved(release,item)&&!!expiry(release,now);
-    items.push({id,owner_verified:known,provider_status:status,release_status:valid?'VALID_RELEASE_RECORD':release?'INVALID_OR_UNVERIFIED_RELEASE':'NO_RELEASED_ORIGINAL'});
+    const metadataExpiry=known&&old?.url===item.url&&old.handle===owner.handle&&validTime(old.metadata_expires_at)?old.metadata_expires_at:null;
+    const metadataCurrent=!!metadataExpiry&&Date.parse(metadataExpiry)>now;
+    items.push({id,owner_verified:known,provider_status:status,provider_metadata_state:metadataExpiry?(metadataCurrent?'SIGNED_METADATA_CURRENT':'SIGNED_METADATA_EXPIRED'):'NO_SIGNED_METADATA',...(metadataExpiry?{metadata_expires_at:metadataExpiry}:{}),...(validTime(old?.metadata_renewed_at)&&metadataCurrent?{metadata_renewed_at:old.metadata_renewed_at}:{}),release_status:valid?'VALID_RELEASE_RECORD':release?'INVALID_OR_UNVERIFIED_RELEASE':'NO_RELEASED_ORIGINAL'});
   }
-  return {source:'feelmalawi',mode:'INVENTORY_ONLY_NO_NETWORK',catalog_count:items.length,creator_count:groups.size,owners_verified:items.filter(x=>x.owner_verified).length,release_records:items.filter(x=>x.release_status!=='NO_RELEASED_ORIGINAL').length,valid_release_records:items.filter(x=>x.release_status==='VALID_RELEASE_RECORD').length,provider_results:items.filter(x=>x.provider_status!=='NO_PROVIDER_RESULT').length,items};
+  return {source:'feelmalawi',mode:'INVENTORY_ONLY_NO_NETWORK',catalog_count:items.length,creator_count:groups.size,owners_verified:items.filter(x=>x.owner_verified).length,release_records:items.filter(x=>x.release_status!=='NO_RELEASED_ORIGINAL').length,valid_release_records:items.filter(x=>x.release_status==='VALID_RELEASE_RECORD').length,provider_results:items.filter(x=>x.provider_status!=='NO_PROVIDER_RESULT').length,signed_metadata_current:items.filter(x=>x.provider_metadata_state==='SIGNED_METADATA_CURRENT').length,metadata_renewals_verified:items.filter(x=>x.metadata_renewed_at).length,items};
 }
 async function main(){
   if(process.argv.includes('--inventory')){
@@ -146,9 +149,10 @@ async function main(){
     const feed=read(process.env.FM_CATALOG_FEED||'assets/feelmalawi-stories/feed.json'),registry=read(process.env.FM_CATALOG_REGISTRY||'assets/feelmalawi-stories/playback.json');
     const dir=process.env.FM_CATALOG_PRIVATE_DIR;
     const optional=name=>dir&&existsSync(path.join(dir,name))?read(path.join(dir,name)):{};
-    let creatorIndex=optional('creator-index.json');
+    let creatorIndex=optional('creator-index.json'),availability=optional('availability-index.json');
     if(process.env.FM_META_GRID_OBSERVATIONS)creatorIndex=mergeGridOwners(feed,creatorIndex,read(process.env.FM_META_GRID_OBSERVATIONS));
-    console.log(JSON.stringify(catalogInventory({feed,registry,creatorIndex,availability:optional('availability-index.json')}),null,2));return;
+    if(process.env.FM_MAKE_EVIDENCE){const r=applyMakeEvidence({feed,creatorIndex,availability,evidence:read(process.env.FM_MAKE_EVIDENCE)});creatorIndex=r.creatorIndex;availability=r.availability;}
+    console.log(JSON.stringify(catalogInventory({feed,registry,creatorIndex,availability}),null,2));return;
   }
   if(process.argv.includes('--catalog')){
     const token=process.env.FEEL_MALAWI_META_UNIFIED_TOKEN;
@@ -163,9 +167,10 @@ async function main(){
     const indexPath=path.join(dir,'creator-index.json'),availabilityPath=path.join(dir,'availability-index.json'),read=p=>JSON.parse(readFileSync(p,'utf8'));
     const feed=read(process.env.FM_CATALOG_FEED||'assets/feelmalawi-stories/feed.json');
     const registry=read(process.env.FM_CATALOG_REGISTRY||'assets/feelmalawi-stories/playback.json');
-    const report=read(reportPath),previousAvailability=existsSync(availabilityPath)?read(availabilityPath):initialAvailability;
+    const report=read(reportPath);let previousAvailability=existsSync(availabilityPath)?read(availabilityPath):initialAvailability;
     let previousCreatorIndex=existsSync(indexPath)?read(indexPath):{};
     if(process.env.FM_META_GRID_OBSERVATIONS)previousCreatorIndex=mergeGridOwners(feed,previousCreatorIndex,read(process.env.FM_META_GRID_OBSERVATIONS));
+    if(process.env.FM_MAKE_EVIDENCE){const r=applyMakeEvidence({feed,creatorIndex:previousCreatorIndex,availability:previousAvailability,evidence:read(process.env.FM_MAKE_EVIDENCE)});previousCreatorIndex=r.creatorIndex;previousAvailability=r.availability;}
     const rights=process.env.FM_META_RIGHTS_MAP?read(process.env.FM_META_RIGHTS_MAP):{};
     const r=await dailyCatalog({feed,registry,report,previousCreatorIndex,previousAvailability,rights,get:makeRequest(token),maxRequests:Number(process.env.FM_META_MAX_REQUESTS||200),maxPagesPerCreator:Number(process.env.FM_META_MAX_PAGES_PER_CREATOR||10),dailyDiscovery:!process.argv.includes('--renew-only')});
     const save=(file,data)=>{const target=path.join(dir,file),tmp=target+'.'+process.pid+'.tmp';writeFileSync(tmp,JSON.stringify(data,null,2)+'\n',{mode:0o600,flag:'wx'});renameSync(tmp,target);};
@@ -186,3 +191,4 @@ async function main(){
 }
 if(require.main===module)main().catch(()=>{console.error('BLOCKED: renewal metadata probe failed');process.exitCode=1;});
 module.exports={AHEAD,CADENCE,plan,reconcile,dailyCatalog,cachedUnavailable,updateAvailability,initialAvailability,catalogInventory};
+
