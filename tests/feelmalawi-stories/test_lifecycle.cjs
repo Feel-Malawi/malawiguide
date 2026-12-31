@@ -23,15 +23,15 @@ class El{
  querySelector(s){return this.querySelectorAll(s)[0]||null;}
  focus(){this.doc.focused=this;}
 }
-const fake=(route="#/place/likoma-island",standalone="",initialItems=[{id:"Fake_ONE",url:"https://www.instagram.com/reel/Fake_ONE/",categories:["likoma"]},{id:"Fake_TWO",url:"https://www.instagram.com/reel/Fake_TWO/",categories:["likoma","birds"]}],previews=null,playback=null,nativePilot=false)=>{
+const fake=(route="#/place/likoma-island",standalone="",initialItems=[{id:"Fake_ONE",url:"https://www.instagram.com/reel/Fake_ONE/",categories:["likoma"]},{id:"Fake_TWO",url:"https://www.instagram.com/reel/Fake_TWO/",categories:["likoma","birds"]}],previews=null,playback=null,nativePilot=false,embedRegistry=null)=>{
  const doc=events({readyState:"complete",hidden:false});
  doc.root=new El("main",doc);doc.body=new El("body",doc);doc.createElement=t=>{const el=new El(t,doc);if(t==="div"){el.clientHeight=600;el.scrollTop=0;el.scrollTo=({top})=>{el.scrollTop=top;el.fire("scroll");};}if(t==="video"){el.paused=true;el.play=()=>{el.paused=false;el.fire("playing");return Promise.resolve()};el.pause=()=>{el.pauseCount=(el.pauseCount||0)+1;el.paused=true;el.fire("pause")};el.load=()=>{el.loadCount=(el.loadCount||0)+1;};}return el;};doc.createTextNode=t=>String(t);doc.getElementById=()=>doc.root;doc.querySelector=()=>doc.root;
  doc.currentScript={src:"https://preview.invalid/assets/feelmalawi-stories/widget.js",dataset:{route:standalone,mount:standalone?"main":""}};
  const fetches=[], mountCalls=[], observers=[];
- let consent=false,reduced=false,desktop=false,playbackFailure=false;
+ let consent=false,reduced=false,desktop=false,playbackFailure=false,embedFailure=false;
  const configured=nativePilot==="production"?"":nativePilot?"?fm-gallery="+(typeof nativePilot==="string"?nativePilot:"v10"):"?fm-gallery=legacy";
  const win=events({document:doc,location:{origin:"https://preview.invalid",href:"https://preview.invalid/"+configured+route,hash:route},navigator:{},matchMedia:q=>({matches:q.includes("min-width")?desktop:reduced}),fetch:async u=>{
-  fetches.push(u.href);if(playbackFailure&&u.href.endsWith("playback.json"))throw Error("fixture registry network failure");return {ok:true,json:async()=>u.href.endsWith("feed.json")?{schema_version:1,source:"feelmalawi",items:initialItems}:u.href.endsWith("previews.json")?previews:u.href.endsWith("playback.json")?playback:taxonomy};
+  fetches.push(u.href);if(playbackFailure&&u.href.endsWith("playback.json"))throw Error("fixture registry network failure");return {ok:true,json:async()=>u.href.endsWith("feed.json")?{schema_version:1,source:"feelmalawi",items:initialItems}:u.href.endsWith("previews.json")?previews:u.href.endsWith("playback.json")?playback:u.href.endsWith("embeds.json")?embedRegistry:taxonomy};
  }});
  let states=[{state:null,url:win.location.href}];win.scrollY=247;win.scrollTo=(x,y)=>{win.scrollY=y;};win.history={get state(){return states.at(-1).state;},pushState(v,title,url){url=new URL(url,win.location.href).href;states.push({state:v,url});win.location.href=url;},back(){if(states.length>1)states.pop();win.location.href=states.at(-1).url;win.fire("popstate");}};
  win.requestAnimationFrame=f=>{const t=setTimeout(f,0);return t;};win.cancelAnimationFrame=clearTimeout;win.setTimeout=(f,ms)=>{const t=setTimeout(f,ms);t.unref();return t;};win.clearTimeout=clearTimeout;
@@ -39,9 +39,9 @@ const fake=(route="#/place/likoma-island",standalone="",initialItems=[{id:"Fake_
  win.MutationObserver=class{constructor(cb){this.cb=cb;}observe(){}};
  const context={window:win, URL, fmExternalMediaAllowed:()=>consent,
   fmWallMountInstagram:(slot,url)=>{mountCalls.push(url);const host=doc.createElement("div");host.className="fm5-ig-host";slot.append(host);},
-  fmWallInstagramProcess:()=>{const q=doc.root.querySelectorAll("blockquote");q.forEach(v=>{if(!v.hasAttribute("data-processed")){v.setAttribute("data-processed","");mountCalls.push(v.getAttribute("data-instgrm-permalink"));}});return Promise.resolve(true);}};
+  fmWallInstagramProcess:()=>{const q=doc.root.querySelectorAll("blockquote");q.forEach(v=>{if(!v.hasAttribute("data-processed")){v.setAttribute("data-processed","");mountCalls.push(v.getAttribute("data-instgrm-permalink"));}});return Promise.resolve(!embedFailure);}};
  vm.runInNewContext(code,context);
- return {doc,win,fetches,mountCalls,observers,consent:v=>{consent=v;win.fire("fm-external-media-change");},reduced:v=>{reduced=v;},desktop:v=>{desktop=v;},setPlayback:v=>{playback=v;},failPlayback:v=>{playbackFailure=v;},settle:()=>new Promise(r=>setImmediate(r)),cards:()=>doc.root.querySelectorAll(".fm-story-card")};
+ return {doc,win,fetches,mountCalls,observers,consent:v=>{consent=v;win.fire("fm-external-media-change");},reduced:v=>{reduced=v;},desktop:v=>{desktop=v;},setPlayback:v=>{playback=v;},failPlayback:v=>{playbackFailure=v;},failEmbed:v=>{embedFailure=v;},settle:()=>new Promise(r=>setImmediate(r)),cards:()=>doc.root.querySelectorAll(".fm-story-card")};
 };
 test("no external mount before consent; same-origin JSON only",async()=>{
  const x=fake();await x.settle();
@@ -413,11 +413,11 @@ test("official Instagram playback refuses missing or mismatched signed expiry",(
  assert.equal(get({...signed,stream_url:"https://scontent.cdninstagram.com/fixture.mp4?oe="+expired.toString(16),expires_at:new Date(expired*1000).toISOString()}).size,0);
 });
 
-test("Public default gallery: exact original covers, preview-only without a released stream, no embed",async()=>{
+test("Public default gallery: exact original covers, preview-only without a released stream or exact embed evidence",async()=>{
  const items=[{...v10Items[0],thumbnail_url:"https://scontent.cdninstagram.com/current.jpg"},v10Items[1]];
  const x=fake("#/gallery","",items,null,v10Registry([]),"production");await x.settle();
  const root=x.doc.root,tiles=root.querySelectorAll(".fm-gallery-tile");
- assert.equal(root.querySelector(".fm-video-gallery").getAttribute("data-fm-gallery-release"),"v12-catalog");
+ assert.equal(root.querySelector(".fm-video-gallery").getAttribute("data-fm-gallery-release"),"v12-embed");
  assert.equal(tiles.length,2);x.consent(true);
  assert.equal(tiles[0].querySelector("img").getAttribute("src"),items[0].thumbnail_url);
  assert.equal(tiles[1].querySelector("img").getAttribute("src"),null);
@@ -436,6 +436,45 @@ test("Public default gallery: exact original covers, preview-only without a rele
  assert.equal(root.querySelector(".fm-gallery-dialog").getAttribute("data-fm-playback"),"source");
  assert.equal(x.mountCalls.length,0);
  x.win.history.back();
+});
+const embedRecord=item=>({id:item.id,source_url:item.url,provider_permalink:item.url,status:"official_embed_available",checked_at:"2026-01-01T00:00:00Z"});
+const embedFixture=entries=>({schema_version:1,source:"feelmalawi",items:entries});
+test("Official embed evidence is exact, fail closed, and accepts a verified post alias of the same shortcode",()=>{
+ const {normalizeEmbeds}=require("../../assets/feelmalawi-stories/widget.js"),a=embedRecord(v10Items[0]);
+ const get=entries=>normalizeEmbeds(embedFixture(entries),v10Items);
+ assert.equal(get([a]).get(a.id),a.provider_permalink);
+ assert.equal(get([{...a,provider_permalink:a.provider_permalink.replace("/reel/","/p/")}]).size,1);
+ for(const wrong of [{...a,provider_permalink:v10Items[1].url},{...a,source_url:v10Items[1].url},{...a,status:"permission_denied"},{...a,provider_permalink:"https://untrusted.example/reel/Fake_ONE/"},{...a,checked_at:"2999-01-01T00:00:00Z"}])assert.equal(get([wrong]).size,0);
+ assert.equal(get([a,a]).size,0);
+});
+test("Hybrid catalog respects consent, loads only the active official embed, and leaves denied or unknown clips in preview",async()=>{
+ const items=[...v10Items.map(i=>({...i,thumbnail_url:`https://scontent.cdninstagram.com/${i.id}.jpg`,embed_mode:"link_only"})),{id:"Fake_THREE",url:"https://www.instagram.com/reel/Fake_THREE/",categories:["birds"]}];
+ const x=fake("#/gallery","",items,null,v10Registry([]),"production",embedFixture([embedRecord(items[0]),{...embedRecord(items[1]),status:"permission_denied"},embedRecord(items[2])]));await x.settle();
+ const root=x.doc.root,tiles=root.querySelectorAll(".fm-gallery-tile"),dialog=root.querySelector(".fm-gallery-dialog"),stage=root.querySelector(".fm-gallery-stage");
+ assert.match(tiles[0].querySelector("button").getAttribute("aria-label"),/^Open Instagram player:/);assert.match(tiles[1].querySelector("button").getAttribute("aria-label"),/^Preview only:/);
+ tiles[0].querySelector("button").fire("click");assert.equal(x.mountCalls.length,0);x.consent(true);await x.settle();
+ assert.equal(x.mountCalls.length,1);assert.equal(dialog.getAttribute("data-fm-playback"),"embed");assert.equal(dialog.getAttribute("data-fm-autoplay"),"provider-controlled");assert.equal(root.querySelectorAll(".fm-gallery-native").length,1);assert.equal(root.querySelectorAll("video").length,0);
+ assert.equal(tiles[0].querySelector("img").getAttribute("src"),items[0].thumbnail_url);
+ stage.scrollTop=stage.clientHeight;stage.fire("scroll");await new Promise(r=>setTimeout(r,10));
+ assert.equal(root.querySelectorAll(".fm-gallery-native").length,0);assert.equal(dialog.getAttribute("data-fm-playback"),"source");assert.equal(x.mountCalls.length,1);
+ stage.scrollTop=2*stage.clientHeight;stage.fire("scroll");await new Promise(r=>setTimeout(r,10));
+ assert.equal(x.mountCalls.at(-1),items[2].url);assert.equal(root.querySelectorAll(".fm-gallery-native").length,1);assert.equal(x.mountCalls.length,2);
+ x.consent(false);assert.equal(root.querySelectorAll(".fm-gallery-native").length,0);
+ x.win.history.back();assert.equal(dialog.hidden,true);assert.equal(root.querySelectorAll(".fm-gallery-native").length,0);
+});
+test("Hybrid prefers native playback and uses provider fallback only on a native failure",async()=>{
+ const x=fake("#/gallery","",v10Items,null,v10Registry([v10Entry]),"production",embedFixture(v10Items.map(embedRecord)));await x.settle();x.consent(true);
+ const root=x.doc.root;root.querySelector(".fm-gallery-tile").querySelector("button").fire("click");await x.settle();
+ assert.equal(root.querySelectorAll("video").length,1);assert.equal(x.mountCalls.length,0);assert.equal(root.querySelector("video").muted,true);
+ root.querySelector("video").fire("error");await x.settle();assert.equal(root.querySelectorAll("video").length,0);assert.equal(root.querySelectorAll(".fm-gallery-native").length,1);assert.equal(x.mountCalls.length,1);
+ x.win.fire("online");await x.settle();assert.equal(x.mountCalls.length,1);x.win.history.back();
+});
+test("Hybrid reduced motion offers manual provider load and script failure leaves a source link, not an autoplay claim",async()=>{
+ const x=fake("#/gallery","",v10Items,null,v10Registry([]),"production",embedFixture([embedRecord(v10Items[0])]));await x.settle();x.consent(true);x.reduced(true);x.failEmbed(true);
+ const root=x.doc.root,dialog=root.querySelector(".fm-gallery-dialog");root.querySelector(".fm-gallery-tile").querySelector("button").fire("click");await x.settle();
+ assert.equal(x.mountCalls.length,0);root.querySelector(".fm-gallery-v11-embed-button").fire("click");await x.settle();
+ assert.equal(x.mountCalls.length,1);assert.equal(root.querySelectorAll(".fm-gallery-native").length,0);assert.equal(dialog.getAttribute("data-fm-playback"),"source");assert.equal(dialog.getAttribute("data-fm-autoplay"),null);assert.ok(root.querySelector(".fm-gallery-provider-source-link"));
+ x.win.fire("online");await x.settle();assert.equal(x.mountCalls.length,1);x.win.history.back();
 });
 test("Catalog autoplay reuses the same video element across visible sources without accumulating handlers",async()=>{
  const entries=[v10Entry,{...v10Entry,id:v10Items[1].id,source_url:v10Items[1].url,stream_url:"https://media.example.test/second.mp4"}];

@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "source": "feelmalawi",
+  "provider": "instagram_oembed",
+  "evidence_ref": "africa-guide-gallery-instagram-oembed-20261231",
+  "items": [
+    {
+      "id": "De9L58jRu2w",
+      "source_url": "https://www.instagram.com/reel/De9L58jRu2w/",
+      "status": "permission_denied",
+      "checked_at": "2026-12-31T08:22:27.547Z"
+    },
+    {
+      "id": "DfbT2-FNV6X",
+      "source_url": "https://www.instagram.com/reel/DfbT2-FNV6X/",
+      "status": "official_embed_available",
+      "checked_at": "2026-12-31T08:22:27.547Z",
+      "provider_permalink": "https://www.instagram.com/reel/DfbT2-FNV6X/"
+    },
+    {
+      "id": "DgyTJvnAJ6I",
+      "source_url": "https://www.instagram.com/reel/DgyTJvnAJ6I/",
+      "status": "official_embed_available",
+      "checked_at": "2026-12-31T08:22:27.547Z",
+      "provider_permalink": "https://www.instagram.com/reel/DgyTJvnAJ6I/"
+    },
+    {
+      "id": "Dhh-SzmtvAx",
+      "source_url": "https://www.instagram.com/reel/Dhh-SzmtvAx/",
+      "status": "official_embed_available",
+      "checked_at": "2026-12-31T08:22:27.547Z",
+      "provider_permalink": "https://www.instagram.com/reel/Dhh-SzmtvAx/"
+    },
+    {
+      "id": "DhiRpzSgpeu",
+      "source_url": "https://www.instagram.com/reel/DhiRpzSgpeu/",
+      "status": "official_embed_available",
+      "checked_at": "2026-12-31T08:22:27.547Z",
+      "provider_permalink": "https://www.instagram.com/reel/DhiRpzSgpeu/"
+    },
+    {
+      "id": "DhL29yPT8TB",
+      "source_url": "https://www.instagram.com/p/DhL29yPT8TB/",
+      "status": "official_embed_available",
+      "checked_at": "2026-12-31T09:17:42.740Z",
+      "provider_permalink": "https://www.instagram.com/reel/DhL29yPT8TB/"
+    },
+    {
+      "id": "BoinxXVnZGK",
+      "source_url": "https://www.instagram.com/p/BoinxXVnZGK/",
+      "status": "official_embed_available",
+      "checked_at": "2026-12-31T09:17:42.740Z",
+      "provider_permalink": "https://www.instagram.com/p/BoinxXVnZGK/"
+    },
+    {
+      "id": "CHNIjSajbwK",
+      "source_url": "https://www.instagram.com/p/CHNIjSajbwK/",
+      "status": "official_embed_available",
+      "checked_at": "2026-12-31T09:17:42.740Z",
+      "provider_permalink": "https://www.instagram.com/p/CHNIjSajbwK/"
+    },
+    {
+      "id": "DhXS8v0ImZ2",
+      "source_url": "https://www.instagram.com/p/DhXS8v0ImZ2/",
+      "status": "official_embed_available",
+      "checked_at": "2026-12-31T09:17:42.740Z",
+      "provider_permalink": "https://www.instagram.com/reel/DhXS8v0ImZ2/"
+    },
+    {
+      "id": "DfnB42uo6cy",
+      "source_url": "https://www.instagram.com/p/DfnB42uo6cy/",
+      "status": "official_embed_available",
+      "checked_at": "2026-12-31T09:17:42.740Z",
+      "provider_permalink": "https://www.instagram.com/reel/DfnB42uo6cy/"
+    },
+    {
+      "id": "DgAGZIdTXqE",
+      "source_url": "https://www.instagram.com/p/DgAGZIdTXqE/",
+      "status": "official_embed_available",
+      "checked_at": "2026-12-31T09:17:42.740Z",
+      "provider_permalink": "https://www.instagram.com/reel/DgAGZIdTXqE/"
+    },
+    {
+      "id": "Df0MHL3RQtW",
+      "source_url": "https://www.instagram.com/p/Df0MHL3RQtW/",
+      "status": "official_embed_available",
+      "checked_at": "2026-12-31T09:17:42.740Z",
+      "provider_permalink": "https://www.instagram.com/reel/Df0MHL3RQtW/"
+    },
+    {
+      "id": "DgR0bEOu7tf",
+      "source_url": "https://www.instagram.com/p/DgR0bEOu7tf/",
+      "status": "official_embed_available",
+      "checked_at": "2026-12-31T09:17:42.740Z",
+      "provider_permalink": "https://www.instagram.com/reel/DgR0bEOu7tf/"
+    },
+    {
+      "id": "DhILJppzlJI",
+      "source_url": "https://www.instagram.com/p/DhILJppzlJI/",
+      "status": "official_embed_available",
+      "checked_at": "2026-12-31T09:17:42.740Z",
+      "provider_permalink": "https://www.instagram.com/reel/DhILJppzlJI/"
+    },
+    {
+      "id": "DCzZOXnMOtD",
+      "source_url": "https://www.instagram.com/p/DCzZOXnMOtD/",
+      "status": "official_embed_available",
+      "checked_at": "2026-12-31T09:17:42.740Z",
+      "provider_permalink": "https://www.instagram.com/reel/DCzZOXnMOtD/"
+    },
+    {
+      "id": "CGasTqbFKQq",
+      "source_url": "https://www.instagram.com/p/CGasTqbFKQq/",
+      "status": "official_embed_available",
+      "checked_at": "2026-12-31T09:17:42.740Z",
+      "provider_permalink": "https://www.instagram.com/p/CGasTqbFKQq/"
+    },
+    {
+      "id": "DI0fViMtLxi",
+      "source_url": "https://www.instagram.com/p/DI0fViMtLxi/",
+      "status": "official_embed_available",
+      "checked_at": "2026-12-31T09:17:42.740Z",
+      "provider_permalink": "https://www.instagram.com/reel/DI0fViMtLxi/"
+    },
+    {
+      "id": "DdblnxoKFVn",
+      "source_url": "https://www.instagram.com/p/DdblnxoKFVn/",
+      "status": "official_embed_available",
+      "checked_at": "2026-12-31T09:17:42.740Z",
+      "provider_permalink": "https://www.instagram.com/reel/DdblnxoKFVn/"
+    },
+    {
+      "id": "Dgh-5HxhDgE",
+      "source_url": "https://www.instagram.com/p/Dgh-5HxhDgE/",
+      "status": "official_embed_available",
+      "checked_at": "2026-12-31T09:17:42.740Z",
+      "provider_permalink": "https://www.instagram.com/reel/Dgh-5HxhDgE/"
+    },
+    {
+      "id": "DhK_JD3RB8U",
+      "source_url": "https://www.instagram.com/p/DhK_JD3RB8U/",
+      "status": "permission_denied",
+      "checked_at": "2026-12-31T09:17:42.740Z"
+    },
+    {
+      "id": "DhizaG-ogZz",
+      "source_url": "https://www.instagram.com/p/DhizaG-ogZz/",
+      "status": "official_embed_available",
+      "checked_at": "2026-12-31T09:17:42.740Z",
+      "provider_permalink": "https://www.instagram.com/reel/DhizaG-ogZz/"
+    },
+    {
+      "id": "DhizPWlIgFG",
+      "source_url": "https://www.instagram.com/p/DhizPWlIgFG/",
+      "status": "official_embed_available",
+      "checked_at": "2026-12-31T09:17:42.740Z",
+      "provider_permalink": "https://www.instagram.com/reel/DhizPWlIgFG/"
+    },
+    {
+      "id": "DhNeRdKTMeM",
+      "source_url": "https://www.instagram.com/p/DhNeRdKTMeM/",
+      "status": "official_embed_available",
+      "checked_at": "2026-12-31T09:17:42.740Z",
+      "provider_permalink": "https://www.instagram.com/reel/DhNeRdKTMeM/"
+    },
+    {
+      "id": "Dhj9Wp7gRWB",
+      "source_url": "https://www.instagram.com/p/Dhj9Wp7gRWB/",
+      "status": "official_embed_available",
+      "checked_at": "2026-12-31T09:17:42.740Z",
+      "provider_permalink": "https://www.instagram.com/reel/Dhj9Wp7gRWB/"
+    }
+  ]
+}
