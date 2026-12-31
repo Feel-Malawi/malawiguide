@@ -413,6 +413,10 @@
           const v=catalogPilot?(reusableVideo||(reusableVideo=node("video"))):node("video");v.className="fm-gallery-v10-video";
           v.setAttribute("playsinline","");v.setAttribute("webkit-playsinline","");v.setAttribute("muted","");v.setAttribute("aria-label","Video — "+permission.credit);
           v.playsInline=true;v.defaultMuted=true;v.muted=true;v.loop=true;v.preload="metadata";v.controls=false;v.disablePictureInPicture=true;
+          // Public Reel gallery is silent by design. Muting helps WebKit's
+          // autoplay policy, but never changes provider availability or rights.
+          const silentOnly=catalogPilot||directPilot;
+          const forceSilent=()=>{if(silentOnly&&!v.muted)v.muted=true;};
           const listen=(type,fn,opts)=>{v.addEventListener(type,fn,opts);videoCleanup.push(()=>v.removeEventListener(type,fn,opts));};
           if(v12Pilot){const p=preview(item);if(p)v.poster=p.url;if(!catalogPilot&&permission.captureFirstFrame)v.crossOrigin="anonymous";}
           else if(item.thumbnail_url&&(!item.preview_expires||item.preview_expires>Date.now()))v.poster=item.thumbnail_url;
@@ -425,7 +429,7 @@
           // Reusing the element preserves WebKit's per-element interaction.
           // A genuine device autoplay restriction gets an explicit retry, not
           // an "unavailable source" verdict or a hidden synthetic click.
-          const playNow=()=>{if(!valid()||(v12Pilot&&(!mediaAllowed()||permission.expires<=Date.now())))return;dialog.setAttribute("data-fm-autoplay","starting");try{Promise.resolve(v.play()).catch(rejected);}catch(e){rejected(e);}};
+          const playNow=()=>{if(!valid()||(v12Pilot&&(!mediaAllowed()||permission.expires<=Date.now())))return;forceSilent();dialog.setAttribute("data-fm-autoplay","starting");try{Promise.resolve(v.play()).catch(rejected);}catch(e){rejected(e);}};
           const toggle=()=>{if(!valid()||Date.now()<suppressClickUntil)return;if(v.paused)playNow();else v.pause();};
           listen("playing",()=>{if(valid()){play.hidden=true;dialog.setAttribute("data-fm-autoplay","playing");}});listen("pause",()=>{if(valid()){play.hidden=false;dialog.setAttribute("data-fm-autoplay","paused");}});
           if(v12Pilot&&!catalogPilot&&permission.captureFirstFrame&&!(permission.firstFrame&&permission.firstFrameExpires>Date.now())&&!capturedFrames.has(item.id)){
@@ -442,8 +446,9 @@
           }
           listen("error",()=>{if(valid()&&(!v.currentSrc||v.currentSrc===permission.url)){const failedKey=attemptedKey;unload();attempted=true;attemptedKey=failedKey;showSource();if(catalogPilot)checkCatalog();}});
           play.addEventListener("click",playNow);listen("click",toggle);
-          mute.addEventListener("click",()=>{if(!valid())return;v.muted=!v.muted;mute.textContent=v.muted?"🔇":"🔊";mute.setAttribute("aria-label",v.muted?"Unmute video":"Mute video");});
-          playerVideo=v;slot.replaceChildren(...(directPilot?[v,play,credit]:[v,play,mute,credit]));mounted=true;dialog.setAttribute("data-fm-playback","native");
+          if(silentOnly)listen("volumechange",()=>{if(valid())forceSilent();});
+          else mute.addEventListener("click",()=>{if(!valid())return;v.muted=!v.muted;mute.textContent=v.muted?"🔇":"🔊";mute.setAttribute("aria-label",v.muted?"Unmute video":"Mute video");});
+          playerVideo=v;slot.replaceChildren(...(silentOnly?[v,play,credit]:[v,play,mute,credit]));mounted=true;dialog.setAttribute("data-fm-playback","native");
           v.setAttribute("src",permission.url);
           if(autoAllowed())playNow();else dialog.setAttribute("data-fm-autoplay","manual");return;
         }

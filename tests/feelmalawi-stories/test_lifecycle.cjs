@@ -443,11 +443,15 @@ test("Catalog autoplay reuses the same video element across visible sources with
  const root=x.doc.root,tile=root.querySelector(".fm-gallery-tile").querySelector("button");
  tile.fire("click");const v=root.querySelector("video"),stage=root.querySelector(".fm-gallery-stage");
  assert.ok(v);assert.equal(v.defaultMuted,true);assert.equal(v.paused,false);
+ assert.equal(v.muted,true);assert.equal(root.querySelector(".fm-gallery-v10-mute"),null);
+ v.muted=false;v.fire("volumechange");assert.equal(v.muted,true);
  assert.equal(root.querySelector(".fm-gallery-dialog").getAttribute("data-fm-autoplay"),"playing");
  stage.scrollTop=stage.clientHeight;stage.fire("scroll");await new Promise(r=>setTimeout(r,10));
  assert.equal(root.querySelector("video"),v);assert.equal(v.getAttribute("src"),entries[1].stream_url);assert.equal(v.paused,false);
+ assert.equal(v.muted,true);assert.equal(v.listeners.volumechange.length,1);
  assert.equal(v.listeners.playing.length,1);assert.equal(v.listeners.error.length,1);assert.equal(v.listeners.click.length,1);
  x.win.history.back();assert.equal(v.getAttribute("src"),null);assert.equal(v.paused,true);assert.equal(v.listeners.playing.length,0);
+ assert.equal(v.listeners.volumechange.length,0);
 });
 test("A browser autoplay denial keeps the source and explicit retry available",async()=>{
  const x=fake("#/gallery","",v10Items,null,v10Registry([v10Entry]),"production");await x.settle();x.consent(true);
