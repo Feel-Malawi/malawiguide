@@ -18,7 +18,14 @@
       "provider_permalink": "https://www.instagram.com/reel/DfbT2-FNV6X/",
       "qa_checked_at": "2026-12-31T09:27:47.215Z",
       "player_qa": "in_site_play_control_observed",
-      "audio_observation": "original_audio_label"
+      "audio_observation": "original_audio_label",
+      "cinema_layout": {
+        "evidence": "visible_embed_geometry",
+        "author": "@zandergalli",
+        "cover_ratio": 1.77778,
+        "media_box_ratio": 1.25,
+        "header_px": 54
+      }
     },
     {
       "id": "DgyTJvnAJ6I",
@@ -28,7 +35,14 @@
       "provider_permalink": "https://www.instagram.com/reel/DgyTJvnAJ6I/",
       "qa_checked_at": "2026-12-31T09:27:47.215Z",
       "player_qa": "in_site_play_control_observed",
-      "audio_observation": "original_audio_label"
+      "audio_observation": "original_audio_label",
+      "cinema_layout": {
+        "evidence": "visible_embed_geometry",
+        "author": "@natgeo",
+        "cover_ratio": 1.78273,
+        "media_box_ratio": 1.25,
+        "header_px": 54
+      }
     },
     {
       "id": "Dhh-SzmtvAx",
@@ -48,7 +62,14 @@
       "provider_permalink": "https://www.instagram.com/reel/DhiRpzSgpeu/",
       "qa_checked_at": "2026-12-31T09:27:47.215Z",
       "player_qa": "in_site_play_control_observed",
-      "audio_observation": "no_named_music_shown"
+      "audio_observation": "no_named_music_shown",
+      "cinema_layout": {
+        "evidence": "visible_embed_geometry",
+        "author": "@ole_shukur_",
+        "cover_ratio": 1.77285,
+        "media_box_ratio": 1.25,
+        "header_px": 54
+      }
     },
     {
       "id": "DhL29yPT8TB",
@@ -88,7 +109,14 @@
       "provider_permalink": "https://www.instagram.com/reel/DhXS8v0ImZ2/",
       "qa_checked_at": "2026-12-31T09:27:47.215Z",
       "player_qa": "in_site_play_control_observed",
-      "audio_observation": "original_audio_label"
+      "audio_observation": "original_audio_label",
+      "cinema_layout": {
+        "evidence": "visible_embed_geometry",
+        "author": "@mildred_mungoshi",
+        "cover_ratio": 1.77486,
+        "media_box_ratio": 1.25,
+        "header_px": 54
+      }
     },
     {
       "id": "DfnB42uo6cy",
@@ -128,7 +156,14 @@
       "provider_permalink": "https://www.instagram.com/reel/DgR0bEOu7tf/",
       "qa_checked_at": "2026-12-31T09:27:47.215Z",
       "player_qa": "in_site_play_control_observed",
-      "audio_observation": "original_audio_label"
+      "audio_observation": "original_audio_label",
+      "cinema_layout": {
+        "evidence": "visible_embed_geometry",
+        "author": "@inspire_malawi",
+        "cover_ratio": 1.77778,
+        "media_box_ratio": 1.25,
+        "header_px": 54
+      }
     },
     {
       "id": "DhILJppzlJI",
@@ -178,7 +213,14 @@
       "provider_permalink": "https://www.instagram.com/reel/DdblnxoKFVn/",
       "qa_checked_at": "2026-12-31T09:27:47.215Z",
       "player_qa": "in_site_play_control_observed",
-      "audio_observation": "original_audio_label"
+      "audio_observation": "original_audio_label",
+      "cinema_layout": {
+        "evidence": "visible_embed_geometry",
+        "author": "@nobert_kiwango",
+        "cover_ratio": 1.77778,
+        "media_box_ratio": 1.25,
+        "header_px": 54
+      }
     },
     {
       "id": "Dgh-5HxhDgE",
@@ -204,7 +246,14 @@
       "provider_permalink": "https://www.instagram.com/reel/DhizaG-ogZz/",
       "qa_checked_at": "2026-12-31T09:27:47.215Z",
       "player_qa": "in_site_play_control_observed",
-      "audio_observation": "original_audio_label"
+      "audio_observation": "original_audio_label",
+      "cinema_layout": {
+        "evidence": "visible_embed_geometry",
+        "author": "@sergiomaximo_nature",
+        "cover_ratio": 1.77778,
+        "media_box_ratio": 1.25,
+        "header_px": 54
+      }
     },
     {
       "id": "DhizPWlIgFG",
@@ -214,7 +263,14 @@
       "provider_permalink": "https://www.instagram.com/reel/DhizPWlIgFG/",
       "qa_checked_at": "2026-12-31T09:27:47.215Z",
       "player_qa": "in_site_play_control_observed",
-      "audio_observation": "no_named_music_shown"
+      "audio_observation": "no_named_music_shown",
+      "cinema_layout": {
+        "evidence": "visible_embed_geometry",
+        "author": "@zewild.photo",
+        "cover_ratio": 1.77778,
+        "media_box_ratio": 1.25,
+        "header_px": 54
+      }
     },
     {
       "id": "DhNeRdKTMeM",
@@ -234,7 +290,14 @@
       "provider_permalink": "https://www.instagram.com/reel/Dhj9Wp7gRWB/",
       "qa_checked_at": "2026-12-31T09:27:47.215Z",
       "player_qa": "in_site_play_control_observed",
-      "audio_observation": "original_audio_label"
+      "audio_observation": "original_audio_label",
+      "cinema_layout": {
+        "evidence": "visible_embed_geometry",
+        "author": "@panther_adventures",
+        "cover_ratio": 1.77468,
+        "media_box_ratio": 1.25,
+        "header_px": 54
+      }
     }
   ]
 }

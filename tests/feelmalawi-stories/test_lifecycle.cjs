@@ -627,3 +627,35 @@ test("Compact QA control and default leave frame geometry untouched",async()=>{
  x.win.history.back();
  }
 });
+
+
+test("Max cinema uses measured portrait layout and keeps provider attribution and a reversible same-frame toggle",async()=>{
+ const data={evidence:"visible_embed_geometry",author:"@Creator",cover_ratio:16/9,media_box_ratio:1.25,header_px:54};
+ const x=fake("#/gallery","",v10Items,null,v10Registry([]),"v12-embed&fm-gallery-max=qa",embedFixture([{...embedRecord(v10Items[0]),cinema_layout:data},embedRecord(v10Items[1])]));
+ await x.settle();x.consent(true);await x.settle();
+ const root=x.doc.root,dialog=root.querySelector(".fm-gallery-dialog");
+ assert.equal(dialog.hidden,true);assert.equal(x.mountCalls.length,0);
+ const old=x.doc.createElement;x.doc.createElement=t=>{const el=old(t);if(t==="div"){el.clientWidth=378;el.clientHeight=660;}return el;};
+ root.querySelector(".fm-gallery-tile").querySelector("button").fire("click");await x.settle();
+ const host=root.querySelector(".fm-gallery-contained"),frame=host.querySelector("iframe"),toggle=root.querySelector(".fm-gallery-cinema-toggle"),credit=root.querySelector(".fm-gallery-cinema-credit");
+ assert.equal(host.getAttribute("data-fm-cinema-focus"),"true");assert.equal(frame.style.width,"658px");assert.equal(frame.style.height,"1200px");
+ assert.equal(credit.textContent,"@Creator · Instagram");assert.equal(credit.hidden,false);assert.equal(toggle.hidden,false);
+ assert.equal(toggle.textContent,"Full player");assert.equal(frame.getAttribute("allow"),"fullscreen");
+ toggle.fire("click");assert.equal(host.getAttribute("data-fm-cinema-focus"),null);assert.equal(frame.style.transform,"scale(0.75)");assert.equal(root.querySelector("iframe"),frame);assert.equal(x.mountCalls.length,1);
+ toggle.fire("click");assert.equal(host.getAttribute("data-fm-cinema-focus"),"true");assert.equal(root.querySelector("iframe"),frame);
+ const stage=root.querySelector(".fm-gallery-stage");stage.scrollTop=stage.clientHeight;stage.fire("scroll");await new Promise(r=>setTimeout(r,10));
+ assert.equal(root.querySelectorAll("iframe").length,1);assert.equal(root.querySelector(".fm-gallery-contained").getAttribute("data-fm-cinema-focus"),null);assert.equal(toggle.hidden,true);assert.equal(credit.hidden,true);
+ x.win.history.back();assert.equal(dialog.hidden,true);assert.equal(root.querySelectorAll("iframe").length,0);
+});
+test("Cinema geometry covers maximum portrait without changing aspect; reject unknown and unapproved layouts",()=>{
+ const {normalizeCinemaLayouts,cinemaZoom}=require("../../assets/feelmalawi-stories/widget.js");
+ const l={author:"@Creator",ratio:16/9,box:1.25,header:54};
+ const z=cinemaZoom(378,660,l);const imageH=z.logicalWidth*l.box*z.scale,imageW=imageH/l.ratio;
+ assert.ok(Math.abs(imageH-660)<1e-8);assert.ok(imageW<=378);assert.ok(imageW>370);assert.equal(cinemaZoom(0,660,l),null);
+ const o={id:"X",cinema_layout:{evidence:"visible_embed_geometry",author:"@Creator",cover_ratio:16/9,media_box_ratio:1.25,header_px:54}};
+ assert.equal(normalizeCinemaLayouts({items:[o]},new Map()).size,0);
+ assert.equal(normalizeCinemaLayouts({items:[o,o]},new Map([["X","known"]])).size,0);
+ assert.equal(normalizeCinemaLayouts({items:{}},new Map()).size,0);
+ assert.equal(normalizeCinemaLayouts({items:[{...o,cinema_layout:{...o.cinema_layout,cover_ratio:1}}]},new Map([["X","known"]])).size,0);
+ assert.equal(normalizeCinemaLayouts({items:[o]},new Map([["X","known"]])).size,1);
+});

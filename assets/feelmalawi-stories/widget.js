@@ -65,6 +65,30 @@
     }
     return out;
   }
+  // Measured presentation metadata (never a media URL). Only exact, currently
+  // accepted public embeds can get the reversible zoom; unknown formats stay intact.
+  function normalizeCinemaLayouts(sidecar,accepted){
+    const out=new Map(),seen=new Set();
+    if(!Array.isArray(sidecar?.items))return out;
+    for(const entry of sidecar.items){
+      if(!entry||seen.has(entry.id)){if(entry)out.delete(entry.id);continue;}seen.add(entry.id);
+      const c=entry.cinema_layout;
+      if(!accepted.has(entry.id)||c?.evidence!=="visible_embed_geometry"||
+        !/^@[A-Za-z0-9._]{1,30}$/.test(c.author||"")||
+        !Number.isFinite(c.cover_ratio)||c.cover_ratio<1.6||c.cover_ratio>2.05||
+        c.media_box_ratio!==1.25||c.header_px!==54)continue;
+      out.set(entry.id,{author:c.author,ratio:c.cover_ratio,box:c.media_box_ratio,header:c.header_px});
+    }
+    return out;
+  }
+  function cinemaZoom(w,h,layout){
+    if(!(w>0&&h>0)||!layout)return null;
+    const logicalWidth=658,logicalHeight=1200;
+    const imageHeight=logicalWidth*layout.box,imageWidth=imageHeight/layout.ratio;
+    const scale=Math.min(w/imageWidth,h/imageHeight,1.3);
+    if(!(scale>0))return null;
+    return {logicalWidth,logicalHeight,scale,x:(w-logicalWidth*scale)/2,y:(h-imageHeight*scale)/2-layout.header*scale};
+  }
   // Same public embed route emitted by Instagram's own embed script. This is
   // used only for the already QA-approved oEmbed permalink; not a media URL.
   function containedEmbedUrl(permalink){
@@ -167,13 +191,15 @@
     // Isolated sizing trial: enlarge the logical provider viewport, then scale
     // the complete iframe. Never crop, inspect or dispatch events into Instagram.
     const compactMode=hybridCatalog?new URL(win.location.href).searchParams.get("fm-gallery-compact"):null;
-    const compactTrial=compactMode==="1"||compactMode==="qa";
-    const compactQA=compactMode==="qa"||compactMode==="control";
+    const maxMode=hybridCatalog?new URL(win.location.href).searchParams.get("fm-gallery-max"):null;
+    const maxTrial=maxMode==="1"||maxMode==="qa";
+    const compactTrial=compactMode==="1"||compactMode==="qa"||maxTrial;
+    const compactQA=compactMode==="qa"||compactMode==="control"||maxMode==="qa";
     const catalogPilot=!standalone&&(hybridCatalog||pilotVersion==="v12"||pilotVersion==="v12-catalog");
     const v12Pilot=!standalone&&(pilotVersion==="v12-legacy"||directPilot||catalogPilot);
     const scrollPilot=!standalone&&(pilotVersion==="v11"||v12Pilot);
     const nativePilot=!standalone&&(pilotVersion==="v10"||scrollPilot);
-    let items=[],previews=new Map(),playback=new Map(),embeds=new Map(),directItems=[],taxonomy, section, active=null, io, observer, signature="", enabled=true, lastRoute="";
+    let items=[],previews=new Map(),playback=new Map(),embeds=new Map(),cinemaLayouts=new Map(),directItems=[],taxonomy, section, active=null, io, observer, signature="", enabled=true, lastRoute="";
     let manual=false, visible=new Map(), gallery=null, galleryMode="videos";
     let catalogRequest=null;
     function reloadCatalogPlayback(){
@@ -231,6 +257,7 @@
       if(providerPermissionTrial)section.setAttribute("data-fm-gallery-autoplay-trial","permission-only");
       if(compactTrial)section.setAttribute("data-fm-gallery-compact","trial");
       if(compactQA)section.setAttribute("data-fm-gallery-compact-qa","mobile-box");
+      if(maxTrial)section.setAttribute("data-fm-gallery-max","trial");
       const toolbar=node("div");toolbar.className="fm-gallery-toolbar";
       const modes=node("div");modes.className="fm-gallery-modes";modes.setAttribute("role","group");modes.setAttribute("aria-label","Media type");
       const videos=node("button","Videos"),photos=node("button","Photos");
@@ -337,6 +364,11 @@
       const count=node("span");count.className="fm-gallery-count fm-gallery-sr-only";count.setAttribute("aria-live","polite");
       const original=originalLink(native[0]||result[0]||{url:"https://www.instagram.com/"},"↗");original.className="fm-gallery-dialog-original";
       top.append(back,count);if(!hybridCatalog)top.append(original);
+      // The author/Instagram remain visible while the user is in enlarged view.
+      // Toggle changes only visual geometry of the same official frame.
+      const cinemaCredit=node("span");cinemaCredit.className="fm-gallery-cinema-credit";cinemaCredit.hidden=true;
+      const cinemaToggle=node("button","Full player");cinemaToggle.type="button";cinemaToggle.className="fm-gallery-cinema-toggle";cinemaToggle.hidden=true;
+      if(maxTrial)top.append(cinemaCredit,cinemaToggle);
       const stage=node("div");stage.className="fm-gallery-stage";
       const railLeft=node("div"),railRight=node("div");for(const rail of [railLeft,railRight]){rail.className="fm-gallery-swipe-rail";rail.setAttribute("aria-hidden","true");}
       const content=node("div");content.className="fm-gallery-dialog-content";
@@ -400,12 +432,32 @@
       function requestScrollUpdate(){if(!scrollFrame)scrollFrame=win.requestAnimationFrame(()=>{scrollFrame=0;scrollUpdate();});}
       if(scrollPilot){stage.addEventListener("scroll",requestScrollUpdate,{passive:true});win.addEventListener("resize",requestScrollUpdate);}
 
-      function fitCompactFrame(host,frame){
+      function fitCompactFrame(host,frame,item){
         if(!compactTrial)return;
-        // Never scale below 75%: preserve readable creator attribution and
-        // reasonable tap targets. For wide containers use the normal layout.
+        // The focus view is a reversible, user-selected enlargement of the
+        // intact frame, not a new video source. For unknown geometry keep fit.
+        const layout=maxTrial?cinemaLayouts.get(item.id):null;
+        let zoom=Boolean(layout);
         const fit=()=>{
           const w=host.clientWidth,h=host.clientHeight;
+          const z=zoom?cinemaZoom(w,h,layout):null;
+          cinemaToggle.hidden=!layout;
+          cinemaCredit.hidden=!layout;
+          if(layout){
+            cinemaCredit.textContent=layout.author+" · Instagram";
+            cinemaToggle.textContent=zoom?"Full player":"Maximise";
+            cinemaToggle.setAttribute("aria-label",zoom?"Restore full Instagram player":"Maximise video view");
+            cinemaToggle.setAttribute("aria-pressed",String(zoom));
+          }
+          if(z){
+            host.setAttribute("data-fm-scaled","true");host.setAttribute("data-fm-cinema-focus","true");
+            frame.style.width=z.logicalWidth+"px";
+            frame.style.height=z.logicalHeight+"px";
+            frame.style.transform="translate("+z.x+"px,"+z.y+"px) scale("+z.scale+")";
+            return;
+          }
+          host.removeAttribute("data-fm-cinema-focus");
+          // Never scale a normal fit view below 75 percent.
           if(!w||!h||w>=658){host.removeAttribute("data-fm-scaled");frame.style.width="";frame.style.height="";frame.style.transform="";return;}
           const logicalWidth=Math.min(658,w/0.75),scale=w/logicalWidth;
           host.setAttribute("data-fm-scaled","true");
@@ -413,13 +465,17 @@
           frame.style.height=h/scale+"px";
           frame.style.transform="scale("+scale+")";
         };
+        const toggle=()=>{if(layout){zoom=!zoom;fit();}};
+        if(layout)cinemaToggle.addEventListener("click",toggle);
         fit();
+        let dispose;
         if(typeof win.ResizeObserver==="function"){
           const resize=new win.ResizeObserver(fit);resize.observe(host);
-          compactCleanup=()=>resize.disconnect();
+          dispose=()=>resize.disconnect();
         }else{
-          win.addEventListener("resize",fit);compactCleanup=()=>win.removeEventListener("resize",fit);
+          win.addEventListener("resize",fit);dispose=()=>win.removeEventListener("resize",fit);
         }
+        compactCleanup=()=>{dispose();cinemaToggle.removeEventListener("click",toggle);cinemaToggle.hidden=true;cinemaCredit.hidden=true;};
       }
       function unload(){
         generation++;mounted=false;attempted=false;attemptedKey=null;
@@ -485,7 +541,7 @@
                   frame.addEventListener("error",failed,{once:true});
                   frame.setAttribute("src",frameUrl);
                   host.append(frame);slot.append(host);
-                  fitCompactFrame(host,frame);
+                  fitCompactFrame(host,frame,item);
                   if(serial!==generation)return;
                   embedTimer=win.setTimeout(()=>{embedTimer=0;if(serial===generation&&!slot.querySelector("iframe"))failed();},15000);
                 }catch(e){failed();}
@@ -851,7 +907,7 @@
         .then(async responses=>{
           if(responses.slice(0,2).some(r=>!r.ok))throw Error("Feed unavailable");
           const [feed,tax]=await Promise.all(responses.slice(0,2).map(r=>r.json()));
-          items=normalizeFeed(feed,tax);taxonomy=tax;previews=normalizePreviews(responses[2],items);playback=normalizePlayback(responses[3],items);embeds=normalizeEmbeds(responses[4],items);
+          items=normalizeFeed(feed,tax);taxonomy=tax;previews=normalizePreviews(responses[2],items);playback=normalizePlayback(responses[3],items);embeds=normalizeEmbeds(responses[4],items);cinemaLayouts=normalizeCinemaLayouts(responses[4],embeds);
           if(directPilot){
             const demo=normalizeDirectDemo(responses[3],tax);directItems=demo.items;
             for(const [id,p] of demo.playback)playback.set(id,p);
@@ -871,7 +927,7 @@
     win.addEventListener("pageshow",()=>{if(taxonomy)requestDraw();});
     if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",initialise,{once:true});else initialise();
   }
-  if(typeof module==="object"&&module.exports)module.exports={normalizeFeed,normalizePreviews,normalizePlayback,normalizeEmbeds,normalizeDirectDemo,containedEmbedUrl,scope,select};
+  if(typeof module==="object"&&module.exports)module.exports={normalizeFeed,normalizePreviews,normalizePlayback,normalizeEmbeds,normalizeCinemaLayouts,cinemaZoom,normalizeDirectDemo,containedEmbedUrl,scope,select};
   else if(global.document)start(global.document,global,{
     allowed:()=>typeof fmExternalMediaAllowed==="function"&&fmExternalMediaAllowed(),
     mount:(slot,url)=>{if(typeof fmWallMountInstagram!=="function")return false;fmWallMountInstagram(slot,url);return Boolean(slot.querySelector(".fm5-ig-host"));},

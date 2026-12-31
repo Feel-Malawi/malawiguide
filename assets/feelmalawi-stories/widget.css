@@ -163,3 +163,12 @@
    relative to physical video, rather than clipping attribution or controls. */
 .fm-gallery-v11[data-fm-gallery-compact="trial"] .fm-gallery-contained[data-fm-scaled="true"] iframe{position:absolute;top:0;left:0;max-width:none!important;transform-origin:top left;margin:0!important}
 .fm-gallery-v11[data-fm-gallery-compact-qa="mobile-box"] .fm-gallery-dialog[data-fm-playback="embed"] .fm-gallery-contained{width:min(378px,calc(100% - 24px));height:min(660px,calc(100% - 56px));bottom:auto}
+
+
+/* Maximum-video trial, only for measured portrait formats. The visible
+   credit and reversible Full player button remain outside the zoomed frame.
+   The same iframe is preserved (no replacement, no fake play target).
+   The real vertical swipe gutters are retained. */
+.fm-gallery-v11[data-fm-gallery-max="trial"] .fm-gallery-cinema-credit{color:#fff;font:500 11px/1.2 system-ui;max-width:calc(100% - 148px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;pointer-events:none}
+.fm-gallery-v11[data-fm-gallery-max="trial"] .fm-gallery-dialog-top .fm-gallery-cinema-toggle{font:600 11px/1.2 system-ui;min-width:82px;min-height:44px;padding:5px 9px;border-radius:20px;white-space:nowrap}
+.fm-gallery-v11[data-fm-gallery-max="trial"] .fm-gallery-cinema-toggle[hidden],.fm-gallery-v11[data-fm-gallery-max="trial"] .fm-gallery-cinema-credit[hidden]{display:none!important}
