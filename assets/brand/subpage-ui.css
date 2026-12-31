@@ -585,3 +585,14 @@ body[data-fm-gm-static] .fm-gm-legacy-page-header[data-fm-gm-empty-header] {disp
  #app .fm-area-v2:not(.area-golden-macro) .fm-destination-archive-lead>.area-hero-copy{padding:26px 20px}
  #app .fm-area-v2:not(.area-golden-macro) .fm-destination-archive-lead>.photo{grid-row:1;aspect-ratio:4/3}
 }
+
+/* Keep the complete cinematic composition and clickable credits inside the available viewport. */
+#app .fm-area-v2:not(.area-golden-macro) .fm-destination-photo-lead{height:calc(100svh - 74px);min-height:580px}
+#app .fm-area-v2:not(.area-golden-macro) .fm-destination-photo-lead>.area-hero-copy{pointer-events:none}
+#app .fm-area-v2:not(.area-golden-macro) .fm-destination-photo-lead>.area-hero-copy>*{pointer-events:auto}
+#app .fm-area-v2:not(.area-golden-macro) .fm-destination-photo-lead>.photo>.credit,
+#app .fm-area-v2:not(.area-golden-macro) .fm-destination-photo-lead>.photo>.credit a{pointer-events:auto!important;color:#fff!important}
+@media(max-width:680px){
+ #app .fm-area-v2:not(.area-golden-macro) .fm-destination-photo-lead{height:calc(100svh - 64px);min-height:530px}
+ #app .fm-area-v2:not(.area-golden-macro) .fm-destination-photo-lead>.area-hero-copy{padding-bottom:68px}
+}
