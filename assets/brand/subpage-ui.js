@@ -290,6 +290,84 @@ function promoteDestinationLead(root,route){
 
 }
 
+// Residual venue guide: a source-first opening, with one already-registered,
+ // clearly labelled documentary image when a distinct useful candidate exists.
+ // Only the explicit 45 residual routes are eligible, never macroarea or Home.
+const residualVenueLeadPolicy=Object.freeze({"restaurant/21-grill-on-hannover":{"mode":"source"},"restaurant/kumbali-country-lodge-restaurant":{"mode":"rights"},"restaurant/the-thyolo-house-restaurant":{"mode":"source"},"restaurant/ryalls-restaurant":{"mode":"source"},"restaurant/ama-khofi":{"mode":"source"},"restaurant/kips-mangochi":{"mode":"source"},"restaurant/orchid-caf-restaurant":{"mode":"source"},"place/makuzi-beach-lodge":{"mode":"archive","file":"assets/images/quality-first/gm-v3-7997007525.webp"},"place/butterfly-space":{"mode":"context","file":"assets/images/optimized-v1/1085d04660533cd8e2763c4538c9173798b2aba07fe0c7c6810730fedf418791-2400.webp"},"place/mayoka-village":{"mode":"context","file":"assets/images/quality-first/area-v4-nkhata-bay-6f104e5004.webp"},"place/mango-drift":{"mode":"context","file":"assets/images/quality-first/likoma-fishermen-gju-2400-85ab6ce33a.webp"},"place/jb-shoreline-villa":{"mode":"source"},"place/luwawa-forest-lodge":{"mode":"context"},"place/lakeshore-romantic-bungalow":{"mode":"source"},"place/ulisa-bay-lodge":{"mode":"context","file":"assets/images/quality-first/likoma-chiponde-fffriendly.webp"},"place/kande-beach":{"mode":"context","file":"assets/images/quality-first/gm-v3-kande-beach.webp"},"place/njaya-lodge":{"mode":"context"},"place/chelinda-camp":{"mode":"archive","file":"assets/images/quality-first/gm-v5-chelinda-campground.webp"},"place/safari-beach-lodge":{"mode":"context","file":"assets/images/quality-first/senga-bay-football-timon-zingg-cd1fa11b.webp"},"place/wheelhouse-marina":{"mode":"context","file":"assets/images/quality-first/area-v4-senga-bay-e07fb0aa5f.webp"},"place/kumbali-country-lodge":{"mode":"rights"},"place/latitude-13":{"mode":"source"},"place/kachenga-bush-camp":{"mode":"context","file":"assets/images/quality-first/macro-v14-41bd7384db7b2c.webp"},"place/bua-river-lodge":{"mode":"context","file":"assets/images/quality-first/gm-v5-bua-river.webp"},"place/rafiki-safari-camp":{"mode":"context"},"place/kumbali-lake-retreat":{"mode":"context"},"place/sunbird-livingstonia-beach":{"mode":"archive","file":"assets/images/quality-first/gm-v3-livingstonia-a.webp"},"place/africa-house-malawi":{"mode":"rights"},"place/kuwona-cottage":{"mode":"context"},"place/dzalanyama-forest-lodge":{"mode":"context","file":"assets/images/quality-first/gm-v5-dzalanyama-skipper.webp"},"place/thawale-lodge":{"mode":"context","file":"assets/images/quality-first/macro-v21-93f10eed9ecc9e.webp"},"place/chawani-bungalow":{"mode":"context","file":"assets/images/quality-first/macro-v16-9ed83510d0090d.webp"},"place/sunbird-nkopola":{"mode":"context"},"place/the-bay-cottage":{"mode":"context","file":"assets/images/quality-first/area-v4-cape-maclear-708452f2a0.webp"},"place/escapes":{"mode":"context","file":"assets/images/quality-first/macro-v22-c593192b39d55c.webp"},"place/sunbird-ku-chawe":{"mode":"archive","file":"assets/images/quality-first/gm-v3-ku-chawe-archive.webp"},"place/protea-hotel-blantyre-ryalls":{"mode":"archive","file":"assets/images/quality-first/gm-v3-ryalls-archive.webp"},"place/the-cabana":{"mode":"context"},"place/norman-carr-cottage":{"mode":"source"},"place/mvuu-camp":{"mode":"context","file":"assets/images/quality-first/gm-uix-mvuu-impala.webp"},"place/africawildtruck-camp-lodge":{"mode":"context","file":"assets/images/quality-first/macro-v23-878abafb6b0cac.webp"},"place/kara-o-mula-country-lodge":{"mode":"context","file":"assets/images/quality-first/macro-v23-2a4e0785abb01b.webp"},"place/zua-safari-lodge":{"mode":"context","file":"assets/images/quality-first/macro-v21-101d5d0167d702.webp"},"place/hill-springs-lodge":{"mode":"context","file":"assets/images/quality-first/macro-v28-14bf4cee9a0a5c.webp"},"place/thangadzi-lodge":{"mode":"rights"}});
+function buildResidualVenueLead(root,route){
+ const policy=residualVenueLeadPolicy[route];
+ if(!policy||isLocked(route,root)||root.querySelector('[data-fm-venue-lead]'))return;
+ const [kind,id]=route.split('/'),article=root.querySelector('.mg7-article'),intro=article?.querySelector(':scope > .mg7-article-intro'),pending=article?.querySelector(':scope > .mg7-article-photo');
+ if(!article||!intro||!pending||pending.querySelector('img[src]'))return;
+ // Resolve actual existing operator and directory links, never synthesize URLs.
+ const mainLinks=[];
+ if(kind==='place'){
+  const primary=article.querySelector('.mg-property-source a[href^="https:"]');
+  const practical=article.querySelector('.mg-stay-practical .tools a[href^="https:"]');
+  if(primary)mainLinks.push(primary);
+  if(practical&&(!primary||practical.href!==primary.href))mainLinks.push(practical);
+ }else{
+  const tools=article.querySelector('.mg7-article-text section .tools');
+  const candidates=[...tools?.querySelectorAll('a[href^="https:"]')||[]].filter(a=>!a.href.includes('google.com/maps'));
+  if(candidates[1])mainLinks.push(candidates[1]);
+  if(candidates[0]&&(!candidates[1]||candidates[0].href!==candidates[1].href))mainLinks.push(candidates[0]);
+ }
+ if(!mainLinks.length){const fallback=pending.querySelector('a[href^="https:"]');if(fallback)mainLinks.push(fallback);}
+ if(!mainLinks.length)return;
+ const wrap=document.createElement('div');wrap.className='fm-venue-lead';wrap.dataset.fmVenueLead=policy.mode;
+ const panel=document.createElement('aside');panel.className='fm-venue-source-panel';
+ const label=document.createElement('h2');label.textContent='Original sources';panel.append(label);
+ const note=document.createElement('p');note.className='fm-venue-status';
+ const status=policy.mode==='archive'?'Archival photographs are not a current view of the facilities.':policy.mode==='context'?'Local scenery and wildlife are documentary context, not photographs of the accommodation.':policy.mode==='rights'?'The source-hosted gallery is separate from editorial imagery. Reuse permission has not been independently verified.':'No verified venue photograph is reproduced in the opening. Use the original source for current details.';
+ note.textContent=id==='orchid-caf-restaurant'?'Older listings report closure. This entry is historical; confirm current status before visiting.':status;panel.append(note);
+ const actions=document.createElement('div');actions.className='fm-venue-source-actions';
+ const seen=new Set();
+ for(const a of mainLinks){
+  if(seen.has(a.href))continue;seen.add(a.href);
+  // Preserve the label and target of the existing source, including specific
+  // directory / archive / chain qualifiers, and existing referral metadata.
+  const link=a.cloneNode(true);link.className='fm-venue-source-link';link.dataset.fmVenueSource='true';actions.append(link);
+ }
+ const map=article.querySelector('.mg-contact-panel a[href*="google.com/maps"],.mg7-article-text a[href*="google.com/maps"]');
+ if(map){const a=map.cloneNode(true);a.className='fm-venue-map-link';a.dataset.fmVenueMap='true';a.textContent='View map ↗';actions.append(a);}
+ panel.append(actions);
+ const references=article.querySelector('[data-fm-original-references]');
+ const gallery=article.querySelector('.fm-gm-exact-section [data-fm-gm-exact]');
+ let figure=null;
+ if(policy.file&&gallery){
+  // The selected photograph must occur exactly once inside this rendered route,
+  // be local and be accompanied by the already-registered licence & author links.
+  const src=routeUrl(policy.file);
+  const hits=[...article.querySelectorAll('img[src]')].filter(img=>new URL(img.src,document.baseURI).href===src);
+  const hit=hits.length===1?hits[0]:null, fig=hit?.closest('figure');
+  const caption=fig?.querySelector('figcaption');
+  if(fig&&gallery.contains(fig)&&caption?.querySelectorAll('a[href^="https:"]').length>=2&&eligibleMedia(hit)){
+   figure=fig;figure.dataset.fmVenueDocumentary='true';hit.loading='eager';hit.fetchPriority='auto';
+  }
+ }
+ pending.hidden=true;pending.setAttribute('aria-hidden','true');
+ intro.before(wrap);wrap.append(intro);
+ if(figure){
+  wrap.dataset.fmVenueVisual='photo';
+  // Reuse the same figure node and gallery viewer; leave its original title,
+  // alt text, attribution and rights untouched. Never clone the photograph.
+  note.remove();intro.append(panel);
+  const visual=document.createElement('section');visual.className='fm-venue-visual';visual.setAttribute('aria-label',policy.mode==='archive'?'Archival photograph':'Local setting');
+  const h=document.createElement('h2');h.textContent=policy.mode==='archive'?'From the archives':'The local setting';visual.append(h);
+  const disclaimer=document.createElement('p');disclaimer.className='fm-venue-documentary-note';disclaimer.textContent=policy.mode==='archive'?'Historic photograph · not a current view of the facilities':'Regional or wildlife context · not a photograph of the accommodation';visual.append(disclaimer);
+  const newGallery=document.createElement('div');newGallery.className='photo-gallery fm-venue-documentary-gallery';newGallery.append(figure);visual.append(newGallery);wrap.append(visual);
+  if(!gallery.querySelector('img'))gallery.closest('.fm-gm-exact-section')?.remove();
+ }else{
+  wrap.dataset.fmVenueVisual='source';
+  wrap.append(panel);
+  if(policy.mode==='source'||policy.mode==='rights'){
+   const address=article.querySelector('.mg-contact-panel dd');
+   if(address){const value=address.cloneNode(true);for(const n of value.querySelectorAll('small'))n.remove();const text=value.textContent.trim();if(text){const loc=document.createElement('p');loc.className='fm-venue-address';loc.textContent=text;panel.append(loc);}}
+  }
+ }
+ if(references){references.classList.add('fm-venue-original-links');wrap.after(references);}
+}
+
 function enhance(root){for(const gallery of root.querySelectorAll(listSelector))enhanceGallery(gallery)}
 
 // Journal article-specific mirror: reuse the already-published static gallery
@@ -461,7 +539,7 @@ if(typeof previous==='function'){
   root.dataset.fmGm=r==='place'?((places||[]).some(p=>p.id===id&&p.cat==='Stays')?'accommodation':'destination'):family[r]||'service';
   if(root.querySelector('.mg7-article')&&!root.querySelector('.mg7-article-photo img'))root.dataset.fmGmPhoto='missing';
   for(const label of root.querySelectorAll('.mg7-article-text .eyebrow'))if(/^CHAPTER\s+\d+$/i.test(label.textContent.trim()))label.dataset.fmGmDecorativeChapter='true';
-  addExactGallery(root,route);promoteDestinationLead(root,route);refinePropertyPhotoSource(root,route);addOriginalPhotoReferences(root,route);stabilizeExperienceCulturePhoto(root,route);enhanceTop10(root,route);enhance(root);syncEditionGallery(root,route);return result;
+  addExactGallery(root,route);promoteDestinationLead(root,route);refinePropertyPhotoSource(root,route);addOriginalPhotoReferences(root,route);buildResidualVenueLead(root,route);stabilizeExperienceCulturePhoto(root,route);enhanceTop10(root,route);enhance(root);syncEditionGallery(root,route);return result;
  };
  // Gallery topic filters rebuild app.innerHTML without the main route renderer.
  // The existing filter listener is kept; only enhance the freshly rendered grid.
