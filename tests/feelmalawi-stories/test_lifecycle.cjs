@@ -25,7 +25,7 @@ class El{
 }
 const fake=(route="#/place/likoma-island",standalone="",initialItems=[{id:"Fake_ONE",url:"https://www.instagram.com/reel/Fake_ONE/",categories:["likoma"]},{id:"Fake_TWO",url:"https://www.instagram.com/reel/Fake_TWO/",categories:["likoma","birds"]}],previews=null,playback=null,nativePilot=false)=>{
  const doc=events({readyState:"complete",hidden:false});
- doc.root=new El("main",doc);doc.body=new El("body",doc);doc.createElement=t=>{const el=new El(t,doc);if(t==="div"){el.clientHeight=600;el.scrollTop=0;el.scrollTo=({top})=>{el.scrollTop=top;el.fire("scroll");};}if(t==="video"){el.paused=true;el.play=()=>{el.paused=false;el.fire("playing");return Promise.resolve()};el.pause=()=>{el.paused=true;el.fire("pause")};el.load=()=>{};}return el;};doc.createTextNode=t=>String(t);doc.getElementById=()=>doc.root;doc.querySelector=()=>doc.root;
+ doc.root=new El("main",doc);doc.body=new El("body",doc);doc.createElement=t=>{const el=new El(t,doc);if(t==="div"){el.clientHeight=600;el.scrollTop=0;el.scrollTo=({top})=>{el.scrollTop=top;el.fire("scroll");};}if(t==="video"){el.paused=true;el.play=()=>{el.paused=false;el.fire("playing");return Promise.resolve()};el.pause=()=>{el.pauseCount=(el.pauseCount||0)+1;el.paused=true;el.fire("pause")};el.load=()=>{el.loadCount=(el.loadCount||0)+1;};}return el;};doc.createTextNode=t=>String(t);doc.getElementById=()=>doc.root;doc.querySelector=()=>doc.root;
  doc.currentScript={src:"https://preview.invalid/assets/feelmalawi-stories/widget.js",dataset:{route:standalone,mount:standalone?"main":""}};
  const fetches=[], mountCalls=[], observers=[];
  let consent=false,reduced=false,desktop=false,playbackFailure=false;
@@ -380,7 +380,7 @@ test("Catalog V12 consumes a refreshed same-origin manifest without replacing ex
  const renewed={...v10Entry,stream_url:"https://media.example.test/renewed.mp4",poster_kind:"first_frame",poster_rights_status:"verified",poster_url:"https://media.example.test/different.jpg"};
  x.setPlayback(v10Registry([renewed]));x.win.fire("online");await x.settle();await x.settle();
  const replacement=root.querySelector("video");
- assert.notEqual(replacement,initial);assert.equal(initial.paused,true);assert.equal(initial.getAttribute("src"),null);
+ assert.equal(replacement,initial);assert.ok(initial.pauseCount>=1);assert.ok(initial.loadCount>=1);
  assert.equal(replacement.getAttribute("src"),renewed.stream_url);
  assert.equal(replacement.paused,false);assert.equal(root.querySelectorAll("video").length,1);
  assert.equal(tile.querySelector("img").getAttribute("src"),item.thumbnail_url);
@@ -435,5 +435,27 @@ test("Public default gallery: exact original covers, preview-only without a rele
  assert.equal(root.querySelector("video"),null);
  assert.equal(root.querySelector(".fm-gallery-dialog").getAttribute("data-fm-playback"),"source");
  assert.equal(x.mountCalls.length,0);
+ x.win.history.back();
+});
+test("Catalog autoplay reuses the same video element across visible sources without accumulating handlers",async()=>{
+ const entries=[v10Entry,{...v10Entry,id:v10Items[1].id,source_url:v10Items[1].url,stream_url:"https://media.example.test/second.mp4"}];
+ const x=fake("#/gallery","",v10Items,null,v10Registry(entries),"production");await x.settle();x.consent(true);
+ const root=x.doc.root,tile=root.querySelector(".fm-gallery-tile").querySelector("button");
+ tile.fire("click");const v=root.querySelector("video"),stage=root.querySelector(".fm-gallery-stage");
+ assert.ok(v);assert.equal(v.defaultMuted,true);assert.equal(v.paused,false);
+ assert.equal(root.querySelector(".fm-gallery-dialog").getAttribute("data-fm-autoplay"),"playing");
+ stage.scrollTop=stage.clientHeight;stage.fire("scroll");await new Promise(r=>setTimeout(r,10));
+ assert.equal(root.querySelector("video"),v);assert.equal(v.getAttribute("src"),entries[1].stream_url);assert.equal(v.paused,false);
+ assert.equal(v.listeners.playing.length,1);assert.equal(v.listeners.error.length,1);assert.equal(v.listeners.click.length,1);
+ x.win.history.back();assert.equal(v.getAttribute("src"),null);assert.equal(v.paused,true);assert.equal(v.listeners.playing.length,0);
+});
+test("A browser autoplay denial keeps the source and explicit retry available",async()=>{
+ const x=fake("#/gallery","",v10Items,null,v10Registry([v10Entry]),"production");await x.settle();x.consent(true);
+ const make=x.doc.createElement;x.doc.createElement=t=>{const el=make(t);if(t==="video"){const normal=el.play;let allowed=false;el.play=()=>allowed?normal():Promise.reject(Object.assign(Error("autoplay denied"),{name:"NotAllowedError"}));el.allowGesture=()=>{allowed=true;};}return el;};
+ x.doc.root.querySelector(".fm-gallery-tile").querySelector("button").fire("click");await x.settle();
+ const root=x.doc.root,v=root.querySelector("video"),dialog=root.querySelector(".fm-gallery-dialog"),play=root.querySelector(".fm-gallery-v10-play");
+ assert.equal(v.getAttribute("src"),v10Entry.stream_url);assert.equal(dialog.getAttribute("data-fm-playback"),"native");
+ assert.equal(dialog.getAttribute("data-fm-autoplay"),"gesture-required");assert.equal(play.hidden,false);
+ v.allowGesture();play.fire("click");await x.settle();assert.equal(dialog.getAttribute("data-fm-autoplay"),"playing");assert.equal(play.hidden,true);
  x.win.history.back();
 });

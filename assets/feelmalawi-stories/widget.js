@@ -225,7 +225,7 @@
       const cards=[];let mode=galleryMode,shown=0,dead=false,current=-1,origin=null,entry=null,scroll=0,generation=0,mounted=false,attempted=false,backPending=false,playerVideo=null,suppressClickUntil=0;
       const native=result; // Keep source-only entries in the same swipe sequence, honestly labelled.
       const capturedFrames=new Map(), failedPosters=new Set();
-      let sourceTimer=0,catalogTimer=0,lastCatalogCheck=0,attemptedKey=null;
+      let sourceTimer=0,catalogTimer=0,lastCatalogCheck=0,attemptedKey=null,reusableVideo=null,videoCleanup=[];
       const posterWindow=new Set();
       const authorized=item=>{const p=playback.get(item.id);return p&&p.expires>Date.now()?p:null;};
       function stopCatalogChecks(){if(catalogTimer)win.clearTimeout(catalogTimer);catalogTimer=0;}
@@ -347,8 +347,12 @@
 
       function unload(){
         generation++;mounted=false;attempted=false;attemptedKey=null;
-        if(playerVideo){const v=playerVideo;playerVideo=null;try{v.pause();v.removeAttribute("src");v.load();}catch(e){}}
-        slot.replaceChildren();dialog.removeAttribute("data-fm-playback");
+        // Preserve the actual HTMLVideoElement across catalog slides. WebKit
+        // remembers interaction per element, not merely per page. Release all
+        // media bytes and per-source handlers before moving to another slide.
+        for(const dispose of videoCleanup.splice(0))dispose();
+        if(playerVideo){const v=playerVideo;playerVideo=null;try{v.pause();v.removeAttribute("src");v.removeAttribute("poster");v.load();}catch(e){}}
+        slot.replaceChildren();dialog.removeAttribute("data-fm-playback");dialog.removeAttribute("data-fm-autoplay");
       }
       function updatePlayer(){
         if(dead||current<0)return;
@@ -406,22 +410,28 @@
           const permission=permissionNow;
           if(!permission||permission.expires<=Date.now()){showSource();return;}
           const serial=++generation;
-          const v=node("video");v.className="fm-gallery-v10-video";
-          v.setAttribute("playsinline","");v.setAttribute("webkit-playsinline","");v.setAttribute("aria-label","Video — "+permission.credit);
-          v.playsInline=true;v.muted=true;v.loop=true;v.preload="metadata";v.controls=false;v.disablePictureInPicture=true;
+          const v=catalogPilot?(reusableVideo||(reusableVideo=node("video"))):node("video");v.className="fm-gallery-v10-video";
+          v.setAttribute("playsinline","");v.setAttribute("webkit-playsinline","");v.setAttribute("muted","");v.setAttribute("aria-label","Video — "+permission.credit);
+          v.playsInline=true;v.defaultMuted=true;v.muted=true;v.loop=true;v.preload="metadata";v.controls=false;v.disablePictureInPicture=true;
+          const listen=(type,fn,opts)=>{v.addEventListener(type,fn,opts);videoCleanup.push(()=>v.removeEventListener(type,fn,opts));};
           if(v12Pilot){const p=preview(item);if(p)v.poster=p.url;if(!catalogPilot&&permission.captureFirstFrame)v.crossOrigin="anonymous";}
           else if(item.thumbnail_url&&(!item.preview_expires||item.preview_expires>Date.now()))v.poster=item.thumbnail_url;
           const play=node("button","▶");play.type="button";play.className="fm-gallery-v10-play";play.setAttribute("aria-label","Play video");
           const mute=node("button","🔇");mute.type="button";mute.className="fm-gallery-v10-mute";mute.setAttribute("aria-label","Unmute video");
           const credit=node("a",permission.credit+" · "+permission.license);credit.href=permission.proof;credit.target="_blank";credit.rel="noopener noreferrer";credit.className="fm-gallery-v10-credit";credit.setAttribute("aria-label","Video credit and license: "+permission.credit);
           const valid=()=>!dead&&current>=0&&serial===generation&&playerVideo===v;
-          const playNow=()=>{if(!valid()||(v12Pilot&&(!mediaAllowed()||permission.expires<=Date.now())))return;try{Promise.resolve(v.play()).catch(()=>{if(valid())play.hidden=false;});}catch(e){play.hidden=false;}};
+          const rejected=err=>{if(!valid())return;play.hidden=false;dialog.setAttribute("data-fm-autoplay",err?.name==="NotAllowedError"?"gesture-required":"play-error");};
+          // The first play is synchronous with the tile tap when possible.
+          // Reusing the element preserves WebKit's per-element interaction.
+          // A genuine device autoplay restriction gets an explicit retry, not
+          // an "unavailable source" verdict or a hidden synthetic click.
+          const playNow=()=>{if(!valid()||(v12Pilot&&(!mediaAllowed()||permission.expires<=Date.now())))return;dialog.setAttribute("data-fm-autoplay","starting");try{Promise.resolve(v.play()).catch(rejected);}catch(e){rejected(e);}};
           const toggle=()=>{if(!valid()||Date.now()<suppressClickUntil)return;if(v.paused)playNow();else v.pause();};
-          v.addEventListener("playing",()=>{if(valid())play.hidden=true;});v.addEventListener("pause",()=>{if(valid())play.hidden=false;});
+          listen("playing",()=>{if(valid()){play.hidden=true;dialog.setAttribute("data-fm-autoplay","playing");}});listen("pause",()=>{if(valid()){play.hidden=false;dialog.setAttribute("data-fm-autoplay","paused");}});
           if(v12Pilot&&!catalogPilot&&permission.captureFirstFrame&&!(permission.firstFrame&&permission.firstFrameExpires>Date.now())&&!capturedFrames.has(item.id)){
             // Capture only the active authorized stream at t=0, in memory, never
             // prefetch another video or upload an image. CORS failure is harmless.
-            v.addEventListener("loadeddata",()=>{
+            listen("loadeddata",()=>{
               if(!valid()||!mediaAllowed()||v.currentTime!==0||!v.videoWidth||!v.videoHeight)return;
               try{const canvas=node("canvas"),ratio=Math.min(1,720/v.videoWidth);canvas.width=Math.round(v.videoWidth*ratio);canvas.height=Math.round(v.videoHeight*ratio);
                 canvas.getContext("2d").drawImage(v,0,0,canvas.width,canvas.height);
@@ -430,12 +440,12 @@
               }catch(e){}
             },{once:true});
           }
-          v.addEventListener("error",()=>{if(valid()){const failedKey=attemptedKey;unload();attempted=true;attemptedKey=failedKey;showSource();if(catalogPilot)checkCatalog();}});
-          play.addEventListener("click",playNow);v.addEventListener("click",toggle);
+          listen("error",()=>{if(valid()&&(!v.currentSrc||v.currentSrc===permission.url)){const failedKey=attemptedKey;unload();attempted=true;attemptedKey=failedKey;showSource();if(catalogPilot)checkCatalog();}});
+          play.addEventListener("click",playNow);listen("click",toggle);
           mute.addEventListener("click",()=>{if(!valid())return;v.muted=!v.muted;mute.textContent=v.muted?"🔇":"🔊";mute.setAttribute("aria-label",v.muted?"Unmute video":"Mute video");});
           playerVideo=v;slot.replaceChildren(...(directPilot?[v,play,credit]:[v,play,mute,credit]));mounted=true;dialog.setAttribute("data-fm-playback","native");
           v.setAttribute("src",permission.url);
-          if(autoAllowed())playNow();return;
+          if(autoAllowed())playNow();else dialog.setAttribute("data-fm-autoplay","manual");return;
         }
         if(item.embed_mode==="link_only"){showSource();return;}
         const serial=++generation;
