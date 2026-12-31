@@ -77,3 +77,22 @@ Data Saver, revoked consent, hidden document and leaving the gallery suppress/un
 the preview. Browser/OS focus behavior is variable and iPhone may not signal focus;
 do not promote the experiment without actual physical-device one-tap evidence.
 No new stream, no automatic Play command, and no catalog or thumbnail changes.
+
+## Integrated One Tap — staged rollout
+
+After the owner confirmed the separate Direct Play panel on a physical iPhone,
+the opt-in route `fm-gallery-max=1&fm-gallery-one-tap=1` extends the same genuine
+provider interaction to eligible gallery tiles. Gallery still opens as a wall,
+with the original order, records and covers; only a visible eligible card's
+surface temporarily becomes the official iframe. At most six nearby visible
+frames can exist, with consent and no reduced-motion/Data Saver restriction;
+all other cards remain normal previews. The frame focus signal is not proof of
+Play, and the same connected frame is enlarged after a 700 ms delay without
+changing its source or parent. A manual expand control is available if focus
+does not transfer; only the real provider control starts audio/video. The
+existing scrolling player takes over when the user advances to the next slide.
+The previous MAX CINEMA and single-tile test routes are unchanged. No source
+acquisition, video download, additional thumbnail or audio manipulation. The
+new integrated route requires fresh physical iPhone validation before it can
+replace the stable default. The prior owner's iPhone confirmation applies to
+the feasibility panel only.

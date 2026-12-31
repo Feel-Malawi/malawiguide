@@ -697,3 +697,41 @@ test("Direct Play panel is absent from ordinary and MAX CINEMA routes; revoking 
  assert.equal(x.doc.root.querySelectorAll("iframe").length,1);
  x.consent(false);assert.equal(x.doc.root.querySelectorAll("iframe").length,0);assert.equal(panel.hidden,true);
 });
+
+test("Integrated One Tap preserves the original wall and the actual focused iframe on player entry, then releases it on scroll",async()=>{
+ const data={evidence:"visible_embed_geometry",author:"@Creator",cover_ratio:16/9,media_box_ratio:1.25,header_px:54};
+ const x=fake("#/gallery","",v10Items,null,v10Registry([]),"v12-embed&fm-gallery-max=1&fm-gallery-one-tap=1",embedFixture([{...embedRecord(v10Items[0]),cinema_layout:data},embedRecord(v10Items[1])]));
+ await x.settle();
+ const root=x.doc.root,dialog=root.querySelector(".fm-gallery-dialog"),tiles=root.querySelectorAll(".fm-gallery-tile");
+ assert.equal(tiles.length,v10Items.length);assert.equal(dialog.hidden,true);assert.equal(root.querySelector(".fm-directtap-panel"),null);
+ assert.equal(root.querySelectorAll("iframe").length,0);
+ const old=x.doc.createElement;x.doc.createElement=t=>{const el=old(t);if(t==="div"){el.clientWidth=378;el.clientHeight=660;}return el;};
+ for(const a of tiles)a.getBoundingClientRect=()=>({left:20,top:100,width:125,height:220});
+ x.consent(true);x.observers.forEach(o=>o.cb(tiles.map(target=>({target,isIntersecting:true,intersectionRatio:1}))));
+ const hosts=root.querySelectorAll(".fm-direct-live-host"),frame=hosts[0].querySelector("iframe"),src=frame.getAttribute("src");
+ assert.equal(hosts.length,2);assert.equal(dialog.hidden,true);assert.equal(x.mountCalls.length,2);
+ x.doc.activeElement=frame;x.win.fire("blur");await new Promise(r=>setTimeout(r,760));
+ assert.equal(dialog.hidden,false);assert.equal(dialog.getAttribute("data-fm-direct-entry"),"retained");assert.equal(dialog.getAttribute("data-fm-direct-signal"),"frame-focus");
+ assert.equal(root.querySelectorAll("iframe").length,1);assert.equal(root.querySelector("iframe"),frame);assert.equal(frame.getAttribute("src"),src);assert.equal(frame.parent,hosts[0]);
+ assert.equal(hosts[0].getAttribute("data-fm-direct-live"),"cinema");assert.equal(x.mountCalls.length,2);
+ root.querySelector(".fm-gallery-cinema-toggle").fire("click");assert.equal(root.querySelector("iframe"),frame);
+ const stage=root.querySelector(".fm-gallery-stage");stage.scrollTop=stage.clientHeight;stage.fire("scroll");await new Promise(r=>setTimeout(r,20));
+ assert.equal(root.querySelectorAll(".fm-direct-live-host").length,0);assert.notEqual(root.querySelector("iframe"),frame);
+ x.win.history.back();assert.equal(dialog.hidden,true);assert.equal(root.querySelectorAll(".fm-gallery-tile").length,tiles.length);
+ x.consent(false);assert.equal(root.querySelectorAll("iframe").length,0);
+});
+
+test("Integrated wall loads at most six visible approved embeds and removes offscreen frames",async()=>{
+ const items=Array.from({length:9},(_,i)=>({id:"Fake_"+String(i).padStart(3,"0"),url:"https://www.instagram.com/reel/Fake_"+String(i).padStart(3,"0")+"/",categories:["birds"]}));
+ const x=fake("#/gallery","",items,null,v10Registry([]),"v12-embed&fm-gallery-max=1&fm-gallery-one-tap=1",embedFixture(items.slice(0,8).map(embedRecord)));await x.settle();x.consent(true);
+ const root=x.doc.root,tiles=root.querySelectorAll(".fm-gallery-tile");
+ for(const a of tiles)a.getBoundingClientRect=()=>({left:20,top:100,width:125,height:220});
+ x.observers.forEach(o=>o.cb(tiles.map(target=>({target,isIntersecting:true,intersectionRatio:1}))));
+ assert.equal(root.querySelectorAll("iframe").length,6);
+ x.doc.activeElement=root.querySelector("iframe");
+ x.observers.forEach(o=>o.cb(tiles.map(target=>({target,isIntersecting:false,intersectionRatio:0}))));
+ assert.equal(root.querySelectorAll("iframe").length,0);
+ x.observers.forEach(o=>o.cb([{target:tiles[8],isIntersecting:true,intersectionRatio:1}]));
+ assert.equal(root.querySelectorAll("iframe").length,0);
+ x.consent(false);
+});
