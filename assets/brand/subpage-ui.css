@@ -564,3 +564,24 @@ body[data-fm-gm-static] .fm-gm-legacy-page-header[data-fm-gm-empty-header] {disp
 #app[data-fm-gm] .fm-gm-top10-card figcaption a{color:inherit}
 #app[data-fm-gm] .fm-gm-top10-card > a{flex:1;min-height:180px}
 #app[data-fm-gm] .fm-gm-top10-card .mg101-big{display:none}
+
+/* Exact destination imagery only: keep existing macroarea lock and original photo attribution. */
+#app .fm-area-v2:not(.area-golden-macro) .fm-destination-photo-lead>.photo>img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+#app .fm-area-v2:not(.area-golden-macro) .fm-destination-photo-lead>.photo{z-index:0;background:#315747}
+#app .fm-area-v2:not(.area-golden-macro) .fm-destination-photo-lead::after{display:none}
+#app .fm-area-v2:not(.area-golden-macro) .fm-destination-photo-lead>.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,29,25,.1) 0%,transparent 34%,rgba(7,29,25,.83) 100%);pointer-events:none;z-index:1}
+#app .fm-area-v2:not(.area-golden-macro) .fm-destination-photo-lead>.area-hero-copy{position:relative;z-index:1;padding-bottom:clamp(70px,8vw,108px)}
+#app .fm-area-v2:not(.area-golden-macro) .fm-destination-photo-lead>.photo>.credit{bottom:0!important;top:auto!important;z-index:2!important}
+#app .fm-area-v2:not(.area-golden-macro) .fm-destination-photo-lead .area-hero-copy h1{overflow-wrap:normal;word-break:normal;font-size:clamp(50px,8vw,115px)}
+#app .fm-area-v2:not(.area-golden-macro) .fm-destination-archive-lead{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center;height:auto;min-height:0;max-height:none;isolation:isolate;}
+#app .fm-area-v2:not(.area-golden-macro) .fm-destination-archive-lead::after{display:none}
+#app .fm-area-v2:not(.area-golden-macro) .fm-destination-archive-lead>.area-hero-copy{max-width:none;padding:clamp(28px,5vw,75px);box-sizing:border-box}
+#app .fm-area-v2:not(.area-golden-macro) .fm-destination-archive-lead h1{font-size:clamp(44px,6.8vw,100px);overflow-wrap:normal;word-break:normal}
+#app .fm-area-v2:not(.area-golden-macro) .fm-destination-archive-lead>.photo{position:relative;inset:auto;z-index:0;width:100%;height:auto;aspect-ratio:4/3;max-height:none;margin:0;align-self:stretch}
+#app .fm-area-v2:not(.area-golden-macro) .fm-destination-archive-lead>.photo>img{width:100%;height:100%;object-fit:contain;background:#203d32}
+@media(max-width:680px){
+ #app .fm-area-v2:not(.area-golden-macro) .fm-destination-photo-lead>.area-hero-copy{padding-bottom:85px}
+ #app .fm-area-v2:not(.area-golden-macro) .fm-destination-archive-lead{grid-template-columns:1fr}
+ #app .fm-area-v2:not(.area-golden-macro) .fm-destination-archive-lead>.area-hero-copy{padding:26px 20px}
+ #app .fm-area-v2:not(.area-golden-macro) .fm-destination-archive-lead>.photo{grid-row:1;aspect-ratio:4/3}
+}

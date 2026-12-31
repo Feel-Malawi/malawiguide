@@ -253,6 +253,43 @@ function enhanceTop10(root,route){
  });
 }
 
+// Destination-only recovery: move already released, exact-location figures (never clone).
+// Macroareas and existing photographic heroes remain locked.
+const destinationLeadFiles=Object.freeze({
+ 'place/elephant-marsh':'elephant-marsh-2024-canoe-cc-by-4.webp',
+ 'place/mwabvi-wildlife-reserve':'mwabvi-forest-2018-kakna-cc-by-sa.jpg',
+ 'place/dedza-pottery':'dedza-pottery-coffee-service-2009-cc-by-3.jpg'
+});
+function promoteDestinationLead(root,route){
+ const file=destinationLeadFiles[route];
+ if(!file||isLocked(route,root))return;
+ const hero=root.querySelector('.fm-area-v2:not(.area-golden-macro) > .area-hero');
+ const copy=hero?.querySelector('.area-hero-copy');
+ if(!hero||!copy||hero.querySelector('img')||hero.dataset.fmDestinationLead)return;
+ const candidates=[...root.querySelectorAll('figure img[src]')].filter(img=>new URL(img.src,document.baseURI).pathname.endsWith('/'+file));
+ if(candidates.length!==1)return;
+ const img=candidates[0],figure=img.closest('figure'),caption=figure?.querySelector('figcaption');
+ if(!figure||!caption||caption.querySelectorAll('a[href^="https:"]').length<2||!eligibleMedia(img))return;
+ const gallery=figure.parentElement,section=gallery.closest('.fm-gm-exact-section');
+ // Documentary ceramics deserve an editorial split, not a crop implying a destination landscape.
+ const archival=route==='place/dedza-pottery';
+ hero.dataset.fmDestinationLead=archival?'archive':'photo';
+ figure.dataset.fmOriginalPlacement=figure.getAttribute('data-placement')||'supplementary-gallery';
+ figure.dataset.placement=route+'/article-hero';
+ figure.classList.add('photo');figure.classList.remove('fm-gm-tile');
+ img.loading='eager';img.fetchPriority='high';
+ caption.classList.add('credit');
+ caption.style.cssText='position:absolute;bottom:0;left:0;right:0;z-index:5;margin:0;padding:5px 10px;background:rgba(7,29,25,.89);font-size:10px;line-height:1.35;color:white;opacity:1;pointer-events:auto;';
+ for(const a of caption.querySelectorAll('a')){a.style.color='white';a.style.textDecoration='underline';}
+ if(archival){hero.classList.add('fm-destination-archive-lead');hero.append(figure);}
+ else{hero.prepend(figure);hero.classList.add('fm-destination-photo-lead');}
+ if(section&&!gallery.querySelector('img'))section.remove();
+ else if(gallery.matches('div,article')&&!gallery.querySelector('img,a,p,h2,h3,button')&&!gallery.textContent.trim())gallery.remove();
+ // On transport failure preserve title/settings and the actual source attribution.
+ img.addEventListener('error',()=>{hero.dataset.fmDestinationLead='unavailable';},{once:true});
+
+}
+
 function enhance(root){for(const gallery of root.querySelectorAll(listSelector))enhanceGallery(gallery)}
 
 // Journal article-specific mirror: reuse the already-published static gallery
@@ -424,7 +461,7 @@ if(typeof previous==='function'){
   root.dataset.fmGm=r==='place'?((places||[]).some(p=>p.id===id&&p.cat==='Stays')?'accommodation':'destination'):family[r]||'service';
   if(root.querySelector('.mg7-article')&&!root.querySelector('.mg7-article-photo img'))root.dataset.fmGmPhoto='missing';
   for(const label of root.querySelectorAll('.mg7-article-text .eyebrow'))if(/^CHAPTER\s+\d+$/i.test(label.textContent.trim()))label.dataset.fmGmDecorativeChapter='true';
-  addExactGallery(root,route);refinePropertyPhotoSource(root,route);addOriginalPhotoReferences(root,route);stabilizeExperienceCulturePhoto(root,route);enhanceTop10(root,route);enhance(root);syncEditionGallery(root,route);return result;
+  addExactGallery(root,route);promoteDestinationLead(root,route);refinePropertyPhotoSource(root,route);addOriginalPhotoReferences(root,route);stabilizeExperienceCulturePhoto(root,route);enhanceTop10(root,route);enhance(root);syncEditionGallery(root,route);return result;
  };
  // Gallery topic filters rebuild app.innerHTML without the main route renderer.
  // The existing filter listener is kept; only enhance the freshly rendered grid.
