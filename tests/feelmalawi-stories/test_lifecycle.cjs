@@ -563,14 +563,16 @@ test("Permission experiment respects reduced motion and manual load never delega
  assert.equal(root.querySelector(".fm-gallery-dialog").getAttribute("data-fm-autoplay"),"provider-controlled");x.win.history.back();
 });
 
-test("Direct feed opens first eligible iframe before any Play tap, covers all 24 positions, leaves previews intact, and returns to wall once",async()=>{
+test("Legacy feed link opens the intact 24-card wall first; tile tap loads the active iframe eagerly and scrolls, Back restores the wall",async()=>{
  const items=Array.from({length:24},(_,i)=>({id:"Feed_"+i,url:"https://www.instagram.com/reel/Feed_"+i+"/",categories:["birds"],title:"Feed "+i,thumbnail_url:"https://scontent.cdninstagram.com/"+i+".jpg"}));
  const registry=embedFixture(items.map((item,i)=>i<12?embedRecord(item):{...embedRecord(item),status:"provider_link_only"}));
  const x=fake("#/gallery","",items,null,v10Registry([]),"v12-embed&fm-gallery-feed=1",registry);await x.settle();
  const root=x.doc.root,dialog=root.querySelector(".fm-gallery-dialog"),stage=root.querySelector(".fm-gallery-stage");
- assert.equal(root.querySelector(".fm-video-gallery").getAttribute("data-fm-gallery-entry"),"direct-feed-one-tap");
+ assert.equal(root.querySelector(".fm-video-gallery").getAttribute("data-fm-gallery-entry"),null);
  assert.equal(dialog.hidden,true);assert.equal(x.mountCalls.length,0);assert.equal(root.querySelectorAll(".fm-gallery-tile").length,24);
  x.consent(true);await x.settle();
+ assert.equal(dialog.hidden,true);assert.equal(x.mountCalls.length,0);assert.equal(root.querySelectorAll("iframe").length,0);
+ root.querySelector(".fm-gallery-tile").querySelector("button").fire("click");await x.settle();
  assert.equal(dialog.hidden,false);assert.equal(dialog.getAttribute("data-fm-history"),"registered");assert.equal(stage.scrollTop,0);
  for(let i=0;i<24;i++){
    if(i){stage.scrollTop=i*stage.clientHeight;stage.fire("scroll");await new Promise(r=>setTimeout(r,5));}
@@ -585,7 +587,7 @@ test("Direct feed opens first eligible iframe before any Play tap, covers all 24
  // The user can still explicitly choose a card from the restored wall.
  root.querySelector(".fm-gallery-tile").querySelector("button").fire("click");await x.settle();assert.equal(dialog.hidden,false);x.win.history.back();
 });
-test("Direct feed obeys reduced-motion and Data Saver, does not auto-open a preview-only category, and never enables permission experiment",async()=>{
+test("Legacy feed link stays wall-first with reduced-motion, Data Saver, preview-only categories and the previous combined trial link",async()=>{
  const registry=embedFixture([embedRecord(v10Items[0])]);
  const reduced=fake("#/gallery","",v10Items,null,v10Registry([]),"v12-embed&fm-gallery-feed=1&fm-gallery-autoplay=1",registry);
  await reduced.settle();reduced.reduced(true);reduced.consent(true);await reduced.settle();
