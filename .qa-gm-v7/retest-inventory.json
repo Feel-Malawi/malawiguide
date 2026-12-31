@@ -295,9 +295,10 @@
     "i": 40,
     "route": "#/place/mvuu-camp",
     "title": "Mvuu Camp",
-    "group": "contextual_venue",
-    "mode": "context",
-    "file": "assets/images/quality-first/gm-uix-mvuu-impala.webp"
+    "group": "archival_venue",
+    "protected": true,
+    "existingHero": "Mvuu_Camp_Reception_",
+    "archiveTitle": "2014"
   },
   {
     "i": 41,
