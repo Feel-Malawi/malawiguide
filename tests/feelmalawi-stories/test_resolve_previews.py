@@ -5,7 +5,7 @@ r=importlib.util.module_from_spec(s);s.loader.exec_module(r)
 class ResolverTest(unittest.TestCase):
     def setUp(self):
         self.now=dt.datetime(2026,12,30,tzinfo=r.UTC);self.expiry=self.now+dt.timedelta(days=4)
-        self.key=sorted(r.PILOT_IDS)[0];self.source='https://www.instagram.com/reel/'+self.key+'/'
+        self.key="De9L58jRu2w";self.source='https://www.instagram.com/reel/'+self.key+'/'
         self.cover='https://scontent.cdninstagram.com/example.jpg?oe='+format(int(self.expiry.timestamp()),'x')
         self.body=f'<meta property="og:url" content="{self.source}"><meta property="og:image" content="{self.cover}"><meta property="og:title" content="Creator on Instagram: Example">'
         self.feed={'source':'feelmalawi','schema_version':1,'items':[{'id':self.key,'url':self.source}]}
@@ -23,11 +23,13 @@ class ResolverTest(unittest.TestCase):
         prev={'items':[x]}
         out,sts=r.resolve(self.feed,prev,fetch=lambda i:self.fail('unnecessary network'),now=self.now)
         self.assertEqual(out['items'],[x]);self.assertEqual(sts[0][1],'fresh')
-    def test_hold_outside_pilot(self):
+    def test_bounded_all_catalog(self):
         self.feed['items'].append({'id':'NewReel','url':'https://www.instagram.com/reel/NewReel/'})
         x=r.cover_from_html(self.source,self.key,self.body,self.now)
-        out,_=r.resolve(self.feed,fetch=lambda i:x,now=self.now)
-        self.assertEqual(len(out['items']),1)
+        out,sts=r.resolve(self.feed,fetch=lambda i:{**x,'id':i['id'],'source_url':i['url']},now=self.now)
+        self.assertEqual(len(out['items']),2)
+        out,sts=r.resolve(self.feed,fetch=lambda i:x,now=self.now,max_requests=1)
+        self.assertEqual(len(out['items']),1);self.assertEqual(sts[-1][1],'budget_deferred')
     def test_expired_fallback(self):
         x=r.cover_from_html(self.source,self.key,self.body,self.now)
         def fail(i):raise OSError()

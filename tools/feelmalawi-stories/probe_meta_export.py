@@ -19,6 +19,7 @@ SAVED = {"saved_posts.json", "saved_collections.json"}
 STORY_RE = re.compile(r"^(?:stories|story_highlights|highlights|stories_archive|archived_stories|story_archive)(?:_\d+)?\.json$", re.I)
 IG_PATH = re.compile(r"^/(p|reel|reels|tv)/([A-Za-z0-9_-]{3,64})/?$")
 HOSTS = {"instagram.com", "www.instagram.com"}
+HANDLE = re.compile(r"^[A-Za-z0-9._]{1,30}$")
 URL_FIELDS = {"href", "url", "permalink", "link", "value", "original_url", "original_post_url", "reshared_post_url"}
 
 def canonical_url(value):
@@ -135,6 +136,38 @@ def saved_link(row):
         return None
     return next(iter(links))
 
+def modern_owner_pairs(payload, is_collections):
+    """Only exact URL + direct owner username in observed Meta nested rows.
+    No captions, owner profile links, hashtags or inferred usernames.
+    Conflicts are kept as negative evidence, not silently resolved.
+    """
+    if not isinstance(payload,list):
+        return []
+    rows=[]
+    for row in payload:
+        fields=row.get("label_values") if isinstance(row,dict) else None
+        if not isinstance(fields,list): continue
+        if is_collections:
+            for block in fields:
+                if isinstance(block,dict) and block.get("title") in ("Contenuti multimediali","Media") and isinstance(block.get("dict"),list):
+                    rows.extend(x.get("dict") for x in block["dict"] if isinstance(x,dict) and isinstance(x.get("dict"),list))
+        else: rows.append(fields)
+    result=[]
+    for fields in rows:
+        links={canonical_url(x.get("href")) for x in fields if isinstance(x,dict) and x.get("label")=="URL"}
+        links.discard(None)
+        if len(links)!=1: continue
+        owners=[]
+        for field in fields:
+            if not isinstance(field,dict) or field.get("title") not in ("Titolare","Owner") or not isinstance(field.get("dict"),list): continue
+            for owner in field["dict"]:
+                if not isinstance(owner,dict) or not isinstance(owner.get("dict"),list): continue
+                for v in owner["dict"]:
+                    if isinstance(v,dict) and v.get("label") in ("Nome utente","Username") and isinstance(v.get("value"),str) and HANDLE.fullmatch(v["value"]):
+                        owners.append(v["value"].lower())
+        result.append((next(iter(links)),set(owners)))
+    return result
+
 def old_collection_rows(payload):
     """Documented older ordered schema only; unknown schemas remain unassigned."""
     if not isinstance(payload,dict) or not isinstance(payload.get("saved_saved_collections"),list):
@@ -184,7 +217,15 @@ def modern_collection_rows(payload):
 
 def probe(source, taxonomy):
     known={x["label"].casefold():x["id"] for x in taxonomy["categories"]}
+    # Meta Saved collections on 30 Dec used the explicit MA/ namespace for
+    # macroareas. Resolve only exact taxonomy matches, never infer a destination
+    # from captions or arbitrary prefixes, and never broaden a held route.
+    held=set(taxonomy.get("held_routes",[]))
+    for c in taxonomy["categories"]:
+        if c.get("group")=="macroarea":
+            known["ma/"+c["label"].casefold()]=c["id"]
     candidates={}
+    owner_evidence={}
     files=[]
     for name,raw in load_files(source):
         payload=json.loads(raw)
@@ -207,6 +248,9 @@ def probe(source, taxonomy):
         else:
             info["schema"]="story_metadata_discovery_only"
             mapped=[(None,u) for u in code_links(payload)]
+        if base in SAVED:
+            for link,handles in modern_owner_pairs(payload,base=="saved_collections.json"):
+                owner_evidence.setdefault(shortcode(link),{}).setdefault(base,set()).update(handles)
         info["distinct_post_link_candidates"]=len({shortcode(u) for _,u in mapped})
         files.append(info)
         for label,url in mapped:
@@ -222,6 +266,17 @@ def probe(source, taxonomy):
                     rec["candidate_category_ids"].append(cat)
                 if info["schema"]=="meta_nested_label_values" and cat not in rec["confirmed_collection_ids"]:
                     rec["confirmed_collection_ids"].append(cat)
+    for key,rec in candidates.items():
+        evidence=owner_evidence.get(key,{})
+        posts=evidence.get("saved_posts.json",set())
+        collections=evidence.get("saved_collections.json",set())
+        if len(posts)==1 and posts==collections:
+            rec["creator_handle"]=next(iter(posts))
+            rec["creator_state"]="VERIFIED_SAVED_EXPORT_OWNER"
+        elif len(posts|collections)>1:
+            rec["creator_state"]="CONFLICTING_OWNER"
+        else:
+            rec["creator_state"]="OWNER_NOT_CROSSCHECKED"
     return {
         "mode":"offline_probe_review_only",
         "source_identity":"OPERATOR_MUST_VERIFY_FEEL_MALAWI_ACCOUNT",

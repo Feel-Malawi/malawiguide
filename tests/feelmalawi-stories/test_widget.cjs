@@ -2,8 +2,8 @@ const assert=require("node:assert/strict"), {test}=require("node:test");
 const {normalizeFeed,scope,select}=require("../../assets/feelmalawi-stories/widget.js");
 const tax=require("../../assets/feelmalawi-stories/taxonomy.json");
 const valid={schema_version:1,source:"feelmalawi",items:[{id:"Fake_TEST",url:"https://www.instagram.com/reel/Fake_TEST/",categories:["likoma","birds"]}]};
-test("26 exact categories",()=>assert.equal(tax.categories.length,26));
-test("gallery all 26",()=>assert.equal(scope("#/gallery",tax).length,26));
+test("28 exact categories",()=>assert.equal(tax.categories.length,28));
+test("gallery all 28",()=>assert.equal(scope("#/gallery",tax).length,28));
 test("gallery filter",()=>assert.deepEqual(scope("#/gallery/birds",tax),["birds"]));
 test("macro route",()=>assert.deepEqual(scope("#/place/likoma-island",tax),["likoma"]));
 test("wildlife page",()=>assert.deepEqual(scope("wildlife.html",tax),["big-five","birds","wildlife","underwater"]));
@@ -23,3 +23,5 @@ test("held route blocked",()=>{
  assert.deepEqual(scope("#/place/cape-maclear",tax),[]);
  assert.throws(()=>normalizeFeed({...valid,items:[{...valid.items[0],routes:["#/place/cape-maclear"]}]},tax));
 });
+
+test("catalog-only clip not injected into geographic pages",()=>{const f=normalizeFeed({...valid,items:[{...valid.items[0],gallery_only:true,title:"Florida"}]},tax);assert.equal(f[0].title,"Florida");assert.equal(select(f,["birds"],"#/gallery/birds",tax).length,1);assert.equal(select(f,["birds"],"wildlife.html",tax).length,0);});

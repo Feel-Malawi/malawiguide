@@ -22,6 +22,8 @@
       if(!["native","link_only"].includes(mode))throw Error("Invalid embed mode");
       const normalized={id:item.id,url:item.url,categories:[...new Set(item.categories)],routes:[...new Set(assigned)]};
       if(mode==="link_only")normalized.embed_mode=mode;
+      if(typeof item.title==="string"&&item.title.trim()&&item.title.length<=140)normalized.title=item.title.trim();
+      if(item.gallery_only===true)normalized.gallery_only=true;
       // Optional source-provided thumbnail only; never derive, scrape or copy a thumbnail.
       if(typeof item.thumbnail_url==="string"){
         try{const u=new URL(item.thumbnail_url);if(u.protocol==="https:"&&!u.port&&!u.username&&!u.password&&/(^|\.)(cdninstagram\.com|fbcdn\.net)$/i.test(u.hostname))normalized.thumbnail_url=u.href;}catch(e){}
@@ -116,7 +118,7 @@
   const select=(items,ids,route="",taxonomy={})=>{
     if((taxonomy.held_routes||[]).includes(route))return [];
     const trusted=(taxonomy.reviewable_context_routes||[]).includes(route);
-    return items.filter(i=>i.categories.some(c=>ids.includes(c))||(trusted&&i.routes?.includes(route)));
+    return items.filter(i=>(!i.gallery_only||!route||route==="#/gallery"||route.startsWith("#/gallery/"))&&(i.categories.some(c=>ids.includes(c))||(trusted&&i.routes?.includes(route))));
   };
 
   function start(document, win, hooks) {

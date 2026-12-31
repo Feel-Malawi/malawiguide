@@ -41,9 +41,9 @@ def project(report, review, taxonomy, previous=None):
 
 def project_saved(report, taxonomy, previous=None, suppressed_ids=()):
     """Project exact, recognized memberships from a verified Meta Saved export.
-    A canonical link is not a verified embed authorization. Native rendering is
-    requested from Instagram only at visitor interaction/consent; Instagram
-    controls availability. No media retrieval, no guessed routes or caption data.
+    New automatic imports require an explicit Reel URL and remain gallery-only.
+    Ambiguous /p/ entries require independent video classification.
+    No media retrieval, inferred stream or guessed routes.
     Incremental batches merge memberships; removal requires explicit suppression.
     """
     if report.get("verified_drive_account")!="feelmalawi@gmail.com" or report.get("drive_source_state")!="REVIEW_REQUIRED":
@@ -63,9 +63,9 @@ def project_saved(report, taxonomy, previous=None, suppressed_ids=()):
         if not cats or "saved_posts.json" not in c["sources"] or key in suppressed:
             continue
         r=records.get(key,{})
-        records[key]=validate({"id":key,"url":c["url"],
-            "categories":[*r.get("categories",[]),*cats],"routes":r.get("routes",[]),
-            "embed_mode":r.get("embed_mode","native")},categories,routes)
+        if not r and "/reel/" not in c["url"]: continue
+        seed=r or {"id":key,"url":c["url"],"embed_mode":"link_only","gallery_only":True}
+        records[key]=validate({**seed,"categories":[*r.get("categories",[]),*cats]},categories,routes)
     for key in suppressed: records.pop(key,None)
     return {"schema_version":1,"source":"feelmalawi","items":[records[k] for k in sorted(records)],
             "suppressed_ids":sorted(suppressed)}
@@ -85,6 +85,8 @@ def validate(r,categories,routes):
     mode=r.get("embed_mode","native")
     if mode not in ("native","link_only"):raise ValueError("Invalid embed mode")
     if mode=="link_only":record["embed_mode"]=mode
+    if r.get("gallery_only") is True:record["gallery_only"]=True
+    if isinstance(r.get("title"),str) and 0<len(r["title"].strip())<=140:record["title"]=r["title"].strip()
     return record
 
 def main():

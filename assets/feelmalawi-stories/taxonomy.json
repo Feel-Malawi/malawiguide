@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "status": "PREPARED_NOT_ACTIVATED",
+  "status": "CATALOG_ACTIVE",
   "source_account": "feelmalawi",
   "gallery_route": "#/gallery (existing photo gallery must remain intact; stories view to be approved)",
   "categories": [
@@ -235,6 +235,22 @@
       "routes": [
         "wildlife.html"
       ],
+      "group": "theme",
+      "enabled_in_pilot": false
+    },
+    {
+      "id": "tribal",
+      "label": "TRIBAL",
+      "routes": [
+        "culture/the-unseen/"
+      ],
+      "group": "theme",
+      "enabled_in_pilot": false
+    },
+    {
+      "id": "clh",
+      "label": "CLH",
+      "routes": [],
       "group": "theme",
       "enabled_in_pilot": false
     }

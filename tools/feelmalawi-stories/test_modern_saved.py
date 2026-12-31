@@ -38,3 +38,17 @@ class ModernTests(unittest.TestCase):
         r=self.report([row('BIRDS')])
         f=project_saved(r,TAX);f['items'][0]['embed_mode']='link_only'
         self.assertEqual(project_saved(r,TAX,f)['items'][0]['embed_mode'],'link_only')
+
+    def test_exact_prefixed_collection(self):
+        f=project_saved(self.report([row('MA/CAPE MACLEAR'),row('TRIBAL'),row('CLH')]),TAX)
+        self.assertEqual(f['items'][0]['categories'],['cape-maclear','clh','tribal'])
+        self.assertTrue(f['items'][0]['gallery_only'])
+    def test_ambiguous_post_not_auto_added(self):
+        r=self.report([row('BIRDS')]);r['candidates'][0]['url']=URL.replace('/reel/','/p/')
+        self.assertEqual(project_saved(r,TAX)['items'],[])
+    def test_existing_metadata_preserved(self):
+        r=self.report([row('BIRDS')]);f=project_saved(r,TAX)
+        f['items'][0]['title']='Original title';f['items'][0]['gallery_only']=True
+        r['candidates'][0]['url']=URL.replace('/reel/','/p/')
+        result=project_saved(r,TAX,f)['items'][0]
+        self.assertEqual(result['url'],URL);self.assertEqual(result['title'],'Original title');self.assertTrue(result['gallery_only'])

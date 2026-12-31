@@ -11,7 +11,7 @@ from urllib.request import Request, build_opener, HTTPRedirectHandler
 URL=re.compile(r'^https://www\.instagram\.com/(?:reel|p)/([A-Za-z0-9_-]{3,64})/$')
 CDN=re.compile(r'(?:^|\.)(?:cdninstagram\.com|fbcdn\.net)$',re.I)
 UTC=dt.timezone.utc
-PILOT_IDS=frozenset(('De9L58jRu2w','DfbT2-FNV6X','DgyTJvnAJ6I','Dhh-SzmtvAx','DhiRpzSgpeu'))
+MAX_REQUESTS=32
 class Meta(html.parser.HTMLParser):
     def __init__(self): super().__init__(); self.fields={}
     def handle_starttag(self,tag,attributes):
@@ -55,16 +55,15 @@ def fetch_cover(item,opener=None):
         if not res.headers.get_content_type().startswith('image/'):raise ValueError('non-image cover response')
     return out
 
-def resolve(feed,previous=None,fetch=fetch_cover,now=None):
+def resolve(feed,previous=None,fetch=fetch_cover,now=None,max_requests=MAX_REQUESTS):
     now=now or dt.datetime.now(UTC)
     if feed.get('source')!='feelmalawi' or feed.get('schema_version')!=1:raise ValueError('feed identity mismatch')
     old={x['id']:x for x in (previous or {}).get('items',[]) if isinstance(x,dict) and 'id' in x}
-    result=[];statuses=[];seen=set()
+    result=[];statuses=[];seen=set();requests=0
     for i in feed['items']:
         key=i['id'];url=i['url'];match=URL.fullmatch(url)
         if not match or match.group(1)!=key or key in seen:raise ValueError('invalid feed item')
         seen.add(key)
-        if key not in PILOT_IDS:continue
         prior=old.get(key);valid=None
         if prior and prior.get('source_url')==url and prior.get('poster_kind')=='provider_share_cover':
             try:
@@ -74,8 +73,14 @@ def resolve(feed,previous=None,fetch=fetch_cover,now=None):
                 if expires>now:valid=prior
                 if expires>now+dt.timedelta(hours=48):result.append(prior);statuses.append((key,'fresh'));continue
             except (KeyError,ValueError,TypeError,OverflowError,OSError):pass
+        if requests>=max_requests:
+            if valid:result.append(valid)
+            statuses.append((key,'budget_deferred'));continue
+        requests+=1
         try:
-            rec=fetch(i);result.append(rec);statuses.append((key,'resolved'))
+            rec=fetch(i)
+            if rec.get('id')!=key or rec.get('source_url')!=url:raise ValueError('resolver identity mismatch')
+            result.append(rec);statuses.append((key,'resolved'))
         except Exception as e:
             # Keep still-valid verified metadata. No retry or proxy for restrictions.
             if valid:result.append(valid)
