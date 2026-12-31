@@ -1,13 +1,13 @@
 const {chromium,webkit,devices}=require('playwright');
 const fs=require('fs'),crypto=require('crypto'),assert=require('assert');
 const rows=JSON.parse(fs.readFileSync('.qa-gm-v7/retest-inventory.json','utf8')),origin='https://feelmalawi.com/',engine=process.env.QA_ENGINE||'chromium',mobile=engine==='webkit',output='visual-qa';fs.mkdirSync(output,{recursive:true});
-const expected={"index.html":"68f6f7c6da14ce6d53ce8aeea2c30314648325d7","assets/brand/subpage-ui.js":"7ba1d16d7322f72b2e9b9332d177ea86dd5f1ff1","assets/brand/subpage-ui.css":"4e22e7a6638fd74fb3d416611331962678b2db2e"};
+const expected={"index.html":"7b432a13e6306e1d4c60b46febac7b8b6da7cd81","assets/brand/subpage-ui.js":"68a91f0a229500c23699978bd2ca083094b41ded","assets/brand/subpage-ui.css":"70a9b269eeb102d0605cb0ad1f9be1303b10f67e"};
 const git=b=>crypto.createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex');
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 (async()=>{
  const browser=await (mobile?webkit:chromium).launch({headless:true}),context=await browser.newContext(mobile?{...devices['iPhone 13 Pro']}:{viewport:{width:1440,height:960},deviceScaleFactor:1});
  let verified=false,hashes={};
- for(let attempt=0;attempt<36;attempt++){let ok=true;for(const [path,h] of Object.entries(expected)){try{let r=await context.request.get(origin+path+'?venue-readback='+Date.now(),{timeout:30000});let b=await r.body();hashes[path]=git(b);if(path==='index.html'){let html=b.toString();ok&&=r.ok()&&html.includes('subpage-ui.js?v=20261231-7ba1d16')&&html.includes('subpage-ui.css?v=20261231-4e22e7a');}else ok&&=r.ok()&&hashes[path]===h;}catch{ok=false;}}if(ok){verified=true;break;}await wait(10000);}
+ for(let attempt=0;attempt<36;attempt++){let ok=true;for(const [path,h] of Object.entries(expected)){try{let r=await context.request.get(origin+path+'?venue-readback='+Date.now(),{timeout:30000});let b=await r.body();hashes[path]=git(b);if(path==='index.html'){let html=b.toString();ok&&=r.ok()&&html.includes('subpage-ui.js?v=20261231-68a91f0')&&html.includes('subpage-ui.css?v=20261231-70a9b26');}else ok&&=r.ok()&&hashes[path]===h;}catch{ok=false;}}if(ok){verified=true;break;}await wait(10000);}
  assert(verified,'Actual live assets not deployed: '+JSON.stringify(hashes));
  let results=[],next=0;
  const runstamp=Date.now();
@@ -30,7 +30,7 @@ const wait=ms=>new Promise(r=>setTimeout(r,ms));
  let m=out.metrics;out.pass=(r?.status()===200||r===null)&&m.robots.includes('noindex')&&!m.overflow;
  if(row.protected)out.pass&&=m.mode===null&&(!row.previousFile||(m.previousImage?.endsWith('/'+row.previousFile)&&m.previousWidth>0))&&(!row.existingHero||(m.hero?.includes(row.existingHero)&&m.heroWidth>0&&m.heading.toLowerCase().includes(row.title.toLowerCase())));
  else out.pass&&=m.mode===row.mode&&m.heading.toLowerCase().includes(row.title.toLowerCase())&&m.headVisible&&m.colors.every(c=>c.color==='rgb(23, 62, 50)'&&c.fill==='rgb(23, 62, 50)'&&c.width>0&&c.visibility==='visible')&&m.placeholderHidden&&m.sourceLinks.length>=1&&m.sourceLinks.every(x=>x.href.startsWith('https:')&&x.label);
- if(row.file)out.pass&&=m.visual==='photo'&&m.naturalWidth>0&&m.count===1&&m.creditLinks.length>=2&&!!m.documentaryLabel;
+ if(row.file)out.pass&&=m.visual==='photo'&&m.naturalWidth>0&&m.count===1&&m.creditLinks.length>=2&&!!m.documentaryLabel&&(!mobile||m.photoRect.y<m.sourceRect.y);
  else if(!row.protected)out.pass&&=m.visual==='source'&&!m.image;
  await p.screenshot({path:output+'/sheet-'+String(row.i).padStart(3,'0')+'-first.jpg',type:'jpeg',quality:68,timeout:20000});out.captured=true;
  if(!row.protected){try{await p.locator('[data-fm-venue-source]').first().click({trial:true,timeout:6500});out.sourceTrial=true;}catch(e){out.sourceTrial=false;out.pass=false;out.sourceTrialError=String(e).slice(0,280);}}
