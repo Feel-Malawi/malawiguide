@@ -659,3 +659,41 @@ test("Cinema geometry covers maximum portrait without changing aspect; reject un
  assert.equal(normalizeCinemaLayouts({items:[{...o,cinema_layout:{...o.cinema_layout,cover_ratio:1}}]},new Map([["X","known"]])).size,0);
  assert.equal(normalizeCinemaLayouts({items:[o]},new Map([["X","known"]])).size,1);
 });
+
+test("Direct Play opt-in keeps all wall cards, uses one visible original iframe, and expands the same node on focus",async()=>{
+ const data={evidence:"visible_embed_geometry",author:"@Creator",cover_ratio:16/9,media_box_ratio:1.25,header_px:54};
+ const x=fake("#/gallery","",v10Items,null,v10Registry([]),"v12-embed&fm-gallery-max=1&fm-gallery-direct-tap=1",embedFixture([{...embedRecord(v10Items[0]),cinema_layout:data},embedRecord(v10Items[1])]));
+ await x.settle();
+ const root=x.doc.root,panel=root.querySelector(".fm-directtap-panel"),host=root.querySelector(".fm-directtap-host");
+ assert.ok(panel);assert.equal(root.querySelectorAll(".fm-gallery-tile").length,2);
+ assert.equal(root.querySelector(".fm-gallery-dialog").hidden,true);
+ assert.equal(root.querySelectorAll("iframe").length,0);
+ x.consent(true);await x.settle();assert.equal(root.querySelectorAll("iframe").length,0);
+ host.clientWidth=150;host.clientHeight=266;
+ x.observers.forEach(o=>o.cb([{target:panel,isIntersecting:true,intersectionRatio:1}]));
+ const frame=host.querySelector("iframe");assert.ok(frame);assert.equal(root.querySelectorAll("iframe").length,1);assert.equal(x.mountCalls.length,1);
+ assert.equal(frame.getAttribute("allow"),"fullscreen");
+ assert.equal(panel.getAttribute("data-fm-directtap-expanded"),null);
+ x.doc.activeElement=frame;x.win.fire("blur");
+ await new Promise(r=>setTimeout(r,760));
+ assert.equal(panel.getAttribute("data-fm-directtap-expanded"),"true");assert.equal(panel.getAttribute("data-fm-directtap-signal"),"frame-focus");assert.equal(host.querySelector("iframe"),frame);assert.equal(x.mountCalls.length,1);
+ root.querySelector(".fm-directtap-full").fire("click");assert.equal(host.querySelector("iframe"),frame);assert.equal(x.mountCalls.length,1);
+ root.querySelector(".fm-directtap-back").fire("click");assert.equal(panel.hidden,true);assert.equal(root.querySelectorAll("iframe").length,0);
+ assert.equal(root.querySelectorAll(".fm-gallery-tile").length,2);
+ root.querySelector(".fm-gallery-tile").querySelector("button").fire("click");await x.settle();
+ assert.equal(root.querySelectorAll("iframe").length,1);assert.equal(root.querySelector(".fm-gallery-dialog").hidden,false);
+ x.win.history.back();assert.equal(root.querySelectorAll("iframe").length,0);
+});
+
+test("Direct Play panel is absent from ordinary and MAX CINEMA routes; revoking consent unloads trial",async()=>{
+ const data={evidence:"visible_embed_geometry",author:"@Creator",cover_ratio:16/9,media_box_ratio:1.25,header_px:54};
+ const registry=embedFixture([{...embedRecord(v10Items[0]),cinema_layout:data}]);
+ for(const mode of ["production","v12-embed&fm-gallery-max=1","v12-embed&fm-gallery-direct-tap=1"]){
+  const x=fake("#/gallery","",v10Items,null,v10Registry([]),mode,registry);await x.settle();x.consent(true);await x.settle();
+  assert.equal(x.doc.root.querySelector(".fm-directtap-panel"),null);assert.equal(x.doc.root.querySelectorAll("iframe").length,0);
+ }
+ const x=fake("#/gallery","",v10Items,null,v10Registry([]),"v12-embed&fm-gallery-max=1&fm-gallery-direct-tap=1",registry);await x.settle();x.consent(true);
+ const panel=x.doc.root.querySelector(".fm-directtap-panel");x.observers.forEach(o=>o.cb([{target:panel,isIntersecting:true,intersectionRatio:1}]));
+ assert.equal(x.doc.root.querySelectorAll("iframe").length,1);
+ x.consent(false);assert.equal(x.doc.root.querySelectorAll("iframe").length,0);assert.equal(panel.hidden,true);
+});

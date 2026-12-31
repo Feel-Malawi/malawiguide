@@ -176,3 +176,21 @@
 /* A transformed cross-origin frame must not create a scrollable host. Browser
    focus otherwise pans the crop away from the verified video geometry. */
 .fm-gallery-v11[data-fm-gallery-max="trial"] .fm-gallery-contained[data-fm-cinema-focus="true"]{overflow:clip}
+
+/* Separate opt-in direct Play tile, not a change to the original wall cards. */
+.fm-directtap-panel{display:flex;align-items:center;gap:14px;max-width:560px;margin:8px auto 16px;padding:8px;background:#101512;color:#fff;border-radius:6px;isolation:isolate}
+.fm-directtap-host{position:relative;width:min(42vw,168px);height:auto;aspect-ratio:9/16;flex:none;overflow:clip;background:#000}
+.fm-directtap-host iframe{position:absolute;inset:0;display:block;border:0;transform-origin:top left;max-width:none!important;margin:0!important;background:#000}
+.fm-directtap-detail{min-width:0;display:flex;flex-direction:column;gap:7px;flex:1;font:500 12px/1.35 system-ui}
+.fm-directtap-detail strong{font-size:15px}
+.fm-directtap-detail p{margin:0}
+.fm-directtap-credit{font-size:11px}
+.fm-directtap-actions{display:flex;gap:8px;flex-wrap:wrap}
+.fm-directtap-actions button{background:#ffffff19;color:#fff;border:1px solid #ffffff44;border-radius:18px;min-height:44px;padding:5px 12px;font:600 12px/1.2 system-ui}
+.fm-directtap-status{font-size:11px;color:#ddd}
+.fm-directtap-panel[data-fm-directtap-expanded="true"]{position:fixed;inset:0;width:100%;height:100dvh;max-width:none;margin:0;padding:0;display:flex;flex-direction:column-reverse;justify-content:space-between;align-items:center;background:#000;z-index:2147483640;border-radius:0;gap:0;overscroll-behavior:contain}
+.fm-directtap-panel[data-fm-directtap-expanded="true"] .fm-directtap-host{width:min(658px,calc(100% - 24px));height:calc(100dvh - 60px - env(safe-area-inset-top) - env(safe-area-inset-bottom));aspect-ratio:auto;margin-bottom:env(safe-area-inset-bottom)}
+.fm-directtap-panel[data-fm-directtap-expanded="true"] .fm-directtap-detail{flex:none;width:100%;box-sizing:border-box;min-height:60px;padding:max(6px,env(safe-area-inset-top)) 8px 4px;display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:4px}
+.fm-directtap-panel[data-fm-directtap-expanded="true"] .fm-directtap-detail>strong,.fm-directtap-panel[data-fm-directtap-expanded="true"] .fm-directtap-detail>p{display:none}
+.fm-directtap-panel[data-fm-directtap-expanded="true"] .fm-directtap-credit{margin-left:4px}
+.fm-directtap-panel[data-fm-directtap-expanded="true"] .fm-directtap-actions{flex-wrap:nowrap}

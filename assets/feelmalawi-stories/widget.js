@@ -89,6 +89,103 @@
     if(!(scale>0))return null;
     return {logicalWidth,logicalHeight,scale,x:(w-logicalWidth*scale)/2,y:(h-imageHeight*scale)/2-layout.header*scale};
   }
+  // Explicit opt-in single-tap feasibility experiment. The visible original
+  // Play control receives the real user gesture. A focus signal is not proof
+  // of playback; never access the frame DOM, dispatch clicks or simulate Play.
+  function createDirectTapPanel(doc,win,node,item,permalink,layout,allowed){
+    const panel=node("section");panel.className="fm-directtap-panel";panel.setAttribute("aria-label","Direct Play experiment");
+    const detail=node("div");detail.className="fm-directtap-detail";
+    const title=node("strong","Direct Play test");
+    const instruction=node("p","Tap Instagram’s visible Play. If iframe focus is detected, the same player enlarges. No autoplay claim.");
+    const credit=node("span",layout.author+" · Instagram");credit.className="fm-directtap-credit";
+    const actions=node("div");actions.className="fm-directtap-actions";
+    const expand=node("button","Maximise");expand.type="button";expand.className="fm-directtap-expand";expand.setAttribute("aria-label","Maximise direct Play player");
+    const full=node("button","Full player");full.type="button";full.hidden=true;full.className="fm-directtap-full";
+    const close=node("button","Back");close.type="button";close.hidden=true;close.className="fm-directtap-back";close.setAttribute("aria-label","Close direct Play cinema");
+    const state=node("p","");state.className="fm-directtap-status";state.setAttribute("role","status");
+    actions.append(expand,full,close);detail.append(title,instruction,credit,actions,state);
+    const host=node("div");host.className="fm-directtap-host";panel.append(host,detail);
+    let frame=null,expanded=false,whole=false,poll=0,focusTimer=0,resize=null,armed=true,keyboard=false,visible=false,enabled=false,suspended=false;
+    const url=containedEmbedUrl(permalink);
+    function size(){
+      if(!frame)return;
+      const w=host.clientWidth,h=host.clientHeight;
+      if(!(w>0&&h>0))return;
+      const z=whole?null:cinemaZoom(w,h,layout);
+      if(z){
+        frame.style.width=z.logicalWidth+"px";frame.style.height=z.logicalHeight+"px";
+        frame.style.transform="translate("+z.x+"px,"+z.y+"px) scale("+z.scale+")";
+      }else{
+        const scale=Math.min(w/658,h/1200);
+        frame.style.width="658px";frame.style.height="1200px";
+        frame.style.transform="translate("+((w-658*scale)/2)+"px,"+((h-1200*scale)/2)+"px) scale("+scale+")";
+      }
+    }
+    function cancelFocus(){if(focusTimer)win.clearTimeout(focusTimer);focusTimer=0;}
+    function setExpanded(next,reason){
+      if(!frame)return;
+      expanded=next;whole=false;cancelFocus();armed=false;
+      if(next){panel.setAttribute("data-fm-directtap-expanded","true");panel.setAttribute("data-fm-directtap-signal",reason);}
+      else{panel.removeAttribute("data-fm-directtap-expanded");panel.removeAttribute("data-fm-directtap-signal");}
+      expand.hidden=next;full.hidden=!next;close.hidden=!next;
+      full.textContent="Full player";state.textContent=next?(reason==="frame-focus"?"Frame focus detected · playback unverified":"Manual enlargement · playback unverified"):"";
+      size();
+    }
+    function checkFocus(){
+      if(!frame||expanded||!enabled||!allowed()||doc.hidden)return;
+      if(doc.activeElement!==frame){armed=true;keyboard=false;cancelFocus();return;}
+      if(!armed||keyboard||focusTimer)return;
+      // Focus often arrives on touch-down. Delay any geometry change until
+      // well after an ordinary tap has completed; keep frame and src unchanged.
+      focusTimer=win.setTimeout(()=>{
+        focusTimer=0;
+        if(frame&&enabled&&allowed()&&!doc.hidden&&armed&&!keyboard&&doc.activeElement===frame&&!expanded)setExpanded(true,"frame-focus");
+      },700);
+    }
+    function tick(){
+      if(!frame||!enabled)return;
+      checkFocus();poll=win.setTimeout(tick,180);
+    }
+    function stop(){
+      enabled=false;cancelFocus();if(poll)win.clearTimeout(poll);poll=0;
+      resize?.disconnect();resize=null;win.removeEventListener("resize",size);
+      if(frame){setExpanded(false,"");host.replaceChildren();frame=null;}
+      expand.hidden=false;expand.disabled=true;state.textContent="";
+    }
+    function mount(){
+      if(frame||!url||!allowed())return;
+      frame=node("iframe");frame.setAttribute("title","Original Instagram Play · "+layout.author);
+      frame.setAttribute("sandbox","allow-scripts allow-same-origin allow-presentation");
+      frame.setAttribute("allow","fullscreen");frame.setAttribute("allowfullscreen","");
+      frame.setAttribute("loading","eager");frame.setAttribute("referrerpolicy","strict-origin-when-cross-origin");
+      frame.setAttribute("src",url);host.append(frame);expand.disabled=false;armed=true;keyboard=false;
+      size();if(typeof win.ResizeObserver==="function"){resize=new win.ResizeObserver(size);resize.observe(host);}
+      else win.addEventListener("resize",size);
+      tick();
+    }
+    function refresh(permit){
+      panel.hidden=!permit;
+      if(!permit){stop();return;}
+      enabled=true;if(visible&&!suspended)mount();
+    }
+    // A real visible tile only: never load hidden or background frames.
+    const observer=typeof win.IntersectionObserver==="function"?new win.IntersectionObserver(entries=>{
+      visible=entries.some(e=>e.isIntersecting&&e.intersectionRatio>=0.25);
+      if(visible&&enabled&&!suspended)mount();else if(!visible&&!expanded&&frame){const was=enabled;stop();enabled=was;}
+    },{threshold:[0,0.25]}):null;
+    if(observer)observer.observe(panel);else visible=true;
+    const onKey=e=>{if(e.key==="Tab"){keyboard=true;cancelFocus();}if(e.key==="Escape"&&expanded)closePanel();};
+    function closePanel(){
+      // Back ends this experimental playback. A new explicit visit/reload
+      // can re-arm; do not silently keep a playing Reel in the wall.
+      suspended=true;stop();panel.hidden=true;panel.setAttribute("data-fm-directtap-closed","true");
+    }
+    win.addEventListener("blur",checkFocus);doc.addEventListener("focusin",checkFocus);doc.addEventListener("keydown",onKey);
+    expand.addEventListener("click",()=>setExpanded(true,"manual"));
+    full.addEventListener("click",()=>{if(!expanded)return;whole=!whole;full.textContent=whole?"Maximise":"Full player";size();});
+    close.addEventListener("click",closePanel);
+    return {panel,refresh:permit=>{if(suspended){panel.hidden=true;stop();return;}refresh(permit);},stop:()=>{stop();panel.hidden=true;},destroy:()=>{stop();observer?.disconnect();win.removeEventListener("blur",checkFocus);doc.removeEventListener("focusin",checkFocus);doc.removeEventListener("keydown",onKey);}};
+  }
   // Same public embed route emitted by Instagram's own embed script. This is
   // used only for the already QA-approved oEmbed permalink; not a media URL.
   function containedEmbedUrl(permalink){
@@ -194,6 +291,7 @@
     const maxMode=hybridCatalog?new URL(win.location.href).searchParams.get("fm-gallery-max"):null;
     const maxTrial=maxMode==="1"||maxMode==="qa";
     const compactTrial=compactMode==="1"||compactMode==="qa"||maxTrial;
+    const directTapTrial=maxTrial&&new URL(win.location.href).searchParams.get("fm-gallery-direct-tap")==="1";
     const compactQA=compactMode==="qa"||compactMode==="control"||maxMode==="qa";
     const catalogPilot=!standalone&&(hybridCatalog||pilotVersion==="v12"||pilotVersion==="v12-catalog");
     const v12Pilot=!standalone&&(pilotVersion==="v12-legacy"||directPilot||catalogPilot);
@@ -284,6 +382,7 @@
       const consent=node("button","Enable external media");consent.type="button";gate.append(gateText,consent);section.append(gate);
       consent.addEventListener("click",grantConsent);
       const stream=node("div");stream.className="fm-story-stream fm-gallery-wall";section.append(stream);
+      let tapPilot=null;
       const more=node("button","More videos");more.type="button";more.className="fm-gallery-more";section.append(more);
       const empty=node("p","No videos in this category yet.");empty.className="fm-gallery-empty";empty.hidden=result.length>0;section.append(empty);
       const cards=[];let mode=galleryMode,shown=0,dead=false,current=-1,origin=null,entry=null,scroll=0,generation=0,mounted=false,attempted=false,backPending=false,playerVideo=null,suppressClickUntil=0;
@@ -694,6 +793,7 @@
       }
       function open(item,button){
         if(current>=0||backPending)return;
+        tapPilot?.stop();
         if(hybridCatalog)rankWhenClosed();
         current=native.indexOf(item);if(current<0)return;
         wheelLast=0;wheelDelta=0;wheelTimer=0;origin=cards.find(c=>c.item===item)?.tile||button;scroll=win.scrollY||0;
@@ -780,6 +880,7 @@
           }else{c.img.removeAttribute("src");c.img.hidden=true;c.tile.classList.remove("fm-gallery-has-preview");c.tile.classList.add("fm-gallery-no-preview");}
         }
         if(v12Pilot){if(!permitted)capturedFrames.clear();scheduleExpiry();}
+        tapPilot?.refresh(show&&current<0&&autoAllowed());
         if(!show&&current>=0)dismiss();
         else if(current>=0){if(scrollPilot){syncPosters();scrollUpdate();}else updatePlayer();if(catalogPilot)checkCatalog();}
       }
@@ -817,8 +918,18 @@
       }
       function nextBatch(){appendBatch(result.slice(shown,shown+24));shown+=24;refreshWall();}
       more.addEventListener("click",nextBatch);
+      // The opt-in experiment has its own visibly interactive provider tile;
+      // all 24 original wall cards and the ordinary MAX CINEMA path stay intact.
+      if(directTapTrial&&route==="#/gallery"){
+        const candidate=native.find(item=>officialEmbed(item)&&cinemaLayouts.has(item.id));
+        if(candidate){
+          tapPilot=createDirectTapPanel(document,win,node,candidate,officialEmbed(candidate),cinemaLayouts.get(candidate.id),mediaAllowed);
+          section.insertBefore(tapPilot.panel,stream);
+          section.setAttribute("data-fm-direct-tap","trial");
+        }
+      }
       root.insertBefore(section,root.firstChild);
-      gallery={refresh:refreshWall,destroy:()=>{dead=true;closeNow(false);stopCatalogChecks();if(sourceTimer)win.clearTimeout(sourceTimer);capturedFrames.clear();win.removeEventListener?.("popstate",pop);if(catalogPilot)win.removeEventListener("online",catalogOnline);if(scrollPilot)win.removeEventListener("resize",requestScrollUpdate);root.classList.remove("fm-gallery-video-mode","fm-gallery-photo-mode","fm-gallery-player-open");}};
+      gallery={refresh:refreshWall,destroy:()=>{dead=true;tapPilot?.destroy();closeNow(false);stopCatalogChecks();if(sourceTimer)win.clearTimeout(sourceTimer);capturedFrames.clear();win.removeEventListener?.("popstate",pop);if(catalogPilot)win.removeEventListener("online",catalogOnline);if(scrollPilot)win.removeEventListener("resize",requestScrollUpdate);root.classList.remove("fm-gallery-video-mode","fm-gallery-photo-mode","fm-gallery-player-open");}};
       setMode(galleryMode);nextBatch();
     }
     function draw(){

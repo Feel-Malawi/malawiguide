@@ -57,3 +57,23 @@ Opt-in only: `fm-gallery-compact=1` enlarges the logical provider iframe viewpor
 ## Maximum video focus trial
 
 Opt-in `fm-gallery-max=1` (desktop equal mobile box QA: `fm-gallery-max=qa`). Gallery remains wall first. For the nine portrait embeds whose visible provider author, 4:5 media box, 54 px header and cover aspect were measured in the public browser on 31 Dec 2026, size the intact official iframe in a 658×1200 logical viewport and uniformly zoom/pan it to fill the available stage with the central 9:16 image. The user can restore the whole Instagram embed instantly using the Full player button; the same iframe is retained and author/Instagram attribution is always visible outside it. This is a reversible viewport enlargement, not native fullscreen, playback activation or control injection. Square/4:5/unknown or ineligible items remain in fit mode. The original cover dimensions are an approximation of the playing media; if the provider layout changes, restore the full player. Never infer geometry from a private stream or download. No thumbnail or playback eligibility changes. Keep the stable default untouched until physical iPhone validation.
+
+
+## One direct Play gesture — experimental feasibility panel
+
+Opt-in only: `fm-gallery-max=1&fm-gallery-direct-tap=1` on the All gallery.
+The normal wall and all stored covers stay untouched; a clearly labelled, separate
+single-Reel test tile above the wall is the one deliberate difference in this
+isolated route. It selects the first currently approved portrait layout, starts only
+with external-media consent and when visible, and uses the exact same public embed
+as MAX CINEMA. Instagram's visible real Play receives the gesture, not a parent
+overlay or a generated click. The parent can observe only whether the frame itself
+has acquired focus, not whether Play was clicked or media is playing. After a
+700 ms focus delay, the same iframe is enlarged using the existing cinema geometry
+without replacing it or changing its URL. Manual Maximise and Full player remain
+available; Back closes/unloads the experiment. No hidden or multiple concurrent
+frames; opening any ordinary gallery tile stops the experiment first. Reduced motion,
+Data Saver, revoked consent, hidden document and leaving the gallery suppress/unload
+the preview. Browser/OS focus behavior is variable and iPhone may not signal focus;
+do not promote the experiment without actual physical-device one-tap evidence.
+No new stream, no automatic Play command, and no catalog or thumbnail changes.
