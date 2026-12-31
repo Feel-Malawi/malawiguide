@@ -111,7 +111,7 @@
     {
       "page": "extraordinary-stories/index.html",
       "role": "static_page",
-      "literal_image_tags": 71,
+      "literal_image_tags": 79,
       "excluded_nonphotographic_or_unresolved_literal": 0,
       "loose_image_tags": 30,
       "dynamic_render_qa_required": false
@@ -5035,13 +5035,13 @@
     "Rights requests and personal contact data must never be written to this public repository"
   ],
   "unparsed_maps": [],
-  "record_count": 2555,
+  "record_count": 2563,
   "counts_by_state": {
     "ACQUISITION_CANDIDATE_RECHECK": 820,
     "OWNER_ARCHIVE_RELEASE_RECORDED": 140,
     "RECORDED_LICENCE_RECHECK_TERMS": 926,
     "RESTRICTED_REVIEW": 5,
-    "REVIEW_REQUIRED": 664
+    "REVIEW_REQUIRED": 672
   },
   "records": [
     {
@@ -41668,6 +41668,142 @@
         1800,
         1350
       ]
+    },
+    {
+      "reference": "extraordinary-stories/index.html:figure:42:image:1",
+      "asset": "/assets/images/quality-first/stories-myck-mtika-exhibition-view.jpeg",
+      "title": "Exhibition visitor facing a large, multicoloured artwork.",
+      "credit": "Exhibition visitor facing a large, multicoloured artwork. Credit: Myck Mtika · Used with permission.",
+      "source": "https://feelmalawi.com/assets/images/quality-first/stories-myck-mtika-exhibition-view.jpeg",
+      "licence": "Direct written permission, website feature only (31 December 2026)",
+      "licence_url": "",
+      "modifications": "Web-only resize and JPEG compression; no crop",
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "all_caption_links": [
+        "/assets/images/quality-first/stories-myck-mtika-exhibition-view.jpeg"
+      ],
+      "alternate_asset": "",
+      "figure_id": ""
+    },
+    {
+      "reference": "extraordinary-stories/index.html:figure:43:image:1",
+      "asset": "/assets/images/quality-first/stories-myck-mtika-the-paradox.png",
+      "title": "The Paradox — sculptural installation.",
+      "credit": "The Paradox — sculptural installation. Credit: Myck Mtika · Used with permission.",
+      "source": "https://feelmalawi.com/assets/images/quality-first/stories-myck-mtika-the-paradox.png",
+      "licence": "Direct written permission, website feature only (31 December 2026)",
+      "licence_url": "",
+      "modifications": "",
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "all_caption_links": [
+        "/assets/images/quality-first/stories-myck-mtika-the-paradox.png"
+      ],
+      "alternate_asset": "",
+      "figure_id": ""
+    },
+    {
+      "reference": "extraordinary-stories/index.html:figure:44:image:1",
+      "asset": "/assets/images/quality-first/stories-myck-mtika-heaven-sent.png",
+      "title": "Heaven sent — mixed-media artwork.",
+      "credit": "Heaven sent — mixed-media artwork. Credit: Myck Mtika · Used with permission.",
+      "source": "https://feelmalawi.com/assets/images/quality-first/stories-myck-mtika-heaven-sent.png",
+      "licence": "Direct written permission, website feature only (31 December 2026)",
+      "licence_url": "",
+      "modifications": "",
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "all_caption_links": [
+        "/assets/images/quality-first/stories-myck-mtika-heaven-sent.png"
+      ],
+      "alternate_asset": "",
+      "figure_id": ""
+    },
+    {
+      "reference": "extraordinary-stories/index.html:figure:45:image:1",
+      "asset": "/assets/images/quality-first/stories-myck-mtika-20-kwacha.jpeg",
+      "title": "Artwork incorporating the 20-kwacha note.",
+      "credit": "Artwork incorporating the 20-kwacha note. Credit: Myck Mtika · Used with permission.",
+      "source": "https://feelmalawi.com/assets/images/quality-first/stories-myck-mtika-20-kwacha.jpeg",
+      "licence": "Direct written permission, website feature only (31 December 2026)",
+      "licence_url": "",
+      "modifications": "",
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "all_caption_links": [
+        "/assets/images/quality-first/stories-myck-mtika-20-kwacha.jpeg"
+      ],
+      "alternate_asset": "",
+      "figure_id": ""
+    },
+    {
+      "reference": "extraordinary-stories/index.html:figure:46:image:1",
+      "asset": "/assets/images/quality-first/stories-myck-mtika-50-kwacha.jpeg",
+      "title": "Artwork incorporating the 50-kwacha note.",
+      "credit": "Artwork incorporating the 50-kwacha note. Credit: Myck Mtika · Used with permission.",
+      "source": "https://feelmalawi.com/assets/images/quality-first/stories-myck-mtika-50-kwacha.jpeg",
+      "licence": "Direct written permission, website feature only (31 December 2026)",
+      "licence_url": "",
+      "modifications": "Web-only resize and JPEG compression; no crop",
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "all_caption_links": [
+        "/assets/images/quality-first/stories-myck-mtika-50-kwacha.jpeg"
+      ],
+      "alternate_asset": "",
+      "figure_id": ""
+    },
+    {
+      "reference": "extraordinary-stories/index.html:figure:47:image:1",
+      "asset": "/assets/images/quality-first/stories-myck-mtika-portrait-collage.jpeg",
+      "title": "Mixed-media portrait and currency motifs.",
+      "credit": "Mixed-media portrait and currency motifs. Credit: Myck Mtika · Used with permission.",
+      "source": "https://feelmalawi.com/assets/images/quality-first/stories-myck-mtika-portrait-collage.jpeg",
+      "licence": "Direct written permission, website feature only (31 December 2026)",
+      "licence_url": "",
+      "modifications": "Web-only resize and JPEG compression; no crop",
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "all_caption_links": [
+        "/assets/images/quality-first/stories-myck-mtika-portrait-collage.jpeg"
+      ],
+      "alternate_asset": "",
+      "figure_id": ""
+    },
+    {
+      "reference": "extraordinary-stories/index.html:figure:48:image:1",
+      "asset": "/assets/images/quality-first/stories-myck-mtika-energy-detail.jpeg",
+      "title": "Detail of the Energy installation: banknotes and a stove.",
+      "credit": "Detail of the Energy installation: banknotes and a stove. Credit: Myck Mtika · Used with permission.",
+      "source": "https://feelmalawi.com/assets/images/quality-first/stories-myck-mtika-energy-detail.jpeg",
+      "licence": "Direct written permission, website feature only (31 December 2026)",
+      "licence_url": "",
+      "modifications": "Web-only resize and JPEG compression; no crop",
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "all_caption_links": [
+        "/assets/images/quality-first/stories-myck-mtika-energy-detail.jpeg"
+      ],
+      "alternate_asset": "",
+      "figure_id": ""
+    },
+    {
+      "reference": "extraordinary-stories/index.html:figure:49:image:1",
+      "asset": "/assets/images/quality-first/stories-myck-mtika-gallery-view.jpeg",
+      "title": "Installation works displayed in the exhibition space.",
+      "credit": "Installation works displayed in the exhibition space. Credit: Myck Mtika · Used with permission.",
+      "source": "https://feelmalawi.com/assets/images/quality-first/stories-myck-mtika-gallery-view.jpeg",
+      "licence": "Direct written permission, website feature only (31 December 2026)",
+      "licence_url": "",
+      "modifications": "",
+      "rights_state": "REVIEW_REQUIRED",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "all_caption_links": [
+        "/assets/images/quality-first/stories-myck-mtika-gallery-view.jpeg"
+      ],
+      "alternate_asset": "",
+      "figure_id": ""
     }
   ],
   "source_hyperlink_audit": {
