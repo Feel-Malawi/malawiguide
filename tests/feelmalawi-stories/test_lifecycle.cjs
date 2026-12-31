@@ -601,3 +601,29 @@ test("Legacy feed link stays wall-first with reduced-motion, Data Saver, preview
 test("Stable gallery never opens automatically after consent",async()=>{
  const normal=fake("#/gallery","",v10Items,null,v10Registry([]),"production",embedFixture([embedRecord(v10Items[0])]));await normal.settle();normal.consent(true);await normal.settle();assert.equal(normal.doc.root.querySelector(".fm-gallery-dialog").hidden,true);assert.equal(normal.mountCalls.length,0);assert.equal(normal.doc.root.querySelector(".fm-video-gallery").getAttribute("data-fm-gallery-entry"),null);
 });
+
+
+test("Compact provider trial scales the entire active frame, never opens the wall automatically, and detaches resize handler",async()=>{
+ const x=fake("#/gallery","",v10Items,null,v10Registry([]),"v12-embed&fm-gallery-compact=qa",embedFixture([embedRecord(v10Items[0])]));
+ await x.settle();x.consent(true);await x.settle();
+ const root=x.doc.root,dialog=root.querySelector(".fm-gallery-dialog");
+ assert.equal(dialog.hidden,true);assert.equal(x.mountCalls.length,0);
+ const old=x.doc.createElement;x.doc.createElement=t=>{const el=old(t);if(t==="div"){el.clientWidth=378;el.clientHeight=660;}return el;};
+ root.querySelector(".fm-gallery-tile").querySelector("button").fire("click");await x.settle();
+ const host=root.querySelector(".fm-gallery-contained"),frame=host.querySelector("iframe");
+ assert.equal(host.getAttribute("data-fm-scaled"),"true");
+ assert.equal(frame.style.width,"504px");assert.equal(frame.style.height,"880px");
+ assert.equal(frame.style.transform,"scale(0.75)");assert.equal(frame.getAttribute("allow"),"fullscreen");
+ assert.equal(root.querySelectorAll("iframe").length,1);assert.equal(x.win.listeners.resize.length,2);
+ host.clientWidth=658;x.win.fire("resize");assert.equal(host.getAttribute("data-fm-scaled"),null);assert.equal(frame.style.transform,"");
+ x.win.history.back();assert.equal(dialog.hidden,true);assert.equal(root.querySelectorAll("iframe").length,0);assert.equal(x.win.listeners.resize.length,1);
+});
+test("Compact QA control and default leave frame geometry untouched",async()=>{
+ for(const mode of ["production","v12-embed&fm-gallery-compact=control"]){
+ const x=fake("#/gallery","",v10Items,null,v10Registry([]),mode,embedFixture([embedRecord(v10Items[0])]));await x.settle();x.consent(true);await x.settle();
+ const root=x.doc.root;assert.equal(root.querySelector(".fm-gallery-dialog").hidden,true);
+ root.querySelector(".fm-gallery-tile").querySelector("button").fire("click");await x.settle();
+ assert.equal(root.querySelector("iframe").style.transform,undefined);assert.equal(root.querySelector(".fm-gallery-contained").getAttribute("data-fm-scaled"),null);
+ x.win.history.back();
+ }
+});

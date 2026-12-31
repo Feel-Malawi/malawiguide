@@ -164,6 +164,11 @@
     // Legacy direct-feed links now enter the normal wall. Never auto-open.
     const legacyFeedLink=new URL(win.location.href).searchParams.get("fm-gallery-feed")==="1";
     const providerPermissionTrial=hybridCatalog&&!legacyFeedLink&&new URL(win.location.href).searchParams.get("fm-gallery-autoplay")==="1";
+    // Isolated sizing trial: enlarge the logical provider viewport, then scale
+    // the complete iframe. Never crop, inspect or dispatch events into Instagram.
+    const compactMode=hybridCatalog?new URL(win.location.href).searchParams.get("fm-gallery-compact"):null;
+    const compactTrial=compactMode==="1"||compactMode==="qa";
+    const compactQA=compactMode==="qa"||compactMode==="control";
     const catalogPilot=!standalone&&(hybridCatalog||pilotVersion==="v12"||pilotVersion==="v12-catalog");
     const v12Pilot=!standalone&&(pilotVersion==="v12-legacy"||directPilot||catalogPilot);
     const scrollPilot=!standalone&&(pilotVersion==="v11"||v12Pilot);
@@ -224,6 +229,8 @@
       section.setAttribute("aria-label","Feel Malawi media gallery");
       if(catalogPilot)section.setAttribute("data-fm-gallery-release",hybridCatalog?"v12-embed":"v12-catalog");
       if(providerPermissionTrial)section.setAttribute("data-fm-gallery-autoplay-trial","permission-only");
+      if(compactTrial)section.setAttribute("data-fm-gallery-compact","trial");
+      if(compactQA)section.setAttribute("data-fm-gallery-compact-qa","mobile-box");
       const toolbar=node("div");toolbar.className="fm-gallery-toolbar";
       const modes=node("div");modes.className="fm-gallery-modes";modes.setAttribute("role","group");modes.setAttribute("aria-label","Media type");
       const videos=node("button","Videos"),photos=node("button","Photos");
@@ -260,7 +267,7 @@
       const priorityOrder=()=>originalOrder.map((item,idx)=>({item,idx,rank:playbackRank(item)}))
         .sort((a,b)=>a.rank-b.rank||a.idx-b.idx).map(r=>r.item);
       const capturedFrames=new Map(), failedPosters=new Set();
-      let sourceTimer=0,catalogTimer=0,lastCatalogCheck=0,attemptedKey=null,reusableVideo=null,videoCleanup=[],embedTimer=0;
+      let sourceTimer=0,catalogTimer=0,lastCatalogCheck=0,attemptedKey=null,reusableVideo=null,videoCleanup=[],embedTimer=0,compactCleanup=null;
       const posterWindow=new Set();
       const authorized=item=>{const p=playback.get(item.id);return p&&p.expires>Date.now()?p:null;};
       const officialEmbed=item=>hybridCatalog?embeds.get(item.id):null;
@@ -393,9 +400,31 @@
       function requestScrollUpdate(){if(!scrollFrame)scrollFrame=win.requestAnimationFrame(()=>{scrollFrame=0;scrollUpdate();});}
       if(scrollPilot){stage.addEventListener("scroll",requestScrollUpdate,{passive:true});win.addEventListener("resize",requestScrollUpdate);}
 
+      function fitCompactFrame(host,frame){
+        if(!compactTrial)return;
+        // Never scale below 75%: preserve readable creator attribution and
+        // reasonable tap targets. For wide containers use the normal layout.
+        const fit=()=>{
+          const w=host.clientWidth,h=host.clientHeight;
+          if(!w||!h||w>=658){host.removeAttribute("data-fm-scaled");frame.style.width="";frame.style.height="";frame.style.transform="";return;}
+          const logicalWidth=Math.min(658,w/0.75),scale=w/logicalWidth;
+          host.setAttribute("data-fm-scaled","true");
+          frame.style.width=logicalWidth+"px";
+          frame.style.height=h/scale+"px";
+          frame.style.transform="scale("+scale+")";
+        };
+        fit();
+        if(typeof win.ResizeObserver==="function"){
+          const resize=new win.ResizeObserver(fit);resize.observe(host);
+          compactCleanup=()=>resize.disconnect();
+        }else{
+          win.addEventListener("resize",fit);compactCleanup=()=>win.removeEventListener("resize",fit);
+        }
+      }
       function unload(){
         generation++;mounted=false;attempted=false;attemptedKey=null;
         if(embedTimer)win.clearTimeout(embedTimer);embedTimer=0;
+        if(compactCleanup){compactCleanup();compactCleanup=null;}
         // Preserve the actual HTMLVideoElement across catalog slides. WebKit
         // remembers interaction per element, not merely per page. Release all
         // media bytes and per-source handlers before moving to another slide.
@@ -456,6 +485,7 @@
                   frame.addEventListener("error",failed,{once:true});
                   frame.setAttribute("src",frameUrl);
                   host.append(frame);slot.append(host);
+                  fitCompactFrame(host,frame);
                   if(serial!==generation)return;
                   embedTimer=win.setTimeout(()=>{embedTimer=0;if(serial===generation&&!slot.querySelector("iframe"))failed();},15000);
                 }catch(e){failed();}
