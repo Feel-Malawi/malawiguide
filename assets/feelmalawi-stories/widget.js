@@ -65,6 +65,12 @@
     }
     return out;
   }
+  // Same public embed route emitted by Instagram's own embed script. This is
+  // used only for the already QA-approved oEmbed permalink; not a media URL.
+  function containedEmbedUrl(permalink){
+    if(!urlPattern.test(permalink))return null;
+    return permalink+"embed/?cr=1&v=14&wp=658";
+  }
   // Native URLs are accepted only from a separately vetted, repository-owned registry.
   // Feed imports never discover or infer a stream. Empty registry = original-link fallback.
   function normalizePlayback(registry,items,now=Date.now()){
@@ -241,18 +247,35 @@
       const more=node("button","More videos");more.type="button";more.className="fm-gallery-more";section.append(more);
       const empty=node("p","No videos in this category yet.");empty.className="fm-gallery-empty";empty.hidden=result.length>0;section.append(empty);
       const cards=[];let mode=galleryMode,shown=0,dead=false,current=-1,origin=null,entry=null,scroll=0,generation=0,mounted=false,attempted=false,backPending=false,playerVideo=null,suppressClickUntil=0;
-      const native=result; // Keep source-only entries in the same swipe sequence, honestly labelled.
+      const originalOrder=[...result],native=result;
+      // Wall and actual scroll positions share one stable sequence. Ranking is
+      // based on usable native source, then an in-place manual player, then cover.
+      const playbackRank=item=>authorized(item)?0:officialEmbed(item)?1:2;
+      const priorityOrder=()=>originalOrder.map((item,idx)=>({item,idx,rank:playbackRank(item)}))
+        .sort((a,b)=>a.rank-b.rank||a.idx-b.idx).map(r=>r.item);
       const capturedFrames=new Map(), failedPosters=new Set();
       let sourceTimer=0,catalogTimer=0,lastCatalogCheck=0,attemptedKey=null,reusableVideo=null,videoCleanup=[],embedTimer=0;
       const posterWindow=new Set();
       const authorized=item=>{const p=playback.get(item.id);return p&&p.expires>Date.now()?p:null;};
       const officialEmbed=item=>hybridCatalog?embeds.get(item.id):null;
+      if(hybridCatalog){native.splice(0,native.length,...priorityOrder());section.setAttribute("data-fm-gallery-order","native-manual-preview");}
+      function rankWhenClosed(){
+        if(!hybridCatalog||current>=0)return;
+        const sorted=priorityOrder();
+        if(sorted.every((item,i)=>native[i]===item))return;
+        const byItem=new Map(slides.map(s=>[s.item,s]));
+        native.splice(0,native.length,...sorted);
+        slides.splice(0,slides.length,...sorted.map(item=>byItem.get(item)));
+        stage.replaceChildren(...slides.map(s=>s.slide));posterWindow.clear();
+        // Keep the pagination budget but surface newly eligible items at the top.
+        stream.replaceChildren();cards.length=0;appendBatch(result.slice(0,shown));
+      }
       function stopCatalogChecks(){if(catalogTimer)win.clearTimeout(catalogTimer);catalogTimer=0;}
       function checkCatalog(force=false){
         if(!catalogPilot||dead||current<0||document.hidden)return;
         if(!force&&Date.now()-lastCatalogCheck<60_000)return;
         lastCatalogCheck=Date.now();
-        reloadCatalogPlayback().then(updated=>{if(updated&&!dead&&current>=0)refreshWall();});
+        reloadCatalogPlayback().then(updated=>{if(updated&&!dead)refreshWall();});
       }
       function scheduleCatalogCheck(){
         if(!catalogPilot||dead||current<0)return;
@@ -300,7 +323,7 @@
       const back=node("button","←");back.type="button";back.setAttribute("aria-label","Back to video wall");back.className="fm-gallery-back";
       const count=node("span");count.className="fm-gallery-count fm-gallery-sr-only";count.setAttribute("aria-live","polite");
       const original=originalLink(native[0]||result[0]||{url:"https://www.instagram.com/"},"↗");original.className="fm-gallery-dialog-original";
-      top.append(back,count,original);
+      top.append(back,count);if(!hybridCatalog)top.append(original);
       const stage=node("div");stage.className="fm-gallery-stage";
       const railLeft=node("div"),railRight=node("div");for(const rail of [railLeft,railRight]){rail.className="fm-gallery-swipe-rail";rail.setAttribute("aria-hidden","true");}
       const content=node("div");content.className="fm-gallery-dialog-content";
@@ -409,7 +432,21 @@
                 slot.replaceChildren();dialog.setAttribute("data-fm-playback","embed");dialog.setAttribute("data-fm-autoplay","provider-controlled");
                 const failed=()=>{if(serial===generation&&current>=0){unload();attempted=true;attemptedKey=failedKey;showSource(false);}};
                 try{
-                  if(!hooks.mountBare(slot,embedUrl,failed)){failed();return;}
+                  // Constrain the official provider frame BEFORE navigating it:
+                  // no popup, top-level navigation, app deep link or download
+                  // permission. Do not mask controls or simulate Play.
+                  const frameUrl=containedEmbedUrl(embedUrl);
+                  if(!frameUrl){failed();return;}
+                  const host=node("div");host.className="fm5-ig-host fm-gallery-native fm-gallery-contained";
+                  const frame=node("iframe");
+                  frame.setAttribute("title","Instagram video player");
+                  frame.setAttribute("sandbox","allow-scripts allow-same-origin allow-presentation");
+                  frame.setAttribute("allow","fullscreen");
+                  frame.setAttribute("allowfullscreen","");
+                  frame.setAttribute("referrerpolicy","strict-origin-when-cross-origin");
+                  frame.addEventListener("error",failed,{once:true});
+                  frame.setAttribute("src",frameUrl);
+                  host.append(frame);slot.append(host);
                   if(serial!==generation)return;
                   const hint=node("p","Instagram player · tap Play");hint.className="fm-gallery-provider-hint";slot.append(hint);
                   embedTimer=win.setTimeout(()=>{embedTimer=0;if(serial===generation&&!slot.querySelector("iframe"))failed();},15000);
@@ -436,7 +473,7 @@
               panel.append(playHere);
             }else{
               const unavailable=node("p","Video unavailable for in-site playback");unavailable.className="fm-gallery-v11-unavailable";panel.append(unavailable);
-              if(hybridCatalog){const link=originalLink(item,"View original on Instagram ↗");link.className="fm-gallery-provider-source-link";panel.append(link);}
+              if(hybridCatalog){const stay=node("p","Keep scrolling for more videos");stay.className="fm-gallery-stay-hint";panel.append(stay);}
             }
             slot.replaceChildren(panel);mounted=true;dialog.setAttribute("data-fm-playback","source");
             return;
@@ -468,7 +505,7 @@
           else if(item.thumbnail_url&&(!item.preview_expires||item.preview_expires>Date.now()))v.poster=item.thumbnail_url;
           const play=node("button","▶");play.type="button";play.className="fm-gallery-v10-play";play.setAttribute("aria-label","Play video");
           const mute=node("button","🔇");mute.type="button";mute.className="fm-gallery-v10-mute";mute.setAttribute("aria-label","Unmute video");
-          const credit=node("a",permission.credit+" · "+permission.license);credit.href=permission.proof;credit.target="_blank";credit.rel="noopener noreferrer";credit.className="fm-gallery-v10-credit";credit.setAttribute("aria-label","Video credit and license: "+permission.credit);
+          const credit=node(hybridCatalog?"span":"a",permission.credit+" · "+permission.license);if(!hybridCatalog){credit.href=permission.proof;credit.target="_blank";credit.rel="noopener noreferrer";}credit.className="fm-gallery-v10-credit";credit.setAttribute("aria-label","Video credit and license: "+permission.credit);
           const valid=()=>!dead&&current>=0&&serial===generation&&playerVideo===v;
           const rejected=err=>{if(!valid())return;play.hidden=false;dialog.setAttribute("data-fm-autoplay",err?.name==="NotAllowedError"?"gesture-required":"play-error");};
           // The first play is synchronous with the tile tap when possible.
@@ -521,7 +558,10 @@
         if(document.body){
           for(const [key,value] of Object.entries(bodyStyle))document.body.style[key]=value;
         }
-        if(restore){win.scrollTo?.(0,scroll);origin?.focus?.({preventScroll:true});}
+        if(restore){const clicked=cards.find(c=>c.tile===origin)?.item;
+          if(hybridCatalog)refreshWall();
+          win.scrollTo?.(0,scroll);(cards.find(c=>c.item===clicked)?.tile||origin)?.focus?.({preventScroll:true});
+        }
         origin=null;
       }
       let bodyStyle={};
@@ -558,8 +598,9 @@
       }
       function open(item,button){
         if(current>=0||backPending)return;
+        if(hybridCatalog)rankWhenClosed();
         current=native.indexOf(item);if(current<0)return;
-        wheelLast=0;wheelDelta=0;wheelTimer=0;origin=button;scroll=win.scrollY||0;
+        wheelLast=0;wheelDelta=0;wheelTimer=0;origin=cards.find(c=>c.item===item)?.tile||button;scroll=win.scrollY||0;
         entry=registerEntry();
         if(document.body){
           // iOS Safari can scroll an overflow:hidden body behind a modal. Lock its
@@ -614,6 +655,7 @@
       }
       function refreshWall(){
         if(dead)return;
+        if(hybridCatalog)rankWhenClosed();
         const permitted=mediaAllowed(),show=mode==="videos";
         gate.hidden=!show||permitted||!result.length;
         stream.hidden=!show||!result.length;nav.hidden=!show;
@@ -652,8 +694,8 @@
         refreshWall();
       }
       videos.addEventListener("click",()=>setMode("videos"));photos.addEventListener("click",()=>setMode("photos"));
-      function nextBatch(){
-        for(const item of result.slice(shown,shown+24)){
+      function appendBatch(batch){
+        for(const item of batch){
           const article=node("article");article.className="fm-gallery-tile";
           const linkOnly=catalogPilot?!authorized(item)&&!officialEmbed(item):scrollPilot?!playback.has(item.id)&&item.embed_mode==="link_only":nativePilot?!playback.has(item.id):item.embed_mode==="link_only";
           const tile=node("button");
@@ -676,8 +718,8 @@
           stream.append(article);cards.push(card);
           tile.addEventListener("click",()=>open(item,tile));
         }
-        shown+=24;refreshWall();
       }
+      function nextBatch(){appendBatch(result.slice(shown,shown+24));shown+=24;refreshWall();}
       more.addEventListener("click",nextBatch);
       root.insertBefore(section,root.firstChild);
       gallery={refresh:refreshWall,destroy:()=>{dead=true;closeNow(false);stopCatalogChecks();if(sourceTimer)win.clearTimeout(sourceTimer);capturedFrames.clear();win.removeEventListener?.("popstate",pop);if(catalogPilot)win.removeEventListener("online",catalogOnline);if(scrollPilot)win.removeEventListener("resize",requestScrollUpdate);root.classList.remove("fm-gallery-video-mode","fm-gallery-photo-mode","fm-gallery-player-open");}};
@@ -791,7 +833,7 @@
     win.addEventListener("pageshow",()=>{if(taxonomy)requestDraw();});
     if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",initialise,{once:true});else initialise();
   }
-  if(typeof module==="object"&&module.exports)module.exports={normalizeFeed,normalizePreviews,normalizePlayback,normalizeEmbeds,normalizeDirectDemo,scope,select};
+  if(typeof module==="object"&&module.exports)module.exports={normalizeFeed,normalizePreviews,normalizePlayback,normalizeEmbeds,normalizeDirectDemo,containedEmbedUrl,scope,select};
   else if(global.document)start(global.document,global,{
     allowed:()=>typeof fmExternalMediaAllowed==="function"&&fmExternalMediaAllowed(),
     mount:(slot,url)=>{if(typeof fmWallMountInstagram!=="function")return false;fmWallMountInstagram(slot,url);return Boolean(slot.querySelector(".fm5-ig-host"));},
