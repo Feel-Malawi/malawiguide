@@ -326,7 +326,7 @@ function buildResidualVenueLead(root,route){
   if(seen.has(a.href))continue;seen.add(a.href);
   // Preserve the label and target of the existing source, including specific
   // directory / archive / chain qualifiers, and existing referral metadata.
-  const link=a.cloneNode(true);link.className='fm-venue-source-link';link.dataset.fmVenueSource='true';actions.append(link);
+  const link=a.cloneNode(true);link.textContent=link.textContent.trim().replace(/(?:\s*↗){2,}$/,' ↗');link.className='fm-venue-source-link';link.dataset.fmVenueSource='true';actions.append(link);
  }
  const map=article.querySelector('.mg-contact-panel a[href*="google.com/maps"],.mg7-article-text a[href*="google.com/maps"]');
  if(map){const a=map.cloneNode(true);a.className='fm-venue-map-link';a.dataset.fmVenueMap='true';a.textContent='View map ↗';actions.append(a);}
