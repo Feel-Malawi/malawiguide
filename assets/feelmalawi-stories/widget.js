@@ -218,7 +218,6 @@
     function release(r){
       if(!r)return;
       if(focusRecord===r)cancelFocus();
-      if(r.timer)win.clearTimeout(r.timer);
       r.host.remove();r.card.tile.hidden=false;r.card.article.removeAttribute("data-fm-direct-live");
       live.delete(r.card);if(retained===r)retained=null;
     }
@@ -238,18 +237,20 @@
       frame.setAttribute("loading","eager");frame.setAttribute("referrerpolicy","strict-origin-when-cross-origin");
       const credit=node("span",e.credit+" · Instagram");credit.className="fm-direct-live-credit";
       const enlarge=node("button","↗");enlarge.type="button";enlarge.className="fm-direct-live-enlarge";enlarge.setAttribute("aria-label","Open full player: "+e.label);
-      const r={card,host,frame,layout:e.layout,credit:e.credit,timer:0};
+      const r={card,host,frame,layout:e.layout,credit:e.credit};
       enlarge.addEventListener("click",()=>select(r,"manual"));
       const fail=()=>{if(retained===r||!live.has(card))return;failed.add(card.item.id);release(r);};
-      frame.addEventListener("error",fail,{once:true});frame.addEventListener("load",()=>{if(r.timer)win.clearTimeout(r.timer);r.timer=0;},{once:true});
+      // Provider load may remain pending even after its actual Play is visible.
+      // Do not discard a visible surface merely because an arbitrary timer expires.
+      frame.addEventListener("error",fail,{once:true});
       host.append(frame,credit,enlarge);section.append(host);live.set(card,r);
       position(r);card.tile.hidden=true;card.article.setAttribute("data-fm-direct-live","true");
-      frame.setAttribute("src",url);r.timer=win.setTimeout(fail,15000);
+      frame.setAttribute("src",url);
     }
     function reconcile(){
       if(dead||!enabled||retained)return;
       const candidates=[...visible].filter(([card,ratio])=>ratio>=.55&&eligible(card)&&!failed.has(card.item.id))
-        .sort((a,b)=>b[1]-a[1]||Math.abs((a[0].article.getBoundingClientRect().top||0)-(win.innerHeight||700)/2)-Math.abs((b[0].article.getBoundingClientRect().top||0)-(win.innerHeight||700)/2))
+        .sort((a,b)=>Math.max(0,a[0].article.getBoundingClientRect().top||0)-Math.max(0,b[0].article.getBoundingClientRect().top||0)||b[1]-a[1])
         .slice(0,maxLive).map(([card])=>card);
       // Do not discard the just-tapped frame during the deferred focus check.
       const keep=new Set(candidates);
