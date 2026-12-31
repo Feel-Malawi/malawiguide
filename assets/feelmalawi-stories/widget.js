@@ -161,7 +161,11 @@
     const hybridCatalog=!standalone&&(!pilotVersion||pilotVersion==="v12-embed");
     // Opt-in comparison only: delegate browser autoplay permission, not playback.
     // Without a documented provider command the parent cannot assert that Play occurred.
-    const providerPermissionTrial=hybridCatalog&&new URL(win.location.href).searchParams.get("fm-gallery-autoplay")==="1";
+    // A separate direct-feed entry opens the first ready slide, not its Play
+    // control. The provider remains fully interactive and receives the real tap.
+    const directFeedPilot=hybridCatalog&&new URL(win.location.href).searchParams.get("fm-gallery-feed")==="1";
+    const providerPermissionTrial=hybridCatalog&&!directFeedPilot&&new URL(win.location.href).searchParams.get("fm-gallery-autoplay")==="1";
+    let directFeedConsumed=false;
     const catalogPilot=!standalone&&(hybridCatalog||pilotVersion==="v12"||pilotVersion==="v12-catalog");
     const v12Pilot=!standalone&&(pilotVersion==="v12-legacy"||directPilot||catalogPilot);
     const scrollPilot=!standalone&&(pilotVersion==="v11"||v12Pilot);
@@ -222,6 +226,7 @@
       section.setAttribute("aria-label","Feel Malawi media gallery");
       if(catalogPilot)section.setAttribute("data-fm-gallery-release",hybridCatalog?"v12-embed":"v12-catalog");
       if(providerPermissionTrial)section.setAttribute("data-fm-gallery-autoplay-trial","permission-only");
+      if(directFeedPilot)section.setAttribute("data-fm-gallery-entry","direct-feed-one-tap");
       const toolbar=node("div");toolbar.className="fm-gallery-toolbar";
       const modes=node("div");modes.className="fm-gallery-modes";modes.setAttribute("role","group");modes.setAttribute("aria-label","Media type");
       const videos=node("button","Videos"),photos=node("button","Photos");
@@ -448,6 +453,7 @@
                   frame.setAttribute("title","Instagram video player");
                   frame.setAttribute("sandbox","allow-scripts allow-same-origin allow-presentation");
                   frame.setAttribute("allow",trialAllowed?"autoplay; fullscreen":"fullscreen");
+                  if(directFeedPilot)frame.setAttribute("loading","eager");
                   frame.setAttribute("allowfullscreen","");
                   frame.setAttribute("referrerpolicy","strict-origin-when-cross-origin");
                   frame.addEventListener("error",failed,{once:true});
@@ -691,6 +697,13 @@
         if(v12Pilot){if(!permitted)capturedFrames.clear();scheduleExpiry();}
         if(!show&&current>=0)dismiss();
         else if(current>=0){if(scrollPilot){syncPosters();scrollUpdate();}else updatePlayer();if(catalogPilot)checkCatalog();}
+        // Direct-entry URL is an explicit choice of the video feed. Open once
+        // per page lifetime after external-media consent and the wall is mounted.
+        // Back returns to the intact wall; no loop, hidden iframe or fake click.
+        if(directFeedPilot&&!directFeedConsumed&&current<0&&show&&cards.length&&autoAllowed()){
+          const first=native.find(item=>playbackRank(item)<2);
+          if(first){directFeedConsumed=true;open(first,videos);}
+        }
       }
       function setMode(nextMode){
         mode=nextMode;galleryMode=nextMode;root.classList.toggle("fm-gallery-video-mode",nextMode==="videos");

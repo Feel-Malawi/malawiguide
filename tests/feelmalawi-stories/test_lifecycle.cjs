@@ -562,3 +562,40 @@ test("Permission experiment respects reduced motion and manual load never delega
  assert.equal(root.querySelector("iframe").getAttribute("allow"),"fullscreen");
  assert.equal(root.querySelector(".fm-gallery-dialog").getAttribute("data-fm-autoplay"),"provider-controlled");x.win.history.back();
 });
+
+test("Direct feed opens first eligible iframe before any Play tap, covers all 24 positions, leaves previews intact, and returns to wall once",async()=>{
+ const items=Array.from({length:24},(_,i)=>({id:"Feed_"+i,url:"https://www.instagram.com/reel/Feed_"+i+"/",categories:["birds"],title:"Feed "+i,thumbnail_url:"https://scontent.cdninstagram.com/"+i+".jpg"}));
+ const registry=embedFixture(items.map((item,i)=>i<12?embedRecord(item):{...embedRecord(item),status:"provider_link_only"}));
+ const x=fake("#/gallery","",items,null,v10Registry([]),"v12-embed&fm-gallery-feed=1",registry);await x.settle();
+ const root=x.doc.root,dialog=root.querySelector(".fm-gallery-dialog"),stage=root.querySelector(".fm-gallery-stage");
+ assert.equal(root.querySelector(".fm-video-gallery").getAttribute("data-fm-gallery-entry"),"direct-feed-one-tap");
+ assert.equal(dialog.hidden,true);assert.equal(x.mountCalls.length,0);assert.equal(root.querySelectorAll(".fm-gallery-tile").length,24);
+ x.consent(true);await x.settle();
+ assert.equal(dialog.hidden,false);assert.equal(dialog.getAttribute("data-fm-history"),"registered");assert.equal(stage.scrollTop,0);
+ for(let i=0;i<24;i++){
+   if(i){stage.scrollTop=i*stage.clientHeight;stage.fire("scroll");await new Promise(r=>setTimeout(r,5));}
+   const frames=root.querySelectorAll("iframe");
+   if(i<12){assert.equal(frames.length,1);assert.equal(frames[0].getAttribute("src"),items[i].url+"embed/?cr=1&v=14&wp=658");assert.equal(frames[0].getAttribute("loading"),"eager");assert.equal(frames[0].getAttribute("allow"),"fullscreen");assert.equal(dialog.getAttribute("data-fm-autoplay"),"provider-controlled");assert.equal(root.querySelector(".fm-gallery-v11-embed-button"),null);}
+   else{assert.equal(frames.length,0);assert.ok(root.querySelector(".fm-gallery-stay-hint"));}
+   assert.equal(root.querySelectorAll("video").length,0);
+ }
+ x.win.history.back();assert.equal(dialog.hidden,true);assert.equal(root.querySelectorAll("iframe").length,0);
+ x.win.fire("fm-external-media-change");await x.settle();assert.equal(dialog.hidden,true);assert.equal(x.mountCalls.length,12);
+ assert.deepEqual(root.querySelectorAll(".fm-gallery-tile").map(t=>t.querySelector("img").getAttribute("src")),items.map(i=>i.thumbnail_url));
+ // The user can still explicitly choose a card from the restored wall.
+ root.querySelector(".fm-gallery-tile").querySelector("button").fire("click");await x.settle();assert.equal(dialog.hidden,false);x.win.history.back();
+});
+test("Direct feed obeys reduced-motion and Data Saver, does not auto-open a preview-only category, and never enables permission experiment",async()=>{
+ const registry=embedFixture([embedRecord(v10Items[0])]);
+ const reduced=fake("#/gallery","",v10Items,null,v10Registry([]),"v12-embed&fm-gallery-feed=1&fm-gallery-autoplay=1",registry);
+ await reduced.settle();reduced.reduced(true);reduced.consent(true);await reduced.settle();
+ assert.equal(reduced.doc.root.querySelector(".fm-gallery-dialog").hidden,true);assert.equal(reduced.mountCalls.length,0);
+ assert.equal(reduced.doc.root.querySelector(".fm-video-gallery").getAttribute("data-fm-gallery-autoplay-trial"),null);
+ reduced.doc.root.querySelector(".fm-gallery-tile").querySelector("button").fire("click");await reduced.settle();reduced.doc.root.querySelector(".fm-gallery-v11-embed-button").fire("click");await reduced.settle();
+ assert.equal(reduced.doc.root.querySelector("iframe").getAttribute("allow"),"fullscreen");reduced.win.history.back();
+ const save=fake("#/gallery","",v10Items,null,v10Registry([]),"v12-embed&fm-gallery-feed=1",registry);await save.settle();save.win.navigator.connection={saveData:true};save.consent(true);await save.settle();assert.equal(save.doc.root.querySelector(".fm-gallery-dialog").hidden,true);
+ const preview=fake("#/gallery","",v10Items,null,v10Registry([]),"v12-embed&fm-gallery-feed=1",embedFixture([]));await preview.settle();preview.consent(true);await preview.settle();assert.equal(preview.doc.root.querySelector(".fm-gallery-dialog").hidden,true);assert.equal(preview.doc.root.querySelectorAll("iframe").length,0);
+});
+test("Stable gallery never opens automatically after consent",async()=>{
+ const normal=fake("#/gallery","",v10Items,null,v10Registry([]),"production",embedFixture([embedRecord(v10Items[0])]));await normal.settle();normal.consent(true);await normal.settle();assert.equal(normal.doc.root.querySelector(".fm-gallery-dialog").hidden,true);assert.equal(normal.mountCalls.length,0);assert.equal(normal.doc.root.querySelector(".fm-video-gallery").getAttribute("data-fm-gallery-entry"),null);
+});
