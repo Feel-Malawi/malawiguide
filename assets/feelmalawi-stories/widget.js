@@ -467,6 +467,29 @@
     return items.filter(i=>(!i.gallery_only||!route||route==="#/gallery"||route.startsWith("#/gallery/"))&&(i.categories.some(c=>ids.includes(c))||(trusted&&i.routes?.includes(route))));
   };
 
+  // Contextual walls are views of the same catalog, not separate feeds.
+  // Category-only gallery items remain in a gallery surface, never inserted into editorial copy.
+  function contextScope(route,taxonomy){
+    const categories=taxonomy.categories;
+    if(route==="#/home")return categories.map(c=>c.id);
+    const extra={
+      "#/area/cape-maclear-mangochi":["cape-maclear","mangochi"],
+      "#/discover/Lake":["likoma","mangochi","cape-maclear","senga-bay","nkhata-bay"],
+      "#/discover/Islands":["likoma","cape-maclear"],
+      "#/discover/Safari":["big-five","wildlife","birds","liwonde","nyika","majete","nkhotakota"],
+      "#/discover/Mountains":["mulanje","zomba","dedza"],
+      "#/discover/Tea & Coffee":["thyolo"],
+      "#/discover/Culture":["culture","tribal","history"],
+      "#/place/conforzi-lake-house":["clh"],
+      "#/place/conforzi-beach-house":["clh"]
+    };
+    return [...new Set([...categories.filter(c=>c.routes.includes(route)).map(c=>c.id),...(extra[route]||[])])];
+  }
+  function contextItems(items,route,taxonomy){
+    const ids=contextScope(route,taxonomy);
+    const trusted=(taxonomy.reviewable_context_routes||[]).includes(route)&&!(taxonomy.held_routes||[]).includes(route);
+    return items.filter(i=>i.categories.some(c=>ids.includes(c))||(trusted&&i.routes?.includes(route)));
+  }
   function start(document, win, hooks) {
     const script=document.currentScript;
     if (!script) return;
@@ -479,10 +502,17 @@
     const getRoute=()=>{try{return standalone||decodeURIComponent(win.location.hash)||"#/home";}catch{return "";}};
     const pilotVersion=new URL(win.location.href).searchParams.get("fm-gallery");
     const directPilot=!standalone&&pilotVersion==="native-demo";
+    const params=new URL(win.location.href).searchParams;
+    // Explicit diagnostic modes are unchanged; the approved V6 bundle is the normal default.
+    const goldDefaults=!Array.from(params.keys()).some(k=>k==="fm-gallery"||k.startsWith("fm-gallery-"));
+    const goldFlags={"fm-gallery-max":"1","fm-gallery-one-tap":"1","fm-gallery-swipe":"3","fm-gallery-next-tap":"1","fm-gallery-thumb-tap":"1","fm-gallery-polish":"1","fm-gallery-editorial":"1","fm-gallery-filmstrip":"6","fm-gallery-steady":"1","fm-gallery-wall-steady":"1"};
+    const flag=k=>params.get(k)??(goldDefaults?goldFlags[k]??null:null);
+    const scopedGold=goldDefaults||(!pilotVersion||pilotVersion==="v12-embed")&&Object.entries(goldFlags).every(([k,v])=>flag(k)===v);
+    const fullCatalog=!standalone||scopedGold;
     // Public catalog: native, rights-vetted streams first; official Instagram
     // embeds only where exact oEmbed eligibility is recorded. Keep the prior
     // native-only diagnostic accessible without changing any other gallery.
-    const hybridCatalog=!standalone&&(!pilotVersion||pilotVersion==="v12-embed");
+    const hybridCatalog=fullCatalog&&(!pilotVersion||pilotVersion==="v12-embed");
     // Opt-in comparison only: delegate browser autoplay permission, not playback.
     // Without a documented provider command the parent cannot assert that Play occurred.
     // Legacy direct-feed links now enter the normal wall. Never auto-open.
@@ -491,27 +521,27 @@
     // Isolated sizing trial: enlarge the logical provider viewport, then scale
     // the complete iframe. Never crop, inspect or dispatch events into Instagram.
     const compactMode=hybridCatalog?new URL(win.location.href).searchParams.get("fm-gallery-compact"):null;
-    const maxMode=hybridCatalog?new URL(win.location.href).searchParams.get("fm-gallery-max"):null;
+    const maxMode=hybridCatalog?flag("fm-gallery-max"):null;
     const maxTrial=maxMode==="1"||maxMode==="qa";
     const compactTrial=compactMode==="1"||compactMode==="qa"||maxTrial;
     const directTapTrial=maxTrial&&new URL(win.location.href).searchParams.get("fm-gallery-direct-tap")==="1";
-    const directTapWall=maxTrial&&!directTapTrial&&new URL(win.location.href).searchParams.get("fm-gallery-one-tap")==="1";
-    const swipeMode=new URL(win.location.href).searchParams.get("fm-gallery-swipe");
+    const directTapWall=maxTrial&&!directTapTrial&&flag("fm-gallery-one-tap")==="1";
+    const swipeMode=flag("fm-gallery-swipe");
     const smoothSwipe=directTapWall&&swipeMode==="3";
-    const nextTapTrial=smoothSwipe&&new URL(win.location.href).searchParams.get("fm-gallery-next-tap")==="1";
+    const nextTapTrial=smoothSwipe&&flag("fm-gallery-next-tap")==="1";
     // Separate thumb-zone experiment: the real provider buttons still receive
     // the finger tap; only their visible positions and labels change.
-    const thumbTapTrial=nextTapTrial&&new URL(win.location.href).searchParams.get("fm-gallery-thumb-tap")==="1";
-    const cinemaPolishTrial=thumbTapTrial&&new URL(win.location.href).searchParams.get("fm-gallery-polish")==="1";
+    const thumbTapTrial=nextTapTrial&&flag("fm-gallery-thumb-tap")==="1";
+    const cinemaPolishTrial=thumbTapTrial&&flag("fm-gallery-polish")==="1";
     // Editorial skin only: do not change provider, focus, sizing or gesture logic.
-    const editorialCinemaTrial=cinemaPolishTrial&&new URL(win.location.href).searchParams.get("fm-gallery-editorial")==="1";
+    const editorialCinemaTrial=cinemaPolishTrial&&flag("fm-gallery-editorial")==="1";
     // Opt-in filmstrip: no change to the previously approved Cinema modes.
-    const filmstripMode=new URL(win.location.href).searchParams.get("fm-gallery-filmstrip");
+    const filmstripMode=flag("fm-gallery-filmstrip");
     const filmstripTrial=editorialCinemaTrial&&["1","2","3","4","5","6"].includes(filmstripMode);
     const filmstripNativeTrial=filmstripTrial&&filmstripMode==="6";
     // Isolated V6 motion polish; the approved URL remains the Golden Master.
-    const steadyTrial=filmstripNativeTrial&&new URL(win.location.href).searchParams.get("fm-gallery-steady")==="1";
-    const steadyWallTrial=steadyTrial&&new URL(win.location.href).searchParams.get("fm-gallery-wall-steady")==="1";
+    const steadyTrial=filmstripNativeTrial&&flag("fm-gallery-steady")==="1";
+    const steadyWallTrial=steadyTrial&&flag("fm-gallery-wall-steady")==="1";
     const filmstripRoundTrial=filmstripTrial&&(filmstripMode==="5"||filmstripNativeTrial);
     const filmstripMiniTrial=filmstripTrial&&(filmstripMode==="4"||filmstripRoundTrial);
     const filmstripStableTrial=filmstripTrial&&(filmstripMode==="3"||filmstripMiniTrial);
@@ -519,10 +549,10 @@
     const touchSwipe=directTapWall&&(swipeMode==="2"||smoothSwipe);
     const swipeTrial=directTapWall&&(swipeMode==="1"||touchSwipe);
     const compactQA=compactMode==="qa"||compactMode==="control"||maxMode==="qa";
-    const catalogPilot=!standalone&&(hybridCatalog||pilotVersion==="v12"||pilotVersion==="v12-catalog");
-    const v12Pilot=!standalone&&(pilotVersion==="v12-legacy"||directPilot||catalogPilot);
-    const scrollPilot=!standalone&&(pilotVersion==="v11"||v12Pilot);
-    const nativePilot=!standalone&&(pilotVersion==="v10"||scrollPilot);
+    const catalogPilot=fullCatalog&&(hybridCatalog||pilotVersion==="v12"||pilotVersion==="v12-catalog");
+    const v12Pilot=fullCatalog&&(pilotVersion==="v12-legacy"||directPilot||catalogPilot);
+    const scrollPilot=fullCatalog&&(pilotVersion==="v11"||v12Pilot);
+    const nativePilot=fullCatalog&&(pilotVersion==="v10"||scrollPilot);
     let items=[],previews=new Map(),playback=new Map(),embeds=new Map(),cinemaLayouts=new Map(),wallLayouts=new Map(),directItems=[],taxonomy, section, active=null, io, observer, signature="", enabled=true, lastRoute="";
     let manual=false, visible=new Map(), gallery=null, galleryMode="videos";
     let catalogRequest=null;
@@ -539,7 +569,9 @@
         }).catch(()=>false).finally(()=>{catalogRequest=null;});
       return catalogRequest;
     }
-    const mediaAllowed=()=>!standalone && hooks.allowed()===true && !document.hidden;
+    const mediaAllowed=()=>fullCatalog && (hooks.allowed()===true || Boolean(standalone&&scopedGold&&(()=>{
+      try{return typeof win.fmExternalMediaPreference==="boolean"?win.fmExternalMediaPreference:win.localStorage.getItem("mg4-external-media-consent")==="true";}catch(e){return false;}
+    })())) && !document.hidden;
     const autoAllowed=()=>mediaAllowed() && !win.matchMedia?.("(prefers-reduced-motion: reduce)").matches && !win.navigator?.connection?.saveData;
     function cleanupPlayer(){
       if(active){
@@ -574,9 +606,10 @@
     }
     /* Main gallery only: a compact wall, with a single native player on demand.
        A preview is used only when the feed provides the original provider thumbnail. */
-    function drawGallery(root,route,result){
+    function drawGallery(root,route,result,contextual=false){
       section=node("section");section.className="fm-story-section fm-video-gallery"+(scrollPilot?" fm-gallery-v10 fm-gallery-v11":nativePilot?" fm-gallery-v10":"")+(v12Pilot?" fm-gallery-v12":"");
       section.setAttribute("aria-label","Feel Malawi media gallery");
+      if(contextual){section.setAttribute("data-fm-context-feed",route);section.classList.add("fm-context-gallery");}
       if(catalogPilot)section.setAttribute("data-fm-gallery-release",hybridCatalog?"v12-embed":"v12-catalog");
       if(providerPermissionTrial)section.setAttribute("data-fm-gallery-autoplay-trial","permission-only");
       if(compactTrial)section.setAttribute("data-fm-gallery-compact","trial");
@@ -601,7 +634,8 @@
       const modes=node("div");modes.className="fm-gallery-modes";modes.setAttribute("role","group");modes.setAttribute("aria-label","Media type");
       const videos=node("button","Videos"),photos=node("button","Photos");
       for(const b of [videos,photos]){b.type="button";modes.append(b);}
-      toolbar.append(modes);section.append(toolbar);
+      if(contextual){const heading=node("h2","Videos");heading.className="fm-context-title";toolbar.append(heading);}
+      else toolbar.append(modes);section.append(toolbar);
       if(directPilot&&route==="#/gallery"){
         const note=node("p","Native streaming pilot · 2 independent, licensed Malawi clips");note.className="fm-gallery-direct-demo-note";section.append(note);
       }
@@ -612,7 +646,7 @@
         const a=node("a",c.label);a.href="#/gallery/"+c.id;if(route===a.getAttribute("href"))a.setAttribute("aria-current","page");nav.append(a);
       }
       if(directPilot&&route==="#/gallery")nav.style.display="none";
-      section.append(nav);
+      if(!contextual)section.append(nav);
       function grantConsent(){
         try{win.localStorage.setItem("mg4-external-media-consent","true");}catch(e){}
         win.fmExternalMediaPreference=true;
@@ -628,7 +662,7 @@
       const navPreviews=new Map();let navTimer=0,navPoll=0,navFocus=null,navKeyboard=false;
       const more=node("button","More videos");more.type="button";more.className="fm-gallery-more";section.append(more);
       const empty=node("p","No videos in this category yet.");empty.className="fm-gallery-empty";empty.hidden=result.length>0;section.append(empty);
-      const cards=[];let mode=galleryMode,shown=0,dead=false,current=-1,origin=null,entry=null,scroll=0,generation=0,mounted=false,attempted=false,backPending=false,playerVideo=null,suppressClickUntil=0;
+      const cards=[];let mode=contextual?"videos":galleryMode,shown=0,dead=false,current=-1,origin=null,entry=null,scroll=0,generation=0,mounted=false,attempted=false,backPending=false,playerVideo=null,suppressClickUntil=0;
       const originalOrder=[...result],native=result;
       // Wall and actual scroll positions share one stable sequence. Ranking is
       // based on usable native source, then an in-place manual player, then cover.
@@ -1791,8 +1825,9 @@
         else if(current>=0){if(scrollPilot){syncPosters();scrollUpdate();}else updatePlayer();if(catalogPilot)checkCatalog();}
       }
       function setMode(nextMode){
-        mode=nextMode;galleryMode=nextMode;root.classList.toggle("fm-gallery-video-mode",nextMode==="videos");
-        root.classList.toggle("fm-gallery-photo-mode",nextMode==="photos");
+        mode=nextMode;
+        if(!contextual){galleryMode=nextMode;root.classList.toggle("fm-gallery-video-mode",nextMode==="videos");
+          root.classList.toggle("fm-gallery-photo-mode",nextMode==="photos");}
         videos.setAttribute("aria-pressed",String(nextMode==="videos"));photos.setAttribute("aria-pressed",String(nextMode==="photos"));
         refreshWall();
       }
@@ -1846,20 +1881,24 @@
           return {permalink,layout,wallLayout,credit:layout?.author||card.item.preview_credit||"Original creator",label:label(card.item)};
         },(record,signal)=>{dialog.setAttribute("data-fm-direct-signal",signal);open(record.card.item,record.card.tile,record);},swipeTrial,cinemaPolishTrial,filmstripStableTrial,filmstripNativeTrial,steadyWallTrial);
       }
-      root.insertBefore(section,root.firstChild);
+      if(contextual)root.append(section);else root.insertBefore(section,root.firstChild);
       gallery={refresh:refreshWall,destroy:()=>{dead=true;tapPilot?.destroy();wallTap?.destroy();closeNow(false);stopCatalogChecks();if(sourceTimer)win.clearTimeout(sourceTimer);capturedFrames.clear();win.removeEventListener?.("popstate",pop);if(catalogPilot)win.removeEventListener("online",catalogOnline);if(scrollPilot)win.removeEventListener("resize",filmstripStableTrial?resizeGallery:requestScrollUpdate);root.classList.remove("fm-gallery-video-mode","fm-gallery-photo-mode","fm-gallery-player-open");}};
-      setMode(galleryMode);nextBatch();
+      setMode(contextual?"videos":galleryMode);nextBatch();
     }
     function draw(){
       if(!taxonomy)return;
-      const root=mountRoot(),route=getRoute(),ids=scope(route,taxonomy), result=directPilot&&route==="#/gallery"?directItems:select(items,ids,route,taxonomy);
-      if(!root || (!result.length && !route.startsWith("#/gallery"))){clear();signature="";return;}
+      const root=mountRoot(),route=getRoute(),ids=scope(route,taxonomy);
+      const galleryRoute=!standalone&&(route==="#/gallery"||route.startsWith("#/gallery/"));
+      const contextual=scopedGold&&!galleryRoute;
+      const result=contextual?contextItems(items,route,taxonomy):directPilot&&route==="#/gallery"?directItems:select(items,ids,route,taxonomy);
+      const scopedContext=contextual&&(contextScope(route,taxonomy).length>0||result.length>0);
+      if(!root || (!result.length && !galleryRoute && !scopedContext)){clear();signature="";return;}
       const next=route+"|"+result.map(i=>i.id).join(",");
       if(section?.isConnected && signature===next)return;
       clear();signature=next;lastRoute=route;
-      if(!standalone && (route==="#/gallery"||route.startsWith("#/gallery/"))){
+      if(galleryRoute||scopedContext){
         const pilotIds=new Set(["De9L58jRu2w","DfbT2-FNV6X","DgyTJvnAJ6I","Dhh-SzmtvAx","DhiRpzSgpeu"]);
-        drawGallery(root,route,result.filter(i=>catalogPilot||directPilot&&route==="#/gallery"||!v12Pilot||pilotIds.has(i.id)).map(i=>({...i,...previews.get(i.id)})));return;}
+        drawGallery(root,route,result.filter(i=>catalogPilot||directPilot&&route==="#/gallery"||!v12Pilot||pilotIds.has(i.id)).map(i=>({...i,...previews.get(i.id)})),scopedContext);return;}
       section=node("section");section.className="wrap fm-story-section";section.setAttribute("aria-label","Feel Malawi stories");
       const heading=node("h2","Feel Malawi Stories");section.append(heading);
       if(standalone){
@@ -1932,7 +1971,7 @@
       if(!root)return;
       Promise.all([win.fetch(resource("feed.json"),{cache:"no-cache",credentials:"same-origin"}),
         win.fetch(resource("taxonomy.json"),{cache:"no-cache",credentials:"same-origin"}),
-        standalone?Promise.resolve(null):win.fetch(resource("previews.json"),{cache:"no-cache",credentials:"same-origin"}).then(r=>r.ok?r.json():null).catch(()=>null),
+        !fullCatalog?Promise.resolve(null):win.fetch(resource("previews.json"),{cache:"no-cache",credentials:"same-origin"}).then(r=>r.ok?r.json():null).catch(()=>null),
         nativePilot?win.fetch(resource("playback.json"),{cache:"no-cache",credentials:"same-origin"}).then(r=>r.ok?r.json():null).catch(()=>null):Promise.resolve(null),
         hybridCatalog?win.fetch(resource("embeds.json"),{cache:"no-cache",credentials:"same-origin"}).then(r=>r.ok?r.json():null).catch(()=>null):Promise.resolve(null)])
         .then(async responses=>{
@@ -1958,7 +1997,7 @@
     win.addEventListener("pageshow",()=>{if(taxonomy)requestDraw();});
     if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",initialise,{once:true});else initialise();
   }
-  if(typeof module==="object"&&module.exports)module.exports={normalizeFeed,normalizePreviews,normalizePlayback,normalizeEmbeds,normalizeCinemaLayouts,normalizeWallLayouts,wallCrop,cinemaZoom,cinemaCover,normalizeDirectDemo,containedEmbedUrl,scope,select};
+  if(typeof module==="object"&&module.exports)module.exports={normalizeFeed,normalizePreviews,normalizePlayback,normalizeEmbeds,normalizeCinemaLayouts,normalizeWallLayouts,wallCrop,cinemaZoom,cinemaCover,normalizeDirectDemo,containedEmbedUrl,scope,select,contextScope,contextItems};
   else if(global.document)start(global.document,global,{
     allowed:()=>typeof fmExternalMediaAllowed==="function"&&fmExternalMediaAllowed(),
     mount:(slot,url)=>{if(typeof fmWallMountInstagram!=="function")return false;fmWallMountInstagram(slot,url);return Boolean(slot.querySelector(".fm5-ig-host"));},

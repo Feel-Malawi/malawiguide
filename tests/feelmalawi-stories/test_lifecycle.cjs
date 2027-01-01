@@ -30,7 +30,7 @@ const fake=(route="#/place/likoma-island",standalone="",initialItems=[{id:"Fake_
  const fetches=[], mountCalls=[], observers=[];
  let consent=false,reduced=false,desktop=false,playbackFailure=false,embedFailure=false;
  doc.onFrame=(frame,src)=>{assert.equal(frame.getAttribute("sandbox"),"allow-scripts allow-same-origin allow-presentation");assert.ok(src.includes("/embed/"));mountCalls.push(src.split("embed/")[0]);if(embedFailure)setImmediate(()=>frame.fire("error"));};
- const configured=nativePilot==="production"?"":nativePilot?"?fm-gallery="+(typeof nativePilot==="string"?nativePilot:"v10"):"?fm-gallery=legacy";
+ const configured=nativePilot==="gold"?"":nativePilot==="production"?"?fm-gallery=v12-embed":nativePilot?"?fm-gallery="+(typeof nativePilot==="string"?nativePilot:"v10"):"?fm-gallery=legacy";
  const win=events({document:doc,location:{origin:"https://preview.invalid",href:"https://preview.invalid/"+configured+route,hash:route},navigator:{},matchMedia:q=>({matches:q.includes("min-width")?desktop:reduced}),fetch:async u=>{
   fetches.push(u.href);if(playbackFailure&&u.href.endsWith("playback.json"))throw Error("fixture registry network failure");return {ok:true,json:async()=>u.href.endsWith("feed.json")?{schema_version:1,source:"feelmalawi",items:initialItems}:u.href.endsWith("previews.json")?previews:u.href.endsWith("playback.json")?playback:u.href.endsWith("embeds.json")?embedRegistry:taxonomy};
  }});
@@ -1251,4 +1251,31 @@ test("V6 wall steady cancels pending mount and motion timers on consent revocati
  const x=fake("#/gallery","",v10Items,null,v10Registry([]),filmFlags.replace("fm-gallery-filmstrip=1","fm-gallery-filmstrip=6")+"&fm-gallery-steady=1&fm-gallery-wall-steady=1",registry);filmGeometry(x,v10Items.length);await x.settle();
  const root=x.doc.root,section=root.querySelector(".fm-gallery-v11"),tiles=root.querySelectorAll(".fm-gallery-tile");section.getBoundingClientRect=()=>({left:0,top:0,width:390,height:800});for(const t of tiles)t.getBoundingClientRect=()=>({left:0,top:100,width:129,height:193.5});
  x.consent(true);x.observers.forEach(o=>o.cb(tiles.map(target=>({target,isIntersecting:true,intersectionRatio:1}))));const f=root.querySelector("iframe");f.fire("load");x.win.fire("scroll");assert.equal(section.getAttribute("data-fm-wall-moving"),"true");x.consent(false);await new Promise(r=>setTimeout(r,380));assert.equal(section.getAttribute("data-fm-wall-moving"),null);assert.equal(section.getAttribute("data-fm-wall-settling"),null);assert.equal(root.querySelectorAll("iframe").length,0);
+});
+
+
+test("Gold default: home uses total catalog, keeps existing page content and scoped player",async()=>{
+ const x=fake("#/home","",undefined,null,null,"gold");await x.settle();
+ const wall=x.doc.root.querySelector(".fm-video-gallery");
+ assert.equal(wall.getAttribute("data-fm-context-feed"),"#/home");
+ assert.equal(wall.getAttribute("data-fm-gallery-wall-steady"),"true");
+ assert.equal(x.doc.root.querySelectorAll(".fm-gallery-tile").length,2);
+ assert.ok(!x.doc.root.className.includes("fm-gallery-video-mode"));
+ assert.equal(x.doc.root.querySelector(".fm-gallery-dialog").hidden,true);
+ x.win.location.hash="#/place/likoma-island";x.win.fire("hashchange");
+ assert.equal(x.doc.root.querySelectorAll(".fm-gallery-tile").length,2);
+});
+test("Gold contextual scopes include category-only clips, never unrelated categories",()=>{
+ const {contextItems}=require("../../assets/feelmalawi-stories/widget.js");
+ const items=[{id:"l",categories:["likoma"],gallery_only:true},{id:"b",categories:["birds"]},{id:"c",categories:["cape-maclear"]}];
+ for(const [route,ids] of [["#/home",["l","b","c"]],["#/place/likoma-island",["l"]],["wildlife.html",["b"]],["#/area/cape-maclear-mangochi",["c"]],["#/place/blantyre",[]]]){
+  assert.deepEqual(contextItems(items,route,taxonomy).map(i=>i.id),ids);
+ }
+});
+test("Gold standalone category uses same wall and player, no automatic open",async()=>{
+ const x=fake("","wildlife.html",undefined,null,null,"gold");await x.settle();
+ assert.equal(x.doc.root.querySelectorAll(".fm-gallery-tile").length,1);
+ assert.equal(x.doc.root.querySelector(".fm-video-gallery").getAttribute("data-fm-context-feed"),"wildlife.html");
+ assert.equal(x.doc.root.querySelector(".fm-gallery-dialog").hidden,true);
+ assert.equal(x.mountCalls.length,0);
 });

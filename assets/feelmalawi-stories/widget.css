@@ -530,3 +530,7 @@
   visibility:visible;opacity:0;pointer-events:none!important;
 }
 .fm-gallery-v11[data-fm-gallery-wall-steady="true"][data-fm-wall-moving="true"] .fm-direct-live-host[data-fm-direct-live="wall"] :is(.fm-direct-live-enlarge,.fm-direct-wall-scroll-edge){pointer-events:none!important}
+
+/* Context walls keep all existing page content and use the exact same player. */
+.fm-context-gallery.fm-story-section{margin:clamp(20px,4vw,48px) auto 0}
+.fm-context-gallery .fm-context-title{margin:0;font:500 clamp(20px,2.4vw,32px)/1.25 var(--serif,Georgia,serif);color:inherit}
