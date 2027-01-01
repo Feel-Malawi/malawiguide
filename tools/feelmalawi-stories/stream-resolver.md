@@ -162,3 +162,24 @@ native registry is empty: no evidence that third-party Instagram embeds
 will autoplay after swipe; the real provider Play remains necessary.
 No thumbnail, feed or media assets are changed. Owner iPhone re-test is
 required for the new motion and the real Play experience.
+
+### Next Tap (isolated opt-in, 1 January 2027)
+
+Owner proposes separate controls at top and bottom: one real tap on the
+previous/next Reel's Play must immediately select and enlarge the same
+provider document. Keep Motion 3 exactly as before when the new query
+parameter is absent. Add `fm-gallery-next-tap=1` to Motion 3 to enable
+only this experiment. After explicit player entry and media consent,
+display at most two compact, clearly labelled adjacent provider windows
+with the actual visible Instagram Play target. Use only already-approved
+embeds and independently measured portrait or square/4:5 geometry. No
+hidden click layer or simulated input. The first genuine focus signal
+selects the same iframe, leaving parent and src unchanged; no playback
+claim based on focus alone. Keep real inertial swipe and the current
+player across the gesture, and hide the adjacent controls during drag.
+Preview-only or unmeasured items have honestly labelled native navigation
+controls; native playback is still rights-vetted and silent. At most
+three provider frames (active and two neighbors) in the player, no source,
+cover, catalog or audio changes; no new services, no downloads. Back and
+consent revocation remove the neighboring frames and listeners. Physical
+iPhone validation is required for actual playback after real Play taps.

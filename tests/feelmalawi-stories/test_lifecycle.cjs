@@ -895,3 +895,42 @@ test("Motion 3 retains silent native autoplay for the next exact authorized sour
  assert.equal(root.querySelector("video"),video);assert.equal(video.getAttribute("src"),entries[1].stream_url);assert.equal(video.muted,true);assert.equal(video.paused,false);
  assert.equal(root.querySelectorAll("iframe").length,0);
 });
+
+test("Next Tap: actual adjacent iframe focus promotes same document and readies swipe; previous tap also retains the document",async()=>{
+ const items=[...v10Items,{id:"Fake_THREE",url:"https://www.instagram.com/reel/Fake_THREE/",categories:["birds"]}];
+ const portrait={evidence:"visible_embed_geometry",author:"@Creator",cover_ratio:16/9,media_box_ratio:1.25,header_px:54};
+ const x=fake("#/gallery","",items,null,v10Registry([]),"v12-embed&fm-gallery-max=1&fm-gallery-one-tap=1&fm-gallery-swipe=3&fm-gallery-next-tap=1",embedFixture(items.map(item=>({...embedRecord(item),cinema_layout:portrait}))));
+ await x.settle();const root=x.doc.root,dialog=root.querySelector(".fm-gallery-dialog"),tiles=root.querySelectorAll(".fm-gallery-tile");
+ const old=x.doc.createElement;x.doc.createElement=t=>{const el=old(t);if(t==="div"){el.clientWidth=154;el.clientHeight=104;}return el;};
+ for(const a of tiles)a.getBoundingClientRect=()=>({left:20,top:100,width:125,height:166});
+ x.consent(true);x.observers.forEach(o=>o.cb(tiles.map(target=>({target,isIntersecting:true,intersectionRatio:1}))));
+ const first=root.querySelector(".fm-direct-live-host").querySelector("iframe");x.doc.activeElement=first;x.win.fire("blur");await new Promise(r=>setTimeout(r,760));
+ const nav=root.querySelector(".fm-gallery-nav-live"),frame=nav.querySelector("iframe"),parent=nav.parent,src=frame.getAttribute("src");
+ assert.equal(nav.getAttribute("data-direction"),"next");assert.equal(nav.getAttribute("data-fm-nav-index"),"1");assert.equal(frame.getAttribute("allow"),"fullscreen");
+ assert.equal(root.querySelectorAll("iframe").length,2);const before=x.mountCalls.filter(s=>s===items[1].url).length;
+ x.doc.activeElement=frame;x.win.fire("blur");await new Promise(r=>setTimeout(r,760));
+ assert.equal(root.querySelector(".fm-gallery-nav-active"),nav);assert.equal(nav.parent,parent);assert.equal(nav.querySelector("iframe"),frame);assert.equal(frame.getAttribute("src"),src);
+ assert.equal(root.querySelector(".fm-gallery-count").textContent,"2 / 3");assert.equal(dialog.getAttribute("data-fm-next-tap-signal"),"frame-focus");assert.equal(root.querySelector(".fm-gallery-touch-plane").getAttribute("data-mode"),"scroll");
+ assert.equal(x.mountCalls.filter(s=>s===items[1].url).length,before);assert.equal(root.querySelectorAll("iframe").length,3);
+ const prev=root.querySelectorAll(".fm-gallery-nav-live").find(n=>n.getAttribute("data-direction")==="previous"),prevFrame=prev.querySelector("iframe"),prevParent=prev.parent;
+ x.doc.activeElement=prevFrame;x.win.fire("blur");await new Promise(r=>setTimeout(r,760));
+ assert.equal(root.querySelector(".fm-gallery-nav-active"),prev);assert.equal(prev.parent,prevParent);assert.equal(prev.querySelector("iframe"),prevFrame);
+ assert.equal(root.querySelector(".fm-gallery-count").textContent,"1 / 3");assert.equal(root.querySelectorAll("iframe").length,2);
+ x.consent(false);assert.equal(root.querySelectorAll("iframe").length,0);assert.equal(root.querySelector(".fm-gallery-nav-live"),null);
+});
+
+test("Next Tap keeps Motion 3 swiping, uses no fake Play for unavailable neighbors, and cleans up on Back",async()=>{
+ const items=[...v10Items,{id:"Fake_THREE",url:"https://www.instagram.com/reel/Fake_THREE/",categories:["birds"]}];
+ const portrait={evidence:"visible_embed_geometry",author:"@Creator",cover_ratio:16/9,media_box_ratio:1.25,header_px:54};
+ const x=fake("#/gallery","",items,null,v10Registry([]),"v12-embed&fm-gallery-max=1&fm-gallery-one-tap=1&fm-gallery-swipe=3&fm-gallery-next-tap=1",embedFixture(items.slice(0,2).map(item=>({...embedRecord(item),cinema_layout:portrait}))));
+ await x.settle();x.consent(true);const root=x.doc.root;root.querySelector(".fm-gallery-tile").querySelector("button").fire("click");
+ const warm=root.querySelector(".fm-gallery-nav-live"),frame=warm.querySelector("iframe"),parent=warm.parent;
+ const stage=root.querySelector(".fm-gallery-stage"),plane=root.querySelector(".fm-gallery-touch-plane");
+ const p=y=>({identifier:1,clientX:12,clientY:y});plane.fire("touchstart",{touches:[p(500)],cancelable:true});plane.fire("touchmove",{touches:[p(220)],cancelable:true});plane.fire("touchend",{changedTouches:[p(220)],cancelable:true});
+ await new Promise(r=>setTimeout(r,320));assert.equal(stage.scrollTop,stage.clientHeight);
+ assert.equal(root.querySelector(".fm-gallery-nav-active"),warm);assert.equal(warm.querySelector("iframe"),frame);assert.equal(warm.parent,parent);
+ assert.equal(root.querySelector(".fm-gallery-touch-plane").getAttribute("data-mode"),"ready");
+ const fallback=root.querySelectorAll(".fm-gallery-nav-live").find(n=>n.getAttribute("data-direction")==="next");
+ assert.equal(fallback.querySelector("iframe"),null);assert.match(fallback.querySelector("button").textContent,/preview/);
+ x.win.history.back();assert.equal(root.querySelector(".fm-gallery-nav-live"),null);assert.equal(root.querySelector(".fm-gallery-nav-active"),null);
+});

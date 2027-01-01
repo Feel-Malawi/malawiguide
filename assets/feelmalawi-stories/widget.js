@@ -423,6 +423,7 @@
     const directTapWall=maxTrial&&!directTapTrial&&new URL(win.location.href).searchParams.get("fm-gallery-one-tap")==="1";
     const swipeMode=new URL(win.location.href).searchParams.get("fm-gallery-swipe");
     const smoothSwipe=directTapWall&&swipeMode==="3";
+    const nextTapTrial=smoothSwipe&&new URL(win.location.href).searchParams.get("fm-gallery-next-tap")==="1";
     const touchSwipe=directTapWall&&(swipeMode==="2"||smoothSwipe);
     const swipeTrial=directTapWall&&(swipeMode==="1"||touchSwipe);
     const compactQA=compactMode==="qa"||compactMode==="control"||maxMode==="qa";
@@ -492,6 +493,7 @@
       if(swipeTrial)section.setAttribute("data-fm-gallery-swipe","trial");
       if(touchSwipe)section.setAttribute("data-fm-gallery-touch","explicit");
       if(smoothSwipe)section.setAttribute("data-fm-gallery-motion","inertial");
+      if(nextTapTrial)section.setAttribute("data-fm-gallery-next-tap","trial");
       const toolbar=node("div");toolbar.className="fm-gallery-toolbar";
       const modes=node("div");modes.className="fm-gallery-modes";modes.setAttribute("role","group");modes.setAttribute("aria-label","Media type");
       const videos=node("button","Videos"),photos=node("button","Photos");
@@ -520,6 +522,7 @@
       const stream=node("div");stream.className="fm-story-stream fm-gallery-wall";section.append(stream);
       let tapPilot=null,wallTap=null,pendingDirect=null,activeDirect=null,directAnchor=null,directWhole=false;
       let warmEmbed=null,activeWarm=null,warmDirection=1;const warmFailures=new Set();
+      const navPreviews=new Map();let navTimer=0,navPoll=0,navFocus=null,navKeyboard=false;
       const more=node("button","More videos");more.type="button";more.className="fm-gallery-more";section.append(more);
       const empty=node("p","No videos in this category yet.");empty.className="fm-gallery-empty";empty.hidden=result.length>0;section.append(empty);
       const cards=[];let mode=galleryMode,shown=0,dead=false,current=-1,origin=null,entry=null,scroll=0,generation=0,mounted=false,attempted=false,backPending=false,playerVideo=null,suppressClickUntil=0;
@@ -684,6 +687,7 @@
       // entry. It stays in its own slide from construction through activation:
       // moving/recreating an iframe loses the already-loaded provider document.
       function clearWarm(){
+        if(nextTapTrial)clearNavPreviews();
         if(warmEmbed){warmEmbed.host.remove();warmEmbed=null;}
       }
       function fitWarm(record){
@@ -701,7 +705,93 @@
           frame.style.width=logicalWidth+"px";frame.style.height=h/scale+"px";frame.style.transform="scale("+scale+")";
         }
       }
+      // Two visible, correctly labelled adjacent Play surfaces. The genuine
+      // Instagram button receives the tap. Focus only selects and enlarges
+      // that same loaded document, exactly like the confirmed wall One Tap.
+      // No synthetic click, iframe DOM access, stream extraction or playback claim.
+      function navParent(){return dialog.getAttribute("aria-modal")==="false"?section:dialog;}
+      function cancelNavFocus(){if(navTimer)win.clearTimeout(navTimer);navTimer=0;navFocus=null;}
+      function releaseNav(record){
+        if(navFocus===record)cancelNavFocus();
+        record.host.remove();navPreviews.delete(record.index);
+      }
+      function clearNavPreviews(){
+        cancelNavFocus();if(navPoll)win.clearTimeout(navPoll);navPoll=0;
+        for(const record of [...navPreviews.values()])releaseNav(record);
+        win.removeEventListener("blur",checkNavFocus);document.removeEventListener("focusin",checkNavFocus);
+        document.removeEventListener("keydown",navKey);document.removeEventListener("pointerdown",navPointer);
+        navKeyboard=false;
+      }
+      function navKey(e){if(e.key==="Tab"){navKeyboard=true;cancelNavFocus();}}
+      function navPointer(){navKeyboard=false;}
+      function checkNavFocus(){
+        if(dead||current<0||document.hidden||touchDrag||navKeyboard||!mediaAllowed()){cancelNavFocus();return;}
+        const record=[...navPreviews.values()].find(r=>r.frame&&document.activeElement===r.frame);
+        if(!record){cancelNavFocus();return;}
+        if(navFocus===record)return;
+        cancelNavFocus();navFocus=record;
+        navTimer=win.setTimeout(()=>{
+          navTimer=0;navFocus=null;
+          if(dead||current<0||touchDrag||!mediaAllowed()||document.hidden||navKeyboard||
+             navPreviews.get(record.index)!==record||Math.abs(record.index-current)!==1||document.activeElement!==record.frame)return;
+          record.tapped=true;warmDirection=record.index>current?1:-1;
+          // Direct navigation after the REAL tap. Do not remove/reparent the
+          // now-playing iframe or wait for another click on the enlarged view.
+          stage.scrollTop=record.index*stage.clientHeight;scrollUpdate();
+        },700);
+      }
+      function fitNavMini(record){
+        if(!record.frame)return;
+        const {host,frame,layout,wall}=record;
+        const w=host.clientWidth,h=host.clientHeight;if(!w||!h)return;
+        const lw=layout?658:wall.width,lh=layout?1200:700;
+        const mh=layout?lw*layout.box:wall.contentWidth*wall.box;
+        const header=layout?layout.header:wall.header;
+        // The small window is a visible crop of the actual provider video,
+        // with its real Play centered and sized for a finger; label is separate.
+        const scale=layout?0.68:1.04;
+        frame.style.width=lw+"px";frame.style.height=lh+"px";
+        frame.style.transform="translate("+((w-lw*scale)/2)+"px,"+((h-mh*scale)/2-header*scale)+"px) scale("+scale+")";
+      }
+      function syncNavPreviews(){
+        if(!nextTapTrial)return;
+        if(dead||current<0||!autoAllowed()){clearNavPreviews();return;}
+        const adjacent=[current-1,current+1].filter(n=>n>=0&&n<slides.length);
+        for(const record of [...navPreviews.values()])if(!adjacent.includes(record.index))releaseNav(record);
+        for(const index of adjacent){
+          const existing=navPreviews.get(index);if(existing){fitNavMini(existing);continue;}
+          const item=native[index],direction=index<current?"previous":"next",labelText=direction==="previous"?"Previous video":"Next video";
+          const layout=cinemaLayouts.get(item.id),wall=wallLayouts.get(item.id);
+          const permitted=authorized(item),url=!permitted&&containedEmbedUrl(officialEmbed(item));
+          const direct=Boolean(url&&(layout||wall)&&!warmFailures.has(item.id));
+          const host=node("div");host.className="fm-gallery-nav-live";host.setAttribute("data-direction",direction);
+          host.setAttribute("data-fm-nav-index",String(index));
+          const record={index,item,host,frame:null,nav:true,layout,wall,tapped:false};
+          navPreviews.set(index,record);
+          if(direct){
+            const frame=node("iframe");record.frame=frame;
+            frame.setAttribute("title",labelText+" · Instagram Play");
+            frame.setAttribute("sandbox","allow-scripts allow-same-origin allow-presentation");
+            frame.setAttribute("allow","fullscreen");frame.setAttribute("allowfullscreen","");
+            frame.setAttribute("loading","eager");frame.setAttribute("referrerpolicy","strict-origin-when-cross-origin");
+            const text=node("span",labelText+" · tap Play");text.className="fm-gallery-nav-label";record.label=text;
+            host.append(frame,text);navParent().append(host);fitNavMini(record);
+            frame.addEventListener("error",()=>{if(navPreviews.get(index)===record){warmFailures.add(item.id);releaseNav(record);syncNavPreviews();}},{once:true});
+            frame.setAttribute("src",url);
+          }else{
+            host.classList.add("fm-gallery-nav-manual");
+            const b=node("button",permitted?labelText+" ▶":officialEmbed(item)?labelText+" · open":labelText+" · preview");
+            b.type="button";b.addEventListener("click",()=>choose(index));host.append(b);navParent().append(host);
+          }
+        }
+        if(!navPoll){
+          win.addEventListener("blur",checkNavFocus);document.addEventListener("focusin",checkNavFocus);
+          document.addEventListener("keydown",navKey);document.addEventListener("pointerdown",navPointer);
+          const tick=()=>{checkNavFocus();navPoll=win.setTimeout(tick,180);};tick();
+        }
+      }
       function warmAdjacent(index){
+        if(nextTapTrial){syncNavPreviews();return;}
         if(!smoothSwipe||dead||current<0||!autoAllowed()||index<0||index>=slides.length||index===current){clearWarm();return;}
         const item=native[index],url=!authorized(item)&&containedEmbedUrl(officialEmbed(item));
         if(!url||warmFailures.has(item.id)){clearWarm();return;}
@@ -720,6 +810,17 @@
         frame.setAttribute("src",url);
       }
       function takeWarm(item,url){
+        if(nextTapTrial){
+          const record=navPreviews.get(current);
+          if(!record?.frame||record.item!==item||record.frame.getAttribute("src")!==url)return null;
+          cancelNavFocus();navPreviews.delete(current);activeWarm=record;
+          record.host.className="fm5-ig-host fm-gallery-native fm-gallery-contained fm-gallery-warm-active fm-gallery-nav-active";
+          record.host.removeAttribute("data-direction");record.label?.remove();
+          record.frame.setAttribute("title","Instagram video player");
+          dialog.setAttribute("data-fm-prewarmed-active","true");
+          if(record.tapped)dialog.setAttribute("data-fm-next-tap-signal","frame-focus");
+          return record;
+        }
         if(!smoothSwipe||warmEmbed?.item!==item||warmEmbed.frame.getAttribute("src")!==url)return null;
         const record=warmEmbed;warmEmbed=null;activeWarm=record;
         record.host.classList.remove("fm-gallery-prewarm");record.host.classList.add("fm-gallery-warm-active");
@@ -792,7 +893,7 @@
         const start=(x,y,id,kind)=>{
           if(current<0||drag||settling||layer.getAttribute("data-mode")==="controls"||!stage.clientHeight)return false;
           drag={x,y,id,kind,index:current,top:stage.scrollTop||current*stage.clientHeight,lastY:y,height:stage.clientHeight,snap:stage.style.scrollSnapType||"",moved:false};
-          touchDrag=drag;stage.style.scrollSnapType="none";return true;
+          touchDrag=drag;if(nextTapTrial){cancelNavFocus();section.setAttribute("data-fm-nav-drag","true");}stage.style.scrollSnapType="none";return true;
         };
         function move(x,y){
           if(!drag)return;
@@ -811,6 +912,7 @@
           stage.scrollTop=to;
           // Move the fixed retained frame on the compositor instead of reading
           // its anchor and resizing the iframe every time a finger moves.
+          if(nextTapTrial&&activeWarm?.nav)activeWarm.host.style.transform="translate3d(0,"+(d.top-to)+"px,0)";
           if(activeDirect&&directAnchor){
             if(smoothSwipe)activeDirect.host.style.transform="translate3d(0,"+(d.top-to)+"px,0)";
             else wallTap?.expand(activeDirect,directAnchor,directWhole);
@@ -825,6 +927,7 @@
           const destination=target*stage.clientHeight;
           const finish=()=>{
             settling=null;animation=0;touchDrag=null;
+            if(nextTapTrial){section.removeAttribute("data-fm-nav-drag");if(activeWarm?.nav)activeWarm.host.style.transform="";}
             stage.scrollTo({top:destination,behavior:"auto"});stage.style.scrollSnapType=d.snap;
             if(activeDirect&&directAnchor){activeDirect.host.style.transform="";wallTap?.expand(activeDirect,directAnchor,directWhole);}
             requestScrollUpdate();
@@ -871,6 +974,7 @@
           if(animation)win.cancelAnimationFrame(animation);
           if(drag||settling){stage.style.scrollSnapType=(drag||settling).snap;drag=null;settling=null;touchDrag=null;}
           if(smoothSwipe&&activeDirect)activeDirect.host.style.transform="";
+          if(nextTapTrial){section.removeAttribute("data-fm-nav-drag");if(activeWarm?.nav)activeWarm.host.style.transform="";}
           layer.remove();
         }};
       }
@@ -925,7 +1029,7 @@
       }
       function unload(){
         clearSwipe();
-        if(activeWarm){activeWarm.host.remove();activeWarm=null;dialog.removeAttribute("data-fm-prewarmed-active");}
+        if(activeWarm){activeWarm.host.remove();activeWarm=null;dialog.removeAttribute("data-fm-prewarmed-active");dialog.removeAttribute("data-fm-next-tap-signal");}
         generation++;mounted=false;attempted=false;attemptedKey=null;
         if(embedTimer)win.clearTimeout(embedTimer);embedTimer=0;
         if(compactCleanup){compactCleanup();compactCleanup=null;}
@@ -1012,7 +1116,7 @@
                     frame.setAttribute("src",frameUrl);host.append(frame);slot.append(host);
                   }
                   fitCompactFrame(host,frame,item);
-                  installSwipe(host,frame);
+                  installSwipe(host,frame,Boolean(prewarmed?.tapped));
                   if(serial!==generation)return;
                   embedTimer=win.setTimeout(()=>{embedTimer=0;if(serial===generation&&!slot.querySelector("iframe")&&!activeWarm?.frame)failed();},15000);
                 }catch(e){failed();}
