@@ -1,0 +1,7 @@
+# Quick Wins – router and metadata checkpoint (2027-01-01)
+Status PARTIAL_VERIFIED; not all batches or 212 pages certified.
+- Static HTTP audit: all 19 sitemap entries have title, meta description, canonical, Open Graph title/description/image, lang=en and noindex,nofollow. All enumerated static img tags have alt attributes (one empty alt; not assumed to be a defect).
+- Source commit 91e3aa977504a61e26231216c6717bbcc9712274, live HTML Git blob 3dc0562970d1853f07fb03efa54fdbdb503e60a3 (exact HTTP hash). Changed two uniquely matched router snippets only; reverse patch equals original source. Gallery title behavior preserved; no Gallery player or assets edited.
+- Live Chrome desktop: Misuku Hills title normalized; malformed URI fragment #/%E0%A4%A renders expected unavailable page with Go home link; Discover active link aria-current=page, clean title; homepage title Feel Malawi — Malawi Guide, no horizontal overflow at 1363x936. HOLD noindex,nofollow retained. No physical iPhone test or all-routes live test.
+- Prior HQ→Neon incident resolved independently (workflow 53120027510 success); SELECT verified gallery cinema polish, batch03 live editorial validity and hierarchy receipts. No direct DB write.
+- No new paid resources. Prior 189/212 provisional appraisal is not reassessed by this change; current parallel visual work may supersede. Full visual/editorial batch and mobile QA remain open.
