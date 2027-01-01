@@ -2177,8 +2177,8 @@ if(new Set(["restaurant/21-grill-on-hannover","restaurant/kumbali-country-lodge-
   const dest=app.querySelector('[data-fm-destination-decision]');
   const ground=[...dest?.querySelectorAll('.fm-residual23-step')||[]].find(step=>step.querySelector('strong')?.textContent.trim()==='Forest photographs');
   if(ground){for(const [label,url] of [
-   ['Misuku Hills Eco Lodge · original area gallery','https://www.misuku-eco-lodge.org/gallery.php'],
-   ['Misuku conservation field report · 2017','https://www.cepf.net/resources/documents/final-project-report-30'],
+   ['Misuku Hills biodiversity site profile','https://www.keybiodiversityareas.org/en/site/factsheet/6663'],
+   ['Misuku conservation field report · 2017','https://d29l0tur8ol1gj.cloudfront.net/sites/default/files/100831-final-report.pdf#page=8'],
    ['Misuku farming and hillside landscape · Nature, November 2026','https://www.nature.com/articles/d44148-026-00358-8']
   ]){if([...ground.querySelectorAll('a[href]')].some(a=>a.href===url))continue;const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.className='fm-decision-link';a.dataset.fmQwFinalReference='true';a.textContent=label+' ↗';a.setAttribute('aria-label','Open original source: '+label);a.style.cssText='display:flex;align-items:center;min-height:44px;max-width:100%;overflow-wrap:anywhere;white-space:normal;';ground.append(a);}}
  }
