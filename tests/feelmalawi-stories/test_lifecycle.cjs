@@ -1168,3 +1168,23 @@ test("Filmstrip V6 leaves native touch scrolling unblocked, falls back on a swal
  track.fire("touchstart",{touches:[point(200,510)],...ev});track.fire("touchmove",{touches:[point(190,570)],...ev});track.fire("touchcancel",{changedTouches:[point(190,570)],...ev});assert.equal(track.scrollLeft,0);
  x.win.history.back();assert.equal(root.querySelector(".fm-gallery-filmstrip"),null);
 });
+
+test("V6 wall edge fix fills the original 2:3 card while retaining scroll gutters and genuine iframe promotion",async()=>{
+ const portrait={evidence:"visible_embed_geometry",author:"@Creator",cover_ratio:16/9,media_box_ratio:1.25,header_px:54};
+ const square={evidence:"visible_embed_geometry",logical_width:320,content_width:305,media_box_ratio:1,header_px:54};
+ const registry=embedFixture([{...embedRecord(v10Items[0]),cinema_layout:portrait},{...embedRecord(v10Items[1]),wall_layout:square}]);
+ const x=fake("#/gallery","",v10Items,null,v10Registry([]),filmFlags.replace("fm-gallery-filmstrip=1","fm-gallery-filmstrip=6"),registry);
+ filmGeometry(x,v10Items.length);await x.settle();
+ const root=x.doc.root,section=root.querySelector(".fm-gallery-v11"),tiles=root.querySelectorAll(".fm-gallery-tile");
+ section.getBoundingClientRect=()=>({left:0,top:0,width:390,height:800});
+ for(let i=0;i<tiles.length;i++)tiles[i].getBoundingClientRect=()=>({left:130*i,top:100,width:129,height:193.5});
+ x.consent(true);x.observers.forEach(o=>o.cb(tiles.map(target=>({target,isIntersecting:true,intersectionRatio:1}))));
+ const hosts=root.querySelectorAll(".fm-direct-live-host");assert.equal(hosts.length,2);
+ for(let i=0;i<hosts.length;i++){assert.equal(hosts[i].style.left,130*i+"px");assert.equal(hosts[i].style.width,"129px");assert.equal(hosts[i].style.height,"193.5px");assert.equal(hosts[i].querySelectorAll(".fm-direct-wall-scroll-edge").length,2);}
+ const initial=hosts[0],frame=initial.querySelector("iframe"),src=frame.getAttribute("src"),parent=initial.parent;
+ x.doc.activeElement=frame;x.win.fire("blur");await new Promise(r=>setTimeout(r,760));
+ assert.equal(initial.getAttribute("data-fm-direct-live"),"cinema");assert.equal(initial.querySelector("iframe"),frame);assert.equal(initial.parent,parent);assert.equal(frame.getAttribute("src"),src);
+ assert.equal(root.querySelector(".fm-gallery-dialog").getAttribute("data-fm-swipe-state"),"scroll");
+ assert.equal(root.querySelectorAll(".fm-gallery-film-cell").length,v10Items.length);
+ x.win.history.back();assert.equal(root.querySelector(".fm-gallery-filmstrip"),null);
+});

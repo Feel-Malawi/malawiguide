@@ -218,7 +218,7 @@
   }
   // One visible, genuine provider surface per eligible nearby card. No
   // synthetic input; the retained iframe never changes parent or src.
-  function createDirectTapWall(doc,win,node,section,eligible,open,swipeTrial=false,cinemaPolish=false,stableFilm=false){
+  function createDirectTapWall(doc,win,node,section,eligible,open,swipeTrial=false,cinemaPolish=false,stableFilm=false,flushWall=false){
     const cards=new Map(),visible=new Map(),live=new Map(),failed=new Set();
     let enabled=false,retained=null,poll=0,focusTimer=0,focusRecord=null,keyboard=false,dead=false;
     const maxLive=6;
@@ -248,7 +248,9 @@
       const a=r.card.article.getBoundingClientRect(),b=section.getBoundingClientRect();
       const w=a.width||r.card.article.clientWidth||0,h=a.height||r.card.article.clientHeight||0;
       if(!(w>0&&h>0))return;
-      const gutter=5;
+      // V6 fills the entire card; preserve the old 5px touch gutters as
+      // clear host-owned edge surfaces rather than exposing mismatched covers.
+      const gutter=flushWall?0:5;
       const rect={left:((a.left||0)-(b.left||0)+gutter)+"px",top:((a.top||0)-(b.top||0))+"px",width:Math.max(1,w-2*gutter)+"px",height:h+"px"};
       if(!stableFilm||r.wallRect!==JSON.stringify(rect)){Object.assign(r.host.style,rect);if(stableFilm)r.wallRect=JSON.stringify(rect);}
       fit(r,Math.max(1,w-2*gutter),h);
@@ -282,7 +284,12 @@
       // Provider load may remain pending even after its actual Play is visible.
       // Do not discard a visible surface merely because an arbitrary timer expires.
       frame.addEventListener("error",fail,{once:true});
-      host.append(frame,credit,enlarge);section.append(host);live.set(card,r);
+      host.append(frame);
+      if(flushWall)for(const edge of ["left","right"]){
+        const rail=node("span");rail.className="fm-direct-wall-scroll-edge fm-direct-wall-scroll-"+edge;
+        rail.setAttribute("aria-hidden","true");rail.addEventListener("click",()=>select(r,"manual"));host.append(rail);
+      }
+      host.append(credit,enlarge);section.append(host);live.set(card,r);
       position(r);
       // Original thumbnail stays behind the live surface, including its
       // narrow touch gutters; the real provider Play remains on top.
@@ -1759,7 +1766,7 @@
           // in-site player instead of displaying ill-fitting provider chrome.
           if(swipeTrial&&!layout&&!wallLayout)return null;
           return {permalink,layout,wallLayout,credit:layout?.author||card.item.preview_credit||"Original creator",label:label(card.item)};
-        },(record,signal)=>{dialog.setAttribute("data-fm-direct-signal",signal);open(record.card.item,record.card.tile,record);},swipeTrial,cinemaPolishTrial,filmstripStableTrial);
+        },(record,signal)=>{dialog.setAttribute("data-fm-direct-signal",signal);open(record.card.item,record.card.tile,record);},swipeTrial,cinemaPolishTrial,filmstripStableTrial,filmstripNativeTrial);
       }
       root.insertBefore(section,root.firstChild);
       gallery={refresh:refreshWall,destroy:()=>{dead=true;tapPilot?.destroy();wallTap?.destroy();closeNow(false);stopCatalogChecks();if(sourceTimer)win.clearTimeout(sourceTimer);capturedFrames.clear();win.removeEventListener?.("popstate",pop);if(catalogPilot)win.removeEventListener("online",catalogOnline);if(scrollPilot)win.removeEventListener("resize",filmstripStableTrial?resizeGallery:requestScrollUpdate);root.classList.remove("fm-gallery-video-mode","fm-gallery-photo-mode","fm-gallery-player-open");}};

@@ -477,3 +477,15 @@
 .fm-gallery-v11[data-fm-filmstrip-native="true"] .fm-gallery-wall>.fm-gallery-tile{
   aspect-ratio:2/3;
 }
+
+/* V6 wall edge fix: the retained provider fills each 2:3 tile, eliminating
+   the 5px mismatched poster strips. Real same-document transparent margins
+   preserve wall scrolling; the 1px white grid gap stays exactly as before. */
+.fm-gallery-v11[data-fm-filmstrip-native="true"] .fm-direct-wall-scroll-edge{display:none}
+.fm-gallery-v11[data-fm-filmstrip-native="true"] .fm-direct-live-host[data-fm-direct-live="wall"]>.fm-direct-wall-scroll-edge{
+  display:block;position:absolute;top:0;bottom:0;width:5px;z-index:1;
+  background:transparent;pointer-events:auto;touch-action:pan-y;
+}
+.fm-gallery-v11[data-fm-filmstrip-native="true"] .fm-direct-wall-scroll-left{left:0}
+.fm-gallery-v11[data-fm-filmstrip-native="true"] .fm-direct-wall-scroll-right{right:0}
+.fm-gallery-v11[data-fm-filmstrip-native="true"] .fm-direct-live-host[data-fm-direct-live="wall"]>:is(.fm-direct-live-credit,.fm-direct-live-enlarge){z-index:2}
