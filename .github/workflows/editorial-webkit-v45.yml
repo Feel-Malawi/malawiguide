@@ -1,0 +1,97 @@
+name: Editorial Center isolated WebKit QA
+on:
+  push:
+    branches: [qa/editorial-webkit-v45-20270101]
+    paths: ['.github/workflows/editorial-webkit-v45.yml']
+permissions: {}
+jobs:
+  webkit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - name: Install pinned WebKit testing tools
+        run: |
+          python -m pip install --quiet playwright==1.66.1
+          python -m playwright install --with-deps webkit
+      - name: Read-only live mobile assertions (no screenshots or private outputs)
+        env:
+          FM_QA_TOKEN: ${{ secrets.FM_V45_WEBKIT_EPHEMERAL_OWNER_QA }}
+        run: |
+          python - <<'PY'
+          import os, sys
+          from playwright.sync_api import sync_playwright
+          base = 'https://editorial.feelmalawi.com'
+          token = os.environ.pop('FM_QA_TOKEN')
+          assert len(token)==64
+          checks=[]
+          def check(name, value):
+              ok=bool(value)
+              checks.append(ok)
+              print(f'CHECK {name} {"PASS" if ok else "FAIL"}',flush=True)
+          def safe(name, fn):
+              try:
+                  check(name,fn())
+              except Exception as e:
+                  print('CHECK '+name+' FAIL '+type(e).__name__,flush=True)
+                  checks.append(False)
+          with sync_playwright() as pw:
+              browser=pw.webkit.launch(headless=True)
+              print('ENGINE WebKit '+browser.version,flush=True)
+              opts=pw.devices.get('iPhone 16 Pro',pw.devices.get('iPhone 15 Pro',pw.devices['iPhone 13 Pro'])).copy()
+              opts.pop('default_browser_type',None)
+              opts.update(viewport={'width':402,'height':874},screen={'width':402,'height':874},device_scale_factor=3,has_touch=True,is_mobile=True)
+              ctx=browser.new_context(**opts)
+              ctx.route('**/*',lambda route:route.abort() if route.request.resource_type=='media' else route.continue_())
+              page=ctx.new_page()
+              errors=[]
+              page.on('pageerror',lambda e: errors.append(type(e).__name__))
+              safe('anonymous API 401',lambda: page.goto(base+'/api/media-inventory',wait_until='domcontentloaded',timeout=20000).status==401)
+              ctx.add_cookies([{'name':'__Host-fm_session','value':token,'url':base,'secure':True,'httpOnly':True,'sameSite':'Lax'}])
+              token=None
+              def open_desk():
+                  r=page.goto(base+'/photos',wait_until='domcontentloaded',timeout=30000)
+                  return r.status==200 and 'noindex' in r.headers.get('x-robots-tag','') and page.locator('h1').inner_text()=='Photo Desk'
+              safe('authenticated Photo Desk HTTP 200 noindex',open_desk)
+              def wait_desk():
+                  page.wait_for_function("document.querySelector('#refresh') && !document.querySelector('#refresh').disabled && document.querySelectorAll('#grid .card').length>0",timeout=90000)
+                  return True
+              safe('live inventory and curated grid loaded',wait_desk)
+              def inventory():
+                  s=page.locator('#stats').inner_text()
+                  return '327' in s and '131' in s
+              safe('inventory counts photos graphics',inventory)
+              def fit():
+                  return page.evaluate('document.documentElement.scrollWidth <= innerWidth+1')
+              safe('mobile viewport has no horizontal overflow',fit)
+              def decode_first():
+                  i=page.locator('#grid img').first
+                  i.scroll_into_view_if_needed(timeout=15000)
+                  page.wait_for_function("document.querySelector('#grid img')?.complete && document.querySelector('#grid img')?.naturalWidth>0",timeout=20000)
+                  return True
+              safe('website photo actual browser decode',decode_first)
+              safe('vertical scroll',lambda: page.evaluate('scrollY')>0)
+              def graphics():
+                  page.locator("button[data-mode=drafts]").tap(timeout=15000)
+                  page.locator('#search').fill('V3-A094')
+                  page.locator('#grid .card').first.wait_for(timeout=15000)
+                  return decode_first()
+              safe('original graphic actual browser decode',graphics)
+              safe('graphics no horizontal overflow',fit)
+              def missing_search():
+                  page.locator("button[data-mode=gaps]").tap(timeout=15000)
+                  page.locator('#search').fill('W078-N-C')
+                  return page.locator('#grid .card').count()>0
+              safe('missing slots filter and search',missing_search)
+              def open_record():
+                  link=page.locator('#grid a:has-text("Open record")').first
+                  link.scroll_into_view_if_needed(timeout=15000)
+                  link.tap(timeout=15000)
+                  page.wait_for_load_state('domcontentloaded',timeout=30000)
+                  return '?record=' in page.url and 'Reserved owner access' not in page.locator('body').inner_text()[:250]
+              safe('record opens from actual photo desk',open_record)
+              safe('no uncaught page JS errors',lambda:len(errors)==0)
+              print(f'RESULT {sum(checks)}/{len(checks)}',flush=True)
+              ctx.close()
+              browser.close()
+              sys.exit(0 if all(checks) else 1)
+          PY
