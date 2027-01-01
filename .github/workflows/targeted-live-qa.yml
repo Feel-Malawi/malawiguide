@@ -1,4 +1,4 @@
-name: Live targeted QA (Myck and directory)
+name: Live targeted QA (photo source fallback)
 on:
   push:
     branches: [qa/overall-post-search-myck-20270101]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        browser: [webkit]
+        browser: [chromium, webkit]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -19,7 +19,7 @@ jobs:
       - run: |
           npm install --no-save playwright
           npx playwright install --with-deps ${{ matrix.browser }}
-      - name: Verify live production without writes
+      - name: Reproduce failure and validate exact candidate HTML substitution
         env:
           QA_ENGINE: ${{ matrix.browser }}
         run: |
@@ -28,80 +28,47 @@ jobs:
           const assert=require('node:assert/strict');
           const engine=process.env.QA_ENGINE;
           const mobile=engine==='webkit';
+          const old="this.parentElement.classList.add('unavailable')";
+          const fix="this.closest('.photobox').classList.add('unavailable')";
           (async()=>{
             const browser=await ({chromium,webkit}[engine]).launch();
             const ctx=await browser.newContext(mobile?{...devices['iPhone 16 Pro'],viewport:{width:402,height:874}}:{viewport:{width:1440,height:900}});
-            const results=[];
-            const run=async(name,test)=>{
+            async function test(candidate,story){
               const page=await ctx.newPage();
-              try{const detail=await test(page);results.push({name,pass:true,detail});}
-              catch(e){results.push({name,pass:false,error:String(e)});}
-              finally{await page.close();}
-            };
-            const wait=(page,fn,args)=>page.waitForFunction(fn,args,{timeout:15000});
-            await run('directory-search-live',async page=>{
-              const response=await page.goto('https://feelmalawi.com/?qa=20270101-search#/home',{waitUntil:'domcontentloaded'});
+              let replacements=0;
+              if(candidate)await page.route(u=>u.pathname==='/extraordinary-stories/'&&u.searchParams.get('qa')==='source-fallback',async route=>{
+                const response=await route.fetch();
+                const html=await response.text();
+                replacements=html.split(old).length-1;
+                assert.equal(replacements,50);
+                await route.fulfill({response,body:html.split(old).join(fix)});
+              });
+              await page.route('**/__qa_photo_failure__.jpeg',route=>route.abort('failed'));
+              const response=await page.goto('https://feelmalawi.com/extraordinary-stories/?qa=source-fallback#'+story,{waitUntil:'domcontentloaded'});
               assert.equal(response.status(),200);
-              if(mobile){
-                await page.locator('#menuBtn').click({timeout:15000});
-                await page.locator('#overlay a[href="#/discover"]').first().click({timeout:15000});
-              }else{
-                await page.locator('[data-fm-search-entry]').click({timeout:15000});
-              }
-              const input=page.locator('#search');
-              await input.waitFor({state:'visible',timeout:15000});
-              if(!mobile)await wait(page,()=>document.activeElement?.id==='search');
-              await input.fill('Likoma');
-              await wait(page,()=>document.querySelector('#count')?.textContent.trim()==='8 places');
-              if(!mobile){
-                await page.evaluate(()=>window.scrollTo(0,0));
-                await wait(page,()=>{const el=document.querySelector('[data-fm-search-entry]');return !!el&&!el.closest('[inert]')&&el.getBoundingClientRect().width>0});
-                await page.locator('[data-fm-search-entry]').click({timeout:15000});
-                await wait(page,()=>document.activeElement?.id==='search');
-                assert.equal(await input.inputValue(),'Likoma');
-                assert.equal((await page.locator('#count').innerText()).trim(),'8 places');
-              }
-              return {url:page.url(),query:await input.inputValue(),resultCount:await page.locator('#count').innerText(),headerFocusVerified:!mobile,mobileExploreVerified:mobile};
-            });
-            await run('myck-nine-original-photos-live',async page=>{
-              const response=await page.goto('https://feelmalawi.com/extraordinary-stories/?qa=20270101-myck#field-note-s07',{waitUntil:'domcontentloaded'});
-              assert.equal(response.status(),200);
-              const article=page.locator('#field-note-s07');
-              assert.match(await article.locator('h2').innerText(),/Seeing the kwacha through art/i);
-              const imgs=article.locator('img[data-credit="Myck Mtika"]');
-              assert.equal(await imgs.count(),9);
-              const dims=[];
-              for(let i=0;i<9;i++){
-                const img=imgs.nth(i);
-                await img.scrollIntoViewIfNeeded();
-                await img.evaluate(el=>el.decode());
-                const meta=await img.evaluate(el=>({loaded:el.complete&&el.naturalWidth>0,w:el.naturalWidth,h:el.naturalHeight,expectedW:+el.getAttribute('width'),expectedH:+el.getAttribute('height'),alt:el.alt,caption:el.closest('figure')?.querySelector('figcaption')?.innerText}));
-                assert(meta.loaded&&meta.w===meta.expectedW&&meta.h===meta.expectedH&&meta.alt&&meta.caption.includes('Myck Mtika'));
-                dims.push([meta.w,meta.h]);
-              }
-              const energy=article.locator('.myck-feature .fm-gm-open');
-              await energy.click({timeout:15000});
-              const dialog=page.locator('dialog.fm-gm-dialog[open]');
-              await dialog.waitFor({state:'visible',timeout:15000});
-              assert.match(await dialog.locator('.fm-gm-dialog-credit').innerText(),/Energy.*Myck Mtika/s);
-              await dialog.locator('[data-gm-image]').evaluate(el=>el.decode());
-              assert.equal(await dialog.locator('[data-gm-count]').innerText(),'1 / 1');
-              await dialog.locator('[data-gm-close]').click();
-              await dialog.waitFor({state:'hidden',timeout:15000});
-              const first=article.locator('.photo-gallery').first().locator('.fm-gm-open').first();
-              await first.click();
-              await dialog.waitFor({state:'visible'});
-              assert.equal(await dialog.locator('[data-gm-count]').innerText(),'1 / 8');
-              await dialog.locator('[data-gm-next]').click();
-              assert.equal(await dialog.locator('[data-gm-count]').innerText(),'2 / 8');
-              assert.match(await dialog.locator('.fm-gm-dialog-credit').innerText(),/The Paradox/);
-              await dialog.locator('[data-gm-close]').click();
-              const size=await page.evaluate(()=>({viewport:innerWidth,scrollWidth:document.documentElement.scrollWidth}));
-              assert(size.scrollWidth<=size.viewport+2,'Horizontal overflow '+JSON.stringify(size));
-              return {url:page.url(),photos:dims,energyLightbox:true,nextPhoto:true,credits:true,viewport:size};
-            });
-            console.log('QA_EVIDENCE '+JSON.stringify({engine,mobile,results}));
+              const selector='#'+story+' .fm-gm-frame img';
+              const img=page.locator(selector).first();
+              await img.waitFor({state:'attached',timeout:15000});
+              await img.scrollIntoViewIfNeeded();
+              await img.evaluate(el=>el.decode());
+              const original=await img.getAttribute('src');
+              const parent=img.locator('xpath=ancestor::div[contains(concat(" ",normalize-space(@class)," ")," photobox ")][1]');
+              const link=parent.locator('.photo-fallback');
+              const href=await link.getAttribute('href');
+              assert(href);
+              await img.evaluate(el=>{el.src='/__qa_photo_failure__.jpeg'});
+              await page.waitForFunction(sel=>{const el=document.querySelector(sel);return el?.complete&&el.naturalWidth===0&&el.hidden},selector,{timeout:15000});
+              const detail={candidate,story,original,href,replacements,linkVisible:await link.isVisible(),parentUnavailable:await parent.evaluate(el=>el.classList.contains('unavailable')),frameUnavailable:await img.evaluate(el=>el.parentElement.classList.contains('unavailable'))};
+              await page.close();
+              return detail;
+            }
+            const baseline=await test(false,'story-06');
+            const corrected=await test(true,'story-06');
+            const myck=await test(true,'field-note-s07');
+            console.log('FALLBACK_EVIDENCE '+JSON.stringify({engine,mobile,baseline,corrected,myck}));
+            assert(!baseline.linkVisible&&baseline.frameUnavailable&&!baseline.parentUnavailable,'Baseline defect not reproduced; do not deploy');
+            assert(corrected.linkVisible&&corrected.parentUnavailable,'Corrected article fallback failed');
+            assert(myck.linkVisible&&myck.parentUnavailable,'Corrected Myck fallback failed');
             await browser.close();
-            if(results.some(r=>!r.pass))process.exitCode=1;
-          })().catch(e=>{console.error(e);process.exitCode=1});
+          })().catch(e=>{console.error(e);process.exit(1)});
           JS
