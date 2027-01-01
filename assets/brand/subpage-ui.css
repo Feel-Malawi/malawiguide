@@ -745,3 +745,24 @@ body[data-fm-gm-static] .fm-gm-legacy-page-header[data-fm-gm-empty-header] {disp
 @media(min-width:681px){
  #app[data-fm-residual26] .fm-venue-documentary-gallery[data-fm-documentary-pair] > figure{grid-column:auto!important;grid-row:auto!important}
 }
+
+/* Residual 23: source-led planning, exact-scope visual hierarchy and controls. */
+#app[data-fm-residual23] .fm-venue-source-actions>[data-fm-residual23-primary]{background:#244c3c!important;color:white!important;border-color:#244c3c!important;flex-basis:100%;font-weight:700;white-space:normal;overflow-wrap:anywhere;min-height:48px}
+#app[data-fm-residual23] .fm-venue-source-actions>a{white-space:normal;overflow-wrap:anywhere;line-height:1.35}
+#app[data-fm-residual23] .fm-venue-source-panel[data-fm-residual23-historical]{border-left:3px solid #9a6f36;background:#fbf8f2}
+#app[data-fm-residual23] .fm-venue-lead[data-fm-venue-visual="source"] .fm-venue-source-panel{align-self:start;padding:clamp(20px,2.4vw,36px);background:#f4f6f1;border:1px solid #d5dfd3}
+#app[data-fm-residual23] .fm-venue-lead[data-fm-venue-visual="source"] .fm-venue-source-panel h2{font-size:clamp(17px,2vw,24px)!important;letter-spacing:-.02em;line-height:1.18!important}
+#app[data-fm-residual23] .fm-venue-documentary-gallery[data-fm-documentary-pair] .fm-gm-frame{width:100%!important;height:auto!important;aspect-ratio:4/3!important;max-height:none!important}
+#app[data-fm-residual23] .fm-venue-documentary-gallery[data-fm-documentary-pair] .fm-gm-frame img{width:100%!important;height:100%!important;object-fit:cover!important;aspect-ratio:auto!important}
+#app[data-fm-residual23] .fm-residual23-process{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:26px 0 0;padding-top:20px;border-top:1px solid #cbd6c9}
+#app[data-fm-residual23] .fm-residual23-process>h3,#app[data-fm-residual23] .fm-residual23-process>a{grid-column:1/-1;margin:0;font-size:clamp(19px,2vw,26px);color:#183d31}
+#app[data-fm-residual23] .fm-residual23-step{min-width:0;background:#fff;border-top:3px solid #4d745c;padding:16px;color:#294a3a}
+#app[data-fm-residual23] .fm-residual23-step strong{display:block;font:750 16px/1.3 system-ui}
+#app[data-fm-residual23] .fm-residual23-step p{font:400 15px/1.5 system-ui;margin:7px 0 0}
+#app[data-fm-residual23] .fm-dining-type select{flex:1 1 200px;min-width:0;max-width:380px;min-height:44px;background:white;color:#193e30;border:1px solid #82988a;padding:8px 13px;font:400 16px/1.4 system-ui;border-radius:0}
+#app[data-fm-residual23] .fm-dining-type select:focus-visible{outline:2px solid #193f32;outline-offset:3px}
+@media(max-width:680px){
+ #app[data-fm-residual23] .fm-venue-lead[data-fm-venue-visual="source"] .fm-venue-source-panel{padding:18px}
+ #app[data-fm-residual23] .fm-residual23-process{grid-template-columns:1fr;gap:12px}
+ #app[data-fm-residual23] .fm-dining-type select{display:block;width:100%;max-width:none;margin-top:6px}
+}

@@ -437,16 +437,22 @@ function residualCollectionFilter(root,route){
  section.dataset.fmCollectionFilter=route;section.append(decisionElement('h2',cfg.title));
  const buttons=decisionElement('div',null,'fm-filter-buttons');buttons.setAttribute('role','group');buttons.setAttribute('aria-label',cfg.title);
  const counter=decisionElement('p',entries.length+' selections','fm-filter-count');counter.setAttribute('aria-live','polite');
- const actions=[];let activeGroup=0,searchTerm='',searchInput=null,excludeUnconfirmed=false;
+ const actions=[];let activeGroup=0,searchTerm='',searchInput=null,excludeUnconfirmed=false,diningType='all',diningSelect=null;
+ const diningTypes=Object.freeze({breakfast:['Ama Khofi','Ryalls Restaurant'],lunch:['Ama Khofi','Ryalls Restaurant','The Thyolo House Restaurant'],dinner:['21 Grill on Hannover','Ryalls Restaurant'],road:['Kips Mangochi']});
  const fold=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
- const apply=(i)=>{activeGroup=i;const names=cfg.groups[i][1];let n=0;for(const e of entries){const show=(names==='*'||names.includes(read(e)))&&fold(read(e)).includes(fold(searchTerm))&&(!excludeUnconfirmed||read(e)!=='Orchid Café & Restaurant');e.hidden=!show;if(show)n++;}actions.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));counter.textContent=n?n+' of '+entries.length+' selections':'No matching places. Change the search or region.';};
- cfg.groups.forEach(([label,names],i)=>{const b=decisionElement('button',label,'fm-filter-button');b.type='button';b.setAttribute('aria-pressed',String(i===0));b.addEventListener('click',()=>{if(i===0&&searchInput){searchInput.value='';searchTerm='';excludeUnconfirmed=false;const toggle=section.querySelector('[data-fm-confirmed-only]');if(toggle)toggle.checked=false;}apply(i)});actions.push(b);buttons.append(b);});
+ const apply=(i)=>{activeGroup=i;const names=cfg.groups[i][1];let n=0;for(const e of entries){const show=(names==='*'||names.includes(read(e)))&&fold(read(e)).includes(fold(searchTerm))&&(!excludeUnconfirmed||read(e)!=='Orchid Café & Restaurant')&&(diningType==='all'||diningTypes[diningType]?.includes(read(e)));e.hidden=!show;if(show)n++;}actions.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));counter.textContent=n?n+' of '+entries.length+' selections':'No matching places. Change the search, region or meal service.';};
+ cfg.groups.forEach(([label,names],i)=>{const b=decisionElement('button',label,'fm-filter-button');b.type='button';b.setAttribute('aria-pressed',String(i===0));b.addEventListener('click',()=>{if(i===0&&searchInput){searchInput.value='';searchTerm='';excludeUnconfirmed=false;const toggle=section.querySelector('[data-fm-confirmed-only]');if(toggle)toggle.checked=false;diningType='all';if(diningSelect)diningSelect.value='all';}apply(i)});actions.push(b);buttons.append(b);});
  section.append(buttons);
  if(route==='top10/eat/malawi'){
   const label=decisionElement('label','Find a restaurant','fm-restaurant-search');
   searchInput=document.createElement('input');searchInput.type='search';searchInput.placeholder='Search by name';searchInput.autocomplete='off';searchInput.dataset.fmRestaurantSearch='true';
   searchInput.addEventListener('input',()=>{searchTerm=searchInput.value;apply(activeGroup)});
   label.append(searchInput);section.append(label);
+  const typeLabel=decisionElement('label','Listed meal service','fm-restaurant-search fm-dining-type');
+  diningSelect=document.createElement('select');diningSelect.dataset.fmDiningType='true';
+  for(const [value,name] of [['all','Any service'],['breakfast','Breakfast or coffee'],['lunch','Lunch'],['dinner','Dinner'],['road','Road-trip stop']]){const opt=document.createElement('option');opt.value=value;opt.textContent=name;diningSelect.append(opt);}
+  diningSelect.addEventListener('change',()=>{diningType=diningSelect.value;apply(activeGroup);});
+  typeLabel.append(diningSelect);section.append(typeLabel);
   const toggleLabel=decisionElement('label',null,'fm-residual26-filter');const toggle=document.createElement('input');toggle.type='checkbox';toggle.dataset.fmConfirmedOnly='true';toggle.addEventListener('change',()=>{excludeUnconfirmed=toggle.checked;apply(activeGroup)});toggleLabel.append(toggle,document.createTextNode(' Hide listings with disputed operating status'));section.append(toggleLabel);
  }
  section.append(counter);grid.before(section);
@@ -487,6 +493,54 @@ function refineResidual26(root,route){
  }
 }
 
+// Scoped completion pass. No additional image copies or unverified property claims.
+const residual23Scope=new Set(["restaurant/21-grill-on-hannover","restaurant/kumbali-country-lodge-restaurant","restaurant/the-thyolo-house-restaurant","restaurant/ryalls-restaurant","restaurant/ama-khofi","restaurant/kips-mangochi","restaurant/orchid-caf-restaurant","place/misuku-hills","place/jb-shoreline-villa","place/luwawa-forest-lodge","place/lakeshore-romantic-bungalow","place/dedza-pottery","place/kumbali-country-lodge","place/latitude-13","place/rafiki-safari-camp","place/kumbali-lake-retreat","place/africa-house-malawi","place/kuwona-cottage","place/sunbird-nkopola","place/the-cabana","place/norman-carr-cottage","place/thangadzi-lodge","top10/eat/malawi"]);
+const residual23SourceLabels=Object.freeze({
+ 'restaurant/21-grill-on-hannover':'Restaurant and menu information',
+ 'restaurant/the-thyolo-house-restaurant':'Restaurant, food and setting',
+ 'restaurant/ryalls-restaurant':'Current hotel dining information',
+ 'restaurant/ama-khofi':'Garden centre dining and photographs',
+ 'restaurant/kips-mangochi':'Mangochi branch and contact information',
+ 'restaurant/orchid-caf-restaurant':'Original listing — status disputed',
+ 'place/lakeshore-romantic-bungalow':'Original property listing',
+ 'place/latitude-13':'Hotel website',
+ 'place/norman-carr-cottage':'Tourism directory listing; verify current operation'
+});
+function refineResidual23(root,route){
+ if(!residual23Scope.has(route)||isLocked(route,root)||root.dataset.fmResidual23===route)return;
+ root.dataset.fmResidual23=route;
+ const lead=root.querySelector('[data-fm-venue-lead]'),panel=lead?.querySelector('.fm-venue-source-panel'),actions=panel?.querySelector('.fm-venue-source-actions'),dest=root.querySelector('[data-fm-destination-decision]');
+ if(actions){
+  const add=(label,url)=>{let a=[...actions.querySelectorAll('a[href]')].find(x=>x.href.replace(/\/$/,'')===url.replace(/\/$/,''));if(!a){a=decisionElement('a',label+' ↗','fm-venue-source-link');a.href=url;a.target='_blank';a.rel='noopener noreferrer';actions.append(a);}else a.textContent=label+' ↗';a.dataset.fmResidual23Source='true';return a;};
+  if(route==='restaurant/ama-khofi')add('Garden centre dining and photographs','https://www.fourseasonsmalawi.com/shops-dinning');
+  if(route==='restaurant/kips-mangochi'){
+   add('Mangochi branch and contact information','https://www.kipsrestaurants.com/branches.php');
+   add('Chain menu — check branch availability','https://www.kipsrestaurants.com/');
+  }
+  if(lead.dataset.fmVenueLead==='source'){
+   const label=residual23SourceLabels[route];
+   const best=[...actions.querySelectorAll('a[href]')].find(a=>a.textContent.trim().startsWith(label||'__unmatched__'))||actions.querySelector('a[data-fm-venue-source]');
+   if(best){best.dataset.fmResidual23Primary='true';actions.prepend(best);}
+   const h=panel.querySelector('h2');if(h)h.textContent=route.startsWith('restaurant/')?'Menus & original venue information':'Property information & original photographs';
+   if(route.endsWith('orchid-caf-restaurant')||route.endsWith('norman-carr-cottage'))panel.dataset.fmResidual23Historical='true';
+  } else {
+   const best=actions.querySelector('a[data-fm-venue-source],a[data-fm-residual26-source]');if(best){best.dataset.fmResidual23Primary='true';actions.prepend(best);}
+   if(lead.dataset.fmVenueLead==='rights'){const h=panel.querySelector('h2');if(h)h.textContent='Original venue photography & details';}
+  }
+ }
+ if(dest&&route==='place/dedza-pottery'){
+  const planning=decisionElement('div',null,'fm-residual23-process');
+  const h=decisionElement('h3','Plan a pottery session');planning.append(h);
+  for(const [time,body] of [['48 hours before','Request a supervised pottery session in advance.'],['At the workshop','Use the prepared clay with staff guidance; children must be accompanied by an adult.'],['Allow at least two weeks','If keeping your pots, arrange collection after drying and firing.']]){const item=decisionElement('div',null,'fm-residual23-step');item.append(decisionElement('strong',time),decisionElement('p',body));planning.append(item);}
+  const a=decisionElement('a','Check the operator’s current conditions ↗','fm-decision-link');a.href='https://www.dedza-pottery.com/make-your-own-pots';a.target='_blank';a.rel='noopener noreferrer';planning.append(a);dest.append(planning);
+ }
+ if(dest&&route==='place/misuku-hills'){
+  const facts=decisionElement('div',null,'fm-residual23-process');facts.append(decisionElement('h3','Understand the terrain before travelling'));
+  for(const [name,body] of [['Satellite view','Use the aerial image to understand the scale and separation of the forest ridges.'],['Forest photographs','Scroll to the documented ground-level references for vegetation and landscape detail.'],['Access','Confirm local guidance and permitted routes; forest restoration is not evidence that visitor trails are open.']]){const item=decisionElement('div',null,'fm-residual23-step');item.append(decisionElement('strong',name),decisionElement('p',body));facts.append(item);}
+  dest.append(facts);
+ }
+}
+
 function refineResidualVisual(root,route){
  if(!residualVisualRoutes.has(route)||isLocked(route,root))return;
  root.dataset.fmResidualRefine=route;
@@ -515,6 +569,7 @@ function refineResidualVisual(root,route){
   box.append(a,decisionElement('p','External documentary reference. Date and photographer as published; not reproduced here.'));target.append(box);
  }
  refineResidual26(root,route);
+ refineResidual23(root,route);
 }
 
 function enhance(root){for(const gallery of root.querySelectorAll(listSelector))enhanceGallery(gallery)}
@@ -669,7 +724,7 @@ const previous=window.fmApplySubpageUI;
 if(typeof previous==='function'){
  window.fmApplySubpageUI=function(route,category,places,photoSlot,routePath,staySelection){
   const root=document.getElementById('app');if(!root)return previous.apply(this,arguments);
-  delete root.dataset.fmGm;delete root.dataset.fmGmPhoto;delete root.dataset.fmResidualRefine;delete root.dataset.fmResidual26;closeGallery();stopEditionGallery();
+  delete root.dataset.fmGm;delete root.dataset.fmGmPhoto;delete root.dataset.fmResidualRefine;delete root.dataset.fmResidual26;delete root.dataset.fmResidual23;closeGallery();stopEditionGallery();
   const result=previous.apply(this,arguments);
   // Owner-authorised title-only repair; excludes home, Likoma and all other macroareas.
   const titleRepair={
