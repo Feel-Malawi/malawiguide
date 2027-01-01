@@ -81,6 +81,24 @@
     }
     return out;
   }
+  function normalizeWallLayouts(sidecar,accepted){
+    const out=new Map(),seen=new Set();
+    if(!Array.isArray(sidecar?.items))return out;
+    for(const entry of sidecar.items){
+      if(!entry||seen.has(entry.id)){if(entry)out.delete(entry.id);continue;}seen.add(entry.id);
+      const c=entry.wall_layout;
+      if(!accepted.has(entry.id)||c?.evidence!=="visible_embed_geometry"||
+          c.logical_width!==320||c.content_width!==305||
+          ![1,1.25].includes(c.media_box_ratio)||c.header_px!==54)continue;
+      out.set(entry.id,{width:c.logical_width,contentWidth:c.content_width,box:c.media_box_ratio,header:c.header_px});
+    }
+    return out;
+  }
+  function wallCrop(w,h,layout){
+    if(!(w>0&&h>0)||!layout)return null;
+    const mw=layout.contentWidth,mh=mw*layout.box,scale=Math.max(w/mw,h/mh);
+    return {scale,x:(w-mw*scale)/2,y:(h-mh*scale)/2-layout.header*scale};
+  }
   function cinemaZoom(w,h,layout){
     if(!(w>0&&h>0)||!layout)return null;
     const logicalWidth=658,logicalHeight=1200;
@@ -188,7 +206,7 @@
   }
   // One visible, genuine provider surface per eligible nearby card. No
   // synthetic input; the retained iframe never changes parent or src.
-  function createDirectTapWall(doc,win,node,section,eligible,open){
+  function createDirectTapWall(doc,win,node,section,eligible,open,swipeTrial=false){
     const cards=new Map(),visible=new Map(),live=new Map(),failed=new Set();
     let enabled=false,retained=null,poll=0,focusTimer=0,focusRecord=null,keyboard=false,dead=false;
     const maxLive=6;
@@ -197,7 +215,9 @@
       if(!(w>0&&h>0))return;
       const layout=r.layout,logicalWidth=layout?658:320,logicalHeight=layout?1200:700;
       let scale,x,y;
-      if(layout&&!whole){
+      if(!cinema&&swipeTrial&&!layout&&r.wallLayout){
+        const z=wallCrop(w,h,r.wallLayout);scale=z.scale;x=z.x;y=z.y;
+      }else if(layout&&!whole){
         const mh=logicalWidth*layout.box,mw=mh/layout.ratio;
         // Inline tile matches the existing cover crop; enlarged view is contain.
         scale=cinema?Math.min(w/mw,h/mh,1.3):Math.max(w/mw,h/mh);
@@ -219,6 +239,7 @@
       if(!r)return;
       if(focusRecord===r)cancelFocus();
       r.host.remove();r.card.tile.hidden=false;r.card.article.removeAttribute("data-fm-direct-live");
+      if(swipeTrial){r.card.tile.removeAttribute("aria-hidden");r.card.tile.removeAttribute("tabindex");}
       live.delete(r.card);if(retained===r)retained=null;
     }
     function select(r,signal){
@@ -237,14 +258,19 @@
       frame.setAttribute("loading","eager");frame.setAttribute("referrerpolicy","strict-origin-when-cross-origin");
       const credit=node("span",e.credit+" · Instagram");credit.className="fm-direct-live-credit";
       const enlarge=node("button","↗");enlarge.type="button";enlarge.className="fm-direct-live-enlarge";enlarge.setAttribute("aria-label","Open full player: "+e.label);
-      const r={card,host,frame,layout:e.layout,credit:e.credit};
+      const r={card,host,frame,layout:e.layout,wallLayout:e.wallLayout,credit:e.credit};
       enlarge.addEventListener("click",()=>select(r,"manual"));
       const fail=()=>{if(retained===r||!live.has(card))return;failed.add(card.item.id);release(r);};
       // Provider load may remain pending even after its actual Play is visible.
       // Do not discard a visible surface merely because an arbitrary timer expires.
       frame.addEventListener("error",fail,{once:true});
       host.append(frame,credit,enlarge);section.append(host);live.set(card,r);
-      position(r);card.tile.hidden=true;card.article.setAttribute("data-fm-direct-live","true");
+      position(r);
+      // Original thumbnail stays behind the live surface, including its
+      // narrow touch gutters; the real provider Play remains on top.
+      if(swipeTrial){card.tile.setAttribute("aria-hidden","true");card.tile.setAttribute("tabindex","-1");}
+      else card.tile.hidden=true;
+      card.article.setAttribute("data-fm-direct-live","true");
       frame.setAttribute("src",url);
     }
     function reconcile(){
@@ -395,12 +421,13 @@
     const compactTrial=compactMode==="1"||compactMode==="qa"||maxTrial;
     const directTapTrial=maxTrial&&new URL(win.location.href).searchParams.get("fm-gallery-direct-tap")==="1";
     const directTapWall=maxTrial&&!directTapTrial&&new URL(win.location.href).searchParams.get("fm-gallery-one-tap")==="1";
+    const swipeTrial=directTapWall&&new URL(win.location.href).searchParams.get("fm-gallery-swipe")==="1";
     const compactQA=compactMode==="qa"||compactMode==="control"||maxMode==="qa";
     const catalogPilot=!standalone&&(hybridCatalog||pilotVersion==="v12"||pilotVersion==="v12-catalog");
     const v12Pilot=!standalone&&(pilotVersion==="v12-legacy"||directPilot||catalogPilot);
     const scrollPilot=!standalone&&(pilotVersion==="v11"||v12Pilot);
     const nativePilot=!standalone&&(pilotVersion==="v10"||scrollPilot);
-    let items=[],previews=new Map(),playback=new Map(),embeds=new Map(),cinemaLayouts=new Map(),directItems=[],taxonomy, section, active=null, io, observer, signature="", enabled=true, lastRoute="";
+    let items=[],previews=new Map(),playback=new Map(),embeds=new Map(),cinemaLayouts=new Map(),wallLayouts=new Map(),directItems=[],taxonomy, section, active=null, io, observer, signature="", enabled=true, lastRoute="";
     let manual=false, visible=new Map(), gallery=null, galleryMode="videos";
     let catalogRequest=null;
     function reloadCatalogPlayback(){
@@ -459,6 +486,7 @@
       if(compactTrial)section.setAttribute("data-fm-gallery-compact","trial");
       if(compactQA)section.setAttribute("data-fm-gallery-compact-qa","mobile-box");
       if(maxTrial)section.setAttribute("data-fm-gallery-max","trial");
+      if(swipeTrial)section.setAttribute("data-fm-gallery-swipe","trial");
       const toolbar=node("div");toolbar.className="fm-gallery-toolbar";
       const modes=node("div");modes.className="fm-gallery-modes";modes.setAttribute("role","group");modes.setAttribute("aria-label","Media type");
       const videos=node("button","Videos"),photos=node("button","Photos");
@@ -571,6 +599,9 @@
       const cinemaCredit=node("span");cinemaCredit.className="fm-gallery-cinema-credit";cinemaCredit.hidden=true;
       const cinemaToggle=node("button","Full player");cinemaToggle.type="button";cinemaToggle.className="fm-gallery-cinema-toggle";cinemaToggle.hidden=true;
       if(maxTrial)top.append(cinemaCredit,cinemaToggle);
+      const swipeButton=node("button","Swipe ↕");swipeButton.type="button";swipeButton.className="fm-gallery-swipe-toggle";swipeButton.hidden=true;
+      if(swipeTrial)top.append(swipeButton);
+      const swipeHint=node("div","Swipe ↑ ↓");swipeHint.className="fm-gallery-swipe-hint";swipeHint.setAttribute("aria-hidden","true");swipeHint.hidden=true;
       const stage=node("div");stage.className="fm-gallery-stage";
       const railLeft=node("div"),railRight=node("div");for(const rail of [railLeft,railRight]){rail.className="fm-gallery-swipe-rail";rail.setAttribute("aria-hidden","true");}
       const content=node("div");content.className="fm-gallery-dialog-content";
@@ -594,7 +625,7 @@
       const controls=node("div");controls.className="fm-gallery-dialog-controls";
       const prev=node("button","↑");prev.type="button";prev.setAttribute("aria-label","Previous video");
       const next=node("button","↓");next.type="button";next.setAttribute("aria-label","Next video");
-      controls.append(prev,next);dialog.append(top,stage,controls);section.append(dialog);
+      controls.append(prev,next);dialog.append(top,stage,controls);section.append(dialog);if(swipeTrial)section.append(swipeHint);
       if(scrollPilot){original.hidden=true;controls.hidden=true;}
       function syncPosters(){
         if(!scrollPilot)return;
@@ -682,11 +713,61 @@
         }
         compactCleanup=()=>{dispose();cinemaToggle.removeEventListener("click",toggle);cinemaToggle.hidden=true;cinemaCredit.hidden=true;};
       }
+      let swipeCleanup=null;
+      function clearSwipe(){if(swipeCleanup){swipeCleanup();swipeCleanup=null;}}
+      function installSwipe(host,frame,tapped=false){
+        if(!swipeTrial||!host||!frame)return;
+        clearSwipe();
+        let state="",beforeFull="ready",timer=0,poll=0,keyboard=false,disposed=false;
+        const gutters=[];
+        // Only ordinary slide frames live inside the native scroll container.
+        // On unplayed slides these see-through margins leave the actual Play
+        // target exposed while giving the parent a native vertical gesture.
+        if(host!==activeDirect?.host)for(const edge of ["top","bottom","left","right"]){
+          const rail=node("span");rail.className="fm-gallery-gesture-gutter fm-gallery-gesture-"+edge;
+          rail.setAttribute("aria-hidden","true");host.append(rail);gutters.push(rail);
+        }
+        const cancel=()=>{if(timer)win.clearTimeout(timer);timer=0;};
+        const set=next=>{
+          if(disposed)return;
+          cancel();state=next;host.setAttribute("data-fm-swipe-state",next);dialog.setAttribute("data-fm-swipe-state",next);
+          swipeButton.hidden=false;swipeHint.hidden=next!=="scroll";
+          swipeButton.textContent=next==="scroll"?"Controls":"Swipe ↕";
+          swipeButton.setAttribute("aria-label",next==="scroll"?"Enable video controls":"Enable full-area vertical swipe");
+          swipeButton.setAttribute("aria-pressed",String(next==="scroll"));
+        };
+        const toggle=()=>set(state==="scroll"?"controls":"scroll");
+        // A genuine provider tap has already occurred for a retained entry.
+        // Otherwise detect frame focus after the same brief delay. Focus is
+        // only a UI gesture signal, never proof the provider started playback.
+        const check=()=>{
+          if(disposed||state!=="ready"||document.hidden||keyboard||document.activeElement!==frame){cancel();return;}
+          if(!timer)timer=win.setTimeout(()=>{timer=0;if(!disposed&&state==="ready"&&!document.hidden&&!keyboard&&document.activeElement===frame)set("scroll");},700);
+        };
+        const tick=()=>{if(disposed)return;check();poll=win.setTimeout(tick,180);};
+        const key=e=>{if(e.key==="Tab"){keyboard=true;cancel();if(state==="scroll")set("controls");}};
+        const pointer=()=>{keyboard=false;};
+        // Restore actual provider interaction whenever the whole player is
+        // requested; on returning to Cinema the swipe area is restored.
+        const full=()=>{if(cinemaToggle.textContent==="Maximise"){beforeFull=state;set("controls");}else set(beforeFull==="ready"?"ready":"scroll");};
+        swipeButton.addEventListener("click",toggle);cinemaToggle.addEventListener("click",full);
+        win.addEventListener("blur",check);document.addEventListener("focusin",check);document.addEventListener("keydown",key);document.addEventListener("pointerdown",pointer);
+        set(tapped?"scroll":"ready");tick();
+        swipeCleanup=()=>{
+          disposed=true;cancel();if(poll)win.clearTimeout(poll);
+          swipeButton.removeEventListener("click",toggle);cinemaToggle.removeEventListener("click",full);
+          win.removeEventListener("blur",check);document.removeEventListener("focusin",check);document.removeEventListener("keydown",key);document.removeEventListener("pointerdown",pointer);
+          host.removeAttribute("data-fm-swipe-state");dialog.removeAttribute("data-fm-swipe-state");
+          for(const rail of gutters)rail.remove();
+          swipeButton.hidden=true;swipeHint.hidden=true;
+        };
+      }
       function unload(){
+        clearSwipe();
         generation++;mounted=false;attempted=false;attemptedKey=null;
         if(embedTimer)win.clearTimeout(embedTimer);embedTimer=0;
         if(compactCleanup){compactCleanup();compactCleanup=null;}
-        if(activeDirect){wallTap?.release(activeDirect);activeDirect=null;directAnchor=null;}
+        if(activeDirect){wallTap?.release(activeDirect);activeDirect=null;directAnchor=null;if(swipeTrial)dialog.removeAttribute("data-fm-direct-entry");}
         // Preserve the actual HTMLVideoElement across catalog slides. WebKit
         // remembers interaction per element, not merely per page. Release all
         // media bytes and per-source handlers before moving to another slide.
@@ -728,7 +809,8 @@
             const change=()=>{directWhole=!directWhole;cinemaToggle.textContent=directWhole?"Maximise":"Full player";cinemaToggle.setAttribute("aria-label",directWhole?"Maximise video view":"Restore full Instagram player");wallTap?.expand(selected,directAnchor,directWhole);};
             if(selected.layout)cinemaToggle.addEventListener("click",change);
             compactCleanup=()=>{cinemaToggle.removeEventListener("click",change);cinemaToggle.hidden=true;cinemaCredit.hidden=true;};
-            wallTap?.expand(selected,directAnchor,directWhole);return;
+            wallTap?.expand(selected,directAnchor,directWhole);
+            installSwipe(selected.host,selected.frame,dialog.getAttribute("data-fm-direct-signal")==="frame-focus");return;
           }
           wallTap?.release(selected);
         }
@@ -765,6 +847,7 @@
                   frame.setAttribute("src",frameUrl);
                   host.append(frame);slot.append(host);
                   fitCompactFrame(host,frame,item);
+                  installSwipe(host,frame);
                   if(serial!==generation)return;
                   embedTimer=win.setTimeout(()=>{embedTimer=0;if(serial===generation&&!slot.querySelector("iframe"))failed();},15000);
                 }catch(e){failed();}
@@ -1058,9 +1141,12 @@
         wallTap=createDirectTapWall(document,win,node,section,card=>{
           const permalink=officialEmbed(card.item);
           if(!permalink||authorized(card.item)||!autoAllowed())return null;
-          const layout=cinemaLayouts.get(card.item.id)||null;
-          return {permalink,layout,credit:layout?.author||card.item.preview_credit||"Original creator",label:label(card.item)};
-        },(record,signal)=>{dialog.setAttribute("data-fm-direct-signal",signal);open(record.card.item,record.card.tile,record);});
+          const layout=cinemaLayouts.get(card.item.id)||null,wallLayout=wallLayouts.get(card.item.id)||null;
+          // Unmeasured future layouts retain their approved cover and ordinary
+          // in-site player instead of displaying ill-fitting provider chrome.
+          if(swipeTrial&&!layout&&!wallLayout)return null;
+          return {permalink,layout,wallLayout,credit:layout?.author||card.item.preview_credit||"Original creator",label:label(card.item)};
+        },(record,signal)=>{dialog.setAttribute("data-fm-direct-signal",signal);open(record.card.item,record.card.tile,record);},swipeTrial);
       }
       root.insertBefore(section,root.firstChild);
       gallery={refresh:refreshWall,destroy:()=>{dead=true;tapPilot?.destroy();wallTap?.destroy();closeNow(false);stopCatalogChecks();if(sourceTimer)win.clearTimeout(sourceTimer);capturedFrames.clear();win.removeEventListener?.("popstate",pop);if(catalogPilot)win.removeEventListener("online",catalogOnline);if(scrollPilot)win.removeEventListener("resize",requestScrollUpdate);root.classList.remove("fm-gallery-video-mode","fm-gallery-photo-mode","fm-gallery-player-open");}};
@@ -1154,7 +1240,7 @@
         .then(async responses=>{
           if(responses.slice(0,2).some(r=>!r.ok))throw Error("Feed unavailable");
           const [feed,tax]=await Promise.all(responses.slice(0,2).map(r=>r.json()));
-          items=normalizeFeed(feed,tax);taxonomy=tax;previews=normalizePreviews(responses[2],items);playback=normalizePlayback(responses[3],items);embeds=normalizeEmbeds(responses[4],items);cinemaLayouts=normalizeCinemaLayouts(responses[4],embeds);
+          items=normalizeFeed(feed,tax);taxonomy=tax;previews=normalizePreviews(responses[2],items);playback=normalizePlayback(responses[3],items);embeds=normalizeEmbeds(responses[4],items);cinemaLayouts=normalizeCinemaLayouts(responses[4],embeds);wallLayouts=normalizeWallLayouts(responses[4],embeds);
           if(directPilot){
             const demo=normalizeDirectDemo(responses[3],tax);directItems=demo.items;
             for(const [id,p] of demo.playback)playback.set(id,p);
@@ -1174,7 +1260,7 @@
     win.addEventListener("pageshow",()=>{if(taxonomy)requestDraw();});
     if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",initialise,{once:true});else initialise();
   }
-  if(typeof module==="object"&&module.exports)module.exports={normalizeFeed,normalizePreviews,normalizePlayback,normalizeEmbeds,normalizeCinemaLayouts,cinemaZoom,normalizeDirectDemo,containedEmbedUrl,scope,select};
+  if(typeof module==="object"&&module.exports)module.exports={normalizeFeed,normalizePreviews,normalizePlayback,normalizeEmbeds,normalizeCinemaLayouts,normalizeWallLayouts,wallCrop,cinemaZoom,normalizeDirectDemo,containedEmbedUrl,scope,select};
   else if(global.document)start(global.document,global,{
     allowed:()=>typeof fmExternalMediaAllowed==="function"&&fmExternalMediaAllowed(),
     mount:(slot,url)=>{if(typeof fmWallMountInstagram!=="function")return false;fmWallMountInstagram(slot,url);return Boolean(slot.querySelector(".fm5-ig-host"));},

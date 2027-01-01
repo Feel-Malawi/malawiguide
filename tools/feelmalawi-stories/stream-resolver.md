@@ -96,3 +96,34 @@ acquisition, video download, additional thumbnail or audio manipulation. The
 new integrated route requires fresh physical iPhone validation before it can
 replace the stable default. The prior owner's iPhone confirmation applies to
 the feasibility panel only.
+
+## One Tap + Swipe — owner iPhone confirmation and follow-up (1 January 2027)
+
+The owner confirmed the integrated One Tap3 gallery on a physical iPhone:
+tapping the real visible Play opens the video and playback starts. Their
+screenshot identified the mixed square/4:5 provider chrome and they reported
+that vertical navigation inside the playing iframe was still missing.
+
+Opt-in `fm-gallery-max=1&fm-gallery-one-tap=1&fm-gallery-swipe=1` keeps the
+exact original iframe and source. After provider-frame focus, change only
+pointer hit-testing on the playing surface, allowing the entire video area
+to deliver normal touch/wheel input to the existing native scroll-snap
+stage. No simulated click, playback command, reparenting, or gesture-based
+fake carousel. Controls and Full player restore genuine provider interaction
+without a reload. A newly mounted ordinary iframe exposes its actual Play
+in the center and parent-native swipe gutters at its edges until the focus
+signal; the same reversible Controls/Swipe button always remains available.
+A manual expand without detected Play remains interactive first. Preview-only
+cards remain preview-only; leaving the active slide releases its frame.
+
+Measure the three nonportrait embed media boxes in the existing 320px
+logical iframe: BoinxXVnZGK and CGasTqbFKQq square, CHNIjSajbwK 4:5, all
+with observed 305px content width and 54px header. Crop the live tile to
+the observed media area, not the header/footer; keep the original static
+cover in place underneath the live surface. The registered portrait
+layouts and expanded fit geometry remain unchanged. Future unmeasured
+embeds preserve their static thumbnail and manual in-site player until
+geometry is verified. No thumbnail asset or catalog changes, no video download.
+Preserve the previous user-confirmed One Tap3 URL (without swipe flag)
+as a rollback. A new physical iPhone test is still required for the
+full-area swipe mode and the corrected tile geometry.

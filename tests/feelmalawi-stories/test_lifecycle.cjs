@@ -735,3 +735,60 @@ test("Integrated wall loads at most six visible approved embeds and removes offs
  assert.equal(root.querySelectorAll("iframe").length,0);
  x.consent(false);
 });
+
+test("One Tap Swipe changes only the hit-test mode after genuine frame focus, preserving the iframe and restoring controls",async()=>{
+ const portrait={evidence:"visible_embed_geometry",author:"@Creator",cover_ratio:16/9,media_box_ratio:1.25,header_px:54};
+ const square={evidence:"visible_embed_geometry",logical_width:320,content_width:305,media_box_ratio:1,header_px:54};
+ const registry=embedFixture([{...embedRecord(v10Items[0]),cinema_layout:portrait},{...embedRecord(v10Items[1]),wall_layout:square}]);
+ const x=fake("#/gallery","",v10Items,null,v10Registry([]),"v12-embed&fm-gallery-max=1&fm-gallery-one-tap=1&fm-gallery-swipe=1",registry);await x.settle();
+ const root=x.doc.root,dialog=root.querySelector(".fm-gallery-dialog"),tiles=root.querySelectorAll(".fm-gallery-tile");
+ const old=x.doc.createElement;x.doc.createElement=t=>{const el=old(t);if(t==="div"){el.clientWidth=378;el.clientHeight=660;}return el;};
+ for(const a of tiles)a.getBoundingClientRect=()=>({left:20,top:100,width:125,height:166});
+ x.consent(true);x.observers.forEach(o=>o.cb(tiles.map(target=>({target,isIntersecting:true,intersectionRatio:1}))));
+ const hosts=root.querySelectorAll(".fm-direct-live-host"),frame=hosts[0].querySelector("iframe"),src=frame.getAttribute("src");
+ assert.equal(hosts.length,2);assert.equal(dialog.hidden,true);assert.equal(tiles[0].querySelector("button").hidden,false);
+ assert.equal(tiles[0].querySelector("button").getAttribute("aria-hidden"),"true");
+ const secondFrame=hosts[1].querySelector("iframe");
+ assert.equal(secondFrame.style.width,"320px");
+ assert.equal(secondFrame.style.transform,"translate(-25.5px,-29.39016393442623px) scale(0.5442622950819672)");
+ x.doc.activeElement=frame;x.win.fire("blur");await new Promise(r=>setTimeout(r,760));
+ assert.equal(dialog.getAttribute("data-fm-swipe-state"),"scroll");
+ assert.equal(hosts[0].getAttribute("data-fm-swipe-state"),"scroll");
+ assert.equal(root.querySelector("iframe"),frame);assert.equal(frame.getAttribute("src"),src);assert.equal(x.mountCalls.length,2);
+ const toggle=root.querySelector(".fm-gallery-swipe-toggle"),full=root.querySelector(".fm-gallery-cinema-toggle");
+ assert.equal(toggle.textContent,"Controls");assert.equal(root.querySelector(".fm-gallery-swipe-hint").hidden,false);
+ toggle.fire("click");assert.equal(dialog.getAttribute("data-fm-swipe-state"),"controls");assert.equal(root.querySelector("iframe"),frame);
+ toggle.fire("click");assert.equal(dialog.getAttribute("data-fm-swipe-state"),"scroll");
+ full.fire("click");assert.equal(dialog.getAttribute("data-fm-swipe-state"),"controls");full.fire("click");assert.equal(dialog.getAttribute("data-fm-swipe-state"),"scroll");
+ const stage=root.querySelector(".fm-gallery-stage");stage.scrollTop=stage.clientHeight;stage.fire("scroll");await new Promise(r=>setTimeout(r,20));
+ const next=root.querySelector("iframe");assert.notEqual(next,frame);assert.equal(root.querySelectorAll("iframe").length,1);assert.equal(root.querySelectorAll(".fm-gallery-gesture-gutter").length,4);
+ assert.equal(root.querySelectorAll(".fm-gallery-gesture-top").length,1);assert.equal(dialog.getAttribute("data-fm-swipe-state"),"ready");
+ x.doc.activeElement=next;x.win.fire("blur");await new Promise(r=>setTimeout(r,760));
+ assert.equal(dialog.getAttribute("data-fm-swipe-state"),"scroll");assert.equal(root.querySelector("iframe"),next);
+ x.consent(false);assert.equal(dialog.getAttribute("data-fm-swipe-state"),null);assert.equal(root.querySelectorAll("iframe").length,0);assert.equal(toggle.hidden,true);
+ x.win.history.back();assert.equal(dialog.hidden,true);assert.equal(tiles[0].querySelector("button").getAttribute("aria-hidden"),null);
+});
+
+test("Wall geometry supports verified square and 4:5 formats without granting new embed permission",()=>{
+ const {normalizeWallLayouts,wallCrop}=require("../../assets/feelmalawi-stories/widget.js");
+ const l={evidence:"visible_embed_geometry",logical_width:320,content_width:305,media_box_ratio:1.25,header_px:54};
+ const e={id:"X",wall_layout:l};
+ assert.equal(normalizeWallLayouts({items:[e]},new Map()).size,0);
+ assert.equal(normalizeWallLayouts({items:[e,e]},new Map([["X","known"]])).size,0);
+ assert.equal(normalizeWallLayouts({items:[{...e,wall_layout:{...l,media_box_ratio:2}}]},new Map([["X","known"]])).size,0);
+ const map=normalizeWallLayouts({items:[e]},new Map([["X","known"]]));
+ const box=map.get("X"),z=wallCrop(118,166,box);
+ assert.ok(box.contentWidth*z.scale>=118);assert.ok(box.contentWidth*box.box*z.scale>=166);
+ assert.ok(z.y+box.header*z.scale<=0);assert.ok(z.y+(box.header+box.contentWidth*box.box)*z.scale>=165.999);
+});
+
+test("Swipe trial leaves unmeasured, eligible clips as original covers with the standard in-site player",async()=>{
+ const x=fake("#/gallery","",v10Items,null,v10Registry([]),"v12-embed&fm-gallery-max=1&fm-gallery-one-tap=1&fm-gallery-swipe=1",embedFixture([embedRecord(v10Items[0])]));
+ await x.settle();x.consent(true);const root=x.doc.root,tiles=root.querySelectorAll(".fm-gallery-tile");
+ x.observers.forEach(o=>o.cb(tiles.map(target=>({target,isIntersecting:true,intersectionRatio:1}))));
+ assert.equal(root.querySelectorAll("iframe").length,0);assert.equal(tiles[0].querySelector("button").hidden,false);
+ tiles[0].querySelector("button").fire("click");assert.equal(root.querySelectorAll("iframe").length,1);
+ assert.equal(root.querySelector(".fm-gallery-dialog").getAttribute("data-fm-swipe-state"),"ready");
+ root.querySelector(".fm-gallery-swipe-toggle").fire("click");assert.equal(root.querySelector(".fm-gallery-dialog").getAttribute("data-fm-swipe-state"),"scroll");
+ x.win.history.back();assert.equal(root.querySelectorAll("iframe").length,0);
+});

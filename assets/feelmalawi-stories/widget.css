@@ -205,3 +205,22 @@
 .fm-direct-live-host[data-fm-direct-live="cinema"]{position:fixed;z-index:2147483641;pointer-events:auto}
 .fm-direct-live-host[data-fm-direct-live="cinema"]>.fm-direct-live-credit,.fm-direct-live-host[data-fm-direct-live="cinema"]>.fm-direct-live-enlarge{display:none}
 .fm-direct-live-anchor{pointer-events:none}
+
+/* One Tap + Swipe: the genuine provider frame stays connected and plays.
+   After its real tap/focus, only hit-testing changes so touch/wheel reaches
+   the actual scroll-snap stage. Controls can be restored without remounting. */
+.fm-gallery-v11[data-fm-gallery-swipe="trial"] .fm-gallery-stage{touch-action:pan-y;overscroll-behavior-y:contain}
+.fm-gallery-v11[data-fm-gallery-swipe="trial"] .fm-gallery-v11-slide{scroll-snap-stop:always}
+.fm-gallery-v11[data-fm-gallery-swipe="trial"] [data-fm-swipe-state="scroll"]:is(.fm-direct-live-host,.fm-gallery-contained),
+.fm-gallery-v11[data-fm-gallery-swipe="trial"] [data-fm-swipe-state="scroll"]:is(.fm-direct-live-host,.fm-gallery-contained) iframe{pointer-events:none!important;touch-action:pan-y}
+.fm-gallery-gesture-gutter{position:absolute;z-index:3;pointer-events:none;touch-action:pan-y;display:none}
+.fm-gallery-contained[data-fm-swipe-state="ready"]>.fm-gallery-gesture-gutter{display:block;pointer-events:auto}
+.fm-gallery-gesture-top{top:0;left:0;right:0;height:18%}
+.fm-gallery-gesture-bottom{bottom:0;left:0;right:0;height:30%}
+.fm-gallery-gesture-left{top:18%;bottom:30%;left:0;width:17%}
+.fm-gallery-gesture-right{top:18%;bottom:30%;right:0;width:17%}
+.fm-gallery-v11[data-fm-gallery-swipe="trial"] .fm-gallery-dialog-top .fm-gallery-swipe-toggle{font:600 11px/1.2 system-ui;min-width:68px;min-height:44px;padding:5px 8px;white-space:nowrap;border-radius:20px}
+.fm-gallery-swipe-hint{position:fixed;bottom:max(8px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);z-index:2147483642;color:#fff;text-shadow:0 1px 5px #000;background:#0007;padding:4px 9px;border-radius:14px;font:500 10px/1.2 system-ui;pointer-events:none}
+.fm-gallery-v11[data-fm-gallery-swipe="trial"] .fm-gallery-dialog-top .fm-gallery-cinema-credit{flex:1;min-width:0;max-width:none;text-align:center}
+.fm-gallery-v11[data-fm-gallery-swipe="trial"] .fm-direct-live-host[data-fm-direct-live="wall"] .fm-direct-live-enlarge{width:26px;height:26px;font-size:13px}
+.fm-gallery-v11[data-fm-gallery-swipe="trial"] .fm-direct-live-host[data-fm-direct-live="wall"] .fm-direct-live-credit{font-size:8px;left:0;right:0;bottom:0;padding:2px 3px}

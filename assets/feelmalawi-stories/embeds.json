@@ -89,7 +89,14 @@
       "provider_permalink": "https://www.instagram.com/p/BoinxXVnZGK/",
       "qa_checked_at": "2026-12-31T09:27:47.215Z",
       "player_qa": "in_site_play_control_observed",
-      "audio_observation": "no_named_music_shown"
+      "audio_observation": "no_named_music_shown",
+      "wall_layout": {
+        "evidence": "visible_embed_geometry",
+        "logical_width": 320,
+        "content_width": 305,
+        "media_box_ratio": 1,
+        "header_px": 54
+      }
     },
     {
       "id": "CHNIjSajbwK",
@@ -99,7 +106,14 @@
       "provider_permalink": "https://www.instagram.com/p/CHNIjSajbwK/",
       "qa_checked_at": "2026-12-31T09:27:47.215Z",
       "player_qa": "in_site_play_control_observed",
-      "audio_observation": "no_named_music_shown"
+      "audio_observation": "no_named_music_shown",
+      "wall_layout": {
+        "evidence": "visible_embed_geometry",
+        "logical_width": 320,
+        "content_width": 305,
+        "media_box_ratio": 1.25,
+        "header_px": 54
+      }
     },
     {
       "id": "DhXS8v0ImZ2",
@@ -193,7 +207,14 @@
       "provider_permalink": "https://www.instagram.com/p/CGasTqbFKQq/",
       "qa_checked_at": "2026-12-31T09:27:47.215Z",
       "player_qa": "in_site_play_control_observed",
-      "audio_observation": "no_named_music_shown"
+      "audio_observation": "no_named_music_shown",
+      "wall_layout": {
+        "evidence": "visible_embed_geometry",
+        "logical_width": 320,
+        "content_width": 305,
+        "media_box_ratio": 1,
+        "header_px": 54
+      }
     },
     {
       "id": "DI0fViMtLxi",
