@@ -451,8 +451,9 @@
     const editorialCinemaTrial=cinemaPolishTrial&&new URL(win.location.href).searchParams.get("fm-gallery-editorial")==="1";
     // Opt-in filmstrip: no change to the previously approved Cinema modes.
     const filmstripMode=new URL(win.location.href).searchParams.get("fm-gallery-filmstrip");
-    const filmstripTrial=editorialCinemaTrial&&["1","2","3"].includes(filmstripMode);
-    const filmstripStableTrial=filmstripTrial&&filmstripMode==="3";
+    const filmstripTrial=editorialCinemaTrial&&["1","2","3","4"].includes(filmstripMode);
+    const filmstripMiniTrial=filmstripTrial&&filmstripMode==="4";
+    const filmstripStableTrial=filmstripTrial&&(filmstripMode==="3"||filmstripMiniTrial);
     const filmstripScrollTrial=filmstripTrial&&(filmstripMode==="2"||filmstripStableTrial);
     const touchSwipe=directTapWall&&(swipeMode==="2"||smoothSwipe);
     const swipeTrial=directTapWall&&(swipeMode==="1"||touchSwipe);
@@ -530,6 +531,7 @@
       if(filmstripTrial)section.setAttribute("data-fm-gallery-filmstrip","trial");
       if(filmstripScrollTrial)section.setAttribute("data-fm-filmstrip-scroll","all");
       if(filmstripStableTrial)section.setAttribute("data-fm-filmstrip-stable","true");
+      if(filmstripMiniTrial)section.setAttribute("data-fm-filmstrip-mini","true");
       const toolbar=node("div");toolbar.className="fm-gallery-toolbar";
       const modes=node("div");modes.className="fm-gallery-modes";modes.setAttribute("role","group");modes.setAttribute("aria-label","Media type");
       const videos=node("button","Videos"),photos=node("button","Photos");
@@ -995,7 +997,10 @@
         const header=layout?layout.header:wall.header;
         // The small window is a visible crop of the actual provider video,
         // with its real Play centered and sized for a finger; label is separate.
-        const scale=(layout?0.68:1.04)*(cinemaPolishTrial?0.5:1);
+        // Only shrink the genuine provider document within its existing 54px
+        // touch surface. Portrait and wall layouts have different natural
+        // glyph sizes, so calibrate their visual scales independently.
+        const scale=filmstripMiniTrial?(layout?0.20:0.18):(layout?0.68:1.04)*(cinemaPolishTrial?0.5:1);
         frame.style.width=lw+"px";frame.style.height=lh+"px";
         frame.style.transform="translate("+((w-lw*scale)/2)+"px,"+((h-mh*scale)/2-header*scale)+"px) scale("+scale+")";
       }
@@ -1004,7 +1009,7 @@
         // visible genuine Play hit area covers the thumbnail; the surrounding
         // top/bottom edges remain available for native horizontal scrolling.
         const size=Math.min(54,rect.width-2,rect.height-8);if(size<48)return false;
-        const props={left:(rect.left+(rect.width-size)/2)+"px",top:(filmstripScrollTrial?rect.bottom-size-3:rect.top+(rect.height-size)/2)+"px",width:size+"px",height:size+"px"};
+        const props={left:(rect.left+(rect.width-size)/2)+"px",top:(filmstripMiniTrial?rect.top+rect.height*.60-size/2:filmstripScrollTrial?rect.bottom-size-3:rect.top+(rect.height-size)/2)+"px",width:size+"px",height:size+"px"};
         // Do not resize/reposition the same composited iframe when the scroll
         // geometry hasn't changed. The true Play remains the same hit target.
         for(const [key,value] of Object.entries(props))if(!filmstripStableTrial||record.host.style[key]!==value)record.host.style[key]=value;

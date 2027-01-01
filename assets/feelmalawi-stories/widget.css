@@ -417,3 +417,14 @@
 .fm-gallery-v11[data-fm-filmstrip-stable="true"] .fm-gallery-nav-live[data-fm-film-play="true"]{backface-visibility:hidden;-webkit-backface-visibility:hidden}
 .fm-gallery-v11[data-fm-filmstrip-stable="true"] .fm-gallery-dialog-top{backface-visibility:hidden;-webkit-backface-visibility:hidden}
 .fm-gallery-v11[data-fm-filmstrip-stable="true"] .fm-gallery-v11-fallback{padding-bottom:calc(120px + env(safe-area-inset-bottom))}
+
+/* Filmstrip V4: authentic, smaller Instagram Play glyphs. The soft circular
+   crop minimizes the inset picture patch while preserving the original 54px
+   iframe host, its actual input, and the unobstructed upper swipe region.
+   This styling is removed automatically when that very iframe is promoted. */
+.fm-gallery-v11[data-fm-filmstrip-mini="true"] .fm-gallery-nav-live[data-fm-film-play="true"][data-direction]{
+  background:transparent;border-radius:50%;box-shadow:none;
+  -webkit-mask-image:radial-gradient(circle closest-side,#000 0%,#000 46%,#000b 60%,transparent 86%);
+  mask-image:radial-gradient(circle closest-side,#000 0%,#000 46%,#000b 60%,transparent 86%);
+}
+.fm-gallery-v11[data-fm-filmstrip-mini="true"]:not([data-fm-film-moving="true"]):not([data-fm-nav-drag="true"]) .fm-gallery-nav-live[data-fm-film-play="true"]{opacity:.88}
