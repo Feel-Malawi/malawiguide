@@ -258,7 +258,8 @@ function enhanceTop10(root,route){
 const destinationLeadFiles=Object.freeze({
  'place/elephant-marsh':'elephant-marsh-2024-canoe-cc-by-4.webp',
  'place/mwabvi-wildlife-reserve':'mwabvi-forest-2018-kakna-cc-by-sa.jpg',
- 'place/dedza-pottery':'dedza-pottery-coffee-service-2009-cc-by-3.jpg'
+ 'place/dedza-pottery':'dedza-pottery-coffee-service-2009-cc-by-3.jpg',
+ 'place/misuku-hills':'misuku-sentinel-true-colour-2026-09-17.jpg'
 });
 function promoteDestinationLead(root,route){
  const file=destinationLeadFiles[route];
@@ -272,8 +273,8 @@ function promoteDestinationLead(root,route){
  if(!figure||!caption||caption.querySelectorAll('a[href^="https:"]').length<2||!eligibleMedia(img))return;
  const gallery=figure.parentElement,section=gallery.closest('.fm-gm-exact-section');
  // Documentary ceramics deserve an editorial split, not a crop implying a destination landscape.
- const archival=route==='place/dedza-pottery';
- hero.dataset.fmDestinationLead=archival?'archive':'photo';
+ const satellite=route==='place/misuku-hills',archival=route==='place/dedza-pottery';
+ hero.dataset.fmDestinationLead=satellite?'satellite':archival?'archive':'photo';
  figure.dataset.fmOriginalPlacement=figure.getAttribute('data-placement')||'supplementary-gallery';
  figure.dataset.placement=route+'/article-hero';
  figure.classList.add('photo');figure.classList.remove('fm-gm-tile');
@@ -281,7 +282,7 @@ function promoteDestinationLead(root,route){
  caption.classList.add('credit');
  caption.style.cssText='position:absolute;bottom:0;left:0;right:0;z-index:5;margin:0;padding:5px 10px;background:rgba(7,29,25,.89);font-size:10px;line-height:1.35;color:white;opacity:1;pointer-events:auto;';
  for(const a of caption.querySelectorAll('a')){a.style.color='white';a.style.textDecoration='underline';}
- if(archival){hero.classList.add('fm-destination-archive-lead');hero.append(figure);}
+ if(archival||satellite){hero.classList.add('fm-destination-archive-lead');hero.append(figure);}
  else{hero.prepend(figure);hero.classList.add('fm-destination-photo-lead');}
  if(section&&!gallery.querySelector('img'))section.remove();
  else if(gallery.matches('div,article')&&!gallery.querySelector('img,a,p,h2,h3,button')&&!gallery.textContent.trim())gallery.remove();
