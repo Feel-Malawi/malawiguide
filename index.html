@@ -2102,6 +2102,18 @@ if(new Set(["restaurant/21-grill-on-hannover","restaurant/kumbali-country-lodge-
    if(label)a.setAttribute('aria-label',label+' — '+title);
   }
  }
+ const extraPhotoSources=Object.freeze({"place/sunbird-nkopola":[["Sunbird’s 2016 annual report (pp. 2–3)","https://www.sunbirdmalawi.com/assets/SUNBIRD%20ANNUAL%20REPORT%202016.pdf#page=2","Historical resort photograph; not a current facilities check."],["Nkopola as photographed in 1971","https://www.malawi.si/Locations/slides/Nkopola.html","Historical view by Michael K. Oliver."]],"place/rafiki-safari-camp":[["Tourism directory property photographs","https://www.malawitourism.com/regions/central-malawi/nkhotakota-wildlife-reserve/rafiki-safari-camp/","Property photographs as published by the tourism directory."]]});
+ const sourceActions=venue?.querySelector('.fm-venue-source-actions');
+ if(sourceActions&&extraPhotoSources[route]&&!sourceActions.querySelector('[data-fm-qw-photo-source]')){
+  for(const [label,url,description] of extraPhotoSources[route]){
+   if([...sourceActions.querySelectorAll('a[href]')].some(a=>a.href===url))continue;
+   const link=document.createElement('a');link.dataset.fmQwPhotoSource='true';link.href=url;link.target='_blank';link.rel='noopener noreferrer';
+   link.className='fm-venue-source-link';link.textContent=label+' ↗';link.setAttribute('aria-label',label+' — '+title);
+   const item=document.createElement('div');item.style.cssText='min-width:0;max-width:100%;';
+   const note=document.createElement('p');note.textContent=description;note.style.cssText='margin:.25rem 0 .5rem;font-size:.8rem;line-height:1.45;overflow-wrap:anywhere;';
+   item.append(link,note);sourceActions.append(item);
+  }
+ }
  if(route==='place/misuku-hills'){
   const dest=app.querySelector('[data-fm-destination-decision]');
   if(dest&&!dest.querySelector('[data-fm-qw-misuku]')){
