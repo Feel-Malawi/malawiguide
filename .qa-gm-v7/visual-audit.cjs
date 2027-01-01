@@ -1,12 +1,12 @@
 const {chromium,webkit,devices}=require('playwright');
 const fs=require('fs'),crypto=require('crypto'),assert=require('assert');
 const rows=JSON.parse(fs.readFileSync('.qa-gm-v7/retest-inventory.json','utf8')),origin='https://feelmalawi.com/',engine=process.env.QA_ENGINE||'chromium',mobile=engine==='webkit',output='visual-qa';fs.mkdirSync(output,{recursive:true});
-const expected={"js":"73ecff95703e205c74e788573dd693aeb1a628ae","css":"fcfee583327db04b00ff24c97961a2888bc64203"};
+const expected={"js":"1017d76a136999c816ffa9054489f9402829d125","css":"fcfee583327db04b00ff24c97961a2888bc64203"};
 const git=b=>crypto.createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex'),wait=ms=>new Promise(r=>setTimeout(r,ms));
 (async()=>{
  const browser=await (mobile?webkit:chromium).launch({headless:true}),context=await browser.newContext(mobile?{...devices['iPhone 13 Pro']}:{viewport:{width:1440,height:960},deviceScaleFactor:1});
  let verified=false,hashes={};
- for(let attempt=0;attempt<36;attempt++){let ok=true;for(const [path,h] of [['index.html',null],['assets/brand/subpage-ui.js',expected.js],['assets/brand/subpage-ui.css',expected.css]]){try{let r=await context.request.get(origin+path+'?residual-readback='+Date.now(),{timeout:30000}),b=await r.body();hashes[path]=git(b);ok&&=r.ok()&&(h?hashes[path]===h:b.toString().includes('subpage-ui.js?v=20270101-'+expected.js.slice(0,7))&&b.toString().includes('subpage-ui.css?v=20270101-'+expected.css.slice(0,7)));}catch{ok=false;}}if(ok){verified=true;break;}await wait(10000);}
+ for(let attempt=0;attempt<36;attempt++){let ok=true;for(const [path,h] of [['index.html',null],['assets/brand/subpage-ui.js',expected.js],['assets/brand/subpage-ui.css',expected.css]]){try{let r=await context.request.get(origin+path+'?residual-readback='+Date.now(),{timeout:30000}),b=await r.body();hashes[path]=git(b);ok&&=r.ok()&&(h?hashes[path]===h:b.toString().includes('subpage-ui.js?v=20270101-80ce4a3-mvuu-order')&&b.toString().includes('subpage-ui.css?v=20270101-'+expected.css.slice(0,7)));}catch{ok=false;}}if(ok){verified=true;break;}await wait(10000);}
  assert(verified,'Actual live assets not deployed: '+JSON.stringify(hashes));
  let results=[],next=0;
  const selectors={venue:'[data-fm-decision]',destination:'[data-fm-destination-decision]',collection:'[data-fm-collection-filter]'};
@@ -26,6 +26,7 @@ const git=b=>crypto.createHash('sha1').update('blob '+b.length+'\0').update(b).d
  },{sel,row});
  const m=out.metrics;out.pass=(r?.status()===200||r===null)&&m.robots.includes('noindex')&&!m.overflow&&m.head.w>0&&m.head.right<=m.view.w+4;
  if(row.kind==='protected')out.pass&&=m.modules===0;
+ if(row.route==='#/place/mvuu-camp')out.pass&&=m.head.y<m.panel.y&&m.head.bottom<m.panel.y;
  if(panel)out.pass&&=m.modules===1&&m.panel.w>0&&m.panel.right<=m.view.w+3;
  if(row.kind==='venue'||row.kind==='destination'){out.pass&&=m.cards.length===3&&m.cards.every(x=>x.title&&x.rect.w>0&&x.rect.right<=m.view.w+5&&x.rect.x>=-3);}
  if(row.kind==='venue'){out.pass&&=m.cards[0]?.title===row.heading&&m.cards[2]?.links.length===1&&m.cards[1]?.links.length===1;}
