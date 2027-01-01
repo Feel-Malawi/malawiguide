@@ -1,0 +1,106 @@
+name: Live targeted QA (Myck and directory)
+on:
+  push:
+    branches: [qa/overall-post-search-myck-20270101]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps ${{ matrix.browser }}
+      - name: Verify live production without writes
+        env:
+          QA_ENGINE: ${{ matrix.browser }}
+        run: |
+          node <<'JS'
+          const {chromium,webkit,devices}=require('playwright');
+          const assert=require('node:assert/strict');
+          const engine=process.env.QA_ENGINE;
+          const mobile=engine==='webkit';
+          (async()=>{
+            const browser=await ({chromium,webkit}[engine]).launch();
+            const ctx=await browser.newContext(mobile?{...devices['iPhone 16 Pro'],viewport:{width:402,height:874}}:{viewport:{width:1440,height:900}});
+            const results=[];
+            const run=async(name,test)=>{
+              const page=await ctx.newPage();
+              try{const detail=await test(page);results.push({name,pass:true,detail});}
+              catch(e){results.push({name,pass:false,error:String(e)});}
+              finally{await page.close();}
+            };
+            const wait=(page,fn,args)=>page.waitForFunction(fn,args,{timeout:15000});
+            await run('directory-search-live',async page=>{
+              const response=await page.goto('https://feelmalawi.com/?qa=20270101-search#/home',{waitUntil:'domcontentloaded'});
+              assert.equal(response.status(),200);
+              if(mobile){
+                await page.locator('#mg7-mobile-nav a[href="#/discover"]').click({timeout:15000});
+              }else{
+                await page.locator('[data-fm-search-entry]').click({timeout:15000});
+              }
+              const input=page.locator('#search');
+              await input.waitFor({state:'visible',timeout:15000});
+              if(!mobile)await wait(page,()=>document.activeElement?.id==='search');
+              await input.fill('Likoma');
+              await wait(page,()=>document.querySelector('#count')?.textContent.trim()==='8 places');
+              if(!mobile){
+                await page.evaluate(()=>window.scrollTo(0,0));
+                await wait(page,()=>{const el=document.querySelector('[data-fm-search-entry]');return !!el&&!el.closest('[inert]')&&el.getBoundingClientRect().width>0});
+                await page.locator('[data-fm-search-entry]').click({timeout:15000});
+                await wait(page,()=>document.activeElement?.id==='search');
+                assert.equal(await input.inputValue(),'Likoma');
+                assert.equal((await page.locator('#count').innerText()).trim(),'8 places');
+              }
+              return {url:page.url(),query:await input.inputValue(),resultCount:await page.locator('#count').innerText(),headerFocusVerified:!mobile,mobileExploreVerified:mobile};
+            });
+            await run('myck-nine-original-photos-live',async page=>{
+              const response=await page.goto('https://feelmalawi.com/extraordinary-stories/?qa=20270101-myck#field-note-s07',{waitUntil:'domcontentloaded'});
+              assert.equal(response.status(),200);
+              const article=page.locator('#field-note-s07');
+              assert.match(await article.locator('h2').innerText(),/Seeing the kwacha through art/i);
+              const imgs=article.locator('img[data-credit="Myck Mtika"]');
+              assert.equal(await imgs.count(),9);
+              const dims=[];
+              for(let i=0;i<9;i++){
+                const img=imgs.nth(i);
+                await img.scrollIntoViewIfNeeded();
+                await img.evaluate(el=>el.decode());
+                const meta=await img.evaluate(el=>({loaded:el.complete&&el.naturalWidth>0,w:el.naturalWidth,h:el.naturalHeight,expectedW:+el.getAttribute('width'),expectedH:+el.getAttribute('height'),alt:el.alt,caption:el.closest('figure')?.querySelector('figcaption')?.innerText}));
+                assert(meta.loaded&&meta.w===meta.expectedW&&meta.h===meta.expectedH&&meta.alt&&meta.caption.includes('Myck Mtika'));
+                dims.push([meta.w,meta.h]);
+              }
+              const energy=article.locator('.myck-feature .fm-gm-open');
+              await energy.click({timeout:15000});
+              const dialog=page.locator('dialog.fm-gm-dialog[open]');
+              await dialog.waitFor({state:'visible',timeout:15000});
+              assert.match(await dialog.locator('.fm-gm-dialog-credit').innerText(),/Energy.*Myck Mtika/s);
+              await dialog.locator('[data-gm-image]').evaluate(el=>el.decode());
+              assert.equal(await dialog.locator('[data-gm-count]').innerText(),'1 / 1');
+              await dialog.locator('[data-gm-close]').click();
+              await dialog.waitFor({state:'hidden',timeout:15000});
+              const first=article.locator('.photo-gallery').first().locator('.fm-gm-open').first();
+              await first.click();
+              await dialog.waitFor({state:'visible'});
+              assert.equal(await dialog.locator('[data-gm-count]').innerText(),'1 / 8');
+              await dialog.locator('[data-gm-next]').click();
+              assert.equal(await dialog.locator('[data-gm-count]').innerText(),'2 / 8');
+              assert.match(await dialog.locator('.fm-gm-dialog-credit').innerText(),/The Paradox/);
+              await dialog.locator('[data-gm-close]').click();
+              const size=await page.evaluate(()=>({viewport:innerWidth,scrollWidth:document.documentElement.scrollWidth}));
+              assert(size.scrollWidth<=size.viewport+2,'Horizontal overflow '+JSON.stringify(size));
+              return {url:page.url(),photos:dims,energyLightbox:true,nextPhoto:true,credits:true,viewport:size};
+            });
+            console.log('QA_EVIDENCE '+JSON.stringify({engine,mobile,results}));
+            await browser.close();
+            if(results.some(r=>!r.pass))process.exitCode=1;
+          })().catch(e=>{console.error(e);process.exitCode=1});
+          JS
