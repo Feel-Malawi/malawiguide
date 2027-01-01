@@ -689,3 +689,32 @@ body[data-fm-gm-static] .fm-gm-legacy-page-header[data-fm-gm-empty-header] {disp
  #app .fm-residual-destination{padding:28px 20px}
  #app .fm-filter-button{flex:1 1 112px}
 }
+
+/* Residual visual refinement: only the outstanding derivative routes. */
+#app[data-fm-residual-refine] .fm-venue-lead{gap:clamp(16px,3vw,48px);padding-top:clamp(22px,3vw,42px);padding-bottom:clamp(22px,3vw,42px)}
+#app[data-fm-residual-refine] .fm-venue-lead[data-fm-venue-visual="photo"]{grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr);row-gap:0}
+#app[data-fm-residual-refine] .fm-venue-visual{border:0;background:#fff;padding:0}
+#app[data-fm-residual-refine] .fm-venue-visual h2{font-size:clamp(17px,1.65vw,22px)!important;margin:0 0 3px!important}
+#app[data-fm-residual-refine] .fm-venue-documentary-note{margin:0 0 10px!important;font-size:12px!important;line-height:1.35!important}
+#app[data-fm-residual-refine] .fm-venue-documentary-gallery .fm-gm-frame{aspect-ratio:3/2!important;max-height:min(540px,66svh)}
+#app[data-fm-residual-refine] .fm-venue-source-panel .fm-refined-byline{display:block;font:400 11px/1.4 system-ui!important;color:#67736b!important;margin:12px 0 5px}
+#app[data-fm-residual-refine] .fm-venue-source-panel .fm-refined-weather{margin:5px 0 0;min-height:44px}
+#app[data-fm-residual-refine] .fm-residual-photoref{border-top:1px solid #dfe5df;margin:14px 0 0;padding:10px 0;font:500 13px/1.5 system-ui;color:#315747}
+#app[data-fm-residual-refine] .fm-residual-photoref summary{cursor:pointer;min-height:36px;font-weight:650}
+#app[data-fm-residual-refine] .fm-residual-photoref a{display:block;color:#315747!important;text-decoration:underline;overflow-wrap:anywhere;min-height:32px}
+#app[data-fm-residual-refine] .fm-residual-photoref p{font-size:12px!important;margin:3px 0}
+#app[data-fm-residual-refine] :is(.fm-residual-destination,.fm-decision-card,.fm-residual-photo-target){scroll-margin-top:150px}
+#app[data-fm-residual-refine] .fm-residual-photo-jump{display:inline-flex;margin:14px 0 0;min-height:44px;align-items:center;padding:10px 14px;border:1px solid #315747;background:white;color:#254d3a;font:650 13px/1.35 system-ui;cursor:pointer}
+#app[data-fm-residual-refine] .fm-restaurant-search{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font:650 13px/1.4 system-ui;color:#315747;margin:13px 0 4px}
+#app[data-fm-residual-refine] .fm-restaurant-search input{flex:1 1 200px;min-width:0;max-width:380px;min-height:44px;box-sizing:border-box;border:1px solid #82988a;background:white;color:#183b32;padding:8px 13px;font:400 16px/1.4 system-ui;border-radius:0}
+#app[data-fm-residual-refine] :is(.fm-restaurant-search input,.fm-residual-photo-jump,.fm-residual-photoref summary):focus-visible{outline:2px solid #193f32;outline-offset:3px}
+@media(max-width:680px){
+ #app[data-fm-residual-refine] .fm-venue-lead[data-fm-venue-visual="photo"]{grid-template-columns:1fr;gap:12px;padding:18px 18px 24px}
+ #app[data-fm-residual-refine] .fm-venue-lead>.mg7-article-intro h1{margin:4px 0 8px!important;line-height:1.04!important}
+ #app[data-fm-residual-refine] .fm-venue-lead>.mg7-article-intro>.back{padding-bottom:5px!important}
+ #app[data-fm-residual-refine] .fm-venue-lead>.mg7-article-intro>p{margin:6px 0!important;line-height:1.45}
+ #app[data-fm-residual-refine] .fm-venue-documentary-gallery .fm-gm-frame{aspect-ratio:3/2!important;max-height:none}
+ #app[data-fm-residual-refine] .fm-venue-source-panel h2{font-size:17px!important}
+ #app[data-fm-residual-refine] .fm-restaurant-search{display:block}
+ #app[data-fm-residual-refine] .fm-restaurant-search input{display:block;margin-top:6px;width:100%;max-width:none}
+}
