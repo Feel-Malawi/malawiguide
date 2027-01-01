@@ -445,7 +445,9 @@
     // Editorial skin only: do not change provider, focus, sizing or gesture logic.
     const editorialCinemaTrial=cinemaPolishTrial&&new URL(win.location.href).searchParams.get("fm-gallery-editorial")==="1";
     // Opt-in filmstrip: no change to the previously approved Cinema modes.
-    const filmstripTrial=editorialCinemaTrial&&new URL(win.location.href).searchParams.get("fm-gallery-filmstrip")==="1";
+    const filmstripMode=new URL(win.location.href).searchParams.get("fm-gallery-filmstrip");
+    const filmstripTrial=editorialCinemaTrial&&(filmstripMode==="1"||filmstripMode==="2");
+    const filmstripScrollTrial=filmstripTrial&&filmstripMode==="2";
     const touchSwipe=directTapWall&&(swipeMode==="2"||smoothSwipe);
     const swipeTrial=directTapWall&&(swipeMode==="1"||touchSwipe);
     const compactQA=compactMode==="qa"||compactMode==="control"||maxMode==="qa";
@@ -520,6 +522,7 @@
       if(cinemaPolishTrial)section.setAttribute("data-fm-gallery-polish","trial");
       if(editorialCinemaTrial)section.setAttribute("data-fm-gallery-editorial","trial");
       if(filmstripTrial)section.setAttribute("data-fm-gallery-filmstrip","trial");
+      if(filmstripScrollTrial)section.setAttribute("data-fm-filmstrip-scroll","all");
       const toolbar=node("div");toolbar.className="fm-gallery-toolbar";
       const modes=node("div");modes.className="fm-gallery-modes";modes.setAttribute("role","group");modes.setAttribute("aria-label","Media type");
       const videos=node("button","Videos"),photos=node("button","Photos");
@@ -667,15 +670,29 @@
       // aligned over fully visible covers and bounded to five at most.
       const filmstrip=filmstripTrial?node("div"):null, filmTrack=filmstripTrial?node("div"):null;
       const filmPrev=filmstripTrial?node("button","‹"):null, filmNext=filmstripTrial?node("button","›"):null;
+      const filmRange=filmstripScrollTrial?node("input"):null,filmRangeCount=filmstripScrollTrial?node("span"):null;
       let filmCells=[],filmIndex=-1,filmScrollTimer=0,filmMoving=false;
+      let filmDrag=null,filmFling=0,filmClickGuard=0;
       const filmPainted=new Set();
       if(filmstrip){
         filmstrip.className="fm-gallery-filmstrip";filmstrip.hidden=true;filmstrip.setAttribute("role","group");filmstrip.setAttribute("aria-label","Reels in this category");
         filmTrack.className="fm-gallery-film-track";filmTrack.setAttribute("aria-label","Browse video thumbnails horizontally");filmTrack.setAttribute("tabindex","0");
         for(const [b,name,step] of [[filmPrev,"Previous video",-1],[filmNext,"Next video",1]]){b.type="button";b.className="fm-gallery-film-arrow";b.setAttribute("aria-label",name);b.addEventListener("click",()=>jumpFilm(current+step));}
         filmstrip.append(filmPrev,filmTrack,filmNext);
+        if(filmstripScrollTrial){
+          const scrub=node("div");scrub.className="fm-gallery-film-scrub";
+          filmRange.type="range";filmRange.min="0";filmRange.max="0";filmRange.step="1";filmRange.value="0";
+          filmRange.className="fm-gallery-film-range";filmRange.setAttribute("aria-label","Browse all video thumbnails");
+          filmRangeCount.className="fm-gallery-film-range-count";filmRangeCount.setAttribute("aria-hidden","true");
+          scrub.append(filmRange,filmRangeCount);filmstrip.append(scrub);
+          // This thumb is a scroll control, not a Play button. It spans the
+          // whole catalog independently of which Reel is currently active.
+          filmRange.addEventListener("input",()=>{stopFilmFling();filmDrag=null;scrollFilmTo(Number(filmRange.value));});
+          installFilmDrag();
+        }
         filmTrack.addEventListener("scroll",()=>{
           if(current<0||dead)return;
+          if(filmstripScrollTrial){markFilmMoving();paintFilmWindow();syncFilmRange();settleFilm();return;}
           filmMoving=true;section.setAttribute("data-fm-film-moving","true");cancelNavFocus();
           paintFilmWindow();
           if(filmScrollTimer)win.clearTimeout(filmScrollTimer);
@@ -683,8 +700,67 @@
         },{passive:true});
         filmTrack.addEventListener("keydown",e=>{if(e.key==="ArrowLeft"||e.key==="ArrowRight"){e.preventDefault();e.stopPropagation?.();jumpFilm(current+(e.key==="ArrowRight"?1:-1));}});
       }
+      function filmMaxScroll(){return Math.max(0,(filmTrack?.scrollWidth||0)-(filmTrack?.clientWidth||0));}
+      function syncFilmRange(){
+        if(!filmRange||current<0)return;
+        const max=filmMaxScroll(),left=Math.max(0,Math.min(max,Math.round(filmTrack.scrollLeft||0)));
+        filmRange.max=String(Math.ceil(max));filmRange.value=String(left);filmRange.disabled=max<=0;
+        const visible=filmVisible();const first=visible[0]?.index??0,last=visible[visible.length-1]?.index??Math.max(0,filmCells.length-1);
+        filmRangeCount.textContent=(first+1)+"–"+(last+1)+" / "+filmCells.length;
+        filmRange.setAttribute("aria-valuetext","Videos "+(first+1)+" to "+(last+1)+" of "+filmCells.length);
+      }
+      function markFilmMoving(){
+        filmMoving=true;section.setAttribute("data-fm-film-moving","true");cancelNavFocus();
+        if(filmScrollTimer)win.clearTimeout(filmScrollTimer);filmScrollTimer=0;
+      }
+      function settleFilm(){
+        if(filmScrollTimer)win.clearTimeout(filmScrollTimer);filmScrollTimer=0;
+        if(filmDrag?.moved||filmFling)return;
+        filmScrollTimer=win.setTimeout(()=>{filmScrollTimer=0;filmMoving=false;section.removeAttribute("data-fm-film-moving");syncNavPreviews();},150);
+      }
+      function scrollFilmTo(value){
+        if(current<0||dead||!Number.isFinite(value))return;
+        markFilmMoving();filmTrack.scrollLeft=Math.max(0,Math.min(filmMaxScroll(),value));
+        paintFilmWindow();syncFilmRange();settleFilm();
+      }
+      function stopFilmFling(){if(filmFling)win.cancelAnimationFrame(filmFling);filmFling=0;}
+      function installFilmDrag(){
+        // iOS embeds receive their own genuine Play tap; they cannot forward
+        // touch events to the host. The full-width upper part of each cover
+        // and the independent scrubber always belong to this document.
+        const start=(x,y,id,kind)=>{if(current<0||dead||!filmMaxScroll())return;stopFilmFling();filmDrag={x,y,id,kind,left:filmTrack.scrollLeft||0,lastX:x,lastTime:Date.now(),velocity:0,moved:false};};
+        const move=(x,y,event)=>{
+          const d=filmDrag;if(!d)return;const dx=x-d.x,dy=y-d.y;
+          if(!d.moved){if(Math.abs(dx)<7||Math.abs(dx)<Math.abs(dy))return;d.moved=true;if(d.kind==="mouse")try{filmTrack.setPointerCapture?.(d.id);}catch{}}
+          if(event.cancelable!==false)event.preventDefault();event.stopPropagation?.();
+          const now=Date.now(),dt=Math.max(8,now-d.lastTime);d.velocity=.65*d.velocity+.35*(d.lastX-x)/dt;d.lastX=x;d.lastTime=now;
+          scrollFilmTo(d.left-dx);
+        };
+        const finish=(cancelled=false)=>{
+          const d=filmDrag;filmDrag=null;if(!d?.moved){settleFilm();return;}
+          filmClickGuard=Date.now()+320;
+          if(d.kind==="mouse")try{filmTrack.releasePointerCapture?.(d.id);}catch{}
+          // Small bounded momentum; no player switches or synthetic taps.
+          const velocity=cancelled||Date.now()-d.lastTime>90||win.matchMedia?.("(prefers-reduced-motion: reduce)").matches?0:Math.max(-2,Math.min(2,d.velocity));
+          if(Math.abs(velocity)<.15){settleFilm();return;}
+          const from=filmTrack.scrollLeft||0,to=Math.max(0,Math.min(filmMaxScroll(),from+velocity*170)),startTime=Date.now();
+          const tick=()=>{if(current<0||dead){filmFling=0;return;}const t=Math.min(1,(Date.now()-startTime)/260);scrollFilmTo(from+(to-from)*(1-Math.pow(1-t,3)));if(t<1)filmFling=win.requestAnimationFrame(tick);else{filmFling=0;settleFilm();}};
+          filmFling=win.requestAnimationFrame(tick);
+        };
+        filmTrack.addEventListener("touchstart",e=>{if(e.touches?.length===1){const t=e.touches[0];start(t.clientX,t.clientY,t.identifier,"touch");}},{passive:true});
+        filmTrack.addEventListener("touchmove",e=>{if(filmDrag?.kind!=="touch")return;const t=Array.from(e.touches||[]).find(t=>t.identifier===filmDrag.id);if(t)move(t.clientX,t.clientY,e);},{passive:false});
+        filmTrack.addEventListener("touchend",e=>{if(filmDrag?.kind==="touch"&&Array.from(e.changedTouches||[]).some(t=>t.identifier===filmDrag.id)){if(filmDrag.moved&&e.cancelable!==false)e.preventDefault();finish();}},{passive:false});
+        filmTrack.addEventListener("touchcancel",()=>{if(filmDrag?.kind==="touch")finish(true);});
+        filmTrack.addEventListener("pointerdown",e=>{if(e.pointerType==="mouse"&&e.button===0)start(e.clientX,e.clientY,e.pointerId,"mouse");});
+        filmTrack.addEventListener("pointermove",e=>{if(filmDrag?.kind==="mouse"&&e.pointerId===filmDrag.id)move(e.clientX,e.clientY,e);});
+        filmTrack.addEventListener("pointerup",e=>{if(filmDrag?.kind==="mouse"&&e.pointerId===filmDrag.id)finish();});
+        filmTrack.addEventListener("pointercancel",()=>{if(filmDrag?.kind==="mouse")finish(true);});
+        filmTrack.addEventListener("pointerleave",()=>{if(filmDrag?.kind==="mouse"&&!filmDrag.moved)finish(true);});
+        filmTrack.addEventListener("wheel",e=>{const delta=Math.abs(e.deltaX)>Math.abs(e.deltaY)?e.deltaX:(e.shiftKey?e.deltaY:0);if(!delta)return;e.preventDefault();e.stopPropagation?.();stopFilmFling();scrollFilmTo((filmTrack.scrollLeft||0)+delta*(e.deltaMode===1?16:e.deltaMode===2?filmTrack.clientWidth:1));},{passive:false});
+      }
       function jumpFilm(index){
         if(current<0||index<0||index>=native.length||index===current||touchDrag)return;
+        if(filmstripScrollTrial){stopFilmFling();filmDrag=null;}
         cancelNavFocus();warmDirection=index>current?1:-1;
         // A nonadjacent selection is a direct jump, not a series of intermediate
         // scroll activations. It does not claim playback from a poster click.
@@ -699,7 +775,7 @@
           img.addEventListener("load",()=>{if(current>=0&&mediaAllowed()&&img.naturalWidth>0)img.hidden=false;});
           img.addEventListener("error",()=>{const src=img.getAttribute("src");if(src)failedPosters.add(src);paintPreview(img,item);});
           const mark=node("span");mark.className="fm-gallery-film-mark";mark.setAttribute("aria-hidden","true");
-          b.append(img,mark);b.addEventListener("click",()=>jumpFilm(index));filmTrack.append(b);filmCells.push({b,img,mark,item});
+          b.append(img,mark);b.addEventListener("click",()=>{if(!filmstripScrollTrial||Date.now()>=filmClickGuard)jumpFilm(index);});filmTrack.append(b);filmCells.push({b,img,mark,item});
         }
         filmstrip.remove();navParent().append(filmstrip);filmstrip.hidden=false;
       }
@@ -745,10 +821,11 @@
           c.mark.textContent=index===current?"●":playable?"":"Preview";
           c.b.setAttribute("data-fm-film-kind",playable?"playable":"preview");
         }
-        paintFilmWindow();
+        paintFilmWindow();if(filmstripScrollTrial)syncFilmRange();
       }
       function closeFilmstrip(){
         if(!filmstrip)return;
+        if(filmstripScrollTrial){stopFilmFling();filmDrag=null;filmClickGuard=0;}
         if(filmScrollTimer)win.clearTimeout(filmScrollTimer);filmScrollTimer=0;filmMoving=false;section.removeAttribute("data-fm-film-moving");
         filmstrip.hidden=true;filmstrip.remove();filmTrack.replaceChildren();filmCells=[];filmPainted.clear();filmIndex=-1;
       }
@@ -876,7 +953,8 @@
         // top/bottom edges remain available for native horizontal scrolling.
         const size=Math.min(54,rect.width-2,rect.height-8);if(size<48)return false;
         record.host.style.left=(rect.left+(rect.width-size)/2)+"px";
-        record.host.style.top=(rect.top+(rect.height-size)/2)+"px";
+        // V2 keeps the unobstructed upper cover region for horizontal drag.
+        record.host.style.top=(filmstripScrollTrial?rect.bottom-size-3:rect.top+(rect.height-size)/2)+"px";
         record.host.style.width=size+"px";record.host.style.height=size+"px";
         return true;
       }

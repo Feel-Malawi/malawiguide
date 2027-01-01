@@ -1031,3 +1031,24 @@ test("Filmstrip scales to 600 entries with a bounded cover window and no provide
  cells[350].fire("click");assert.equal(root.querySelector(".fm-gallery-count").textContent,"351 / 600");assert.equal(cells[350].getAttribute("aria-current"),"true");assert.ok(cells.filter(c=>c.querySelector("img").getAttribute("src")).length<=8);
  x.consent(false);assert.ok(cells.every(c=>!c.querySelector("img").getAttribute("src")));assert.equal(root.querySelectorAll("iframe").length,0);x.win.history.back();assert.equal(root.querySelector(".fm-gallery-filmstrip"),null);
 });
+
+test("Filmstrip V2 horizontal touch browse reaches the whole catalog without changing the current video; independent scrubber and genuine Play remain functional",async()=>{
+ const items=Array.from({length:24},(_,i)=>({id:"Browse_"+i,url:"https://www.instagram.com/reel/Browse_"+i+"/",categories:["birds"],thumbnail_url:"https://scontent.cdninstagram.com/browse_"+i+".jpg"}));
+ const portrait={evidence:"visible_embed_geometry",author:"@Creator",cover_ratio:16/9,media_box_ratio:1.25,header_px:54};
+ const registry=embedFixture(items.map(item=>({...embedRecord(item),cinema_layout:portrait})));
+ const x=fake("#/gallery","",items,null,v10Registry([]),filmFlags.replace("fm-gallery-filmstrip=1","fm-gallery-filmstrip=2"),registry);filmGeometry(x,24);x.reduced(false);await x.settle();
+ const root=x.doc.root;x.consent(true);root.querySelector(".fm-gallery-tile").querySelector("button").fire("click");
+ const track=root.querySelector(".fm-gallery-film-track"),range=root.querySelector(".fm-gallery-film-range"),cells=root.querySelectorAll(".fm-gallery-film-cell"),section=root.querySelector(".fm-gallery-v11");
+ assert.equal(section.getAttribute("data-fm-filmstrip-scroll"),"all");assert.equal(cells.length,24);assert.equal(Number(range.max),track.scrollWidth-track.clientWidth);assert.equal(root.querySelector(".fm-gallery-count").textContent,"1 / 24");
+ // Start from the host-owned upper part of a cover, not the provider iframe.
+ const touch=(x,y)=>({identifier:4,clientX:x,clientY:y});let cancelled=0;
+ track.fire("touchstart",{touches:[touch(270,515)]});track.fire("touchmove",{touches:[touch(20,515)],preventDefault(){cancelled++;}});
+ assert.equal(track.scrollLeft,250);assert.ok(cancelled>0);assert.equal(section.getAttribute("data-fm-film-moving"),"true");assert.equal(root.querySelector(".fm-gallery-count").textContent,"1 / 24");
+ track.fire("touchend",{changedTouches:[touch(20,515)]});cells[4].fire("click");assert.equal(root.querySelector(".fm-gallery-count").textContent,"1 / 24");
+ // Scrub all the way to the end and back, without changing active Reel.
+ range.value=range.max;range.fire("input");await new Promise(r=>setTimeout(r,180));assert.equal(track.scrollLeft,track.scrollWidth-track.clientWidth);assert.match(range.getAttribute("aria-valuetext"),/to 24 of 24/);assert.equal(root.querySelector(".fm-gallery-count").textContent,"1 / 24");assert.ok(cells.filter(c=>c.querySelector("img").getAttribute("src")).length<=8);
+ const record=root.querySelectorAll(".fm-gallery-nav-live").find(n=>n.getAttribute("data-fm-nav-index")==="23"),frame=record.querySelector("iframe"),parent=record.parent,src=frame.getAttribute("src");
+ assert.ok(record);x.doc.activeElement=frame;x.win.fire("blur");await new Promise(r=>setTimeout(r,760));assert.equal(root.querySelector(".fm-gallery-count").textContent,"24 / 24");assert.equal(root.querySelector(".fm-gallery-nav-active"),record);assert.equal(record.querySelector("iframe"),frame);assert.equal(record.parent,parent);assert.equal(frame.getAttribute("src"),src);
+ range.value="0";range.fire("input");await new Promise(r=>setTimeout(r,180));assert.equal(track.scrollLeft,0);assert.equal(root.querySelector(".fm-gallery-count").textContent,"24 / 24");assert.match(range.getAttribute("aria-valuetext"),/Videos 1 to 5 of 24/);
+ x.win.history.back();assert.equal(root.querySelector(".fm-gallery-filmstrip"),null);assert.equal(root.querySelector(".fm-gallery-nav-live"),null);
+});
