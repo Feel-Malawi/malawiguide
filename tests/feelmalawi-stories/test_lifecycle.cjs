@@ -1052,3 +1052,47 @@ test("Filmstrip V2 horizontal touch browse reaches the whole catalog without cha
  range.value="0";range.fire("input");await new Promise(r=>setTimeout(r,180));assert.equal(track.scrollLeft,0);assert.equal(root.querySelector(".fm-gallery-count").textContent,"24 / 24");assert.match(range.getAttribute("aria-valuetext"),/Videos 1 to 5 of 24/);
  x.win.history.back();assert.equal(root.querySelector(".fm-gallery-filmstrip"),null);assert.equal(root.querySelector(".fm-gallery-nav-live"),null);
 });
+
+test("Filmstrip V3 removes scrubber, keeps passive branded progress, stable covers and real Play on touch browse",async()=>{
+ const items=Array.from({length:24},(_,i)=>({id:"Stable_"+i,url:"https://www.instagram.com/reel/Stable_"+i+"/",categories:["birds"],thumbnail_url:"https://scontent.cdninstagram.com/stable_"+i+".jpg"}));
+ const portrait={evidence:"visible_embed_geometry",author:"@Creator",cover_ratio:16/9,media_box_ratio:1.25,header_px:54};
+ const registry=embedFixture(items.map(item=>({...embedRecord(item),cinema_layout:portrait})));
+ const x=fake("#/gallery","",items,null,v10Registry([]),filmFlags.replace("fm-gallery-filmstrip=1","fm-gallery-filmstrip=3"),registry);filmGeometry(x,24);x.reduced(false);await x.settle();
+ const root=x.doc.root;x.consent(true);root.querySelector(".fm-gallery-tile").querySelector("button").fire("click");
+ const track=root.querySelector(".fm-gallery-film-track"),progress=root.querySelector(".fm-gallery-film-progress"),cells=root.querySelectorAll(".fm-gallery-film-cell"),section=root.querySelector(".fm-gallery-v11");
+ assert.equal(section.getAttribute("data-fm-filmstrip-stable"),"true");assert.equal(cells.length,24);assert.equal(root.querySelector(".fm-gallery-film-scrub"),null);assert.equal(root.querySelector(".fm-gallery-film-range"),null);assert.equal(progress.getAttribute("aria-valuenow"),"0");
+ const original=cells[0].querySelector("img"),src=original.getAttribute("src");
+ assert.ok(src);
+ let srcWrites=0;const setter=original.setAttribute.bind(original);original.setAttribute=(k,v)=>{if(k==="src")srcWrites++;setter(k,v);};
+ const record=root.querySelectorAll(".fm-gallery-nav-live").find(n=>n.getAttribute("data-fm-nav-index")==="1"),frame=record.querySelector("iframe"),frameSrc=frame.getAttribute("src");
+ // Small touch movement does not recreate still-visible provider frames or source.
+ const point=(x,y)=>({identifier:4,clientX:x,clientY:y});
+ track.fire("touchstart",{touches:[point(180,515)]});track.fire("touchmove",{touches:[point(160,515)]});track.fire("touchcancel");await new Promise(r=>setTimeout(r,220));
+ assert.equal(root.querySelectorAll(".fm-gallery-nav-live").find(n=>n.getAttribute("data-fm-nav-index")==="1"),record);
+ assert.equal(record.querySelector("iframe"),frame);assert.equal(frame.getAttribute("src"),frameSrc);assert.equal(root.querySelector(".fm-gallery-count").textContent,"1 / 24");
+ // Several finger-scroll windows, all the way to the far end, are independent.
+ for(let i=0;i<5;i++){track.fire("touchstart",{touches:[point(290,515)]});track.fire("touchmove",{touches:[point(-30,515)]});track.fire("touchcancel");}
+ await new Promise(r=>setTimeout(r,220));
+ assert.equal(track.scrollLeft,track.scrollWidth-track.clientWidth);assert.equal(progress.getAttribute("aria-valuenow"),"100");assert.equal(root.querySelector(".fm-gallery-count").textContent,"1 / 24");assert.equal(original.getAttribute("src"),src);assert.equal(srcWrites,0);
+ const last=root.querySelectorAll(".fm-gallery-nav-live").find(n=>n.getAttribute("data-fm-nav-index")==="23"),lastFrame=last.querySelector("iframe"),parent=last.parent,lastSrc=lastFrame.getAttribute("src");
+ x.doc.activeElement=lastFrame;x.win.fire("blur");await new Promise(r=>setTimeout(r,760));
+ assert.equal(root.querySelector(".fm-gallery-count").textContent,"24 / 24");assert.equal(root.querySelector(".fm-gallery-nav-active"),last);assert.equal(last.parent,parent);assert.equal(lastFrame.getAttribute("src"),lastSrc);
+ // Resizing / repeated events don't switch the video; all retained covers clear on revoke.
+ x.win.fire("resize");await x.settle();assert.equal(root.querySelector(".fm-gallery-count").textContent,"24 / 24");
+ x.consent(false);assert.ok(cells.every(c=>!c.querySelector("img").getAttribute("src")));assert.equal(root.querySelectorAll("iframe").length,0);
+ x.win.history.back();assert.equal(root.querySelector(".fm-gallery-filmstrip"),null);
+});
+
+test("Filmstrip V3 bounds retained images for 600 entries and retains the current Reel during intermediate snap",async()=>{
+ const items=Array.from({length:600},(_,i)=>({id:"StableMany_"+i,url:"https://www.instagram.com/reel/StableMany_"+i+"/",categories:["birds"],thumbnail_url:"https://scontent.cdninstagram.com/many_"+i+".jpg"}));
+ const x=fake("#/gallery","",items,null,v10Registry([]),filmFlags.replace("fm-gallery-filmstrip=1","fm-gallery-filmstrip=3"),embedFixture([]));filmGeometry(x,600);await x.settle();
+ const root=x.doc.root;x.consent(true);root.querySelector(".fm-gallery-tile").querySelector("button").fire("click");
+ const track=root.querySelector(".fm-gallery-film-track"),cells=root.querySelectorAll(".fm-gallery-film-cell"),stage=root.querySelector(".fm-gallery-stage");
+ assert.equal(cells.length,600);
+ for(let i=1;i<=30;i++){track.scrollLeft=i*306;track.fire("scroll");}
+ assert.ok(cells.filter(c=>c.querySelector("img").getAttribute("src")).length<=40);
+ // The inter-slide gap must not blank the active player or flicker the count.
+ stage.scrollTop=stage.clientHeight*.49;stage.fire("scroll");await new Promise(r=>setTimeout(r,30));assert.equal(root.querySelector(".fm-gallery-count").textContent,"1 / 600");
+ stage.scrollTop=stage.clientHeight;stage.fire("scroll");await new Promise(r=>setTimeout(r,30));assert.equal(root.querySelector(".fm-gallery-count").textContent,"2 / 600");
+ x.win.history.back();assert.equal(root.querySelector(".fm-gallery-filmstrip"),null);
+});

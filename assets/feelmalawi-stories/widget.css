@@ -385,3 +385,35 @@
 .fm-gallery-v11[data-fm-filmstrip-scroll="all"] .fm-gallery-film-range-count{font:500 10px/1 system-ui;white-space:nowrap;min-width:58px;text-align:right;font-variant-numeric:tabular-nums;color:#fff;pointer-events:none}
 .fm-gallery-v11[data-fm-filmstrip-scroll="all"] .fm-gallery-v11-fallback{padding-bottom:calc(145px + env(safe-area-inset-bottom))}
 @media (min-width:700px){.fm-gallery-v11[data-fm-filmstrip-scroll="all"] .fm-gallery-film-cell{height:108px}}
+
+/* Filmstrip V3: remove the range control and its extra band. A very thin,
+   passive indication borrows the actual Feel Malawi pattern palette. Keep
+   the existing genuine provider hit targets, without changing their size. */
+.fm-gallery-v11[data-fm-filmstrip-stable="true"] .fm-gallery-filmstrip{
+  padding-top:5px;padding-bottom:max(4px,env(safe-area-inset-bottom));row-gap:2px;
+  background:linear-gradient(transparent,#07151180 36%,#071511aa);
+}
+.fm-gallery-v11[data-fm-filmstrip-stable="true"] .fm-gallery-film-arrow{
+  background:transparent;border:0;border-radius:0;text-shadow:0 1px 5px #000;box-shadow:none;
+}
+.fm-gallery-v11[data-fm-filmstrip-stable="true"] .fm-gallery-film-cell{
+  border-radius:6px;border-color:#ffffff30;box-shadow:none;
+}
+.fm-gallery-v11[data-fm-filmstrip-stable="true"] .fm-gallery-film-cell[aria-current="true"]{
+  border-width:1px;border-color:#fff;outline:1px solid #fff;outline-offset:-2px;box-shadow:none;
+}
+.fm-gallery-v11[data-fm-filmstrip-stable="true"] .fm-gallery-film-progress{
+  position:relative;grid-column:2;height:2px;min-width:0;background:#ffffff20;border-radius:2px;overflow:hidden;pointer-events:none;
+}
+.fm-gallery-v11[data-fm-filmstrip-stable="true"] .fm-gallery-film-progress-fill{
+  position:absolute;top:0;bottom:0;left:0;min-width:2px;border-radius:2px;
+  background:repeating-conic-gradient(from 45deg,#b94f2f 0% 25%,#edbb58 0% 50%,#557a5f 0% 75%,#753c4e 0% 100%);background-size:8px 8px;
+}
+.fm-gallery-v11[data-fm-filmstrip-stable="true"] .fm-gallery-film-cell img{backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.fm-gallery-v11[data-fm-filmstrip-stable="true"][data-fm-film-moving="true"] .fm-gallery-nav-live[data-fm-film-play="true"],
+.fm-gallery-v11[data-fm-filmstrip-stable="true"][data-fm-film-moving="true"] .fm-gallery-nav-live[data-fm-film-play="true"] iframe{
+  visibility:visible;opacity:0;pointer-events:none!important;
+}
+.fm-gallery-v11[data-fm-filmstrip-stable="true"] .fm-gallery-nav-live[data-fm-film-play="true"]{backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.fm-gallery-v11[data-fm-filmstrip-stable="true"] .fm-gallery-dialog-top{backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.fm-gallery-v11[data-fm-filmstrip-stable="true"] .fm-gallery-v11-fallback{padding-bottom:calc(120px + env(safe-area-inset-bottom))}

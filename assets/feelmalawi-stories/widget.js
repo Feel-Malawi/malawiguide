@@ -218,13 +218,16 @@
   }
   // One visible, genuine provider surface per eligible nearby card. No
   // synthetic input; the retained iframe never changes parent or src.
-  function createDirectTapWall(doc,win,node,section,eligible,open,swipeTrial=false,cinemaPolish=false){
+  function createDirectTapWall(doc,win,node,section,eligible,open,swipeTrial=false,cinemaPolish=false,stableFilm=false){
     const cards=new Map(),visible=new Map(),live=new Map(),failed=new Set();
     let enabled=false,retained=null,poll=0,focusTimer=0,focusRecord=null,keyboard=false,dead=false;
     const maxLive=6;
     function cancelFocus(){if(focusTimer)win.clearTimeout(focusTimer);focusTimer=0;focusRecord=null;}
     function fit(r,w,h,cinema=false,whole=false){
       if(!(w>0&&h>0))return;
+      const geometry=[w,h,cinema,whole].join("/");
+      if(stableFilm&&r.fitGeometry===geometry)return;
+      if(stableFilm)r.fitGeometry=geometry;
       const layout=r.layout,logicalWidth=layout?658:320,logicalHeight=layout?1200:700;
       const cover=cinema&&cinemaPolish&&!whole?cinemaCover(w,h,layout,r.wallLayout):null;
       if(cover){r.frame.style.width=cover.logicalWidth+"px";r.frame.style.height=cover.logicalHeight+"px";r.frame.style.transform="translate("+cover.x+"px,"+cover.y+"px) scale("+cover.scale+")";return;}
@@ -246,7 +249,8 @@
       const w=a.width||r.card.article.clientWidth||0,h=a.height||r.card.article.clientHeight||0;
       if(!(w>0&&h>0))return;
       const gutter=5;
-      Object.assign(r.host.style,{left:((a.left||0)-(b.left||0)+gutter)+"px",top:((a.top||0)-(b.top||0))+"px",width:Math.max(1,w-2*gutter)+"px",height:h+"px"});
+      const rect={left:((a.left||0)-(b.left||0)+gutter)+"px",top:((a.top||0)-(b.top||0))+"px",width:Math.max(1,w-2*gutter)+"px",height:h+"px"};
+      if(!stableFilm||r.wallRect!==JSON.stringify(rect)){Object.assign(r.host.style,rect);if(stableFilm)r.wallRect=JSON.stringify(rect);}
       fit(r,Math.max(1,w-2*gutter),h);
     }
     function release(r){
@@ -323,7 +327,8 @@
       refresh(permit){if(!permit){stop(retained);return;}if(retained)return;const start=!enabled;enabled=true;reconcile();if(start)tick();},
       stop,reset,release,
       expand(r,anchor,whole=false){if(retained!==r)return;const b=anchor.getBoundingClientRect(),w=b.width||anchor.clientWidth||0,h=b.height||anchor.clientHeight||0;if(!(w>0&&h>0))return;
-        r.host.setAttribute("data-fm-direct-live","cinema");Object.assign(r.host.style,{left:(b.left||0)+"px",top:(b.top||0)+"px",width:w+"px",height:h+"px"});
+        const rect={left:(b.left||0)+"px",top:(b.top||0)+"px",width:w+"px",height:h+"px"};
+        if(!stableFilm||r.cinemaRect!==JSON.stringify(rect)){r.host.setAttribute("data-fm-direct-live","cinema");Object.assign(r.host.style,rect);if(stableFilm)r.cinemaRect=JSON.stringify(rect);}
         fit(r,w,h,true,whole);},
       destroy(){dead=true;reset();observer?.disconnect();resizer?.disconnect();win.removeEventListener("resize",resize);win.removeEventListener("blur",checkFocus);doc.removeEventListener("focusin",checkFocus);doc.removeEventListener("keydown",onKey);doc.removeEventListener("pointerdown",onPointer);}
     };
@@ -446,8 +451,9 @@
     const editorialCinemaTrial=cinemaPolishTrial&&new URL(win.location.href).searchParams.get("fm-gallery-editorial")==="1";
     // Opt-in filmstrip: no change to the previously approved Cinema modes.
     const filmstripMode=new URL(win.location.href).searchParams.get("fm-gallery-filmstrip");
-    const filmstripTrial=editorialCinemaTrial&&(filmstripMode==="1"||filmstripMode==="2");
-    const filmstripScrollTrial=filmstripTrial&&filmstripMode==="2";
+    const filmstripTrial=editorialCinemaTrial&&["1","2","3"].includes(filmstripMode);
+    const filmstripStableTrial=filmstripTrial&&filmstripMode==="3";
+    const filmstripScrollTrial=filmstripTrial&&(filmstripMode==="2"||filmstripStableTrial);
     const touchSwipe=directTapWall&&(swipeMode==="2"||smoothSwipe);
     const swipeTrial=directTapWall&&(swipeMode==="1"||touchSwipe);
     const compactQA=compactMode==="qa"||compactMode==="control"||maxMode==="qa";
@@ -523,6 +529,7 @@
       if(editorialCinemaTrial)section.setAttribute("data-fm-gallery-editorial","trial");
       if(filmstripTrial)section.setAttribute("data-fm-gallery-filmstrip","trial");
       if(filmstripScrollTrial)section.setAttribute("data-fm-filmstrip-scroll","all");
+      if(filmstripStableTrial)section.setAttribute("data-fm-filmstrip-stable","true");
       const toolbar=node("div");toolbar.className="fm-gallery-toolbar";
       const modes=node("div");modes.className="fm-gallery-modes";modes.setAttribute("role","group");modes.setAttribute("aria-label","Media type");
       const videos=node("button","Videos"),photos=node("button","Photos");
@@ -608,10 +615,10 @@
       function paintPreview(img,item){
         const p=mediaAllowed()?preview(item):null;
         const old=img.getAttribute("src");
-        if(v12Pilot)img.setAttribute("data-fm-poster-kind",p?.kind||"unavailable");
-        if(!p){img.removeAttribute("src");img.hidden=true;return;}
+        if(v12Pilot&&(!filmstripStableTrial||img.getAttribute("data-fm-poster-kind")!==(p?.kind||"unavailable")))img.setAttribute("data-fm-poster-kind",p?.kind||"unavailable");
+        if(!p){if(!filmstripStableTrial||old)img.removeAttribute("src");if(!filmstripStableTrial||!img.hidden)img.hidden=true;return;}
         if(old!==p.url){img.hidden=true;img.setAttribute("src",p.url);}
-        if(!v12Pilot||img.complete&&img.naturalWidth>0)img.hidden=false;
+        if((!v12Pilot||img.complete&&img.naturalWidth>0)&&(!filmstripStableTrial||img.hidden))img.hidden=false;
       }
       function scheduleExpiry(){
         if(!v12Pilot)return;
@@ -670,7 +677,8 @@
       // aligned over fully visible covers and bounded to five at most.
       const filmstrip=filmstripTrial?node("div"):null, filmTrack=filmstripTrial?node("div"):null;
       const filmPrev=filmstripTrial?node("button","‹"):null, filmNext=filmstripTrial?node("button","›"):null;
-      const filmRange=filmstripScrollTrial?node("input"):null,filmRangeCount=filmstripScrollTrial?node("span"):null;
+      const filmRange=filmstripScrollTrial&&!filmstripStableTrial?node("input"):null,filmRangeCount=filmRange?node("span"):null;
+      const filmProgress=filmstripStableTrial?node("div"):null,filmProgressFill=filmProgress?node("span"):null;
       let filmCells=[],filmIndex=-1,filmScrollTimer=0,filmMoving=false;
       let filmDrag=null,filmFling=0,filmClickGuard=0;
       const filmPainted=new Set();
@@ -679,7 +687,7 @@
         filmTrack.className="fm-gallery-film-track";filmTrack.setAttribute("aria-label","Browse video thumbnails horizontally");filmTrack.setAttribute("tabindex","0");
         for(const [b,name,step] of [[filmPrev,"Previous video",-1],[filmNext,"Next video",1]]){b.type="button";b.className="fm-gallery-film-arrow";b.setAttribute("aria-label",name);b.addEventListener("click",()=>jumpFilm(current+step));}
         filmstrip.append(filmPrev,filmTrack,filmNext);
-        if(filmstripScrollTrial){
+        if(filmRange){
           const scrub=node("div");scrub.className="fm-gallery-film-scrub";
           filmRange.type="range";filmRange.min="0";filmRange.max="0";filmRange.step="1";filmRange.value="0";
           filmRange.className="fm-gallery-film-range";filmRange.setAttribute("aria-label","Browse all video thumbnails");
@@ -688,8 +696,13 @@
           // This thumb is a scroll control, not a Play button. It spans the
           // whole catalog independently of which Reel is currently active.
           filmRange.addEventListener("input",()=>{stopFilmFling();filmDrag=null;scrollFilmTo(Number(filmRange.value));});
-          installFilmDrag();
         }
+        if(filmProgress){
+          filmProgress.className="fm-gallery-film-progress";filmProgress.setAttribute("role","progressbar");filmProgress.setAttribute("aria-label","Position in video gallery");
+          filmProgress.setAttribute("aria-valuemin","0");filmProgress.setAttribute("aria-valuemax","100");
+          filmProgressFill.className="fm-gallery-film-progress-fill";filmProgress.append(filmProgressFill);filmstrip.append(filmProgress);
+        }
+        if(filmstripScrollTrial)installFilmDrag();
         filmTrack.addEventListener("scroll",()=>{
           if(current<0||dead)return;
           if(filmstripScrollTrial){markFilmMoving();paintFilmWindow();syncFilmRange();settleFilm();return;}
@@ -702,21 +715,32 @@
       }
       function filmMaxScroll(){return Math.max(0,(filmTrack?.scrollWidth||0)-(filmTrack?.clientWidth||0));}
       function syncFilmRange(){
-        if(!filmRange||current<0)return;
+        if((!filmRange&&!filmProgress)||current<0)return;
         const max=filmMaxScroll(),left=Math.max(0,Math.min(max,Math.round(filmTrack.scrollLeft||0)));
+        if(filmProgress){
+          // A passive 2px brand-pattern indicator, no thumb, text or extra bar.
+          const visible=Math.min(1,filmTrack.clientWidth/Math.max(1,filmTrack.scrollWidth));
+          const fraction=max?left/max:0;
+          const width=(visible*100).toFixed(3)+"%",offset=((1-visible)*fraction*100).toFixed(3)+"%";
+          if(filmProgressFill.style.width!==width)filmProgressFill.style.width=width;
+          if(filmProgressFill.style.left!==offset)filmProgressFill.style.left=offset;
+          const value=String(Math.round(fraction*100));
+          if(filmProgress.getAttribute("aria-valuenow")!==value)filmProgress.setAttribute("aria-valuenow",value);
+          return;
+        }
         filmRange.max=String(Math.ceil(max));filmRange.value=String(left);filmRange.disabled=max<=0;
         const visible=filmVisible();const first=visible[0]?.index??0,last=visible[visible.length-1]?.index??Math.max(0,filmCells.length-1);
         filmRangeCount.textContent=(first+1)+"–"+(last+1)+" / "+filmCells.length;
         filmRange.setAttribute("aria-valuetext","Videos "+(first+1)+" to "+(last+1)+" of "+filmCells.length);
       }
       function markFilmMoving(){
-        filmMoving=true;section.setAttribute("data-fm-film-moving","true");cancelNavFocus();
+        if(!filmstripStableTrial||!filmMoving){filmMoving=true;section.setAttribute("data-fm-film-moving","true");cancelNavFocus();}
         if(filmScrollTimer)win.clearTimeout(filmScrollTimer);filmScrollTimer=0;
       }
       function settleFilm(){
         if(filmScrollTimer)win.clearTimeout(filmScrollTimer);filmScrollTimer=0;
         if(filmDrag?.moved||filmFling)return;
-        filmScrollTimer=win.setTimeout(()=>{filmScrollTimer=0;filmMoving=false;section.removeAttribute("data-fm-film-moving");syncNavPreviews();},150);
+        filmScrollTimer=win.setTimeout(()=>{filmScrollTimer=0;filmMoving=false;if(filmstripStableTrial){syncNavPreviews();section.removeAttribute("data-fm-film-moving");}else{section.removeAttribute("data-fm-film-moving");syncNavPreviews();}},filmstripStableTrial?190:150);
       }
       function scrollFilmTo(value){
         if(current<0||dead||!Number.isFinite(value))return;
@@ -802,6 +826,21 @@
         if(mediaAllowed())for(const {index,rect:r} of filmWindow(1)){
           if(r.width>0&&r.right>=box.left-r.width&&r.left<=box.right+r.width)visible.add(index);
         }
+        if(filmstripStableTrial){
+          // Preserve already loaded covers across motion. Revisit and refresh
+          // only the source that actually changed or expired; never reset the
+          // src of a visible image just because it crossed a viewport edge.
+          for(const index of [...filmPainted]){
+            const c=filmCells[index];if(!mediaAllowed()||!preview(c.item)){paintPreview(c.img,c.item);filmPainted.delete(index);}
+          }
+          for(const index of visible){const c=filmCells[index];paintPreview(c.img,c.item);filmPainted.delete(index);filmPainted.add(index);}
+          const limit=40;
+          if(filmPainted.size>limit)for(const index of [...filmPainted]){
+            if(filmPainted.size<=limit)break;if(visible.has(index))continue;
+            const img=filmCells[index].img;img.removeAttribute("src");img.hidden=true;filmPainted.delete(index);
+          }
+          return;
+        }
         for(const index of filmPainted)if(!visible.has(index)){const img=filmCells[index].img;img.removeAttribute("src");img.hidden=true;filmPainted.delete(index);}
         for(const index of visible){const c=filmCells[index];paintPreview(c.img,c.item);filmPainted.add(index);}
       }
@@ -818,8 +857,9 @@
         for(const [index,c] of filmCells.entries()){
           const playable=!!authorized(c.item)||!!officialEmbed(c.item),kind=playable?"playable":"preview";
           if(!changed&&c.b.getAttribute("data-fm-film-kind")===kind)continue;
-          c.mark.textContent=index===current?"●":playable?"":"Preview";
-          c.b.setAttribute("data-fm-film-kind",playable?"playable":"preview");
+          const marker=index===current?"●":playable?"":"Preview";
+          if(!filmstripStableTrial||c.mark.textContent!==marker)c.mark.textContent=marker;
+          if(!filmstripStableTrial||c.b.getAttribute("data-fm-film-kind")!==kind)c.b.setAttribute("data-fm-film-kind",kind);
         }
         paintFilmWindow();if(filmstripScrollTrial)syncFilmRange();
       }
@@ -860,7 +900,8 @@
         const pos=stage.scrollTop/height;
         const nearest=Math.max(0,Math.min(slides.length-1,Math.round(pos)));
         const sufficientlyVisible=1-Math.abs(pos-nearest)>=0.60;
-        current=nearest;count.textContent=(nearest+1)+" / "+native.length;
+        if(filmstripStableTrial&&mediaAllowed()&&!sufficientlyVisible&&scrollActive>=0)return;
+        current=nearest;const counter=(nearest+1)+" / "+native.length;if(!filmstripStableTrial||count.textContent!==counter)count.textContent=counter;
         if(catalogPilot)syncPosters();
         if(!sufficientlyVisible||!mediaAllowed()){
           if(!mediaAllowed()){clearWarm();if(filmstripTrial)syncFilmstrip();}
@@ -874,7 +915,15 @@
         if(smoothSwipe)warmAdjacent(current+warmDirection);
       }
       function requestScrollUpdate(){if(!scrollFrame)scrollFrame=win.requestAnimationFrame(()=>{scrollFrame=0;scrollUpdate();});}
-      if(scrollPilot){stage.addEventListener("scroll",requestScrollUpdate,{passive:true});win.addEventListener("resize",requestScrollUpdate);}
+      let stageHeight=0;
+      const resizeGallery=()=>{
+        // Safari's browser chrome can change the viewport height while playing.
+        // Keep the selected snap synchronized instead of swapping the Reel.
+        const h=stage.clientHeight;
+        if(filmstripStableTrial&&current>=0&&!touchDrag&&h&&stageHeight&&h!==stageHeight)stage.scrollTop=current*h;
+        stageHeight=h;requestScrollUpdate();
+      };
+      if(scrollPilot){stage.addEventListener("scroll",requestScrollUpdate,{passive:true});win.addEventListener("resize",filmstripStableTrial?resizeGallery:requestScrollUpdate);}
 
       // Only ONE adjacent paused official embed, only after consent and player
       // entry. It stays in its own slide from construction through activation:
@@ -938,6 +987,9 @@
         if(!record.frame)return;
         const {host,frame,layout,wall}=record;
         const w=host.clientWidth,h=host.clientHeight;if(!w||!h)return;
+        const geom=w+"/"+h;
+        if(filmstripStableTrial&&record.miniGeometry===geom)return;
+        if(filmstripStableTrial)record.miniGeometry=geom;
         const lw=layout?658:wall.width,lh=layout?1200:700;
         const mh=layout?lw*layout.box:wall.contentWidth*wall.box;
         const header=layout?layout.header:wall.header;
@@ -952,10 +1004,10 @@
         // visible genuine Play hit area covers the thumbnail; the surrounding
         // top/bottom edges remain available for native horizontal scrolling.
         const size=Math.min(54,rect.width-2,rect.height-8);if(size<48)return false;
-        record.host.style.left=(rect.left+(rect.width-size)/2)+"px";
-        // V2 keeps the unobstructed upper cover region for horizontal drag.
-        record.host.style.top=(filmstripScrollTrial?rect.bottom-size-3:rect.top+(rect.height-size)/2)+"px";
-        record.host.style.width=size+"px";record.host.style.height=size+"px";
+        const props={left:(rect.left+(rect.width-size)/2)+"px",top:(filmstripScrollTrial?rect.bottom-size-3:rect.top+(rect.height-size)/2)+"px",width:size+"px",height:size+"px"};
+        // Do not resize/reposition the same composited iframe when the scroll
+        // geometry hasn't changed. The true Play remains the same hit target.
+        for(const [key,value] of Object.entries(props))if(!filmstripStableTrial||record.host.style[key]!==value)record.host.style[key]=value;
         return true;
       }
       function syncNavPreviews(){
@@ -1044,8 +1096,11 @@
         // intact frame, not a new video source. For unknown geometry keep fit.
         const layout=maxTrial?cinemaLayouts.get(item.id):null;
         const wall=cinemaPolishTrial?wallLayouts.get(item.id):null,measured=Boolean(layout||wall);
-        let zoom=measured;
+        let zoom=measured,lastFit="";
         const fit=()=>{
+          const geometry=[host.clientWidth,host.clientHeight,zoom].join("/");
+          if(filmstripStableTrial&&geometry===lastFit)return;
+          if(filmstripStableTrial)lastFit=geometry;
           if(cinemaPolishTrial){if(zoom)host.setAttribute("data-fm-polish-view","cover");else host.removeAttribute("data-fm-polish-view");}
           const w=host.clientWidth,h=host.clientHeight;
           const z=zoom?(cinemaPolishTrial?cinemaCover(w,h,layout,wall):cinemaZoom(w,h,layout)):null;
@@ -1257,7 +1312,7 @@
       function updatePlayer(){
         if(dead||current<0)return;
         const item=native[current],permitted=mediaAllowed();
-        count.textContent=(current+1)+" / "+native.length;original.href=item.url;
+        const counter=(current+1)+" / "+native.length;if(!filmstripStableTrial||count.textContent!==counter)count.textContent=counter;original.href=item.url;
         prev.disabled=current===0;next.disabled=current===native.length-1;
         allow.hidden=permitted||document.hidden;
         if(!permitted){
@@ -1500,6 +1555,7 @@
         else if(typeof dialog.showModal==="function")dialog.showModal();
         else dialog.setAttribute("open","");
         if(filmstripTrial)buildFilmstrip();
+        if(filmstripStableTrial)stageHeight=stage.clientHeight;
         if(scrollPilot){syncPosters();stage.scrollTop=current*stage.clientHeight;scrollUpdate();}else updatePlayer();
         if(catalogPilot){checkCatalog(true);scheduleCatalogCheck();}
         // Focus the dialog rather than drawing a keyboard outline around Back on touch.
@@ -1631,10 +1687,10 @@
           // in-site player instead of displaying ill-fitting provider chrome.
           if(swipeTrial&&!layout&&!wallLayout)return null;
           return {permalink,layout,wallLayout,credit:layout?.author||card.item.preview_credit||"Original creator",label:label(card.item)};
-        },(record,signal)=>{dialog.setAttribute("data-fm-direct-signal",signal);open(record.card.item,record.card.tile,record);},swipeTrial,cinemaPolishTrial);
+        },(record,signal)=>{dialog.setAttribute("data-fm-direct-signal",signal);open(record.card.item,record.card.tile,record);},swipeTrial,cinemaPolishTrial,filmstripStableTrial);
       }
       root.insertBefore(section,root.firstChild);
-      gallery={refresh:refreshWall,destroy:()=>{dead=true;tapPilot?.destroy();wallTap?.destroy();closeNow(false);stopCatalogChecks();if(sourceTimer)win.clearTimeout(sourceTimer);capturedFrames.clear();win.removeEventListener?.("popstate",pop);if(catalogPilot)win.removeEventListener("online",catalogOnline);if(scrollPilot)win.removeEventListener("resize",requestScrollUpdate);root.classList.remove("fm-gallery-video-mode","fm-gallery-photo-mode","fm-gallery-player-open");}};
+      gallery={refresh:refreshWall,destroy:()=>{dead=true;tapPilot?.destroy();wallTap?.destroy();closeNow(false);stopCatalogChecks();if(sourceTimer)win.clearTimeout(sourceTimer);capturedFrames.clear();win.removeEventListener?.("popstate",pop);if(catalogPilot)win.removeEventListener("online",catalogOnline);if(scrollPilot)win.removeEventListener("resize",filmstripStableTrial?resizeGallery:requestScrollUpdate);root.classList.remove("fm-gallery-video-mode","fm-gallery-photo-mode","fm-gallery-player-open");}};
       setMode(galleryMode);nextBatch();
     }
     function draw(){
