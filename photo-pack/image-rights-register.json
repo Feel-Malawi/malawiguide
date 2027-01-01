@@ -5035,11 +5035,11 @@
     "Rights requests and personal contact data must never be written to this public repository"
   ],
   "unparsed_maps": [],
-  "record_count": 2563,
+  "record_count": 2565,
   "counts_by_state": {
     "ACQUISITION_CANDIDATE_RECHECK": 820,
     "OWNER_ARCHIVE_RELEASE_RECORDED": 140,
-    "RECORDED_LICENCE_RECHECK_TERMS": 926,
+    "RECORDED_LICENCE_RECHECK_TERMS": 928,
     "RESTRICTED_REVIEW": 5,
     "REVIEW_REQUIRED": 672
   },
@@ -5747,6 +5747,21 @@
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "original_asset": "",
       "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:jb-shoreline-villa.0",
+      "asset": "assets/images/quality-first/usisya-valley-gju-2026-ccby.jpg",
+      "title": "Usisya valley and surrounding hills, October 2026 · local setting, not a photograph of the villa",
+      "credit": "GJU_Malawi",
+      "source": "https://commons.wikimedia.org/wiki/File:Scenes_from_Usisya,_Malawi_-_30.jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "Resized and JPEG-encoded source derivative; no compositing",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "748875d5091930ea701a414b552ada1b824772951b802dee252e1c0146b2bf09",
       "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
     },
     {
@@ -6707,6 +6722,21 @@
       "evidence_scope": "Source metadata only, not a new rights clearance",
       "original_asset": "",
       "declared_sha256": "",
+      "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
+    },
+    {
+      "reference": "assets/brand/subpage-ui.js:exactSupplement:protea-hotel-blantyre-ryalls.1",
+      "asset": "assets/images/quality-first/ryalls-view-st-pauls-archive-ccbysa.jpg",
+      "title": "St Paul’s Church seen from the old Ryalls Hotel · historical archive, not present-day facilities",
+      "credit": "Society of Malawi, Historical and Scientific",
+      "source": "https://commons.wikimedia.org/wiki/File:St._Pauls_Church,_from_Ryalls_Hotel,_old_Blantyre.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized and JPEG-encoded source derivative; same licence",
+      "rights_state": "RECORDED_LICENCE_RECHECK_TERMS",
+      "evidence_scope": "Source metadata only, not a new rights clearance",
+      "original_asset": "",
+      "declared_sha256": "49c0c29b7d360a634e592716e04cd32b76f9714070eeb782aa9e38c1de71c915",
       "placement_scope": "route-scoped supplemental gallery; dynamic browser verification required"
     },
     {

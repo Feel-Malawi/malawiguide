@@ -718,3 +718,17 @@ body[data-fm-gm-static] .fm-gm-legacy-page-header[data-fm-gm-empty-header] {disp
  #app[data-fm-residual-refine] .fm-restaurant-search{display:block}
  #app[data-fm-residual-refine] .fm-restaurant-search input{display:block;margin-top:6px;width:100%;max-width:none}
 }
+
+/* Scoped residual26 visual and source navigation, using existing photo nodes. */
+#app[data-fm-residual26] .fm-venue-documentary-gallery[data-fm-documentary-pair]{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:start}
+#app[data-fm-residual26] .fm-venue-documentary-gallery[data-fm-documentary-pair] .fm-gm-frame{aspect-ratio:4/3!important;max-height:300px}
+#app[data-fm-residual26] .fm-venue-documentary-gallery[data-fm-documentary-pair] figure{margin:0;min-width:0}
+#app[data-fm-residual26] .fm-venue-documentary-gallery[data-fm-documentary-pair] figcaption{font-size:10px!important;line-height:1.45;overflow-wrap:anywhere}
+#app[data-fm-residual26] .fm-venue-source-actions .fm-residual26-source{white-space:normal;overflow-wrap:anywhere}
+#app[data-fm-residual26] .fm-residual26-primary{border-color:#315747}
+#app[data-fm-residual26] .fm-residual26-filter{display:flex;align-items:center;gap:8px;min-height:44px;font:500 13px/1.35 system-ui;color:#315747}
+#app[data-fm-residual26] .fm-residual26-filter input{width:20px;height:20px;accent-color:#315747;flex:none}
+@media(max-width:680px){
+ #app[data-fm-residual26] .fm-venue-documentary-gallery[data-fm-documentary-pair]{gap:7px}
+ #app[data-fm-residual26] .fm-venue-documentary-gallery[data-fm-documentary-pair] .fm-gm-frame{aspect-ratio:4/3!important;max-height:none}
+}
