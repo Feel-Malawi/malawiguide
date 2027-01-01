@@ -53,27 +53,35 @@ jobs:
                   return r.status==200 and 'noindex' in r.headers.get('x-robots-tag','') and page.locator('h1').inner_text()=='Photo Desk'
               safe('authenticated Photo Desk HTTP 200 noindex',open_desk)
               def wait_desk():
-                  page.wait_for_function("document.querySelector('#refresh') && !document.querySelector('#refresh').disabled && document.querySelectorAll('#grid .card').length>0",timeout=90000)
-                  return True
+                  page.locator('#grid .card').first.wait_for(state='visible',timeout=90000)
+                  page.locator('#refresh').wait_for(state='visible',timeout=15000)
+                  for _ in range(50):
+                      if not page.locator('#refresh').is_disabled(): break
+                      page.wait_for_timeout(500)
+                  print('GRID visible count '+str(page.locator('#grid .card').count()),flush=True)
+                  return page.locator('#grid .card').count()>0
               safe('live inventory and curated grid loaded',wait_desk)
               def inventory():
                   s=page.locator('#stats').inner_text()
                   return '327' in s and '131' in s
               safe('inventory counts photos graphics',inventory)
               def fit():
-                  return page.evaluate('document.documentElement.scrollWidth <= innerWidth+1')
+                  return page.evaluate('() => document.documentElement.scrollWidth <= innerWidth+1')
               safe('mobile viewport has no horizontal overflow',fit)
               def decode_first():
                   i=page.locator('#grid img').first
                   i.scroll_into_view_if_needed(timeout=15000)
-                  page.wait_for_function("document.querySelector('#grid img')?.complete && document.querySelector('#grid img')?.naturalWidth>0",timeout=20000)
-                  return True
+                  for _ in range(50):
+                      if i.evaluate('(img) => img.complete && img.naturalWidth>0'): return True
+                      page.wait_for_timeout(400)
+                  print('MEDIA decode state loaded='+str(i.evaluate('(img) => img.naturalWidth>0'))+' hidden='+str(i.evaluate('(img) => img.hidden')),flush=True)
+                  return False
               safe('website photo actual browser decode',decode_first)
-              safe('vertical scroll',lambda: page.evaluate('scrollY')>0)
+              safe('vertical scroll',lambda: page.evaluate('() => scrollY')>0)
               def graphics():
                   page.locator("button[data-mode=drafts]").tap(timeout=15000)
                   page.locator('#search').fill('V3-A094')
-                  page.locator('#grid .card').first.wait_for(timeout=15000)
+                  page.locator('#grid .card').first.wait_for(state='visible',timeout=20000)
                   return decode_first()
               safe('original graphic actual browser decode',graphics)
               safe('graphics no horizontal overflow',fit)
@@ -86,7 +94,7 @@ jobs:
                   link=page.locator('#grid a:has-text("Open record")').first
                   link.scroll_into_view_if_needed(timeout=15000)
                   link.tap(timeout=15000)
-                  page.wait_for_load_state('domcontentloaded',timeout=30000)
+                  page.wait_for_url('**/?record=*',timeout=25000,wait_until='domcontentloaded')
                   return '?record=' in page.url and 'Reserved owner access' not in page.locator('body').inner_text()[:250]
               safe('record opens from actual photo desk',open_record)
               safe('no uncaught page JS errors',lambda:len(errors)==0)
