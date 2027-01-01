@@ -647,6 +647,17 @@ function buildStaticHeader(){
    if(!former.querySelector('a:not([data-fm-gm-duplicate-brand])'))former.dataset.fmGmEmptyHeader='true';
   }
  }
+ // Keyboard users can bypass repeated site navigation without changing article anchors.
+ const main=document.querySelector('main,[role="main"]')||document.body.querySelector(':scope > .fm-food');
+ if(main){
+  if(!main.matches('main,[role="main"]'))main.setAttribute('role','main');
+  if(!main.id){let id='fm-main-content',n=1;while(document.getElementById(id))id='fm-main-content-'+n++;main.id=id;}
+  if(!main.hasAttribute('tabindex'))main.setAttribute('tabindex','-1');
+  const skip=document.createElement('a');skip.className='fm-gm-skip-link';skip.textContent='Skip to main content';skip.href='#'+encodeURIComponent(main.id);
+  skip.addEventListener('click',e=>{e.preventDefault();main.focus({preventScroll:true});main.scrollIntoView({block:'start',behavior:'instant'});});
+  const style=document.createElement('style');style.textContent='.fm-gm-skip-link{position:fixed;top:12px;left:12px;z-index:2147483647;transform:translateY(calc(-100% - 24px));background:white;color:#173f32!important;border:2px solid #173f32;padding:12px 16px;font:700 15px/1.3 system-ui;text-decoration:underline!important;box-shadow:0 2px 6px #0003}.fm-gm-skip-link:focus{transform:none;outline:3px solid #173f32;outline-offset:3px}';
+  document.head.append(style);header.prepend(skip);
+ }
  document.body.prepend(header);
  if(!document.querySelector('.fm-gm-static-footer')){
   const footer=document.createElement('footer');footer.className='fm-gm-static-footer';
