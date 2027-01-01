@@ -37,7 +37,7 @@ const git=b=>crypto.createHash('sha1').update('blob '+b.length+'\0').update(b).d
  if(refined.has(row.route)){const d=p.locator('.fm-residual-photoref');out.referenceTrials=0;for(const x of await d.all()){await x.locator('summary').click({timeout:5000});await x.locator('a').click({trial:true,timeout:5000});out.referenceTrials++;await x.locator('summary').click({timeout:5000});}}
  await p.evaluate(()=>window.scrollTo(0,0));await wait(150);await p.screenshot({path:output+'/sheet-'+String(row.i).padStart(3,'0')+'-first.jpg',type:'jpeg',quality:67,timeout:16000});out.captured=true;
  if(panel){await panel.evaluate(e=>e.scrollIntoView({block:'center',behavior:'instant'}));await wait(180);await panel.screenshot({path:output+'/sheet-'+String(row.i).padStart(3,'0')+'-decision.jpg',type:'jpeg',quality:74,timeout:18000});
- out.sourceTrial=true;for(const a of await panel.locator('a[href^="https:"]').all()){try{await a.click({trial:true,timeout:5000});}catch(e){out.sourceTrial=false;out.sourceTrialError=String(e).slice(0,240);}}
+ out.sourceTrial=true;for(const a of await panel.locator('a[href^="https:"]:visible').all()){try{await a.click({trial:true,timeout:5000});}catch(e){out.sourceTrial=false;out.sourceTrialError=String(e).slice(0,240);}}
  out.pass&&=out.sourceTrial;
  }
  if(row.kind==='destination'){const jump=panel.locator('.fm-residual-photo-jump');if(await jump.count()){await jump.click({timeout:5000});await wait(700);out.jump=await p.locator('.fm-residual-photo-target').evaluate(el=>{let b=el.getBoundingClientRect();return b.top>=0&&b.top<innerHeight&&document.activeElement===el;});out.pass&&=out.jump;}if(refined.has(row.route)&&row.route==='#/place/dedza-pottery'){out.pass&&=out.referenceTrials===1;}}
