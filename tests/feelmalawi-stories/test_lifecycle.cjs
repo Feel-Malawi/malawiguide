@@ -1188,3 +1188,30 @@ test("V6 wall edge fix fills the original 2:3 card while retaining scroll gutter
  assert.equal(root.querySelectorAll(".fm-gallery-film-cell").length,v10Items.length);
  x.win.history.back();assert.equal(root.querySelector(".fm-gallery-filmstrip"),null);
 });
+
+test("V6 steady candidate keeps motion cues, real Play frames, controls and covers stable until a vertical snap commits",async()=>{
+ const items=Array.from({length:24},(_,i)=>({id:"Steady_"+i,url:"https://www.instagram.com/reel/Steady_"+i+"/",categories:["birds"],thumbnail_url:"https://scontent.cdninstagram.com/steady_"+i+".jpg"}));
+ const portrait={evidence:"visible_embed_geometry",author:"@Creator",cover_ratio:16/9,media_box_ratio:1.25,header_px:54};
+ const registry=embedFixture(items.map(item=>({...embedRecord(item),cinema_layout:portrait})));
+ const flags=filmFlags.replace("fm-gallery-filmstrip=1","fm-gallery-filmstrip=6")+"&fm-gallery-steady=1";
+ const x=fake("#/gallery","",items,null,v10Registry([]),flags,registry);filmGeometry(x,24);x.reduced(false);await x.settle();
+ const root=x.doc.root,section=root.querySelector(".fm-gallery-v11");x.consent(true);root.querySelector(".fm-gallery-tile").querySelector("button").fire("click");
+ const cells=root.querySelectorAll(".fm-gallery-film-cell"),track=root.querySelector(".fm-gallery-film-track"),stage=root.querySelector(".fm-gallery-stage"),plane=root.querySelector(".fm-gallery-touch-plane"),control=root.querySelector(".fm-gallery-swipe-toggle");
+ assert.equal(section.getAttribute("data-fm-gallery-steady"),"true");assert.equal(cells.length,24);assert.equal(cells[1].getAttribute("data-fm-film-direct"),"true");
+ const cover=cells[1].querySelector("img"),coverSrc=cover.getAttribute("src"),nav=root.querySelectorAll(".fm-gallery-nav-live"),record=nav.find(r=>r.getAttribute("data-fm-nav-index")==="1"),frame=record.querySelector("iframe"),parent=record.parent,src=frame.getAttribute("src");
+ assert.ok(coverSrc);let writes=0;const setter=cover.setAttribute.bind(cover);cover.setAttribute=(k,v)=>{if(k==="src")writes++;setter(k,v);};
+ const p=(x,y)=>({identifier:4,clientX:x,clientY:y});const e={cancelable:true};
+ plane.fire("touchstart",{touches:[p(190,510)],...e});assert.equal(section.getAttribute("data-fm-nav-drag"),null);
+ plane.fire("touchmove",{touches:[p(190,350)],...e});assert.equal(section.getAttribute("data-fm-nav-drag"),"true");assert.equal(root.querySelector(".fm-gallery-count").textContent,"1 / 24");assert.equal(root.querySelector(".fm-gallery-swipe-toggle"),control);
+ plane.fire("touchmove",{touches:[p(190,540)],...e});assert.deepEqual(root.querySelectorAll(".fm-gallery-nav-live"),nav);assert.equal(record.querySelector("iframe"),frame);assert.equal(frame.getAttribute("src"),src);
+ plane.fire("touchmove",{touches:[p(190,300)],...e});plane.fire("touchend",{changedTouches:[p(190,300)],...e});await new Promise(r=>setTimeout(r,350));
+ assert.equal(root.querySelector(".fm-gallery-count").textContent,"2 / 24");assert.equal(section.getAttribute("data-fm-nav-drag"),null);assert.equal(root.querySelector(".fm-gallery-nav-active"),record);assert.equal(record.parent,parent);assert.equal(record.querySelector("iframe"),frame);assert.equal(frame.getAttribute("src"),src);assert.equal(writes,0);
+ // One-tap promotion to a later Reel centers its thumbnail. The queued native
+ // scroll notification must not flash the real Plays off again.
+ const fourth=root.querySelectorAll(".fm-gallery-nav-live").find(n=>n.getAttribute("data-fm-nav-index")==="4"),fourthFrame=fourth.querySelector("iframe");
+ x.doc.activeElement=fourthFrame;x.win.fire("blur");await new Promise(r=>setTimeout(r,760));assert.equal(root.querySelector(".fm-gallery-count").textContent,"5 / 24");assert.ok(track.scrollLeft>0);
+ track.fire("scroll");assert.equal(section.getAttribute("data-fm-film-moving"),null);assert.equal(root.querySelector(".fm-gallery-nav-active"),fourth);
+ // Horizontal movement still works, and real adjacent targets are restored.
+ track.fire("touchstart",{touches:[p(290,515)]});track.fire("touchmove",{touches:[p(120,515)]});track.scrollLeft+=170;track.fire("scroll");assert.equal(section.getAttribute("data-fm-film-moving"),"true");track.fire("touchend",{changedTouches:[p(120,515)]});await new Promise(r=>setTimeout(r,225));assert.equal(section.getAttribute("data-fm-film-moving"),null);assert.equal(root.querySelector(".fm-gallery-count").textContent,"5 / 24");assert.equal(root.querySelector(".fm-gallery-nav-active"),fourth);assert.equal(writes,0);
+ x.consent(false);assert.equal(root.querySelectorAll("iframe").length,0);assert.ok(cells.every(c=>!c.querySelector("img").getAttribute("src")));x.win.history.back();assert.equal(root.querySelector(".fm-gallery-filmstrip"),null);
+});

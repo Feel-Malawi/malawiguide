@@ -489,3 +489,25 @@
 .fm-gallery-v11[data-fm-filmstrip-native="true"] .fm-direct-wall-scroll-left{left:0}
 .fm-gallery-v11[data-fm-filmstrip-native="true"] .fm-direct-wall-scroll-right{right:0}
 .fm-gallery-v11[data-fm-filmstrip-native="true"] .fm-direct-live-host[data-fm-direct-live="wall"]>:is(.fm-direct-live-credit,.fm-direct-live-enlarge){z-index:2}
+
+/* Golden Master V6 steady-motion candidate. Keep the approved geometry and
+   actual provider Play input; only stabilize the host-owned UI while moving. */
+.fm-gallery-v11[data-fm-gallery-steady="true"] .fm-gallery-dialog-top{
+  transform:translate3d(-50%,0,0);will-change:transform;isolation:isolate;
+}
+.fm-gallery-v11[data-fm-gallery-steady="true"] .fm-gallery-filmstrip{
+  transform:translateZ(0);will-change:transform;isolation:isolate;
+}
+.fm-gallery-v11[data-fm-gallery-steady="true"] :is(.fm-gallery-dialog-top,.fm-gallery-filmstrip),
+.fm-gallery-v11[data-fm-gallery-steady="true"] :is(.fm-gallery-dialog-top,.fm-gallery-filmstrip) :is(button,img,.fm-gallery-film-mark,.fm-gallery-film-progress-fill){
+  transition:none!important;animation:none!important;
+}
+/* The real, fixed Instagram Play is intentionally not interactive in motion.
+   Show a small matching, non-interactive cue on the already-loaded poster
+   instead of a flash of empty artwork. Never move or reparent that iframe. */
+.fm-gallery-v11[data-fm-gallery-steady="true"]:is([data-fm-film-moving="true"],[data-fm-nav-drag="true"]) .fm-gallery-film-cell[data-fm-film-direct="true"]:not([aria-current="true"])::after{
+  content:"▶";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  width:22px;height:22px;display:grid;place-items:center;box-sizing:border-box;
+  padding-left:1px;border-radius:50%;background:#0008;color:#fff;
+  font:500 10px/1 system-ui;pointer-events:none;text-shadow:none;
+}
