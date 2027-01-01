@@ -792,3 +792,54 @@ test("Swipe trial leaves unmeasured, eligible clips as original covers with the 
  root.querySelector(".fm-gallery-swipe-toggle").fire("click");assert.equal(root.querySelector(".fm-gallery-dialog").getAttribute("data-fm-swipe-state"),"scroll");
  x.win.history.back();assert.equal(root.querySelectorAll("iframe").length,0);
 });
+
+test("explicit iOS touch plane keeps retained one-tap iframe alive during a real drag, snaps forward, and restores controls",async()=>{
+ const portrait={evidence:"visible_embed_geometry",author:"@Creator",cover_ratio:16/9,media_box_ratio:1.25,header_px:54};
+ const registry=embedFixture(v10Items.map(item=>({...embedRecord(item),cinema_layout:portrait})));
+ const x=fake("#/gallery","",v10Items,null,v10Registry([]),"v12-embed&fm-gallery-max=1&fm-gallery-one-tap=1&fm-gallery-swipe=2",registry);await x.settle();
+ const root=x.doc.root,dialog=root.querySelector(".fm-gallery-dialog"),tiles=root.querySelectorAll(".fm-gallery-tile");
+ const old=x.doc.createElement;x.doc.createElement=t=>{const el=old(t);if(t==="div"){el.clientWidth=378;el.clientHeight=660;}return el;};
+ for(const a of tiles)a.getBoundingClientRect=()=>({left:20,top:100,width:125,height:166});
+ x.consent(true);x.observers.forEach(o=>o.cb(tiles.map(target=>({target,isIntersecting:true,intersectionRatio:1}))));
+ const initial=root.querySelector("iframe"),src=initial.getAttribute("src");
+ x.doc.activeElement=initial;x.win.fire("blur");await new Promise(r=>setTimeout(r,760));
+ const plane=root.querySelector(".fm-gallery-touch-plane"),stage=root.querySelector(".fm-gallery-stage");
+ assert.equal(plane.getAttribute("data-mode"),"scroll");assert.notEqual(plane.parent,dialog);assert.equal(root.querySelector("iframe"),initial);
+ const point=(y,x=190)=>({identifier:4,clientX:x,clientY:y});let cancelled=0;
+ plane.fire("touchstart",{touches:[point(510)],cancelable:true,preventDefault(){cancelled++;}});
+ plane.fire("touchmove",{touches:[point(410)],cancelable:true,preventDefault(){cancelled++;}});
+ assert.equal(stage.scrollTop,100);assert.equal(stage.style.scrollSnapType,"none");
+ stage.fire("scroll");await new Promise(r=>setTimeout(r,20));
+ assert.equal(root.querySelector("iframe"),initial);assert.equal(initial.getAttribute("src"),src);
+ plane.fire("touchmove",{touches:[point(150)],cancelable:true,preventDefault(){cancelled++;}});
+ assert.equal(stage.scrollTop,360);stage.fire("scroll");await new Promise(r=>setTimeout(r,20));assert.equal(root.querySelector("iframe"),initial);
+ plane.fire("touchend",{changedTouches:[point(150)],cancelable:true,preventDefault(){cancelled++;}});
+ await new Promise(r=>setTimeout(r,25));assert.equal(stage.scrollTop,stage.clientHeight);assert.ok(cancelled>=4);
+ assert.notEqual(root.querySelector("iframe"),initial);assert.equal(root.querySelectorAll("iframe").length,1);
+ const next=root.querySelector(".fm-gallery-touch-plane");assert.equal(next.getAttribute("data-mode"),"ready");
+ // A ready slide leaves the center Play hole exposed but supports peripheral swipe back.
+ next.fire("touchstart",{touches:[point(100,30)],cancelable:true});
+ next.fire("touchmove",{touches:[point(250,30)],cancelable:true});
+ assert.equal(stage.scrollTop,stage.clientHeight-150);
+ next.fire("touchend",{changedTouches:[point(250,30)],cancelable:true});await new Promise(r=>setTimeout(r,25));
+ assert.equal(stage.scrollTop,0);assert.equal(root.querySelectorAll("iframe").length,1);
+ const backPlane=root.querySelector(".fm-gallery-touch-plane");
+ root.querySelector(".fm-gallery-swipe-toggle").fire("click");assert.equal(backPlane.getAttribute("data-mode"),"scroll");
+ root.querySelector(".fm-gallery-swipe-toggle").fire("click");assert.equal(backPlane.getAttribute("data-mode"),"controls");
+ x.consent(false);assert.equal(root.querySelector(".fm-gallery-touch-plane"),null);assert.equal(root.querySelector("iframe"),null);
+});
+
+test("explicit touch plane inside a modal preserves an unplayed center and cancels short or interrupted gestures",async()=>{
+ const x=fake("#/gallery","",v10Items,null,v10Registry([]),"v12-embed&fm-gallery-max=1&fm-gallery-one-tap=1&fm-gallery-swipe=2",embedFixture(v10Items.map(embedRecord)));
+ await x.settle();x.consent(true);const root=x.doc.root;root.querySelector(".fm-gallery-tile").querySelector("button")?.fire("click");
+ // In catalog fixtures the tile itself is the button.
+ if(root.querySelector(".fm-gallery-dialog").hidden)root.querySelector(".fm-gallery-tile").fire("click");
+ const dialog=root.querySelector(".fm-gallery-dialog"),plane=root.querySelector(".fm-gallery-touch-plane"),stage=root.querySelector(".fm-gallery-stage");
+ assert.equal(plane.parent,dialog);assert.equal(plane.getAttribute("data-mode"),"ready");
+ const p=(y,x=25)=>({identifier:1,clientX:x,clientY:y});
+ plane.fire("touchstart",{touches:[p(355)],cancelable:true});plane.fire("touchmove",{touches:[p(325)],cancelable:true});assert.equal(stage.scrollTop,30);
+ plane.fire("touchend",{changedTouches:[p(325)],cancelable:true});await new Promise(r=>setTimeout(r,15));assert.equal(stage.scrollTop,0);
+ plane.fire("touchstart",{touches:[p(455)],cancelable:true});plane.fire("touchmove",{touches:[p(150)],cancelable:true});assert.equal(stage.scrollTop,305);
+ plane.fire("touchcancel");await new Promise(r=>setTimeout(r,15));assert.equal(stage.scrollTop,0);assert.equal(root.querySelector(".fm-gallery-touch-plane"),plane);
+ x.win.history.back();assert.equal(root.querySelector(".fm-gallery-touch-plane"),null);assert.equal(stage.style.scrollSnapType,"");
+});

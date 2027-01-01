@@ -127,3 +127,19 @@ geometry is verified. No thumbnail asset or catalog changes, no video download.
 Preserve the previous user-confirmed One Tap3 URL (without swipe flag)
 as a rollback. A new physical iPhone test is still required for the
 full-area swipe mode and the corrected tile geometry.
+
+### One Tap + Touch plane (swipe=2)
+
+Owner iPhone report for swipe=1: video opens and plays, but touch swipe does
+not advance. Preserve swipe=1 and One Tap3 for rollback. New opt-in
+`fm-gallery-max=1&fm-gallery-one-tap=1&fm-gallery-swipe=2` uses an explicit
+same-document transparent touch plane ABOVE the official iframe after a real
+provider tap. Before playback, peripheral rails leave the genuine center
+Play exposed; Controls restores the entire official iframe. Non-passive
+touch handlers update the actual stage scrollTop continuously, temporarily
+disable CSS snap, keep the current iframe mounted during the gesture, and
+land at the adjacent snap position on release. Cancellation restores the
+initial position; no simulated Play, provider stream acquisition, thumbnail
+changes, new paid services, or media downloads. Desktop mouse drag/wheel
+also supported. Real iPhone touch validation remains an owner acceptance
+gate; unit-event tests alone are not physical iPhone evidence.

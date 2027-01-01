@@ -421,7 +421,9 @@
     const compactTrial=compactMode==="1"||compactMode==="qa"||maxTrial;
     const directTapTrial=maxTrial&&new URL(win.location.href).searchParams.get("fm-gallery-direct-tap")==="1";
     const directTapWall=maxTrial&&!directTapTrial&&new URL(win.location.href).searchParams.get("fm-gallery-one-tap")==="1";
-    const swipeTrial=directTapWall&&new URL(win.location.href).searchParams.get("fm-gallery-swipe")==="1";
+    const swipeMode=new URL(win.location.href).searchParams.get("fm-gallery-swipe");
+    const touchSwipe=directTapWall&&swipeMode==="2";
+    const swipeTrial=directTapWall&&(swipeMode==="1"||touchSwipe);
     const compactQA=compactMode==="qa"||compactMode==="control"||maxMode==="qa";
     const catalogPilot=!standalone&&(hybridCatalog||pilotVersion==="v12"||pilotVersion==="v12-catalog");
     const v12Pilot=!standalone&&(pilotVersion==="v12-legacy"||directPilot||catalogPilot);
@@ -487,6 +489,7 @@
       if(compactQA)section.setAttribute("data-fm-gallery-compact-qa","mobile-box");
       if(maxTrial)section.setAttribute("data-fm-gallery-max","trial");
       if(swipeTrial)section.setAttribute("data-fm-gallery-swipe","trial");
+      if(touchSwipe)section.setAttribute("data-fm-gallery-touch","explicit");
       const toolbar=node("div");toolbar.className="fm-gallery-toolbar";
       const modes=node("div");modes.className="fm-gallery-modes";modes.setAttribute("role","group");modes.setAttribute("aria-label","Media type");
       const videos=node("button","Videos"),photos=node("button","Photos");
@@ -609,7 +612,7 @@
       const allow=node("button","Enable external media");allow.type="button";allow.className="fm-gallery-dialog-allow";allow.addEventListener("click",grantConsent);
       const slot=node("div");slot.className="fm-gallery-dialog-player";
       content.append(status,allow,slot);stage.append(railLeft,content,railRight);
-      const slides=[];let scrollActive=-1,scrollFrame=0;
+      const slides=[];let scrollActive=-1,scrollFrame=0,touchDrag=null;
       if(scrollPilot){
         stage.replaceChildren();stage.setAttribute("aria-label","Scroll through videos");
         for(const item of native){
@@ -648,6 +651,9 @@
       }
       function scrollUpdate(){
         if(!scrollPilot||current<0||dead)return;
+        // Keep the active provider and gesture surface alive throughout the actual
+        // finger-driven scroll. The source is changed only once the finger lifts.
+        if(touchDrag){if(activeDirect&&directAnchor)wallTap?.expand(activeDirect,directAnchor,directWhole);return;}
         const height=stage.clientHeight;if(!height)return;
         const pos=stage.scrollTop/height;
         const nearest=Math.max(0,Math.min(slides.length-1,Math.round(pos)));
@@ -714,16 +720,89 @@
         compactCleanup=()=>{dispose();cinemaToggle.removeEventListener("click",toggle);cinemaToggle.hidden=true;cinemaCredit.hidden=true;};
       }
       let swipeCleanup=null;
+      // Safari's iframe compositor may retain touch hit-testing even when CSS
+      // pointer-events is disabled. Put a genuine same-document gesture plane
+      // ABOVE the cross-origin frame, not behind it. The center is untouched
+      // until Play has been tapped; a ready frame has only peripheral rails.
+      function installTouchPlane(){
+        if(!touchSwipe)return null;
+        const layer=node("div");layer.className="fm-gallery-touch-plane";layer.setAttribute("aria-hidden","true");
+        for(const edge of ["top","bottom","left","right","center"]){
+          const part=node("span");part.className="fm-gallery-touch-part fm-gallery-touch-"+edge;layer.append(part);
+        }
+        // Retained One Tap uses a nonmodal dialog with a fixed sibling iframe.
+        // Ordinary opens use a modal in the top layer; keep the plane inside it.
+        (dialog.getAttribute("aria-modal")==="false"?section:dialog).append(layer);
+        let drag=null;
+        const start=(x,y,id,kind)=>{
+          if(current<0||drag||layer.getAttribute("data-mode")==="controls"||!stage.clientHeight)return false;
+          drag={x,y,id,kind,index:current,top:stage.scrollTop||current*stage.clientHeight,lastY:y,snap:stage.style.scrollSnapType||"",moved:false};
+          touchDrag=drag;stage.style.scrollSnapType="none";return true;
+        };
+        function move(x,y){
+          if(!drag)return;
+          const dx=x-drag.x,dy=y-drag.y;drag.lastY=y;
+          if(!drag.moved&&(Math.abs(dy)<8||Math.abs(dy)<=Math.abs(dx)))return;
+          drag.moved=true;
+          const h=stage.clientHeight,max=(slides.length-1)*h;
+          const to=Math.max(0,Math.min(max,drag.top+Math.max(-h,Math.min(h,-dy))));
+          stage.scrollTop=to;
+          // Real, continuously updated scrollTop; not a carousel item switch.
+          if(activeDirect&&directAnchor)wallTap?.expand(activeDirect,directAnchor,directWhole);
+        }
+        function end(y,cancelled=false){
+          if(!drag)return;
+          const d=drag;drag=null;touchDrag=null;
+          const dy=y-d.y;
+          const advance=!cancelled&&d.moved&&Math.abs(dy)>=Math.min(50,stage.clientHeight*.09);
+          const target=Math.max(0,Math.min(slides.length-1,d.index+(advance?(dy<0?1:-1):0)));
+          // Land at an exact snap boundary BEFORE re-enabling WebKit snap.
+          // This avoids Safari's occasional snap back to the original slide.
+          stage.scrollTo({top:target*stage.clientHeight,behavior:"auto"});
+          stage.style.scrollSnapType=d.snap;
+          if(activeDirect&&directAnchor)wallTap?.expand(activeDirect,directAnchor,directWhole);
+          requestScrollUpdate();
+        }
+        function touchPoint(list,id){return Array.from(list||[]).find(t=>t.identifier===id);}
+        layer.addEventListener("touchstart",e=>{
+          if(e.touches.length!==1){if(drag)end(drag.lastY,true);return;}
+          const t=e.touches[0];if(start(t.clientX,t.clientY,t.identifier,"touch")&&e.cancelable)e.preventDefault();
+        },{passive:false});
+        layer.addEventListener("touchmove",e=>{
+          if(drag?.kind!=="touch")return;
+          const t=touchPoint(e.touches,drag.id);if(!t||e.touches.length!==1){end(drag.lastY,true);return;}
+          if(e.cancelable)e.preventDefault();move(t.clientX,t.clientY);
+        },{passive:false});
+        layer.addEventListener("touchend",e=>{
+          if(drag?.kind!=="touch")return;
+          const t=touchPoint(e.changedTouches,drag.id);if(t){if(e.cancelable)e.preventDefault();move(t.clientX,t.clientY);end(t.clientY);}
+        },{passive:false});
+        layer.addEventListener("touchcancel",()=>{if(drag?.kind==="touch")end(drag.lastY,true);},{passive:false});
+        // Mouse drag and wheel preserve the same desktop interaction; touch
+        // events above are independent of PointerEvent support in WKWebView.
+        layer.addEventListener("pointerdown",e=>{
+          if(e.pointerType!=="mouse"||e.button!==0)return;
+          if(start(e.clientX,e.clientY,e.pointerId,"mouse")){e.target.setPointerCapture?.(e.pointerId);e.preventDefault();}
+        });
+        layer.addEventListener("pointermove",e=>{if(drag?.kind==="mouse"&&drag.id===e.pointerId){e.preventDefault();move(e.clientX,e.clientY);}});
+        layer.addEventListener("pointerup",e=>{if(drag?.kind==="mouse"&&drag.id===e.pointerId){move(e.clientX,e.clientY);end(e.clientY);}});
+        layer.addEventListener("pointercancel",()=>{if(drag?.kind==="mouse")end(drag.lastY,true);});
+        layer.addEventListener("wheel",scrollVideo,{passive:false});
+        return {set(mode){layer.setAttribute("data-mode",mode);},destroy(){
+          if(drag){stage.style.scrollSnapType=drag.snap;drag=null;touchDrag=null;}
+          layer.remove();
+        }};
+      }
       function clearSwipe(){if(swipeCleanup){swipeCleanup();swipeCleanup=null;}}
       function installSwipe(host,frame,tapped=false){
         if(!swipeTrial||!host||!frame)return;
         clearSwipe();
         let state="",beforeFull="ready",timer=0,poll=0,keyboard=false,disposed=false;
-        const gutters=[];
+        const gutters=[],plane=installTouchPlane();
         // Only ordinary slide frames live inside the native scroll container.
         // On unplayed slides these see-through margins leave the actual Play
         // target exposed while giving the parent a native vertical gesture.
-        if(host!==activeDirect?.host)for(const edge of ["top","bottom","left","right"]){
+        if(!touchSwipe&&host!==activeDirect?.host)for(const edge of ["top","bottom","left","right"]){
           const rail=node("span");rail.className="fm-gallery-gesture-gutter fm-gallery-gesture-"+edge;
           rail.setAttribute("aria-hidden","true");host.append(rail);gutters.push(rail);
         }
@@ -731,6 +810,7 @@
         const set=next=>{
           if(disposed)return;
           cancel();state=next;host.setAttribute("data-fm-swipe-state",next);dialog.setAttribute("data-fm-swipe-state",next);
+          plane?.set(next);
           swipeButton.hidden=false;swipeHint.hidden=next!=="scroll";
           swipeButton.textContent=next==="scroll"?"Controls":"Swipe ↕";
           swipeButton.setAttribute("aria-label",next==="scroll"?"Enable video controls":"Enable full-area vertical swipe");
@@ -741,7 +821,7 @@
         // Otherwise detect frame focus after the same brief delay. Focus is
         // only a UI gesture signal, never proof the provider started playback.
         const check=()=>{
-          if(disposed||state!=="ready"||document.hidden||keyboard||document.activeElement!==frame){cancel();return;}
+          if(disposed||touchDrag||state!=="ready"||document.hidden||keyboard||document.activeElement!==frame){cancel();return;}
           if(!timer)timer=win.setTimeout(()=>{timer=0;if(!disposed&&state==="ready"&&!document.hidden&&!keyboard&&document.activeElement===frame)set("scroll");},700);
         };
         const tick=()=>{if(disposed)return;check();poll=win.setTimeout(tick,180);};
@@ -758,7 +838,7 @@
           swipeButton.removeEventListener("click",toggle);cinemaToggle.removeEventListener("click",full);
           win.removeEventListener("blur",check);document.removeEventListener("focusin",check);document.removeEventListener("keydown",key);document.removeEventListener("pointerdown",pointer);
           host.removeAttribute("data-fm-swipe-state");dialog.removeAttribute("data-fm-swipe-state");
-          for(const rail of gutters)rail.remove();
+          for(const rail of gutters)rail.remove();plane?.destroy();
           swipeButton.hidden=true;swipeHint.hidden=true;
         };
       }

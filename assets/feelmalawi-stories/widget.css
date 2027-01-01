@@ -224,3 +224,16 @@
 .fm-gallery-v11[data-fm-gallery-swipe="trial"] .fm-gallery-dialog-top .fm-gallery-cinema-credit{flex:1;min-width:0;max-width:none;text-align:center}
 .fm-gallery-v11[data-fm-gallery-swipe="trial"] .fm-direct-live-host[data-fm-direct-live="wall"] .fm-direct-live-enlarge{width:26px;height:26px;font-size:13px}
 .fm-gallery-v11[data-fm-gallery-swipe="trial"] .fm-direct-live-host[data-fm-direct-live="wall"] .fm-direct-live-credit{font-size:8px;left:0;right:0;bottom:0;padding:2px 3px}
+
+/* Explicit iOS touch plane. Unlike pointer-events handoff, this is a genuine
+   same-origin hit target above the composited iframe. Ready leaves the real
+   Play hole exposed; controls mode restores the complete official frame. */
+.fm-gallery-touch-plane{position:fixed;top:calc(max(6px,env(safe-area-inset-top)) + 44px);bottom:0;left:0;right:0;z-index:2147483643;pointer-events:none;touch-action:none;overscroll-behavior:none}
+.fm-gallery-touch-part{position:absolute;background:transparent;pointer-events:auto;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.fm-gallery-touch-top{top:0;left:0;right:0;height:22%}
+.fm-gallery-touch-bottom{bottom:0;left:0;right:0;height:26%}
+.fm-gallery-touch-left{top:22%;bottom:26%;left:0;width:22%}
+.fm-gallery-touch-right{top:22%;bottom:26%;right:0;width:22%}
+.fm-gallery-touch-center{top:22%;bottom:26%;left:22%;right:22%;display:none}
+.fm-gallery-touch-plane[data-mode="scroll"] .fm-gallery-touch-center{display:block}
+.fm-gallery-touch-plane[data-mode="controls"] .fm-gallery-touch-part{display:none}
