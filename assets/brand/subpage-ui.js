@@ -527,6 +527,7 @@ function refineResidual23(root,route){
    const best=actions.querySelector('a[data-fm-venue-source],a[data-fm-residual26-source]');if(best){best.dataset.fmResidual23Primary='true';actions.prepend(best);}
    if(lead.dataset.fmVenueLead==='rights'){const h=panel.querySelector('h2');if(h)h.textContent='Original venue photography & details';}
   }
+ const primary=actions.querySelector('[data-fm-residual23-primary]');if(primary){primary.style.setProperty('color','#ffffff','important');primary.style.setProperty('background-color','#244c3c','important');primary.style.setProperty('opacity','1','important');}
  }
  if(dest&&route==='place/dedza-pottery'){
   const planning=decisionElement('div',null,'fm-residual23-process');

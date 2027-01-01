@@ -766,3 +766,9 @@ body[data-fm-gm-static] .fm-gm-legacy-page-header[data-fm-gm-empty-header] {disp
  #app[data-fm-residual23] .fm-residual23-process{grid-template-columns:1fr;gap:12px}
  #app[data-fm-residual23] .fm-dining-type select{display:block;width:100%;max-width:none;margin-top:6px}
 }
+
+/* Exact residual23 contrast and paired-frame correction. Override the legacy
+   :nth-child 16:9 rule and source anchor inline theme on these routes only. */
+#app[data-fm-gm][data-fm-residual23] .fm-venue-source-panel .fm-venue-source-actions>a[data-fm-residual23-primary]{color:#fff!important;background:#244c3c!important;opacity:1!important;text-shadow:none!important;-webkit-text-fill-color:#fff!important}
+#app[data-fm-gm][data-fm-residual23][data-fm-residual26] .fm-venue-documentary-gallery[data-fm-documentary-pair] .fm-gm-tile .fm-gm-frame{position:relative!important;aspect-ratio:4/3!important;width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;overflow:hidden!important}
+#app[data-fm-gm][data-fm-residual23][data-fm-residual26] .fm-venue-documentary-gallery[data-fm-documentary-pair] .fm-gm-tile .fm-gm-frame>picture,#app[data-fm-gm][data-fm-residual23][data-fm-residual26] .fm-venue-documentary-gallery[data-fm-documentary-pair] .fm-gm-tile .fm-gm-frame img{position:absolute!important;inset:0!important;display:block!important;width:100%!important;height:100%!important;max-height:none!important;object-fit:cover!important;aspect-ratio:auto!important}
