@@ -464,7 +464,7 @@ function refineResidualVisual(root,route){
   }
  }
  if(dest){
-  const area=dest.closest('.fm-area-v2'),gallery=area?.querySelector('.area-gallery:not(.fm-overview-gallery)');
+  const area=dest.closest('.fm-area-v2'),gallery=[...area?.querySelectorAll('.area-gallery:not(.fm-overview-gallery),.photo-gallery,.fm-gm-exact-section')||[]].find(g=>g.querySelector('img[src]')&&!g.closest('.area-hero,.fm-area-hero'));
   if(gallery?.querySelector('img[src]')){
    const button=decisionElement('button','View documented photographs ↓','fm-residual-photo-jump');button.type='button';
    button.addEventListener('click',()=>{gallery.setAttribute('tabindex','-1');gallery.focus({preventScroll:true});gallery.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});});
@@ -472,7 +472,7 @@ function refineResidualVisual(root,route){
   }
  }
  const source=residualPhotoSources[route],target=lead?.querySelector('.fm-venue-source-panel')||dest;
- if(source&&target&&![...root.querySelectorAll('a[href]')].some(a=>a.href.replace(/\/$/,'')===source[1].replace(/\/$/,''))){
+ if(source&&target&&![...root.querySelectorAll('a[href]')].some(a=>typeof a.href==='string'&&a.href.replace(/\/$/,'')===source[1].replace(/\/$/,''))){
   const box=decisionElement('details',null,'fm-residual-photoref');
   box.append(decisionElement('summary','Photographic reference at original source'));
   const a=decisionElement('a',source[0]+' ↗');a.href=source[1];a.target='_blank';a.rel='noopener noreferrer';
