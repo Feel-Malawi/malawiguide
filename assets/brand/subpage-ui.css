@@ -740,3 +740,8 @@ body[data-fm-gm-static] .fm-gm-legacy-page-header[data-fm-gm-empty-header] {disp
 @media(max-width:680px){
  #app[data-fm-residual26] .fm-venue-documentary-gallery[data-fm-documentary-pair]{grid-template-columns:minmax(0,1fr)!important;gap:14px!important}
 }
+
+/* Residual pair: override full-row span from the singleton gallery class. */
+@media(min-width:681px){
+ #app[data-fm-residual26] .fm-venue-documentary-gallery[data-fm-documentary-pair] > figure{grid-column:auto!important;grid-row:auto!important}
+}
