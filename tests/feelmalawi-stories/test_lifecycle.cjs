@@ -953,15 +953,17 @@ test("Cinema polish: all measured portrait and square videos cover phone-sized s
  assert.equal(cinemaCover(393,660,null,null),null);
 });
 
-test("Cinema polish halves only the adjacent Play, retains frame on tap, and restores full provider view",async()=>{
+for(const editorial of [false,true])test(`Cinema polish${editorial?" editorial skin":""} halves only the adjacent Play, retains frame on tap, and restores full provider view`,async()=>{
  const portrait={evidence:"visible_embed_geometry",author:"@Creator",cover_ratio:16/9,media_box_ratio:1.25,header_px:54};
  const square={evidence:"visible_embed_geometry",logical_width:320,content_width:305,media_box_ratio:1,header_px:54};
  const registry=embedFixture([{...embedRecord(v10Items[0]),cinema_layout:portrait},{...embedRecord(v10Items[1]),wall_layout:square}]);
  const flags="v12-embed&fm-gallery-max=1&fm-gallery-one-tap=1&fm-gallery-swipe=3&fm-gallery-next-tap=1&fm-gallery-thumb-tap=1";
- const x=fake("#/gallery","",v10Items,null,v10Registry([]),flags+"&fm-gallery-polish=1",registry);await x.settle();
+ const x=fake("#/gallery","",v10Items,null,v10Registry([]),flags+"&fm-gallery-polish=1"+(editorial?"&fm-gallery-editorial=1":""),registry);await x.settle();
  const root=x.doc.root,section=root.querySelector(".fm-gallery-v11"),old=x.doc.createElement;
  x.doc.createElement=t=>{const el=old(t);if(t==="div"){el.clientWidth=64;el.clientHeight=64;}return el;};
  assert.equal(section.getAttribute("data-fm-gallery-polish"),"trial");assert.equal(root.querySelector(".fm-gallery-nav-live"),null);
+ assert.equal(section.getAttribute("data-fm-gallery-editorial"),editorial?"trial":null);
+ assert.equal(root.querySelector(".fm-gallery-count").className.includes("fm-gallery-sr-only"),!editorial);
  x.consent(true);root.querySelector(".fm-gallery-tile").querySelector("button").fire("click");
  const nav=root.querySelector(".fm-gallery-nav-live"),frame=nav.querySelector("iframe"),src=frame.getAttribute("src"),parent=nav.parent;
  assert.match(frame.style.transform,/scale\(0\.52\)$/);assert.equal(nav.querySelector(".fm-gallery-nav-label").textContent,"Next");

@@ -283,3 +283,51 @@
 .fm-gallery-v11[data-fm-gallery-polish="trial"] .fm-gallery-dialog-top .fm-gallery-cinema-credit{background:transparent!important;font:500 10px/1.2 system-ui;min-width:0;padding:0 2px;max-width:none;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .fm-gallery-v11[data-fm-gallery-polish="trial"] .fm-gallery-dialog-top :is(.fm-gallery-cinema-toggle,.fm-gallery-swipe-toggle){background:transparent;min-width:52px;min-height:44px;padding:4px 5px;font:600 10px/1.2 system-ui;border-radius:8px;text-shadow:0 1px 5px #000,0 1px 9px #000}
 .fm-gallery-v11[data-fm-gallery-polish="trial"] .fm-gallery-dialog-top .fm-gallery-back{background:transparent;font-size:20px!important;min-width:44px;min-height:44px;padding:4px}
+
+/* Editorial Cinema: opt-in visual skin on top of the approved Polish player.
+   Keep the exact player rectangles, nav iframe sizes, hit-testing and scroll
+   plane. All decoration is outside the actual Play target and wall. */
+.fm-gallery-v11[data-fm-gallery-editorial="trial"] .fm-gallery-dialog-top{
+  left:50%;right:auto;transform:translateX(-50%);width:min(658px,100%);box-sizing:border-box;
+  display:grid;grid-template-columns:44px minmax(0,1fr) 56px 56px;grid-template-rows:22px 22px;
+  gap:0 3px;padding-inline:max(4px,env(safe-area-inset-left)) max(4px,env(safe-area-inset-right));
+  background:linear-gradient(180deg,#071511d9,#07151140);color:#fff;
+}
+.fm-gallery-v11[data-fm-gallery-editorial="trial"] .fm-gallery-dialog-top .fm-gallery-back{
+  grid-column:1;grid-row:1/3;align-self:stretch;justify-self:stretch;
+  border-radius:12px;background:#ffffff0b;box-shadow:inset 0 0 0 1px #ffffff18;
+  font-size:22px!important;text-shadow:0 1px 5px #000b;
+}
+.fm-gallery-v11[data-fm-gallery-editorial="trial"] .fm-gallery-dialog-top .fm-gallery-cinema-credit{
+  grid-column:2;grid-row:1;align-self:end;justify-self:stretch;display:block;
+  font:600 11px/1.2 system-ui;letter-spacing:.015em;text-align:center;
+  color:#fff;text-shadow:0 1px 5px #000b;pointer-events:none;
+}
+.fm-gallery-v11[data-fm-gallery-editorial="trial"] .fm-gallery-dialog-top .fm-gallery-count{
+  grid-column:2;grid-row:2;align-self:start;justify-self:center;padding-top:2px;
+  color:#e4e9e4;font:500 10px/1.2 system-ui;letter-spacing:.09em;font-variant-numeric:tabular-nums;
+  background:transparent;pointer-events:none;text-shadow:0 1px 4px #000;
+}
+.fm-gallery-v11[data-fm-gallery-editorial="trial"] .fm-gallery-dialog-top:has(.fm-gallery-cinema-credit[hidden]) .fm-gallery-count{grid-row:1/3;align-self:center;padding-top:0}
+.fm-gallery-v11[data-fm-gallery-editorial="trial"] .fm-gallery-dialog-top :is(.fm-gallery-cinema-toggle,.fm-gallery-swipe-toggle){
+  grid-row:1/3;align-self:stretch;justify-self:stretch;min-width:44px;min-height:44px;padding:0 2px;
+  border-radius:12px;background:#ffffff0b;box-shadow:inset 0 0 0 1px #ffffff18;
+  font:600 9px/1.1 system-ui;white-space:nowrap;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3px;
+}
+.fm-gallery-v11[data-fm-gallery-editorial="trial"] .fm-gallery-dialog-top .fm-gallery-cinema-toggle{grid-column:3}
+.fm-gallery-v11[data-fm-gallery-editorial="trial"] .fm-gallery-dialog-top .fm-gallery-swipe-toggle{grid-column:4}
+.fm-gallery-v11[data-fm-gallery-editorial="trial"] .fm-gallery-dialog-top .fm-gallery-cinema-toggle::before{content:"⛶";font:500 17px/1 system-ui}
+.fm-gallery-v11[data-fm-gallery-editorial="trial"] .fm-gallery-dialog-top .fm-gallery-swipe-toggle::before{content:"↕";font:500 17px/1 system-ui}
+.fm-gallery-v11[data-fm-gallery-editorial="trial"] .fm-gallery-dialog-top .fm-gallery-swipe-toggle[aria-pressed="true"]{background:#ffffff17;box-shadow:inset 0 0 0 1px #ffffff32}
+.fm-gallery-v11[data-fm-gallery-editorial="trial"] .fm-gallery-dialog-top>[hidden]{display:none!important}
+.fm-gallery-v11[data-fm-gallery-editorial="trial"][data-fm-gallery-thumb-tap="trial"] .fm-gallery-nav-live[data-direction]{
+  border-radius:13px;border-color:#ffffff69;box-shadow:0 3px 14px #0008;
+}
+.fm-gallery-v11[data-fm-gallery-editorial="trial"] .fm-gallery-nav-label{
+  background:linear-gradient(transparent,#071511e6);padding:4px 3px 3px;
+  font:600 9px/1.1 system-ui;letter-spacing:.04em;text-shadow:0 1px 3px #000;pointer-events:none;
+}
+.fm-gallery-v11[data-fm-gallery-editorial="trial"] .fm-gallery-nav-manual button{background:#071511e6;font:600 10px/1.2 system-ui}
+@media(min-width:700px){
+  .fm-gallery-v11[data-fm-gallery-editorial="trial"] .fm-gallery-dialog[data-fm-playback="embed"] .fm-gallery-v11-poster{filter:blur(16px) brightness(.46) saturate(.85);transform:scale(1.055)}
+}

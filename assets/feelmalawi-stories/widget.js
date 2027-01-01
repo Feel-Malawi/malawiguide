@@ -442,6 +442,8 @@
     // the finger tap; only their visible positions and labels change.
     const thumbTapTrial=nextTapTrial&&new URL(win.location.href).searchParams.get("fm-gallery-thumb-tap")==="1";
     const cinemaPolishTrial=thumbTapTrial&&new URL(win.location.href).searchParams.get("fm-gallery-polish")==="1";
+    // Editorial skin only: do not change provider, focus, sizing or gesture logic.
+    const editorialCinemaTrial=cinemaPolishTrial&&new URL(win.location.href).searchParams.get("fm-gallery-editorial")==="1";
     const touchSwipe=directTapWall&&(swipeMode==="2"||smoothSwipe);
     const swipeTrial=directTapWall&&(swipeMode==="1"||touchSwipe);
     const compactQA=compactMode==="qa"||compactMode==="control"||maxMode==="qa";
@@ -514,6 +516,7 @@
       if(nextTapTrial)section.setAttribute("data-fm-gallery-next-tap","trial");
       if(thumbTapTrial)section.setAttribute("data-fm-gallery-thumb-tap","trial");
       if(cinemaPolishTrial)section.setAttribute("data-fm-gallery-polish","trial");
+      if(editorialCinemaTrial)section.setAttribute("data-fm-gallery-editorial","trial");
       const toolbar=node("div");toolbar.className="fm-gallery-toolbar";
       const modes=node("div");modes.className="fm-gallery-modes";modes.setAttribute("role","group");modes.setAttribute("aria-label","Media type");
       const videos=node("button","Videos"),photos=node("button","Photos");
@@ -620,7 +623,7 @@
       const dialog=node("dialog");dialog.className="fm-gallery-dialog";dialog.setAttribute("aria-label","Video player");dialog.setAttribute("aria-modal","true");dialog.hidden=true;
       const top=node("div");top.className="fm-gallery-dialog-top";
       const back=node("button","←");back.type="button";back.setAttribute("aria-label","Back to video wall");back.className="fm-gallery-back";
-      const count=node("span");count.className="fm-gallery-count fm-gallery-sr-only";count.setAttribute("aria-live","polite");
+      const count=node("span");count.className="fm-gallery-count"+(editorialCinemaTrial?"":" fm-gallery-sr-only");count.setAttribute("aria-live","polite");
       const original=originalLink(native[0]||result[0]||{url:"https://www.instagram.com/"},"↗");original.className="fm-gallery-dialog-original";
       top.append(back,count);if(!hybridCatalog)top.append(original);
       // The author/Instagram remain visible while the user is in enlarged view.
