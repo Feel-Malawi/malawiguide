@@ -511,3 +511,22 @@
   padding-left:1px;border-radius:50%;background:#0008;color:#fff;
   font:500 10px/1 system-ui;pointer-events:none;text-shadow:none;
 }
+
+/* Feed-only stability. The existing poster is the visual backing; the real
+   provider document remains connected and retains its real Play hit area.
+   No black full-card surface while the iframe or scrolling is unsettled. */
+.fm-gallery-v11[data-fm-gallery-wall-steady="true"] .fm-direct-live-host[data-fm-direct-live="wall"][data-fm-wall-pending="true"],
+.fm-gallery-v11[data-fm-gallery-wall-steady="true"][data-fm-wall-settling="true"] .fm-direct-live-host[data-fm-direct-live="wall"],
+.fm-gallery-v11[data-fm-gallery-wall-steady="true"][data-fm-wall-moving="true"] .fm-direct-live-host[data-fm-direct-live="wall"]{
+  background:transparent;pointer-events:none;transition:none!important;
+}
+.fm-gallery-v11[data-fm-gallery-wall-steady="true"] .fm-direct-live-host[data-fm-direct-live="wall"][data-fm-wall-pending="true"] iframe,
+.fm-gallery-v11[data-fm-gallery-wall-steady="true"][data-fm-wall-settling="true"] .fm-direct-live-host[data-fm-direct-live="wall"] iframe{
+  -webkit-clip-path:var(--fm-wall-play-clip,circle(0px));clip-path:var(--fm-wall-play-clip,circle(0px));pointer-events:auto;background:transparent;
+}
+.fm-gallery-v11[data-fm-gallery-wall-steady="true"] .fm-direct-live-host[data-fm-direct-live="wall"][data-fm-wall-pending="true"] :is(.fm-direct-live-enlarge,.fm-direct-wall-scroll-edge),
+.fm-gallery-v11[data-fm-gallery-wall-steady="true"][data-fm-wall-settling="true"] .fm-direct-live-host[data-fm-direct-live="wall"] :is(.fm-direct-live-enlarge,.fm-direct-wall-scroll-edge){pointer-events:auto}
+.fm-gallery-v11[data-fm-gallery-wall-steady="true"][data-fm-wall-moving="true"] .fm-direct-live-host[data-fm-direct-live="wall"] iframe{
+  visibility:visible;opacity:0;pointer-events:none!important;
+}
+.fm-gallery-v11[data-fm-gallery-wall-steady="true"][data-fm-wall-moving="true"] .fm-direct-live-host[data-fm-direct-live="wall"] :is(.fm-direct-live-enlarge,.fm-direct-wall-scroll-edge){pointer-events:none!important}

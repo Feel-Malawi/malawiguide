@@ -218,9 +218,10 @@
   }
   // One visible, genuine provider surface per eligible nearby card. No
   // synthetic input; the retained iframe never changes parent or src.
-  function createDirectTapWall(doc,win,node,section,eligible,open,swipeTrial=false,cinemaPolish=false,stableFilm=false,flushWall=false){
+  function createDirectTapWall(doc,win,node,section,eligible,open,swipeTrial=false,cinemaPolish=false,stableFilm=false,flushWall=false,steadyWall=false){
     const cards=new Map(),visible=new Map(),live=new Map(),failed=new Set();
     let enabled=false,retained=null,poll=0,focusTimer=0,focusRecord=null,keyboard=false,dead=false;
+    let wallMoving=false,wallTimer=0,wallPaintTimer=0,wallTouch=null;
     const maxLive=6;
     function cancelFocus(){if(focusTimer)win.clearTimeout(focusTimer);focusTimer=0;focusRecord=null;}
     function fit(r,w,h,cinema=false,whole=false){
@@ -242,6 +243,13 @@
       }else{scale=Math.min(w/logicalWidth,h/logicalHeight);x=(w-logicalWidth*scale)/2;y=(h-logicalHeight*scale)/2;}
       r.frame.style.width=logicalWidth+"px";r.frame.style.height=logicalHeight+"px";
       r.frame.style.transform="translate("+x+"px,"+y+"px) scale("+scale+")";
+      if(steadyWall&&!cinema&&scale>0){
+        // In the loading state expose only the real, correctly centered Play
+        // region; the original poster remains visible everywhere else.
+        const radius=Math.min(Math.min(w,h)*.43,Math.max(28,Math.min(w,h)*.24));
+        const clip=`circle(${radius/scale}px at ${(w/2-x)/scale}px ${(h/2-y)/scale}px)`;
+        r.frame.style.setProperty?.("--fm-wall-play-clip",clip);
+      }
     }
     function position(r){
       if(r===retained)return;
@@ -258,6 +266,7 @@
     function release(r){
       if(!r)return;
       if(focusRecord===r)cancelFocus();
+      if(r.readyTimer)win.clearTimeout(r.readyTimer);
       r.host.remove();r.card.tile.hidden=false;r.card.article.removeAttribute("data-fm-direct-live");
       if(swipeTrial){r.card.tile.removeAttribute("aria-hidden");r.card.tile.removeAttribute("tabindex");}
       live.delete(r.card);if(retained===r)retained=null;
@@ -279,6 +288,16 @@
       const credit=node("span",e.credit+" · Instagram");credit.className="fm-direct-live-credit";
       const enlarge=node("button","↗");enlarge.type="button";enlarge.className="fm-direct-live-enlarge";enlarge.setAttribute("aria-label","Open full player: "+e.label);
       const r={card,host,frame,layout:e.layout,wallLayout:e.wallLayout,credit:e.credit};
+      if(steadyWall){
+        host.setAttribute("data-fm-wall-pending","true");
+        frame.addEventListener("load",()=>{
+          if(!live.has(card)||live.get(card)!==r||retained===r)return;
+          if(r.readyTimer)win.clearTimeout(r.readyTimer);
+          // Give the embed document a paint opportunity; no timeout promotes
+          // an unconfirmed document over the entire approved thumbnail.
+          r.readyTimer=win.setTimeout(()=>{r.readyTimer=0;if(live.get(card)===r)host.removeAttribute("data-fm-wall-pending");},120);
+        });
+      }
       enlarge.addEventListener("click",()=>select(r,"manual"));
       const fail=()=>{if(retained===r||!live.has(card))return;failed.add(card.item.id);release(r);};
       // Provider load may remain pending even after its actual Play is visible.
@@ -299,7 +318,7 @@
       frame.setAttribute("src",url);
     }
     function reconcile(){
-      if(dead||!enabled||retained)return;
+      if(dead||!enabled||retained||(steadyWall&&wallMoving))return;
       const candidates=[...visible].filter(([card,ratio])=>ratio>=.55&&eligible(card)&&!failed.has(card.item.id))
         .sort((a,b)=>Math.max(0,a[0].article.getBoundingClientRect().top||0)-Math.max(0,b[0].article.getBoundingClientRect().top||0)||b[1]-a[1])
         .slice(0,maxLive).map(([card])=>card);
@@ -310,7 +329,7 @@
       for(const r of live.values())position(r);
     }
     function checkFocus(){
-      if(!enabled||retained||dead||doc.hidden)return;
+      if(!enabled||retained||dead||doc.hidden||(steadyWall&&wallMoving))return;
       const r=[...live.values()].find(q=>doc.activeElement===q.frame);
       if(!r){cancelFocus();return;}
       if(keyboard||focusRecord===r)return;
@@ -325,9 +344,39 @@
     const onKey=e=>{if(e.key==="Tab"){keyboard=true;cancelFocus();}};
     const onPointer=()=>{keyboard=false;};
     win.addEventListener("blur",checkFocus);doc.addEventListener("focusin",checkFocus);doc.addEventListener("keydown",onKey);doc.addEventListener("pointerdown",onPointer);
+    function clearWallMotion(){
+      if(wallTimer)win.clearTimeout(wallTimer);if(wallPaintTimer)win.clearTimeout(wallPaintTimer);
+      wallTimer=wallPaintTimer=0;wallMoving=false;wallTouch=null;
+      if(steadyWall){section.removeAttribute("data-fm-wall-moving");section.removeAttribute("data-fm-wall-settling");}
+    }
+    function finishWall(){
+      if(wallTimer)win.clearTimeout(wallTimer);wallTimer=0;
+      if(!wallMoving||wallTouch?.moved||!enabled||dead||retained)return;
+      wallMoving=false;section.setAttribute("data-fm-wall-settling","true");
+      // Update the six-frame window behind the still-visible posters. Any
+      // new frame remains clipped to Play until its own document loads.
+      reconcile();section.removeAttribute("data-fm-wall-moving");
+      wallPaintTimer=win.setTimeout(()=>{wallPaintTimer=0;section.removeAttribute("data-fm-wall-settling");},150);
+    }
+    function deferWall(){
+      if(!steadyWall||dead||!enabled||retained||focusRecord)return;
+      if(!wallMoving){wallMoving=true;section.setAttribute("data-fm-wall-moving","true");cancelFocus();}
+      if(wallPaintTimer){win.clearTimeout(wallPaintTimer);wallPaintTimer=0;section.removeAttribute("data-fm-wall-settling");}
+      if(wallTimer)win.clearTimeout(wallTimer);
+      wallTimer=win.setTimeout(finishWall,200);
+    }
+    const verticalWallEvent=e=>{const target=e.target;return !target||target===win||target===doc||target.scrollHeight>target.clientHeight+1;};
+    const wallScroll=e=>{if(verticalWallEvent(e))deferWall();};
+    // Native scrollend restores the real Play immediately after inertia; a
+    // debounce covers older webviews without this event.
+    const wallScrollEnd=e=>{if(verticalWallEvent(e)&&!wallTouch?.moved)finishWall();};
+    const wallTouchStart=e=>{if(enabled&&!retained&&e.touches?.length===1){const t=e.touches[0];wallTouch={id:t.identifier,x:t.clientX,y:t.clientY};}};
+    const wallTouchMove=e=>{const d=wallTouch,t=Array.from(e.touches||[]).find(q=>q.identifier===d?.id);if(t&&Math.abs(t.clientY-d.y)>8&&Math.abs(t.clientY-d.y)>Math.abs(t.clientX-d.x)){d.moved=true;deferWall();}};
+    const wallTouchEnd=()=>{const moved=wallTouch?.moved;wallTouch=null;if(moved)deferWall();};
+    if(steadyWall){win.addEventListener("scroll",wallScroll,{capture:true,passive:true});win.addEventListener("scrollend",wallScrollEnd,{capture:true,passive:true});section.addEventListener("touchstart",wallTouchStart,{passive:true});section.addEventListener("touchmove",wallTouchMove,{passive:true});section.addEventListener("touchend",wallTouchEnd,{passive:true});section.addEventListener("touchcancel",wallTouchEnd,{passive:true});}
     const resize=()=>reconcile();win.addEventListener("resize",resize);
     const resizer=typeof win.ResizeObserver==="function"?new win.ResizeObserver(resize):null;resizer?.observe(section);
-    function stop(keep=null){enabled=false;cancelFocus();if(poll)win.clearTimeout(poll);poll=0;for(const r of [...live.values()])if(r!==keep)release(r);}
+    function stop(keep=null){enabled=false;clearWallMotion();cancelFocus();if(poll)win.clearTimeout(poll);poll=0;for(const r of [...live.values()])if(r!==keep)release(r);}
     function reset(){stop();for(const a of cards.keys())observer?.unobserve?.(a);cards.clear();visible.clear();}
     return {
       add(card){cards.set(card.article,card);observer?.observe(card.article);},
@@ -337,7 +386,7 @@
         const rect={left:(b.left||0)+"px",top:(b.top||0)+"px",width:w+"px",height:h+"px"};
         if(!stableFilm||r.cinemaRect!==JSON.stringify(rect)){r.host.setAttribute("data-fm-direct-live","cinema");Object.assign(r.host.style,rect);if(stableFilm)r.cinemaRect=JSON.stringify(rect);}
         fit(r,w,h,true,whole);},
-      destroy(){dead=true;reset();observer?.disconnect();resizer?.disconnect();win.removeEventListener("resize",resize);win.removeEventListener("blur",checkFocus);doc.removeEventListener("focusin",checkFocus);doc.removeEventListener("keydown",onKey);doc.removeEventListener("pointerdown",onPointer);}
+      destroy(){dead=true;reset();observer?.disconnect();resizer?.disconnect();win.removeEventListener("resize",resize);win.removeEventListener("blur",checkFocus);doc.removeEventListener("focusin",checkFocus);doc.removeEventListener("keydown",onKey);doc.removeEventListener("pointerdown",onPointer);if(steadyWall){win.removeEventListener("scroll",wallScroll,true);win.removeEventListener("scrollend",wallScrollEnd,true);section.removeEventListener("touchstart",wallTouchStart);section.removeEventListener("touchmove",wallTouchMove);section.removeEventListener("touchend",wallTouchEnd);section.removeEventListener("touchcancel",wallTouchEnd);}}
     };
   }
   // Same public embed route emitted by Instagram's own embed script. This is
@@ -462,6 +511,7 @@
     const filmstripNativeTrial=filmstripTrial&&filmstripMode==="6";
     // Isolated V6 motion polish; the approved URL remains the Golden Master.
     const steadyTrial=filmstripNativeTrial&&new URL(win.location.href).searchParams.get("fm-gallery-steady")==="1";
+    const steadyWallTrial=steadyTrial&&new URL(win.location.href).searchParams.get("fm-gallery-wall-steady")==="1";
     const filmstripRoundTrial=filmstripTrial&&(filmstripMode==="5"||filmstripNativeTrial);
     const filmstripMiniTrial=filmstripTrial&&(filmstripMode==="4"||filmstripRoundTrial);
     const filmstripStableTrial=filmstripTrial&&(filmstripMode==="3"||filmstripMiniTrial);
@@ -546,6 +596,7 @@
       if(filmstripRoundTrial)section.setAttribute("data-fm-filmstrip-round","true");
       if(filmstripNativeTrial)section.setAttribute("data-fm-filmstrip-native","true");
       if(steadyTrial)section.setAttribute("data-fm-gallery-steady","true");
+      if(steadyWallTrial)section.setAttribute("data-fm-gallery-wall-steady","true");
       const toolbar=node("div");toolbar.className="fm-gallery-toolbar";
       const modes=node("div");modes.className="fm-gallery-modes";modes.setAttribute("role","group");modes.setAttribute("aria-label","Media type");
       const videos=node("button","Videos"),photos=node("button","Photos");
@@ -1793,7 +1844,7 @@
           // in-site player instead of displaying ill-fitting provider chrome.
           if(swipeTrial&&!layout&&!wallLayout)return null;
           return {permalink,layout,wallLayout,credit:layout?.author||card.item.preview_credit||"Original creator",label:label(card.item)};
-        },(record,signal)=>{dialog.setAttribute("data-fm-direct-signal",signal);open(record.card.item,record.card.tile,record);},swipeTrial,cinemaPolishTrial,filmstripStableTrial,filmstripNativeTrial);
+        },(record,signal)=>{dialog.setAttribute("data-fm-direct-signal",signal);open(record.card.item,record.card.tile,record);},swipeTrial,cinemaPolishTrial,filmstripStableTrial,filmstripNativeTrial,steadyWallTrial);
       }
       root.insertBefore(section,root.firstChild);
       gallery={refresh:refreshWall,destroy:()=>{dead=true;tapPilot?.destroy();wallTap?.destroy();closeNow(false);stopCatalogChecks();if(sourceTimer)win.clearTimeout(sourceTimer);capturedFrames.clear();win.removeEventListener?.("popstate",pop);if(catalogPilot)win.removeEventListener("online",catalogOnline);if(scrollPilot)win.removeEventListener("resize",filmstripStableTrial?resizeGallery:requestScrollUpdate);root.classList.remove("fm-gallery-video-mode","fm-gallery-photo-mode","fm-gallery-player-open");}};

@@ -1215,3 +1215,40 @@ test("V6 steady candidate keeps motion cues, real Play frames, controls and cove
  track.fire("touchstart",{touches:[p(290,515)]});track.fire("touchmove",{touches:[p(120,515)]});track.scrollLeft+=170;track.fire("scroll");assert.equal(section.getAttribute("data-fm-film-moving"),"true");track.fire("touchend",{changedTouches:[p(120,515)]});await new Promise(r=>setTimeout(r,225));assert.equal(section.getAttribute("data-fm-film-moving"),null);assert.equal(root.querySelector(".fm-gallery-count").textContent,"5 / 24");assert.equal(root.querySelector(".fm-gallery-nav-active"),fourth);assert.equal(writes,0);
  x.consent(false);assert.equal(root.querySelectorAll("iframe").length,0);assert.ok(cells.every(c=>!c.querySelector("img").getAttribute("src")));x.win.history.back();assert.equal(root.querySelector(".fm-gallery-filmstrip"),null);
 });
+
+test("V6 wall steady keeps original covers and connected real Play while the feed scrolls, gates new embeds and never changes cinema",async()=>{
+ const items=Array.from({length:12},(_,i)=>({id:"WallSteady_"+i,url:"https://www.instagram.com/reel/WallSteady_"+i+"/",categories:["birds"],thumbnail_url:"https://scontent.cdninstagram.com/wallsteady_"+i+".jpg"}));
+ const portrait={evidence:"visible_embed_geometry",author:"@Creator",cover_ratio:16/9,media_box_ratio:1.25,header_px:54};
+ const registry=embedFixture(items.map(item=>({...embedRecord(item),cinema_layout:portrait})));
+ const flags=filmFlags.replace("fm-gallery-filmstrip=1","fm-gallery-filmstrip=6")+"&fm-gallery-steady=1&fm-gallery-wall-steady=1";
+ const x=fake("#/gallery","",items,null,v10Registry([]),flags,registry);filmGeometry(x,12);await x.settle();
+ const root=x.doc.root,section=root.querySelector(".fm-gallery-v11"),tiles=root.querySelectorAll(".fm-gallery-tile");
+ section.getBoundingClientRect=()=>({left:0,top:0,width:390,height:900});
+ for(let i=0;i<tiles.length;i++)tiles[i].getBoundingClientRect=()=>({left:(i%3)*130,top:100+Math.floor(i/3)*194,width:129,height:193.5});
+ const visible=(start,end)=>x.observers.forEach(o=>o.cb(tiles.map((target,i)=>({target,isIntersecting:i>=start&&i<end,intersectionRatio:i>=start&&i<end?1:0}))));
+ x.consent(true);visible(0,6);assert.equal(section.getAttribute("data-fm-gallery-wall-steady"),"true");
+ const initial=root.querySelectorAll(".fm-direct-live-host"),before=initial.map(h=>h.querySelector("iframe"));assert.equal(initial.length,6);
+ assert.ok(initial.every(h=>h.getAttribute("data-fm-wall-pending")==="true"));
+ const img=tiles[3].querySelector("img"),original=img.getAttribute("src");assert.ok(original);img.naturalWidth=129;img.fire("load");assert.equal(img.hidden,false);
+ before.forEach(f=>f.fire("load"));await new Promise(r=>setTimeout(r,140));assert.ok(initial.every(h=>h.getAttribute("data-fm-wall-pending")==null));
+ let writes=0;const setter=img.setAttribute.bind(img);img.setAttribute=(k,v)=>{if(k==="src")writes++;setter(k,v);};
+ const p=(x,y)=>({identifier:1,clientX:x,clientY:y});section.fire("touchstart",{touches:[p(40,550)]});section.fire("touchmove",{touches:[p(40,270)]});assert.equal(section.getAttribute("data-fm-wall-moving"),"true");
+ visible(3,9);assert.deepEqual(root.querySelectorAll(".fm-direct-live-host"),initial);assert.equal(img.hidden,false);assert.equal(img.getAttribute("src"),original);assert.equal(writes,0);
+ await new Promise(r=>setTimeout(r,240));assert.equal(section.getAttribute("data-fm-wall-moving"),"true");assert.deepEqual(root.querySelectorAll(".fm-direct-live-host"),initial);
+ section.fire("touchend",{changedTouches:[p(40,270)]});x.win.scrollY+=300;x.win.fire("scroll");await new Promise(r=>setTimeout(r,220));
+ let hosts=root.querySelectorAll(".fm-direct-live-host");assert.equal(hosts.length,6);assert.equal(section.getAttribute("data-fm-wall-moving"),null);assert.equal(section.getAttribute("data-fm-wall-settling"),"true");assert.equal(hosts[0],initial[3]);assert.equal(hosts[0].querySelector("iframe"),before[3]);assert.equal(hosts[3].getAttribute("data-fm-wall-pending"),"true");
+ const target=hosts[3],frame=target.querySelector("iframe"),src=frame.getAttribute("src"),parent=frame.parent;
+ // A genuine provider tap may be on a pending frame whose document has not
+ // emitted load yet. It must still be promoted in place with the same src.
+ x.doc.activeElement=frame;x.win.fire("blur");await new Promise(r=>setTimeout(r,760));
+ assert.equal(target.getAttribute("data-fm-direct-live"),"cinema");assert.equal(frame.parent,parent);assert.equal(frame.getAttribute("src"),src);assert.equal(section.getAttribute("data-fm-wall-moving"),null);assert.equal(section.getAttribute("data-fm-wall-settling"),null);assert.equal(root.querySelector(".fm-gallery-dialog").getAttribute("data-fm-swipe-state"),"scroll");assert.equal(root.querySelectorAll(".fm-gallery-film-cell").length,12);
+ x.win.fire("scroll");assert.equal(section.getAttribute("data-fm-wall-moving"),null);assert.equal(writes,0);x.win.history.back();assert.equal(root.querySelector(".fm-gallery-filmstrip"),null);x.consent(false);assert.equal(root.querySelectorAll("iframe").length,0);
+});
+
+test("V6 wall steady cancels pending mount and motion timers on consent revocation",async()=>{
+ const portrait={evidence:"visible_embed_geometry",author:"@Creator",cover_ratio:16/9,media_box_ratio:1.25,header_px:54};
+ const registry=embedFixture(v10Items.map(item=>({...embedRecord(item),cinema_layout:portrait})));
+ const x=fake("#/gallery","",v10Items,null,v10Registry([]),filmFlags.replace("fm-gallery-filmstrip=1","fm-gallery-filmstrip=6")+"&fm-gallery-steady=1&fm-gallery-wall-steady=1",registry);filmGeometry(x,v10Items.length);await x.settle();
+ const root=x.doc.root,section=root.querySelector(".fm-gallery-v11"),tiles=root.querySelectorAll(".fm-gallery-tile");section.getBoundingClientRect=()=>({left:0,top:0,width:390,height:800});for(const t of tiles)t.getBoundingClientRect=()=>({left:0,top:100,width:129,height:193.5});
+ x.consent(true);x.observers.forEach(o=>o.cb(tiles.map(target=>({target,isIntersecting:true,intersectionRatio:1}))));const f=root.querySelector("iframe");f.fire("load");x.win.fire("scroll");assert.equal(section.getAttribute("data-fm-wall-moving"),"true");x.consent(false);await new Promise(r=>setTimeout(r,380));assert.equal(section.getAttribute("data-fm-wall-moving"),null);assert.equal(section.getAttribute("data-fm-wall-settling"),null);assert.equal(root.querySelectorAll("iframe").length,0);
+});
