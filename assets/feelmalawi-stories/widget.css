@@ -262,3 +262,12 @@
 .fm-gallery-v11[data-fm-gallery-next-tap="trial"][data-fm-nav-drag="true"] .fm-gallery-nav-live{opacity:0;pointer-events:none!important}
 .fm-gallery-v11[data-fm-gallery-next-tap="trial"][data-fm-nav-drag="true"] .fm-gallery-nav-live iframe{pointer-events:none!important}
 .fm-gallery-v11[data-fm-gallery-next-tap="trial"] .fm-gallery-swipe-hint{display:none!important}
+
+/* Thumb Tap: opt-in real Play previews in the lower left/right thumb zones.
+   A visible provider Play is the actual hit target, not a proxy or a hidden
+   button. The current video and center swipe plane remain untouched. */
+.fm-gallery-v11[data-fm-gallery-thumb-tap="trial"] .fm-gallery-nav-live{top:auto;bottom:max(18px,env(safe-area-inset-bottom));width:120px;height:104px;margin-inline:0;border-radius:12px}
+.fm-gallery-v11[data-fm-gallery-thumb-tap="trial"] .fm-gallery-nav-live[data-direction="previous"]{top:auto;left:max(12px,env(safe-area-inset-left),calc(50vw - 329px));right:auto}
+.fm-gallery-v11[data-fm-gallery-thumb-tap="trial"] .fm-gallery-nav-live[data-direction="next"]{left:auto;right:max(12px,env(safe-area-inset-right),calc(50vw - 329px))}
+.fm-gallery-v11[data-fm-gallery-thumb-tap="trial"] .fm-gallery-nav-manual{width:120px;height:44px}
+@media(max-width:359px){.fm-gallery-v11[data-fm-gallery-thumb-tap="trial"] .fm-gallery-nav-live{width:112px}}

@@ -919,6 +919,26 @@ test("Next Tap: actual adjacent iframe focus promotes same document and readies 
  x.consent(false);assert.equal(root.querySelectorAll("iframe").length,0);assert.equal(root.querySelector(".fm-gallery-nav-live"),null);
 });
 
+test("Thumb Tap is opt-in; its real adjacent Play keeps the same iframe, source and parent",async()=>{
+ const portrait={evidence:"visible_embed_geometry",author:"@Creator",cover_ratio:16/9,media_box_ratio:1.25,header_px:54};
+ const items=[...v10Items,{id:"Fake_THREE",url:"https://www.instagram.com/reel/Fake_THREE/",categories:["birds"]}];
+ const registry=embedFixture(items.map(item=>({...embedRecord(item),cinema_layout:portrait})));
+ const flags="v12-embed&fm-gallery-max=1&fm-gallery-one-tap=1&fm-gallery-swipe=3&fm-gallery-next-tap=1";
+ const legacy=fake("#/gallery","",items,null,v10Registry([]),flags,registry);await legacy.settle();
+ assert.equal(legacy.doc.root.querySelector(".fm-gallery-v11").getAttribute("data-fm-gallery-thumb-tap"),null);
+ const x=fake("#/gallery","",items,null,v10Registry([]),flags+"&fm-gallery-thumb-tap=1",registry);await x.settle();
+ const root=x.doc.root,section=root.querySelector(".fm-gallery-v11");assert.equal(section.getAttribute("data-fm-gallery-thumb-tap"),"trial");
+ assert.equal(root.querySelector(".fm-gallery-nav-live"),null);
+ x.consent(true);root.querySelector(".fm-gallery-tile").querySelector("button").fire("click");
+ const nav=root.querySelector(".fm-gallery-nav-live"),frame=nav.querySelector("iframe"),parent=nav.parent,src=frame.getAttribute("src");
+ assert.equal(nav.querySelector(".fm-gallery-nav-label").textContent,"Next · Play");assert.equal(nav.getAttribute("data-direction"),"next");
+ x.doc.activeElement=frame;x.win.fire("blur");await new Promise(r=>setTimeout(r,760));
+ assert.equal(root.querySelector(".fm-gallery-nav-active"),nav);assert.equal(nav.parent,parent);assert.equal(nav.querySelector("iframe"),frame);assert.equal(frame.getAttribute("src"),src);
+ assert.equal(root.querySelector(".fm-gallery-count").textContent,"2 / 3");
+ const prev=root.querySelectorAll(".fm-gallery-nav-live").find(n=>n.getAttribute("data-direction")==="previous");assert.equal(prev.querySelector(".fm-gallery-nav-label").textContent,"Previous · Play");
+ assert.equal(root.querySelectorAll("iframe").length,3);x.consent(false);assert.equal(root.querySelectorAll("iframe").length,0);
+});
+
 test("Next Tap keeps Motion 3 swiping, uses no fake Play for unavailable neighbors, and cleans up on Back",async()=>{
  const items=[...v10Items,{id:"Fake_THREE",url:"https://www.instagram.com/reel/Fake_THREE/",categories:["birds"]}];
  const portrait={evidence:"visible_embed_geometry",author:"@Creator",cover_ratio:16/9,media_box_ratio:1.25,header_px:54};

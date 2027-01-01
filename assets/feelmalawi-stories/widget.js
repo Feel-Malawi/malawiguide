@@ -424,6 +424,9 @@
     const swipeMode=new URL(win.location.href).searchParams.get("fm-gallery-swipe");
     const smoothSwipe=directTapWall&&swipeMode==="3";
     const nextTapTrial=smoothSwipe&&new URL(win.location.href).searchParams.get("fm-gallery-next-tap")==="1";
+    // Separate thumb-zone experiment: the real provider buttons still receive
+    // the finger tap; only their visible positions and labels change.
+    const thumbTapTrial=nextTapTrial&&new URL(win.location.href).searchParams.get("fm-gallery-thumb-tap")==="1";
     const touchSwipe=directTapWall&&(swipeMode==="2"||smoothSwipe);
     const swipeTrial=directTapWall&&(swipeMode==="1"||touchSwipe);
     const compactQA=compactMode==="qa"||compactMode==="control"||maxMode==="qa";
@@ -494,6 +497,7 @@
       if(touchSwipe)section.setAttribute("data-fm-gallery-touch","explicit");
       if(smoothSwipe)section.setAttribute("data-fm-gallery-motion","inertial");
       if(nextTapTrial)section.setAttribute("data-fm-gallery-next-tap","trial");
+      if(thumbTapTrial)section.setAttribute("data-fm-gallery-thumb-tap","trial");
       const toolbar=node("div");toolbar.className="fm-gallery-toolbar";
       const modes=node("div");modes.className="fm-gallery-modes";modes.setAttribute("role","group");modes.setAttribute("aria-label","Media type");
       const videos=node("button","Videos"),photos=node("button","Photos");
@@ -774,7 +778,7 @@
             frame.setAttribute("sandbox","allow-scripts allow-same-origin allow-presentation");
             frame.setAttribute("allow","fullscreen");frame.setAttribute("allowfullscreen","");
             frame.setAttribute("loading","eager");frame.setAttribute("referrerpolicy","strict-origin-when-cross-origin");
-            const text=node("span",labelText+" · tap Play");text.className="fm-gallery-nav-label";record.label=text;
+            const text=node("span",thumbTapTrial?(direction==="previous"?"Previous · Play":"Next · Play"):labelText+" · tap Play");text.className="fm-gallery-nav-label";record.label=text;
             host.append(frame,text);navParent().append(host);fitNavMini(record);
             frame.addEventListener("error",()=>{if(navPreviews.get(index)===record){warmFailures.add(item.id);releaseNav(record);syncNavPreviews();}},{once:true});
             frame.setAttribute("src",url);
