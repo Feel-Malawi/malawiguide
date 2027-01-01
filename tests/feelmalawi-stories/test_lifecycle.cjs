@@ -939,6 +939,41 @@ test("Thumb Tap is opt-in; its real adjacent Play keeps the same iframe, source 
  assert.equal(root.querySelectorAll("iframe").length,3);x.consent(false);assert.equal(root.querySelectorAll("iframe").length,0);
 });
 
+test("Cinema polish: all measured portrait and square videos cover phone-sized stages without stretching",()=>{
+ const {cinemaCover,cinemaZoom,normalizeCinemaLayouts,normalizeWallLayouts}=require("../../assets/feelmalawi-stories/widget.js");
+ const registry=require("../../assets/feelmalawi-stories/embeds.json"),accepted=new Map(registry.items.map(e=>[e.id,e.provider_permalink]));
+ const a=normalizeCinemaLayouts(registry,accepted),b=normalizeWallLayouts(registry,accepted);
+ assert.ok(a.size>=9&&b.size>=3);
+ for(const [w,h] of [[320,520],[375,620],[393,660],[430,730],[658,886]])for(const id of [...a.keys(),...b.keys()]){
+   const l=a.get(id),wall=b.get(id),z=cinemaCover(w,h,l,wall);
+   const mh=l?z.logicalWidth*l.box:wall.contentWidth*wall.box,mw=l?mh/l.ratio:wall.contentWidth;
+   assert.ok(mw*z.scale>=w&&mh*z.scale>=h);assert.ok(z.scale>0&&Number.isFinite(z.x)&&Number.isFinite(z.y));
+   if(l)assert.ok(z.scale>=cinemaZoom(w,h,l).scale);
+ }
+ assert.equal(cinemaCover(393,660,null,null),null);
+});
+
+test("Cinema polish halves only the adjacent Play, retains frame on tap, and restores full provider view",async()=>{
+ const portrait={evidence:"visible_embed_geometry",author:"@Creator",cover_ratio:16/9,media_box_ratio:1.25,header_px:54};
+ const square={evidence:"visible_embed_geometry",logical_width:320,content_width:305,media_box_ratio:1,header_px:54};
+ const registry=embedFixture([{...embedRecord(v10Items[0]),cinema_layout:portrait},{...embedRecord(v10Items[1]),wall_layout:square}]);
+ const flags="v12-embed&fm-gallery-max=1&fm-gallery-one-tap=1&fm-gallery-swipe=3&fm-gallery-next-tap=1&fm-gallery-thumb-tap=1";
+ const x=fake("#/gallery","",v10Items,null,v10Registry([]),flags+"&fm-gallery-polish=1",registry);await x.settle();
+ const root=x.doc.root,section=root.querySelector(".fm-gallery-v11"),old=x.doc.createElement;
+ x.doc.createElement=t=>{const el=old(t);if(t==="div"){el.clientWidth=64;el.clientHeight=64;}return el;};
+ assert.equal(section.getAttribute("data-fm-gallery-polish"),"trial");assert.equal(root.querySelector(".fm-gallery-nav-live"),null);
+ x.consent(true);root.querySelector(".fm-gallery-tile").querySelector("button").fire("click");
+ const nav=root.querySelector(".fm-gallery-nav-live"),frame=nav.querySelector("iframe"),src=frame.getAttribute("src"),parent=nav.parent;
+ assert.match(frame.style.transform,/scale\(0\.52\)$/);assert.equal(nav.querySelector(".fm-gallery-nav-label").textContent,"Next");
+ x.doc.activeElement=frame;x.win.fire("blur");await new Promise(r=>setTimeout(r,760));
+ assert.equal(root.querySelector(".fm-gallery-nav-active"),nav);assert.equal(nav.querySelector("iframe"),frame);assert.equal(nav.parent,parent);assert.equal(frame.getAttribute("src"),src);
+ assert.equal(nav.getAttribute("data-fm-polish-view"),"cover");assert.equal(root.querySelector(".fm-gallery-count").textContent,"2 / 2");
+ const toggle=root.querySelector(".fm-gallery-cinema-toggle");assert.equal(toggle.hidden,false);toggle.fire("click");assert.equal(nav.getAttribute("data-fm-polish-view"),null);assert.equal(nav.querySelector("iframe"),frame);
+ toggle.fire("click");assert.equal(nav.getAttribute("data-fm-polish-view"),"cover");assert.equal(frame.getAttribute("src"),src);
+ const prev=root.querySelector(".fm-gallery-nav-live");assert.match(prev.querySelector("iframe").style.transform,/scale\(0\.34\)$/);
+ x.consent(false);assert.equal(root.querySelectorAll("iframe").length,0);
+});
+
 test("Next Tap keeps Motion 3 swiping, uses no fake Play for unavailable neighbors, and cleans up on Back",async()=>{
  const items=[...v10Items,{id:"Fake_THREE",url:"https://www.instagram.com/reel/Fake_THREE/",categories:["birds"]}];
  const portrait={evidence:"visible_embed_geometry",author:"@Creator",cover_ratio:16/9,media_box_ratio:1.25,header_px:54};

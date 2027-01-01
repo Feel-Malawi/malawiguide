@@ -107,6 +107,18 @@
     if(!(scale>0))return null;
     return {logicalWidth,logicalHeight,scale,x:(w-logicalWidth*scale)/2,y:(h-imageHeight*scale)/2-layout.header*scale};
   }
+  // A measured video may fill its host without stretching: crop only the
+  // excess dimensions, retain the provider document, and offer a full view.
+  // The slight overscan prevents a fractional-pixel seam at the crop edge.
+  function cinemaCover(w,h,layout,wall){
+    if(!(w>0&&h>0)||(!layout&&!wall))return null;
+    const logicalWidth=layout?658:wall.width,logicalHeight=layout?1200:700;
+    const imageHeight=layout?logicalWidth*layout.box:wall.contentWidth*wall.box;
+    const imageWidth=layout?imageHeight/layout.ratio:wall.contentWidth;
+    const header=layout?layout.header:wall.header,scale=Math.max(w/imageWidth,h/imageHeight)*1.015;
+    if(!(scale>0&&Number.isFinite(scale)))return null;
+    return {logicalWidth,logicalHeight,scale,x:(w-logicalWidth*scale)/2,y:(h-imageHeight*scale)/2-header*scale};
+  }
   // Explicit opt-in single-tap feasibility experiment. The visible original
   // Play control receives the real user gesture. A focus signal is not proof
   // of playback; never access the frame DOM, dispatch clicks or simulate Play.
@@ -206,7 +218,7 @@
   }
   // One visible, genuine provider surface per eligible nearby card. No
   // synthetic input; the retained iframe never changes parent or src.
-  function createDirectTapWall(doc,win,node,section,eligible,open,swipeTrial=false){
+  function createDirectTapWall(doc,win,node,section,eligible,open,swipeTrial=false,cinemaPolish=false){
     const cards=new Map(),visible=new Map(),live=new Map(),failed=new Set();
     let enabled=false,retained=null,poll=0,focusTimer=0,focusRecord=null,keyboard=false,dead=false;
     const maxLive=6;
@@ -214,6 +226,8 @@
     function fit(r,w,h,cinema=false,whole=false){
       if(!(w>0&&h>0))return;
       const layout=r.layout,logicalWidth=layout?658:320,logicalHeight=layout?1200:700;
+      const cover=cinema&&cinemaPolish&&!whole?cinemaCover(w,h,layout,r.wallLayout):null;
+      if(cover){r.frame.style.width=cover.logicalWidth+"px";r.frame.style.height=cover.logicalHeight+"px";r.frame.style.transform="translate("+cover.x+"px,"+cover.y+"px) scale("+cover.scale+")";return;}
       let scale,x,y;
       if(!cinema&&swipeTrial&&!layout&&r.wallLayout){
         const z=wallCrop(w,h,r.wallLayout);scale=z.scale;x=z.x;y=z.y;
@@ -427,6 +441,7 @@
     // Separate thumb-zone experiment: the real provider buttons still receive
     // the finger tap; only their visible positions and labels change.
     const thumbTapTrial=nextTapTrial&&new URL(win.location.href).searchParams.get("fm-gallery-thumb-tap")==="1";
+    const cinemaPolishTrial=thumbTapTrial&&new URL(win.location.href).searchParams.get("fm-gallery-polish")==="1";
     const touchSwipe=directTapWall&&(swipeMode==="2"||smoothSwipe);
     const swipeTrial=directTapWall&&(swipeMode==="1"||touchSwipe);
     const compactQA=compactMode==="qa"||compactMode==="control"||maxMode==="qa";
@@ -498,6 +513,7 @@
       if(smoothSwipe)section.setAttribute("data-fm-gallery-motion","inertial");
       if(nextTapTrial)section.setAttribute("data-fm-gallery-next-tap","trial");
       if(thumbTapTrial)section.setAttribute("data-fm-gallery-thumb-tap","trial");
+      if(cinemaPolishTrial)section.setAttribute("data-fm-gallery-polish","trial");
       const toolbar=node("div");toolbar.className="fm-gallery-toolbar";
       const modes=node("div");modes.className="fm-gallery-modes";modes.setAttribute("role","group");modes.setAttribute("aria-label","Media type");
       const videos=node("button","Videos"),photos=node("button","Photos");
@@ -753,7 +769,7 @@
         const header=layout?layout.header:wall.header;
         // The small window is a visible crop of the actual provider video,
         // with its real Play centered and sized for a finger; label is separate.
-        const scale=layout?0.68:1.04;
+        const scale=(layout?0.68:1.04)*(cinemaPolishTrial?0.5:1);
         frame.style.width=lw+"px";frame.style.height=lh+"px";
         frame.style.transform="translate("+((w-lw*scale)/2)+"px,"+((h-mh*scale)/2-header*scale)+"px) scale("+scale+")";
       }
@@ -778,7 +794,7 @@
             frame.setAttribute("sandbox","allow-scripts allow-same-origin allow-presentation");
             frame.setAttribute("allow","fullscreen");frame.setAttribute("allowfullscreen","");
             frame.setAttribute("loading","eager");frame.setAttribute("referrerpolicy","strict-origin-when-cross-origin");
-            const text=node("span",thumbTapTrial?(direction==="previous"?"Previous · Play":"Next · Play"):labelText+" · tap Play");text.className="fm-gallery-nav-label";record.label=text;
+            const text=node("span",cinemaPolishTrial?(direction==="previous"?"Prev":"Next"):thumbTapTrial?(direction==="previous"?"Previous · Play":"Next · Play"):labelText+" · tap Play");text.className="fm-gallery-nav-label";record.label=text;
             host.append(frame,text);navParent().append(host);fitNavMini(record);
             frame.addEventListener("error",()=>{if(navPreviews.get(index)===record){warmFailures.add(item.id);releaseNav(record);syncNavPreviews();}},{once:true});
             frame.setAttribute("src",url);
@@ -836,14 +852,16 @@
         // The focus view is a reversible, user-selected enlargement of the
         // intact frame, not a new video source. For unknown geometry keep fit.
         const layout=maxTrial?cinemaLayouts.get(item.id):null;
-        let zoom=Boolean(layout);
+        const wall=cinemaPolishTrial?wallLayouts.get(item.id):null,measured=Boolean(layout||wall);
+        let zoom=measured;
         const fit=()=>{
+          if(cinemaPolishTrial){if(zoom)host.setAttribute("data-fm-polish-view","cover");else host.removeAttribute("data-fm-polish-view");}
           const w=host.clientWidth,h=host.clientHeight;
-          const z=zoom?cinemaZoom(w,h,layout):null;
-          cinemaToggle.hidden=!layout;
-          cinemaCredit.hidden=!layout;
-          if(layout){
-            cinemaCredit.textContent=layout.author+" · Instagram";
+          const z=zoom?(cinemaPolishTrial?cinemaCover(w,h,layout,wall):cinemaZoom(w,h,layout)):null;
+          cinemaToggle.hidden=!measured;
+          cinemaCredit.hidden=!measured;
+          if(measured){
+            cinemaCredit.textContent=(layout?.author||item.preview_credit||"Original creator")+" · Instagram";
             cinemaToggle.textContent=zoom?"Full player":"Maximise";
             cinemaToggle.setAttribute("aria-label",zoom?"Restore full Instagram player":"Maximise video view");
             cinemaToggle.setAttribute("aria-pressed",String(zoom));
@@ -866,8 +884,8 @@
           frame.style.height=h/scale+"px";
           frame.style.transform="scale("+scale+")";
         };
-        const toggle=()=>{if(layout){zoom=!zoom;fit();}};
-        if(layout)cinemaToggle.addEventListener("click",toggle);
+        const toggle=()=>{if(measured){zoom=!zoom;fit();}};
+        if(measured)cinemaToggle.addEventListener("click",toggle);
         fit();
         let dispose;
         if(typeof win.ResizeObserver==="function"){
@@ -1073,12 +1091,14 @@
           if(selected.card.item===item&&!permissionNow&&officialEmbed(item)){
             activeDirect=selected;directWhole=false;
             directAnchor=node("div");directAnchor.className="fm-gallery-contained fm-direct-live-anchor";
+            const canZoom=Boolean(selected.layout||(cinemaPolishTrial&&selected.wallLayout));
+            if(cinemaPolishTrial&&canZoom)directAnchor.setAttribute("data-fm-polish-view","cover");
             slot.replaceChildren(directAnchor);mounted=true;dialog.setAttribute("data-fm-playback","embed");
             dialog.setAttribute("data-fm-autoplay","provider-controlled");dialog.setAttribute("data-fm-direct-entry","retained");
             cinemaCredit.textContent=selected.credit+" · Instagram";cinemaCredit.hidden=false;
-            cinemaToggle.hidden=!selected.layout;cinemaToggle.textContent="Full player";cinemaToggle.setAttribute("aria-label","Restore full Instagram player");
-            const change=()=>{directWhole=!directWhole;cinemaToggle.textContent=directWhole?"Maximise":"Full player";cinemaToggle.setAttribute("aria-label",directWhole?"Maximise video view":"Restore full Instagram player");wallTap?.expand(selected,directAnchor,directWhole);};
-            if(selected.layout)cinemaToggle.addEventListener("click",change);
+            cinemaToggle.hidden=!canZoom;cinemaToggle.textContent="Full player";cinemaToggle.setAttribute("aria-label","Restore full Instagram player");
+            const change=()=>{directWhole=!directWhole;if(cinemaPolishTrial&&canZoom){if(directWhole)directAnchor.removeAttribute("data-fm-polish-view");else directAnchor.setAttribute("data-fm-polish-view","cover");}cinemaToggle.textContent=directWhole?"Maximise":"Full player";cinemaToggle.setAttribute("aria-label",directWhole?"Maximise video view":"Restore full Instagram player");wallTap?.expand(selected,directAnchor,directWhole);};
+            if(canZoom)cinemaToggle.addEventListener("click",change);
             compactCleanup=()=>{cinemaToggle.removeEventListener("click",change);cinemaToggle.hidden=true;cinemaCredit.hidden=true;};
             wallTap?.expand(selected,directAnchor,directWhole);
             installSwipe(selected.host,selected.frame,dialog.getAttribute("data-fm-direct-signal")==="frame-focus");return;
@@ -1419,7 +1439,7 @@
           // in-site player instead of displaying ill-fitting provider chrome.
           if(swipeTrial&&!layout&&!wallLayout)return null;
           return {permalink,layout,wallLayout,credit:layout?.author||card.item.preview_credit||"Original creator",label:label(card.item)};
-        },(record,signal)=>{dialog.setAttribute("data-fm-direct-signal",signal);open(record.card.item,record.card.tile,record);},swipeTrial);
+        },(record,signal)=>{dialog.setAttribute("data-fm-direct-signal",signal);open(record.card.item,record.card.tile,record);},swipeTrial,cinemaPolishTrial);
       }
       root.insertBefore(section,root.firstChild);
       gallery={refresh:refreshWall,destroy:()=>{dead=true;tapPilot?.destroy();wallTap?.destroy();closeNow(false);stopCatalogChecks();if(sourceTimer)win.clearTimeout(sourceTimer);capturedFrames.clear();win.removeEventListener?.("popstate",pop);if(catalogPilot)win.removeEventListener("online",catalogOnline);if(scrollPilot)win.removeEventListener("resize",requestScrollUpdate);root.classList.remove("fm-gallery-video-mode","fm-gallery-photo-mode","fm-gallery-player-open");}};
@@ -1533,7 +1553,7 @@
     win.addEventListener("pageshow",()=>{if(taxonomy)requestDraw();});
     if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",initialise,{once:true});else initialise();
   }
-  if(typeof module==="object"&&module.exports)module.exports={normalizeFeed,normalizePreviews,normalizePlayback,normalizeEmbeds,normalizeCinemaLayouts,normalizeWallLayouts,wallCrop,cinemaZoom,normalizeDirectDemo,containedEmbedUrl,scope,select};
+  if(typeof module==="object"&&module.exports)module.exports={normalizeFeed,normalizePreviews,normalizePlayback,normalizeEmbeds,normalizeCinemaLayouts,normalizeWallLayouts,wallCrop,cinemaZoom,cinemaCover,normalizeDirectDemo,containedEmbedUrl,scope,select};
   else if(global.document)start(global.document,global,{
     allowed:()=>typeof fmExternalMediaAllowed==="function"&&fmExternalMediaAllowed(),
     mount:(slot,url)=>{if(typeof fmWallMountInstagram!=="function")return false;fmWallMountInstagram(slot,url);return Boolean(slot.querySelector(".fm5-ig-host"));},

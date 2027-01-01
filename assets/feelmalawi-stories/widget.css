@@ -271,3 +271,15 @@
 .fm-gallery-v11[data-fm-gallery-thumb-tap="trial"] .fm-gallery-nav-live[data-direction="next"]{left:auto;right:max(12px,env(safe-area-inset-right),calc(50vw - 329px))}
 .fm-gallery-v11[data-fm-gallery-thumb-tap="trial"] .fm-gallery-nav-manual{width:120px;height:44px}
 @media(max-width:359px){.fm-gallery-v11[data-fm-gallery-thumb-tap="trial"] .fm-gallery-nav-live{width:112px}}
+
+/* Isolated cinema polish. Half-sized REAL Play buttons still offer a ~46px
+   touch target. Both controls share an explicit safe-area bottom alignment. */
+.fm-gallery-v11[data-fm-gallery-polish="trial"][data-fm-gallery-thumb-tap="trial"] .fm-gallery-nav-live[data-direction]{top:auto;bottom:max(12px,env(safe-area-inset-bottom));width:64px;height:64px;border-radius:9px;border-color:#ffffff75;box-shadow:0 2px 8px #0007}
+.fm-gallery-v11[data-fm-gallery-polish="trial"] .fm-gallery-nav-label{font:600 9px/1.1 system-ui;padding:2px 3px;background:#000b}
+.fm-gallery-v11[data-fm-gallery-polish="trial"][data-fm-gallery-thumb-tap="trial"] .fm-gallery-nav-manual[data-direction]{width:100px;height:44px}
+.fm-gallery-v11[data-fm-gallery-polish="trial"] .fm-gallery-dialog[data-fm-playback="embed"] .fm-gallery-contained[data-fm-polish-view="cover"]{width:min(658px,calc(100% - env(safe-area-inset-left) - env(safe-area-inset-right)));max-width:658px;bottom:env(safe-area-inset-bottom);overflow:clip}
+.fm-gallery-v11[data-fm-gallery-polish="trial"][data-fm-gallery-next-tap="trial"] .fm-gallery-nav-active[data-fm-polish-view="cover"]{width:min(658px,calc(100% - env(safe-area-inset-left) - env(safe-area-inset-right)))!important;max-width:658px!important;bottom:env(safe-area-inset-bottom)!important;overflow:clip}
+.fm-gallery-v11[data-fm-gallery-polish="trial"] .fm-gallery-dialog-top{gap:3px;background:linear-gradient(#0006,transparent);padding-inline:max(4px,env(safe-area-inset-left)) max(4px,env(safe-area-inset-right))}
+.fm-gallery-v11[data-fm-gallery-polish="trial"] .fm-gallery-dialog-top .fm-gallery-cinema-credit{background:transparent!important;font:500 10px/1.2 system-ui;min-width:0;padding:0 2px;max-width:none;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fm-gallery-v11[data-fm-gallery-polish="trial"] .fm-gallery-dialog-top :is(.fm-gallery-cinema-toggle,.fm-gallery-swipe-toggle){background:transparent;min-width:52px;min-height:44px;padding:4px 5px;font:600 10px/1.2 system-ui;border-radius:8px;text-shadow:0 1px 5px #000,0 1px 9px #000}
+.fm-gallery-v11[data-fm-gallery-polish="trial"] .fm-gallery-dialog-top .fm-gallery-back{background:transparent;font-size:20px!important;min-width:44px;min-height:44px;padding:4px}
