@@ -732,3 +732,11 @@ body[data-fm-gm-static] .fm-gm-legacy-page-header[data-fm-gm-empty-header] {disp
  #app[data-fm-residual26] .fm-venue-documentary-gallery[data-fm-documentary-pair]{gap:7px}
  #app[data-fm-residual26] .fm-venue-documentary-gallery[data-fm-documentary-pair] .fm-gm-frame{aspect-ratio:4/3!important;max-height:none}
 }
+
+/* Final visual-pair acceptance: override the legacy singleton gallery rule. */
+@media(min-width:681px){
+ #app[data-fm-residual26] .fm-venue-documentary-gallery[data-fm-documentary-pair]{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+}
+@media(max-width:680px){
+ #app[data-fm-residual26] .fm-venue-documentary-gallery[data-fm-documentary-pair]{grid-template-columns:minmax(0,1fr)!important;gap:14px!important}
+}
