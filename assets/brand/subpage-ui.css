@@ -653,3 +653,39 @@ body[data-fm-gm-static] .fm-gm-legacy-page-header[data-fm-gm-empty-header] {disp
  #app[data-fm-gm] .fm-venue-lead[data-fm-venue-visual="photo"]>.fm-venue-source-panel{margin-top:0}
  #app[data-fm-gm] .fm-venue-lead>.mg7-article-intro h1[data-fm-venue-long-word]{font-size:clamp(30px,8.0vw,38px)!important}
 }
+
+/* Practical first-view editorial guidance: all selectors are scoped to the
+   50 explicitly residual routes; no hero images or macroarea layout changed. */
+#app .fm-residual-decision{grid-column:1/-1;width:100%;margin:12px auto 0;background:#f3f5ef;border-top:1px solid #d6ded2;border-bottom:1px solid #d6ded2;padding:clamp(18px,2.4vw,34px);box-sizing:border-box;color:#1b3e31}
+#app .fm-venue-lead[data-fm-decision-layout][data-fm-venue-visual="photo"]{grid-template-areas:"intro visual" "sources visual" "decision decision";grid-template-rows:min-content 1fr auto;row-gap:0}
+#app .fm-venue-lead[data-fm-decision-layout][data-fm-venue-visual="photo"]>.fm-residual-decision{grid-area:decision;margin-top:24px}
+#app .mg7-article>.fm-residual-decision{max-width:min(1312px,calc(100% - 36px));margin:24px auto}
+#app .fm-decision-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.65vw,38px);align-items:start}
+#app .fm-decision-card{min-width:0;padding:2px 0;overflow-wrap:break-word}
+#app .fm-decision-card+.fm-decision-card{border-left:1px solid #cbd6c9;padding-left:clamp(16px,2.2vw,32px)}
+#app .fm-decision-label{display:block;color:#546958;font:700 10px/1.5 system-ui,sans-serif;letter-spacing:.11em;margin:0 0 8px}
+#app .fm-decision-card h3{margin:0 0 8px!important;color:#163d30!important;font-size:clamp(19px,2vw,27px)!important;font-weight:790!important;line-height:1.13!important;letter-spacing:-.03em!important;max-width:100%}
+#app .fm-decision-card p{color:#394e43!important;font-size:clamp(14px,1.1vw,16px)!important;line-height:1.55!important;margin:0 0 8px!important;max-width:60ch}
+#app .fm-decision-link{color:#234e3f!important;display:inline-flex!important;min-height:44px;align-items:center;font:700 13px/1.35 system-ui,sans-serif;text-decoration:underline!important;text-underline-offset:3px;overflow-wrap:anywhere}
+#app .fm-decision-link:focus-visible,#app .fm-filter-button:focus-visible{outline:2px solid #174c36;outline-offset:3px}
+#app .fm-residual-destination{color:#183d31;background:#f3f5ef;border-block:1px solid #d6ded2;padding:clamp(28px,5vw,76px) var(--area-gutter,20px);margin:0 auto}
+#app .fm-residual-destination>h2{font-size:clamp(30px,4vw,58px)!important;line-height:1.02!important;max-width:24ch;margin:0 0 clamp(20px,3vw,40px)!important;color:#173c30!important}
+#app .fm-residual-destination .fm-decision-grid{max-width:1440px;margin:0 auto}
+#app .fm-residual-filter{background:#f3f5ef;border:1px solid #d6ded2;padding:clamp(18px,3.2vw,36px);margin:22px 0 28px;color:#183d31}
+#app .fm-residual-filter h2{color:#173c30!important;font-size:clamp(25px,3vw,38px)!important;line-height:1.13!important;margin:0 0 16px}
+#app .fm-filter-buttons{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#app .fm-filter-button{display:inline-flex;min-height:44px;align-items:center;justify-content:center;box-sizing:border-box;border:1px solid #aebfb2;background:#fff;color:#254c3c;padding:10px 15px;cursor:pointer;font:650 13px/1.35 system-ui}
+#app .fm-filter-button[aria-pressed="true"]{background:#254c3c;color:white;border-color:#254c3c}
+#app .fm-filter-count{font:500 13px/1.45 system-ui;color:#52655b;margin:12px 0 0}
+#app .mg101-entry[hidden]{display:none!important}
+@media(max-width:680px){
+ #app .fm-venue-lead[data-fm-decision-layout][data-fm-venue-visual="photo"]{grid-template-areas:"intro" "visual" "sources" "decision";grid-template-rows:auto auto auto auto;gap:12px}
+ #app .fm-venue-lead[data-fm-decision-layout][data-fm-venue-visual="photo"]>.fm-residual-decision{margin-top:0}
+ #app .fm-residual-decision{margin-top:0;padding:18px}
+ #app .fm-decision-grid{grid-template-columns:1fr;gap:16px}
+ #app .fm-decision-card+.fm-decision-card{border-left:0;border-top:1px solid #ccd6c9;padding:16px 0 0}
+ #app .fm-decision-card h3{font-size:22px!important}
+ #app .fm-decision-card p{font-size:15px!important}
+ #app .fm-residual-destination{padding:28px 20px}
+ #app .fm-filter-button{flex:1 1 112px}
+}
