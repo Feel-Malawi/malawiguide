@@ -63,8 +63,13 @@ jobs:
               safe('live inventory and curated grid loaded',wait_desk)
               def inventory():
                   s=page.locator('#stats').inner_text()
-                  return '327' in s and '131' in s
-              safe('inventory counts photos graphics',inventory)
+                  return all(x in s for x in ('398','335','131'))
+              safe('inventory counts placements distinct photos graphics',inventory)
+              def api_counts():
+                  r=ctx.request.get(base+'/api/media-inventory',timeout=20000)
+                  j=r.json()
+                  return r.status==200 and j['linked_website_photos']==398 and j['linked_images']==529 and j['missing_image_tasks']==555 and j['legacy_graphic_drafts']==131
+              safe('authenticated inventory exact counters',api_counts)
               def fit():
                   return page.evaluate('() => document.documentElement.scrollWidth <= innerWidth+1')
               safe('mobile viewport has no horizontal overflow',fit)
