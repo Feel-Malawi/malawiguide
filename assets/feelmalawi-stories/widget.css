@@ -428,3 +428,27 @@
   mask-image:radial-gradient(circle closest-side,#000 0%,#000 46%,#000b 60%,transparent 86%);
 }
 .fm-gallery-v11[data-fm-filmstrip-mini="true"]:not([data-fm-film-moving="true"]):not([data-fm-nav-drag="true"]) .fm-gallery-nav-live[data-fm-film-play="true"]{opacity:.88}
+
+/* Filmstrip V5: like the first cover, a compact dark circular real Instagram
+   Play. Unlike V4 the actual cross-origin touch box is also reduced and clipped,
+   so the transparent margins cannot steal a drag. A pair of host-owned gesture
+   rails above the compositor guarantee an unobstructed horizontal swipe. */
+.fm-gallery-v11[data-fm-filmstrip-round="true"] .fm-gallery-nav-live[data-fm-film-play="true"][data-direction]{
+  background:#0008;border-radius:50%;overflow:hidden;isolation:isolate;
+  -webkit-mask-image:none;mask-image:none;
+  -webkit-clip-path:circle(11px at 50% 50%);clip-path:circle(11px at 50% 50%);
+}
+.fm-gallery-v11[data-fm-filmstrip-round="true"] .fm-gallery-nav-live[data-fm-film-play="true"] iframe{
+  filter:brightness(.70) contrast(1.75);
+}
+.fm-gallery-v11[data-fm-filmstrip-round="true"]:not([data-fm-film-moving="true"]):not([data-fm-nav-drag="true"]) .fm-gallery-nav-live[data-fm-film-play="true"]{opacity:1}
+.fm-gallery-v11[data-fm-filmstrip-round="true"] .fm-gallery-film-gesture{
+  position:fixed;z-index:2147483646;pointer-events:none;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;
+}
+.fm-gallery-v11[data-fm-filmstrip-round="true"] .fm-gallery-film-gesture[hidden]{display:none!important}
+.fm-gallery-v11[data-fm-filmstrip-round="true"] .fm-gallery-film-gesture-rail{
+  position:absolute;left:0;right:0;height:calc(50% - 15px);background:transparent;
+  pointer-events:auto;touch-action:none;cursor:grab;
+}
+.fm-gallery-v11[data-fm-filmstrip-round="true"] .fm-gallery-film-gesture-top{top:0}
+.fm-gallery-v11[data-fm-filmstrip-round="true"] .fm-gallery-film-gesture-bottom{bottom:0}

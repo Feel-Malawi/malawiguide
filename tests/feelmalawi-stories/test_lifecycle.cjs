@@ -1110,3 +1110,29 @@ test("Filmstrip V4 uses reduced real Play geometry without shrinking host or cha
  assert.equal(root.querySelector(".fm-gallery-count").textContent,"4 / 6");assert.equal(root.querySelector(".fm-gallery-nav-active"),squareHost);assert.equal(squareHost.parent,parent);assert.equal(squareHost.querySelector("iframe"),frame);assert.equal(frame.getAttribute("src"),src);assert.equal(squareHost.getAttribute("data-fm-film-play"),null);assert.doesNotMatch(frame.style.transform,/scale\(0\.18\)$/);
  x.win.history.back();assert.equal(root.querySelector(".fm-gallery-filmstrip"),null);
 });
+
+test("Filmstrip V5 restores both host-owned swipe rails, circular small genuine Play, and single-tap promotion",async()=>{
+ const items=Array.from({length:24},(_,i)=>({id:"Rail_"+i,url:"https://www.instagram.com/reel/Rail_"+i+"/",categories:["birds"],thumbnail_url:"https://scontent.cdninstagram.com/rail_"+i+".jpg"}));
+ const portrait={evidence:"visible_embed_geometry",author:"@Creator",cover_ratio:16/9,media_box_ratio:1.25,header_px:54};
+ const registry=embedFixture(items.map(item=>({...embedRecord(item),cinema_layout:portrait})));
+ const x=fake("#/gallery","",items,null,v10Registry([]),filmFlags.replace("fm-gallery-filmstrip=1","fm-gallery-filmstrip=5"),registry);filmGeometry(x,24);x.reduced(false);await x.settle();
+ const root=x.doc.root;x.consent(true);root.querySelector(".fm-gallery-tile").querySelector("button").fire("click");
+ const track=root.querySelector(".fm-gallery-film-track"),top=root.querySelector(".fm-gallery-film-gesture-top"),bottom=root.querySelector(".fm-gallery-film-gesture-bottom"),layer=root.querySelector(".fm-gallery-film-gesture"),progress=root.querySelector(".fm-gallery-film-progress");
+ assert.equal(root.querySelector(".fm-gallery-v11").getAttribute("data-fm-filmstrip-round"),"true");
+ assert.equal(layer.style.width,"306px");assert.equal(layer.style.height,"88px");
+ const nav=root.querySelectorAll(".fm-gallery-nav-live").find(n=>n.getAttribute("data-fm-nav-index")==="1");
+ assert.equal(nav.style.width,"26px");assert.equal(nav.style.height,"26px");assert.equal(nav.style.top,"531px");assert.match(nav.querySelector("iframe").style.transform,/scale\(0\.14\)$/);
+ const point=(x,y)=>({identifier:4,clientX:x,clientY:y});let cancelled=0;
+ for(let i=0;i<5;i++){
+  const rail=i%2?bottom:top,y=i%2?575:510;
+  rail.fire("touchstart",{touches:[point(290,y)]});rail.fire("touchmove",{touches:[point(-30,y)],preventDefault(){cancelled++;}});rail.fire("touchcancel");rail.fire("click",{clientX:110,clientY:y});
+ }
+ await new Promise(r=>setTimeout(r,220));
+ assert.ok(cancelled>0);assert.equal(track.scrollLeft,track.scrollWidth-track.clientWidth);assert.equal(progress.getAttribute("aria-valuenow"),"100");assert.equal(root.querySelector(".fm-gallery-count").textContent,"1 / 24");
+ const last=root.querySelectorAll(".fm-gallery-nav-live").find(n=>n.getAttribute("data-fm-nav-index")==="23"),f=last.querySelector("iframe"),src=f.getAttribute("src"),parent=last.parent;
+ x.doc.activeElement=f;x.win.fire("blur");await new Promise(r=>setTimeout(r,760));
+ assert.equal(root.querySelector(".fm-gallery-count").textContent,"24 / 24");assert.equal(root.querySelector(".fm-gallery-nav-active"),last);assert.equal(last.parent,parent);assert.equal(f.getAttribute("src"),src);assert.equal(last.getAttribute("data-fm-film-play"),null);
+ for(let i=0;i<5;i++){bottom.fire("touchstart",{touches:[point(45,575)]});bottom.fire("touchmove",{touches:[point(365,575)]});bottom.fire("touchcancel");}
+ await new Promise(r=>setTimeout(r,220));assert.equal(track.scrollLeft,0);assert.equal(root.querySelector(".fm-gallery-count").textContent,"24 / 24");assert.equal(progress.getAttribute("aria-valuenow"),"0");
+ x.win.history.back();assert.equal(root.querySelector(".fm-gallery-film-gesture"),null);assert.equal(root.querySelector(".fm-gallery-filmstrip"),null);
+});

@@ -451,8 +451,9 @@
     const editorialCinemaTrial=cinemaPolishTrial&&new URL(win.location.href).searchParams.get("fm-gallery-editorial")==="1";
     // Opt-in filmstrip: no change to the previously approved Cinema modes.
     const filmstripMode=new URL(win.location.href).searchParams.get("fm-gallery-filmstrip");
-    const filmstripTrial=editorialCinemaTrial&&["1","2","3","4"].includes(filmstripMode);
-    const filmstripMiniTrial=filmstripTrial&&filmstripMode==="4";
+    const filmstripTrial=editorialCinemaTrial&&["1","2","3","4","5"].includes(filmstripMode);
+    const filmstripRoundTrial=filmstripTrial&&filmstripMode==="5";
+    const filmstripMiniTrial=filmstripTrial&&(filmstripMode==="4"||filmstripRoundTrial);
     const filmstripStableTrial=filmstripTrial&&(filmstripMode==="3"||filmstripMiniTrial);
     const filmstripScrollTrial=filmstripTrial&&(filmstripMode==="2"||filmstripStableTrial);
     const touchSwipe=directTapWall&&(swipeMode==="2"||smoothSwipe);
@@ -532,6 +533,7 @@
       if(filmstripScrollTrial)section.setAttribute("data-fm-filmstrip-scroll","all");
       if(filmstripStableTrial)section.setAttribute("data-fm-filmstrip-stable","true");
       if(filmstripMiniTrial)section.setAttribute("data-fm-filmstrip-mini","true");
+      if(filmstripRoundTrial)section.setAttribute("data-fm-filmstrip-round","true");
       const toolbar=node("div");toolbar.className="fm-gallery-toolbar";
       const modes=node("div");modes.className="fm-gallery-modes";modes.setAttribute("role","group");modes.setAttribute("aria-label","Media type");
       const videos=node("button","Videos"),photos=node("button","Photos");
@@ -681,6 +683,10 @@
       const filmPrev=filmstripTrial?node("button","‹"):null, filmNext=filmstripTrial?node("button","›"):null;
       const filmRange=filmstripScrollTrial&&!filmstripStableTrial?node("input"):null,filmRangeCount=filmRange?node("span"):null;
       const filmProgress=filmstripStableTrial?node("div"):null,filmProgressFill=filmProgress?node("span"):null;
+      // Independent, real DOM gesture rails above the provider compositor.
+      // No invisible Play overlays: the actual Instagram button remains visible
+      // and the rails only cover the clear areas above and below it.
+      const filmGestureLayer=filmstripRoundTrial?node("div"):null;
       let filmCells=[],filmIndex=-1,filmScrollTimer=0,filmMoving=false;
       let filmDrag=null,filmFling=0,filmClickGuard=0;
       const filmPainted=new Set();
@@ -705,6 +711,18 @@
           filmProgressFill.className="fm-gallery-film-progress-fill";filmProgress.append(filmProgressFill);filmstrip.append(filmProgress);
         }
         if(filmstripScrollTrial)installFilmDrag();
+        if(filmGestureLayer){
+          filmGestureLayer.className="fm-gallery-film-gesture";filmGestureLayer.setAttribute("aria-hidden","true");filmGestureLayer.hidden=true;
+          for(const edge of ["top","bottom"]){
+            const rail=node("div");rail.className="fm-gallery-film-gesture-rail fm-gallery-film-gesture-"+edge;
+            filmGestureLayer.append(rail);installFilmDrag(rail);
+            rail.addEventListener("click",e=>{
+              if(Date.now()<filmClickGuard||filmMoving)return;
+              const hit=filmWindow().find(({rect})=>e.clientX>=rect.left&&e.clientX<=rect.right&&e.clientY>=rect.top&&e.clientY<=rect.bottom);
+              if(hit)jumpFilm(hit.index);
+            });
+          }
+        }
         filmTrack.addEventListener("scroll",()=>{
           if(current<0||dead)return;
           if(filmstripScrollTrial){markFilmMoving();paintFilmWindow();syncFilmRange();settleFilm();return;}
@@ -750,14 +768,14 @@
         paintFilmWindow();syncFilmRange();settleFilm();
       }
       function stopFilmFling(){if(filmFling)win.cancelAnimationFrame(filmFling);filmFling=0;}
-      function installFilmDrag(){
+      function installFilmDrag(surface=filmTrack){
         // iOS embeds receive their own genuine Play tap; they cannot forward
         // touch events to the host. The full-width upper part of each cover
         // and the independent scrubber always belong to this document.
         const start=(x,y,id,kind)=>{if(current<0||dead||!filmMaxScroll())return;stopFilmFling();filmDrag={x,y,id,kind,left:filmTrack.scrollLeft||0,lastX:x,lastTime:Date.now(),velocity:0,moved:false};};
         const move=(x,y,event)=>{
           const d=filmDrag;if(!d)return;const dx=x-d.x,dy=y-d.y;
-          if(!d.moved){if(Math.abs(dx)<7||Math.abs(dx)<Math.abs(dy))return;d.moved=true;if(d.kind==="mouse")try{filmTrack.setPointerCapture?.(d.id);}catch{}}
+          if(!d.moved){if(Math.abs(dx)<7||Math.abs(dx)<Math.abs(dy))return;d.moved=true;if(d.kind==="mouse")try{surface.setPointerCapture?.(d.id);}catch{}}
           if(event.cancelable!==false)event.preventDefault();event.stopPropagation?.();
           const now=Date.now(),dt=Math.max(8,now-d.lastTime);d.velocity=.65*d.velocity+.35*(d.lastX-x)/dt;d.lastX=x;d.lastTime=now;
           scrollFilmTo(d.left-dx);
@@ -765,7 +783,7 @@
         const finish=(cancelled=false)=>{
           const d=filmDrag;filmDrag=null;if(!d?.moved){settleFilm();return;}
           filmClickGuard=Date.now()+320;
-          if(d.kind==="mouse")try{filmTrack.releasePointerCapture?.(d.id);}catch{}
+          if(d.kind==="mouse")try{surface.releasePointerCapture?.(d.id);}catch{}
           // Small bounded momentum; no player switches or synthetic taps.
           const velocity=cancelled||Date.now()-d.lastTime>90||win.matchMedia?.("(prefers-reduced-motion: reduce)").matches?0:Math.max(-2,Math.min(2,d.velocity));
           if(Math.abs(velocity)<.15){settleFilm();return;}
@@ -773,16 +791,16 @@
           const tick=()=>{if(current<0||dead){filmFling=0;return;}const t=Math.min(1,(Date.now()-startTime)/260);scrollFilmTo(from+(to-from)*(1-Math.pow(1-t,3)));if(t<1)filmFling=win.requestAnimationFrame(tick);else{filmFling=0;settleFilm();}};
           filmFling=win.requestAnimationFrame(tick);
         };
-        filmTrack.addEventListener("touchstart",e=>{if(e.touches?.length===1){const t=e.touches[0];start(t.clientX,t.clientY,t.identifier,"touch");}},{passive:true});
-        filmTrack.addEventListener("touchmove",e=>{if(filmDrag?.kind!=="touch")return;const t=Array.from(e.touches||[]).find(t=>t.identifier===filmDrag.id);if(t)move(t.clientX,t.clientY,e);},{passive:false});
-        filmTrack.addEventListener("touchend",e=>{if(filmDrag?.kind==="touch"&&Array.from(e.changedTouches||[]).some(t=>t.identifier===filmDrag.id)){if(filmDrag.moved&&e.cancelable!==false)e.preventDefault();finish();}},{passive:false});
-        filmTrack.addEventListener("touchcancel",()=>{if(filmDrag?.kind==="touch")finish(true);});
-        filmTrack.addEventListener("pointerdown",e=>{if(e.pointerType==="mouse"&&e.button===0)start(e.clientX,e.clientY,e.pointerId,"mouse");});
-        filmTrack.addEventListener("pointermove",e=>{if(filmDrag?.kind==="mouse"&&e.pointerId===filmDrag.id)move(e.clientX,e.clientY,e);});
-        filmTrack.addEventListener("pointerup",e=>{if(filmDrag?.kind==="mouse"&&e.pointerId===filmDrag.id)finish();});
-        filmTrack.addEventListener("pointercancel",()=>{if(filmDrag?.kind==="mouse")finish(true);});
-        filmTrack.addEventListener("pointerleave",()=>{if(filmDrag?.kind==="mouse"&&!filmDrag.moved)finish(true);});
-        filmTrack.addEventListener("wheel",e=>{const delta=Math.abs(e.deltaX)>Math.abs(e.deltaY)?e.deltaX:(e.shiftKey?e.deltaY:0);if(!delta)return;e.preventDefault();e.stopPropagation?.();stopFilmFling();scrollFilmTo((filmTrack.scrollLeft||0)+delta*(e.deltaMode===1?16:e.deltaMode===2?filmTrack.clientWidth:1));},{passive:false});
+        surface.addEventListener("touchstart",e=>{if(e.touches?.length===1){const t=e.touches[0];start(t.clientX,t.clientY,t.identifier,"touch");}},{passive:true});
+        surface.addEventListener("touchmove",e=>{if(filmDrag?.kind!=="touch")return;const t=Array.from(e.touches||[]).find(t=>t.identifier===filmDrag.id);if(t)move(t.clientX,t.clientY,e);},{passive:false});
+        surface.addEventListener("touchend",e=>{if(filmDrag?.kind==="touch"&&Array.from(e.changedTouches||[]).some(t=>t.identifier===filmDrag.id)){if(filmDrag.moved&&e.cancelable!==false)e.preventDefault();finish();}},{passive:false});
+        surface.addEventListener("touchcancel",()=>{if(filmDrag?.kind==="touch")finish(true);});
+        surface.addEventListener("pointerdown",e=>{if(e.pointerType==="mouse"&&e.button===0)start(e.clientX,e.clientY,e.pointerId,"mouse");});
+        surface.addEventListener("pointermove",e=>{if(filmDrag?.kind==="mouse"&&e.pointerId===filmDrag.id)move(e.clientX,e.clientY,e);});
+        surface.addEventListener("pointerup",e=>{if(filmDrag?.kind==="mouse"&&e.pointerId===filmDrag.id)finish();});
+        surface.addEventListener("pointercancel",()=>{if(filmDrag?.kind==="mouse")finish(true);});
+        surface.addEventListener("pointerleave",()=>{if(filmDrag?.kind==="mouse"&&!filmDrag.moved)finish(true);});
+        surface.addEventListener("wheel",e=>{const delta=Math.abs(e.deltaX)>Math.abs(e.deltaY)?e.deltaX:(e.shiftKey?e.deltaY:0);if(!delta)return;e.preventDefault();e.stopPropagation?.();stopFilmFling();scrollFilmTo((filmTrack.scrollLeft||0)+delta*(e.deltaMode===1?16:e.deltaMode===2?filmTrack.clientWidth:1));},{passive:false});
       }
       function jumpFilm(index){
         if(current<0||index<0||index>=native.length||index===current||touchDrag)return;
@@ -804,6 +822,13 @@
           b.append(img,mark);b.addEventListener("click",()=>{if(!filmstripScrollTrial||Date.now()>=filmClickGuard)jumpFilm(index);});filmTrack.append(b);filmCells.push({b,img,mark,item});
         }
         filmstrip.remove();navParent().append(filmstrip);filmstrip.hidden=false;
+        if(filmGestureLayer){filmGestureLayer.remove();navParent().append(filmGestureLayer);filmGestureLayer.hidden=false;positionFilmGesture();}
+      }
+      function positionFilmGesture(){
+        if(!filmGestureLayer||filmGestureLayer.hidden)return;
+        const r=filmTrack.getBoundingClientRect();
+        for(const [key,value] of Object.entries({left:r.left+"px",top:r.top+"px",width:r.width+"px",height:r.height+"px"}))
+          if(filmGestureLayer.style[key]!==value)filmGestureLayer.style[key]=value;
       }
       function filmWindow(extra=0){
         if(!filmTrack||filmstrip.hidden||!filmCells.length)return [];
@@ -863,13 +888,13 @@
           if(!filmstripStableTrial||c.mark.textContent!==marker)c.mark.textContent=marker;
           if(!filmstripStableTrial||c.b.getAttribute("data-fm-film-kind")!==kind)c.b.setAttribute("data-fm-film-kind",kind);
         }
-        paintFilmWindow();if(filmstripScrollTrial)syncFilmRange();
+        paintFilmWindow();if(filmstripScrollTrial)syncFilmRange();if(filmGestureLayer)positionFilmGesture();
       }
       function closeFilmstrip(){
         if(!filmstrip)return;
         if(filmstripScrollTrial){stopFilmFling();filmDrag=null;filmClickGuard=0;}
         if(filmScrollTimer)win.clearTimeout(filmScrollTimer);filmScrollTimer=0;filmMoving=false;section.removeAttribute("data-fm-film-moving");
-        filmstrip.hidden=true;filmstrip.remove();filmTrack.replaceChildren();filmCells=[];filmPainted.clear();filmIndex=-1;
+        filmstrip.hidden=true;filmstrip.remove();if(filmGestureLayer){filmGestureLayer.hidden=true;filmGestureLayer.remove();}filmTrack.replaceChildren();filmCells=[];filmPainted.clear();filmIndex=-1;
       }
       function syncPosters(){
         if(!scrollPilot)return;
@@ -1000,7 +1025,7 @@
         // Only shrink the genuine provider document within its existing 54px
         // touch surface. Portrait and wall layouts have different natural
         // glyph sizes, so calibrate their visual scales independently.
-        const scale=filmstripMiniTrial?(layout?0.20:0.18):(layout?0.68:1.04)*(cinemaPolishTrial?0.5:1);
+        const scale=filmstripRoundTrial?(layout?0.14:0.115):filmstripMiniTrial?(layout?0.20:0.18):(layout?0.68:1.04)*(cinemaPolishTrial?0.5:1);
         frame.style.width=lw+"px";frame.style.height=lh+"px";
         frame.style.transform="translate("+((w-lw*scale)/2)+"px,"+((h-mh*scale)/2-header*scale)+"px) scale("+scale+")";
       }
@@ -1008,8 +1033,8 @@
         // Fixed sibling, not inside the overflow scroller. Only the small
         // visible genuine Play hit area covers the thumbnail; the surrounding
         // top/bottom edges remain available for native horizontal scrolling.
-        const size=Math.min(54,rect.width-2,rect.height-8);if(size<48)return false;
-        const props={left:(rect.left+(rect.width-size)/2)+"px",top:(filmstripMiniTrial?rect.top+rect.height*.60-size/2:filmstripScrollTrial?rect.bottom-size-3:rect.top+(rect.height-size)/2)+"px",width:size+"px",height:size+"px"};
+        const size=Math.min(filmstripRoundTrial?26:54,rect.width-2,rect.height-8);if(size<(filmstripRoundTrial?24:48))return false;
+        const props={left:(rect.left+(rect.width-size)/2)+"px",top:(filmstripRoundTrial?rect.top+(rect.height-size)/2:filmstripMiniTrial?rect.top+rect.height*.60-size/2:filmstripScrollTrial?rect.bottom-size-3:rect.top+(rect.height-size)/2)+"px",width:size+"px",height:size+"px"};
         // Do not resize/reposition the same composited iframe when the scroll
         // geometry hasn't changed. The true Play remains the same hit target.
         for(const [key,value] of Object.entries(props))if(!filmstripStableTrial||record.host.style[key]!==value)record.host.style[key]=value;
