@@ -991,3 +991,43 @@ test("Next Tap keeps Motion 3 swiping, uses no fake Play for unavailable neighbo
  assert.equal(fallback.querySelector("iframe"),null);assert.match(fallback.querySelector("button").textContent,/preview/);
  x.win.history.back();assert.equal(root.querySelector(".fm-gallery-nav-live"),null);assert.equal(root.querySelector(".fm-gallery-nav-active"),null);
 });
+
+// Model the scroll rail's five 58px cards, independently of the vertical stage.
+const filmFlags="v12-embed&fm-gallery-max=1&fm-gallery-one-tap=1&fm-gallery-swipe=3&fm-gallery-next-tap=1&fm-gallery-thumb-tap=1&fm-gallery-polish=1&fm-gallery-editorial=1&fm-gallery-filmstrip=1";
+function filmGeometry(x,n){
+ const old=x.doc.createElement;const rect=(left,top,width,height)=>({left,right:left+width,top,bottom:top+height,width,height});
+ let track;
+ x.doc.createElement=t=>{const el=old(t);if(t==="div"){el.clientWidth=54;el.clientHeight=54;}
+  el.getBoundingClientRect=()=>{
+   if(el.className==="fm-gallery-film-track"){track=el;el.clientWidth=306;el.scrollWidth=n*62-4;el.scrollLeft??=0;return rect(44,500,306,88);}
+   if(el.className==="fm-gallery-film-cell")return rect(44+Number(el.getAttribute("data-fm-film-index"))*62-(track?.scrollLeft||0),500,58,88);
+   return rect(12,40,120,166);
+  };return el;
+ };
+}
+test("Filmstrip stays opt-in, selects a nonadjacent REAL Play without remount, follows category, browses and clears on close",async()=>{
+ const items=Array.from({length:9},(_,i)=>({id:"Film_"+i,url:"https://www.instagram.com/reel/Film_"+i+"/",categories:[i===8?"food":"birds"],thumbnail_url:"https://scontent.cdninstagram.com/film_"+i+".jpg"}));
+ const portrait={evidence:"visible_embed_geometry",author:"@Creator",cover_ratio:16/9,media_box_ratio:1.25,header_px:54};
+ const registry=embedFixture(items.slice(0,5).map(item=>({...embedRecord(item),cinema_layout:portrait})));
+ const x=fake("#/gallery/birds","",items,null,v10Registry([]),filmFlags,registry);filmGeometry(x,8);await x.settle();
+ const root=x.doc.root,section=root.querySelector(".fm-gallery-v11");assert.equal(section.getAttribute("data-fm-gallery-filmstrip"),"trial");assert.equal(root.querySelector(".fm-gallery-filmstrip"),null);
+ x.consent(true);root.querySelector(".fm-gallery-tile").querySelector("button").fire("click");
+ const cells=root.querySelectorAll(".fm-gallery-film-cell"),track=root.querySelector(".fm-gallery-film-track"),dialog=root.querySelector(".fm-gallery-dialog");
+ assert.equal(cells.length,8);assert.equal(cells[0].getAttribute("aria-current"),"true");assert.equal(root.querySelectorAll(".fm-gallery-nav-live").length,4);assert.ok(root.querySelectorAll("iframe").length<=5);
+ const nav=root.querySelectorAll(".fm-gallery-nav-live").find(n=>n.getAttribute("data-fm-nav-index")==="3"),frame=nav.querySelector("iframe"),parent=nav.parent,src=frame.getAttribute("src");
+ x.doc.activeElement=frame;x.win.fire("blur");await new Promise(r=>setTimeout(r,760));
+ assert.equal(root.querySelector(".fm-gallery-count").textContent,"4 / 8");assert.equal(cells[3].getAttribute("aria-current"),"true");assert.equal(cells[0].getAttribute("aria-current"),null);assert.equal(root.querySelector(".fm-gallery-nav-active"),nav);assert.equal(frame.getAttribute("src"),src);assert.equal(nav.parent,parent);assert.equal(dialog.getAttribute("data-fm-next-tap-signal"),"frame-focus");assert.ok(track.scrollLeft>0);
+ track.scrollLeft=track.scrollWidth-track.clientWidth;track.fire("scroll");await new Promise(r=>setTimeout(r,180));assert.equal(root.querySelector(".fm-gallery-count").textContent,"4 / 8");
+ cells[7].fire("click");assert.equal(root.querySelector(".fm-gallery-count").textContent,"8 / 8");assert.equal(dialog.getAttribute("data-fm-playback"),"source");assert.equal(root.querySelectorAll(".fm-gallery-film-arrow")[1].disabled,true);
+ root.querySelectorAll(".fm-gallery-film-arrow")[0].fire("click");assert.equal(root.querySelector(".fm-gallery-count").textContent,"7 / 8");
+ x.consent(false);assert.equal(root.querySelectorAll("iframe").length,0);assert.ok(cells.every(c=>!c.querySelector("img").getAttribute("src")));
+ x.win.history.back();assert.equal(root.querySelector(".fm-gallery-filmstrip"),null);assert.equal(root.querySelectorAll(".fm-gallery-nav-live").length,0);
+});
+test("Filmstrip scales to 600 entries with a bounded cover window and no provider mount without consent",async()=>{
+ const items=Array.from({length:600},(_,i)=>({id:"Strip_"+i,url:"https://www.instagram.com/reel/Strip_"+i+"/",categories:["birds"],thumbnail_url:"https://scontent.cdninstagram.com/strip_"+i+".jpg"}));
+ const x=fake("#/gallery","",items,null,v10Registry([]),filmFlags,embedFixture([]));filmGeometry(x,600);await x.settle();
+ const root=x.doc.root;x.consent(true);root.querySelector(".fm-gallery-tile").querySelector("button").fire("click");const cells=root.querySelectorAll(".fm-gallery-film-cell");
+ assert.equal(cells.length,600);assert.ok(cells.filter(c=>c.querySelector("img").getAttribute("src")).length<=8);
+ cells[350].fire("click");assert.equal(root.querySelector(".fm-gallery-count").textContent,"351 / 600");assert.equal(cells[350].getAttribute("aria-current"),"true");assert.ok(cells.filter(c=>c.querySelector("img").getAttribute("src")).length<=8);
+ x.consent(false);assert.ok(cells.every(c=>!c.querySelector("img").getAttribute("src")));assert.equal(root.querySelectorAll("iframe").length,0);x.win.history.back();assert.equal(root.querySelector(".fm-gallery-filmstrip"),null);
+});

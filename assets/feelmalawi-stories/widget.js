@@ -444,6 +444,8 @@
     const cinemaPolishTrial=thumbTapTrial&&new URL(win.location.href).searchParams.get("fm-gallery-polish")==="1";
     // Editorial skin only: do not change provider, focus, sizing or gesture logic.
     const editorialCinemaTrial=cinemaPolishTrial&&new URL(win.location.href).searchParams.get("fm-gallery-editorial")==="1";
+    // Opt-in filmstrip: no change to the previously approved Cinema modes.
+    const filmstripTrial=editorialCinemaTrial&&new URL(win.location.href).searchParams.get("fm-gallery-filmstrip")==="1";
     const touchSwipe=directTapWall&&(swipeMode==="2"||smoothSwipe);
     const swipeTrial=directTapWall&&(swipeMode==="1"||touchSwipe);
     const compactQA=compactMode==="qa"||compactMode==="control"||maxMode==="qa";
@@ -517,6 +519,7 @@
       if(thumbTapTrial)section.setAttribute("data-fm-gallery-thumb-tap","trial");
       if(cinemaPolishTrial)section.setAttribute("data-fm-gallery-polish","trial");
       if(editorialCinemaTrial)section.setAttribute("data-fm-gallery-editorial","trial");
+      if(filmstripTrial)section.setAttribute("data-fm-gallery-filmstrip","trial");
       const toolbar=node("div");toolbar.className="fm-gallery-toolbar";
       const modes=node("div");modes.className="fm-gallery-modes";modes.setAttribute("role","group");modes.setAttribute("aria-label","Media type");
       const videos=node("button","Videos"),photos=node("button","Photos");
@@ -659,6 +662,96 @@
       const next=node("button","↓");next.type="button";next.setAttribute("aria-label","Next video");
       controls.append(prev,next);dialog.append(top,stage,controls);section.append(dialog);if(swipeTrial)section.append(swipeHint);
       if(scrollPilot){original.hidden=true;controls.hidden=true;}
+      // The strip has only provider covers and ordinary navigation buttons.
+      // Genuine Play surfaces remain separate siblings (never reparented),
+      // aligned over fully visible covers and bounded to five at most.
+      const filmstrip=filmstripTrial?node("div"):null, filmTrack=filmstripTrial?node("div"):null;
+      const filmPrev=filmstripTrial?node("button","‹"):null, filmNext=filmstripTrial?node("button","›"):null;
+      let filmCells=[],filmIndex=-1,filmScrollTimer=0,filmMoving=false;
+      const filmPainted=new Set();
+      if(filmstrip){
+        filmstrip.className="fm-gallery-filmstrip";filmstrip.hidden=true;filmstrip.setAttribute("role","group");filmstrip.setAttribute("aria-label","Reels in this category");
+        filmTrack.className="fm-gallery-film-track";filmTrack.setAttribute("aria-label","Browse video thumbnails horizontally");filmTrack.setAttribute("tabindex","0");
+        for(const [b,name,step] of [[filmPrev,"Previous video",-1],[filmNext,"Next video",1]]){b.type="button";b.className="fm-gallery-film-arrow";b.setAttribute("aria-label",name);b.addEventListener("click",()=>jumpFilm(current+step));}
+        filmstrip.append(filmPrev,filmTrack,filmNext);
+        filmTrack.addEventListener("scroll",()=>{
+          if(current<0||dead)return;
+          filmMoving=true;section.setAttribute("data-fm-film-moving","true");cancelNavFocus();
+          paintFilmWindow();
+          if(filmScrollTimer)win.clearTimeout(filmScrollTimer);
+          filmScrollTimer=win.setTimeout(()=>{filmScrollTimer=0;filmMoving=false;section.removeAttribute("data-fm-film-moving");syncNavPreviews();},150);
+        },{passive:true});
+        filmTrack.addEventListener("keydown",e=>{if(e.key==="ArrowLeft"||e.key==="ArrowRight"){e.preventDefault();e.stopPropagation?.();jumpFilm(current+(e.key==="ArrowRight"?1:-1));}});
+      }
+      function jumpFilm(index){
+        if(current<0||index<0||index>=native.length||index===current||touchDrag)return;
+        cancelNavFocus();warmDirection=index>current?1:-1;
+        // A nonadjacent selection is a direct jump, not a series of intermediate
+        // scroll activations. It does not claim playback from a poster click.
+        stage.scrollTop=index*stage.clientHeight;scrollUpdate();
+      }
+      function buildFilmstrip(){
+        if(!filmstrip)return;
+        filmTrack.replaceChildren();filmCells=[];filmPainted.clear();filmIndex=-1;
+        for(const [index,item] of native.entries()){
+          const b=node("button");b.type="button";b.className="fm-gallery-film-cell";b.setAttribute("data-fm-film-index",String(index));b.setAttribute("aria-label","Select "+label(item));
+          const img=node("img");img.alt="";img.loading="eager";img.decoding="async";img.referrerPolicy="no-referrer";img.hidden=true;
+          img.addEventListener("load",()=>{if(current>=0&&mediaAllowed()&&img.naturalWidth>0)img.hidden=false;});
+          img.addEventListener("error",()=>{const src=img.getAttribute("src");if(src)failedPosters.add(src);paintPreview(img,item);});
+          const mark=node("span");mark.className="fm-gallery-film-mark";mark.setAttribute("aria-hidden","true");
+          b.append(img,mark);b.addEventListener("click",()=>jumpFilm(index));filmTrack.append(b);filmCells.push({b,img,mark,item});
+        }
+        filmstrip.remove();navParent().append(filmstrip);filmstrip.hidden=false;
+      }
+      function filmWindow(extra=0){
+        if(!filmTrack||filmstrip.hidden||!filmCells.length)return [];
+        const box=filmTrack.getBoundingClientRect(),first=filmCells[0].b.getBoundingClientRect();
+        if(!(box.width>0&&first.width>0))return [];
+        const stride=filmCells.length>1?filmCells[1].b.getBoundingClientRect().left-first.left:first.width;
+        if(!(stride>0))return [];
+        const start=Math.max(0,Math.floor((box.left-first.left)/stride)-extra);
+        const end=Math.min(filmCells.length-1,Math.ceil((box.right-first.left)/stride)+extra);
+        const out=[];for(let index=start;index<=end;index++)out.push({index,rect:filmCells[index].b.getBoundingClientRect()});return out;
+      }
+      function filmVisible(){
+        if(!filmTrack||filmstrip.hidden)return [];
+        const box=filmTrack.getBoundingClientRect();
+        // Only fully visible real Play targets may be exposed. A tile partly
+        // visible at the edge remains a normal poster button until scrolled in.
+        return filmWindow().filter(({rect})=>rect.width>0&&rect.left>=box.left-1&&rect.right<=box.right+1).slice(0,5);
+      }
+      function paintFilmWindow(){
+        if(!filmstrip||current<0)return;
+        const box=filmTrack.getBoundingClientRect(), visible=new Set();
+        if(mediaAllowed())for(const {index,rect:r} of filmWindow(1)){
+          if(r.width>0&&r.right>=box.left-r.width&&r.left<=box.right+r.width)visible.add(index);
+        }
+        for(const index of filmPainted)if(!visible.has(index)){const img=filmCells[index].img;img.removeAttribute("src");img.hidden=true;filmPainted.delete(index);}
+        for(const index of visible){const c=filmCells[index];paintPreview(c.img,c.item);filmPainted.add(index);}
+      }
+      function syncFilmstrip(){
+        if(!filmstrip||current<0)return;
+        const changed=filmIndex!==current;
+        if(changed){
+          if(filmIndex>=0)filmCells[filmIndex]?.b.removeAttribute("aria-current");
+          const c=filmCells[current];if(c){c.b.setAttribute("aria-current","true");const r=c.b.getBoundingClientRect(),t=filmTrack.getBoundingClientRect();
+            if(r.width>0&&t.width>0)filmTrack.scrollLeft=Math.max(0,Math.min(filmTrack.scrollWidth-filmTrack.clientWidth,(filmTrack.scrollLeft||0)+r.left-t.left+(r.width-t.width)/2));}
+          filmIndex=current;
+        }
+        filmPrev.disabled=current===0;filmNext.disabled=current===native.length-1;
+        for(const [index,c] of filmCells.entries()){
+          const playable=!!authorized(c.item)||!!officialEmbed(c.item),kind=playable?"playable":"preview";
+          if(!changed&&c.b.getAttribute("data-fm-film-kind")===kind)continue;
+          c.mark.textContent=index===current?"●":playable?"":"Preview";
+          c.b.setAttribute("data-fm-film-kind",playable?"playable":"preview");
+        }
+        paintFilmWindow();
+      }
+      function closeFilmstrip(){
+        if(!filmstrip)return;
+        if(filmScrollTimer)win.clearTimeout(filmScrollTimer);filmScrollTimer=0;filmMoving=false;section.removeAttribute("data-fm-film-moving");
+        filmstrip.hidden=true;filmstrip.remove();filmTrack.replaceChildren();filmCells=[];filmPainted.clear();filmIndex=-1;
+      }
       function syncPosters(){
         if(!scrollPilot)return;
         if(catalogPilot){
@@ -693,7 +786,7 @@
         current=nearest;count.textContent=(nearest+1)+" / "+native.length;
         if(catalogPilot)syncPosters();
         if(!sufficientlyVisible||!mediaAllowed()){
-          if(!mediaAllowed())clearWarm();
+          if(!mediaAllowed()){clearWarm();if(filmstripTrial)syncFilmstrip();}
           if(scrollActive!==-1){unload();content.remove();scrollActive=-1;}
           if(!mediaAllowed()&&sufficientlyVisible){slides[nearest].slide.append(content);scrollActive=nearest;updatePlayer();}
           return;
@@ -748,7 +841,7 @@
       function navKey(e){if(e.key==="Tab"){navKeyboard=true;cancelNavFocus();}}
       function navPointer(){navKeyboard=false;}
       function checkNavFocus(){
-        if(dead||current<0||document.hidden||touchDrag||navKeyboard||!mediaAllowed()){cancelNavFocus();return;}
+        if(dead||current<0||document.hidden||touchDrag||navKeyboard||!mediaAllowed()||(filmstripTrial&&filmMoving)){cancelNavFocus();return;}
         const record=[...navPreviews.values()].find(r=>r.frame&&document.activeElement===r.frame);
         if(!record){cancelNavFocus();return;}
         if(navFocus===record)return;
@@ -756,7 +849,8 @@
         navTimer=win.setTimeout(()=>{
           navTimer=0;navFocus=null;
           if(dead||current<0||touchDrag||!mediaAllowed()||document.hidden||navKeyboard||
-             navPreviews.get(record.index)!==record||Math.abs(record.index-current)!==1||document.activeElement!==record.frame)return;
+             navPreviews.get(record.index)!==record||(!filmstripTrial&&Math.abs(record.index-current)!==1)||
+             (filmstripTrial&&(filmMoving||!filmVisible().some(v=>v.index===record.index)))||document.activeElement!==record.frame)return;
           record.tapped=true;warmDirection=record.index>current?1:-1;
           // Direct navigation after the REAL tap. Do not remove/reparent the
           // now-playing iframe or wait for another click on the enlarged view.
@@ -776,24 +870,39 @@
         frame.style.width=lw+"px";frame.style.height=lh+"px";
         frame.style.transform="translate("+((w-lw*scale)/2)+"px,"+((h-mh*scale)/2-header*scale)+"px) scale("+scale+")";
       }
+      function positionFilmPlay(record,rect){
+        // Fixed sibling, not inside the overflow scroller. Only the small
+        // visible genuine Play hit area covers the thumbnail; the surrounding
+        // top/bottom edges remain available for native horizontal scrolling.
+        const size=Math.min(54,rect.width-2,rect.height-8);if(size<48)return false;
+        record.host.style.left=(rect.left+(rect.width-size)/2)+"px";
+        record.host.style.top=(rect.top+(rect.height-size)/2)+"px";
+        record.host.style.width=size+"px";record.host.style.height=size+"px";
+        return true;
+      }
       function syncNavPreviews(){
         if(!nextTapTrial)return;
+        if(filmstripTrial)syncFilmstrip();
         if(dead||current<0||!autoAllowed()){clearNavPreviews();return;}
-        const adjacent=[current-1,current+1].filter(n=>n>=0&&n<slides.length);
+        if(filmstripTrial&&filmMoving)return;
+        const filmRects=filmstripTrial?new Map(filmVisible().filter(v=>v.index!==current&&v.rect.width>=52&&v.rect.height>=56).map(v=>[v.index,v.rect])):null;
+        const adjacent=filmstripTrial?[...filmRects.keys()]:[current-1,current+1].filter(n=>n>=0&&n<slides.length);
         for(const record of [...navPreviews.values()])if(!adjacent.includes(record.index))releaseNav(record);
         for(const index of adjacent){
-          const existing=navPreviews.get(index);if(existing){fitNavMini(existing);continue;}
+          const existing=navPreviews.get(index);if(existing){if(filmstripTrial)positionFilmPlay(existing,filmRects.get(index));fitNavMini(existing);continue;}
           const item=native[index],direction=index<current?"previous":"next",labelText=direction==="previous"?"Previous video":"Next video";
           const layout=cinemaLayouts.get(item.id),wall=wallLayouts.get(item.id);
           const permitted=authorized(item),url=!permitted&&containedEmbedUrl(officialEmbed(item));
           const direct=Boolean(url&&(layout||wall)&&!warmFailures.has(item.id));
+          if(filmstripTrial&&!direct)continue; // clickable cover is the honest fallback
           const host=node("div");host.className="fm-gallery-nav-live";host.setAttribute("data-direction",direction);
+          if(filmstripTrial){host.setAttribute("data-fm-film-play","true");positionFilmPlay({host},filmRects.get(index));}
           host.setAttribute("data-fm-nav-index",String(index));
           const record={index,item,host,frame:null,nav:true,layout,wall,tapped:false};
           navPreviews.set(index,record);
           if(direct){
             const frame=node("iframe");record.frame=frame;
-            frame.setAttribute("title",labelText+" · Instagram Play");
+            frame.setAttribute("title",(filmstripTrial?label(item):labelText)+" · Instagram Play");
             frame.setAttribute("sandbox","allow-scripts allow-same-origin allow-presentation");
             frame.setAttribute("allow","fullscreen");frame.setAttribute("allowfullscreen","");
             frame.setAttribute("loading","eager");frame.setAttribute("referrerpolicy","strict-origin-when-cross-origin");
@@ -839,6 +948,7 @@
           cancelNavFocus();navPreviews.delete(current);activeWarm=record;
           record.host.className="fm5-ig-host fm-gallery-native fm-gallery-contained fm-gallery-warm-active fm-gallery-nav-active";
           record.host.removeAttribute("data-direction");record.label?.remove();
+          if(filmstripTrial){record.host.removeAttribute("data-fm-film-play");for(const prop of ["left","top","width","height"])record.host.style[prop]="";}
           record.frame.setAttribute("title","Instagram video player");
           dialog.setAttribute("data-fm-prewarmed-active","true");
           if(record.tapped)dialog.setAttribute("data-fm-next-tap-signal","frame-focus");
@@ -1246,7 +1356,7 @@
       }
       function closeNow(restore=true){
         if(current<0)return;
-        stopCatalogChecks();clearWarm();
+        stopCatalogChecks();clearWarm();closeFilmstrip();
         current=-1;entry=null;if(pendingDirect){wallTap?.release(pendingDirect);pendingDirect=null;}unload();
         if(scrollPilot){if(scrollFrame)win.cancelAnimationFrame(scrollFrame);scrollFrame=0;scrollActive=-1;content.remove();if(catalogPilot)syncPosters();else for(const {poster} of slides){poster.removeAttribute("src");poster.hidden=true;}}
         if(dialog.open&&dialog.close)dialog.close();else dialog.removeAttribute("open");
@@ -1311,6 +1421,7 @@
         if(retained){dialog.setAttribute("aria-modal","false");dialog.setAttribute("open","");stream.inert=true;}
         else if(typeof dialog.showModal==="function")dialog.showModal();
         else dialog.setAttribute("open","");
+        if(filmstripTrial)buildFilmstrip();
         if(scrollPilot){syncPosters();stage.scrollTop=current*stage.clientHeight;scrollUpdate();}else updatePlayer();
         if(catalogPilot){checkCatalog(true);scheduleCatalogCheck();}
         // Focus the dialog rather than drawing a keyboard outline around Back on touch.
