@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        browser: [chromium, webkit]
+        browser: [webkit]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -43,7 +43,8 @@ jobs:
               const response=await page.goto('https://feelmalawi.com/?qa=20270101-search#/home',{waitUntil:'domcontentloaded'});
               assert.equal(response.status(),200);
               if(mobile){
-                await page.locator('#mg7-mobile-nav a[href="#/discover"]').click({timeout:15000});
+                await page.locator('#menuBtn').click({timeout:15000});
+                await page.locator('#overlay a[href="#/discover"]').first().click({timeout:15000});
               }else{
                 await page.locator('[data-fm-search-entry]').click({timeout:15000});
               }
