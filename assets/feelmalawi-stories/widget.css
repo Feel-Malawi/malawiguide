@@ -470,3 +470,10 @@
 .fm-gallery-v11[data-fm-filmstrip-native="true"] .fm-gallery-film-cell{
   touch-action:pan-x;
 }
+
+/* V6 wall only: portrait 2:3 cards keep the three-column mobile grid and
+   fill the cover more naturally without touching the actual Play iframe,
+   full-screen stage, filmstrip, photo gallery or previous trial versions. */
+.fm-gallery-v11[data-fm-filmstrip-native="true"] .fm-gallery-wall>.fm-gallery-tile{
+  aspect-ratio:2/3;
+}
