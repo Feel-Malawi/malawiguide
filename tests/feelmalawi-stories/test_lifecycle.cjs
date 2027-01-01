@@ -1136,3 +1136,35 @@ test("Filmstrip V5 restores both host-owned swipe rails, circular small genuine 
  await new Promise(r=>setTimeout(r,220));assert.equal(track.scrollLeft,0);assert.equal(root.querySelector(".fm-gallery-count").textContent,"24 / 24");assert.equal(progress.getAttribute("aria-valuenow"),"0");
  x.win.history.back();assert.equal(root.querySelector(".fm-gallery-film-gesture"),null);assert.equal(root.querySelector(".fm-gallery-filmstrip"),null);
 });
+
+test("Filmstrip V6 leaves native touch scrolling unblocked, falls back on a swallowed native pan, and retains genuine Play",async()=>{
+ const items=Array.from({length:24},(_,i)=>({id:"NativeStrip_"+i,url:"https://www.instagram.com/reel/NativeStrip_"+i+"/",categories:["birds"],thumbnail_url:"https://scontent.cdninstagram.com/native_"+i+".jpg"}));
+ const portrait={evidence:"visible_embed_geometry",author:"@Creator",cover_ratio:16/9,media_box_ratio:1.25,header_px:54};
+ const registry=embedFixture(items.map(item=>({...embedRecord(item),cinema_layout:portrait})));
+ const x=fake("#/gallery","",items,null,v10Registry([]),filmFlags.replace("fm-gallery-filmstrip=1","fm-gallery-filmstrip=6"),registry);filmGeometry(x,24);x.reduced(false);await x.settle();
+ const root=x.doc.root;x.consent(true);root.querySelector(".fm-gallery-tile").querySelector("button").fire("click");
+ const track=root.querySelector(".fm-gallery-film-track"),progress=root.querySelector(".fm-gallery-film-progress"),section=root.querySelector(".fm-gallery-v11");
+ const cells=root.querySelectorAll(".fm-gallery-film-cell");
+ assert.equal(section.getAttribute("data-fm-filmstrip-native"),"true");assert.equal(section.getAttribute("data-fm-filmstrip-round"),"true");assert.equal(root.querySelector(".fm-gallery-film-gesture"),null);assert.equal(cells.length,24);
+ const nav=root.querySelectorAll(".fm-gallery-nav-live").find(n=>n.getAttribute("data-fm-nav-index")==="1");
+ assert.equal(nav.style.width,"26px");assert.equal(nav.style.height,"26px");assert.match(nav.querySelector("iframe").style.transform,/scale\(0\.14\)$/);
+ const point=(x,y)=>({identifier:4,clientX:x,clientY:y});let cancelled=0;const ev={preventDefault(){cancelled++;}};
+ // The browser's scroll offset is authoritative; never translate the same gesture again.
+ track.fire("touchstart",{touches:[point(290,515)],...ev});track.fire("touchmove",{touches:[point(40,515)],...ev});
+ track.scrollLeft=250;track.fire("scroll");
+ track.fire("touchend",{changedTouches:[point(40,515)],...ev});
+ assert.equal(cancelled,0);assert.equal(track.scrollLeft,250);
+ cells[4].fire("click");assert.equal(root.querySelector(".fm-gallery-count").textContent,"1 / 24");
+ // No native offset change: release-only fallback still browses the strip.
+ for(let i=0;i<5;i++){track.fire("touchstart",{touches:[point(290,515)],...ev});track.fire("touchmove",{touches:[point(-30,515)],...ev});track.fire("touchend",{changedTouches:[point(-30,515)],...ev});}
+ await new Promise(r=>setTimeout(r,220));
+ assert.equal(cancelled,0);assert.equal(track.scrollLeft,track.scrollWidth-track.clientWidth);assert.equal(progress.getAttribute("aria-valuenow"),"100");assert.equal(root.querySelector(".fm-gallery-count").textContent,"1 / 24");
+ const last=root.querySelectorAll(".fm-gallery-nav-live").find(n=>n.getAttribute("data-fm-nav-index")==="23"),f=last.querySelector("iframe"),src=f.getAttribute("src"),parent=last.parent;
+ x.doc.activeElement=f;x.win.fire("blur");await new Promise(r=>setTimeout(r,760));
+ assert.equal(root.querySelector(".fm-gallery-count").textContent,"24 / 24");assert.equal(root.querySelector(".fm-gallery-nav-active"),last);assert.equal(last.parent,parent);assert.equal(f.getAttribute("src"),src);
+ for(let i=0;i<5;i++){track.fire("touchstart",{touches:[point(45,575)],...ev});track.fire("touchmove",{touches:[point(365,575)],...ev});track.fire("touchend",{changedTouches:[point(365,575)],...ev});}
+ await new Promise(r=>setTimeout(r,220));assert.equal(track.scrollLeft,0);assert.equal(root.querySelector(".fm-gallery-count").textContent,"24 / 24");
+ // A cancelled or predominantly vertical gesture cannot change the active Reel.
+ track.fire("touchstart",{touches:[point(200,510)],...ev});track.fire("touchmove",{touches:[point(190,570)],...ev});track.fire("touchcancel",{changedTouches:[point(190,570)],...ev});assert.equal(track.scrollLeft,0);
+ x.win.history.back();assert.equal(root.querySelector(".fm-gallery-filmstrip"),null);
+});

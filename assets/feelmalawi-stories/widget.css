@@ -452,3 +452,21 @@
 }
 .fm-gallery-v11[data-fm-filmstrip-round="true"] .fm-gallery-film-gesture-top{top:0}
 .fm-gallery-v11[data-fm-filmstrip-round="true"] .fm-gallery-film-gesture-bottom{bottom:0}
+
+/* Filmstrip V6: use WebKit's actual native horizontal overflow scroller.
+   The V5 circular provider Play targets keep their size, input and promotion;
+   the rest of each card is a normal swipeable native surface. */
+.fm-gallery-v11[data-fm-filmstrip-native="true"] .fm-gallery-dialog[open]{
+  touch-action:auto;
+}
+.fm-gallery-v11[data-fm-filmstrip-native="true"] .fm-gallery-filmstrip{
+  touch-action:pan-x;
+}
+.fm-gallery-v11[data-fm-filmstrip-native="true"] .fm-gallery-film-track{
+  position:relative;overflow-x:scroll;overflow-y:hidden;touch-action:pan-x;
+  -webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;scroll-behavior:auto;
+  transform:translateZ(0);isolation:isolate;
+}
+.fm-gallery-v11[data-fm-filmstrip-native="true"] .fm-gallery-film-cell{
+  touch-action:pan-x;
+}

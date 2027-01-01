@@ -451,8 +451,9 @@
     const editorialCinemaTrial=cinemaPolishTrial&&new URL(win.location.href).searchParams.get("fm-gallery-editorial")==="1";
     // Opt-in filmstrip: no change to the previously approved Cinema modes.
     const filmstripMode=new URL(win.location.href).searchParams.get("fm-gallery-filmstrip");
-    const filmstripTrial=editorialCinemaTrial&&["1","2","3","4","5"].includes(filmstripMode);
-    const filmstripRoundTrial=filmstripTrial&&filmstripMode==="5";
+    const filmstripTrial=editorialCinemaTrial&&["1","2","3","4","5","6"].includes(filmstripMode);
+    const filmstripNativeTrial=filmstripTrial&&filmstripMode==="6";
+    const filmstripRoundTrial=filmstripTrial&&(filmstripMode==="5"||filmstripNativeTrial);
     const filmstripMiniTrial=filmstripTrial&&(filmstripMode==="4"||filmstripRoundTrial);
     const filmstripStableTrial=filmstripTrial&&(filmstripMode==="3"||filmstripMiniTrial);
     const filmstripScrollTrial=filmstripTrial&&(filmstripMode==="2"||filmstripStableTrial);
@@ -534,6 +535,7 @@
       if(filmstripStableTrial)section.setAttribute("data-fm-filmstrip-stable","true");
       if(filmstripMiniTrial)section.setAttribute("data-fm-filmstrip-mini","true");
       if(filmstripRoundTrial)section.setAttribute("data-fm-filmstrip-round","true");
+      if(filmstripNativeTrial)section.setAttribute("data-fm-filmstrip-native","true");
       const toolbar=node("div");toolbar.className="fm-gallery-toolbar";
       const modes=node("div");modes.className="fm-gallery-modes";modes.setAttribute("role","group");modes.setAttribute("aria-label","Media type");
       const videos=node("button","Videos"),photos=node("button","Photos");
@@ -686,9 +688,9 @@
       // Independent, real DOM gesture rails above the provider compositor.
       // No invisible Play overlays: the actual Instagram button remains visible
       // and the rails only cover the clear areas above and below it.
-      const filmGestureLayer=filmstripRoundTrial?node("div"):null;
+      const filmGestureLayer=filmstripRoundTrial&&!filmstripNativeTrial?node("div"):null;
       let filmCells=[],filmIndex=-1,filmScrollTimer=0,filmMoving=false;
-      let filmDrag=null,filmFling=0,filmClickGuard=0;
+      let filmDrag=null,filmFling=0,filmClickGuard=0,filmNativeTouch=null;
       const filmPainted=new Set();
       if(filmstrip){
         filmstrip.className="fm-gallery-filmstrip";filmstrip.hidden=true;filmstrip.setAttribute("role","group");filmstrip.setAttribute("aria-label","Reels in this category");
@@ -711,6 +713,7 @@
           filmProgressFill.className="fm-gallery-film-progress-fill";filmProgress.append(filmProgressFill);filmstrip.append(filmProgress);
         }
         if(filmstripScrollTrial)installFilmDrag();
+        if(filmstripNativeTrial)installNativeFilmTouch();
         if(filmGestureLayer){
           filmGestureLayer.className="fm-gallery-film-gesture";filmGestureLayer.setAttribute("aria-hidden","true");filmGestureLayer.hidden=true;
           for(const edge of ["top","bottom"]){
@@ -759,7 +762,7 @@
       }
       function settleFilm(){
         if(filmScrollTimer)win.clearTimeout(filmScrollTimer);filmScrollTimer=0;
-        if(filmDrag?.moved||filmFling)return;
+        if(filmDrag?.moved||filmFling||filmNativeTouch?.moved)return;
         filmScrollTimer=win.setTimeout(()=>{filmScrollTimer=0;filmMoving=false;if(filmstripStableTrial){syncNavPreviews();section.removeAttribute("data-fm-film-moving");}else{section.removeAttribute("data-fm-film-moving");syncNavPreviews();}},filmstripStableTrial?190:150);
       }
       function scrollFilmTo(value){
@@ -791,16 +794,55 @@
           const tick=()=>{if(current<0||dead){filmFling=0;return;}const t=Math.min(1,(Date.now()-startTime)/260);scrollFilmTo(from+(to-from)*(1-Math.pow(1-t,3)));if(t<1)filmFling=win.requestAnimationFrame(tick);else{filmFling=0;settleFilm();}};
           filmFling=win.requestAnimationFrame(tick);
         };
+        if(!filmstripNativeTrial){
         surface.addEventListener("touchstart",e=>{if(e.touches?.length===1){const t=e.touches[0];start(t.clientX,t.clientY,t.identifier,"touch");}},{passive:true});
         surface.addEventListener("touchmove",e=>{if(filmDrag?.kind!=="touch")return;const t=Array.from(e.touches||[]).find(t=>t.identifier===filmDrag.id);if(t)move(t.clientX,t.clientY,e);},{passive:false});
         surface.addEventListener("touchend",e=>{if(filmDrag?.kind==="touch"&&Array.from(e.changedTouches||[]).some(t=>t.identifier===filmDrag.id)){if(filmDrag.moved&&e.cancelable!==false)e.preventDefault();finish();}},{passive:false});
         surface.addEventListener("touchcancel",()=>{if(filmDrag?.kind==="touch")finish(true);});
+        }
         surface.addEventListener("pointerdown",e=>{if(e.pointerType==="mouse"&&e.button===0)start(e.clientX,e.clientY,e.pointerId,"mouse");});
         surface.addEventListener("pointermove",e=>{if(filmDrag?.kind==="mouse"&&e.pointerId===filmDrag.id)move(e.clientX,e.clientY,e);});
         surface.addEventListener("pointerup",e=>{if(filmDrag?.kind==="mouse"&&e.pointerId===filmDrag.id)finish();});
         surface.addEventListener("pointercancel",()=>{if(filmDrag?.kind==="mouse")finish(true);});
         surface.addEventListener("pointerleave",()=>{if(filmDrag?.kind==="mouse"&&!filmDrag.moved)finish(true);});
         surface.addEventListener("wheel",e=>{const delta=Math.abs(e.deltaX)>Math.abs(e.deltaY)?e.deltaX:(e.shiftKey?e.deltaY:0);if(!delta)return;e.preventDefault();e.stopPropagation?.();stopFilmFling();scrollFilmTo((filmTrack.scrollLeft||0)+delta*(e.deltaMode===1?16:e.deltaMode===2?filmTrack.clientWidth:1));},{passive:false});
+      }
+      function installNativeFilmTouch(){
+        // Let WebKit's actual horizontal scroll view own the pan and inertia.
+        // No fixed gesture overlays and no preventDefault during native motion.
+        // A release-only fallback covers webviews which deliver a drag without
+        // moving the native scroll view; never switch an active Reel on a pan.
+        const begin=e=>{
+          if(current<0||dead||!filmMaxScroll()||e.touches?.length!==1)return;
+          const t=e.touches[0];stopFilmFling();
+          filmNativeTouch={id:t.identifier,x:t.clientX,y:t.clientY,left:filmTrack.scrollLeft||0,dx:0,moved:false};
+        };
+        const observe=e=>{
+          const d=filmNativeTouch,t=Array.from(e.touches||[]).find(t=>t.identifier===d?.id);
+          if(!d||!t)return;
+          const dx=t.clientX-d.x,dy=t.clientY-d.y;
+          if(!d.moved&&Math.abs(dx)>=9&&Math.abs(dx)>Math.abs(dy)){d.moved=true;markFilmMoving();}
+          if(d.moved)d.dx=dx;
+        };
+        const finish=(e,cancelled=false)=>{
+          const d=filmNativeTouch;if(!d)return;
+          const t=Array.from(e.changedTouches||[]).find(t=>t.identifier===d.id);
+          if(!cancelled&&!t)return;
+          filmNativeTouch=null;
+          if(t){const dx=t.clientX-d.x,dy=t.clientY-d.y;if(Math.abs(dx)>=9&&Math.abs(dx)>Math.abs(dy)){d.moved=true;d.dx=dx;}}
+          if(d.moved){
+            filmClickGuard=Date.now()+350;
+            // Do not interfere with a genuine native scroll or its momentum.
+            // If no scroll happened at all, translate the completed gesture.
+            if(!cancelled&&Math.abs(d.dx)>=12&&Math.abs((filmTrack.scrollLeft||0)-d.left)<2)scrollFilmTo(d.left-d.dx);
+          }
+          settleFilm();
+        };
+        filmTrack.addEventListener("touchstart",begin,{passive:true});
+        filmTrack.addEventListener("touchmove",observe,{passive:true});
+        filmTrack.addEventListener("touchend",e=>finish(e),{passive:true});
+        filmTrack.addEventListener("touchcancel",e=>finish(e,true),{passive:true});
+        filmTrack.addEventListener("click",e=>{if(Date.now()<filmClickGuard){e.preventDefault();e.stopPropagation?.();}},{capture:true});
       }
       function jumpFilm(index){
         if(current<0||index<0||index>=native.length||index===current||touchDrag)return;
@@ -892,7 +934,7 @@
       }
       function closeFilmstrip(){
         if(!filmstrip)return;
-        if(filmstripScrollTrial){stopFilmFling();filmDrag=null;filmClickGuard=0;}
+        if(filmstripScrollTrial){stopFilmFling();filmDrag=null;filmClickGuard=0;filmNativeTouch=null;}
         if(filmScrollTimer)win.clearTimeout(filmScrollTimer);filmScrollTimer=0;filmMoving=false;section.removeAttribute("data-fm-film-moving");
         filmstrip.hidden=true;filmstrip.remove();if(filmGestureLayer){filmGestureLayer.hidden=true;filmGestureLayer.remove();}filmTrack.replaceChildren();filmCells=[];filmPainted.clear();filmIndex=-1;
       }
