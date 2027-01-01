@@ -806,7 +806,7 @@ const more=[['flora','Flora of Malawi'],['wildlife','Wildlife field guide'],['ta
 const path=x=>x==='wildlife'?'wildlife.html':x==='taste'?'taste.html':x==='deep-time'?'deep-time/':x==='flora'?'flora.html':x==='extraordinary'?'extraordinary-stories/':x==='unseen'?'culture/the-unseen/':x==='masks-art'?'culture/masks-art/':'#/'+x;
 function esc(s){return String(s??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]))}
 const link=(r,label,cls='link')=>`<a class="${cls}" href="${path(r)}">${label}</a>`;
-const ext=(u,label,cls='link')=>`<a class="${cls}" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${label} ↗</a>`;
+const ext=(u,label,cls='link')=>`<a class="${cls}" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${String(label).replace(/(?:\s*↗)+\s*$/,'')} ↗</a>`;
 function load(k,def){try{return JSON.parse(localStorage.getItem('mg4-'+k))??def}catch{return def}}
 function store(k,v){try{localStorage.setItem('mg4-'+k,JSON.stringify(v))}catch{}}
 
