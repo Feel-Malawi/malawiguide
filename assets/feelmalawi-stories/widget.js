@@ -554,7 +554,7 @@
     const scrollPilot=fullCatalog&&(pilotVersion==="v11"||v12Pilot);
     const nativePilot=fullCatalog&&(pilotVersion==="v10"||scrollPilot);
     let items=[],previews=new Map(),playback=new Map(),embeds=new Map(),cinemaLayouts=new Map(),wallLayouts=new Map(),directItems=[],taxonomy, section, active=null, io, observer, signature="", enabled=true, lastRoute="";
-    let manual=false, visible=new Map(), gallery=null, galleryMode="videos";
+    let manual=false, visible=new Map(), gallery=null, galleryMode="videos", contextCategory="";
     let catalogRequest=null;
     function reloadCatalogPlayback(){
       if(!catalogPilot||!taxonomy)return Promise.resolve(false);
@@ -606,10 +606,16 @@
     }
     /* Main gallery only: a compact wall, with a single native player on demand.
        A preview is used only when the feed provides the original provider thumbnail. */
-    function drawGallery(root,route,result,contextual=false){
+    function drawGallery(root,route,result,contextual=false,contextIds=[]){
       section=node("section");section.className="fm-story-section fm-video-gallery"+(scrollPilot?" fm-gallery-v10 fm-gallery-v11":nativePilot?" fm-gallery-v10":"")+(v12Pilot?" fm-gallery-v12":"");
       section.setAttribute("aria-label","Feel Malawi media gallery");
-      if(contextual){section.setAttribute("data-fm-context-feed",route);section.classList.add("fm-context-gallery");}
+      if(contextual){
+        section.setAttribute("data-fm-context-feed",route);section.classList.add("fm-context-gallery");
+        if(goldDefaults){
+          section.setAttribute("data-fm-context-categories",contextIds.join(","));
+          section.setAttribute("data-fm-context-filter",contextCategory||"all");
+        }
+      }
       if(catalogPilot)section.setAttribute("data-fm-gallery-release",hybridCatalog?"v12-embed":"v12-catalog");
       if(providerPermissionTrial)section.setAttribute("data-fm-gallery-autoplay-trial","permission-only");
       if(compactTrial)section.setAttribute("data-fm-gallery-compact","trial");
@@ -634,19 +640,48 @@
       const modes=node("div");modes.className="fm-gallery-modes";modes.setAttribute("role","group");modes.setAttribute("aria-label","Media type");
       const videos=node("button","Videos"),photos=node("button","Photos");
       for(const b of [videos,photos]){b.type="button";modes.append(b);}
-      if(contextual){const heading=node("h2","Videos");heading.className="fm-context-title";toolbar.append(heading);}
+      if(contextual){
+        const only=goldDefaults&&contextIds.length===1?taxonomy.categories.find(c=>c.id===contextIds[0]):null;
+        const heading=node("h2",only?"Videos · "+only.label:"Videos");heading.className="fm-context-title";toolbar.append(heading);
+      }
       else toolbar.append(modes);section.append(toolbar);
       if(directPilot&&route==="#/gallery"){
         const note=node("p","Native streaming pilot · 2 independent, licensed Malawi clips");note.className="fm-gallery-direct-demo-note";section.append(note);
       }
       const nav=node("nav");nav.className="fm-gallery-categories";nav.setAttribute("aria-label","Video categories");
-      const all=node("a","All");all.href="#/gallery";if(route==="#/gallery")all.setAttribute("aria-current","page");nav.append(all);
-      for(const c of taxonomy.categories){
-        if(!select(items,[c.id]).length && route!=="#/gallery/"+c.id)continue;
-        const a=node("a",c.label);a.href="#/gallery/"+c.id;if(route===a.getAttribute("href"))a.setAttribute("aria-current","page");nav.append(a);
+      if(contextual&&goldDefaults){
+        // A category change is deliberately a closed-wall operation. No player
+        // engine, iframe gesture, thumbnail or media behavior is modified.
+        if(contextIds.length>1){
+          const filterButton=(id,label)=>{
+            const b=node("button",label);b.type="button";
+            b.setAttribute("data-fm-category-filter",id||"all");
+            b.setAttribute("aria-pressed",String(contextCategory===id));
+            b.addEventListener("click",()=>{
+              if(contextCategory===id||current>=0)return;
+              const horizontal=nav.scrollLeft||0,vertical=win.scrollY||0;
+              contextCategory=id;requestDraw();
+              const replacement=section?.querySelector(".fm-gallery-categories");
+              if(replacement){replacement.scrollLeft=horizontal;
+                const target=Array.from(replacement.querySelectorAll("button")).find(el=>el.getAttribute("data-fm-category-filter")===(id||"all"));
+                target?.focus({preventScroll:true});}
+              win.scrollTo?.(0,vertical);
+            });
+            nav.append(b);
+          };
+          filterButton("","All");
+          for(const c of taxonomy.categories)if(contextIds.includes(c.id))filterButton(c.id,c.label);
+          section.append(nav);
+        }
+      }else if(!contextual){
+        const all=node("a","All");all.href="#/gallery";if(route==="#/gallery")all.setAttribute("aria-current","page");nav.append(all);
+        for(const c of taxonomy.categories){
+          if(!goldDefaults&&!select(items,[c.id]).length && route!=="#/gallery/"+c.id)continue;
+          const a=node("a",c.label);a.href="#/gallery/"+c.id;if(route===a.getAttribute("href"))a.setAttribute("aria-current","page");nav.append(a);
+        }
+        if(directPilot&&route==="#/gallery")nav.style.display="none";
+        section.append(nav);
       }
-      if(directPilot&&route==="#/gallery")nav.style.display="none";
-      if(!contextual)section.append(nav);
       function grantConsent(){
         try{win.localStorage.setItem("mg4-external-media-consent","true");}catch(e){}
         win.fmExternalMediaPreference=true;
@@ -1890,15 +1925,18 @@
       const root=mountRoot(),route=getRoute(),ids=scope(route,taxonomy);
       const galleryRoute=!standalone&&(route==="#/gallery"||route.startsWith("#/gallery/"));
       const contextual=scopedGold&&!galleryRoute;
-      const result=contextual?contextItems(items,route,taxonomy):directPilot&&route==="#/gallery"?directItems:select(items,ids,route,taxonomy);
-      const scopedContext=contextual&&(contextScope(route,taxonomy).length>0||result.length>0);
+      const scopedItems=contextual?contextItems(items,route,taxonomy):[];
+      const contextIds=contextual?[...new Set([...contextScope(route,taxonomy),...scopedItems.flatMap(i=>i.routes?.includes(route)?i.categories:[])])]:[];
+      if(route!==lastRoute||!contextIds.includes(contextCategory))contextCategory="";
+      const result=contextual?(goldDefaults&&contextCategory?scopedItems.filter(i=>i.categories.includes(contextCategory)):scopedItems):directPilot&&route==="#/gallery"?directItems:select(items,ids,route,taxonomy);
+      const scopedContext=contextual&&(contextIds.length>0||scopedItems.length>0);
       if(!root || (!result.length && !galleryRoute && !scopedContext)){clear();signature="";return;}
-      const next=route+"|"+result.map(i=>i.id).join(",");
+      const next=route+"|"+contextCategory+"|"+result.map(i=>i.id).join(",");
       if(section?.isConnected && signature===next)return;
       clear();signature=next;lastRoute=route;
       if(galleryRoute||scopedContext){
         const pilotIds=new Set(["De9L58jRu2w","DfbT2-FNV6X","DgyTJvnAJ6I","Dhh-SzmtvAx","DhiRpzSgpeu"]);
-        drawGallery(root,route,result.filter(i=>catalogPilot||directPilot&&route==="#/gallery"||!v12Pilot||pilotIds.has(i.id)).map(i=>({...i,...previews.get(i.id)})),scopedContext);return;}
+        drawGallery(root,route,result.filter(i=>catalogPilot||directPilot&&route==="#/gallery"||!v12Pilot||pilotIds.has(i.id)).map(i=>({...i,...previews.get(i.id)})),scopedContext,contextIds);return;}
       section=node("section");section.className="wrap fm-story-section";section.setAttribute("aria-label","Feel Malawi stories");
       const heading=node("h2","Feel Malawi Stories");section.append(heading);
       if(standalone){
@@ -1991,7 +2029,7 @@
     }
     win.addEventListener("fm-external-media-change",refresh);
     win.addEventListener("storage",refresh);
-    win.addEventListener("hashchange",()=>{galleryMode="videos";clear();requestDraw();});
+    win.addEventListener("hashchange",()=>{galleryMode="videos";contextCategory="";clear();requestDraw();});
     document.addEventListener("visibilitychange",refresh);
     win.addEventListener("pagehide",clear);
     win.addEventListener("pageshow",()=>{if(taxonomy)requestDraw();});

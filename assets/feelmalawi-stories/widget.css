@@ -534,3 +534,8 @@
 /* Context walls keep all existing page content and use the exact same player. */
 .fm-context-gallery.fm-story-section{margin:clamp(20px,4vw,48px) auto 0}
 .fm-context-gallery .fm-context-title{margin:0;font:500 clamp(20px,2.4vw,32px)/1.25 var(--serif,Georgia,serif);color:inherit}
+
+/* Local category tabs mirror the existing gallery tabs; no player styles changed. */
+.fm-context-gallery .fm-gallery-categories button{appearance:none;flex:none;white-space:nowrap;cursor:pointer;background:transparent;border:0;border-bottom:1px solid transparent;border-radius:0;color:inherit;opacity:.62;font:600 13px/1.4 system-ui;padding:0 0 5px}
+.fm-context-gallery .fm-gallery-categories button[aria-pressed="true"]{opacity:1;border-color:currentColor}
+.fm-context-gallery .fm-gallery-categories button:focus-visible{outline:2px solid currentColor;outline-offset:3px}

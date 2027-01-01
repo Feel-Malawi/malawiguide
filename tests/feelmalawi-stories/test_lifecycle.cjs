@@ -1279,3 +1279,39 @@ test("Gold standalone category uses same wall and player, no automatic open",asy
  assert.equal(x.doc.root.querySelector(".fm-gallery-dialog").hidden,true);
  assert.equal(x.mountCalls.length,0);
 });
+
+test("Gold default exposes all 28 categories even before population, legacy remains intact",async()=>{
+ const x=fake("#/gallery","",[],null,null,"gold");await x.settle();
+ const nav=x.doc.root.querySelector(".fm-gallery-categories");
+ assert.equal(nav.querySelectorAll("a").length,29);
+ for(const c of taxonomy.categories)assert.ok(nav.querySelectorAll("a").some(a=>a.href==="#/gallery/"+c.id));
+ assert.equal(x.doc.root.querySelector(".fm-gallery-dialog").hidden,true);
+ const old=fake("#/gallery","",[],null,null,"production");await old.settle();
+ assert.equal(old.doc.root.querySelector(".fm-gallery-categories").querySelectorAll("a").length,1);
+});
+test("Gold categories all have contextual mapping and empty category pages are ready",async()=>{
+ const {contextScope}=require("../../assets/feelmalawi-stories/widget.js");
+ for(const c of taxonomy.categories){
+  const route=c.routes[0]||"#/place/conforzi-lake-house";
+  assert.ok(contextScope(route,taxonomy).includes(c.id),c.id);
+  const x=fake(route.startsWith("#/")?route:"",route.startsWith("#/")?"":route,[],null,null,"gold");await x.settle();
+  const wall=x.doc.root.querySelector(".fm-video-gallery");
+  assert.ok(wall,c.id);
+  assert.ok(wall.getAttribute("data-fm-context-categories").split(",").includes(c.id),c.id);
+  assert.equal(wall.querySelector(".fm-gallery-empty").hidden,false);
+  assert.equal(wall.querySelector(".fm-gallery-dialog").hidden,true);
+ }
+});
+test("Gold Wildlife local filters preserve page and narrow the player sequence, including empty tabs",async()=>{
+ const list=[{id:"Bird_ONE",url:"https://www.instagram.com/reel/Bird_ONE/",categories:["birds"]},{id:"Big_ONE",url:"https://www.instagram.com/reel/Big_ONE/",categories:["big-five"]},{id:"Food_ONE",url:"https://www.instagram.com/reel/Food_ONE/",categories:["food"]}];
+ const x=fake("","wildlife.html",list,null,null,"gold");await x.settle();
+ const wall=()=>x.doc.root.querySelector(".fm-video-gallery");
+ const choose=id=>wall().querySelector(".fm-gallery-categories").querySelectorAll("button").find(b=>b.getAttribute("data-fm-category-filter")===id).fire("click");
+ assert.equal(wall().querySelector(".fm-gallery-categories").querySelectorAll("button").length,5);
+ assert.equal(wall().querySelectorAll(".fm-gallery-tile").length,2);
+ choose("birds");assert.equal(wall().getAttribute("data-fm-context-filter"),"birds");assert.equal(wall().querySelectorAll(".fm-gallery-tile").length,1);
+ choose("underwater");assert.equal(wall().querySelectorAll(".fm-gallery-tile").length,0);assert.equal(wall().querySelector(".fm-gallery-empty").hidden,false);
+ choose("wildlife");assert.equal(wall().getAttribute("data-fm-context-filter"),"wildlife");
+ choose("all");assert.equal(wall().querySelectorAll(".fm-gallery-tile").length,2);
+ assert.equal(x.mountCalls.length,0);
+});
