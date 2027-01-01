@@ -1,34 +1,50 @@
 const {chromium,webkit,devices}=require('playwright');
 const fs=require('fs'),crypto=require('crypto'),assert=require('assert');
 const rows=JSON.parse(fs.readFileSync('.qa-gm-v7/retest-inventory.json','utf8')),origin='https://feelmalawi.com/',engine=process.env.QA_ENGINE||'chromium',mobile=engine==='webkit',output='visual-qa';fs.mkdirSync(output,{recursive:true});
-const expected={"js":"ffe3402abca63155bfced9f93041da37da5d04c3","css":"70a9b269eeb102d0605cb0ad1f9be1303b10f67e"};
+const expected={"js":"73ecff95703e205c74e788573dd693aeb1a628ae","css":"fcfee583327db04b00ff24c97961a2888bc64203"};
 const git=b=>crypto.createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex'),wait=ms=>new Promise(r=>setTimeout(r,ms));
 (async()=>{
  const browser=await (mobile?webkit:chromium).launch({headless:true}),context=await browser.newContext(mobile?{...devices['iPhone 13 Pro']}:{viewport:{width:1440,height:960},deviceScaleFactor:1});
  let verified=false,hashes={};
- for(let attempt=0;attempt<36;attempt++){let ok=true;for(const [path,h] of [['index.html',null],['assets/brand/subpage-ui.js',expected.js],['assets/brand/subpage-ui.css',expected.css]]){try{let r=await context.request.get(origin+path+'?focus-readback='+Date.now(),{timeout:30000}),b=await r.body();hashes[path]=git(b);ok&&=r.ok()&&(h?hashes[path]===h:b.toString().includes('subpage-ui.js?v=20270101-'+expected.js.slice(0,7)));}catch{ok=false;}}if(ok){verified=true;break;}await wait(10000);}
+ for(let attempt=0;attempt<36;attempt++){let ok=true;for(const [path,h] of [['index.html',null],['assets/brand/subpage-ui.js',expected.js],['assets/brand/subpage-ui.css',expected.css]]){try{let r=await context.request.get(origin+path+'?residual-readback='+Date.now(),{timeout:30000}),b=await r.body();hashes[path]=git(b);ok&&=r.ok()&&(h?hashes[path]===h:b.toString().includes('subpage-ui.js?v=20270101-'+expected.js.slice(0,7))&&b.toString().includes('subpage-ui.css?v=20270101-'+expected.css.slice(0,7)));}catch{ok=false;}}if(ok){verified=true;break;}await wait(10000);}
  assert(verified,'Actual live assets not deployed: '+JSON.stringify(hashes));
  let results=[],next=0;
- async function worker(){for(;;){let ix=next++;if(ix>=rows.length)return;let row=rows[ix],p=await context.newPage(),out={...row,engine},errors=[];p.on('pageerror',e=>errors.push(String(e).slice(0,200)));
+ const selectors={venue:'[data-fm-decision]',destination:'[data-fm-destination-decision]',collection:'[data-fm-collection-filter]'};
+ async function worker(){for(;;){let ix=next++;if(ix>=rows.length)return;let row=rows[ix],p=await context.newPage(),out={...row,engine},errors=[];p.on('pageerror',e=>errors.push(String(e).slice(0,180)));
  try{
- const r=await p.goto(origin+'?focus-readback='+Date.now()+row.route,{waitUntil:'domcontentloaded',timeout:45000});
- await p.locator('#app h1').first().waitFor({state:'visible',timeout:18000});
- if(row.file)await p.locator('[data-fm-destination-lead] img').evaluate(async img=>{await img.decode()},{timeout:18000});
- await p.evaluate(async()=>{await document.fonts.ready;let a=[...document.querySelectorAll('#app img[src]')].filter(i=>{let b=i.getBoundingClientRect();return b.top<innerHeight&&b.bottom>0&&b.width>20;});await Promise.race([Promise.all(a.map(i=>i.decode().catch(()=>{}))),new Promise(r=>setTimeout(r,8000))]);});
- await wait(300);
- out.metrics=await p.evaluate(({file,repair})=>{
- const root=document.querySelector('#app'),h=root.querySelector('h1'),hero=h.closest('.area-hero,.mg7-hero,.mg7-article-intro,.top10-hero')||h.parentElement.parentElement,img=hero.querySelector('img[src]'),prior=root.querySelector('[data-fm-destination-lead] img'),caption=prior?.closest('figure')?.querySelector('figcaption');
- const box=e=>{let r=e?.getBoundingClientRect();return r?{x:r.x,y:r.y,w:r.width,h:r.height,bottom:r.bottom,right:r.right}:null};let hb=box(h),words=[],walker=document.createTreeWalker(h,NodeFilter.SHOW_TEXT);while(walker.nextNode()){let t=walker.currentNode;for(const m of t.textContent.matchAll(/\S+/g)){let range=document.createRange();range.setStart(t,m.index);range.setEnd(t,m.index+m[0].length);words.push({word:m[0],parts:[...range.getClientRects()].filter(r=>r.width>1&&r.height>1).map(r=>({x:r.x,y:r.y,w:r.width,right:r.right}))});}}
- const strokes=[...h.querySelectorAll('.fm-accent-word')].map(e=>({word:e.textContent,stroke:getComputedStyle(e).webkitTextStrokeWidth,fill:getComputedStyle(e).webkitTextFillColor}));
- let first=[...root.querySelectorAll('img[src]')].filter(i=>{let b=box(i);return b.y<innerHeight&&b.bottom>0&&b.w>25}).map(i=>({src:i.currentSrc||i.src,width:i.naturalWidth,alt:i.alt,box:box(i)}));
- return {title:h.textContent.trim(),titleRepair:h.dataset.fmTitleRepair||null,head:hb,words,strokes,heroImage:img?.currentSrc||img?.src||null,heroBackground:getComputedStyle(hero).backgroundImage,first,photos:root.querySelectorAll('img[src]').length,mode:prior?.closest('[data-fm-destination-lead]')?.dataset.fmDestinationLead||null,destImage:prior?.src||null,destWidth:prior?.naturalWidth||0,credit:caption?.textContent.trim(),creditLinks:[...caption?.querySelectorAll('a[href]')||[]].map(a=>a.href),count:file?[...root.querySelectorAll('img[src]')].filter(i=>i.src.endsWith('/'+file)).length:null,overflow:document.documentElement.scrollWidth>innerWidth+3,robots:document.querySelector('meta[name=robots]')?.content||'',viewport:{w:innerWidth,h:innerHeight}};
- },row);
- let m=out.metrics;out.pass=(r?.status()===200||r===null)&&m.robots.includes('noindex')&&!m.overflow&&m.head.w>0&&m.head.right<=m.viewport.w+3&&m.head.y<m.viewport.h&&m.head.bottom>0;
- if(row.repair)out.pass&&=m.titleRepair===row.repair&&m.words.every(w=>w.parts.length<=1&&w.parts.every(b=>b.right<=m.viewport.w+3&&b.x>=-3))&&(row.repair!=='contrast'||m.strokes.length>0&&m.strokes.every(x=>x.stroke==='2px'));
- if(row.file){out.pass&&=m.destImage?.endsWith('/'+row.file)&&m.destWidth>0&&m.count===1&&m.creditLinks.length>=2;if(row.file.includes('misuku'))out.pass&&=m.mode==='satellite'&&/satellite/i.test(m.credit);out.creditTrial=true;for(const a of await p.locator('[data-fm-destination-lead] figcaption a').all()){try{await a.click({trial:true,timeout:6500});}catch(e){out.creditTrial=false;out.creditTrialError=String(e).slice(0,200);}}out.pass&&=out.creditTrial;}
- await p.evaluate(()=>scrollTo(0,0));await wait(160);await p.screenshot({path:output+'/sheet-'+String(row.i).padStart(3,'0')+'-first.jpg',type:'jpeg',quality:78,timeout:20000});out.captured=true;
- await p.evaluate(()=>scrollTo(0,innerHeight*.86));await wait(300);await p.evaluate(async()=>{let a=[...document.querySelectorAll('#app img[src]')].filter(i=>{let b=i.getBoundingClientRect();return b.top<innerHeight&&b.bottom>0&&b.width>20});await Promise.race([Promise.all(a.map(i=>i.decode().catch(()=>{}))),new Promise(r=>setTimeout(r,4000))]);});await p.screenshot({path:output+'/sheet-'+String(row.i).padStart(3,'0')+'-second.jpg',type:'jpeg',quality:76,timeout:20000});
- }catch(e){out.pass=false;out.error=String(e).slice(0,500);try{await p.screenshot({path:output+'/sheet-'+String(row.i).padStart(3,'0')+'-first.jpg',type:'jpeg',quality:78,timeout:5000});out.captured=true;}catch{}}
- finally{out.errors=errors;await p.close();results.push(out);console.log('FOCUS_ROUTE '+JSON.stringify(out));}}}
- await Promise.all(Array.from({length:3},()=>worker()));results.sort((a,b)=>a.i-b.i);fs.writeFileSync(output+'/results.json',JSON.stringify(results,null,2));console.log('FOCUS_READBACK '+JSON.stringify({engine,hashes,count:results.length,pass:results.filter(x=>x.pass).length,failed:results.filter(x=>!x.pass).map(x=>({route:x.route,error:x.error,creditTrialError:x.creditTrialError}))}));await browser.close();if(results.length!==rows.length||results.some(x=>!x.pass))process.exitCode=1;
+ const r=await p.goto(origin+'?residual-readback='+Date.now()+row.route,{waitUntil:'domcontentloaded',timeout:45000});
+ await p.locator('#app h1').first().waitFor({state:'visible',timeout:20000});const sel=selectors[row.kind],panel=sel?p.locator(sel):null;if(panel)await panel.waitFor({state:'visible',timeout:15000});
+ await p.evaluate(async()=>{await document.fonts.ready;let a=[...document.querySelectorAll('#app img[src]')].filter(i=>{let b=i.getBoundingClientRect();return b.top<innerHeight&&b.bottom>0&&b.width>20;});await Promise.race([Promise.all(a.map(i=>i.decode().catch(()=>{}))),new Promise(r=>setTimeout(r,7000))]);});
+ await wait(100);
+ out.metrics=await p.evaluate(({sel,row})=>{
+ let root=document.querySelector('#app'),h=root.querySelector('h1'),panel=sel?root.querySelector(sel):null,lead=root.querySelector('[data-fm-venue-lead]'),dest=root.querySelector('[data-fm-destination-lead]');
+ let box=e=>{let r=e?.getBoundingClientRect();return r?{x:r.x,y:r.y,w:r.width,h:r.height,right:r.right,bottom:r.bottom}:null};
+ let cards=[...panel?.querySelectorAll('.fm-decision-card')||[]].map(e=>({title:e.querySelector('h3')?.textContent.trim(),body:e.querySelector('p')?.textContent.trim(),links:[...e.querySelectorAll('a[href]')].map(a=>({href:a.href,label:a.textContent.trim()})),rect:box(e)}));
+ let img=lead?.querySelector('[data-fm-venue-documentary] img')||dest?.querySelector('img')||root.querySelector('.mg7-article-photo img');
+ let photos=[...root.querySelectorAll('img[src]')],first=photos.filter(i=>{let b=box(i);return b.y<innerHeight&&b.bottom>0&&b.w>25}).map(i=>({src:i.currentSrc||i.src,width:i.naturalWidth,alt:i.alt}));
+ return {heading:h?.textContent.trim(),head:box(h),panel:box(panel),cards,photos:photos.length,first,lead:img?.src||null,leadWidth:img?.naturalWidth||0,leadMode:lead?.dataset.fmVenueLead||dest?.dataset.fmDestinationLead||null,level:'',overflow:document.documentElement.scrollWidth>innerWidth+3,robots:document.querySelector('meta[name=robots]')?.content||'',view:{w:innerWidth,h:innerHeight},modules:root.querySelectorAll('[data-fm-decision],[data-fm-destination-decision],[data-fm-collection-filter]').length,filterTitle:panel?.querySelector('h2')?.textContent.trim()};
+ },{sel,row});
+ const m=out.metrics;out.pass=(r?.status()===200||r===null)&&m.robots.includes('noindex')&&!m.overflow&&m.head.w>0&&m.head.right<=m.view.w+4;
+ if(row.kind==='protected')out.pass&&=m.modules===0;
+ if(panel)out.pass&&=m.modules===1&&m.panel.w>0&&m.panel.right<=m.view.w+3;
+ if(row.kind==='venue'||row.kind==='destination'){out.pass&&=m.cards.length===3&&m.cards.every(x=>x.title&&x.rect.w>0&&x.rect.right<=m.view.w+5&&x.rect.x>=-3);}
+ if(row.kind==='venue'){out.pass&&=m.cards[0]?.title===row.heading&&m.cards[2]?.links.length===1&&m.cards[1]?.links.length===1;}
+ if(row.kind==='destination'){out.pass&&=m.filterTitle===row.heading&&m.cards.every(x=>x.links.length===1&&x.links[0].href.startsWith('https:'));}
+ if(row.lead){let path=new URL(row.lead).pathname;out.pass&&=(m.lead?.includes(path)||m.first.some(x=>x.src.includes(path)))&&(m.leadWidth>0||m.first.some(x=>x.width>0&&x.src.includes(path)));}
+ await p.screenshot({path:output+'/sheet-'+String(row.i).padStart(3,'0')+'-first.jpg',type:'jpeg',quality:67,timeout:16000});out.captured=true;
+ if(panel){await panel.evaluate(e=>e.scrollIntoView({block:'center',behavior:'instant'}));await wait(180);await panel.screenshot({path:output+'/sheet-'+String(row.i).padStart(3,'0')+'-decision.jpg',type:'jpeg',quality:74,timeout:18000});
+ out.sourceTrial=true;for(const a of await panel.locator('a[href^="https:"]').all()){try{await a.click({trial:true,timeout:5000});}catch(e){out.sourceTrial=false;out.sourceTrialError=String(e).slice(0,240);}}
+ out.pass&&=out.sourceTrial;
+ }
+ if(row.kind==='venue'){
+ const a=panel.locator('.fm-decision-nearby a');out.guideHref=await a.getAttribute('href');
+ await a.click({timeout:8000});await p.waitForFunction(({target,oldTitle})=>location.hash==='#/'+target&&document.querySelector('#app h1')?.textContent.trim()!==oldTitle,{target:row.related,oldTitle:m.heading},{timeout:12000});
+ out.relatedReadback=await p.locator('#app h1').first().textContent();out.relatedPass=!!out.relatedReadback?.trim()&&!/not found/i.test(out.relatedReadback);out.pass&&=out.relatedPass&&out.guideHref==='#/'+row.related;
+ }
+ if(row.kind==='collection'){
+ const btn=panel.locator('button');const n=await btn.count();out.filters=[];for(let i=1;i<n;i++){await btn.nth(i).click({timeout:6000});const count=await p.locator('.mg-top-grid>.mg101-entry:visible').count();const label=await btn.nth(i).textContent();const status=await panel.locator('.fm-filter-count').textContent();const pressed=await btn.nth(i).getAttribute('aria-pressed');out.filters.push({label,count,status,pressed});out.pass&&=count>0&&count<10&&status===count+' of 10 selections'&&pressed==='true';}await btn.first().click();out.reset=await p.locator('.mg-top-grid>.mg101-entry:visible').count();out.pass&&=out.reset===10&&n>=5&&out.filters.reduce((x,y)=>x+y.count,0)===10;
+ }
+ }catch(e){out.pass=false;out.error=String(e).slice(0,500);try{if(!out.captured){await p.screenshot({path:output+'/sheet-'+String(row.i).padStart(3,'0')+'-first.jpg',type:'jpeg',quality:67,timeout:5000});out.captured=true;}}catch{}}
+ finally{out.errors=errors;await p.close();results.push(out);console.log('RESIDUAL_ROUTE '+JSON.stringify(out));}}}
+ await Promise.all(Array.from({length:5},()=>worker()));results.sort((a,b)=>a.i-b.i);fs.writeFileSync(output+'/results.json',JSON.stringify(results,null,2));console.log('RESIDUAL_READBACK '+JSON.stringify({engine,hashes,count:results.length,pass:results.filter(x=>x.pass).length,failed:results.filter(x=>!x.pass).map(x=>({route:x.route,error:x.error,sourceTrialError:x.sourceTrialError,guideHref:x.guideHref,metrics:x.metrics}))}));await browser.close();if(results.length!==rows.length||results.some(x=>!x.pass))process.exitCode=1;
 })().catch(e=>{console.error(e);process.exit(1)});
