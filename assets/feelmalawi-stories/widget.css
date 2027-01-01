@@ -237,3 +237,14 @@
 .fm-gallery-touch-center{top:22%;bottom:26%;left:22%;right:22%;display:none}
 .fm-gallery-touch-plane[data-mode="scroll"] .fm-gallery-touch-center{display:block}
 .fm-gallery-touch-plane[data-mode="controls"] .fm-gallery-touch-part{display:none}
+
+/* Motion v3: prewarmed paused iframe is mounted only in its own adjacent slide.
+   A promoted frame stays in that slide, with the regular player controls. */
+.fm-gallery-v11[data-fm-gallery-motion="inertial"] .fm-gallery-prewarm,
+.fm-gallery-v11[data-fm-gallery-motion="inertial"] .fm-gallery-warm-active{position:absolute;top:calc(max(6px,env(safe-area-inset-top)) + 44px);bottom:max(6px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(658px,calc(100% - 2 * max(12px,env(safe-area-inset-left),env(safe-area-inset-right))));max-width:658px;height:auto;max-height:none;margin:0;overflow:hidden;background:#000;z-index:1}
+.fm-gallery-v11[data-fm-gallery-motion="inertial"] .fm-gallery-prewarm iframe{display:block;width:100%;height:100%;min-width:0;min-height:0;max-height:none;background:#fff;border:0}
+.fm-gallery-v11[data-fm-gallery-motion="inertial"] .fm-gallery-prewarm,.fm-gallery-v11[data-fm-gallery-motion="inertial"] .fm-gallery-prewarm iframe{pointer-events:none!important}
+.fm-gallery-v11[data-fm-gallery-motion="inertial"] .fm-gallery-dialog[data-fm-prewarmed-active="true"] .fm-gallery-dialog-player{background:transparent}
+.fm-gallery-v11[data-fm-gallery-motion="inertial"] .fm-gallery-touch-plane[data-mode="ready"][data-fm-measured="true"] .fm-gallery-touch-top{height:calc(50% - 74px)}
+.fm-gallery-v11[data-fm-gallery-motion="inertial"] .fm-gallery-touch-plane[data-mode="ready"][data-fm-measured="true"] .fm-gallery-touch-bottom{height:calc(50% - 74px)}
+.fm-gallery-v11[data-fm-gallery-motion="inertial"] .fm-gallery-touch-plane[data-mode="ready"][data-fm-measured="true"] :is(.fm-gallery-touch-left,.fm-gallery-touch-right){top:calc(50% - 74px);bottom:calc(50% - 74px);width:calc(50% - 74px)}

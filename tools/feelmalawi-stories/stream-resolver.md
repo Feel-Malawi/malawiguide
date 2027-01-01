@@ -143,3 +143,22 @@ initial position; no simulated Play, provider stream acquisition, thumbnail
 changes, new paid services, or media downloads. Desktop mouse drag/wheel
 also supported. Real iPhone touch validation remains an owner acceptance
 gate; unit-event tests alone are not physical iPhone evidence.
+
+### Motion 3 (swipe=3)
+
+Owner iPhone confirmed Touch 2 swipe succeeds, but release feels abrupt and
+the next Instagram video does not start. Keep Touch 2 and One Tap rollback
+routes. Motion 3 adds cubic ease-out to the actual scroll offset (130–280 ms,
+reduced motion respected); the first retained iframe moves via compositor
+translation during the drag, rather than recalculating frame geometry on
+every touch event. An adjacent eligible official Instagram document is
+prewarmed only after player entry and external-media consent, with no
+autoplay delegation, no simulated Play, no stream fetching, and a hard
+limit of one adjacent frame. Its DOM host and src remain unchanged on
+promotion. Ready portrait clips keep the genuine central Play target
+exposed and reserve the rest for swiping. Native autoplay remains silent
+and available only for exact authorised sources. The public original-Reel
+native registry is empty: no evidence that third-party Instagram embeds
+will autoplay after swipe; the real provider Play remains necessary.
+No thumbnail, feed or media assets are changed. Owner iPhone re-test is
+required for the new motion and the real Play experience.

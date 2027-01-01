@@ -843,3 +843,55 @@ test("explicit touch plane inside a modal preserves an unplayed center and cance
  plane.fire("touchcancel");await new Promise(r=>setTimeout(r,15));assert.equal(stage.scrollTop,0);assert.equal(root.querySelector(".fm-gallery-touch-plane"),plane);
  x.win.history.back();assert.equal(root.querySelector(".fm-gallery-touch-plane"),null);assert.equal(stage.style.scrollSnapType,"");
 });
+
+test("Motion 3 eases the real stage to the next snap, retains the actual prewarmed iframe without a new navigation, and bounds warm frames",async()=>{
+ const items=[...v10Items,{id:"Fake_THREE",url:"https://www.instagram.com/reel/Fake_THREE/",categories:["birds"]}];
+ const portrait={evidence:"visible_embed_geometry",author:"@Creator",cover_ratio:16/9,media_box_ratio:1.25,header_px:54};
+ const x=fake("#/gallery","",items,null,v10Registry([]),"v12-embed&fm-gallery-max=1&fm-gallery-one-tap=1&fm-gallery-swipe=3",embedFixture(items.map(item=>({...embedRecord(item),cinema_layout:portrait}))));
+ await x.settle();const root=x.doc.root,dialog=root.querySelector(".fm-gallery-dialog"),tiles=root.querySelectorAll(".fm-gallery-tile");
+ const old=x.doc.createElement;x.doc.createElement=t=>{const el=old(t);if(t==="div"){el.clientWidth=378;el.clientHeight=660;}return el;};
+ for(const a of tiles)a.getBoundingClientRect=()=>({left:20,top:100,width:125,height:166});
+ x.consent(true);x.observers.forEach(o=>o.cb(tiles.map(target=>({target,isIntersecting:true,intersectionRatio:1}))));
+ const first=root.querySelector(".fm-direct-live-host").querySelector("iframe");x.doc.activeElement=first;x.win.fire("blur");await new Promise(r=>setTimeout(r,760));
+ const warmHost=root.querySelector(".fm-gallery-prewarm"),warm=warmHost.querySelector("iframe"),warmParent=warmHost.parent,src=warm.getAttribute("src");
+ assert.equal(warmHost.getAttribute("data-fm-warm-index"),"1");assert.equal(root.querySelectorAll("iframe").length,2);
+ assert.equal(warm.getAttribute("allow"),"fullscreen");assert.equal(warmHost.inert,true);
+ const plane=root.querySelector(".fm-gallery-touch-plane"),stage=root.querySelector(".fm-gallery-stage");
+ const point=y=>({identifier:4,clientX:190,clientY:y});
+ plane.fire("touchstart",{touches:[point(510)],cancelable:true});
+ plane.fire("touchmove",{touches:[point(300)],cancelable:true});assert.equal(stage.scrollTop,210);
+ assert.equal(root.querySelector(".fm-direct-live-host").style.transform,"translate3d(0,-210px,0)");
+ plane.fire("touchend",{changedTouches:[point(300)],cancelable:true});
+ assert.equal(stage.scrollTop,210);await new Promise(r=>setTimeout(r,80));assert.ok(stage.scrollTop>210&&stage.scrollTop<stage.clientHeight);
+ assert.equal(root.querySelector(".fm-direct-live-host").querySelector("iframe"),first);
+ await new Promise(r=>setTimeout(r,320));assert.equal(stage.scrollTop,stage.clientHeight);
+ const adopted=root.querySelector(".fm-gallery-warm-active");assert.equal(adopted,warmHost);assert.equal(adopted.parent,warmParent);assert.equal(adopted.querySelector("iframe"),warm);assert.equal(warm.getAttribute("src"),src);
+ assert.equal(x.mountCalls.filter(s=>s===items[1].url).length,2); // original wall + single prewarm, no activation reload
+ assert.equal(warmHost.inert,false);assert.equal(dialog.getAttribute("data-fm-prewarmed-active"),"true");
+ assert.equal(root.querySelector(".fm-gallery-touch-plane").getAttribute("data-mode"),"ready");
+ assert.equal(root.querySelector(".fm-gallery-prewarm").getAttribute("data-fm-warm-index"),"2");assert.equal(root.querySelectorAll("iframe").length,2);
+ // A real subsequent provider tap leaves its warmed document intact and re-enables all-area swipe.
+ x.doc.activeElement=warm;x.win.fire("blur");await new Promise(r=>setTimeout(r,760));assert.equal(root.querySelector(".fm-gallery-touch-plane").getAttribute("data-mode"),"scroll");
+ assert.equal(root.querySelector(".fm-gallery-warm-active").querySelector("iframe"),warm);
+ x.consent(false);assert.equal(root.querySelectorAll("iframe").length,0);assert.equal(root.querySelector(".fm-gallery-touch-plane"),null);assert.equal(dialog.getAttribute("data-fm-prewarmed-active"),null);
+});
+
+test("Motion 3 consent revocation during settle cancels animation and adjacent loading",async()=>{
+ const x=fake("#/gallery","",v10Items,null,v10Registry([]),"v12-embed&fm-gallery-max=1&fm-gallery-one-tap=1&fm-gallery-swipe=3",embedFixture(v10Items.map(embedRecord)));
+ await x.settle();x.consent(true);const root=x.doc.root;root.querySelector(".fm-gallery-tile").querySelector("button").fire("click");
+ const plane=root.querySelector(".fm-gallery-touch-plane"),stage=root.querySelector(".fm-gallery-stage");
+ const p=y=>({identifier:2,clientX:20,clientY:y});
+ plane.fire("touchstart",{touches:[p(500)],cancelable:true});plane.fire("touchmove",{touches:[p(200)],cancelable:true});plane.fire("touchend",{changedTouches:[p(200)],cancelable:true});
+ x.consent(false);await new Promise(r=>setTimeout(r,320));
+ assert.equal(root.querySelectorAll("iframe").length,0);assert.equal(root.querySelector(".fm-gallery-touch-plane"),null);assert.equal(stage.style.scrollSnapType,"");
+});
+
+test("Motion 3 retains silent native autoplay for the next exact authorized source, with no Instagram prewarm",async()=>{
+ const entries=[v10Entry,{...v10Entry,id:v10Items[1].id,source_url:v10Items[1].url,stream_url:"https://media.example.test/second.mp4"}];
+ const x=fake("#/gallery","",v10Items,null,v10Registry(entries),"v12-embed&fm-gallery-max=1&fm-gallery-one-tap=1&fm-gallery-swipe=3",embedFixture([]));
+ await x.settle();x.consent(true);const root=x.doc.root;root.querySelector(".fm-gallery-tile").querySelector("button").fire("click");
+ const stage=root.querySelector(".fm-gallery-stage"),video=root.querySelector("video");assert.ok(video);assert.equal(video.muted,true);assert.equal(video.paused,false);
+ stage.scrollTop=stage.clientHeight;stage.fire("scroll");await new Promise(r=>setTimeout(r,25));
+ assert.equal(root.querySelector("video"),video);assert.equal(video.getAttribute("src"),entries[1].stream_url);assert.equal(video.muted,true);assert.equal(video.paused,false);
+ assert.equal(root.querySelectorAll("iframe").length,0);
+});

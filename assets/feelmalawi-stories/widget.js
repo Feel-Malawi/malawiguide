@@ -422,7 +422,8 @@
     const directTapTrial=maxTrial&&new URL(win.location.href).searchParams.get("fm-gallery-direct-tap")==="1";
     const directTapWall=maxTrial&&!directTapTrial&&new URL(win.location.href).searchParams.get("fm-gallery-one-tap")==="1";
     const swipeMode=new URL(win.location.href).searchParams.get("fm-gallery-swipe");
-    const touchSwipe=directTapWall&&swipeMode==="2";
+    const smoothSwipe=directTapWall&&swipeMode==="3";
+    const touchSwipe=directTapWall&&(swipeMode==="2"||smoothSwipe);
     const swipeTrial=directTapWall&&(swipeMode==="1"||touchSwipe);
     const compactQA=compactMode==="qa"||compactMode==="control"||maxMode==="qa";
     const catalogPilot=!standalone&&(hybridCatalog||pilotVersion==="v12"||pilotVersion==="v12-catalog");
@@ -490,6 +491,7 @@
       if(maxTrial)section.setAttribute("data-fm-gallery-max","trial");
       if(swipeTrial)section.setAttribute("data-fm-gallery-swipe","trial");
       if(touchSwipe)section.setAttribute("data-fm-gallery-touch","explicit");
+      if(smoothSwipe)section.setAttribute("data-fm-gallery-motion","inertial");
       const toolbar=node("div");toolbar.className="fm-gallery-toolbar";
       const modes=node("div");modes.className="fm-gallery-modes";modes.setAttribute("role","group");modes.setAttribute("aria-label","Media type");
       const videos=node("button","Videos"),photos=node("button","Photos");
@@ -517,6 +519,7 @@
       consent.addEventListener("click",grantConsent);
       const stream=node("div");stream.className="fm-story-stream fm-gallery-wall";section.append(stream);
       let tapPilot=null,wallTap=null,pendingDirect=null,activeDirect=null,directAnchor=null,directWhole=false;
+      let warmEmbed=null,activeWarm=null,warmDirection=1;const warmFailures=new Set();
       const more=node("button","More videos");more.type="button";more.className="fm-gallery-more";section.append(more);
       const empty=node("p","No videos in this category yet.");empty.className="fm-gallery-empty";empty.hidden=result.length>0;section.append(empty);
       const cards=[];let mode=galleryMode,shown=0,dead=false,current=-1,origin=null,entry=null,scroll=0,generation=0,mounted=false,attempted=false,backPending=false,playerVideo=null,suppressClickUntil=0;
@@ -653,7 +656,10 @@
         if(!scrollPilot||current<0||dead)return;
         // Keep the active provider and gesture surface alive throughout the actual
         // finger-driven scroll. The source is changed only once the finger lifts.
-        if(touchDrag){if(activeDirect&&directAnchor)wallTap?.expand(activeDirect,directAnchor,directWhole);return;}
+        if(touchDrag){
+          if(!mediaAllowed()){clearSwipe();clearWarm();}
+          else{if(!smoothSwipe&&activeDirect&&directAnchor)wallTap?.expand(activeDirect,directAnchor,directWhole);return;}
+        }
         const height=stage.clientHeight;if(!height)return;
         const pos=stage.scrollTop/height;
         const nearest=Math.max(0,Math.min(slides.length-1,Math.round(pos)));
@@ -661,6 +667,7 @@
         current=nearest;count.textContent=(nearest+1)+" / "+native.length;
         if(catalogPilot)syncPosters();
         if(!sufficientlyVisible||!mediaAllowed()){
+          if(!mediaAllowed())clearWarm();
           if(scrollActive!==-1){unload();content.remove();scrollActive=-1;}
           if(!mediaAllowed()&&sufficientlyVisible){slides[nearest].slide.append(content);scrollActive=nearest;updatePlayer();}
           return;
@@ -668,10 +675,57 @@
         if(scrollActive!==nearest){unload();content.remove();slides[nearest].slide.append(content);scrollActive=nearest;}
         updatePlayer();
         if(activeDirect&&directAnchor)wallTap?.expand(activeDirect,directAnchor,directWhole);
+        if(smoothSwipe)warmAdjacent(current+warmDirection);
       }
       function requestScrollUpdate(){if(!scrollFrame)scrollFrame=win.requestAnimationFrame(()=>{scrollFrame=0;scrollUpdate();});}
       if(scrollPilot){stage.addEventListener("scroll",requestScrollUpdate,{passive:true});win.addEventListener("resize",requestScrollUpdate);}
 
+      // Only ONE adjacent paused official embed, only after consent and player
+      // entry. It stays in its own slide from construction through activation:
+      // moving/recreating an iframe loses the already-loaded provider document.
+      function clearWarm(){
+        if(warmEmbed){warmEmbed.host.remove();warmEmbed=null;}
+      }
+      function fitWarm(record){
+        if(!record)return;
+        const {host,frame,item}=record,w=host.clientWidth,h=host.clientHeight;
+        if(!w||!h)return;
+        const z=cinemaZoom(w,h,cinemaLayouts.get(item.id));
+        if(z){
+          host.setAttribute("data-fm-scaled","true");host.setAttribute("data-fm-cinema-focus","true");
+          frame.style.width=z.logicalWidth+"px";frame.style.height=z.logicalHeight+"px";
+          frame.style.transform="translate("+z.x+"px,"+z.y+"px) scale("+z.scale+")";
+        }else if(w<658){
+          const logicalWidth=Math.min(658,w/.75),scale=w/logicalWidth;
+          host.setAttribute("data-fm-scaled","true");
+          frame.style.width=logicalWidth+"px";frame.style.height=h/scale+"px";frame.style.transform="scale("+scale+")";
+        }
+      }
+      function warmAdjacent(index){
+        if(!smoothSwipe||dead||current<0||!autoAllowed()||index<0||index>=slides.length||index===current){clearWarm();return;}
+        const item=native[index],url=!authorized(item)&&containedEmbedUrl(officialEmbed(item));
+        if(!url||warmFailures.has(item.id)){clearWarm();return;}
+        if(warmEmbed?.index===index&&warmEmbed.frame.getAttribute("src")===url)return;
+        clearWarm();
+        const host=node("div");host.className="fm5-ig-host fm-gallery-native fm-gallery-contained fm-gallery-prewarm";
+        host.setAttribute("aria-hidden","true");host.setAttribute("data-fm-warm-index",String(index));host.inert=true;
+        const frame=node("iframe");
+        frame.setAttribute("title","Instagram video player");frame.setAttribute("tabindex","-1");
+        frame.setAttribute("sandbox","allow-scripts allow-same-origin allow-presentation");
+        frame.setAttribute("allow","fullscreen");frame.setAttribute("loading","eager");frame.setAttribute("allowfullscreen","");
+        frame.setAttribute("referrerpolicy","strict-origin-when-cross-origin");
+        const record={index,item,host,frame};warmEmbed=record;
+        frame.addEventListener("error",()=>{if(warmEmbed===record){warmFailures.add(item.id);clearWarm();}},{once:true});
+        host.append(frame);slides[index].slide.append(host);fitWarm(record);
+        frame.setAttribute("src",url);
+      }
+      function takeWarm(item,url){
+        if(!smoothSwipe||warmEmbed?.item!==item||warmEmbed.frame.getAttribute("src")!==url)return null;
+        const record=warmEmbed;warmEmbed=null;activeWarm=record;
+        record.host.classList.remove("fm-gallery-prewarm");record.host.classList.add("fm-gallery-warm-active");
+        record.host.removeAttribute("aria-hidden");record.host.inert=false;record.frame.removeAttribute("tabindex");
+        dialog.setAttribute("data-fm-prewarmed-active","true");return record;
+      }
       function fitCompactFrame(host,frame,item){
         if(!compactTrial)return;
         // The focus view is a reversible, user-selected enlargement of the
@@ -727,16 +781,17 @@
       function installTouchPlane(){
         if(!touchSwipe)return null;
         const layer=node("div");layer.className="fm-gallery-touch-plane";layer.setAttribute("aria-hidden","true");
+        if(smoothSwipe&&cinemaLayouts.has(native[current]?.id))layer.setAttribute("data-fm-measured","true");
         for(const edge of ["top","bottom","left","right","center"]){
           const part=node("span");part.className="fm-gallery-touch-part fm-gallery-touch-"+edge;layer.append(part);
         }
         // Retained One Tap uses a nonmodal dialog with a fixed sibling iframe.
         // Ordinary opens use a modal in the top layer; keep the plane inside it.
         (dialog.getAttribute("aria-modal")==="false"?section:dialog).append(layer);
-        let drag=null;
+        let drag=null,settling=null,animation=0;
         const start=(x,y,id,kind)=>{
-          if(current<0||drag||layer.getAttribute("data-mode")==="controls"||!stage.clientHeight)return false;
-          drag={x,y,id,kind,index:current,top:stage.scrollTop||current*stage.clientHeight,lastY:y,snap:stage.style.scrollSnapType||"",moved:false};
+          if(current<0||drag||settling||layer.getAttribute("data-mode")==="controls"||!stage.clientHeight)return false;
+          drag={x,y,id,kind,index:current,top:stage.scrollTop||current*stage.clientHeight,lastY:y,height:stage.clientHeight,snap:stage.style.scrollSnapType||"",moved:false};
           touchDrag=drag;stage.style.scrollSnapType="none";return true;
         };
         function move(x,y){
@@ -744,24 +799,48 @@
           const dx=x-drag.x,dy=y-drag.y;drag.lastY=y;
           if(!drag.moved&&(Math.abs(dy)<8||Math.abs(dy)<=Math.abs(dx)))return;
           drag.moved=true;
-          const h=stage.clientHeight,max=(slides.length-1)*h;
+          const h=drag.height,max=(slides.length-1)*h;
           const to=Math.max(0,Math.min(max,drag.top+Math.max(-h,Math.min(h,-dy))));
+          if(smoothSwipe&&Math.abs(dy)>18){
+            const direction=dy<0?1:-1;
+            if(warmDirection!==direction){warmDirection=direction;warmAdjacent(drag.index+direction);}
+          }
+          paintScroll(drag,to);
+        }
+        function paintScroll(d,to){
           stage.scrollTop=to;
-          // Real, continuously updated scrollTop; not a carousel item switch.
-          if(activeDirect&&directAnchor)wallTap?.expand(activeDirect,directAnchor,directWhole);
+          // Move the fixed retained frame on the compositor instead of reading
+          // its anchor and resizing the iframe every time a finger moves.
+          if(activeDirect&&directAnchor){
+            if(smoothSwipe)activeDirect.host.style.transform="translate3d(0,"+(d.top-to)+"px,0)";
+            else wallTap?.expand(activeDirect,directAnchor,directWhole);
+          }
         }
         function end(y,cancelled=false){
           if(!drag)return;
-          const d=drag;drag=null;touchDrag=null;
+          const d=drag;drag=null;
           const dy=y-d.y;
-          const advance=!cancelled&&d.moved&&Math.abs(dy)>=Math.min(50,stage.clientHeight*.09);
+          const advance=!cancelled&&d.moved&&Math.abs(dy)>=Math.min(smoothSwipe?42:50,d.height*.09);
           const target=Math.max(0,Math.min(slides.length-1,d.index+(advance?(dy<0?1:-1):0)));
-          // Land at an exact snap boundary BEFORE re-enabling WebKit snap.
-          // This avoids Safari's occasional snap back to the original slide.
-          stage.scrollTo({top:target*stage.clientHeight,behavior:"auto"});
-          stage.style.scrollSnapType=d.snap;
-          if(activeDirect&&directAnchor)wallTap?.expand(activeDirect,directAnchor,directWhole);
-          requestScrollUpdate();
+          const destination=target*stage.clientHeight;
+          const finish=()=>{
+            settling=null;animation=0;touchDrag=null;
+            stage.scrollTo({top:destination,behavior:"auto"});stage.style.scrollSnapType=d.snap;
+            if(activeDirect&&directAnchor){activeDirect.host.style.transform="";wallTap?.expand(activeDirect,directAnchor,directWhole);}
+            requestScrollUpdate();
+          };
+          const from=stage.scrollTop,distance=destination-from;
+          if(!smoothSwipe||Math.abs(distance)<1||win.matchMedia?.("(prefers-reduced-motion: reduce)").matches){finish();return;}
+          // Ease out from the actual finger position; no jump or source reload
+          // until snap is complete. Keep the same touch surface during settle.
+          settling=d;const started=Date.now(),duration=Math.max(130,Math.min(280,110+Math.abs(distance)/d.height*190));
+          const animate=()=>{
+            if(settling!==d)return;
+            const t=Math.min(1,(Date.now()-started)/duration),eased=1-Math.pow(1-t,3);
+            paintScroll(d,from+distance*eased);
+            if(t<1)animation=win.requestAnimationFrame(animate);else finish();
+          };
+          animation=win.requestAnimationFrame(animate);
         }
         function touchPoint(list,id){return Array.from(list||[]).find(t=>t.identifier===id);}
         layer.addEventListener("touchstart",e=>{
@@ -789,7 +868,9 @@
         layer.addEventListener("pointercancel",()=>{if(drag?.kind==="mouse")end(drag.lastY,true);});
         layer.addEventListener("wheel",scrollVideo,{passive:false});
         return {set(mode){layer.setAttribute("data-mode",mode);},destroy(){
-          if(drag){stage.style.scrollSnapType=drag.snap;drag=null;touchDrag=null;}
+          if(animation)win.cancelAnimationFrame(animation);
+          if(drag||settling){stage.style.scrollSnapType=(drag||settling).snap;drag=null;settling=null;touchDrag=null;}
+          if(smoothSwipe&&activeDirect)activeDirect.host.style.transform="";
           layer.remove();
         }};
       }
@@ -844,6 +925,7 @@
       }
       function unload(){
         clearSwipe();
+        if(activeWarm){activeWarm.host.remove();activeWarm=null;dialog.removeAttribute("data-fm-prewarmed-active");}
         generation++;mounted=false;attempted=false;attemptedKey=null;
         if(embedTimer)win.clearTimeout(embedTimer);embedTimer=0;
         if(compactCleanup){compactCleanup();compactCleanup=null;}
@@ -862,6 +944,7 @@
         prev.disabled=current===0;next.disabled=current===native.length-1;
         allow.hidden=permitted||document.hidden;
         if(!permitted){
+          clearWarm();
           if(pendingDirect){wallTap?.release(pendingDirect);pendingDirect=null;}
           if(mounted||attempted)unload();
           status.hidden=false;status.textContent=document.hidden?"Video paused":"Enable external media to watch here.";
@@ -915,21 +998,23 @@
                   // permission. Do not mask controls or simulate Play.
                   const frameUrl=containedEmbedUrl(embedUrl);
                   if(!frameUrl){failed();return;}
-                  const host=node("div");host.className="fm5-ig-host fm-gallery-native fm-gallery-contained";
-                  const frame=node("iframe");
-                  frame.setAttribute("title","Instagram video player");
-                  frame.setAttribute("sandbox","allow-scripts allow-same-origin allow-presentation");
-                  frame.setAttribute("allow",trialAllowed?"autoplay; fullscreen":"fullscreen");
-                  frame.setAttribute("loading","eager");
-                  frame.setAttribute("allowfullscreen","");
-                  frame.setAttribute("referrerpolicy","strict-origin-when-cross-origin");
+                  const prewarmed=takeWarm(item,frameUrl);
+                  const host=prewarmed?.host||node("div");host.classList.add("fm5-ig-host");host.classList.add("fm-gallery-native");host.classList.add("fm-gallery-contained");
+                  const frame=prewarmed?.frame||node("iframe");
                   frame.addEventListener("error",failed,{once:true});
-                  frame.setAttribute("src",frameUrl);
-                  host.append(frame);slot.append(host);
+                  if(!prewarmed){
+                    frame.setAttribute("title","Instagram video player");
+                    frame.setAttribute("sandbox","allow-scripts allow-same-origin allow-presentation");
+                    frame.setAttribute("allow",trialAllowed?"autoplay; fullscreen":"fullscreen");
+                    frame.setAttribute("loading","eager");
+                    frame.setAttribute("allowfullscreen","");
+                    frame.setAttribute("referrerpolicy","strict-origin-when-cross-origin");
+                    frame.setAttribute("src",frameUrl);host.append(frame);slot.append(host);
+                  }
                   fitCompactFrame(host,frame,item);
                   installSwipe(host,frame);
                   if(serial!==generation)return;
-                  embedTimer=win.setTimeout(()=>{embedTimer=0;if(serial===generation&&!slot.querySelector("iframe"))failed();},15000);
+                  embedTimer=win.setTimeout(()=>{embedTimer=0;if(serial===generation&&!slot.querySelector("iframe")&&!activeWarm?.frame)failed();},15000);
                 }catch(e){failed();}
               };
               const playHere=node("button","Open Instagram player");playHere.type="button";playHere.className="fm-gallery-v11-embed-button";
@@ -1025,12 +1110,12 @@
       }
       function choose(n){
         if(current<0||n<0||n>=native.length||n===current)return;
-        if(scrollPilot){stage.scrollTo({top:n*stage.clientHeight,behavior:autoAllowed()?"smooth":"auto"});return;}
+        if(scrollPilot){if(smoothSwipe){warmDirection=n>current?1:-1;warmAdjacent(n);}stage.scrollTo({top:n*stage.clientHeight,behavior:autoAllowed()?"smooth":"auto"});return;}
         unload();current=n;content.scrollTop=0;updatePlayer();
       }
       function closeNow(restore=true){
         if(current<0)return;
-        stopCatalogChecks();
+        stopCatalogChecks();clearWarm();
         current=-1;entry=null;if(pendingDirect){wallTap?.release(pendingDirect);pendingDirect=null;}unload();
         if(scrollPilot){if(scrollFrame)win.cancelAnimationFrame(scrollFrame);scrollFrame=0;scrollActive=-1;content.remove();if(catalogPilot)syncPosters();else for(const {poster} of slides){poster.removeAttribute("src");poster.hidden=true;}}
         if(dialog.open&&dialog.close)dialog.close();else dialog.removeAttribute("open");
@@ -1081,7 +1166,7 @@
         tapPilot?.stop();wallTap?.stop(retained);
         if(hybridCatalog&&!retained)rankWhenClosed();
         current=native.indexOf(item);if(current<0){if(retained)wallTap?.release(retained);return;}
-        pendingDirect=retained;
+        pendingDirect=retained;warmDirection=1;
         wheelLast=0;wheelDelta=0;wheelTimer=0;origin=cards.find(c=>c.item===item)?.tile||button;scroll=win.scrollY||0;
         entry=registerEntry();
         if(document.body){
