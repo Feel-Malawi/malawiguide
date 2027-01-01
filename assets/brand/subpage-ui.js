@@ -402,7 +402,7 @@ function residualDecisionPanel(root,route,places){
  group.append(nearby);panel.append(group);
  const lead=article.querySelector('.fm-venue-lead');
  if(lead){lead.append(panel);lead.dataset.fmDecisionLayout='true';}
- else{const intro=article.querySelector(':scope > .mg7-article-intro');if(intro)intro.after(panel);else article.prepend(panel);}
+ else{const intro=article.querySelector(':scope > .fm-v3-cinematic, :scope > .mg7-article-intro');if(intro)intro.after(panel);else article.prepend(panel);}
 }
 function residualDestinationPanel(root,route){
  const d=residualDestinationNotes[route],area=root.querySelector('.fm-area-v2:not(.area-golden-macro)');
