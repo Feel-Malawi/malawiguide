@@ -1,375 +1,78 @@
 [
   {
     "i": 1,
-    "route": "#/restaurant/21-grill-on-hannover",
-    "title": "21 Grill on Hannover",
-    "group": "zero_photo_venue",
-    "mode": "source"
+    "route": "#/area/cape-maclear-mangochi",
+    "title": "Cape Maclear & Mangochi.",
+    "group": "locked_hero_ui",
+    "repair": "wrap",
+    "file": null
   },
   {
     "i": 2,
-    "route": "#/restaurant/kumbali-country-lodge-restaurant",
-    "title": "Kumbali Country Lodge Restaurant",
-    "group": "venue_rights_recheck",
-    "mode": "rights"
+    "route": "#/place/misuku-hills",
+    "title": "Misuku Hills.",
+    "group": "other_visual_review",
+    "repair": null,
+    "file": "misuku-sentinel-true-colour-2026-09-17.jpg"
   },
   {
     "i": 3,
-    "route": "#/restaurant/the-thyolo-house-restaurant",
-    "title": "The Thyolo House Restaurant",
-    "group": "zero_photo_venue",
-    "mode": "source"
+    "route": "#/place/dedza-pottery",
+    "title": "Dedza Pottery.",
+    "group": "other_visual_review",
+    "repair": null,
+    "file": "dedza-pottery-coffee-service-2009-cc-by-3.jpg"
   },
   {
     "i": 4,
-    "route": "#/restaurant/ryalls-restaurant",
-    "title": "Ryalls Restaurant",
-    "group": "zero_photo_venue",
-    "mode": "source"
+    "route": "#/place/mwabvi-wildlife-reserve",
+    "title": "Mwabvi Wildlife Reserve.",
+    "group": "other_visual_review",
+    "repair": null,
+    "file": "mwabvi-forest-2018-kakna-cc-by-sa.jpg"
   },
   {
     "i": 5,
-    "route": "#/restaurant/ama-khofi",
-    "title": "Ama Khofi",
-    "group": "zero_photo_venue",
-    "mode": "source"
+    "route": "#/place/livingstonia",
+    "title": "Livingstonia & Chitimba.",
+    "group": "locked_hero_ui",
+    "repair": "contrast",
+    "file": null
   },
   {
     "i": 6,
-    "route": "#/restaurant/kips-mangochi",
-    "title": "Kips Mangochi",
-    "group": "zero_photo_venue",
-    "mode": "source"
+    "route": "#/place/satemwa-thyolo-tea-estates",
+    "title": "Thyolo & Satemwa.",
+    "group": "locked_hero_ui",
+    "repair": "contrast",
+    "file": null
   },
   {
     "i": 7,
-    "route": "#/restaurant/orchid-caf-restaurant",
-    "title": "Orchid Café & Restaurant",
-    "group": "zero_photo_venue",
-    "mode": "source"
+    "route": "#/top10/stay/malawi",
+    "title": "Top 10 Places to Stay in Malawi",
+    "group": "locked_hero_ui",
+    "repair": null,
+    "file": null
   },
   {
     "i": 8,
-    "route": "#/place/makuzi-beach-lodge",
-    "title": "Makuzi Beach Lodge",
-    "group": "archival_venue",
-    "mode": "archive",
-    "file": "assets/images/quality-first/gm-v3-7997007525.webp"
+    "route": "#/top10/eat/malawi",
+    "title": "Top 10 Places to Eat in Malawi",
+    "group": "locked_hero_ui",
+    "repair": null,
+    "file": null
   },
   {
     "i": 9,
-    "route": "#/place/butterfly-space",
-    "title": "Butterfly Space",
-    "group": "contextual_venue",
-    "mode": "context",
-    "file": "assets/images/optimized-v1/1085d04660533cd8e2763c4538c9173798b2aba07fe0c7c6810730fedf418791-2400.webp"
-  },
-  {
-    "i": 10,
-    "route": "#/place/mayoka-village",
-    "title": "Mayoka Village",
-    "group": "contextual_venue",
-    "mode": "context",
-    "file": "assets/images/quality-first/area-v4-nkhata-bay-6f104e5004.webp"
-  },
-  {
-    "i": 11,
-    "route": "#/place/mango-drift",
-    "title": "Mango Drift",
-    "group": "contextual_venue",
-    "mode": "context",
-    "file": "assets/images/quality-first/likoma-fishermen-gju-2400-85ab6ce33a.webp"
-  },
-  {
-    "i": 12,
-    "route": "#/place/jb-shoreline-villa",
-    "title": "JB Shoreline Villa",
-    "group": "zero_photo_venue",
-    "mode": "source"
-  },
-  {
-    "i": 13,
-    "route": "#/place/luwawa-forest-lodge",
-    "title": "Luwawa Forest Lodge",
-    "group": "contextual_venue",
-    "mode": "context"
-  },
-  {
-    "i": 14,
-    "route": "#/place/lakeshore-romantic-bungalow",
-    "title": "Lakeshore Romantic Bungalow",
-    "group": "zero_photo_venue",
-    "mode": "source"
-  },
-  {
-    "i": 15,
-    "route": "#/place/ulisa-bay-lodge",
-    "title": "Ulisa Bay Lodge",
-    "group": "contextual_venue",
-    "mode": "context",
-    "file": "assets/images/quality-first/likoma-chiponde-fffriendly.webp"
-  },
-  {
-    "i": 16,
-    "route": "#/place/kande-beach",
-    "title": "Kande Beach",
-    "group": "contextual_venue",
-    "mode": "context",
-    "file": "assets/images/quality-first/gm-v3-kande-beach.webp"
-  },
-  {
-    "i": 17,
-    "route": "#/place/njaya-lodge",
-    "title": "Njaya Lodge",
-    "group": "contextual_venue",
-    "mode": "context"
-  },
-  {
-    "i": 18,
-    "route": "#/place/chelinda-camp",
-    "title": "Chelinda Camp",
-    "group": "archival_venue",
-    "mode": "archive",
-    "file": "assets/images/quality-first/gm-v5-chelinda-campground.webp"
-  },
-  {
-    "i": 19,
-    "route": "#/place/safari-beach-lodge",
-    "title": "Safari Beach Lodge",
-    "group": "contextual_venue",
-    "mode": "context",
-    "file": "assets/images/quality-first/senga-bay-football-timon-zingg-cd1fa11b.webp"
-  },
-  {
-    "i": 20,
-    "route": "#/place/wheelhouse-marina",
-    "title": "Wheelhouse Marina",
-    "group": "contextual_venue",
-    "mode": "context",
-    "file": "assets/images/quality-first/area-v4-senga-bay-e07fb0aa5f.webp"
-  },
-  {
-    "i": 21,
-    "route": "#/place/kumbali-country-lodge",
-    "title": "Kumbali Country Lodge",
-    "group": "venue_rights_recheck",
-    "mode": "rights"
-  },
-  {
-    "i": 22,
-    "route": "#/place/latitude-13",
-    "title": "Latitude 13",
-    "group": "zero_photo_venue",
-    "mode": "source"
-  },
-  {
-    "i": 23,
-    "route": "#/place/kachenga-bush-camp",
-    "title": "Kachenga Bush Camp",
-    "group": "contextual_venue",
-    "mode": "context",
-    "file": "assets/images/quality-first/macro-v14-41bd7384db7b2c.webp"
-  },
-  {
-    "i": 24,
-    "route": "#/place/bua-river-lodge",
-    "title": "Bua River Lodge",
-    "group": "contextual_venue",
-    "mode": "context",
-    "file": "assets/images/quality-first/gm-v5-bua-river.webp"
-  },
-  {
-    "i": 25,
-    "route": "#/place/rafiki-safari-camp",
-    "title": "Rafiki Safari Camp",
-    "group": "contextual_venue",
-    "mode": "context"
-  },
-  {
-    "i": 26,
-    "route": "#/place/kumbali-lake-retreat",
-    "title": "Kumbali Lake Retreat",
-    "group": "contextual_venue",
-    "mode": "context"
-  },
-  {
-    "i": 27,
-    "route": "#/place/sunbird-livingstonia-beach",
-    "title": "Sunbird Livingstonia Beach",
-    "group": "archival_venue",
-    "mode": "archive",
-    "file": "assets/images/quality-first/gm-v3-livingstonia-a.webp"
-  },
-  {
-    "i": 28,
-    "route": "#/place/africa-house-malawi",
-    "title": "Africa House Malawi",
-    "group": "venue_rights_recheck",
-    "mode": "rights"
-  },
-  {
-    "i": 29,
-    "route": "#/place/kuwona-cottage",
-    "title": "Kuwona Cottage",
-    "group": "contextual_venue",
-    "mode": "context"
-  },
-  {
-    "i": 30,
-    "route": "#/place/dzalanyama-forest-lodge",
-    "title": "Dzalanyama Forest Lodge",
-    "group": "contextual_venue",
-    "mode": "context",
-    "file": "assets/images/quality-first/gm-v5-dzalanyama-skipper.webp"
-  },
-  {
-    "i": 31,
-    "route": "#/place/thawale-lodge",
-    "title": "Thawale Lodge",
-    "group": "contextual_venue",
-    "mode": "context",
-    "file": "assets/images/quality-first/macro-v21-93f10eed9ecc9e.webp"
-  },
-  {
-    "i": 32,
-    "route": "#/place/chawani-bungalow",
-    "title": "Chawani Bungalow",
-    "group": "contextual_venue",
-    "mode": "context",
-    "file": "assets/images/quality-first/macro-v16-9ed83510d0090d.webp"
-  },
-  {
-    "i": 33,
-    "route": "#/place/sunbird-nkopola",
-    "title": "Sunbird Nkopola",
-    "group": "contextual_venue",
-    "mode": "context"
-  },
-  {
-    "i": 34,
-    "route": "#/place/the-bay-cottage",
-    "title": "The Bay Cottage",
-    "group": "contextual_venue",
-    "mode": "context",
-    "file": "assets/images/quality-first/area-v4-cape-maclear-708452f2a0.webp"
-  },
-  {
-    "i": 35,
-    "route": "#/place/escapes",
-    "title": "Escapes",
-    "group": "contextual_venue",
-    "mode": "context",
-    "file": "assets/images/quality-first/macro-v22-c593192b39d55c.webp"
-  },
-  {
-    "i": 36,
-    "route": "#/place/sunbird-ku-chawe",
-    "title": "Sunbird Ku Chawe",
-    "group": "archival_venue",
-    "mode": "archive",
-    "file": "assets/images/quality-first/gm-v3-ku-chawe-archive.webp"
-  },
-  {
-    "i": 37,
-    "route": "#/place/protea-hotel-blantyre-ryalls",
-    "title": "Protea Hotel Blantyre Ryalls",
-    "group": "archival_venue",
-    "mode": "archive",
-    "file": "assets/images/quality-first/gm-v3-ryalls-archive.webp"
-  },
-  {
-    "i": 38,
-    "route": "#/place/the-cabana",
-    "title": "The Cabana",
-    "group": "contextual_venue",
-    "mode": "context"
-  },
-  {
-    "i": 39,
-    "route": "#/place/norman-carr-cottage",
-    "title": "Norman Carr Cottage",
-    "group": "zero_photo_venue",
-    "mode": "source"
-  },
-  {
-    "i": 40,
-    "route": "#/place/mvuu-camp",
-    "title": "Mvuu Camp",
-    "group": "archival_venue",
-    "protected": true,
-    "existingHero": "Mvuu_Camp_Reception_",
-    "archiveTitle": "2014"
-  },
-  {
-    "i": 41,
-    "route": "#/place/africawildtruck-camp-lodge",
-    "title": "AfricaWildTruck Camp & Lodge",
-    "group": "contextual_venue",
-    "mode": "context",
-    "file": "assets/images/quality-first/macro-v23-878abafb6b0cac.webp"
-  },
-  {
-    "i": 42,
-    "route": "#/place/kara-o-mula-country-lodge",
-    "title": "Kara O’Mula Country Lodge",
-    "group": "contextual_venue",
-    "mode": "context",
-    "file": "assets/images/quality-first/macro-v23-2a4e0785abb01b.webp"
-  },
-  {
-    "i": 43,
-    "route": "#/place/zua-safari-lodge",
-    "title": "Zua Safari Lodge",
-    "group": "contextual_venue",
-    "mode": "context",
-    "file": "assets/images/quality-first/macro-v21-101d5d0167d702.webp"
-  },
-  {
-    "i": 44,
-    "route": "#/place/hill-springs-lodge",
-    "title": "Hill Springs Lodge",
-    "group": "contextual_venue",
-    "mode": "context",
-    "file": "assets/images/quality-first/macro-v28-14bf4cee9a0a5c.webp"
-  },
-  {
-    "i": 45,
-    "route": "#/place/thangadzi-lodge",
-    "title": "Thangadzi Lodge",
-    "group": "venue_rights_recheck",
-    "mode": "rights"
-  },
-  {
-    "i": 46,
     "route": "#/place/likoma-island",
     "title": "Likoma",
     "protected": true
   },
   {
-    "i": 47,
+    "i": 10,
     "route": "",
-    "title": "Malawi",
+    "title": "Home",
     "protected": true
-  },
-  {
-    "i": 48,
-    "route": "#/place/elephant-marsh",
-    "title": "Elephant Marsh",
-    "protected": true,
-    "previousFile": "elephant-marsh-2024-canoe-cc-by-4.webp"
-  },
-  {
-    "i": 49,
-    "route": "#/place/mwabvi-wildlife-reserve",
-    "title": "Mwabvi Wildlife Reserve",
-    "protected": true,
-    "previousFile": "mwabvi-forest-2018-kakna-cc-by-sa.jpg"
-  },
-  {
-    "i": 50,
-    "route": "#/place/dedza-pottery",
-    "title": "Dedza Pottery",
-    "protected": true,
-    "previousFile": "dedza-pottery-coffee-service-2009-cc-by-3.jpg"
   }
 ]
