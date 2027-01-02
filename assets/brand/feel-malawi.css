@@ -72,3 +72,11 @@ html body #app .mg71-film-shade{background-image:none!important}
 html body #app :is(.mg7-destination-link,.mg7-reason-link,.area-inline-gallery+h3,.likoma-selected-figure .credit){
   background-image:none!important;
 }
+
+/* Owner request — subtle text-only shadow on photographic gallery headings.
+   No image overlays, solid colour, layout or credit changes. */
+html body #app :is(.mg7-destination-link,.mg7-reason-link,.v5tile .tile-content) :is(h2,h3),
+html body #app :is(.area-tile-visual h3,.area-inline-gallery+h3,.fm-mosaic-title),
+html body[data-fm-static] :is(.mg7-destination-link h3,.area-tile-visual h3,.area-inline-gallery+h3,.fm-mosaic-title){
+  text-shadow:0 1px 5px rgba(0,0,0,.50)!important;
+}
