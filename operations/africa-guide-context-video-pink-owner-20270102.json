@@ -1,0 +1,47 @@
+{
+  "event_id": "africa-guide-context-video-pink-owner-20270102",
+  "project_id": "africa-guide",
+  "event_type": "DECISION_RECORDED",
+  "occurred_at": "2027-01-02T12:27:19.239Z",
+  "actor": "Manfredi (owner directive; recorded by project operator)",
+  "source": {
+    "kind": "PROJECT_CHAT",
+    "ref": "SIDE. Africa guide / 2 January 2027 / Photo UI / owner follow-up with iPhone screenshot"
+  },
+  "idempotency_key": "africa-guide-context-video-pink-owner-20270102",
+  "state_after": "OWNER_APPROVED_SCOPE",
+  "evidence_refs": [
+    "Owner: Il titolo payoff deve essere uguale come font e come scrittura e come tutto a Where will you go first? Con il pattern dietro in rosa. E poi le immaginine del play non tornano. Ovviamente questo va fatto non solo in home page ma in tutte le sezioni dove c'è questa sezione",
+    "iPhone screenshot Library: libfile_c5c447aafaf88191ae887424b8693cff",
+    "Prior contextual video publication: https://github.com/Feel-Malawi/malawiguide/commit/b5ff69fbbb7ba50cc21400b845a415be5f6e55d2"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue / feelmalawi@gmail.com",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "Shared contextual Videos widget; not the Gallery GOLD MASTER"
+  },
+  "detail": {
+    "decision_contract": {
+      "project_id": "africa-guide",
+      "subject": "context-video-heading-play-controls",
+      "approval": "OWNER_APPROVED",
+      "required_configuration": {
+        "repository": "Feel-Malawi/malawiguide",
+        "budget": "EUR 0",
+        "scope": "Match Where will you go first? typography and pink pattern; fix inconsistent Play appearance in every contextual video feed",
+        "gold_master": "unchanged",
+        "delivery": "Existing widget and GitHub Pages"
+      },
+      "forbidden_required_components": [
+        "paid service",
+        "new scheduler",
+        "force push",
+        "gallery master changes",
+        "gate bypass"
+      ]
+    },
+    "implementation_choice": "Use actual reference typography and exact brand pattern geometry recoloured pink on motion; contextual tile uses a consistent site-owned Play cue to open original provider player rather than displaying varied native iframe controls in the thumbnail wall. Preview-only tiles indicate external/source availability honestly. The Gallery GOLD MASTER remains unchanged."
+  }
+}
