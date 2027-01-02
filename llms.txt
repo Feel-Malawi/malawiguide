@@ -1,0 +1,30 @@
+# Feel Malawi
+
+> Independent editorial travel and reference guide to Malawi. Not an official tourism authority. Published information is source-linked; Thandiwe Kaira is a fictional AI-assisted editorial persona, not a witness of events.
+
+## Guide
+- [Discover Malawi](https://feelmalawi.com/guide/discover/)
+- [Lake Malawi](https://feelmalawi.com/guide/discover/lake/)
+- [Safari and wildlife](https://feelmalawi.com/guide/discover/safari/)
+- [Mountains and forests](https://feelmalawi.com/guide/discover/mountains/)
+- [Culture](https://feelmalawi.com/guide/discover/culture/)
+- [Gems and geology](https://feelmalawi.com/gems-geology/)
+- [Where to stay](https://feelmalawi.com/guide/stays/)
+- [Travel itineraries](https://feelmalawi.com/guide/itineraries/)
+- [Journal](https://feelmalawi.com/journal/)
+- [Travel essentials](https://feelmalawi.com/guide/essentials/)
+- [All guide pages](https://feelmalawi.com/guide/sitemap/)
+- [Editorial policy](https://feelmalawi.com/editorial-policy/)
+- [XML sitemap](https://feelmalawi.com/sitemap.xml)
+- [Published journal feed](https://feelmalawi.com/feed.xml)
+
+## Published journal
+- [A country in rhythm: a short history of Malawian music](https://feelmalawi.com/journal/music-a-country-in-rhythm/)
+- [The instruments that give Malawi its voice](https://feelmalawi.com/journal/music-instruments/)
+- [When music becomes movement: dance and community](https://feelmalawi.com/journal/music-dance-and-community/)
+- [Peter Mawanga: a Malawian sound in motion](https://feelmalawi.com/journal/music-peter-mawanga/)
+- [Beyond the familiar: Malawi's new musical voices](https://feelmalawi.com/journal/music-new-voices/)
+- [Follow the music: a guide to Malawi's festivals](https://feelmalawi.com/journal/music-festival-travel/)
+- [Mulanje beyond the summit: a mountain with a living heritage](https://feelmalawi.com/journal/mulanje-beyond-the-summit-2026-12-04/)
+- [The living world beneath Lake Malawi](https://feelmalawi.com/journal/lake-malawi-living-world-2026-12-04/)
+- [Nyika beyond the view: why the northern highlands matter](https://feelmalawi.com/journal/nyika-beyond-the-view-2026-12-01/)

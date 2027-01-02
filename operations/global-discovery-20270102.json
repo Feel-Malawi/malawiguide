@@ -1,0 +1,1614 @@
+{
+  "version": 1,
+  "project": "africa-guide",
+  "date": "2027-01-02",
+  "scope": "Public canonical discovery registry, no private drafts or source credentials",
+  "sitemap": "https://feelmalawi.com/sitemap.xml",
+  "pages": [
+    {
+      "url": "https://feelmalawi.com/",
+      "title": "Malawi Travel Guide | Feel Malawi",
+      "cluster": "country",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/flora.html",
+      "title": "Flora & Nature | Rooted in Wonder | Feel Malawi Geographic map of eleven botanical regions and destinations Misuku Hills Nyika Nkhotakota Dzalanyama Cape Maclear Mangochi Liwonde Zomba Thyolo Mulanje Nsanje",
+      "cluster": "nature",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/wildlife.html",
+      "title": "Wild by nature | Feel Malawi · Wildlife Atlas",
+      "cluster": "nature",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/taste.html",
+      "title": "Food & Taste | Feel Malawi",
+      "cluster": "food",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/history.html",
+      "title": "Our History — Feel Malawi | History & Heritage Present-day regional geography of Lake Malawi settlements, Mozambique and the Indian Ocean Karonga Nkhotakota Mangochi",
+      "cluster": "culture",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/culture/the-unseen/",
+      "title": "The Unseen Malawi — Photographic edition | Feel Malawi Malawi geography with broad northern, central and southern orientation labels; no ethnic borders",
+      "cluster": "culture",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/deep-time/",
+      "title": "Deep Time — Feel Malawi",
+      "cluster": "nature",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/extraordinary-stories/",
+      "title": "Extraordinary Stories | Feel Malawi Present-day geographic connection of southern Lake Malawi, Lake Malombe and Shire River",
+      "cluster": "editorial",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/culture/masks-art/",
+      "title": "Malawian Masks & Costumes | Feel Malawi",
+      "cluster": "culture",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/journal/",
+      "title": "The Malawi Journal | Feel Malawi",
+      "cluster": "editorial",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/journal/music-a-country-in-rhythm/",
+      "title": "A country in rhythm: a short history of Malawian music | Feel Malawi",
+      "cluster": "editorial",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/journal/music-dance-and-community/",
+      "title": "When music becomes movement: dance and community | Feel Malawi",
+      "cluster": "editorial",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/journal/music-festival-travel/",
+      "title": "Follow the music: a guide to Malawi's festivals | Feel Malawi",
+      "cluster": "editorial",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/journal/music-instruments/",
+      "title": "The instruments that give Malawi its voice | Feel Malawi",
+      "cluster": "editorial",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/journal/music-new-voices/",
+      "title": "Beyond the familiar: Malawi's new musical voices | Feel Malawi",
+      "cluster": "editorial",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/journal/music-peter-mawanga/",
+      "title": "Peter Mawanga: a Malawian sound in motion | Feel Malawi",
+      "cluster": "editorial",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/journal/lake-malawi-living-world-2026-12-04/",
+      "title": "The living world beneath Lake Malawi | Feel Malawi",
+      "cluster": "editorial",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/journal/mulanje-beyond-the-summit-2026-12-04/",
+      "title": "Mulanje beyond the summit: a mountain with a living heritage | Feel Malawi",
+      "cluster": "editorial",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/journal/nyika-beyond-the-view-2026-12-01/",
+      "title": "Nyika beyond the view: why the northern highlands matter | Feel Malawi",
+      "cluster": "editorial",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/editorial-policy/",
+      "title": "Legal and editorial policy | Feel Malawi",
+      "cluster": "guide",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/gems-geology/",
+      "title": "Gems & Geology | Feel Malawi",
+      "cluster": "nature",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/stays/signature/",
+      "title": "Signature Stays | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/stays/",
+      "title": "Where to stay in Malawi — Accommodation guide | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/experiences/",
+      "title": "Follow your curiosity | Feel Malawi",
+      "cluster": "guide",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/discover/",
+      "title": "Malawi destinations and travel guide | Feel Malawi Nyika National Park Vwaza Marsh Wildlife Reserve Livingstonia Karonga Cultural and Museum Centre Nkhata Bay Likoma Island Chintheche Nkhotakota Wildlife Reserve Kasungu National Park Ntchisi Forest Reserve Lilongwe Lilongwe Wildlife Centre Dzalanyama Forest Reserve Senga Bay Chongoni Rock-Art Area Dedza Pottery Mua Mission & Kungoni Cape Maclear Mangochi & Boadzulu Island Liwonde National Park Zomba Plateau Lake Chilwa Blantyre Satemwa & Thyolo tea estates Mount Mulanje Majete Wildlife Reserve Lengwe National Park Mzuzu Chizumulu Island Monkey Bay Conforzi Lake House Conforzi Beach House The Makokola Retreat Sunbird Nkopola Pumulani Lodge Kaya Mawa Mango Drift Mumbo Island Camp Mayoka Village Mvuu Lodge Kumbali Country Lodge The Thyolo House Protea Hotel Blantyre Ryalls Latitude 13 Blue Zebra Island Lodge Makuzi Beach Lodge Sunbird Ku Chawe Zomba Forest Lodge Mgoza Lodge Thawale Lodge Thumbi View Lodge Butterfly Space Njaya Lodge Mushroom Farm Eco-Lodge Domwe Island Adventure Camp Chawani Bungalow Mkulumadzi Lodge Kuthengo Camp Tongole Wilderness Lodge Ntchisi Forest Lodge Chelinda Lodge Ndomo Private House Nkwichi Lodge Huntingdon House 21 Grill on Hannover Ryalls Restaurant Kabula Grill Kumbali Country Lodge Restaurant The Thyolo House Restaurant Mayoka Village Restaurant Kaya Mawa dining Ama Khofi Kips Mangochi",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/films/",
+      "title": "Films from Malawi | Feel Malawi",
+      "cluster": "guide",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/gallery/",
+      "title": "Through the lens | Feel Malawi",
+      "cluster": "guide",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/social/",
+      "title": "The Malawi Social | Feel Malawi",
+      "cluster": "guide",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/music/",
+      "title": "Music from Malawi | Feel Malawi",
+      "cluster": "culture",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/journal/",
+      "title": "Malawi stories and editorial features | Feel Malawi",
+      "cluster": "editorial",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/essentials/",
+      "title": "Know before you go | Feel Malawi",
+      "cluster": "planning",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/attractions/",
+      "title": "Major attractions map | Feel Malawi Nyika National Park Vwaza Marsh Wildlife Reserve Livingstonia Karonga Cultural and Museum Centre Nkhata Bay Likoma Island Chintheche Nkhotakota Wildlife Reserve Kasungu National Park Ntchisi Forest Reserve Lilongwe Lilongwe Wildlife Centre Dzalanyama Forest Reserve Senga Bay Chongoni Rock-Art Area Dedza Pottery Mua Mission & Kungoni Cape Maclear Mangochi & Boadzulu Island Liwonde National Park Zomba Plateau Lake Chilwa Blantyre Satemwa & Thyolo tea estates Mount Mulanje Majete Wildlife Reserve Lengwe National Park Mzuzu Chizumulu Island Monkey Bay Conforzi Lake House Conforzi Beach House The Makokola Retreat Sunbird Nkopola Pumulani Lodge Kaya Mawa Mango Drift Mumbo Island Camp Mayoka Village Mvuu Lodge Kumbali Country Lodge The Thyolo House Protea Hotel Blantyre Ryalls Latitude 13 Blue Zebra Island Lodge Makuzi Beach Lodge Sunbird Ku Chawe Zomba Forest Lodge Mgoza Lodge Thawale Lodge Thumbi View Lodge Butterfly Space Njaya Lodge Mushroom Farm Eco-Lodge Domwe Island Adventure Camp Chawani Bungalow Mkulumadzi Lodge Kuthengo Camp Tongole Wilderness Lodge Ntchisi Forest Lodge Chelinda Lodge Ndomo Private House Nkwichi Lodge Huntingdon House 21 Grill on Hannover Ryalls Restaurant Kabula Grill Kumbali Country Lodge Restaurant The Thyolo House Restaurant Mayoka Village Restaurant Kaya Mawa dining Ama Khofi Kips Mangochi Pure Likoma Ulisa Bay Lodge",
+      "cluster": "guide",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/itineraries/",
+      "title": "Malawi itineraries and suggested journeys | Feel Malawi",
+      "cluster": "planning",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/credits/",
+      "title": "Photography & sources | Feel Malawi",
+      "cluster": "guide",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/sitemap/",
+      "title": "Explore the entire guide | Feel Malawi",
+      "cluster": "guide",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/restaurants/21-grill-on-hannover/",
+      "title": "21 Grill on Hannover, Malawi | Feel Malawi",
+      "cluster": "food",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/restaurants/kabula-grill/",
+      "title": "Kabula Grill, Malawi | Feel Malawi",
+      "cluster": "food",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/restaurants/kumbali-country-lodge-restaurant/",
+      "title": "Kumbali Country Lodge Restaurant, Malawi | Feel Malawi",
+      "cluster": "food",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/restaurants/mayoka-village-restaurant/",
+      "title": "Mayoka Village Restaurant, Malawi | Feel Malawi",
+      "cluster": "food",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/restaurants/the-thyolo-house-restaurant/",
+      "title": "The Thyolo House Restaurant, Malawi | Feel Malawi",
+      "cluster": "food",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/restaurants/ryalls-restaurant/",
+      "title": "Ryalls Restaurant, Malawi | Feel Malawi",
+      "cluster": "food",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/restaurants/ama-khofi/",
+      "title": "Ama Khofi, Malawi | Feel Malawi",
+      "cluster": "food",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/restaurants/kaya-mawa-dining/",
+      "title": "Kaya Mawa dining, Malawi | Feel Malawi",
+      "cluster": "food",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/restaurants/kips-mangochi/",
+      "title": "Kips Mangochi, Malawi | Feel Malawi",
+      "cluster": "food",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/restaurants/orchid-caf-restaurant/",
+      "title": "Orchid Café & Restaurant, Malawi | Feel Malawi",
+      "cluster": "food",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/top10/",
+      "title": "Top 10 things to do and see in Malawi | Feel Malawi",
+      "cluster": "guide",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/discover/lake/",
+      "title": "Lake destinations in Malawi | Feel Malawi Nyika National Park Vwaza Marsh Wildlife Reserve Livingstonia Karonga Cultural and Museum Centre Nkhata Bay Likoma Island Chintheche Nkhotakota Wildlife Reserve Kasungu National Park Ntchisi Forest Reserve Lilongwe Lilongwe Wildlife Centre Dzalanyama Forest Reserve Senga Bay Chongoni Rock-Art Area Dedza Pottery Mua Mission & Kungoni Cape Maclear Mangochi & Boadzulu Island Liwonde National Park Zomba Plateau Lake Chilwa Blantyre Satemwa & Thyolo tea estates Mount Mulanje Majete Wildlife Reserve Lengwe National Park Mzuzu Chizumulu Island Monkey Bay Conforzi Lake House Conforzi Beach House The Makokola Retreat Sunbird Nkopola Pumulani Lodge Kaya Mawa Mango Drift Mumbo Island Camp Mayoka Village Mvuu Lodge Kumbali Country Lodge The Thyolo House Protea Hotel Blantyre Ryalls Latitude 13 Blue Zebra Island Lodge Makuzi Beach Lodge Sunbird Ku Chawe Zomba Forest Lodge Mgoza Lodge Thawale Lodge Thumbi View Lodge Butterfly Space Njaya Lodge Mushroom Farm Eco-Lodge Domwe Island Adventure Camp Chawani Bungalow Mkulumadzi Lodge Kuthengo Camp Tongole Wilderness Lodge Ntchisi Forest Lodge Chelinda Lodge Ndomo Private House Nkwichi Lodge Huntingdon House 21 Grill on Hannover Ryalls Restaurant Kabula Grill Kumbali Country Lodge Restaurant The Thyolo House Restaurant Mayoka Village Restaurant Kaya Mawa dining Ama Khofi Kips Mangochi",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/area/cape-maclear-mangochi/",
+      "title": "Cape Maclear & Mangochi, Malawi | Feel Malawi Cape Maclear Mangochi & Boadzulu Island Monkey Bay Conforzi Lake House Conforzi Beach House The Makokola Retreat Sunbird Nkopola Pumulani Lodge Mumbo Island Camp Mgoza Lodge Thumbi View Lodge Domwe Island Adventure Camp Kips Mangochi",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/discover/safari/",
+      "title": "Safari destinations in Malawi | Feel Malawi Nyika National Park Vwaza Marsh Wildlife Reserve Livingstonia Karonga Cultural and Museum Centre Nkhata Bay Likoma Island Chintheche Nkhotakota Wildlife Reserve Kasungu National Park Ntchisi Forest Reserve Lilongwe Lilongwe Wildlife Centre Dzalanyama Forest Reserve Senga Bay Chongoni Rock-Art Area Dedza Pottery Mua Mission & Kungoni Cape Maclear Mangochi & Boadzulu Island Liwonde National Park Zomba Plateau Lake Chilwa Blantyre Satemwa & Thyolo tea estates Mount Mulanje Majete Wildlife Reserve Lengwe National Park Mzuzu Chizumulu Island Monkey Bay Conforzi Lake House Conforzi Beach House The Makokola Retreat Sunbird Nkopola Pumulani Lodge Kaya Mawa Mango Drift Mumbo Island Camp Mayoka Village Mvuu Lodge Kumbali Country Lodge The Thyolo House Protea Hotel Blantyre Ryalls Latitude 13 Blue Zebra Island Lodge Makuzi Beach Lodge Sunbird Ku Chawe Zomba Forest Lodge Mgoza Lodge Thawale Lodge Thumbi View Lodge Butterfly Space Njaya Lodge Mushroom Farm Eco-Lodge Domwe Island Adventure Camp Chawani Bungalow Mkulumadzi Lodge Kuthengo Camp Tongole Wilderness Lodge Ntchisi Forest Lodge Chelinda Lodge Ndomo Private House Nkwichi Lodge Huntingdon House 21 Grill on Hannover Ryalls Restaurant Kabula Grill Kumbali Country Lodge Restaurant The Thyolo House Restaurant Mayoka Village Restaurant Kaya Mawa dining Ama Khofi Kips Mangochi",
+      "cluster": "nature",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/discover/mountains/",
+      "title": "Mountains destinations in Malawi | Feel Malawi Nyika National Park Vwaza Marsh Wildlife Reserve Livingstonia Karonga Cultural and Museum Centre Nkhata Bay Likoma Island Chintheche Nkhotakota Wildlife Reserve Kasungu National Park Ntchisi Forest Reserve Lilongwe Lilongwe Wildlife Centre Dzalanyama Forest Reserve Senga Bay Chongoni Rock-Art Area Dedza Pottery Mua Mission & Kungoni Cape Maclear Mangochi & Boadzulu Island Liwonde National Park Zomba Plateau Lake Chilwa Blantyre Satemwa & Thyolo tea estates Mount Mulanje Majete Wildlife Reserve Lengwe National Park Mzuzu Chizumulu Island Monkey Bay Conforzi Lake House Conforzi Beach House The Makokola Retreat Sunbird Nkopola Pumulani Lodge Kaya Mawa Mango Drift Mumbo Island Camp Mayoka Village Mvuu Lodge Kumbali Country Lodge The Thyolo House Protea Hotel Blantyre Ryalls Latitude 13 Blue Zebra Island Lodge Makuzi Beach Lodge Sunbird Ku Chawe Zomba Forest Lodge Mgoza Lodge Thawale Lodge Thumbi View Lodge Butterfly Space Njaya Lodge Mushroom Farm Eco-Lodge Domwe Island Adventure Camp Chawani Bungalow Mkulumadzi Lodge Kuthengo Camp Tongole Wilderness Lodge Ntchisi Forest Lodge Chelinda Lodge Ndomo Private House Nkwichi Lodge Huntingdon House 21 Grill on Hannover Ryalls Restaurant Kabula Grill Kumbali Country Lodge Restaurant The Thyolo House Restaurant Mayoka Village Restaurant Kaya Mawa dining Ama Khofi Kips Mangochi",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/discover/tea-coffee/",
+      "title": "Tea & Coffee destinations in Malawi | Feel Malawi Nyika National Park Vwaza Marsh Wildlife Reserve Livingstonia Karonga Cultural and Museum Centre Nkhata Bay Likoma Island Chintheche Nkhotakota Wildlife Reserve Kasungu National Park Ntchisi Forest Reserve Lilongwe Lilongwe Wildlife Centre Dzalanyama Forest Reserve Senga Bay Chongoni Rock-Art Area Dedza Pottery Mua Mission & Kungoni Cape Maclear Mangochi & Boadzulu Island Liwonde National Park Zomba Plateau Lake Chilwa Blantyre Satemwa & Thyolo tea estates Mount Mulanje Majete Wildlife Reserve Lengwe National Park Mzuzu Chizumulu Island Monkey Bay Conforzi Lake House Conforzi Beach House The Makokola Retreat Sunbird Nkopola Pumulani Lodge Kaya Mawa Mango Drift Mumbo Island Camp Mayoka Village Mvuu Lodge Kumbali Country Lodge The Thyolo House Protea Hotel Blantyre Ryalls Latitude 13 Blue Zebra Island Lodge Makuzi Beach Lodge Sunbird Ku Chawe Zomba Forest Lodge Mgoza Lodge Thawale Lodge Thumbi View Lodge Butterfly Space Njaya Lodge Mushroom Farm Eco-Lodge Domwe Island Adventure Camp Chawani Bungalow Mkulumadzi Lodge Kuthengo Camp Tongole Wilderness Lodge Ntchisi Forest Lodge Chelinda Lodge Ndomo Private House Nkwichi Lodge Huntingdon House 21 Grill on Hannover Ryalls Restaurant Kabula Grill Kumbali Country Lodge Restaurant The Thyolo House Restaurant Mayoka Village Restaurant Kaya Mawa dining Ama Khofi Kips Mangochi",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/discover/culture/",
+      "title": "Culture destinations in Malawi | Feel Malawi Nyika National Park Vwaza Marsh Wildlife Reserve Livingstonia Karonga Cultural and Museum Centre Nkhata Bay Likoma Island Chintheche Nkhotakota Wildlife Reserve Kasungu National Park Ntchisi Forest Reserve Lilongwe Lilongwe Wildlife Centre Dzalanyama Forest Reserve Senga Bay Chongoni Rock-Art Area Dedza Pottery Mua Mission & Kungoni Cape Maclear Mangochi & Boadzulu Island Liwonde National Park Zomba Plateau Lake Chilwa Blantyre Satemwa & Thyolo tea estates Mount Mulanje Majete Wildlife Reserve Lengwe National Park Mzuzu Chizumulu Island Monkey Bay Conforzi Lake House Conforzi Beach House The Makokola Retreat Sunbird Nkopola Pumulani Lodge Kaya Mawa Mango Drift Mumbo Island Camp Mayoka Village Mvuu Lodge Kumbali Country Lodge The Thyolo House Protea Hotel Blantyre Ryalls Latitude 13 Blue Zebra Island Lodge Makuzi Beach Lodge Sunbird Ku Chawe Zomba Forest Lodge Mgoza Lodge Thawale Lodge Thumbi View Lodge Butterfly Space Njaya Lodge Mushroom Farm Eco-Lodge Domwe Island Adventure Camp Chawani Bungalow Mkulumadzi Lodge Kuthengo Camp Tongole Wilderness Lodge Ntchisi Forest Lodge Chelinda Lodge Ndomo Private House Nkwichi Lodge Huntingdon House 21 Grill on Hannover Ryalls Restaurant Kabula Grill Kumbali Country Lodge Restaurant The Thyolo House Restaurant Mayoka Village Restaurant Kaya Mawa dining Ama Khofi Kips Mangochi",
+      "cluster": "culture",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/stays/lake/",
+      "title": "Lake & Islands | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/stays/safari/",
+      "title": "Safari | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/stays/private/",
+      "title": "Private Villas | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/stays/highlands/",
+      "title": "Highlands & Forests | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/stays/boutique/",
+      "title": "Boutique Hotels | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/stays/all-stays/",
+      "title": "Malawi accommodation directory | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/itineraries/10/",
+      "title": "10 day Malawi itinerary | Feel Malawi",
+      "cluster": "planning",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/itineraries/14/",
+      "title": "14 day Malawi itinerary | Feel Malawi",
+      "cluster": "planning",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/when-to-go/",
+      "title": "When to visit Malawi | Feel Malawi",
+      "cluster": "guide",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/itineraries/21/",
+      "title": "21 day Malawi itinerary | Feel Malawi",
+      "cluster": "planning",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/food-culture/",
+      "title": "Food, people & living culture | Feel Malawi",
+      "cluster": "culture",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/conservation/",
+      "title": "Wildlife & conservation | Feel Malawi",
+      "cluster": "guide",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/giving-back/",
+      "title": "Leave more thanfootprints | Feel Malawi",
+      "cluster": "guide",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/operators/",
+      "title": "Plan your dream trip | Feel Malawi",
+      "cluster": "guide",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/getting-around/",
+      "title": "Getting around | Feel Malawi Nyika National Park Livingstonia Nkhata Bay Likoma Island Nkhotakota Wildlife Reserve Lilongwe Senga Bay Chongoni Rock-Art Area Cape Maclear Mangochi & Boadzulu Island Liwonde National Park Zomba Plateau Blantyre Mount Mulanje Majete Wildlife Reserve",
+      "cluster": "guide",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/visas/",
+      "title": "Immigration & visas | Feel Malawi",
+      "cluster": "guide",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/etiquette/",
+      "title": "Do’s & don’ts | Feel Malawi",
+      "cluster": "guide",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/health/",
+      "title": "Health, medicines & malaria | Feel Malawi",
+      "cluster": "guide",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/news/",
+      "title": "News from Malawi | Feel Malawi",
+      "cluster": "editorial",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/thandi/",
+      "title": "ThroughThandiwe’s eyes | Feel Malawi",
+      "cluster": "editorial",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/thandi/news/",
+      "title": "Thandiwe Kaira — News | Feel Malawi",
+      "cluster": "editorial",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/thandi/features/",
+      "title": "Thandiwe Kaira — Features | Feel Malawi",
+      "cluster": "editorial",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/thandi/video/",
+      "title": "Thandiwe Kaira — Video | Feel Malawi",
+      "cluster": "editorial",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/curiosities/",
+      "title": "Small stories. Big discoveries | Feel Malawi",
+      "cluster": "guide",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/community/",
+      "title": "Share your Malawi | Feel Malawi",
+      "cluster": "guide",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/chintheche/",
+      "title": "Chintheche, Malawi | Feel Malawi Nkhata Bay Chintheche Mayoka Village Makuzi Beach Lodge Butterfly Space Mayoka Village Restaurant",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/vwaza-marsh-wildlife-reserve/",
+      "title": "Vwaza Marsh Wildlife Reserve, Malawi | Feel Malawi Nyika National Park Vwaza Marsh Wildlife Reserve Mzuzu Chelinda Lodge",
+      "cluster": "nature",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/kaya-mawa/",
+      "title": "Kaya Mawa, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/pure-likoma/",
+      "title": "Pure Likoma, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/karonga-cultural-and-museum-centre/",
+      "title": "Karonga Cultural and Museum Centre, Malawi | Feel Malawi Livingstonia Karonga Cultural and Museum Centre",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/makuzi-beach-lodge/",
+      "title": "Makuzi Beach Lodge, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/mzuzu/",
+      "title": "Mzuzu, Malawi | Feel Malawi Nyika National Park Nkhata Bay Mzuzu",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/viphya-highlands/",
+      "title": "Viphya Highlands, Malawi | Feel Malawi Nkhata Bay Mzuzu",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/chizumulu-island/",
+      "title": "Chizumulu Island, Malawi | Feel Malawi Nkhata Bay Likoma Island Chizumulu Island Kaya Mawa Mango Drift Ndomo Private House Kaya Mawa dining",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/bandawe-mission/",
+      "title": "Bandawe Mission, Malawi | Feel Malawi Livingstonia Nkhata Bay Chintheche",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/chitimba/",
+      "title": "Chitimba, Malawi | Feel Malawi Livingstonia Karonga Cultural and Museum Centre Mushroom Farm Eco-Lodge",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/butterfly-space/",
+      "title": "Butterfly Space, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/mayoka-village/",
+      "title": "Mayoka Village, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/misuku-hills/",
+      "title": "Misuku Hills, Malawi | Feel Malawi Karonga Cultural and Museum Centre Mzuzu",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/mango-drift/",
+      "title": "Mango Drift, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/jb-shoreline-villa/",
+      "title": "JB Shoreline Villa, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/luwawa-forest-lodge/",
+      "title": "Luwawa Forest Lodge, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/mushroom-farm-eco-lodge/",
+      "title": "Mushroom Farm Eco-Lodge, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/chelinda-lodge/",
+      "title": "Chelinda Lodge, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/lakeshore-romantic-bungalow/",
+      "title": "Lakeshore Romantic Bungalow, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/ulisa-bay-lodge/",
+      "title": "Ulisa Bay Lodge, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/ndomo-private-house/",
+      "title": "Ndomo Private House, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/sunbird-chintheche/",
+      "title": "Sunbird Chintheche, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/kande-beach/",
+      "title": "Kande Beach, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/njaya-lodge/",
+      "title": "Njaya Lodge, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/kachere-kastle/",
+      "title": "Kachere Kastle, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/chelinda-camp/",
+      "title": "Chelinda Camp, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/chongoni-rock-art-area/",
+      "title": "Chongoni Rock-Art Area, Malawi | Feel Malawi Chongoni Rock-Art Area Dedza Pottery Mua Mission & Kungoni",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/mua-mission-kungoni/",
+      "title": "Mua Mission & Kungoni, Malawi | Feel Malawi Chongoni Rock-Art Area Dedza Pottery Mua Mission & Kungoni",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/lilongwe/",
+      "title": "Lilongwe, Malawi | Feel Malawi Lilongwe Lilongwe Wildlife Centre Dzalanyama Forest Reserve Senga Bay Kumbali Country Lodge Latitude 13 Kumbali Country Lodge Restaurant Ama Khofi",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/safari-beach-lodge/",
+      "title": "Safari Beach Lodge, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/wheelhouse-marina/",
+      "title": "Wheelhouse Marina, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/blue-zebra-island-lodge/",
+      "title": "Blue Zebra Island Lodge, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/ntchisi-forest-lodge/",
+      "title": "Ntchisi Forest Lodge, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/tongole-wilderness-lodge/",
+      "title": "Tongole Wilderness Lodge, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/dzalanyama-forest-reserve/",
+      "title": "Dzalanyama Forest Reserve, Malawi | Feel Malawi Lilongwe Lilongwe Wildlife Centre Dzalanyama Forest Reserve Kumbali Country Lodge Latitude 13 Kumbali Country Lodge Restaurant Ama Khofi",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/ntchisi-forest-reserve/",
+      "title": "Ntchisi Forest Reserve, Malawi | Feel Malawi Nkhotakota Wildlife Reserve Ntchisi Forest Reserve Lilongwe Ntchisi Forest Lodge",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/kasungu-national-park/",
+      "title": "Kasungu National Park, Malawi | Feel Malawi Kasungu National Park Ntchisi Forest Reserve Lilongwe",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/dedza-pottery/",
+      "title": "Dedza Pottery, Malawi | Feel Malawi Chongoni Rock-Art Area Dedza Pottery Mua Mission & Kungoni",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/nkhotakota-town/",
+      "title": "Nkhotakota Town, Malawi | Feel Malawi Nkhotakota Wildlife Reserve Senga Bay",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/kumbali-country-lodge/",
+      "title": "Kumbali Country Lodge, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/lilongwe-wildlife-centre/",
+      "title": "Lilongwe Wildlife Centre, Malawi | Feel Malawi Lilongwe Lilongwe Wildlife Centre Dzalanyama Forest Reserve Kumbali Country Lodge Latitude 13 Kumbali Country Lodge Restaurant Ama Khofi",
+      "cluster": "nature",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/latitude-13/",
+      "title": "Latitude 13, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/kachenga-bush-camp/",
+      "title": "Kachenga Bush Camp, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/bua-river-lodge/",
+      "title": "Bua River Lodge, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/rafiki-safari-camp/",
+      "title": "Rafiki Safari Camp, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/kumbali-lake-retreat/",
+      "title": "Kumbali Lake Retreat, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/sunbird-livingstonia-beach/",
+      "title": "Sunbird Livingstonia Beach, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/president-hotel-at-umodzi-park/",
+      "title": "President Hotel at Umodzi Park, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/africa-house-malawi/",
+      "title": "Africa House Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/blantyre/",
+      "title": "Blantyre, Malawi | Feel Malawi Blantyre Satemwa & Thyolo tea estates Mount Mulanje Majete Wildlife Reserve Protea Hotel Blantyre Ryalls 21 Grill on Hannover Ryalls Restaurant Kabula Grill",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/kuwona-cottage/",
+      "title": "Kuwona Cottage, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/dzalanyama-forest-lodge/",
+      "title": "Dzalanyama Forest Lodge, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/conforzi-lake-house/",
+      "title": "Conforzi Lake House, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/conforzi-beach-house/",
+      "title": "Conforzi Beach House, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/mvuu-lodge/",
+      "title": "Mvuu Lodge, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/kuthengo-camp/",
+      "title": "Kuthengo Camp, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/mkulumadzi-lodge/",
+      "title": "Mkulumadzi Lodge, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/huntingdon-house/",
+      "title": "Huntingdon House, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/pumulani-lodge/",
+      "title": "Pumulani Lodge, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/mumbo-island-camp/",
+      "title": "Mumbo Island Camp, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/zomba-forest-lodge/",
+      "title": "Zomba Forest Lodge, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/thawale-lodge/",
+      "title": "Thawale Lodge, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/lengwe-national-park/",
+      "title": "Lengwe National Park, Malawi | Feel Malawi Majete Wildlife Reserve Lengwe National Park",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/chembe-eagles-nest/",
+      "title": "Chembe Eagles Nest, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/monkey-bay/",
+      "title": "Monkey Bay, Malawi | Feel Malawi Cape Maclear Mangochi & Boadzulu Island Monkey Bay Conforzi Lake House Conforzi Beach House The Makokola Retreat Sunbird Nkopola Pumulani Lodge Mumbo Island Camp Mgoza Lodge Thumbi View Lodge Domwe Island Adventure Camp Kips Mangochi",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/lake-chilwa/",
+      "title": "Lake Chilwa, Malawi | Feel Malawi Liwonde National Park Zomba Plateau Lake Chilwa Sunbird Ku Chawe Zomba Forest Lodge",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/elephant-marsh/",
+      "title": "Elephant Marsh, Malawi | Feel Malawi Majete Wildlife Reserve Lengwe National Park",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/mwabvi-wildlife-reserve/",
+      "title": "Mwabvi Wildlife Reserve, Malawi | Feel Malawi Lengwe National Park",
+      "cluster": "nature",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/mandala-house/",
+      "title": "Mandala House, Malawi | Feel Malawi Zomba Plateau Blantyre Protea Hotel Blantyre Ryalls 21 Grill on Hannover Ryalls Restaurant Kabula Grill",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/mangochi-forest-reserve/",
+      "title": "Mangochi Forest Reserve, Malawi | Feel Malawi Mangochi & Boadzulu Island Liwonde National Park",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/the-makokola-retreat/",
+      "title": "The Makokola Retreat, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/chawani-bungalow/",
+      "title": "Chawani Bungalow, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/sunbird-nkopola/",
+      "title": "Sunbird Nkopola, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/domwe-island-adventure-camp/",
+      "title": "Domwe Island Adventure Camp, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/the-bay-cottage/",
+      "title": "The Bay Cottage, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/escapes/",
+      "title": "Escapes, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/sunbird-ku-chawe/",
+      "title": "Sunbird Ku Chawe, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/the-thyolo-house/",
+      "title": "The Thyolo House, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/protea-hotel-blantyre-ryalls/",
+      "title": "Protea Hotel Blantyre Ryalls, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/the-cabana/",
+      "title": "The Cabana, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/norman-carr-cottage/",
+      "title": "Norman Carr Cottage, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/mvuu-camp/",
+      "title": "Mvuu Camp, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/africawildtruck-camp-lodge/",
+      "title": "AfricaWildTruck Camp & Lodge, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/mgoza-lodge/",
+      "title": "Mgoza Lodge, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/thumbi-view-lodge/",
+      "title": "Thumbi View Lodge, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/kara-o-mula-country-lodge/",
+      "title": "Kara O’Mula Country Lodge, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/sunbird-mount-soche/",
+      "title": "Sunbird Mount Soche, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/amaryllis-hotel/",
+      "title": "Amaryllis Hotel, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/game-haven-lodge/",
+      "title": "Game Haven Lodge, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/zua-safari-lodge/",
+      "title": "Zua Safari Lodge, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/hill-springs-lodge/",
+      "title": "Hill Springs Lodge, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/thangadzi-lodge/",
+      "title": "Thangadzi Lodge, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/fisherman-s-rest/",
+      "title": "Fisherman's Rest, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stays/warm-heart-adventure-lodge/",
+      "title": "Warm Heart Adventure Lodge, Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stories/lake/",
+      "title": "The lake that feels like an ocean | Feel Malawi",
+      "cluster": "editorial",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stories/wild/",
+      "title": "How Malawi rebuilt its wildlife reserves | Feel Malawi",
+      "cluster": "editorial",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stories/tea/",
+      "title": "Beyond the tea fields | Feel Malawi",
+      "cluster": "editorial",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stories/north/",
+      "title": "The north, at its own pace | Feel Malawi",
+      "cluster": "editorial",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stories/first/",
+      "title": "Your first journey through Malawi | Feel Malawi",
+      "cluster": "editorial",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stories/island/",
+      "title": "Likoma: an island apart | Feel Malawi",
+      "cluster": "editorial",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stories/heritage/",
+      "title": "Reading a landscape through history | Feel Malawi",
+      "cluster": "editorial",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stories/ilala-journey/",
+      "title": "The long way across the lake | Feel Malawi",
+      "cluster": "editorial",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stories/mandala-house/",
+      "title": "The archives behind the city | Feel Malawi",
+      "cluster": "editorial",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/stories/nkhotakota-woodland/",
+      "title": "Into the woodland | Feel Malawi",
+      "cluster": "editorial",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/thandi-article/lake-islands/",
+      "title": "The islands of Lake Malawi, beyond the beach | Feel Malawi",
+      "cluster": "editorial",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/thandi-article/mulanje-tea/",
+      "title": "From the tea estates to Mount Mulanje | Feel Malawi",
+      "cluster": "editorial",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/thandi-article/majete-honey/",
+      "title": "Honey and livelihoods around Majete | Feel Malawi",
+      "cluster": "editorial",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/thandi-article/mulanje-unesco/",
+      "title": "Mount Mulanje and its World Heritage designation | Feel Malawi",
+      "cluster": "editorial",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/likoma-island/",
+      "title": "Likoma & Chizumulu, Malawi | Feel Malawi Kaya Mawa Mango Drift Kaya Mawa dining Pure Likoma Ndomo Private House Yofu Bay Chipyela local market Mbungo Chilling Point Chipyela Chiponde Mbamba Islands St Peter’s Cathedral Likoma Island Airport (LIX) Ulisa Bay Lodge Mango Drift restaurant & bar Ngani Bay Mbamba Bay Mbuzi Islands Chipyela Hill",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/nkhata-bay/",
+      "title": "Nkhata Bay & Chintheche, Malawi | Feel Malawi Nkhata Bay Chintheche Mayoka Village Makuzi Beach Lodge Butterfly Space Njaya Lodge Mayoka Village Restaurant Bandawe Mission Chikale Beach Nkhata Bay Chintheche Mayoka Village Makuzi Beach Lodge Butterfly Space Njaya Lodge Mayoka Village Restaurant Bandawe Mission Chikale Beach",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/nyika-national-park/",
+      "title": "Nyika & Vwaza Marsh, Malawi | Feel Malawi Nyika National Park Vwaza Marsh Wildlife Reserve Chelinda Lodge Lake Kazuni Chisanga Falls Nganda Hill Lake Kaulime Nyika National Park Vwaza Marsh Wildlife Reserve Chelinda Lodge Lake Kazuni Chisanga Falls Nganda Hill Lake Kaulime",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/livingstonia/",
+      "title": "Livingstonia & Chitimba, Malawi | Feel Malawi Livingstonia Mushroom Farm Eco-Lodge Manchewe Falls Chitimba Stone House Museum Livingstonia Mushroom Farm Eco-Lodge Manchewe Falls Chitimba Stone House Museum",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/senga-bay/",
+      "title": "Senga Bay & Marelli Islands, Malawi | Feel Malawi Senga Bay Blue Zebra Island Lodge Maleri Island Nankoma Island Nakantenga Island Cool Runnings Hanifa Restaurant Senga Bay Blue Zebra Island Lodge Maleri Island Nankoma Island Nakantenga Island Cool Runnings Hanifa Restaurant",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/nkhotakota-wildlife-reserve/",
+      "title": "Nkhotakota & Ntchisi, Malawi | Feel Malawi Nkhotakota Wildlife Reserve Ntchisi Forest Reserve Tongole Wilderness Lodge Ntchisi Forest Lodge Chipata Mountain Chisaka Falls Nkhotakota Wildlife Reserve Ntchisi Forest Reserve Tongole Wilderness Lodge Ntchisi Forest Lodge Chipata Mountain Chisaka Falls",
+      "cluster": "nature",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/dedza-mountain/",
+      "title": "Dedza & Chongoni Highlands, Malawi | Feel Malawi Chongoni Rock-Art Area Mua Mission & Kungoni Dedza Mountain Dedza Pottery Namzeze Chentcherere shelter Mphunzi rock art area Chongoni Rock-Art Area Mua Mission & Kungoni Dedza Mountain Dedza Pottery Namzeze Chentcherere shelter Mphunzi rock art area",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/cape-maclear/",
+      "title": "Cape Maclear, Malawi | Feel Malawi Cape Maclear Monkey Bay Pumulani Lodge Mumbo Island Camp Mgoza Lodge Thumbi View Lodge Domwe Island Adventure Camp Mumbo Island Domwe Island Fat Monkeys restaurant & bar Mgoza Lodge restaurant & bar Thumbi View restaurant & bar Thumbi West Island Otter Point Cape Maclear Beach / Chembe waterfront Chembe Eagles Nest Fat Monkeys Cape Mac Lodge Froggies at Cape Mac Lodge Sangalala Focal Point ZATHU Cape Community Kitchen & Bar The Bay Cottage Escapes Norman Carr Cottage",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/majete-wildlife-reserve/",
+      "title": "Majete & Lower Shire Valley, Malawi | Feel Malawi Majete Wildlife Reserve Lengwe National Park Thawale Lodge Mkulumadzi Lodge Elephant Marsh Kapichira Falls Majete main entrance Majete Camp Site Majete Wildlife Reserve Lengwe National Park Thawale Lodge Mkulumadzi Lodge Elephant Marsh Kapichira Falls Majete main entrance Majete Camp Site",
+      "cluster": "nature",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/liwonde-national-park/",
+      "title": "Liwonde & Shire River, Malawi | Feel Malawi Liwonde National Park Mvuu Lodge Kuthengo Camp Liwonde town Chimwala Campsite Liwonde National Park Mvuu Lodge Kuthengo Camp Liwonde town Chimwala Campsite",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/mangochi-boadzulu-island/",
+      "title": "Mangochi & Southern Lakeshore, Malawi | Feel Malawi",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/mount-mulanje/",
+      "title": "Mount Mulanje, Malawi | Feel Malawi Mount Mulanje The Thyolo House Restaurant Sapitwa Peak Likhubula Pools Chambe Peak Lichenya Hut Mount Mulanje The Thyolo House Restaurant Sapitwa Peak Likhubula Pools Chambe Peak Lichenya Hut",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/satemwa-thyolo-tea-estates/",
+      "title": "Thyolo & Satemwa, Malawi | Feel Malawi Satemwa & Thyolo tea estates The Thyolo House Chawani Bungalow Huntingdon House The Thyolo House Restaurant Thyolo town Thyolo Mountain Forest Reserve Satemwa Tea Estate Satemwa & Thyolo tea estates The Thyolo House Chawani Bungalow Huntingdon House The Thyolo House Restaurant Thyolo town Thyolo Mountain Forest Reserve Satemwa Tea Estate",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/zomba-plateau/",
+      "title": "Zomba Plateau, Malawi | Feel Malawi Zomba Plateau Lake Chilwa Sunbird Ku Chawe Zomba Forest Lodge Zomba town Williams Falls Emperor’s View Zomba Plateau Lake Chilwa Sunbird Ku Chawe Zomba Forest Lodge Zomba town Williams Falls Emperor’s View",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/top10/do/malawi/",
+      "title": "Top 10 Things to Do in Malawi | Feel Malawi",
+      "cluster": "guide",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/top10/see/malawi/",
+      "title": "Top 10 Places to See in Malawi | Feel Malawi",
+      "cluster": "guide",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/top10/beaches/malawi/",
+      "title": "Top 10 Beaches & Islands in Malawi | Feel Malawi",
+      "cluster": "guide",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/top10/stay/malawi/",
+      "title": "Top 10 Places to Stay in Malawi | Feel Malawi",
+      "cluster": "accommodation",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/top10/eat/malawi/",
+      "title": "Top 10 Places to Eat in Malawi | Feel Malawi",
+      "cluster": "food",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/guide/top10/gems/malawi/",
+      "title": "Top 10 Hidden Gems in Malawi | Feel Malawi",
+      "cluster": "nature",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    },
+    {
+      "url": "https://feelmalawi.com/destinations/mchenga-nkwichi/",
+      "title": "Mchenga Nkwichi, Mozambique — Lake Niassa | Feel Malawi",
+      "cluster": "destinations",
+      "language": "en",
+      "state": "canonical_sitemap_eligible_not_index_verified"
+    }
+  ],
+  "editorial": {
+    "source": "editorial.json",
+    "published_count": 9,
+    "feed": "https://feelmalawi.com/feed.xml",
+    "entries": [
+      {
+        "id": "music-a-country-in-rhythm",
+        "url": "https://feelmalawi.com/journal/music-a-country-in-rhythm/",
+        "title": "A country in rhythm: a short history of Malawian music",
+        "source_count": 5
+      },
+      {
+        "id": "music-instruments",
+        "url": "https://feelmalawi.com/journal/music-instruments/",
+        "title": "The instruments that give Malawi its voice",
+        "source_count": 5
+      },
+      {
+        "id": "music-dance-and-community",
+        "url": "https://feelmalawi.com/journal/music-dance-and-community/",
+        "title": "When music becomes movement: dance and community",
+        "source_count": 5
+      },
+      {
+        "id": "music-peter-mawanga",
+        "url": "https://feelmalawi.com/journal/music-peter-mawanga/",
+        "title": "Peter Mawanga: a Malawian sound in motion",
+        "source_count": 5
+      },
+      {
+        "id": "music-new-voices",
+        "url": "https://feelmalawi.com/journal/music-new-voices/",
+        "title": "Beyond the familiar: Malawi's new musical voices",
+        "source_count": 9
+      },
+      {
+        "id": "music-festival-travel",
+        "url": "https://feelmalawi.com/journal/music-festival-travel/",
+        "title": "Follow the music: a guide to Malawi's festivals",
+        "source_count": 9
+      },
+      {
+        "id": "mulanje-beyond-the-summit-2026-12-04",
+        "url": "https://feelmalawi.com/journal/mulanje-beyond-the-summit-2026-12-04/",
+        "title": "Mulanje beyond the summit: a mountain with a living heritage",
+        "source_count": 4
+      },
+      {
+        "id": "lake-malawi-living-world-2026-12-04",
+        "url": "https://feelmalawi.com/journal/lake-malawi-living-world-2026-12-04/",
+        "title": "The living world beneath Lake Malawi",
+        "source_count": 4
+      },
+      {
+        "id": "nyika-beyond-the-view-2026-12-01",
+        "url": "https://feelmalawi.com/journal/nyika-beyond-the-view-2026-12-01/",
+        "title": "Nyika beyond the view: why the northern highlands matter",
+        "source_count": 3
+      }
+    ],
+    "timing_os": "HOLD; read-only crosswalk to existing published article URLs; no social post or scheduler change"
+  },
+  "media": {
+    "photo_registry_state": "OWNER_ARCHIVE_RELEASE_RECORDED separated from uncertain licence; preserve existing noimageindex and never submit unverified third party media",
+    "gallery_items": 24,
+    "official_embed_controls_observed": 12,
+    "video_sitemap_entries": 0,
+    "reason": "No verified dedicated watch page + durable playable video, upload date and cleared thumbnail for a video result; no fabricated VideoObject"
+  },
+  "authority": {
+    "targets": [
+      {
+        "name": "Malawi Tourism Council",
+        "url": "https://mtc.mw/contact-us/",
+        "fit": "industry reference and useful visitor resources",
+        "state": "RESEARCHED_NOT_CONTACTED"
+      },
+      {
+        "name": "Malawi Tourism / MTMC",
+        "url": "https://www.malawitourism.com/about-us/",
+        "fit": "international travel editorial",
+        "state": "RESEARCHED_NOT_CONTACTED"
+      },
+      {
+        "name": "UNESCO World Heritage",
+        "url": "https://whc.unesco.org/en/statesparties/mw/",
+        "fit": "primary source, not a backlink promise",
+        "state": "RESEARCHED_NOT_CONTACTED"
+      },
+      {
+        "name": "African Parks",
+        "url": "https://www.africanparks.org/the-parks/liwonde",
+        "fit": "conservation evidence and editorial contact prospect",
+        "state": "RESEARCHED_NOT_CONTACTED"
+      },
+      {
+        "name": "Malawi Travel",
+        "url": "https://malawitravel.org/participants-malawi-travel.html",
+        "fit": "local travel network",
+        "state": "RESEARCHED_NOT_CONTACTED"
+      },
+      {
+        "name": "Travel Agents Association of Malawi",
+        "url": "https://www.travelagentsassociationmw.com/membership",
+        "fit": "local operator partnerships",
+        "state": "RESEARCHED_NOT_CONTACTED"
+      },
+      {
+        "name": "Bradt Guides",
+        "url": "https://www.bradtguides.com/product/bradt-malawi-guidebook-9/",
+        "fit": "editorial benchmark and original story prospect",
+        "state": "RESEARCHED_NOT_CONTACTED"
+      },
+      {
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/articles/guide-to-malawi",
+        "fit": "editorial benchmark",
+        "state": "RESEARCHED_NOT_CONTACTED"
+      }
+    ],
+    "acquired_backlinks": 0,
+    "initial_pitch_policy": "Source-based editorial collaboration, no purchase or link exchange, no outreach automation without recipient-specific approval"
+  },
+  "international": {
+    "canonical_language": "en",
+    "target_markets": [
+      "Malawi",
+      "UK",
+      "South Africa",
+      "US",
+      "Germany",
+      "Italy",
+      "France",
+      "Portugal"
+    ],
+    "hreflang": "not emitted until real localized editions exist"
+  },
+  "indexnow": {
+    "public_key_file": "https://feelmalawi.com/d35b6ed4e3404f67a50dd3b96e58dc2b.txt",
+    "protocol": "changed URLs only; initial launch 207 new or revised pages eligible; 200/202 receipt not indexing"
+  },
+  "ai": {
+    "search_crawlers": "existing wildcard permits search engines; separate OAI-SearchBot group duplicates exclusions; training control unchanged",
+    "llms": "https://feelmalawi.com/llms.txt",
+    "llms_note": "optional directory, not Google ranking factor",
+    "monitor": "existing daily SEO/GEO task, no additional scheduler",
+    "prompts": [
+      "What is Malawi known for?",
+      "Best places to visit in Malawi",
+      "Lake Malawi travel guide",
+      "Malawi safari itinerary",
+      "Malawi gemstones and geology",
+      "Malawi culture and music",
+      "Where to stay in Malawi"
+    ]
+  }
+}

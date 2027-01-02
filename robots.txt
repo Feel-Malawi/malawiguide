@@ -3,3 +3,9 @@ Disallow: /operations/
 Disallow: /tools/
 Disallow: /.aihq/
 Sitemap: https://feelmalawi.com/sitemap.xml
+
+# Search discovery: same exclusions as the default policy; training controls unchanged.
+User-agent: OAI-SearchBot
+Disallow: /operations/
+Disallow: /tools/
+Disallow: /.aihq/
