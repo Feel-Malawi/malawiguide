@@ -1,0 +1,186 @@
+{
+  "project_id": "africa-guide",
+  "status": "PARTIAL_VERIFIED",
+  "event_id": "africa-guide-snag-hybrid-live-readback-20270102",
+  "occurred_at": "2027-01-02T12:40:29Z",
+  "source_commit": "f0185b263d7caf8c1c619fb71460c2ceab182c24",
+  "source_blobs": {
+    "assets/brand/subpage-ui.js": "2474e62ada1a7592aa245462e24c7fbc37fa3b9c",
+    "assets/seo-v1/subpage-ui.js": "a1a2170907aad0302532b335b8c82a15b94624f0"
+  },
+  "published_site": "https://feelmalawi.com",
+  "qa": {
+    "offline_pinned": {
+      "commit": "9d4b0c982ddb498075080bd7b5db1cc77c9839c6",
+      "run": "https://github.com/Feel-Malawi/malawiguide/actions/runs/53297697939",
+      "desktop": "206/206",
+      "webkit_iphone_13_pro": "206/206",
+      "targeted_21_each": "21/21",
+      "operator_failure_fallback": "4/4 each",
+      "physical_iphone": false
+    },
+    "live_initial": {
+      "commit": "1065cd81c4220ca93f81452c09c213c7dee2cf95",
+      "run": "https://github.com/Feel-Malawi/malawiguide/actions/runs/53298304409",
+      "all_21_each": "21/21",
+      "operator_photos": "4/4 each",
+      "note": "Initial screenshot captured before some decoded images painted; rerun below supersedes visual evidence."
+    },
+    "live_decoded": {
+      "commit": "456bc273fab94da546d37ce74559cc4c1802dff7",
+      "run": "https://github.com/Feel-Malawi/malawiguide/actions/runs/53298502139",
+      "desktop": "21/21",
+      "webkit_iphone_13_pro": "21/21",
+      "operator_photos": "4/4 each",
+      "visible_lead_images": "16/16 each",
+      "horizontal_overflow": 0,
+      "js_page_errors": 0,
+      "screenshot_errors": 0,
+      "contact_sheets": "42 desktop/iPhone-emulated captures inspected",
+      "artifacts": [
+        "https://github.com/Feel-Malawi/malawiguide/actions/runs/53298502139/artifacts/18464954896",
+        "https://github.com/Feel-Malawi/malawiguide/actions/runs/53298502139/artifacts/18464669860"
+      ],
+      "physical_iphone": false
+    },
+    "live_browser_desktop": "21/21 targeted markers and no horizontal overflow; all four operator photos observed loaded"
+  },
+  "visual": {
+    "operator_photo_profiles": 4,
+    "regional_context_profiles": 7,
+    "satellite_context_profiles": 1,
+    "source_only_profiles": 9,
+    "editorial_8_5_certified": false,
+    "remaining": "17 profiles lack exact venue or adequate ground-level imagery; no claim of zero snags or Quick Wins 02–10 fully closed. Four photo-led profiles additionally remain subject to editorial acceptance. Original source-hosted references carry reuse rights not independently verified; no new copying, image generation or outreach."
+  },
+  "routes": [
+    {
+      "route": "restaurant/21-grill-on-hannover",
+      "category": "original_source_links_only",
+      "title": "Steakhouse · menu and venue",
+      "archive_reference": "https://commons.wikimedia.org/wiki/File:St._Pauls_Church,_from_Ryalls_Hotel,_old_Blantyre.jpg"
+    },
+    {
+      "route": "restaurant/kumbali-country-lodge-restaurant",
+      "category": "existing_operator_image_promoted",
+      "title": "Restaurant · original photographs",
+      "operator_asset": "https://static.wixstatic.com/media/5d0bd9_12d1186138814e7d9cec9e2dfa285baa~mv2.jpg/v1/fill/w_1348,h_936,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/5d0bd9_12d1186138814e7d9cec9e2dfa285baa~mv2.jpg"
+    },
+    {
+      "route": "restaurant/the-thyolo-house-restaurant",
+      "category": "original_source_links_only",
+      "title": "Restaurant · food and estate photos"
+    },
+    {
+      "route": "restaurant/ryalls-restaurant",
+      "category": "original_source_links_only",
+      "title": "Hotel dining · menus and photographs",
+      "archive_reference": "https://commons.wikimedia.org/wiki/File:Ryalls_Hotel_c._1925.jpg"
+    },
+    {
+      "route": "restaurant/ama-khofi",
+      "category": "original_source_links_only",
+      "title": "Garden café · original photographs"
+    },
+    {
+      "route": "restaurant/kips-mangochi",
+      "category": "original_source_links_only",
+      "title": "Mangochi branch · menu and contact"
+    },
+    {
+      "route": "restaurant/orchid-caf-restaurant",
+      "category": "original_source_links_only",
+      "title": "Historical listing · verify status"
+    },
+    {
+      "route": "place/misuku-hills",
+      "category": "satellite_plus_original_links",
+      "title": "Misuku Hills · documented landscape"
+    },
+    {
+      "route": "place/jb-shoreline-villa",
+      "category": "regional_context_plus_original_links",
+      "title": "Usisya · hills and valley"
+    },
+    {
+      "route": "place/luwawa-forest-lodge",
+      "category": "regional_context_plus_original_links",
+      "title": "Viphya Plateau · indigenous forest"
+    },
+    {
+      "route": "place/lakeshore-romantic-bungalow",
+      "category": "original_source_links_only",
+      "title": "Bungalow · original property photographs"
+    },
+    {
+      "route": "place/kumbali-country-lodge",
+      "category": "existing_operator_image_promoted",
+      "title": "Kumbali · original accommodation",
+      "operator_asset": "https://static.wixstatic.com/media/5d0bd9_f81d1287ffcb4a719ad47554077dad39~mv2.jpg/v1/crop/x_73,y_0,w_2854,h_2001/fill/w_753,h_528,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Satellite%20Ent%20Photo-167_edited.jpg"
+    },
+    {
+      "route": "place/latitude-13",
+      "category": "original_source_links_only",
+      "title": "Latitude 13 · original room and hotel photographs"
+    },
+    {
+      "route": "place/rafiki-safari-camp",
+      "category": "regional_context_plus_original_links",
+      "title": "Nkhotakota · reserve and Bua River"
+    },
+    {
+      "route": "place/kumbali-lake-retreat",
+      "category": "regional_context_plus_original_links",
+      "title": "Senga Bay · fishing village and lakeshore"
+    },
+    {
+      "route": "place/africa-house-malawi",
+      "category": "existing_operator_image_promoted",
+      "title": "Africa House · original accommodation",
+      "operator_asset": "https://www.africahousemalawi.com/storage/rooms/9GrrizAYWLu3VIxbKY7I2H4Z2gAYPaxCMT6RVE4u.jpg"
+    },
+    {
+      "route": "place/kuwona-cottage",
+      "category": "regional_context_plus_original_links",
+      "title": "Senga Bay · local life by the lake"
+    },
+    {
+      "route": "place/sunbird-nkopola",
+      "category": "regional_context_plus_original_links",
+      "title": "Nkopola · festival archive and wildlife"
+    },
+    {
+      "route": "place/the-cabana",
+      "category": "regional_context_plus_original_links",
+      "title": "Cape Maclear · southern lakeshore"
+    },
+    {
+      "route": "place/norman-carr-cottage",
+      "category": "original_source_links_only",
+      "title": "Norman Carr Cottage · verify current operation"
+    },
+    {
+      "route": "place/thangadzi-lodge",
+      "category": "existing_operator_image_promoted",
+      "title": "Thangadzi · original lodge exterior",
+      "operator_asset": "https://static.wixstatic.com/media/316df1_6903c15edff24e77b43891f89ab21ae3~mv2.jpg/v1/fill/w_1116,h_775,al_c,q_85,enc_avif,quality_auto/316df1_6903c15edff24e77b43891f89ab21ae3~mv2.jpg"
+    }
+  ],
+  "scope": {
+    "modified_files": [
+      "assets/brand/subpage-ui.js",
+      "assets/seo-v1/subpage-ui.js"
+    ],
+    "gold_master": "unchanged by this workstream; existing locks remain",
+    "gallery": "excluded, no edits by this workstream",
+    "budget": "EUR 0; existing public standard GitHub Actions only, prior organization hard-stop budgets all $0, no paid resources created",
+    "technical_gmail": "Brand and AI.HQ queried after production and QA branch changes; no new matching alerts at last readback; existing D1 quota alert and historical failed runs remain documented.",
+    "parallel_release": "8cd211d2b4efd3fbfb0ed5bafd04f8aa714373f1 observed after target release; both scripts unchanged, live QA verifies deployed projected blob rather than asserting unrelated concurrent work unchanged"
+  },
+  "neon": {
+    "canonical_project": "fancy-sun-55734798",
+    "canonical_organization": "org-patient-shadow-27118718",
+    "status": "BLOCKED_NOT_VERIFIED",
+    "evidence": "Both linked organization searches returned []; describe_project HTTP 404 on both accounts. No wrong-target write, new database, paid resource or private CI triggered."
+  }
+}
