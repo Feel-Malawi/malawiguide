@@ -1,0 +1,19 @@
+name: UIX 212-route visual baseline (isolated palaeontology readback)
+on:
+  push:
+    branches: [qa/palaeontology-mobile-20270102]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          python -m pip install --quiet playwright==1.66.1
+          python -m playwright install --with-deps webkit
+      - name: Read-only actual public pages on emulated iPhone 16 Pro
+        run: python .qa-gm-v7/palaeontology-mobile.py
