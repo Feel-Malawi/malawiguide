@@ -590,6 +590,8 @@ function attachSnagStage2(root,route,lead,panel){
   if(panel){
    let note=panel.querySelector('.fm-venue-status');
    if(!note){note=document.createElement('p');note.className='fm-venue-status';panel.querySelector('h2')?.after(note);}
+   // Keep route-specific guidance independent of the legacy generic status updater.
+   note.classList.remove('fm-venue-status');note.classList.add('fm-venue-documentary-note','fm-snag-source-note');
    note.textContent=message;note.dataset.fmSnagStage2Note='true';
    if(route==='place/misuku-hills'){const actions=document.createElement('div');actions.className='fm-venue-source-actions';for(const [label,url] of [['Mzuzu Coffee cooperative','https://www.mzuzucoffee.org/about-us-2/']]){const link=document.createElement('a');link.textContent=label+' ↗';link.href=url;link.target='_blank';link.rel='noopener noreferrer';link.className='fm-venue-source-link';actions.append(link);}note.after(actions);}
   }
