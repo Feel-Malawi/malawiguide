@@ -577,6 +577,48 @@ function refineResidualVisual(root,route){
 /* Targeted Likoma-style snag repair. Move registered figures, never duplicate them.
  * Source-only references stay links. No changes to the site Gallery, macroareas or home. */
 const snagHybrid21=Object.freeze({"restaurant/21-grill-on-hannover":{"title":"Steakhouse · menu and venue","sourceLabel":"Current dining photographs and menus","archive":["Blantyre from the historic Ryalls Hotel","https://commons.wikimedia.org/wiki/File:St._Pauls_Church,_from_Ryalls_Hotel,_old_Blantyre.jpg"]},"restaurant/kumbali-country-lodge-restaurant":{"title":"Restaurant · original photographs","operator":0,"asset":"https://static.wixstatic.com/media/5d0bd9_12d1186138814e7d9cec9e2dfa285baa~mv2.jpg/v1/fill/w_1348,h_936,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/5d0bd9_12d1186138814e7d9cec9e2dfa285baa~mv2.jpg"},"restaurant/the-thyolo-house-restaurant":{"title":"Restaurant · food and estate photos"},"restaurant/ryalls-restaurant":{"title":"Hotel dining · menus and photographs","archive":["Ryalls Hotel, c. 1925 · historic photograph","https://commons.wikimedia.org/wiki/File:Ryalls_Hotel_c._1925.jpg"]},"restaurant/ama-khofi":{"title":"Garden café · original photographs"},"restaurant/kips-mangochi":{"title":"Mangochi branch · menu and contact"},"restaurant/orchid-caf-restaurant":{"title":"Historical listing · verify status"},"place/misuku-hills":{"title":"Misuku Hills · documented landscape"},"place/jb-shoreline-villa":{"title":"Usisya · hills and valley","context":true},"place/luwawa-forest-lodge":{"title":"Viphya Plateau · indigenous forest","context":true},"place/lakeshore-romantic-bungalow":{"title":"Bungalow · original property photographs"},"place/kumbali-country-lodge":{"title":"Kumbali · original accommodation","operator":2,"asset":"https://static.wixstatic.com/media/5d0bd9_f81d1287ffcb4a719ad47554077dad39~mv2.jpg/v1/crop/x_73,y_0,w_2854,h_2001/fill/w_753,h_528,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Satellite%20Ent%20Photo-167_edited.jpg"},"place/latitude-13":{"title":"Latitude 13 · original room and hotel photographs"},"place/rafiki-safari-camp":{"title":"Nkhotakota · reserve and Bua River","context":true},"place/kumbali-lake-retreat":{"title":"Senga Bay · fishing village and lakeshore","context":true},"place/africa-house-malawi":{"title":"Africa House · original accommodation","operator":1,"asset":"https://www.africahousemalawi.com/storage/rooms/9GrrizAYWLu3VIxbKY7I2H4Z2gAYPaxCMT6RVE4u.jpg"},"place/kuwona-cottage":{"title":"Senga Bay · local life by the lake","context":true},"place/sunbird-nkopola":{"title":"Nkopola · festival archive and wildlife","context":true},"place/the-cabana":{"title":"Cape Maclear · southern lakeshore","context":true},"place/norman-carr-cottage":{"title":"Norman Carr Cottage · verify current operation"},"place/thangadzi-lodge":{"title":"Thangadzi · original lodge exterior","operator":0,"asset":"https://static.wixstatic.com/media/316df1_6903c15edff24e77b43891f89ab21ae3~mv2.jpg/v1/fill/w_1116,h_775,al_c,q_85,enc_avif,quality_auto/316df1_6903c15edff24e77b43891f89ab21ae3~mv2.jpg"}});
+// Stage 2 of the existing Likoma hybrid refinement. These eight exact source-hosted
+// references were matched against the source page and checked for actual image data.
+// No asset is copied or existing documentary figure replaced; all photos retain provenance.
+const snagStage2References=Object.freeze({"restaurant/21-grill-on-hannover":["https://marriott.scene7.com/is/image/marriotts7prod/pr-blzry-ph-blzry-dining-area-5-32933:Wide-Hor?wid=1336&fit=constrain","https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/dining/","21 Grill dining room","Protea Hotel by Marriott Blantyre Ryalls","operator"],"restaurant/the-thyolo-house-restaurant":["https://thyolohouse.com/images/estate/restaurant-exterior.jpg","https://thyolohouse.com/restaurant/","The Thyolo House restaurant building and gardens","The Thyolo House","operator"],"restaurant/ryalls-restaurant":["https://marriott.scene7.com/is/image/marriotts7prod/pr-blzry-ph-blzry-restaurant-42321:Wide-Hor?wid=1336&fit=constrain","https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/dining/","Ryalls restaurant dining room","Protea Hotel by Marriott Blantyre Ryalls","operator"],"place/latitude-13":["https://13.thelatitudehotels.com/images/homePhoto3.jpg","https://13.thelatitudehotels.com/","Latitude 13 interior, as shown on the hotel website","Latitude Hotels","operator"],"place/rafiki-safari-camp":["https://i1.wp.com/rafikicamp.com/wp-content/uploads/2021/05/picc.jpg","https://rafikicamp.com/","Swimming pool and lodge setting at Rafiki Safari Camp","Rafiki Safari Camp","operator"],"place/kumbali-lake-retreat":["https://static.wixstatic.com/media/5d0bd9_3cab24ad68f949f1b607e78895c3144b~mv2.jpg/v1/fit/w_722,h_481,q_90,enc_avif,quality_auto/5d0bd9_3cab24ad68f949f1b607e78895c3144b~mv2.jpg","https://www.kumbali.com/lake-retreat","Kumbali Lake Retreat building overlooking Lake Malawi","Kumbali","operator"],"place/sunbird-nkopola":["https://www.sunbirdmalawi.com/assets/hotels/nkopola/gallery/nkopola-1.jpg","https://www.sunbirdmalawi.com/hotels/sunbird-nkopola.html","View of Lake Malawi from Sunbird Nkopola","Sunbird Hotels & Resorts","operator"],"place/norman-carr-cottage":["https://www.malawitourism.com/wp-content/uploads/2019/02/DSC7245-1220x800.jpg","https://www.malawitourism.com/regions/south-malawi/monkey-bay/norman-carr-cottage/","Norman Carr Cottage in the tourism directory archive (2019 upload)","Malawi Tourism","archive"]});
+const snagStage2Notes=Object.freeze({"restaurant/ama-khofi":"The Four Seasons directory describes AMA Khofi as a garden café for breakfast, lunch and coffee. Check the original listing for current opening times; exterior and food photographs have not been independently matched to this café.","restaurant/kips-mangochi":"The Kips branch directory identifies Mangochi. The food gallery and menu refer to the chain as a whole; confirm the local menu and service before visiting.","restaurant/orchid-caf-restaurant":"Historical entry: listings disagree on whether Orchid is operating. Do not plan a visit without confirming the current name and status.","place/misuku-hills":"Satellite imagery identifies the forested ridges; use the original ground-level photographs below to understand the terrain. No unverified landscape photograph has been substituted.","place/jb-shoreline-villa":"The regional scenery is a guide to Usisya, not the villa. Use the original accommodation listing to check the property, access, and facilities.","place/luwawa-forest-lodge":"The Viphya photographs illustrate the wider forest. The lodge’s own accommodation page is the source for rooms and lodge photographs; check availability and access directly there.","place/lakeshore-romantic-bungalow":"See the original accommodation listing for the exact bungalow, lake access and the facilities included. No photograph of another property is used here.","place/kuwona-cottage":"The Senga Bay photographs illustrate the local lakeshore, not the cottage. Check the original cottage information for the exact accommodation and availability.","place/the-cabana":"The Cape Maclear photographs illustrate the destination, not The Cabana. Use the original property listing for exact accommodation photographs and facilities."});
+function attachSnagStage2(root,route,lead,panel){
+ const item=snagStage2References[route],message=snagStage2Notes[route];
+ if((!item&&!message)||isLocked(route,root)||root.dataset.fmSnagStage2===route)return;
+ root.dataset.fmSnagStage2=route;
+ if(message){
+  if(panel){
+   let note=panel.querySelector('.fm-venue-status');
+   if(!note){note=document.createElement('p');note.className='fm-venue-status';panel.querySelector('h2')?.after(note);}
+   note.textContent=message;
+  }
+  return;
+ }
+ if(!lead||!panel)return;
+ const [url,source,title,credit,kind]=item;
+ const context=lead.querySelector('.fm-venue-visual'),archival=kind==='archive';
+ // Use the venue gallery UI, not the protected site-wide Gallery or HERO.
+ const visual=document.createElement('section');visual.className='fm-venue-visual fm-snag-source-reference';
+ visual.dataset.fmSnagOriginal=kind;visual.setAttribute('aria-label',archival?'Historical property photograph':'Original operator photograph');
+ const h=document.createElement('h2');h.textContent=archival?'From the tourism archive':'Original venue photograph';
+ const note=document.createElement('p');note.className='fm-venue-documentary-note';
+ note.textContent=archival?'Historical listing photograph · current operation unconfirmed':'Operator-hosted photograph · reuse rights not independently verified';
+ const frame=document.createElement('div');frame.className='photo-gallery fm-venue-documentary-gallery';
+ const figure=document.createElement('figure');figure.className='photo';figure.dataset.fmHybridReference='true';figure.dataset.fmVenueDocumentary='true';
+ const img=document.createElement('img');img.loading='eager';img.decoding='async';img.alt=title;img.referrerPolicy='no-referrer';
+ const caption=document.createElement('figcaption');caption.textContent=title+' · ';
+ const a=document.createElement('a');a.textContent=credit+' ↗';a.href=source;a.target='_blank';a.rel='noopener noreferrer';
+ caption.append(a,document.createTextNode(' · Original source; reuse rights not independently verified'));
+ figure.append(img,caption);frame.append(figure);visual.append(h,note,frame);
+ lead.insertBefore(visual,context||panel);
+ let status=panel.querySelector('.fm-venue-status');
+ if(!status){status=document.createElement('p');status.className='fm-venue-status';panel.querySelector('h2')?.after(status);}
+ const show=()=>{visual.hidden=false;visual.style.removeProperty('display');lead.dataset.fmVenueVisual='photo';status.textContent=archival?'Historic directory photograph only. Confirm current operation before booking.':'See the original source for all photographs and current details.';};
+ const fallback=()=>{visual.hidden=true;visual.style.setProperty('display','none','important');if(!context)lead.dataset.fmVenueVisual='source';status.textContent=archival?'The historical photograph is unavailable; open the original directory. Current operation remains unconfirmed.':'The embedded photograph is unavailable. Open the original source for exact photographs and current details.';};
+ img.addEventListener('load',show,{once:true});img.addEventListener('error',fallback,{once:true});img.src=url;
+ if(img.complete){if(img.naturalWidth)show();else fallback();}else show();
+}
+
 function applySnagHybrid21(root,route){
  const cfg=snagHybrid21[route];
  if(!cfg||isLocked(route,root)||root.dataset.fmSnagHybrid===route)return;
@@ -586,6 +628,7 @@ function applySnagHybrid21(root,route){
   if(!dest)return;
   root.dataset.fmSnagHybrid=route;
   if(refs){refs.querySelector('summary').textContent='Ground-level landscape photographs · original source';dest.after(refs);}
+  attachSnagStage2(root,route,null,dest);
   return;
  }
  const lead=root.querySelector('[data-fm-venue-lead]'),panel=lead?.querySelector('.fm-venue-source-panel');
@@ -611,8 +654,10 @@ function applySnagHybrid21(root,route){
   if(h)h.textContent=cfg.title;
   if(heading)heading.textContent='Original property photographs & details';
   if(primary)primary.textContent=route==='place/kuwona-cottage'?'Open the operator’s cottage information ↗':'Open the property’s original photographs ↗';
+  attachSnagStage2(root,route,lead,panel);
   return;
  }
+ attachSnagStage2(root,route,lead,panel);
  if(!cfg.asset)return;
  // Only an already displayed, registered operator-hosted photograph may be
  // moved. No new external image is fetched or copied into the repository.
