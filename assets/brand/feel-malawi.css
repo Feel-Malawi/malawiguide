@@ -59,36 +59,16 @@
 #app .mg7-home .mg7-hero h1.fm-reference-hero{line-height:1;text-shadow:none}
 #app .mg7-home .mg7-hero h1.fm-reference-hero img{display:block;width:min(100%,3.85em);max-width:100%;height:auto;object-fit:contain;filter:drop-shadow(0 2px 12px #0002)}
 
-/* Candidate 2027-01-02: photograph-first presentation.
-   Only image shade layers are disabled; decorative brand gradients and the media player remain intact. */
-html body #app :is(.hero,.v5hero,.v5tile,.experience,.article-head,.mg7-hero,.mg7-destination,.mg7-reason,.area-hero,.area-tile-visual,.area-gallery-item,.fm-destination-photo-lead,.area-v3-film)::after,
+/* Owner correction: remove ONLY the gradient image layers over photographs.
+   Do not change coloured backgrounds, card dimensions, placement, typography,
+   title contrast treatments, decorative brand patterns or original photo framing.
+   Homepage hero title shade remains as separately requested. */
+html body #app :is(.hero:not(.mg7-hero),.v5hero,.v5tile,.experience,.article-head,.mg7-destination,.mg7-reason,.area-hero,.area-tile-visual,.area-gallery-item,.fm-destination-photo-lead,.area-v3-film)::after,
 html body #app :is(.fm-v3-hero-visual,.fm-destination-photo-lead>.photo)::after,
-html body[data-fm-static] :is(.fm-v3-hero-visual,.fm-destination-photo-lead>.photo,.area-hero,.area-tile-visual)::after {
-  background-image:none!important;
-  background-color:transparent!important;
-}
-html body #app .mg71-film-shade {background:none!important}
-html body #app :is(.mg7-destination-link,.mg7-reason-link,.area-inline-gallery+h3,.likoma-selected-figure .credit) {
+html body[data-fm-static] :is(.fm-v3-hero-visual,.fm-destination-photo-lead>.photo,.area-hero,.area-tile-visual)::after{
   background-image:none!important;
 }
-/* Home card captions sit outside the image; no overlay is needed and the contrast is stable. */
-html body #app .mg7-home :is(.mg7-destination,.mg7-reason) {
-  display:flex!important;flex-direction:column;aspect-ratio:auto!important;background:var(--paper,#fffdf7)!important;color:var(--ink,#202f29)!important;
+html body #app .mg71-film-shade{background-image:none!important}
+html body #app :is(.mg7-destination-link,.mg7-reason-link,.area-inline-gallery+h3,.likoma-selected-figure .credit){
+  background-image:none!important;
 }
-html body #app .mg7-home :is(.mg7-destination,.mg7-reason)>.photo {
-  position:relative!important;inset:auto!important;width:100%!important;height:auto!important;aspect-ratio:3/4;z-index:auto!important;
-}
-html body #app .mg7-home .mg7-reason:nth-child(3n+1)>.photo {aspect-ratio:16/9}
-html body #app .mg7-home :is(.mg7-destination-link,.mg7-reason-link) {
-  position:relative!important;inset:auto!important;min-height:110px;padding:14px 30px 16px 14px!important;
-  color:var(--ink,#202f29)!important;text-shadow:none!important;background:var(--paper,#fffdf7)!important;
-}
-html body #app .mg7-home :is(.mg7-destination-link,.mg7-reason-link) h3 {font-size:clamp(20px,2.4vw,36px);color:inherit!important}
-html body #app .mg7-home :is(.mg7-destination-link,.mg7-reason-link) small {color:inherit!important}
-html body #app .mg7-home .mg7-stay-tile .fm-stay-source {position:relative!important;inset:auto!important}
-html body #app .mg7-home :is(.mg7-destination-link,.mg7-reason-link):focus-visible{outline-offset:-3px}
-/* Non-home overlays retain their text placement and use shadow rather than a full-image shade. */
-html body #app :is(.mg7-destination-link,.mg7-reason-link,.area-hero-copy,.fm-v3-hero-copy,.fm-mosaic-title,.area-inline-gallery+h3) {
-  text-shadow:0 1px 3px #000,0 2px 6px #0009;
-}
-html body #app .mg7-home :is(.mg7-destination-link,.mg7-reason-link){text-shadow:none!important}
