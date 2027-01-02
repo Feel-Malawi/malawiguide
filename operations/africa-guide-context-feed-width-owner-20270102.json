@@ -1,0 +1,41 @@
+{
+  "event_id": "africa-guide-context-feed-width-owner-20270102",
+  "project_id": "africa-guide",
+  "event_type": "DECISION_RECORDED",
+  "occurred_at": "2027-01-02T12:52:12.308Z",
+  "actor": "Manfredi (owner directive; recorded by project operator)",
+  "source": {
+    "kind": "PROJECT_CHAT",
+    "ref": "SIDE. Africa guide / 2 January 2027 / direct owner request"
+  },
+  "idempotency_key": "africa-guide-context-feed-width-owner-20270102",
+  "state_after": "OWNER_APPROVED_SCOPE",
+  "evidence_refs": [
+    "Owner: Puoi stringere il feed di malawi in kotion per essere largo come ine country many colours",
+    "User supplied iPhone reference images IMG_9976.webp and IMG_9977.webp"
+  ],
+  "detail": {
+    "decision_contract": {
+      "project_id": "africa-guide",
+      "subject": "contextual-feed-width",
+      "approval": "OWNER_APPROVED",
+      "required_configuration": {
+        "repository": "Feel-Malawi/malawiguide",
+        "budget": "EUR 0",
+        "scope": "Align contextual Malawi in motion feed width and horizontal gutters with One country Many colours; retain video grid, title, controls, assets, backgrounds and protected standalone Gallery",
+        "gold_master": "unchanged except specifically approved contextual feed width",
+        "delivery": "Existing site and GitHub Pages only"
+      },
+      "forbidden_required_components": [
+        "paid service",
+        "new scheduler",
+        "force push",
+        "gate bypass",
+        "standalone gallery mutation",
+        "card recolouring",
+        "photo gradients"
+      ]
+    },
+    "execution_status": "OWNER_APPROVED; shared contextual layout only"
+  }
+}
