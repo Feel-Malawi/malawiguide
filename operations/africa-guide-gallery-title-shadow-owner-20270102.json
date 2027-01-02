@@ -1,0 +1,41 @@
+{
+  "event_id": "africa-guide-gallery-title-shadow-owner-20270102",
+  "project_id": "africa-guide",
+  "event_type": "DECISION_RECORDED",
+  "occurred_at": "2027-01-02T12:48:26.146Z",
+  "actor": "Manfredi (owner directive; recorded by project operator)",
+  "source": {
+    "kind": "PROJECT_CHAT",
+    "ref": "SIDE. Africa guide / 2 January 2027 / direct owner request"
+  },
+  "idempotency_key": "africa-guide-gallery-title-shadow-owner-20270102",
+  "state_after": "OWNER_APPROVED_SCOPE",
+  "evidence_refs": [
+    "Owner: Dietro i titoli delle gallery metti un ombra leggera",
+    "Prior decision: africa-guide-photo-overlay-only-owner-20270102"
+  ],
+  "detail": {
+    "decision_contract": {
+      "project_id": "africa-guide",
+      "subject": "gallery-title-text-shadow",
+      "approval": "OWNER_APPROVED",
+      "required_configuration": {
+        "repository": "Feel-Malawi/malawiguide",
+        "budget": "EUR 0",
+        "scope": "Subtle text-shadow on photo-overlay gallery headings only; preserve existing solid backgrounds, gradients policy, framing, photograph pixels, typography, and credits",
+        "gold_master": "unchanged except specifically requested shared heading text shadow",
+        "delivery": "Existing site and GitHub Pages only"
+      },
+      "forbidden_required_components": [
+        "paid service",
+        "new scheduler",
+        "force push",
+        "gate bypass",
+        "card recolouring",
+        "card layout restructuring",
+        "photo gradients"
+      ]
+    },
+    "execution_status": "OWNER_APPROVED; text CSS only"
+  }
+}
