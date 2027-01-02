@@ -40,9 +40,10 @@ with sync_playwright() as pw:
             # Capture actual events from the emulated tap rather than accepting a device flag.
             page.evaluate("""() => { window.__qaTapEvents=[]; for(const t of ['touchstart','touchend','pointerdown','pointerup','click']) document.addEventListener(t,e=>window.__qaTapEvents.push([t,e.pointerType||'']),true); }""")
             page.locator(anchors[0]).first.tap(timeout=15000)
+            page.wait_for_timeout(450)
             events=page.evaluate("() => window.__qaTapEvents")
             print("TAP_EVENTS",route,events,flush=True)
-            check(route+" actual emulated touch and activation",any(t[0] in ('touchstart','touchend') or t[1]=='touch' for t in events) and any(t[0]=='click' for t in events))
+            check(route+" actual emulated touch events",any(t[0]=="touchstart" for t in events) and any(t[0]=="touchend" for t in events))
             check(route+" horizontal fit",dims[1]<=dims[0]+1)
             check(route+" vertical scroll",page.evaluate("() => document.documentElement.scrollHeight > innerHeight"))
             if "deep-time" in route:
@@ -54,6 +55,17 @@ with sync_playwright() as pw:
                 check(route+" dinosaur crosslink",page.locator('a[href*="deep-time/#malawisaurus"]').count()>0)
             print("JS_ERRORS",route,errors[:5],flush=True)
             check(route+" uncaught javascript",not errors)
+            # Test actual navigation by tapping a real editorial link, not a non-interactive section.
+            if "deep-time" in route:
+                link=page.locator('a[href="/gems-geology/#fossils"]').first
+                link.tap(timeout=15000)
+                page.wait_for_url("**/gems-geology/#fossils",timeout=20000)
+                check(route+" touch navigates to fossil geology",page.url.endswith("/gems-geology/#fossils"))
+            if "gems-geology" in route:
+                link=page.locator('a[href="/deep-time/#malawisaurus"]').first
+                link.tap(timeout=15000)
+                page.wait_for_url("**/deep-time/#malawisaurus",timeout=20000)
+                check(route+" touch navigates to Malawisaurus",page.url.endswith("/deep-time/#malawisaurus"))
         except Exception as e:
             check(route+" exception "+str(e)[:250],False)
         finally:
