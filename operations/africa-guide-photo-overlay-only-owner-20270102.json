@@ -1,0 +1,49 @@
+{
+  "event_id": "africa-guide-photo-overlay-only-owner-20270102",
+  "project_id": "africa-guide",
+  "event_type": "DECISION_RECORDED",
+  "occurred_at": "2027-01-02T12:32:50.063Z",
+  "actor": "Manfredi (owner correction; recorded by project operator)",
+  "source": {
+    "kind": "PROJECT_CHAT",
+    "ref": "SIDE. Africa guide / 2 January 2027 / direct owner correction to photography UI"
+  },
+  "idempotency_key": "africa-guide-photo-overlay-only-owner-20270102",
+  "state_after": "OWNER_APPROVED_SCOPE",
+  "evidence_refs": [
+    "Owner: Ti avevo detto di toglierne, togliere i gradienti, non gli sfondi colorati. Adesso il sito sembra incompleto perché hai tolto tutti gli sfondi colorati, non i gradienti. Gli sfondi colorati che contornano le immagini.",
+    "Prior owner instruction: Rimetti il gradiente dietro il titolo. Solo li! (homepage hero title)",
+    "Prior change: https://github.com/Feel-Malawi/malawiguide/commit/5f7279c539666b059ee56483bbea4a1d9b33b7dc"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue / feelmalawi@gmail.com",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "Shared photography styles"
+  },
+  "detail": {
+    "decision_contract": {
+      "project_id": "africa-guide",
+      "subject": "photo-gradient-and-context-video-ui",
+      "approval": "OWNER_APPROVED",
+      "required_configuration": {
+        "repository": "Feel-Malawi/malawiguide",
+        "budget": "EUR 0",
+        "scope": "Remove only gradient image layers over photographs; restore original solid coloured backgrounds and photo framing/layout; preserve separately approved hero title shade and contextual video corrections",
+        "gold_master": "unchanged",
+        "delivery": "Existing site and GitHub Pages only"
+      },
+      "forbidden_required_components": [
+        "paid service",
+        "new scheduler",
+        "force push",
+        "gallery master changes",
+        "gate bypass",
+        "card recolouring",
+        "card layout restructuring"
+      ]
+    },
+    "supersedes": "africa-guide-photo-ui-owner-20270102 for photo treatment; contextual-video-heading-play-controls separate owner decision remains active."
+  }
+}
