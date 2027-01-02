@@ -1,0 +1,48 @@
+{
+  "event_id": "africa-guide-photo-ui-owner-20270102",
+  "project_id": "africa-guide",
+  "event_type": "DECISION_RECORDED",
+  "occurred_at": "2027-01-02T12:09:40.179Z",
+  "actor": "Manfredi (owner directive; recorded by project operator)",
+  "source": {
+    "kind": "PROJECT_CHAT",
+    "ref": "SIDE. Africa guide / 2 January 2027 / Photo UI and Videos / current owner request and Ttt continuation"
+  },
+  "idempotency_key": "africa-guide-photo-ui-owner-20270102",
+  "state_after": "OWNER_APPROVED_SCOPE",
+  "evidence_refs": [
+    "Owner message: Togli tutti i gradienti dalle foto del sito. Ad esempio in featured stays. Uniforma i testi di videos e tutta la sezione per appartenere al family feeling del sito, titolo sotto titolo ed il resto.",
+    "Owner continuation: Ttt; supplied iPhone screenshot of the contextual Videos grid.",
+    "Library screenshot: libfile_5ff6c756bb0c8191b838e71d07a66a14"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue / feelmalawi@gmail.com",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing contextual media feeds and photographic overlays"
+  },
+  "detail": {
+    "decision_contract": {
+      "project_id": "africa-guide",
+      "subject": "photo-gradient-and-context-video-ui",
+      "approval": "OWNER_APPROVED",
+      "required_configuration": {
+        "repository": "Feel-Malawi/malawiguide",
+        "budget": "EUR 0",
+        "scope": "Remove gradient overlays from photography; align contextual video-feed typography and spacing with Feel Malawi; preserve existing gallery master and playback",
+        "gold_master": "unchanged",
+        "delivery": "Existing site and GitHub Pages only"
+      },
+      "forbidden_required_components": [
+        "paid service",
+        "new scheduler",
+        "force push",
+        "gallery master changes",
+        "gate bypass"
+      ]
+    },
+    "scope_notes": "The section-name question was exploratory, not approval of a Gallery master rename. Context header wording is an implementation choice. Keep provider-player behavior and gallery master unchanged; prevent a clipped loading-state iframe in contextual feeds only.",
+    "verification": "Owner request and screenshot present in current project conversation; local source QA only, production not yet changed."
+  }
+}
