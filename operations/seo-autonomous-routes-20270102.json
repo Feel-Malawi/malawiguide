@@ -1,0 +1,1737 @@
+{
+  "source": "93d92debcbab788bc5551e04b224037d3190e28a",
+  "total_audit_views": 212,
+  "dynamic": 192,
+  "static": 20,
+  "sitemap_urls": 207,
+  "routes": [
+    {
+      "legacy": "#/edition/music-new-voices",
+      "path": "/guide/edition/music-new-voices/",
+      "canonical": "/journal/music-new-voices/",
+      "status": "alias",
+      "title": "Beyond the familiar: Malawi's new musical voices | Feel Malawi",
+      "text_chars": 2582,
+      "content_sha256": "84f13c03d3810e1a6dc12eba8c58d681dd84971733f0bcfb810cedcf3d68656a"
+    },
+    {
+      "legacy": "#/edition/music-peter-mawanga",
+      "path": "/guide/edition/music-peter-mawanga/",
+      "canonical": "/journal/music-peter-mawanga/",
+      "status": "alias",
+      "title": "Peter Mawanga: a Malawian sound in motion | Feel Malawi",
+      "text_chars": 2455,
+      "content_sha256": "6df3bd569dfd93fc10a0648e3de376e15b10e737eac1f714613cee4648cb3c92"
+    },
+    {
+      "legacy": "#/stay/signature",
+      "path": "/guide/stays/signature/",
+      "canonical": "/guide/stays/signature/",
+      "status": "indexable",
+      "title": "Signature Stays | Feel Malawi",
+      "text_chars": 11067,
+      "content_sha256": "482c4d6dae274776160e4d6a54d04ead4a5c73b41523e0fa87a7b05057f89cd9"
+    },
+    {
+      "legacy": "#/stay",
+      "path": "/guide/stays/",
+      "canonical": "/guide/stays/",
+      "status": "indexable",
+      "title": "Where to stay in Malawi — Accommodation guide | Feel Malawi",
+      "text_chars": 23206,
+      "content_sha256": "1bfab2f0ef26c541373cce56e441436726074a9e77299d11eb634d057b66cd00"
+    },
+    {
+      "legacy": "#/experiences",
+      "path": "/guide/experiences/",
+      "canonical": "/guide/experiences/",
+      "status": "indexable",
+      "title": "Follow your curiosity | Feel Malawi",
+      "text_chars": 4391,
+      "content_sha256": "c5ed6ab798f04fc1e9b4a8252fe4f20baf24835e14618f1bc509d6fa6c155a6f"
+    },
+    {
+      "legacy": "#/discover",
+      "path": "/guide/discover/",
+      "canonical": "/guide/discover/",
+      "status": "indexable",
+      "title": "Malawi destinations and travel guide | Feel Malawi",
+      "text_chars": 25634,
+      "content_sha256": "b00a00b0298efe3267dfce31f978924a2886a0deed9d8c0e3c89e7d6b7cc4e88"
+    },
+    {
+      "legacy": "#/films",
+      "path": "/guide/films/",
+      "canonical": "/guide/films/",
+      "status": "indexable",
+      "title": "Films from Malawi | Feel Malawi",
+      "text_chars": 1589,
+      "content_sha256": "736cc6c1871c8166b311679c1e77319853c59a23e2c124ef0e3cacc72366e99a"
+    },
+    {
+      "legacy": "#/gallery",
+      "path": "/guide/gallery/",
+      "canonical": "/guide/gallery/",
+      "status": "indexable",
+      "title": "Through the lens | Feel Malawi",
+      "text_chars": 12487,
+      "content_sha256": "80867eb19105827c26efabc3768ef683e8b96376c24eac368ebefee2c35b807c"
+    },
+    {
+      "legacy": "#/social",
+      "path": "/guide/social/",
+      "canonical": "/guide/social/",
+      "status": "indexable",
+      "title": "The Malawi Social | Feel Malawi",
+      "text_chars": 1031,
+      "content_sha256": "b13935e9154a2818b7eafab66b52c7e5d5379b384718adf92820096b9c9aa33c"
+    },
+    {
+      "legacy": "#/music",
+      "path": "/guide/music/",
+      "canonical": "/guide/music/",
+      "status": "indexable",
+      "title": "Music from Malawi | Feel Malawi",
+      "text_chars": 12168,
+      "content_sha256": "9b11342db8f83c617c55056bd8c91eda046b64554e55ce329c6420d3e0e12d27"
+    },
+    {
+      "legacy": "#/journal",
+      "path": "/guide/journal/",
+      "canonical": "/guide/journal/",
+      "status": "indexable",
+      "title": "Malawi stories and editorial features | Feel Malawi",
+      "text_chars": 10145,
+      "content_sha256": "ad97dea44fae0f5a336108ea5b7eeb4c2bedc3ffd4b5d20d5df8f132929d97f2"
+    },
+    {
+      "legacy": "#/essentials",
+      "path": "/guide/essentials/",
+      "canonical": "/guide/essentials/",
+      "status": "indexable",
+      "title": "Know before you go | Feel Malawi",
+      "text_chars": 7653,
+      "content_sha256": "724e8216639873b6af940dae18a4a11354ab3423165918b3394392171ccc989a"
+    },
+    {
+      "legacy": "#/attractions",
+      "path": "/guide/attractions/",
+      "canonical": "/guide/attractions/",
+      "status": "indexable",
+      "title": "Major attractions map | Feel Malawi",
+      "text_chars": 7725,
+      "content_sha256": "237fc4cc922ff75b9819e6516303db0dd5bc428e55f322ba96244456f994d625"
+    },
+    {
+      "legacy": "#/itineraries",
+      "path": "/guide/itineraries/",
+      "canonical": "/guide/itineraries/",
+      "status": "indexable",
+      "title": "Malawi itineraries and suggested journeys | Feel Malawi",
+      "text_chars": 3759,
+      "content_sha256": "93652e51b43491c8f333c301568ad8edc6f38e4f2e66627c9edf61107e03db28"
+    },
+    {
+      "legacy": "#/saved",
+      "path": "/guide/saved/",
+      "canonical": "/guide/saved/",
+      "status": "private-view",
+      "title": "Your saved places | Feel Malawi",
+      "text_chars": 355,
+      "content_sha256": "237752930125355f95692c9b06165b8c23e872ef76452e2cff94fff505e97b78"
+    },
+    {
+      "legacy": "#/credits",
+      "path": "/guide/credits/",
+      "canonical": "/guide/credits/",
+      "status": "indexable",
+      "title": "Photography & sources | Feel Malawi",
+      "text_chars": 6305,
+      "content_sha256": "460be1468fd064bb56ec0b19238b483d0085af6f0ffea374f32f3410135b7610"
+    },
+    {
+      "legacy": "#/sitemap",
+      "path": "/guide/sitemap/",
+      "canonical": "/guide/sitemap/",
+      "status": "indexable",
+      "title": "Explore the entire guide | Feel Malawi",
+      "text_chars": 3876,
+      "content_sha256": "1bd103d87fffe1bf983a31abb61e5659d4ed72ce5c32878f53eb3f740eacdbe2"
+    },
+    {
+      "legacy": "#/restaurant/21-grill-on-hannover",
+      "path": "/restaurants/21-grill-on-hannover/",
+      "canonical": "/restaurants/21-grill-on-hannover/",
+      "status": "indexable",
+      "title": "21 Grill on Hannover, Malawi | Feel Malawi",
+      "text_chars": 1972,
+      "content_sha256": "c4c9fb50e269cb0f8bba6cc13f21adf2ca6e2c6a904a1d1982b06abac48cbf20"
+    },
+    {
+      "legacy": "#/restaurant/kabula-grill",
+      "path": "/restaurants/kabula-grill/",
+      "canonical": "/restaurants/kabula-grill/",
+      "status": "indexable",
+      "title": "Kabula Grill, Malawi | Feel Malawi",
+      "text_chars": 2168,
+      "content_sha256": "f44fd6a1d00d821e43e2dbedb859d0b981ea9a43514638bec1c47c9c2801461a"
+    },
+    {
+      "legacy": "#/restaurant/kumbali-country-lodge-restaurant",
+      "path": "/restaurants/kumbali-country-lodge-restaurant/",
+      "canonical": "/restaurants/kumbali-country-lodge-restaurant/",
+      "status": "indexable",
+      "title": "Kumbali Country Lodge Restaurant, Malawi | Feel Malawi",
+      "text_chars": 2472,
+      "content_sha256": "575d1c9d34cef0f3427917c4356d2eef5e0509bf92bbf025ba630819cd2cdbd3"
+    },
+    {
+      "legacy": "#/restaurant/mayoka-village-restaurant",
+      "path": "/restaurants/mayoka-village-restaurant/",
+      "canonical": "/restaurants/mayoka-village-restaurant/",
+      "status": "indexable",
+      "title": "Mayoka Village Restaurant, Malawi | Feel Malawi",
+      "text_chars": 2245,
+      "content_sha256": "21907084172d624b92d3286eab385c8facf5dd2d40479746998f03e79f247ae5"
+    },
+    {
+      "legacy": "#/restaurant/the-thyolo-house-restaurant",
+      "path": "/restaurants/the-thyolo-house-restaurant/",
+      "canonical": "/restaurants/the-thyolo-house-restaurant/",
+      "status": "indexable",
+      "title": "The Thyolo House Restaurant, Malawi | Feel Malawi",
+      "text_chars": 1957,
+      "content_sha256": "9d3f38d2e0880dd55ea1815d2e15c377eabb6798992d0c121dd07cdc7ce0d3c3"
+    },
+    {
+      "legacy": "#/restaurant/ryalls-restaurant",
+      "path": "/restaurants/ryalls-restaurant/",
+      "canonical": "/restaurants/ryalls-restaurant/",
+      "status": "indexable",
+      "title": "Ryalls Restaurant, Malawi | Feel Malawi",
+      "text_chars": 1929,
+      "content_sha256": "6a6549c84f8731c4e29f45fbd4b2689ac5a5f0421ac4306be3c0da36115da503"
+    },
+    {
+      "legacy": "#/restaurant/ama-khofi",
+      "path": "/restaurants/ama-khofi/",
+      "canonical": "/restaurants/ama-khofi/",
+      "status": "indexable",
+      "title": "Ama Khofi, Malawi | Feel Malawi",
+      "text_chars": 1948,
+      "content_sha256": "5521ab05f8ba8cca0564646bf2804670bfdcec07f23b9d5ada9ccdadf509e5be"
+    },
+    {
+      "legacy": "#/restaurant/kaya-mawa-dining",
+      "path": "/restaurants/kaya-mawa-dining/",
+      "canonical": "/restaurants/kaya-mawa-dining/",
+      "status": "indexable",
+      "title": "Kaya Mawa dining, Malawi | Feel Malawi",
+      "text_chars": 3043,
+      "content_sha256": "5655c40525a63e5b52e2c3d20b69ee8549cec269fc17fe25ae6dc532f1d7f1c2"
+    },
+    {
+      "legacy": "#/restaurant/kips-mangochi",
+      "path": "/restaurants/kips-mangochi/",
+      "canonical": "/restaurants/kips-mangochi/",
+      "status": "indexable",
+      "title": "Kips Mangochi, Malawi | Feel Malawi",
+      "text_chars": 2204,
+      "content_sha256": "1323b23b66fd3725e43f1e31780d6594239a066c60ba3247f2263e843dfb483f"
+    },
+    {
+      "legacy": "#/restaurant/orchid-caf-restaurant",
+      "path": "/restaurants/orchid-caf-restaurant/",
+      "canonical": "/restaurants/orchid-caf-restaurant/",
+      "status": "indexable",
+      "title": "Orchid Café & Restaurant, Malawi | Feel Malawi",
+      "text_chars": 2787,
+      "content_sha256": "c069b143df51b96bb9a6126bfffc26dcfe7bab4f7a43dc58a9634f6c6a405a20"
+    },
+    {
+      "legacy": "#/top10",
+      "path": "/guide/top10/",
+      "canonical": "/guide/top10/",
+      "status": "indexable",
+      "title": "Top 10 things to do and see in Malawi | Feel Malawi",
+      "text_chars": 3911,
+      "content_sha256": "520062a7edf9bf90c9fa7fc9f27fb1472a8e2c26567464162de2ccf661fa86c0"
+    },
+    {
+      "legacy": "#/discover/Lake",
+      "path": "/guide/discover/lake/",
+      "canonical": "/guide/discover/lake/",
+      "status": "indexable",
+      "title": "Lake destinations in Malawi | Feel Malawi",
+      "text_chars": 4372,
+      "content_sha256": "7a731ceb7618f66d5e4e7fb52d8a6083f77231a1e9b7a80aaa5010b971eaa03e"
+    },
+    {
+      "legacy": "#/area/cape-maclear-mangochi",
+      "path": "/guide/area/cape-maclear-mangochi/",
+      "canonical": "/guide/area/cape-maclear-mangochi/",
+      "status": "indexable",
+      "title": "Cape Maclear & Mangochi, Malawi | Feel Malawi",
+      "text_chars": 7293,
+      "content_sha256": "11a443c089c2a79c60948239394990edf29cc250f30e18689acc1b3fafc0565f"
+    },
+    {
+      "legacy": "#/discover/Safari",
+      "path": "/guide/discover/safari/",
+      "canonical": "/guide/discover/safari/",
+      "status": "indexable",
+      "title": "Safari destinations in Malawi | Feel Malawi",
+      "text_chars": 3705,
+      "content_sha256": "4d3511e21f8feb8f04c9acaefedd955b8a960e70991432ec70031f09f760f230"
+    },
+    {
+      "legacy": "#/discover/Mountains",
+      "path": "/guide/discover/mountains/",
+      "canonical": "/guide/discover/mountains/",
+      "status": "indexable",
+      "title": "Mountains destinations in Malawi | Feel Malawi",
+      "text_chars": 3034,
+      "content_sha256": "a4dc830f3e16cf36563895f1c1bcd18dff4f17b5732582176ee8924837a6da76"
+    },
+    {
+      "legacy": "#/discover/Tea & Coffee",
+      "path": "/guide/discover/tea-coffee/",
+      "canonical": "/guide/discover/tea-coffee/",
+      "status": "indexable",
+      "title": "Tea & Coffee destinations in Malawi | Feel Malawi",
+      "text_chars": 1436,
+      "content_sha256": "aa02001da7efc2c1da74623eed27f42346a444c59629773a2c896afe2afdbf78"
+    },
+    {
+      "legacy": "#/discover/Culture",
+      "path": "/guide/discover/culture/",
+      "canonical": "/guide/discover/culture/",
+      "status": "indexable",
+      "title": "Culture destinations in Malawi | Feel Malawi",
+      "text_chars": 7620,
+      "content_sha256": "e5f1b2b93897d1be2832f40dc88cdab59f9cbcaac67f72537dfc0f22d07a53dc"
+    },
+    {
+      "legacy": "#/stay/lake",
+      "path": "/guide/stays/lake/",
+      "canonical": "/guide/stays/lake/",
+      "status": "indexable",
+      "title": "Lake & Islands | Feel Malawi",
+      "text_chars": 10534,
+      "content_sha256": "0d8b376dd4710a798ca89266fdef509c970297f61888d6af9e8297df593bd6d7"
+    },
+    {
+      "legacy": "#/stay/safari",
+      "path": "/guide/stays/safari/",
+      "canonical": "/guide/stays/safari/",
+      "status": "indexable",
+      "title": "Safari | Feel Malawi",
+      "text_chars": 7380,
+      "content_sha256": "7943ce0a94eec1274920c93a6294f9bd4609ed7e03581fc9fd7baa0fafe4887f"
+    },
+    {
+      "legacy": "#/stay/private",
+      "path": "/guide/stays/private/",
+      "canonical": "/guide/stays/private/",
+      "status": "indexable",
+      "title": "Private Villas | Feel Malawi",
+      "text_chars": 5775,
+      "content_sha256": "8cc4b5ad601553c7ed34c0ae1a92637a664477a967935dae58c38b36f35cbf09"
+    },
+    {
+      "legacy": "#/stay/highlands",
+      "path": "/guide/stays/highlands/",
+      "canonical": "/guide/stays/highlands/",
+      "status": "indexable",
+      "title": "Highlands & Forests | Feel Malawi",
+      "text_chars": 6704,
+      "content_sha256": "c0701cce477c83896cf20b1be5cfab1216a684de9a6f3014370fa1326ca582d2"
+    },
+    {
+      "legacy": "#/stay/boutique",
+      "path": "/guide/stays/boutique/",
+      "canonical": "/guide/stays/boutique/",
+      "status": "indexable",
+      "title": "Boutique Hotels | Feel Malawi",
+      "text_chars": 4573,
+      "content_sha256": "3b120a3f1893554594e58bef85d84542aaaadb97ec9d4bc8172d906904e28b69"
+    },
+    {
+      "legacy": "#/stay/all",
+      "path": "/guide/stays/all/",
+      "canonical": "/guide/stays/",
+      "status": "alias",
+      "title": "Explore all 70 stays | Feel Malawi",
+      "text_chars": 23170,
+      "content_sha256": "25e5703cc2b24aff91e16753091fae745631860f41011b34e01c93507ee520c4"
+    },
+    {
+      "legacy": "#/stay/all-stays",
+      "path": "/guide/stays/all-stays/",
+      "canonical": "/guide/stays/all-stays/",
+      "status": "indexable",
+      "title": "Malawi accommodation directory | Feel Malawi",
+      "text_chars": 11964,
+      "content_sha256": "001d16f49c69969f356dda461a3fb2ce14e071f0b2e7b1387376040e88489477"
+    },
+    {
+      "legacy": "#/itineraries/7",
+      "path": "/guide/itineraries/7/",
+      "canonical": "/guide/itineraries/",
+      "status": "alias",
+      "title": "7 day Malawi itinerary | Feel Malawi",
+      "text_chars": 3759,
+      "content_sha256": "37878dc8bd7a6853417b948673c226e14011c57447faf4ecbc69cae228c769ed"
+    },
+    {
+      "legacy": "#/itineraries/10",
+      "path": "/guide/itineraries/10/",
+      "canonical": "/guide/itineraries/10/",
+      "status": "indexable",
+      "title": "10 day Malawi itinerary | Feel Malawi",
+      "text_chars": 3870,
+      "content_sha256": "7130e85557374e2b0560faf16a52c4770e836afc2b32ef8606453fe413c4425a"
+    },
+    {
+      "legacy": "#/itineraries/14",
+      "path": "/guide/itineraries/14/",
+      "canonical": "/guide/itineraries/14/",
+      "status": "indexable",
+      "title": "14 day Malawi itinerary | Feel Malawi",
+      "text_chars": 4846,
+      "content_sha256": "883d20c7a067aadd1ffd549b4071328578358087e3268592e4db1756533fd328"
+    },
+    {
+      "legacy": "#/when-to-go",
+      "path": "/guide/when-to-go/",
+      "canonical": "/guide/when-to-go/",
+      "status": "indexable",
+      "title": "When to visit Malawi | Feel Malawi",
+      "text_chars": 3387,
+      "content_sha256": "14c442b1f9d235516b1398773d89d4c8f889bcc0e12ea188a3fef08f384cae70"
+    },
+    {
+      "legacy": "#/itineraries/21",
+      "path": "/guide/itineraries/21/",
+      "canonical": "/guide/itineraries/21/",
+      "status": "indexable",
+      "title": "21 day Malawi itinerary | Feel Malawi",
+      "text_chars": 5609,
+      "content_sha256": "a12d5d08b1f6849f5892e4916b9542e129524a478f0565c0c2a1a7b6a590b502"
+    },
+    {
+      "legacy": "#/food-culture",
+      "path": "/guide/food-culture/",
+      "canonical": "/guide/food-culture/",
+      "status": "indexable",
+      "title": "Food, people & living culture | Feel Malawi",
+      "text_chars": 5309,
+      "content_sha256": "7a137d85d15ba4dbd53aec30c37131c3f26014c0f7f002b7a240a9c4201f25f5"
+    },
+    {
+      "legacy": "#/conservation",
+      "path": "/guide/conservation/",
+      "canonical": "/guide/conservation/",
+      "status": "indexable",
+      "title": "Wildlife & conservation | Feel Malawi",
+      "text_chars": 5295,
+      "content_sha256": "d9f9ee63316bcd014270801365e04a6e43b0eafe3c3eb6fd712bbd28fe844474"
+    },
+    {
+      "legacy": "#/giving-back",
+      "path": "/guide/giving-back/",
+      "canonical": "/guide/giving-back/",
+      "status": "indexable",
+      "title": "Leave more thanfootprints | Feel Malawi",
+      "text_chars": 3544,
+      "content_sha256": "0df411c43f846e4a31c751fd38fba5c4d70bd395d78e001b45208fbb2073adba"
+    },
+    {
+      "legacy": "#/operators",
+      "path": "/guide/operators/",
+      "canonical": "/guide/operators/",
+      "status": "indexable",
+      "title": "Plan your dream trip | Feel Malawi",
+      "text_chars": 2393,
+      "content_sha256": "9e71d5a6111979da49052df6dd02a35c7668dcb03b20281bc0c9204aa5f01ee1"
+    },
+    {
+      "legacy": "#/getting-around",
+      "path": "/guide/getting-around/",
+      "canonical": "/guide/getting-around/",
+      "status": "indexable",
+      "title": "Getting around | Feel Malawi",
+      "text_chars": 7186,
+      "content_sha256": "ac33c80b36a8c0443794cf9be5c9b047d8474383ebea8c58a8a9fb2527bb4eb2"
+    },
+    {
+      "legacy": "#/visas",
+      "path": "/guide/visas/",
+      "canonical": "/guide/visas/",
+      "status": "indexable",
+      "title": "Immigration & visas | Feel Malawi",
+      "text_chars": 3504,
+      "content_sha256": "9de9fac96cc8c9d6bfa9f11bcb82db1d68b07d82ab4eeade6840a94d736783dd"
+    },
+    {
+      "legacy": "#/etiquette",
+      "path": "/guide/etiquette/",
+      "canonical": "/guide/etiquette/",
+      "status": "indexable",
+      "title": "Do’s & don’ts | Feel Malawi",
+      "text_chars": 2501,
+      "content_sha256": "0f329a865bdfe31a158d016e3111cd978d22a97467d9ecfbb2fa3b3f16087d94"
+    },
+    {
+      "legacy": "#/health",
+      "path": "/guide/health/",
+      "canonical": "/guide/health/",
+      "status": "indexable",
+      "title": "Health, medicines & malaria | Feel Malawi",
+      "text_chars": 3235,
+      "content_sha256": "0a190318bdd3456117cb3f1168c310dc5e26e68edc9c30e5decf92fb1f8e6062"
+    },
+    {
+      "legacy": "#/news",
+      "path": "/guide/news/",
+      "canonical": "/guide/news/",
+      "status": "indexable",
+      "title": "News from Malawi | Feel Malawi",
+      "text_chars": 6951,
+      "content_sha256": "dfb91296ae64895bda78015850c138a5c402b69ea1b758c793b630a9d870ce0a"
+    },
+    {
+      "legacy": "#/thandi",
+      "path": "/guide/thandi/",
+      "canonical": "/guide/thandi/",
+      "status": "indexable",
+      "title": "ThroughThandiwe’s eyes | Feel Malawi",
+      "text_chars": 6133,
+      "content_sha256": "3b3ce27aa719f28a9bd3fe150dd779a4b11f286a98df12e4db995ac48020965c"
+    },
+    {
+      "legacy": "#/thandi/news",
+      "path": "/guide/thandi/news/",
+      "canonical": "/guide/thandi/news/",
+      "status": "indexable",
+      "title": "Thandiwe Kaira — News | Feel Malawi",
+      "text_chars": 1970,
+      "content_sha256": "684a04fd7eb309e4e8f938fb1416f7c89a227598635738395ab818327301fec0"
+    },
+    {
+      "legacy": "#/thandi/features",
+      "path": "/guide/thandi/features/",
+      "canonical": "/guide/thandi/features/",
+      "status": "indexable",
+      "title": "Thandiwe Kaira — Features | Feel Malawi",
+      "text_chars": 5259,
+      "content_sha256": "329678158a7f3593cb5234e77fd73a214ac98a8bc5f0fda528bf55ccb6ddcaf3"
+    },
+    {
+      "legacy": "#/thandi/video",
+      "path": "/guide/thandi/video/",
+      "canonical": "/guide/thandi/video/",
+      "status": "indexable",
+      "title": "Thandiwe Kaira — Video | Feel Malawi",
+      "text_chars": 1182,
+      "content_sha256": "baea953320c0550385c3d5e55caf4d2724e00d5f4102547c4afe4d60edaf4e1a"
+    },
+    {
+      "legacy": "#/curiosities",
+      "path": "/guide/curiosities/",
+      "canonical": "/guide/curiosities/",
+      "status": "indexable",
+      "title": "Small stories. Big discoveries | Feel Malawi",
+      "text_chars": 2963,
+      "content_sha256": "91c3a41f7294682f272968b168d26a853b69845dd414971fb4a1e960a804ecc2"
+    },
+    {
+      "legacy": "#/community",
+      "path": "/guide/community/",
+      "canonical": "/guide/community/",
+      "status": "indexable",
+      "title": "Share your Malawi | Feel Malawi",
+      "text_chars": 678,
+      "content_sha256": "bc424fa12811d94e8f1fc35b291768202279ae37e621440ba4f1a70fd7c538bd"
+    },
+    {
+      "legacy": "#/place/chintheche",
+      "path": "/destinations/chintheche/",
+      "canonical": "/destinations/chintheche/",
+      "status": "indexable",
+      "title": "Chintheche, Malawi | Feel Malawi",
+      "text_chars": 5100,
+      "content_sha256": "5adde04fa6d125e06b066b9fe09c92b30da53e9bd1ed658e4928bb7856f3b6a5"
+    },
+    {
+      "legacy": "#/place/vwaza-marsh-wildlife-reserve",
+      "path": "/destinations/vwaza-marsh-wildlife-reserve/",
+      "canonical": "/destinations/vwaza-marsh-wildlife-reserve/",
+      "status": "indexable",
+      "title": "Vwaza Marsh Wildlife Reserve, Malawi | Feel Malawi",
+      "text_chars": 3504,
+      "content_sha256": "980971b4fb23c7aedd0468999aa27c2179cc23b5fd99a36ffb48b2572425d62f"
+    },
+    {
+      "legacy": "#/place/kaya-mawa",
+      "path": "/stays/kaya-mawa/",
+      "canonical": "/stays/kaya-mawa/",
+      "status": "indexable",
+      "title": "Kaya Mawa, Malawi | Feel Malawi",
+      "text_chars": 4685,
+      "content_sha256": "35ba218d36aa1eabfbd7cdbc4812a9489bfee269f56fedfc5e2f33651aa81b90"
+    },
+    {
+      "legacy": "#/place/pure-likoma",
+      "path": "/stays/pure-likoma/",
+      "canonical": "/stays/pure-likoma/",
+      "status": "indexable",
+      "title": "Pure Likoma, Malawi | Feel Malawi",
+      "text_chars": 3813,
+      "content_sha256": "082bd6fe48ca2e2dd2af39fddce5b704d5c0fbda43b522dc048757d6d8a5d0a5"
+    },
+    {
+      "legacy": "#/place/karonga-cultural-and-museum-centre",
+      "path": "/destinations/karonga-cultural-and-museum-centre/",
+      "canonical": "/destinations/karonga-cultural-and-museum-centre/",
+      "status": "indexable",
+      "title": "Karonga Cultural and Museum Centre, Malawi | Feel Malawi",
+      "text_chars": 3061,
+      "content_sha256": "ef3e34bb6e65c13250822bebaa9594dfa20ee183cc6c0a628b27844c4b94c1b0"
+    },
+    {
+      "legacy": "#/place/makuzi-beach-lodge",
+      "path": "/stays/makuzi-beach-lodge/",
+      "canonical": "/stays/makuzi-beach-lodge/",
+      "status": "indexable",
+      "title": "Makuzi Beach Lodge, Malawi | Feel Malawi",
+      "text_chars": 3580,
+      "content_sha256": "176c2e3b3f58f0837990be626beae65e7758ec09c8a151ce818e2d8892ef71fd"
+    },
+    {
+      "legacy": "#/place/mzuzu",
+      "path": "/destinations/mzuzu/",
+      "canonical": "/destinations/mzuzu/",
+      "status": "indexable",
+      "title": "Mzuzu, Malawi | Feel Malawi",
+      "text_chars": 3263,
+      "content_sha256": "43a810976cef4c9d53051e7dcffc8f2101c94260a89a8421e08a080d5ecf4f38"
+    },
+    {
+      "legacy": "#/place/viphya-highlands",
+      "path": "/destinations/viphya-highlands/",
+      "canonical": "/destinations/viphya-highlands/",
+      "status": "indexable",
+      "title": "Viphya Highlands, Malawi | Feel Malawi",
+      "text_chars": 3346,
+      "content_sha256": "651f7d8cb559899ac49e16cf0af252841ecef408b5cc089317c802538a9cbafb"
+    },
+    {
+      "legacy": "#/place/chizumulu-island",
+      "path": "/destinations/chizumulu-island/",
+      "canonical": "/destinations/chizumulu-island/",
+      "status": "indexable",
+      "title": "Chizumulu Island, Malawi | Feel Malawi",
+      "text_chars": 4599,
+      "content_sha256": "2365369af5e5826f830eb3d0c947aedd50f980f40e4651b400eac22fa250443b"
+    },
+    {
+      "legacy": "#/place/bandawe-mission",
+      "path": "/destinations/bandawe-mission/",
+      "canonical": "/destinations/bandawe-mission/",
+      "status": "indexable",
+      "title": "Bandawe Mission, Malawi | Feel Malawi",
+      "text_chars": 3077,
+      "content_sha256": "7c383be614605e385cf363b0a795f3dc90e2c283b9761d2b0525565909b9e8bf"
+    },
+    {
+      "legacy": "#/place/chitimba",
+      "path": "/destinations/chitimba/",
+      "canonical": "/destinations/chitimba/",
+      "status": "indexable",
+      "title": "Chitimba, Malawi | Feel Malawi",
+      "text_chars": 3019,
+      "content_sha256": "a3c7da64f78c844a6a669b88723db9c470bfce225c418d133561aa1a17634e27"
+    },
+    {
+      "legacy": "#/place/butterfly-space",
+      "path": "/stays/butterfly-space/",
+      "canonical": "/stays/butterfly-space/",
+      "status": "indexable",
+      "title": "Butterfly Space, Malawi | Feel Malawi",
+      "text_chars": 3582,
+      "content_sha256": "5f18c57120ee576449d0fefbd541685f52f7516e094449fdcf9f1bb50d18044e"
+    },
+    {
+      "legacy": "#/place/mayoka-village",
+      "path": "/stays/mayoka-village/",
+      "canonical": "/stays/mayoka-village/",
+      "status": "indexable",
+      "title": "Mayoka Village, Malawi | Feel Malawi",
+      "text_chars": 3662,
+      "content_sha256": "0e601cd047e4faf84a3b00cb80bc346212ca896ddecb0b1df79805732f81fc44"
+    },
+    {
+      "legacy": "#/place/misuku-hills",
+      "path": "/destinations/misuku-hills/",
+      "canonical": "/destinations/misuku-hills/",
+      "status": "indexable",
+      "title": "Misuku Hills, Malawi | Feel Malawi",
+      "text_chars": 5550,
+      "content_sha256": "c55252109c933b8aa5fd38daac6940b7c4c0f3c3c9426a15f63b9f2d642a6d99"
+    },
+    {
+      "legacy": "#/place/mango-drift",
+      "path": "/stays/mango-drift/",
+      "canonical": "/stays/mango-drift/",
+      "status": "indexable",
+      "title": "Mango Drift, Malawi | Feel Malawi",
+      "text_chars": 4432,
+      "content_sha256": "363328fa81057ba1513761ddbb7e4bde769556d0a572fbf0331103c0d8802003"
+    },
+    {
+      "legacy": "#/place/jb-shoreline-villa",
+      "path": "/stays/jb-shoreline-villa/",
+      "canonical": "/stays/jb-shoreline-villa/",
+      "status": "indexable",
+      "title": "JB Shoreline Villa, Malawi | Feel Malawi",
+      "text_chars": 3208,
+      "content_sha256": "8b556d8fe078acf2240370a84b1119d10fe051fafff356a2110dbf7cdae5a344"
+    },
+    {
+      "legacy": "#/place/luwawa-forest-lodge",
+      "path": "/stays/luwawa-forest-lodge/",
+      "canonical": "/stays/luwawa-forest-lodge/",
+      "status": "indexable",
+      "title": "Luwawa Forest Lodge, Malawi | Feel Malawi",
+      "text_chars": 3406,
+      "content_sha256": "39854aa829db6515182d66e657e57ab37953aa42b3d2baa142bd9a29c420545f"
+    },
+    {
+      "legacy": "#/place/mushroom-farm-eco-lodge",
+      "path": "/stays/mushroom-farm-eco-lodge/",
+      "canonical": "/stays/mushroom-farm-eco-lodge/",
+      "status": "indexable",
+      "title": "Mushroom Farm Eco-Lodge, Malawi | Feel Malawi",
+      "text_chars": 4579,
+      "content_sha256": "176500bfd8e04c388fef5200b250f76a0b56ff9406f904289b9fc55d8625d803"
+    },
+    {
+      "legacy": "#/place/chelinda-lodge",
+      "path": "/stays/chelinda-lodge/",
+      "canonical": "/stays/chelinda-lodge/",
+      "status": "indexable",
+      "title": "Chelinda Lodge, Malawi | Feel Malawi",
+      "text_chars": 4105,
+      "content_sha256": "018101174bbe27ecbcfaf9bbc7782b86e7eecefbd7e82e3f4e4637f6e5cca2c7"
+    },
+    {
+      "legacy": "#/place/lakeshore-romantic-bungalow",
+      "path": "/stays/lakeshore-romantic-bungalow/",
+      "canonical": "/stays/lakeshore-romantic-bungalow/",
+      "status": "indexable",
+      "title": "Lakeshore Romantic Bungalow, Malawi | Feel Malawi",
+      "text_chars": 3452,
+      "content_sha256": "d911a5947c7c8a7965e5e4b629032de35637fee82820b3b74215d618b084929a"
+    },
+    {
+      "legacy": "#/place/ulisa-bay-lodge",
+      "path": "/stays/ulisa-bay-lodge/",
+      "canonical": "/stays/ulisa-bay-lodge/",
+      "status": "indexable",
+      "title": "Ulisa Bay Lodge, Malawi | Feel Malawi",
+      "text_chars": 3487,
+      "content_sha256": "f8e354b14c11ded9090b886600aa79cfce30a3c911e03df08d34d65b7edf395d"
+    },
+    {
+      "legacy": "#/place/ndomo-private-house",
+      "path": "/stays/ndomo-private-house/",
+      "canonical": "/stays/ndomo-private-house/",
+      "status": "indexable",
+      "title": "Ndomo Private House, Malawi | Feel Malawi",
+      "text_chars": 3443,
+      "content_sha256": "cc64d0a3608ac5f78572e88065379a0a17c1698b86d24a19489d33c70df1bcfe"
+    },
+    {
+      "legacy": "#/place/sunbird-chintheche",
+      "path": "/stays/sunbird-chintheche/",
+      "canonical": "/stays/sunbird-chintheche/",
+      "status": "indexable",
+      "title": "Sunbird Chintheche, Malawi | Feel Malawi",
+      "text_chars": 2823,
+      "content_sha256": "e1165a93be3770f6e918ccf0b85bcdf7972ad80956ad12c0ed299ac74248a2b5"
+    },
+    {
+      "legacy": "#/place/kande-beach",
+      "path": "/stays/kande-beach/",
+      "canonical": "/stays/kande-beach/",
+      "status": "indexable",
+      "title": "Kande Beach, Malawi | Feel Malawi",
+      "text_chars": 2784,
+      "content_sha256": "23726eeac2c7718340748e45c64e62c54c198d6abbf7e867ea95e3630e0c0ab8"
+    },
+    {
+      "legacy": "#/place/njaya-lodge",
+      "path": "/stays/njaya-lodge/",
+      "canonical": "/stays/njaya-lodge/",
+      "status": "indexable",
+      "title": "Njaya Lodge, Malawi | Feel Malawi",
+      "text_chars": 2992,
+      "content_sha256": "6bc25c591d5a461a96a60ec98b1bacdb80194a83fc0221ca70b52203a3d4ac6b"
+    },
+    {
+      "legacy": "#/place/kachere-kastle",
+      "path": "/stays/kachere-kastle/",
+      "canonical": "/stays/kachere-kastle/",
+      "status": "indexable",
+      "title": "Kachere Kastle, Malawi | Feel Malawi",
+      "text_chars": 2629,
+      "content_sha256": "0dbe8d126eeef1c411c1a7cc427d95d816ea0f4f0255f5b0b7529f2a88ade6a7"
+    },
+    {
+      "legacy": "#/place/chelinda-camp",
+      "path": "/stays/chelinda-camp/",
+      "canonical": "/stays/chelinda-camp/",
+      "status": "indexable",
+      "title": "Chelinda Camp, Malawi | Feel Malawi",
+      "text_chars": 2998,
+      "content_sha256": "daf71c7912c1c252a99a3ecebc648639d44ef549b3872fc45b3a3ef85aefd71e"
+    },
+    {
+      "legacy": "#/place/chongoni-rock-art-area",
+      "path": "/destinations/chongoni-rock-art-area/",
+      "canonical": "/destinations/chongoni-rock-art-area/",
+      "status": "indexable",
+      "title": "Chongoni Rock-Art Area, Malawi | Feel Malawi",
+      "text_chars": 3999,
+      "content_sha256": "1d73f2cd7de6f2f1373a0f1d6fdf217d2850fade49334de0fa6f17913b7e1d60"
+    },
+    {
+      "legacy": "#/place/mua-mission-kungoni",
+      "path": "/destinations/mua-mission-kungoni/",
+      "canonical": "/destinations/mua-mission-kungoni/",
+      "status": "indexable",
+      "title": "Mua Mission & Kungoni, Malawi | Feel Malawi",
+      "text_chars": 3221,
+      "content_sha256": "586a77cefe1c7127effb0abbe46d3fd6e4cffd7b950e3ffad2d3de18576e6280"
+    },
+    {
+      "legacy": "#/place/lilongwe",
+      "path": "/destinations/lilongwe/",
+      "canonical": "/destinations/lilongwe/",
+      "status": "indexable",
+      "title": "Lilongwe, Malawi | Feel Malawi",
+      "text_chars": 5803,
+      "content_sha256": "f8b3e545410a48180548826294157bbcf120b1b4a233e5967e823faa48e99179"
+    },
+    {
+      "legacy": "#/place/safari-beach-lodge",
+      "path": "/stays/safari-beach-lodge/",
+      "canonical": "/stays/safari-beach-lodge/",
+      "status": "indexable",
+      "title": "Safari Beach Lodge, Malawi | Feel Malawi",
+      "text_chars": 3768,
+      "content_sha256": "361f0deb3c1ef17c9e3f8a500afb9fbac5bee7a4181723fd2e25e0f60602efbf"
+    },
+    {
+      "legacy": "#/place/wheelhouse-marina",
+      "path": "/stays/wheelhouse-marina/",
+      "canonical": "/stays/wheelhouse-marina/",
+      "status": "indexable",
+      "title": "Wheelhouse Marina, Malawi | Feel Malawi",
+      "text_chars": 4344,
+      "content_sha256": "a3564c93da1593ee1ab4c15e005cd13b4125e5f672c8b1c4056eb88a5bea62e8"
+    },
+    {
+      "legacy": "#/place/blue-zebra-island-lodge",
+      "path": "/stays/blue-zebra-island-lodge/",
+      "canonical": "/stays/blue-zebra-island-lodge/",
+      "status": "indexable",
+      "title": "Blue Zebra Island Lodge, Malawi | Feel Malawi",
+      "text_chars": 3896,
+      "content_sha256": "4adc6b3af73e0cf7a65519145b61ed655e789a68040c158fbecf29979acdc441"
+    },
+    {
+      "legacy": "#/place/ntchisi-forest-lodge",
+      "path": "/stays/ntchisi-forest-lodge/",
+      "canonical": "/stays/ntchisi-forest-lodge/",
+      "status": "indexable",
+      "title": "Ntchisi Forest Lodge, Malawi | Feel Malawi",
+      "text_chars": 3988,
+      "content_sha256": "4d1cbc2e20601e2b1bbac4ab265ce129831cc9e11fddf7356bf0aac60fba3407"
+    },
+    {
+      "legacy": "#/place/tongole-wilderness-lodge",
+      "path": "/stays/tongole-wilderness-lodge/",
+      "canonical": "/stays/tongole-wilderness-lodge/",
+      "status": "indexable",
+      "title": "Tongole Wilderness Lodge, Malawi | Feel Malawi",
+      "text_chars": 4017,
+      "content_sha256": "38a234e50cf8a39a0ad5e7e83b6653b8b1f7f586ae95d245828f50a40ddf2e9c"
+    },
+    {
+      "legacy": "#/place/dzalanyama-forest-reserve",
+      "path": "/destinations/dzalanyama-forest-reserve/",
+      "canonical": "/destinations/dzalanyama-forest-reserve/",
+      "status": "indexable",
+      "title": "Dzalanyama Forest Reserve, Malawi | Feel Malawi",
+      "text_chars": 4530,
+      "content_sha256": "ec47de35cdce4d490b3619930cdf7ab1c90a48c8e430e47eb48325893862ada2"
+    },
+    {
+      "legacy": "#/place/ntchisi-forest-reserve",
+      "path": "/destinations/ntchisi-forest-reserve/",
+      "canonical": "/destinations/ntchisi-forest-reserve/",
+      "status": "indexable",
+      "title": "Ntchisi Forest Reserve, Malawi | Feel Malawi",
+      "text_chars": 4039,
+      "content_sha256": "ecdcf59c849e83ff68b498e910e2926e525ec91a48b8cacc6f6658b5a406e6c7"
+    },
+    {
+      "legacy": "#/place/kasungu-national-park",
+      "path": "/destinations/kasungu-national-park/",
+      "canonical": "/destinations/kasungu-national-park/",
+      "status": "indexable",
+      "title": "Kasungu National Park, Malawi | Feel Malawi",
+      "text_chars": 2939,
+      "content_sha256": "09a17c82f3787bf4c1ce2be96726b3b03108f4903417e1f5d017306bcb9b2d7c"
+    },
+    {
+      "legacy": "#/place/dedza-pottery",
+      "path": "/destinations/dedza-pottery/",
+      "canonical": "/destinations/dedza-pottery/",
+      "status": "indexable",
+      "title": "Dedza Pottery, Malawi | Feel Malawi",
+      "text_chars": 4684,
+      "content_sha256": "739c382e35a1f93f7e4b0b277e575f3de6c1d85d295636c160e058ab2a9be107"
+    },
+    {
+      "legacy": "#/place/nkhotakota-town",
+      "path": "/destinations/nkhotakota-town/",
+      "canonical": "/destinations/nkhotakota-town/",
+      "status": "indexable",
+      "title": "Nkhotakota Town, Malawi | Feel Malawi",
+      "text_chars": 2702,
+      "content_sha256": "0e8b7d13796b3055a31a04989252fe54dc2d9440792fcbd52130b783baeb80c6"
+    },
+    {
+      "legacy": "#/place/kumbali-country-lodge",
+      "path": "/stays/kumbali-country-lodge/",
+      "canonical": "/stays/kumbali-country-lodge/",
+      "status": "indexable",
+      "title": "Kumbali Country Lodge, Malawi | Feel Malawi",
+      "text_chars": 3804,
+      "content_sha256": "15c71db02266f3c609a8702f22715bd920791df53e6f1ab2c380733206b7cafc"
+    },
+    {
+      "legacy": "#/place/lilongwe-wildlife-centre",
+      "path": "/destinations/lilongwe-wildlife-centre/",
+      "canonical": "/destinations/lilongwe-wildlife-centre/",
+      "status": "indexable",
+      "title": "Lilongwe Wildlife Centre, Malawi | Feel Malawi",
+      "text_chars": 4428,
+      "content_sha256": "7b390319d1cc4a7c7e674efccf9e76c7ab17717d997615a7d92ee37cd79f07fd"
+    },
+    {
+      "legacy": "#/place/latitude-13",
+      "path": "/stays/latitude-13/",
+      "canonical": "/stays/latitude-13/",
+      "status": "indexable",
+      "title": "Latitude 13, Malawi | Feel Malawi",
+      "text_chars": 3124,
+      "content_sha256": "9d9efeb6a7a4668a4b8998ef40770697cd50bbf7ee0c8e46f2a334ce38aa85ba"
+    },
+    {
+      "legacy": "#/place/kachenga-bush-camp",
+      "path": "/stays/kachenga-bush-camp/",
+      "canonical": "/stays/kachenga-bush-camp/",
+      "status": "indexable",
+      "title": "Kachenga Bush Camp, Malawi | Feel Malawi",
+      "text_chars": 3289,
+      "content_sha256": "97921c02b1b1c39cd5b8b4d3740e9bf8bd4757b95cb18cfc22c1fc51d11a5597"
+    },
+    {
+      "legacy": "#/place/bua-river-lodge",
+      "path": "/stays/bua-river-lodge/",
+      "canonical": "/stays/bua-river-lodge/",
+      "status": "indexable",
+      "title": "Bua River Lodge, Malawi | Feel Malawi",
+      "text_chars": 3563,
+      "content_sha256": "bbf7494b6765834dda3dcc406dda04efd3e68b8ab1d75b79824106a7537a48ad"
+    },
+    {
+      "legacy": "#/place/rafiki-safari-camp",
+      "path": "/stays/rafiki-safari-camp/",
+      "canonical": "/stays/rafiki-safari-camp/",
+      "status": "indexable",
+      "title": "Rafiki Safari Camp, Malawi | Feel Malawi",
+      "text_chars": 3490,
+      "content_sha256": "b04e5973fa08e24dd534c67f1cd32fcb9142eba8bcd0f92ac375c4060daeb569"
+    },
+    {
+      "legacy": "#/place/kumbali-lake-retreat",
+      "path": "/stays/kumbali-lake-retreat/",
+      "canonical": "/stays/kumbali-lake-retreat/",
+      "status": "indexable",
+      "title": "Kumbali Lake Retreat, Malawi | Feel Malawi",
+      "text_chars": 3260,
+      "content_sha256": "96b6b102629a9f27362d22cb489dfa2f7a18b79493aec8ffd1b98dd086730ae3"
+    },
+    {
+      "legacy": "#/place/sunbird-livingstonia-beach",
+      "path": "/stays/sunbird-livingstonia-beach/",
+      "canonical": "/stays/sunbird-livingstonia-beach/",
+      "status": "indexable",
+      "title": "Sunbird Livingstonia Beach, Malawi | Feel Malawi",
+      "text_chars": 2965,
+      "content_sha256": "6abffca188f187f7aaef37084d2bfdb86acb198681bddea4c0539145968893bf"
+    },
+    {
+      "legacy": "#/place/president-hotel-at-umodzi-park",
+      "path": "/stays/president-hotel-at-umodzi-park/",
+      "canonical": "/stays/president-hotel-at-umodzi-park/",
+      "status": "indexable",
+      "title": "President Hotel at Umodzi Park, Malawi | Feel Malawi",
+      "text_chars": 3735,
+      "content_sha256": "fd7e98d99be17b3450e1f257b60bf1ccba83468d60e71d12a14176d250131661"
+    },
+    {
+      "legacy": "#/place/africa-house-malawi",
+      "path": "/stays/africa-house-malawi/",
+      "canonical": "/stays/africa-house-malawi/",
+      "status": "indexable",
+      "title": "Africa House Malawi | Feel Malawi",
+      "text_chars": 3185,
+      "content_sha256": "8bb057a99e7c9151d68526d35990832342942ff68db8b3396d45798f761e05a4"
+    },
+    {
+      "legacy": "#/place/blantyre",
+      "path": "/destinations/blantyre/",
+      "canonical": "/destinations/blantyre/",
+      "status": "indexable",
+      "title": "Blantyre, Malawi | Feel Malawi",
+      "text_chars": 6066,
+      "content_sha256": "55391de6832ebd1b14ed605ffd5b4194cb4168ea6251049b838ede044c871f88"
+    },
+    {
+      "legacy": "#/place/kuwona-cottage",
+      "path": "/stays/kuwona-cottage/",
+      "canonical": "/stays/kuwona-cottage/",
+      "status": "indexable",
+      "title": "Kuwona Cottage, Malawi | Feel Malawi",
+      "text_chars": 2803,
+      "content_sha256": "2282cde786bc2fd006c5cce8bf4a18f8d3d3d80b0435243cb4e447afaf394c49"
+    },
+    {
+      "legacy": "#/place/dzalanyama-forest-lodge",
+      "path": "/stays/dzalanyama-forest-lodge/",
+      "canonical": "/stays/dzalanyama-forest-lodge/",
+      "status": "indexable",
+      "title": "Dzalanyama Forest Lodge, Malawi | Feel Malawi",
+      "text_chars": 2621,
+      "content_sha256": "77b2068794fa7c235d8519df74a58effbc429b4f28addf1365f50ffe4c75348c"
+    },
+    {
+      "legacy": "#/place/conforzi-lake-house",
+      "path": "/stays/conforzi-lake-house/",
+      "canonical": "/stays/conforzi-lake-house/",
+      "status": "indexable",
+      "title": "Conforzi Lake House, Malawi | Feel Malawi",
+      "text_chars": 3710,
+      "content_sha256": "a42a242605b396c4c5680be7d06d57b1d5d81619daa7b45092744314d5b52e12"
+    },
+    {
+      "legacy": "#/place/conforzi-beach-house",
+      "path": "/stays/conforzi-beach-house/",
+      "canonical": "/stays/conforzi-beach-house/",
+      "status": "indexable",
+      "title": "Conforzi Beach House, Malawi | Feel Malawi",
+      "text_chars": 4177,
+      "content_sha256": "a39c274fe410de6f9985df0187bad865b9a3b527c5a4ee12104bf8c339092c89"
+    },
+    {
+      "legacy": "#/place/mvuu-lodge",
+      "path": "/stays/mvuu-lodge/",
+      "canonical": "/stays/mvuu-lodge/",
+      "status": "indexable",
+      "title": "Mvuu Lodge, Malawi | Feel Malawi",
+      "text_chars": 4432,
+      "content_sha256": "a2924dd59ba6c98d8d1874e7cd6ae123a25ac2c5b20406be3752546511ad31d6"
+    },
+    {
+      "legacy": "#/place/kuthengo-camp",
+      "path": "/stays/kuthengo-camp/",
+      "canonical": "/stays/kuthengo-camp/",
+      "status": "indexable",
+      "title": "Kuthengo Camp, Malawi | Feel Malawi",
+      "text_chars": 4056,
+      "content_sha256": "5c49abdee44181b92a142c5729762bbcaef097709e4ae6298fe4aa58059c3e9d"
+    },
+    {
+      "legacy": "#/place/mkulumadzi-lodge",
+      "path": "/stays/mkulumadzi-lodge/",
+      "canonical": "/stays/mkulumadzi-lodge/",
+      "status": "indexable",
+      "title": "Mkulumadzi Lodge, Malawi | Feel Malawi",
+      "text_chars": 4144,
+      "content_sha256": "99676b36e50f22dd411465400b6804a2e954954ca0cf25f40111771f9965db47"
+    },
+    {
+      "legacy": "#/place/huntingdon-house",
+      "path": "/stays/huntingdon-house/",
+      "canonical": "/stays/huntingdon-house/",
+      "status": "indexable",
+      "title": "Huntingdon House, Malawi | Feel Malawi",
+      "text_chars": 4151,
+      "content_sha256": "5bfde7fd0091e784bb6dbc9a1863d868ac73f45c48a5fad68e7d824b8af28970"
+    },
+    {
+      "legacy": "#/place/pumulani-lodge",
+      "path": "/stays/pumulani-lodge/",
+      "canonical": "/stays/pumulani-lodge/",
+      "status": "indexable",
+      "title": "Pumulani Lodge, Malawi | Feel Malawi",
+      "text_chars": 3984,
+      "content_sha256": "a7fd1b28e8ba0e520d000b2a99453bfe37980b6130bfafa6d3717ab2b1044d97"
+    },
+    {
+      "legacy": "#/place/mumbo-island-camp",
+      "path": "/stays/mumbo-island-camp/",
+      "canonical": "/stays/mumbo-island-camp/",
+      "status": "indexable",
+      "title": "Mumbo Island Camp, Malawi | Feel Malawi",
+      "text_chars": 4351,
+      "content_sha256": "3f84d65a159d24feecff07e80fa8a1854567efa4833725df8e02ed420f3fe94a"
+    },
+    {
+      "legacy": "#/place/zomba-forest-lodge",
+      "path": "/stays/zomba-forest-lodge/",
+      "canonical": "/stays/zomba-forest-lodge/",
+      "status": "indexable",
+      "title": "Zomba Forest Lodge, Malawi | Feel Malawi",
+      "text_chars": 4107,
+      "content_sha256": "35156d5498c87b61f65d9a780b71a01d4a01084d5bd4c50dcd865dde9d017a07"
+    },
+    {
+      "legacy": "#/place/thawale-lodge",
+      "path": "/stays/thawale-lodge/",
+      "canonical": "/stays/thawale-lodge/",
+      "status": "indexable",
+      "title": "Thawale Lodge, Malawi | Feel Malawi",
+      "text_chars": 4021,
+      "content_sha256": "d19a51da407933487a1476fa1026f4ae7abf155b1d2b102a7bc3f0fc3b498963"
+    },
+    {
+      "legacy": "#/place/lengwe-national-park",
+      "path": "/destinations/lengwe-national-park/",
+      "canonical": "/destinations/lengwe-national-park/",
+      "status": "indexable",
+      "title": "Lengwe National Park, Malawi | Feel Malawi",
+      "text_chars": 3573,
+      "content_sha256": "c0a44555723df468a29c90151211769204ec1c66dd0456c0408929dbe706f319"
+    },
+    {
+      "legacy": "#/place/chembe-eagles-nest",
+      "path": "/stays/chembe-eagles-nest/",
+      "canonical": "/stays/chembe-eagles-nest/",
+      "status": "indexable",
+      "title": "Chembe Eagles Nest, Malawi | Feel Malawi",
+      "text_chars": 3346,
+      "content_sha256": "7e2e9a37aa53868e1db97512b41ff9fe3d1da808834cde411ab7fb7f3640a6b2"
+    },
+    {
+      "legacy": "#/place/monkey-bay",
+      "path": "/destinations/monkey-bay/",
+      "canonical": "/destinations/monkey-bay/",
+      "status": "indexable",
+      "title": "Monkey Bay, Malawi | Feel Malawi",
+      "text_chars": 6593,
+      "content_sha256": "bc374c680739fea80f6bbd4894db81f3d68b5b03627c7be91580f19ed00f5ff9"
+    },
+    {
+      "legacy": "#/place/lake-chilwa",
+      "path": "/destinations/lake-chilwa/",
+      "canonical": "/destinations/lake-chilwa/",
+      "status": "indexable",
+      "title": "Lake Chilwa, Malawi | Feel Malawi",
+      "text_chars": 4012,
+      "content_sha256": "26e8308fb1433aa78eac452e72fba0e9360561670acde703416a008c743c6326"
+    },
+    {
+      "legacy": "#/place/elephant-marsh",
+      "path": "/destinations/elephant-marsh/",
+      "canonical": "/destinations/elephant-marsh/",
+      "status": "indexable",
+      "title": "Elephant Marsh, Malawi | Feel Malawi",
+      "text_chars": 6384,
+      "content_sha256": "f60fafe6932fba90edee35b01d06eb844cea2e25e5bc35695880340af98c8cbb"
+    },
+    {
+      "legacy": "#/place/mwabvi-wildlife-reserve",
+      "path": "/destinations/mwabvi-wildlife-reserve/",
+      "canonical": "/destinations/mwabvi-wildlife-reserve/",
+      "status": "indexable",
+      "title": "Mwabvi Wildlife Reserve, Malawi | Feel Malawi",
+      "text_chars": 4600,
+      "content_sha256": "19ac46aff028213a73a614f678600795d319271fa4dea5654dff22fbf20f2958"
+    },
+    {
+      "legacy": "#/place/mandala-house",
+      "path": "/destinations/mandala-house/",
+      "canonical": "/destinations/mandala-house/",
+      "status": "indexable",
+      "title": "Mandala House, Malawi | Feel Malawi",
+      "text_chars": 3917,
+      "content_sha256": "2a4aa4ce8f2b01a1eaf3d7a6108e7f871e74ba68b2c74dcf563fab4ef588c72e"
+    },
+    {
+      "legacy": "#/place/mangochi-forest-reserve",
+      "path": "/destinations/mangochi-forest-reserve/",
+      "canonical": "/destinations/mangochi-forest-reserve/",
+      "status": "indexable",
+      "title": "Mangochi Forest Reserve, Malawi | Feel Malawi",
+      "text_chars": 2824,
+      "content_sha256": "fec3d0eae0b1f5ebf56efc458ca56a25a1aab2c8bcce6f6a760360160ab59047"
+    },
+    {
+      "legacy": "#/place/the-makokola-retreat",
+      "path": "/stays/the-makokola-retreat/",
+      "canonical": "/stays/the-makokola-retreat/",
+      "status": "indexable",
+      "title": "The Makokola Retreat, Malawi | Feel Malawi",
+      "text_chars": 4009,
+      "content_sha256": "b4e8ad56995efbf38f8b125f81038670098211f8409548b51b3f6879e9b67a58"
+    },
+    {
+      "legacy": "#/place/chawani-bungalow",
+      "path": "/stays/chawani-bungalow/",
+      "canonical": "/stays/chawani-bungalow/",
+      "status": "indexable",
+      "title": "Chawani Bungalow, Malawi | Feel Malawi",
+      "text_chars": 3969,
+      "content_sha256": "745852e3dc66c500ad7b788a7f3623b95a00fb800dad5f42984448e3a6c01f4d"
+    },
+    {
+      "legacy": "#/place/sunbird-nkopola",
+      "path": "/stays/sunbird-nkopola/",
+      "canonical": "/stays/sunbird-nkopola/",
+      "status": "indexable",
+      "title": "Sunbird Nkopola, Malawi | Feel Malawi",
+      "text_chars": 3695,
+      "content_sha256": "1bf2a6253407704fe985941a40ff746b975018812b2c1aaee1adf8b05d6b7680"
+    },
+    {
+      "legacy": "#/place/domwe-island-adventure-camp",
+      "path": "/stays/domwe-island-adventure-camp/",
+      "canonical": "/stays/domwe-island-adventure-camp/",
+      "status": "indexable",
+      "title": "Domwe Island Adventure Camp, Malawi | Feel Malawi",
+      "text_chars": 3658,
+      "content_sha256": "c3cd05d8303a9b848cdcb0e13b32dfbb2c3d233990bde4f57a8b552a9df9a366"
+    },
+    {
+      "legacy": "#/place/the-bay-cottage",
+      "path": "/stays/the-bay-cottage/",
+      "canonical": "/stays/the-bay-cottage/",
+      "status": "indexable",
+      "title": "The Bay Cottage, Malawi | Feel Malawi",
+      "text_chars": 3874,
+      "content_sha256": "4df05af3c0241c657b7cea9d49b083c33eb43e724a1864088f8b124cd8d3a357"
+    },
+    {
+      "legacy": "#/place/escapes",
+      "path": "/stays/escapes/",
+      "canonical": "/stays/escapes/",
+      "status": "indexable",
+      "title": "Escapes, Malawi | Feel Malawi",
+      "text_chars": 3853,
+      "content_sha256": "a3f82880110be1a08eb4a92cc677d3e548ae342c4ae9221ecffa6d08c1b100d6"
+    },
+    {
+      "legacy": "#/place/sunbird-ku-chawe",
+      "path": "/stays/sunbird-ku-chawe/",
+      "canonical": "/stays/sunbird-ku-chawe/",
+      "status": "indexable",
+      "title": "Sunbird Ku Chawe, Malawi | Feel Malawi",
+      "text_chars": 3229,
+      "content_sha256": "5aba3ee0c4383f53c021fd5c840a96404400fb2a1975badb4e033d0ed44ff2f4"
+    },
+    {
+      "legacy": "#/place/the-thyolo-house",
+      "path": "/stays/the-thyolo-house/",
+      "canonical": "/stays/the-thyolo-house/",
+      "status": "indexable",
+      "title": "The Thyolo House, Malawi | Feel Malawi",
+      "text_chars": 4562,
+      "content_sha256": "9e3a7eafc861ed723b0eee38190ded7ef2e7ae4a6a19b6bd55d399cabc4ba35b"
+    },
+    {
+      "legacy": "#/place/protea-hotel-blantyre-ryalls",
+      "path": "/stays/protea-hotel-blantyre-ryalls/",
+      "canonical": "/stays/protea-hotel-blantyre-ryalls/",
+      "status": "indexable",
+      "title": "Protea Hotel Blantyre Ryalls, Malawi | Feel Malawi",
+      "text_chars": 3749,
+      "content_sha256": "d2b4c42541365f4913a6b110c7e6060d9968aeaac21b71de8a86d829d4633102"
+    },
+    {
+      "legacy": "#/place/the-cabana",
+      "path": "/stays/the-cabana/",
+      "canonical": "/stays/the-cabana/",
+      "status": "indexable",
+      "title": "The Cabana, Malawi | Feel Malawi",
+      "text_chars": 3517,
+      "content_sha256": "8166d5a2b30ff2b82887978a6eb43359c83ab9b48163e04202e148b688dbbf9c"
+    },
+    {
+      "legacy": "#/place/norman-carr-cottage",
+      "path": "/stays/norman-carr-cottage/",
+      "canonical": "/stays/norman-carr-cottage/",
+      "status": "indexable",
+      "title": "Norman Carr Cottage, Malawi | Feel Malawi",
+      "text_chars": 3161,
+      "content_sha256": "ce41820f6d5ec2be1afcb898f410f11bd63a5ee6cb3a15fca63cf0f42da544c0"
+    },
+    {
+      "legacy": "#/place/mvuu-camp",
+      "path": "/stays/mvuu-camp/",
+      "canonical": "/stays/mvuu-camp/",
+      "status": "indexable",
+      "title": "Mvuu Camp, Malawi | Feel Malawi",
+      "text_chars": 3629,
+      "content_sha256": "4fd933dd31563c03c67a45a2d0343ec6465850c56241cb028f860537ba38b39b"
+    },
+    {
+      "legacy": "#/place/africawildtruck-camp-lodge",
+      "path": "/stays/africawildtruck-camp-lodge/",
+      "canonical": "/stays/africawildtruck-camp-lodge/",
+      "status": "indexable",
+      "title": "AfricaWildTruck Camp & Lodge, Malawi | Feel Malawi",
+      "text_chars": 3193,
+      "content_sha256": "fe3a1d38e53a855289934a20d14afac71b00e17a7028faf7c3f7a2d8928ec70c"
+    },
+    {
+      "legacy": "#/place/mgoza-lodge",
+      "path": "/stays/mgoza-lodge/",
+      "canonical": "/stays/mgoza-lodge/",
+      "status": "indexable",
+      "title": "Mgoza Lodge, Malawi | Feel Malawi",
+      "text_chars": 2621,
+      "content_sha256": "86eddfafb24510b49d59c3dccf1bd8a0872771b65237476adc2200fa0b5b2150"
+    },
+    {
+      "legacy": "#/place/thumbi-view-lodge",
+      "path": "/stays/thumbi-view-lodge/",
+      "canonical": "/stays/thumbi-view-lodge/",
+      "status": "indexable",
+      "title": "Thumbi View Lodge, Malawi | Feel Malawi",
+      "text_chars": 3229,
+      "content_sha256": "ca401d99964f300e4177b01f0126730c3a38020c509373d124003f9acd40abfc"
+    },
+    {
+      "legacy": "#/place/kara-o-mula-country-lodge",
+      "path": "/stays/kara-o-mula-country-lodge/",
+      "canonical": "/stays/kara-o-mula-country-lodge/",
+      "status": "indexable",
+      "title": "Kara O’Mula Country Lodge, Malawi | Feel Malawi",
+      "text_chars": 3028,
+      "content_sha256": "b906fea55d5633088f65b5bda8e9aae8f0d51b4efb19215daec6b2dcb73689c7"
+    },
+    {
+      "legacy": "#/place/sunbird-mount-soche",
+      "path": "/stays/sunbird-mount-soche/",
+      "canonical": "/stays/sunbird-mount-soche/",
+      "status": "indexable",
+      "title": "Sunbird Mount Soche, Malawi | Feel Malawi",
+      "text_chars": 2958,
+      "content_sha256": "6c4f0b2c3fa26d39c5c9ef01bc52f413ba6f86da9a0378d9cd42ed6acf4b213c"
+    },
+    {
+      "legacy": "#/place/amaryllis-hotel",
+      "path": "/stays/amaryllis-hotel/",
+      "canonical": "/stays/amaryllis-hotel/",
+      "status": "indexable",
+      "title": "Amaryllis Hotel, Malawi | Feel Malawi",
+      "text_chars": 3782,
+      "content_sha256": "77b1e76976412d9b92361ca85a83e6d4d8796d7c0b998f0b0295ff910cd72183"
+    },
+    {
+      "legacy": "#/place/game-haven-lodge",
+      "path": "/stays/game-haven-lodge/",
+      "canonical": "/stays/game-haven-lodge/",
+      "status": "indexable",
+      "title": "Game Haven Lodge, Malawi | Feel Malawi",
+      "text_chars": 2415,
+      "content_sha256": "724d21e577d763d3bb69ececb407bc5b8e85b064d9796128784284697df3a04d"
+    },
+    {
+      "legacy": "#/place/zua-safari-lodge",
+      "path": "/stays/zua-safari-lodge/",
+      "canonical": "/stays/zua-safari-lodge/",
+      "status": "indexable",
+      "title": "Zua Safari Lodge, Malawi | Feel Malawi",
+      "text_chars": 2853,
+      "content_sha256": "581597878722672da2804719fb28dfbc6455127ed0d2141176080a745e68256e"
+    },
+    {
+      "legacy": "#/place/hill-springs-lodge",
+      "path": "/stays/hill-springs-lodge/",
+      "canonical": "/stays/hill-springs-lodge/",
+      "status": "indexable",
+      "title": "Hill Springs Lodge, Malawi | Feel Malawi",
+      "text_chars": 2725,
+      "content_sha256": "290b3de9e9c3c84476bd1490a4e7b06dab6343213355ca37d02b6c2aeec3f0ae"
+    },
+    {
+      "legacy": "#/place/thangadzi-lodge",
+      "path": "/stays/thangadzi-lodge/",
+      "canonical": "/stays/thangadzi-lodge/",
+      "status": "indexable",
+      "title": "Thangadzi Lodge, Malawi | Feel Malawi",
+      "text_chars": 3446,
+      "content_sha256": "58cf20e04a711036444fe70b5d5fd76b01edbe31ceb43640d9aa51348e330cda"
+    },
+    {
+      "legacy": "#/place/fisherman-s-rest",
+      "path": "/stays/fisherman-s-rest/",
+      "canonical": "/stays/fisherman-s-rest/",
+      "status": "indexable",
+      "title": "Fisherman's Rest, Malawi | Feel Malawi",
+      "text_chars": 2713,
+      "content_sha256": "93375a2415cffd254ad45f623d59777337b56934774246debb8701ef5b7c3b29"
+    },
+    {
+      "legacy": "#/place/warm-heart-adventure-lodge",
+      "path": "/stays/warm-heart-adventure-lodge/",
+      "canonical": "/stays/warm-heart-adventure-lodge/",
+      "status": "indexable",
+      "title": "Warm Heart Adventure Lodge, Malawi | Feel Malawi",
+      "text_chars": 2474,
+      "content_sha256": "31b44adbc9a00cbc5f969bc52010f5ab0a235bf7f204140ad95d2a8fdabc5340"
+    },
+    {
+      "legacy": "#/story/lake",
+      "path": "/stories/lake/",
+      "canonical": "/stories/lake/",
+      "status": "indexable",
+      "title": "The lake that feels like an ocean | Feel Malawi",
+      "text_chars": 2093,
+      "content_sha256": "d9b08efc12175eb1648d59595ebe1045b0a3022e3055ba350dc27968cccb8c96"
+    },
+    {
+      "legacy": "#/story/wild",
+      "path": "/stories/wild/",
+      "canonical": "/stories/wild/",
+      "status": "indexable",
+      "title": "How Malawi rebuilt its wildlife reserves | Feel Malawi",
+      "text_chars": 1959,
+      "content_sha256": "56afa7f64d93a66053ab1b9c0052d218113c49060898e91dc137a641476fcf3f"
+    },
+    {
+      "legacy": "#/story/tea",
+      "path": "/stories/tea/",
+      "canonical": "/stories/tea/",
+      "status": "indexable",
+      "title": "Beyond the tea fields | Feel Malawi",
+      "text_chars": 1826,
+      "content_sha256": "407e66a34c54a20c61ea94ec84e0acac6bdfd5f967530ce345fcf8259049ba0c"
+    },
+    {
+      "legacy": "#/story/north",
+      "path": "/stories/north/",
+      "canonical": "/stories/north/",
+      "status": "indexable",
+      "title": "The north, at its own pace | Feel Malawi",
+      "text_chars": 1763,
+      "content_sha256": "7071af8f0acdb695eea9943654c2225220c21e3c21be3f24e3aafa2a98910c02"
+    },
+    {
+      "legacy": "#/story/first",
+      "path": "/stories/first/",
+      "canonical": "/stories/first/",
+      "status": "indexable",
+      "title": "Your first journey through Malawi | Feel Malawi",
+      "text_chars": 1803,
+      "content_sha256": "2a1cad3fa6ff7a28e2a6343b5c01ce65e57f6ff49dea64d5aa6f72f20ceb6e37"
+    },
+    {
+      "legacy": "#/story/island",
+      "path": "/stories/island/",
+      "canonical": "/stories/island/",
+      "status": "indexable",
+      "title": "Likoma: an island apart | Feel Malawi",
+      "text_chars": 1696,
+      "content_sha256": "5322bcccd56a225e31cca8201ae2573f6c995fa83cf515dfef14d8652fcb87b8"
+    },
+    {
+      "legacy": "#/story/heritage",
+      "path": "/stories/heritage/",
+      "canonical": "/stories/heritage/",
+      "status": "indexable",
+      "title": "Reading a landscape through history | Feel Malawi",
+      "text_chars": 1929,
+      "content_sha256": "6331cc99232e5a28ffa98e58297b650f67ffaea00f4d5999db8b82c1b855bcb5"
+    },
+    {
+      "legacy": "#/story/ilala-journey",
+      "path": "/stories/ilala-journey/",
+      "canonical": "/stories/ilala-journey/",
+      "status": "indexable",
+      "title": "The long way across the lake | Feel Malawi",
+      "text_chars": 2646,
+      "content_sha256": "13e0c6b860cbb077b186c9b36b1dbb61cd586352c3eb981656db26e77ae49c96"
+    },
+    {
+      "legacy": "#/story/mandala-house",
+      "path": "/stories/mandala-house/",
+      "canonical": "/stories/mandala-house/",
+      "status": "indexable",
+      "title": "The archives behind the city | Feel Malawi",
+      "text_chars": 2775,
+      "content_sha256": "ff0b5a287fcef4b0e294701138e115dcdebe9a0844cee64f9b8e5b4d7bb984a8"
+    },
+    {
+      "legacy": "#/story/nkhotakota-woodland",
+      "path": "/stories/nkhotakota-woodland/",
+      "canonical": "/stories/nkhotakota-woodland/",
+      "status": "indexable",
+      "title": "Into the woodland | Feel Malawi",
+      "text_chars": 2701,
+      "content_sha256": "c1ac375fb9816aed8a9c34e46d4b5b95d7f233c61960fed2536406449a68d002"
+    },
+    {
+      "legacy": "#/thandi-article/lake-islands",
+      "path": "/guide/thandi-article/lake-islands/",
+      "canonical": "/guide/thandi-article/lake-islands/",
+      "status": "indexable",
+      "title": "The islands of Lake Malawi, beyond the beach | Feel Malawi",
+      "text_chars": 2556,
+      "content_sha256": "f93effdddea17bec068e26f8e37552c0e257373b14dd0c8173315fc812e2129d"
+    },
+    {
+      "legacy": "#/thandi-article/mulanje-tea",
+      "path": "/guide/thandi-article/mulanje-tea/",
+      "canonical": "/guide/thandi-article/mulanje-tea/",
+      "status": "indexable",
+      "title": "From the tea estates to Mount Mulanje | Feel Malawi",
+      "text_chars": 2476,
+      "content_sha256": "3e4a8bd104a39d31d9aa5f5d6f2993e83e03ca36682d5b88d3b4e42f03eaba05"
+    },
+    {
+      "legacy": "#/thandi-article/majete-honey",
+      "path": "/guide/thandi-article/majete-honey/",
+      "canonical": "/guide/thandi-article/majete-honey/",
+      "status": "indexable",
+      "title": "Honey and livelihoods around Majete | Feel Malawi",
+      "text_chars": 1934,
+      "content_sha256": "8ea0e911f406998b0215e62115b83d1dadbb127534c29bef45725104ad312715"
+    },
+    {
+      "legacy": "#/thandi-article/mulanje-unesco",
+      "path": "/guide/thandi-article/mulanje-unesco/",
+      "canonical": "/guide/thandi-article/mulanje-unesco/",
+      "status": "indexable",
+      "title": "Mount Mulanje and its World Heritage designation | Feel Malawi",
+      "text_chars": 1778,
+      "content_sha256": "8a5190ff22f986ad8029a6b7c45a037a920fe8559a1af4998d4fc9078731c39e"
+    },
+    {
+      "legacy": "#/place/likoma-island",
+      "path": "/destinations/likoma-island/",
+      "canonical": "/destinations/likoma-island/",
+      "status": "indexable",
+      "title": "Likoma & Chizumulu, Malawi | Feel Malawi",
+      "text_chars": 33179,
+      "content_sha256": "48fcbd6fd77bcb70766ae586518ca9248aeb41d9ee07ee2afaae7ae4ad797cf0"
+    },
+    {
+      "legacy": "#/place/nkhata-bay",
+      "path": "/destinations/nkhata-bay/",
+      "canonical": "/destinations/nkhata-bay/",
+      "status": "indexable",
+      "title": "Nkhata Bay & Chintheche, Malawi | Feel Malawi",
+      "text_chars": 19428,
+      "content_sha256": "259000e786f2820570162ce32868d858077d6df5c97e8df79c3ceff128fd2f9a"
+    },
+    {
+      "legacy": "#/place/nyika-national-park",
+      "path": "/destinations/nyika-national-park/",
+      "canonical": "/destinations/nyika-national-park/",
+      "status": "indexable",
+      "title": "Nyika & Vwaza Marsh, Malawi | Feel Malawi",
+      "text_chars": 18837,
+      "content_sha256": "85f74b75ef6eef9b07108fd279b9c26e3af58e4d7237e5eac4b0c80a767ff12b"
+    },
+    {
+      "legacy": "#/place/livingstonia",
+      "path": "/destinations/livingstonia/",
+      "canonical": "/destinations/livingstonia/",
+      "status": "indexable",
+      "title": "Livingstonia & Chitimba, Malawi | Feel Malawi",
+      "text_chars": 16764,
+      "content_sha256": "276639c3d6f89d7ad48e0b93f4171d861b98a265eb5478262b31ca1b9b23263c"
+    },
+    {
+      "legacy": "#/place/senga-bay",
+      "path": "/destinations/senga-bay/",
+      "canonical": "/destinations/senga-bay/",
+      "status": "indexable",
+      "title": "Senga Bay & Marelli Islands, Malawi | Feel Malawi",
+      "text_chars": 19462,
+      "content_sha256": "fe6f14a9032294c8343da6d1c3e7b21ce61d188556efafc91c8dd56b8f09462a"
+    },
+    {
+      "legacy": "#/place/nkhotakota-wildlife-reserve",
+      "path": "/destinations/nkhotakota-wildlife-reserve/",
+      "canonical": "/destinations/nkhotakota-wildlife-reserve/",
+      "status": "indexable",
+      "title": "Nkhotakota & Ntchisi, Malawi | Feel Malawi",
+      "text_chars": 18635,
+      "content_sha256": "2fd0e3b78a53643f99ce4aed3093b357bb351d82bc13996ef1fc3f36969f0b6b"
+    },
+    {
+      "legacy": "#/place/dedza-mountain",
+      "path": "/destinations/dedza-mountain/",
+      "canonical": "/destinations/dedza-mountain/",
+      "status": "indexable",
+      "title": "Dedza & Chongoni Highlands, Malawi | Feel Malawi",
+      "text_chars": 17876,
+      "content_sha256": "4536d577f8f7fd2e9a591edad4bdeb25fd37ba82bea37f24db5e41c05c15b898"
+    },
+    {
+      "legacy": "#/place/cape-maclear",
+      "path": "/destinations/cape-maclear/",
+      "canonical": "/destinations/cape-maclear/",
+      "status": "indexable",
+      "title": "Cape Maclear, Malawi | Feel Malawi",
+      "text_chars": 31881,
+      "content_sha256": "80f4d56c619f6b7fba9a729a7faf751dc0bad54d5f569223c2ff4788deef657d"
+    },
+    {
+      "legacy": "#/place/majete-wildlife-reserve",
+      "path": "/destinations/majete-wildlife-reserve/",
+      "canonical": "/destinations/majete-wildlife-reserve/",
+      "status": "indexable",
+      "title": "Majete & Lower Shire Valley, Malawi | Feel Malawi",
+      "text_chars": 17799,
+      "content_sha256": "0a3a32eafbed8bafab30fa07facefbe73ad0304ca545c94838bf723916d720f1"
+    },
+    {
+      "legacy": "#/place/liwonde-national-park",
+      "path": "/destinations/liwonde-national-park/",
+      "canonical": "/destinations/liwonde-national-park/",
+      "status": "indexable",
+      "title": "Liwonde & Shire River, Malawi | Feel Malawi",
+      "text_chars": 23086,
+      "content_sha256": "3e64a00ae0f14d493afdde00380e2dd0de78050577bee2e7c8116e7b48192143"
+    },
+    {
+      "legacy": "#/place/mangochi-boadzulu-island",
+      "path": "/destinations/mangochi-boadzulu-island/",
+      "canonical": "/destinations/mangochi-boadzulu-island/",
+      "status": "indexable",
+      "title": "Mangochi & Southern Lakeshore, Malawi | Feel Malawi",
+      "text_chars": 41928,
+      "content_sha256": "35336f0638653aa47f7024efbc04a291b57bb1f4f15021381015f083c8056f37"
+    },
+    {
+      "legacy": "#/place/mount-mulanje",
+      "path": "/destinations/mount-mulanje/",
+      "canonical": "/destinations/mount-mulanje/",
+      "status": "indexable",
+      "title": "Mount Mulanje, Malawi | Feel Malawi",
+      "text_chars": 19673,
+      "content_sha256": "56f874bfb8b90d5a634d3fba91b5f00103fcf1c9cb4b8a444af6eddc96c79d46"
+    },
+    {
+      "legacy": "#/place/satemwa-thyolo-tea-estates",
+      "path": "/destinations/satemwa-thyolo-tea-estates/",
+      "canonical": "/destinations/satemwa-thyolo-tea-estates/",
+      "status": "indexable",
+      "title": "Thyolo & Satemwa, Malawi | Feel Malawi",
+      "text_chars": 22307,
+      "content_sha256": "580afc6fb3004b776e584eb0b71504b954c4b58df9230b2932d99a9c407e9038"
+    },
+    {
+      "legacy": "#/place/zomba-plateau",
+      "path": "/destinations/zomba-plateau/",
+      "canonical": "/destinations/zomba-plateau/",
+      "status": "indexable",
+      "title": "Zomba Plateau, Malawi | Feel Malawi",
+      "text_chars": 16457,
+      "content_sha256": "8a037558c841e385bd4d13abb510364b05252524db32cf923eb526a81d773e7a"
+    },
+    {
+      "legacy": "#/top10/all/malawi",
+      "path": "/guide/top10/all/malawi/",
+      "canonical": "/guide/top10/",
+      "status": "alias",
+      "title": "TOP 10 | Feel Malawi",
+      "text_chars": 3911,
+      "content_sha256": "1e9241407500dd9d29abf848e2d044594d1e4ce7f51c79904dc9194dae589e99"
+    },
+    {
+      "legacy": "#/top10/do/malawi",
+      "path": "/guide/top10/do/malawi/",
+      "canonical": "/guide/top10/do/malawi/",
+      "status": "indexable",
+      "title": "Top 10 Things to Do in Malawi | Feel Malawi",
+      "text_chars": 5267,
+      "content_sha256": "9bfda61ecee8a23c360a25733f313fcfe1071a76ed926165250c41bb4b0b9aad"
+    },
+    {
+      "legacy": "#/top10/see/malawi",
+      "path": "/guide/top10/see/malawi/",
+      "canonical": "/guide/top10/see/malawi/",
+      "status": "indexable",
+      "title": "Top 10 Places to See in Malawi | Feel Malawi",
+      "text_chars": 3662,
+      "content_sha256": "065090caade6c49f57f273184138bfb4930abe748a7137f16076998c5de70116"
+    },
+    {
+      "legacy": "#/top10/beaches/malawi",
+      "path": "/guide/top10/beaches/malawi/",
+      "canonical": "/guide/top10/beaches/malawi/",
+      "status": "indexable",
+      "title": "Top 10 Beaches & Islands in Malawi | Feel Malawi",
+      "text_chars": 3580,
+      "content_sha256": "22bf331b7bfc67006df44d3ebba13c5899e01c6f55522abe3b09334f917f532e"
+    },
+    {
+      "legacy": "#/top10/stay/malawi",
+      "path": "/guide/top10/stay/malawi/",
+      "canonical": "/guide/top10/stay/malawi/",
+      "status": "indexable",
+      "title": "Top 10 Places to Stay in Malawi | Feel Malawi",
+      "text_chars": 4279,
+      "content_sha256": "d82424c79481715c99cf95e932bd8a218c8d1eb59dc2accddf130cac1a7464b5"
+    },
+    {
+      "legacy": "#/top10/eat/malawi",
+      "path": "/guide/top10/eat/malawi/",
+      "canonical": "/guide/top10/eat/malawi/",
+      "status": "indexable",
+      "title": "Top 10 Places to Eat in Malawi | Feel Malawi",
+      "text_chars": 4555,
+      "content_sha256": "a30b20bd6a6e478d8934fcbbfde0c146dbaff6df6096ab2fe1cd51aea8abf36b"
+    },
+    {
+      "legacy": "#/top10/gems/malawi",
+      "path": "/guide/top10/gems/malawi/",
+      "canonical": "/guide/top10/gems/malawi/",
+      "status": "indexable",
+      "title": "Top 10 Hidden Gems in Malawi | Feel Malawi",
+      "text_chars": 3560,
+      "content_sha256": "fbb3cfd674e516aadb6f04a7d1aed3f6e965cbc563f284946a43e580ec43e115"
+    },
+    {
+      "legacy": "#/place/mchenga-nkwichi",
+      "path": "/destinations/mchenga-nkwichi/",
+      "canonical": "/destinations/mchenga-nkwichi/",
+      "status": "indexable",
+      "title": "Mchenga Nkwichi, Mozambique — Lake Niassa | Feel Malawi",
+      "text_chars": 3893,
+      "content_sha256": "856769c89597779e4496b9b6d32f99b176cb30bd9f37cc6ff75f792debc8c678"
+    }
+  ]
+}
