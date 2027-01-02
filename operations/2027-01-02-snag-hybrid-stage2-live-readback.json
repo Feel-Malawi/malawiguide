@@ -1,0 +1,312 @@
+{
+  "project_id": "africa-guide",
+  "event_id": "africa-guide-snag-hybrid-stage2-live-readback-20270102",
+  "occurred_at": "2027-01-02T13:09:47Z",
+  "status": "PARTIAL_VERIFIED",
+  "source_commit": "78d2440ca6273b9995b812577592dd633308ec43",
+  "source_blobs": {
+    "assets/brand/subpage-ui.js": "c17dc77b7161d1e7699ec1a6951941e7da9e8bae",
+    "assets/seo-v1/subpage-ui.js": "6e28ad83151161a5f16f2dee0599bcbc34532188"
+  },
+  "published_site": "https://feelmalawi.com",
+  "live_served_blob": "6e28ad83151161a5f16f2dee0599bcbc34532188",
+  "pages_run": "https://github.com/Feel-Malawi/malawiguide/actions/runs/53301380621",
+  "qa": {
+    "final_run": "https://github.com/Feel-Malawi/malawiguide/actions/runs/53301419720",
+    "qa_commit": "74d37ae35d84389514fb1ef406122be15f8e7062",
+    "webkit_iphone_13_pro": {
+      "engine": "def-webkit",
+      "revision": "78d2440ca6273b9995b812577592dd633308ec43",
+      "served": "6e28ad83151161a5f16f2dee0599bcbc34532188",
+      "routes": 21,
+      "pass": 21,
+      "http200": 21,
+      "stage2": 17,
+      "operator": 4,
+      "new_loaded": 10,
+      "new_first": 10,
+      "new_fallback": 0,
+      "visible_lead": 26,
+      "visible_loaded": 26,
+      "overflow": 0,
+      "js_errors": 0,
+      "screenshot_errors": 0,
+      "failed_routes": []
+    },
+    "desktop_chromium_rerun": {
+      "engine": "def-desktop-rerun",
+      "revision": "78d2440ca6273b9995b812577592dd633308ec43",
+      "served": "6e28ad83151161a5f16f2dee0599bcbc34532188",
+      "routes": 21,
+      "pass": 21,
+      "http200": 21,
+      "stage2": 17,
+      "operator": 4,
+      "new_loaded": 10,
+      "new_first": 10,
+      "new_fallback": 0,
+      "visible_lead": 26,
+      "visible_loaded": 26,
+      "overflow": 0,
+      "js_errors": 0,
+      "screenshot_errors": 0,
+      "failed_routes": []
+    },
+    "physical_iphone": false,
+    "artifacts": {
+      "webkit": "https://github.com/Feel-Malawi/malawiguide/actions/runs/53301419720/artifacts/18466838926",
+      "desktop_rerun": "https://github.com/Feel-Malawi/malawiguide/actions/runs/53301419720/artifacts/18467720710",
+      "desktop_first_attempt": "https://github.com/Feel-Malawi/malawiguide/actions/runs/53301419720/artifacts/18467191753"
+    },
+    "screenshot_review": "42 final viewport captures visually inspected; exact or archive photo precedes local context",
+    "intermittent_remote_images": {
+      "prior_webkit_run": "https://github.com/Feel-Malawi/malawiguide/actions/runs/53301127883",
+      "prior_webkit_failed": 4,
+      "final_desktop_initial_failed": 6,
+      "failed_pages": [
+        "luwawa-forest-lodge",
+        "latitude-13",
+        "africa-house-malawi",
+        "kuwona-cottage",
+        "sunbird-nkopola",
+        "norman-carr-cottage"
+      ],
+      "fallback": "All 21 returned HTTP 200; no broken visible lead images or horizontal overflow; original source fallback retained. Final rerun cleared strict technical assertions; delivery by external servers remains intermittent."
+    }
+  },
+  "visual": {
+    "scope_17_refined": 17,
+    "reviewed_21": 21,
+    "existing_operator_photo_profiles": 4,
+    "new_operator_photo_profiles": 7,
+    "new_historical_tourism_reference_profiles": 3,
+    "profiles_source_or_context_only": 7,
+    "editorial_8_5_certified": false,
+    "zero_snags_certified": false,
+    "remaining": "7 profiles lack an adequate venue-specific or ground-level photograph; 3 tourism archive references are dated, and remote delivery reliability remains an open issue. No claim that every page meets 8.5/10 or Quick Wins 02–10 fully closed.",
+    "rights": "Direct original source-hosted references only; no new local image copies, no permission outreach, reuse rights not independently verified; exact titles, credits and original source links included."
+  },
+  "locks": {
+    "gold_master": "Untouched by scoped commits; isLocked guard, home/macroareas and Cape Maclear excluded",
+    "gallery": "No modification of protected Gallery or existing assets; documentary photos preserved",
+    "budget": "EUR 0; existing public GitHub Pages and standard public browser QA; no new service, paid runner, private CI or DB resource"
+  },
+  "neon": {
+    "status": "BLOCKED",
+    "canonical_project": "fancy-sun-55734798",
+    "canonical_organization": "org-patient-shadow-27118718",
+    "direct_describe": "HTTP 404 on both connected accounts",
+    "organization_readback": "Both connections return only org-wild-star-03191927 (THECLUBHOUSE HQ, free); wrong organization",
+    "writes": 0,
+    "action": "Reconnect authorized personal canonical Neon account before reconciliation; no new project or alternate-database writes."
+  },
+  "gmail": {
+    "status": "CHECKED",
+    "brand": "QA failure notices for db8543d and 74d37ae correlated to intermittent source-hosted image availability, final rerun successful. Historical D1 quota notice remains a separate incident; no service upgrade.",
+    "hq": "No new matching technical notices in check."
+  },
+  "routes": [
+    {
+      "route": "restaurant/21-grill-on-hannover",
+      "category": "new_exact_operator_source_hosted",
+      "title": "Steakhouse · menu and venue",
+      "archive_reference": "https://commons.wikimedia.org/wiki/File:St._Pauls_Church,_from_Ryalls_Hotel,_old_Blantyre.jpg",
+      "previous_category": "original_source_links_only",
+      "asset": "https://marriott.scene7.com/is/image/marriotts7prod/pr-blzry-ph-blzry-dining-area-5-32933:Wide-Hor?wid=1336&fit=constrain",
+      "source": "https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/dining/",
+      "caption": "21 Grill dining room",
+      "credit": "Protea Hotel by Marriott Blantyre Ryalls",
+      "classification": "operator",
+      "reuse_rights": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "route": "restaurant/kumbali-country-lodge-restaurant",
+      "category": "existing_operator_image_promoted",
+      "title": "Restaurant · original photographs",
+      "operator_asset": "https://static.wixstatic.com/media/5d0bd9_12d1186138814e7d9cec9e2dfa285baa~mv2.jpg/v1/fill/w_1348,h_936,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/5d0bd9_12d1186138814e7d9cec9e2dfa285baa~mv2.jpg"
+    },
+    {
+      "route": "restaurant/the-thyolo-house-restaurant",
+      "category": "new_exact_operator_source_hosted",
+      "title": "Restaurant · food and estate photos",
+      "previous_category": "original_source_links_only",
+      "asset": "https://thyolohouse.com/images/estate/restaurant-exterior.jpg",
+      "source": "https://thyolohouse.com/restaurant/",
+      "caption": "The Thyolo House restaurant building and gardens",
+      "credit": "The Thyolo House",
+      "classification": "operator",
+      "reuse_rights": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "route": "restaurant/ryalls-restaurant",
+      "category": "new_exact_operator_source_hosted",
+      "title": "Hotel dining · menus and photographs",
+      "archive_reference": "https://commons.wikimedia.org/wiki/File:Ryalls_Hotel_c._1925.jpg",
+      "previous_category": "original_source_links_only",
+      "asset": "https://marriott.scene7.com/is/image/marriotts7prod/pr-blzry-ph-blzry-restaurant-42321:Wide-Hor?wid=1336&fit=constrain",
+      "source": "https://www.marriott.com/en-us/hotels/blzry-protea-hotel-blantyre-ryalls/dining/",
+      "caption": "Ryalls restaurant dining room",
+      "credit": "Protea Hotel by Marriott Blantyre Ryalls",
+      "classification": "operator",
+      "reuse_rights": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "route": "restaurant/ama-khofi",
+      "category": "original_source_links_only",
+      "title": "Garden café · original photographs",
+      "status": "SOURCE_OR_CONTEXT_FALLBACK",
+      "new_guidance": "The Four Seasons directory lists breakfast, lunch and coffee in the terraced garden; Monday–Saturday 7:30 am–5 pm, Sunday 9 am–5 pm. Confirm current hours on +265 998 196 475. Exact café photographs have not been independently matched.",
+      "exact_image_complete": false
+    },
+    {
+      "route": "restaurant/kips-mangochi",
+      "category": "original_source_links_only",
+      "title": "Mangochi branch · menu and contact",
+      "status": "SOURCE_OR_CONTEXT_FALLBACK",
+      "new_guidance": "The Kips branch directory identifies Mangochi. The food gallery and menu refer to the chain as a whole; confirm the local menu and service before visiting.",
+      "exact_image_complete": false
+    },
+    {
+      "route": "restaurant/orchid-caf-restaurant",
+      "category": "original_source_links_only",
+      "title": "Historical listing · verify status",
+      "status": "SOURCE_OR_CONTEXT_FALLBACK",
+      "new_guidance": "Historical entry: listings disagree on whether Orchid is operating. Do not plan a visit without confirming the current name and status.",
+      "exact_image_complete": false
+    },
+    {
+      "route": "place/misuku-hills",
+      "category": "satellite_plus_original_links",
+      "title": "Misuku Hills · documented landscape",
+      "status": "SOURCE_OR_CONTEXT_FALLBACK",
+      "new_guidance": "Satellite imagery identifies the forested ridges; use the original ground-level photographs below for terrain. The Mzuzu Coffee cooperative provides local context on Misuku coffee cultivation.",
+      "exact_image_complete": false
+    },
+    {
+      "route": "place/jb-shoreline-villa",
+      "category": "regional_context_plus_original_links",
+      "title": "Usisya · hills and valley",
+      "status": "SOURCE_OR_CONTEXT_FALLBACK",
+      "new_guidance": "The regional scenery is a guide to Usisya, not the villa. Use the original accommodation listing to check the property, access, and facilities.",
+      "exact_image_complete": false
+    },
+    {
+      "route": "place/luwawa-forest-lodge",
+      "category": "new_historical_tourism_source_hosted",
+      "title": "Viphya Plateau · indigenous forest",
+      "previous_category": "regional_context_plus_original_links",
+      "asset": "https://www.malawitourism.com/wp-content/uploads/2020/08/Luwawa1.jpg",
+      "source": "https://www.malawitourism.com/regions/north-malawi/viphya-plateau/luwawa-forest-lodge/",
+      "caption": "Luwawa Forest Lodge exterior in the tourism directory (2020 upload)",
+      "credit": "Malawi Tourism",
+      "classification": "directory",
+      "reuse_rights": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "route": "place/lakeshore-romantic-bungalow",
+      "category": "original_source_links_only",
+      "title": "Bungalow · original property photographs",
+      "status": "SOURCE_OR_CONTEXT_FALLBACK",
+      "new_guidance": "See the original accommodation listing for the exact bungalow, lake access and the facilities included. No photograph of another property is used here.",
+      "exact_image_complete": false
+    },
+    {
+      "route": "place/kumbali-country-lodge",
+      "category": "existing_operator_image_promoted",
+      "title": "Kumbali · original accommodation",
+      "operator_asset": "https://static.wixstatic.com/media/5d0bd9_f81d1287ffcb4a719ad47554077dad39~mv2.jpg/v1/crop/x_73,y_0,w_2854,h_2001/fill/w_753,h_528,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Satellite%20Ent%20Photo-167_edited.jpg"
+    },
+    {
+      "route": "place/latitude-13",
+      "category": "new_exact_operator_source_hosted",
+      "title": "Latitude 13 · original room and hotel photographs",
+      "previous_category": "original_source_links_only",
+      "asset": "https://13.thelatitudehotels.com/images/homePhoto3.jpg",
+      "source": "https://13.thelatitudehotels.com/",
+      "caption": "Latitude 13 interior, as shown on the hotel website",
+      "credit": "Latitude Hotels",
+      "classification": "operator",
+      "reuse_rights": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "route": "place/rafiki-safari-camp",
+      "category": "new_exact_operator_source_hosted",
+      "title": "Nkhotakota · reserve and Bua River",
+      "previous_category": "regional_context_plus_original_links",
+      "asset": "https://i1.wp.com/rafikicamp.com/wp-content/uploads/2021/05/picc.jpg",
+      "source": "https://rafikicamp.com/",
+      "caption": "Swimming pool and lodge setting at Rafiki Safari Camp",
+      "credit": "Rafiki Safari Camp",
+      "classification": "operator",
+      "reuse_rights": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "route": "place/kumbali-lake-retreat",
+      "category": "new_exact_operator_source_hosted",
+      "title": "Senga Bay · fishing village and lakeshore",
+      "previous_category": "regional_context_plus_original_links",
+      "asset": "https://static.wixstatic.com/media/5d0bd9_3cab24ad68f949f1b607e78895c3144b~mv2.jpg/v1/fit/w_722,h_481,q_90,enc_avif,quality_auto/5d0bd9_3cab24ad68f949f1b607e78895c3144b~mv2.jpg",
+      "source": "https://www.kumbali.com/lake-retreat",
+      "caption": "Kumbali Lake Retreat building overlooking Lake Malawi",
+      "credit": "Kumbali",
+      "classification": "operator",
+      "reuse_rights": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "route": "place/africa-house-malawi",
+      "category": "existing_operator_image_promoted",
+      "title": "Africa House · original accommodation",
+      "operator_asset": "https://www.africahousemalawi.com/storage/rooms/9GrrizAYWLu3VIxbKY7I2H4Z2gAYPaxCMT6RVE4u.jpg"
+    },
+    {
+      "route": "place/kuwona-cottage",
+      "category": "new_historical_tourism_source_hosted",
+      "title": "Senga Bay · local life by the lake",
+      "previous_category": "regional_context_plus_original_links",
+      "asset": "https://www.malawitourism.com/wp-content/uploads/2019/01/Listing_image-IMAG0047.jpg",
+      "source": "https://www.malawitourism.com/news-blogs/lakeside-kuwona-cottage-now-open-for-bookings/",
+      "caption": "Beach and kayaks in the 2019 Kuwona Cottage tourism article",
+      "credit": "Malawi Tourism",
+      "classification": "directory",
+      "reuse_rights": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "route": "place/sunbird-nkopola",
+      "category": "new_exact_operator_source_hosted",
+      "title": "Nkopola · festival archive and wildlife",
+      "previous_category": "regional_context_plus_original_links",
+      "asset": "https://www.sunbirdmalawi.com/assets/hotels/nkopola/gallery/nkopola-1.jpg",
+      "source": "https://www.sunbirdmalawi.com/hotels/sunbird-nkopola.html",
+      "caption": "View of Lake Malawi from Sunbird Nkopola",
+      "credit": "Sunbird Hotels & Resorts",
+      "classification": "operator",
+      "reuse_rights": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "route": "place/the-cabana",
+      "category": "regional_context_plus_original_links",
+      "title": "Cape Maclear · southern lakeshore",
+      "status": "SOURCE_OR_CONTEXT_FALLBACK",
+      "new_guidance": "The Cape Maclear photographs illustrate the destination, not The Cabana. Use the original property listing for exact accommodation photographs and facilities.",
+      "exact_image_complete": false
+    },
+    {
+      "route": "place/norman-carr-cottage",
+      "category": "new_historical_tourism_source_hosted",
+      "title": "Norman Carr Cottage · verify current operation",
+      "previous_category": "original_source_links_only",
+      "asset": "https://www.malawitourism.com/wp-content/uploads/2019/02/DSC7245-1220x800.jpg",
+      "source": "https://www.malawitourism.com/regions/south-malawi/monkey-bay/norman-carr-cottage/",
+      "caption": "Norman Carr Cottage in the tourism directory archive (2019 upload)",
+      "credit": "Malawi Tourism",
+      "classification": "archive",
+      "reuse_rights": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "route": "place/thangadzi-lodge",
+      "category": "existing_operator_image_promoted",
+      "title": "Thangadzi · original lodge exterior",
+      "operator_asset": "https://static.wixstatic.com/media/316df1_6903c15edff24e77b43891f89ab21ae3~mv2.jpg/v1/fill/w_1116,h_775,al_c,q_85,enc_avif,quality_auto/316df1_6903c15edff24e77b43891f89ab21ae3~mv2.jpg"
+    }
+  ]
+}
