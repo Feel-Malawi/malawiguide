@@ -35,7 +35,14 @@ with sync_playwright() as pw:
                 check(route+" text "+term,term.lower() in contents.lower())
             dims=page.evaluate("() => [innerWidth, document.documentElement.scrollWidth,innerHeight,devicePixelRatio,navigator.maxTouchPoints]")
             print("DIMENSIONS",route,dims,flush=True)
-            check(route+" viewport and touch",dims[0]==402 and dims[2]==874 and dims[3]==3 and dims[4]>0)
+            check(route+" viewport and device scale",dims[0]==402 and dims[2]==874 and dims[3]==3)
+            # Linux WebKit may report maxTouchPoints=0 despite delivering touch events.
+            # Capture actual events from the emulated tap rather than accepting a device flag.
+            page.evaluate("""() => { window.__qaTapEvents=[]; for(const t of ['touchstart','touchend','pointerdown','pointerup','click']) document.addEventListener(t,e=>window.__qaTapEvents.push([t,e.pointerType||'']),true); }""")
+            page.locator(anchors[0]).first.tap(timeout=15000)
+            events=page.evaluate("() => window.__qaTapEvents")
+            print("TAP_EVENTS",route,events,flush=True)
+            check(route+" actual emulated touch and activation",any(t[0] in ('touchstart','touchend') or t[1]=='touch' for t in events) and any(t[0]=='click' for t in events))
             check(route+" horizontal fit",dims[1]<=dims[0]+1)
             check(route+" vertical scroll",page.evaluate("() => document.documentElement.scrollHeight > innerHeight"))
             if "deep-time" in route:
