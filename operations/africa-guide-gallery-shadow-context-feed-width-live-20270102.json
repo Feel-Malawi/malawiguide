@@ -1,0 +1,51 @@
+{
+  "event_id": "africa-guide-gallery-shadow-context-feed-width-live-20270102",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2027-01-02T12:55:21.870Z",
+  "actor": "Project operator",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/5a3b7ba34a55d3aa71eec323d6101c9fed752a18"
+  },
+  "idempotency_key": "africa-guide-gallery-shadow-context-feed-width-live-20270102",
+  "state_after": "DEPLOYED_LIVE_DESKTOP_VERIFIED",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/commit/86b0add4ebe4d5828fdfc66435fd24a67213ba0f",
+    "https://github.com/Feel-Malawi/malawiguide/commit/5a3b7ba34a55d3aa71eec323d6101c9fed752a18",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/53299670236",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/53300064566",
+    "https://feelmalawi.com/"
+  ],
+  "detail": {
+    "owner_decisions": [
+      "africa-guide-gallery-title-shadow-owner-20270102",
+      "africa-guide-context-feed-width-owner-20270102"
+    ],
+    "live_browser": {
+      "reference_left_px": 89,
+      "reference_width_px": 1170,
+      "feed_left_px": 89,
+      "feed_width_px": 1170,
+      "title_left_px": 89,
+      "photo_title_shadow": "rgba(0,0,0,0.5) 0px 1px 5px",
+      "stay_background": "rgb(49,87,71)",
+      "photo_gradient": "none",
+      "desktop_grid_columns": 5,
+      "cache_versions": [
+        "20270102-gallery-shadow",
+        "20270102-aligned-feed"
+      ]
+    },
+    "mobile_css": {
+      "gutter_px": 20,
+      "existing_three_column_grid_preserved": true,
+      "physical_iphone": "NOT_VERIFIED",
+      "local_webkit": "NOT_VERIFIED; host runtime lacks libgtk-4 and libgraphene"
+    },
+    "source_diff": "only scoped heading text-shadow, contextual feed horizontal geometry and index cache versions; no images, player content, solid colours or baseline Gallery assets edited",
+    "budget": "EUR 0; existing public GitHub Pages pipeline and existing free budget, no paid resources, no database writes",
+    "neon": "NOT_VERIFIED; existing canonical mirror incident; no new run initiated",
+    "mail": "Project Gmail reviewed; historical D1 and QA alerts remain unrelated to CSS-only work"
+  }
+}
