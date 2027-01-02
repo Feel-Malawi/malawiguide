@@ -668,7 +668,11 @@
       for(const b of [videos,photos]){b.type="button";modes.append(b);}
       if(contextual){
         const only=goldDefaults&&contextIds.length===1?taxonomy.categories.find(c=>c.id===contextIds[0]):null;
-        const heading=node("h2",only?"Videos · "+only.label:"Videos");heading.className="fm-context-title";toolbar.append(heading);
+        const intro=node("div");intro.className="fm-context-intro";
+        const kicker=node("span","MALAWI / FILMS & STORIES");kicker.className="mg7-overline fm-context-kicker";
+        const heading=node("h2",only?"Videos · "+only.label:"Malawi in motion.");heading.className="fm-context-title";
+        const subtitle=node("p",only?"Explore this part of Malawi through films and original stories.":"Discover the landscapes, people and extraordinary moments that bring Malawi to life.");subtitle.className="fm-context-subtitle";
+        intro.append(kicker,heading,subtitle);toolbar.append(intro);
       }
       else toolbar.append(modes);section.append(toolbar);
       if(directPilot&&route==="#/gallery"){

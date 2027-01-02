@@ -539,3 +539,22 @@
 .fm-context-gallery .fm-gallery-categories button{appearance:none;flex:none;white-space:nowrap;cursor:pointer;background:transparent;border:0;border-bottom:1px solid transparent;border-radius:0;color:inherit;opacity:.62;font:600 13px/1.4 system-ui;padding:0 0 5px}
 .fm-context-gallery .fm-gallery-categories button[aria-pressed="true"]{opacity:1;border-color:currentColor}
 .fm-context-gallery .fm-gallery-categories button:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+
+/* Context feeds only: main Gallery modes, wall and player are unchanged. */
+.fm-context-gallery.fm-story-section{border-top:0;padding-block:clamp(28px,5vw,68px) 20px}
+.fm-context-gallery .fm-gallery-toolbar{display:block;text-align:left;padding-inline:0;margin-bottom:clamp(18px,3vw,34px)}
+.fm-context-gallery .fm-context-intro{max-width:760px;text-align:left}
+.fm-context-gallery .fm-context-kicker{display:block;font:750 10px/1.5 system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;margin-bottom:16px}
+.fm-context-gallery .fm-context-title{margin:0;color:inherit;font:400 clamp(38px,6.7vw,92px)/1.03 var(--serif,Georgia,serif);letter-spacing:-.045em}
+.fm-context-gallery .fm-context-subtitle{margin:16px 0 0;max-width:49ch;font:400 clamp(15px,1.5vw,19px)/1.6 system-ui,sans-serif}
+.fm-context-gallery .fm-gallery-categories{margin-bottom:20px}
+.fm-context-gallery .fm-gallery-categories button{font:650 12px/1.4 system-ui,sans-serif;letter-spacing:.045em}
+@media(max-width:680px){.fm-context-gallery .fm-gallery-toolbar{padding-inline:clamp(12px,4vw,25px)}}
+
+/* Context feeds: keep the original poster and the real full-player arrow during
+   provider loading/settling. Never show a clipped fragment of the iframe Play.
+   The ready iframe retains its native interaction; the Gallery master is untouched. */
+.fm-context-gallery .fm-direct-live-host[data-fm-direct-live="wall"][data-fm-wall-pending="true"] iframe,
+.fm-context-gallery[data-fm-wall-settling="true"] .fm-direct-live-host[data-fm-direct-live="wall"] iframe{
+  opacity:0!important;pointer-events:none!important;
+}
