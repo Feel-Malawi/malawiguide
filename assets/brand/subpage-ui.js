@@ -590,7 +590,7 @@ function attachSnagStage2(root,route,lead,panel){
   if(panel){
    let note=panel.querySelector('.fm-venue-status');
    if(!note){note=document.createElement('p');note.className='fm-venue-status';panel.querySelector('h2')?.after(note);}
-   note.textContent=message;
+   note.textContent=message;note.dataset.fmSnagStage2Note='true';
    if(route==='place/misuku-hills'){const actions=document.createElement('div');actions.className='fm-venue-source-actions';for(const [label,url] of [['Mzuzu Coffee cooperative','https://www.mzuzucoffee.org/about-us-2/']]){const link=document.createElement('a');link.textContent=label+' ↗';link.href=url;link.target='_blank';link.rel='noopener noreferrer';link.className='fm-venue-source-link';actions.append(link);}note.after(actions);}
   }
   return;
@@ -599,7 +599,7 @@ function attachSnagStage2(root,route,lead,panel){
  const [url,source,title,credit,kind]=item;
  const context=lead.querySelector('.fm-venue-visual'),archival=kind==='archive',directory=kind==='directory';
  // Use the venue gallery UI, not the protected site-wide Gallery or HERO.
- const visual=document.createElement('section');visual.className='fm-venue-visual fm-snag-source-reference';
+ const visual=document.createElement('section');visual.className=context?'fm-snag-source-reference':'fm-venue-visual fm-snag-source-reference';
  visual.dataset.fmSnagOriginal=kind;visual.setAttribute('aria-label',archival||directory?'Historical property reference':'Original operator photograph');
  const h=document.createElement('h2');h.textContent=archival||directory?'From the tourism archive':'Original venue photograph';
  const note=document.createElement('p');note.className='fm-venue-documentary-note';
@@ -611,11 +611,12 @@ function attachSnagStage2(root,route,lead,panel){
  const a=document.createElement('a');a.textContent=credit+' ↗';a.href=source;a.target='_blank';a.rel='noopener noreferrer';
  caption.append(a,document.createTextNode(' · Original source; reuse rights not independently verified'));
  figure.append(img,caption);frame.append(figure);visual.append(h,note,frame);
- lead.insertBefore(visual,context||panel);
+ if(context){visual.style.marginBottom='1.25rem';context.setAttribute('aria-label','Original property photograph and regional context');context.prepend(visual);}else lead.insertBefore(visual,panel);
  const actions=panel.querySelector('.fm-venue-source-actions');
  if(actions&&![...actions.querySelectorAll('a[href]')].some(x=>x.href.replace(/\/$/,'')===source.replace(/\/$/,''))){const link=a.cloneNode(true);link.textContent=(archival||directory?'Original tourism archive':'Original operator photographs')+' ↗';link.className='fm-venue-source-link';actions.append(link);}
  let status=panel.querySelector('.fm-venue-status');
  if(!status){status=document.createElement('p');status.className='fm-venue-status';panel.querySelector('h2')?.after(status);}
+ status.dataset.fmSnagStage2Note='true';
  const show=()=>{visual.hidden=false;visual.style.removeProperty('display');lead.dataset.fmVenueVisual='photo';status.textContent=archival?'Historic directory photograph only. Confirm current operation before booking.':directory?'This is a historical reference from Malawi Tourism; check the operator for current facilities and availability.':'See the original source for all photographs and current details.';};
  const fallback=()=>{visual.hidden=true;visual.style.setProperty('display','none','important');if(!context)lead.dataset.fmVenueVisual='source';status.textContent=archival?'The historical photograph is unavailable; open the original directory. Current operation remains unconfirmed.':directory?'The historical reference is unavailable; consult the original property and tourism directory links.':'The embedded photograph is unavailable. Open the original source for exact photographs and current details.';};
  img.addEventListener('load',show,{once:true});img.addEventListener('error',fallback,{once:true});img.src=url;
