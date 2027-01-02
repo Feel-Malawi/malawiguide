@@ -558,3 +558,56 @@
 .fm-context-gallery[data-fm-wall-settling="true"] .fm-direct-live-host[data-fm-direct-live="wall"] iframe{
   opacity:0!important;pointer-events:none!important;
 }
+
+
+/* Context feed identity: same typography/line break as Where will you go first?,
+   with the exact brand geometry recoloured in pink. This is self-contained for
+   standalone editorial pages that do not load the homepage brand stylesheet. */
+html body .fm-context-gallery .fm-context-title{
+  margin:0;padding:0;color:#000;font-family:system-ui,-apple-system,sans-serif!important;
+  font-weight:850!important;font-style:normal!important;font-size:clamp(48px,7vw,100px)!important;
+  line-height:.98!important;letter-spacing:-.07em!important;text-transform:none!important;
+}
+html body .fm-context-gallery .fm-context-kicker{
+  font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-size:10px;font-weight:750;line-height:1.55;letter-spacing:.18em;margin:0 0 16px;
+}
+@media(max-width:680px){html body .fm-context-gallery .fm-context-title{font-size:51px!important}}
+html body .fm-context-gallery .fm-context-accent{
+  color:#ae326d;white-space:nowrap;--fm-accent:#ae326d;
+  --fm-pattern:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%2080%22%3E%3Crect%20width%3D%22100%22%20height%3D%2280%22%20fill%3D%22%238f255b%22%2F%3E%3Cpath%20d%3D%22M0%200H30L100%2080H70Z%20M55%200H80L0%2080V55Z%22%20fill%3D%22%23c23b78%22%2F%3E%3Cpath%20d%3D%22M30%200H55L100%2050V80Z%20M0%2055L22%2030L42%2052L16%2080H0Z%22%20fill%3D%22%23e56ba5%22%2F%3E%3Cpath%20d%3D%22M80%200H100V31L88%2043L68%2022Z%20M42%2052L70%2080H40L25%2065Z%22%20fill%3D%22%23f39ac5%22%2F%3E%3Cpath%20d%3D%22M30%200L42%2014L19%2037L9%2025Z%20M68%2022L82%2039L63%2058L50%2044Z%22%20fill%3D%22%23ae326d%22%2F%3E%3C%2Fsvg%3E");
+}
+@supports ((background-clip:text) or (-webkit-background-clip:text)){
+  html body .fm-context-gallery .fm-context-accent{
+    background-image:var(--fm-pattern);background-color:var(--fm-accent);
+    background-size:auto 1em;background-repeat:repeat;-webkit-background-clip:text;background-clip:text;
+    color:transparent!important;-webkit-text-fill-color:transparent!important;
+  }
+}
+@media(forced-colors:active){html body .fm-context-gallery .fm-context-accent{background:none!important;color:CanvasText!important;-webkit-text-fill-color:CanvasText!important}}
+
+/* The context wall owns the visual Play cue; the full player is still the
+   original provider. Preview-only cards get an arrow rather than a false Play. */
+.fm-context-gallery .fm-gallery-tile-action .fm-gallery-tile-glyph{display:none!important}
+.fm-context-gallery .fm-context-play-cue{
+  pointer-events:none;position:absolute;left:50%;top:50%;width:24px;height:24px;
+  transform:translate(-50%,-50%);z-index:2;display:none;
+  filter:drop-shadow(0 1px 3px #0009);
+}
+.fm-context-gallery .fm-context-play-cue::after{
+  content:"";display:block;width:100%;height:100%;background:#fff;
+  clip-path:polygon(17% 2%,96% 50%,17% 98%);border-radius:1px;
+}
+.fm-context-gallery .fm-gallery-tile-action[data-fm-context-playable="true"] .fm-context-play-cue{display:block}
+.fm-context-gallery .fm-context-open-cue{
+  position:absolute;z-index:2;top:3px;right:3px;width:26px;height:26px;display:grid;place-items:center;
+  border-radius:50%;background:#0009;color:#fff;font:600 13px/1 system-ui;pointer-events:none;
+}
+.fm-context-gallery .fm-context-credit{
+  position:absolute;bottom:0;left:0;right:0;z-index:2;padding:2px 3px;color:#fff;
+  background:#0007;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:left;
+  font:500 8px/1.15 system-ui;pointer-events:none;
+}
+.fm-context-gallery .fm-gallery-no-preview .fm-context-play-cue::after{background:#23483f}
+.fm-context-gallery .fm-gallery-no-preview .fm-context-play-cue{filter:none}
+.fm-context-gallery .fm-gallery-no-preview .fm-context-credit{display:none}

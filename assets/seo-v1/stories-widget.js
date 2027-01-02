@@ -670,7 +670,9 @@
         const only=goldDefaults&&contextIds.length===1?taxonomy.categories.find(c=>c.id===contextIds[0]):null;
         const intro=node("div");intro.className="fm-context-intro";
         const kicker=node("span","MALAWI / FILMS & STORIES");kicker.className="mg7-overline fm-context-kicker";
-        const heading=node("h2",only?"Videos · "+only.label:"Malawi in motion.");heading.className="fm-context-title";
+        const heading=node("h2");heading.className="fm-context-title fm-solid-title";
+        const accent=node("span","motion");accent.className="fm-accent-word fm-context-accent";accent.setAttribute("data-fm-theme","films-pink");
+        heading.append(document.createTextNode("Malawi in "),node("br"),accent,document.createTextNode("."));
         const subtitle=node("p",only?"Explore this part of Malawi through films and original stories.":"Discover the landscapes, people and extraordinary moments that bring Malawi to life.");subtitle.className="fm-context-subtitle";
         intro.append(kicker,heading,subtitle);toolbar.append(intro);
       }
@@ -1893,6 +1895,7 @@
             if(catalogPilot){
               c.tile.classList.toggle("fm-gallery-tile-source",!playable&&!embeddable);
               c.glyph.textContent=playable||embeddable?"▶":"";
+              if(contextual)c.tile.setAttribute("data-fm-context-playable",String(playable||embeddable));
             }
             c.tile.setAttribute("aria-label",(catalogPilot?(playable?"Open video: ":embeddable?"Open Instagram player: ":"Preview only: "):"")+label(c.item)+(p?.kind==="first_frame"?" — first frame":p?" — original share cover":" — preview unavailable"));
             if(!p){c.tile.classList.remove("fm-gallery-has-preview");c.tile.classList.add("fm-gallery-no-preview");}
@@ -1939,7 +1942,15 @@
           img.addEventListener("error",()=>{card.failed=true;img.hidden=true;tile.classList.remove("fm-gallery-has-preview");tile.classList.add("fm-gallery-no-preview");
             if(v12Pilot){const src=img.getAttribute("src");if(src)failedPosters.add(src);paintPreview(img,item);}
           });
-          tile.append(img,glyph,caption);article.append(tile);
+          tile.append(img,glyph,caption);
+          if(contextual){
+            tile.setAttribute("data-fm-context-playable",String(!linkOnly));
+            const playCue=node("span");playCue.className="fm-context-play-cue";playCue.setAttribute("aria-hidden","true");
+            const arrow=node("span","↗");arrow.className="fm-context-open-cue";arrow.setAttribute("aria-hidden","true");
+            const creator=node("span",(item.preview_credit||"Original Instagram post")+" · Instagram");creator.className="fm-context-credit";creator.setAttribute("aria-hidden","true");
+            tile.append(playCue,arrow,creator);
+          }
+          article.append(tile);
           if(directPilot&&item.title){
             const permission=playback.get(item.id), attribution=node("a",permission.credit+" · "+permission.license);attribution.className="fm-gallery-direct-demo-credit";attribution.href=permission.proof;attribution.target="_blank";attribution.rel="noopener noreferrer";article.append(attribution);
           }
@@ -1967,7 +1978,10 @@
           section.setAttribute("data-fm-direct-tap","trial");
         }
       }
-      if(directTapWall&&typeof win.IntersectionObserver==="function"){
+      // Context feeds use one real tile action and a uniform host-owned Play cue.
+      // Provider iframe controls are unstyleable; load the original player only
+      // after a viewer opens a tile. The stand-alone Gallery keeps its direct wall.
+      if(directTapWall&&!contextual&&typeof win.IntersectionObserver==="function"){
         section.setAttribute("data-fm-directtap-wall","trial");
         wallTap=createDirectTapWall(document,win,node,section,card=>{
           const permalink=officialEmbed(card.item);
