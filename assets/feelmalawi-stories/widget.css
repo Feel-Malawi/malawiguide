@@ -611,3 +611,18 @@ html body .fm-context-gallery .fm-context-accent{
 .fm-context-gallery .fm-gallery-no-preview .fm-context-play-cue::after{background:#23483f}
 .fm-context-gallery .fm-gallery-no-preview .fm-context-play-cue{filter:none}
 .fm-context-gallery .fm-gallery-no-preview .fm-context-credit{display:none}
+
+/* Owner request: contextual video feed follows the exact horizontal geometry
+   of the home One country / Many colours mosaic. The standalone Gallery is excluded. */
+html body .fm-video-gallery.fm-context-gallery.fm-story-section{
+  box-sizing:border-box;
+  width:100%;
+  max-width:none;
+  padding-inline:max(5vw,calc((100% - 1170px)/2));
+}
+html body .fm-video-gallery.fm-context-gallery :is(.fm-gallery-toolbar,.fm-gallery-categories,.fm-gallery-consent){
+  padding-inline:0;
+}
+@media(max-width:680px){
+  html body .fm-video-gallery.fm-context-gallery.fm-story-section{padding-inline:20px}
+}
