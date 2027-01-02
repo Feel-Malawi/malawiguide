@@ -1,0 +1,49 @@
+{
+  "project_id": "africa-guide",
+  "status": "PARTIAL_VERIFIED",
+  "event_id": "africa-guide-snag-technical-readback-20270102",
+  "source_commit": "6d9e836506f5dd6697007f770f296a5197277e10",
+  "source_homepage_blob": "17f128193cc6701e5bea83f496ca03f543034fef",
+  "qa_commit": "c807309b07d4f5c8b2ba11b723619a957d729767",
+  "qa_run": "https://github.com/Feel-Malawi/malawiguide/actions/runs/53295400801",
+  "verified": {
+    "sitemap_public_urls": 207,
+    "excluded_gallery": 1,
+    "chromium_offline": "206/206",
+    "webkit_iphone_13_pro_offline": "206/206",
+    "detailed_21_each_engine": "21/21",
+    "page_errors": 0,
+    "visible_failed_local_images": 0,
+    "detail_screenshot_errors": 0,
+    "old_live_webkit": "206/206 at 9753d95c (run 53284290063)",
+    "prior_live_http": "207/207 at 9753d95c",
+    "live_homepage_blob_matched_pinned_at_readback": true,
+    "physical_iphone": false,
+    "external_media_not_tested": true
+  },
+  "visual_review": {
+    "contact_sheets": "21 desktop and 21 iPhone-emulation screenshots inspected",
+    "opening_no_photo": 13,
+    "regional_context_photos_not_exact_property": 7,
+    "misuku_satellite_context": 1,
+    "editorial_8_5_certified": false,
+    "notes": "Photo references are useful, but they do not establish full photographic/editorial acceptance. Do not mark the 21 residual routes or Quick Wins 02–10 closed."
+  },
+  "scope": {
+    "new_production_changes": "none by this workstream",
+    "gold_master": "not modified by this workstream",
+    "gallery": "excluded; not modified",
+    "budget": "GitHub organization 4 hard-stop budgets $0.00 spent; no paid services",
+    "neon": "canonical project identity unavailable via both connected accounts, no direct write or private CI triggered"
+  },
+  "parallel_release": {
+    "observed_latest": "b256d106c3f2bd37b0c6ffdefbaa98fbb2151ebf",
+    "note": "Parallel homepage, CSS/photo/video and SEO work changed source after pin; latest production not covered by offline QA."
+  },
+  "remaining": [
+    "Actual image-led quality on 21 pages; verify provenance without outreach using hybrid method",
+    "Full visual/editorial 8.5 acceptance; remaining Quick Wins scope",
+    "Physical iPhone and external multimedia",
+    "Neon mirror readback and latest-release QA"
+  ]
+}
