@@ -1,0 +1,31 @@
+{
+  "event_id": "africa-guide-homepage-pigment-release-20270102",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2027-01-02T11:39:57.607Z",
+  "actor": "Project operator",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/77f89e16e561f9da81452075664a627f8d8f0621"
+  },
+  "idempotency_key": "africa-guide-homepage-pigment-release-20270102",
+  "state_after": "PARTIAL",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/53291597640",
+    "https://feelmalawi.com/"
+  ],
+  "detail": {
+    "scope": "Homepage pigment only; hero, Gallery and all outside-script bytes preserved",
+    "release": "SUCCESS",
+    "desktop_public": "VERIFIED",
+    "local_chromium": "PASS",
+    "local_mobile_webkit_393x852": "PASS",
+    "physical_iphone": "NOT_VERIFIED",
+    "variants": 5,
+    "canvas_hosts": 8,
+    "reduced_motion": "PASS_LOCAL",
+    "budget": "EUR 0; existing free GitHub Pages",
+    "notes": "Corrected canvas positioning in long sections; added contrast for dark-background accent text. Some existing remote media showed loading or unavailable placeholders during browser QA; no media changes."
+  },
+  "next_action": "Physical iPhone check; project/HQ receipt projection validation."
+}
