@@ -1,0 +1,33 @@
+{
+  "event_id": "africa-guide-photo-ui-live-20270102",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2027-01-02T12:20:33.363Z",
+  "actor": "Project operator",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/b5ff69fbbb7ba50cc21400b845a415be5f6e55d2"
+  },
+  "idempotency_key": "africa-guide-photo-ui-live-20270102",
+  "state_after": "DEPLOYED_LIVE_DESKTOP_VERIFIED_MOBILE_LOCAL_QA",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/commit/5f7279c539666b059ee56483bbea4a1d9b33b7dc",
+    "https://github.com/Feel-Malawi/malawiguide/commit/b5ff69fbbb7ba50cc21400b845a415be5f6e55d2",
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/53296216905",
+    "https://feelmalawi.com/"
+  ],
+  "detail": {
+    "decision_event_id": "africa-guide-photo-ui-owner-20270102",
+    "scope": "Photo overlays on shared site and sampled standalone editorial routes; contextual video-feed typography; suppress clipped provider frame during pending/settling only; homepage asset cache version",
+    "verification": {
+      "deployment": "GitHub Pages completed success",
+      "live_desktop": "Cloud Chrome: heading Malawi in motion.; subtitle present; Featured Stay pseudo-element background-image none; captions below photos; 24 tiles, 29 filters; Birds 7, All 24; no horizontal page overflow",
+      "local_webkit": "393px and 1440px with offline image placeholders; sampled homepage, dynamic and standalone routes, simulated pending / ready / settling frame; physical iPhone and provider-native Play sizing not tested",
+      "known_issue": "A pre-existing direct Kaya Mawa horizontal overflow appeared in the local test with incomplete static dependencies; not confirmed live or modified as part of this scope",
+      "gallery": "Master title and Videos/Photos modes unchanged in local test; archived GOLD branch not written",
+      "budget": "EUR 0; GitHub Free four zero hard-stop budgets verified; no external service activation or database changes",
+      "neon": "NOT_VERIFIED; existing mirror incident; no mirror run initiated"
+    }
+  },
+  "next_action": "Check on physical iPhone; inspect provider-native Play after load and any old cached static pages; keep full Gallery GOLD MASTER unchanged."
+}
