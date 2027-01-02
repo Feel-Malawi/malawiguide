@@ -1,0 +1,57 @@
+{
+  "event_id": "africa-guide-palaeontology-owner-20270102",
+  "project_id": "africa-guide",
+  "event_type": "DECISION_RECORDED",
+  "occurred_at": "2027-01-02T14:03:09.533Z",
+  "actor": "Feel Malawi",
+  "source": {
+    "kind": "PROJECT_CHAT",
+    "ref": "https://chatgpt.com/g/g-p-6b0d17e0a3288191a7bb227686b25ec0 — 2 January 2027 / Malawisaurus, direct owner instruction"
+  },
+  "idempotency_key": "africa-guide-palaeontology-owner-20270102",
+  "state_after": "OWNER_APPROVED_SCOPE",
+  "evidence_refs": [
+    "AAA + TTT. Completa tutta la sezione paleontologica, pubblica, verifica su iPhone e desktop e sincronizza AI.HQ e Neon. Budget €0, GOLD MASTER e Gallery invariate.",
+    "https://github.com/mconforzi/HQ/blob/main/registry/project-events/ai-hq/africa-guide-snaglist-total-sprint-owner-20270102.json"
+  ],
+  "account_context": {
+    "account": "feelmalawi-hue",
+    "organization": "Feel-Malawi",
+    "project": "africa-guide",
+    "resource": "Feel-Malawi/malawiguide",
+    "target": "existing GitHub Pages main"
+  },
+  "detail": {
+    "decision_contract": {
+      "project_id": "africa-guide",
+      "subject": "palaeontology-section",
+      "approval": "OWNER_APPROVED",
+      "required_configuration": {
+        "repository": "Feel-Malawi/malawiguide",
+        "storage_mode": "FEDERATED",
+        "budget": "EUR 0",
+        "scope": "Existing Deep Time, Gems & Geology and Karonga Museum editorial paleontology expansion; preserve existing image and gallery assets",
+        "gold_master": "unchanged",
+        "gallery": "unchanged",
+        "release": "existing public GitHub Pages and browser QA; no new services"
+      },
+      "forbidden_required_components": [
+        "paid service",
+        "paid runner",
+        "force push",
+        "gallery modification",
+        "new scheduler",
+        "unapproved external contact",
+        "cross-account database write"
+      ]
+    },
+    "preflight": {
+      "existing_sprint_gate": "PASS (africa-guide-snaglist-total-sprint-owner-20270102)",
+      "source_head": "b4d4a33904ab5338b2ad10b457b63106b8da148a",
+      "static_content_checks": "image sources, CSS and scripts invariant; crosslinks and anchors verified",
+      "organization_cost": "four hard-stop $0 budgets, current Actions net $0",
+      "status": "RELEASE_PENDING; no runtime claim"
+    }
+  },
+  "next_action": "Verify exact production revision, desktop and iPhone-class browser behavior, persist compact source-linked HQ receipt and reconcile personal Neon through authorized existing path."
+}
