@@ -1,0 +1,33 @@
+{
+  "event_id": "africa-guide-homepage-portal-description-release-20270102",
+  "project_id": "africa-guide",
+  "event_type": "EVIDENCE_ADDED",
+  "occurred_at": "2027-01-02T12:12:21.547Z",
+  "actor": "Project operator",
+  "source": {
+    "kind": "GITHUB",
+    "ref": "https://github.com/Feel-Malawi/malawiguide/commit/fcd4005b881b2542f5fbb84ef0f58986a0d0314d"
+  },
+  "idempotency_key": "africa-guide-homepage-portal-description-release-20270102",
+  "state_after": "PARTIAL",
+  "evidence_refs": [
+    "https://github.com/Feel-Malawi/malawiguide/actions/runs/53295367196",
+    "https://feelmalawi.com/"
+  ],
+  "detail": {
+    "scope": "Homepage CTA replacement only",
+    "before": "Find your Malawi",
+    "after": "The digital portal to discover, experience and feel Malawi.",
+    "checks": {
+      "source": "exact match",
+      "pages": "success",
+      "public_desktop": "verified text and screenshot at 1363x936",
+      "physical_iphone": "NOT_VERIFIED",
+      "gallery": "source untouched",
+      "budget": "Four organization hard-stop budgets at zero verified; no paid resources created",
+      "decision": "africa-guide-homepage-portal-description-owner-20270102"
+    },
+    "sync": "HQ receipt pending; Neon projection not verified"
+  },
+  "next_action": "Verify physical iPhone and HQ projection without new paid services."
+}
