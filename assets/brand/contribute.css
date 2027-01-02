@@ -1,0 +1,34 @@
+/* Scoped, additive layout. Existing page layouts, gallery and image layers stay untouched. */
+.fm-contribute{--fm-c-ink:#202f29;--fm-c-accent:#ab365c;--fm-c-paper:#fbf5f3;display:block;box-sizing:border-box;color:var(--fm-c-ink);background:var(--fm-c-paper);border-top:1px solid #e7d8d8;font-family:system-ui,-apple-system,sans-serif;line-height:1.55;text-align:left;overflow-wrap:anywhere}
+.fm-contribute *{box-sizing:border-box}
+.fm-contribute-inner{max-width:1440px;margin:0 auto;padding:clamp(34px,6vw,82px) max(5vw,24px)}
+.fm-contribute h2{color:inherit;font-family:inherit;font-weight:650;font-size:clamp(34px,5vw,68px);line-height:1.05;letter-spacing:-.055em;margin:0 0 14px;max-width:100%}
+.fm-contribute h2 span{color:var(--fm-c-accent)}
+.fm-contribute p{margin:0;max-width:76ch;color:inherit;font:inherit}
+.fm-contribute-lead{font-size:clamp(16px,1.5vw,20px)!important;margin:0 auto!important;max-width:750px!important}
+.fm-contribute-full .fm-contribute-inner{text-align:center}
+.fm-contribute-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:32px 0}
+.fm-contribute-grid>a{display:grid;grid-template-columns:minmax(0,1fr) auto;align-content:center;gap:4px 12px;min-height:110px;text-align:left;padding:17px;border:1px solid #dfcdce;background:#fff;color:inherit;text-decoration:none}
+.fm-contribute-grid>a:hover,.fm-contribute-grid>a:focus-visible{border-color:var(--fm-c-accent);background:#fffafa}
+.fm-contribute-grid strong{font-size:15px;line-height:1.2}
+.fm-contribute-grid small{grid-column:1;font-size:12px;line-height:1.4;letter-spacing:0;text-transform:none;font-weight:400;color:#5a645e}
+.fm-contribute-grid>a>span{grid-column:2;grid-row:1/3;align-self:center;color:var(--fm-c-accent)}
+.fm-contribute-rights{border-top:1px solid #e7d8d8;padding-top:20px;margin-top:24px;text-align:left;max-width:900px;margin-inline:auto}
+.fm-contribute-rights strong{font-size:14px}.fm-contribute-rights p{font-size:13px;margin-top:5px}
+.fm-contribute a:not(.fm-contribute-primary):not(.fm-contribute-grid>a){text-decoration:underline;text-underline-offset:3px;color:inherit}
+.fm-contribute-compact .fm-contribute-inner{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:22px;align-items:center;padding-block:30px}
+.fm-contribute-compact h2{font-size:clamp(25px,3vw,40px);margin-bottom:8px}
+.fm-contribute-actions{display:grid;justify-items:end;gap:9px;font-size:12px}
+.fm-contribute-primary{display:inline-flex!important;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:12px 19px;background:#a23455;color:#fff!important;text-decoration:none;border:1px solid #a23455;font:650 14px system-ui;cursor:pointer}
+.fm-contribute-primary:hover{background:#812640}
+.fm-contribute a:focus-visible,.fm-contribute button:focus-visible,.fm-contribute input:focus-visible,.fm-contribute select:focus-visible,.fm-contribute textarea:focus-visible{outline:2px solid #a23455;outline-offset:3px}
+.fm-contribute-form{display:grid;gap:16px;max-width:690px;margin:28px auto;text-align:left}
+.fm-contribute-form label{display:grid;gap:5px;font-size:14px;font-weight:600;min-width:0}
+.fm-contribute-form input:not([type=checkbox]),.fm-contribute-form select,.fm-contribute-form textarea{width:100%;border:1px solid #ccbcbc;border-radius:0;padding:11px;background:white;color:inherit;font:inherit;min-width:0}
+.fm-contribute-form .fm-contribute-check{display:flex;align-items:flex-start;gap:10px;font-weight:400;font-size:13px}
+.fm-contribute-check input{flex:0 0 18px;width:18px;height:18px;accent-color:#a23455;margin-top:2px}
+.fm-contribute .fm-contribute-note{font-size:13px;color:#535d56}
+.fm-contribute-form .fm-contribute-primary{justify-self:start}
+#fm-contribution-footer{display:block;margin-top:12px;text-decoration:underline}
+@media(max-width:850px){.fm-contribute-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.fm-contribute-inner{padding-inline:20px}.fm-contribute-grid{margin:24px 0;gap:8px}.fm-contribute-grid>a{padding:12px;min-height:100px;gap:4px}.fm-contribute-grid strong{font-size:14px}.fm-contribute-grid small{font-size:11px}.fm-contribute-compact .fm-contribute-inner{grid-template-columns:minmax(0,1fr);gap:16px}.fm-contribute-actions{justify-items:start}}

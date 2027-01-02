@@ -878,3 +878,6 @@ if(document.body?.hasAttribute('data-fm-gm-static')){buildStaticHeader();enhance
 else document.addEventListener('DOMContentLoaded',()=>{if(document.body.hasAttribute('data-fm-gm-static')){buildStaticHeader();enhance(document.body)}},{once:true});
 })();
 
+
+/* FM_CONTRIBUTION_LOADER_V1 */
+(()=>{if(document.querySelector('script[data-fm-contribution-loader]'))return;const s=document.createElement('script');s.src='/assets/brand/contribute.js?v=1';s.defer=true;s.dataset.fmContributionLoader='1';document.head.append(s);})();
